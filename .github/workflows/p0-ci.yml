@@ -12,7 +12,12 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
       - run: pip install -e '.[dev]'
+      - run: node route-dashboard/scripts/validate-data.mjs
+      - run: node --test --experimental-test-coverage route-dashboard/tests/*.test.mjs
       - run: ruff check src tests
       - run: mypy src/muscle_p0
       - run: pytest --cov=muscle_p0 --cov-report=term-missing --cov-fail-under=80

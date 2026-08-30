@@ -1,0 +1,222 @@
+{
+  "schema_version": "1.0",
+  "id": "09",
+  "slug": "interventional-world-model",
+  "title": "跨 Campaign 干预式蛋白世界模型",
+  "short_title": "干预世界模型",
+  "subtitle": "Interventional world model across protein campaigns",
+  "status": "research",
+  "status_label": "长期数据路线",
+  "priority": "P3",
+  "stage": "数据先决条件定义",
+  "progress": 7,
+  "owner": "Causal ML + Data",
+  "updated_at": "2026-08-31",
+  "one_liner": "把设计、实验条件和结果组织成跨 campaign 的干预图，学习在新家族与新实验条件下哪些改变可能导致真实表型变化。",
+  "review": [
+    {
+      "heading": "问题与原理",
+      "paragraphs": [
+        "常规蛋白模型主要学习观测关联：什么序列与什么结构或功能共同出现。真正的研发决策需要回答反事实问题，例如改变位点、表达条件或筛选策略后结果是否会改变。",
+        "Route 09 把 sequence edit、protocol、fidelity action 和实验轮次视为 intervention，把 campaign/family/environment 作为 context，学习可用于 few-shot adaptation 和 acquisition 的世界模型。"
+      ]
+    },
+    {
+      "heading": "启动门槛与现实边界",
+      "paragraphs": [
+        "该路线长期数据壁垒最高，但近期证据最弱。没有多个可比 campaign、稳定 assay、负结果和 propensity 时，模型只能学到带偏的观测相关，不能声称 causal。",
+        "因此当前只定义数据合同并复用 Route 06 的前瞻记录；有 5–20 个 campaign 后再做 leave-one-campaign/family-out few-shot。"
+      ]
+    }
+  ],
+  "innovations": [
+    "sequence、protocol、fidelity 与实验轮次的统一 intervention graph",
+    "利用 propensity 与负结果降低选择偏差",
+    "leave-campaign/family-out 的 few-shot 适配而非 pooled 拟合",
+    "预测干预后的结果分布和信息价值，不只预测静态标签"
+  ],
+  "methods": [
+    {
+      "phase": 1,
+      "stage": "Data contract",
+      "status": "planned",
+      "name": "Intervention/event schema",
+      "purpose": "让不同实验轮次的 action、context、propensity、结果和成本可比较。",
+      "inputs": "Route 06 candidate/assay 日志、Route 07 mutation query、Route 08 fidelity action",
+      "outputs": "campaign graph schema、缺失与偏差审计",
+      "exit_criteria": "新 campaign 可无损写入，所有选择行为有来源与时间"
+    },
+    {
+      "phase": 2,
+      "stage": "Retrospective",
+      "status": "blocked",
+      "name": "跨 campaign few-shot baseline",
+      "purpose": "先判断 pooled/nearest/meta-learning 是否已足够，不提前使用 causal 术语。",
+      "inputs": "≥5 个可比 campaign、统一 readout、family split",
+      "outputs": "pooled、nearest、meta、world-model 对照",
+      "exit_criteria": "leave-one-campaign/family-out 显著优于强 baseline"
+    },
+    {
+      "phase": 3,
+      "stage": "Prospective intervention",
+      "status": "blocked",
+      "name": "主动选择高信息干预",
+      "purpose": "用模型选择下一批 mutation/protocol/fidelity action 并检验反事实校准。",
+      "inputs": "冻结 world model、实验预算、随机探索配额",
+      "outputs": "prospective regret、calibration、cross-campaign transfer",
+      "exit_criteria": "在新 campaign 上更少轮次达到同等或更高实验效用"
+    }
+  ],
+  "decisions": [
+    {
+      "id": "D09-001",
+      "date": "2026-08-30",
+      "status": "accepted",
+      "title": "Route 09 不进入 Year-1 主训练",
+      "decision": "当前只定义 schema 和复用 Route 06 数据；有 5–20 个可比 campaign 后再立项。",
+      "rationale": "现阶段数据不足以识别跨 campaign 干预效应。",
+      "owner": "Program Lead"
+    },
+    {
+      "id": "D09-002",
+      "date": "2026-08-31",
+      "status": "accepted",
+      "title": "没有 propensity 不宣称 causal",
+      "decision": "缺少选择概率、随机探索或可辩护识别假设时，只称 predictive world model。",
+      "rationale": "避免把观测相关和 campaign ID 记忆误称因果。",
+      "owner": "Evaluation Lead"
+    },
+    {
+      "id": "D09-003",
+      "date": "2026-08-31",
+      "status": "open",
+      "title": "最小可比 campaign 数",
+      "decision": "以 assay 一致性、family diversity 和 intervention overlap 审计决定，规划范围 5–20。",
+      "rationale": "campaign 数量本身不能保证可识别性。",
+      "owner": "Causal ML Lead"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "E09-001",
+      "type": "analysis",
+      "status": "partial",
+      "title": "创新路线与数据条件综述",
+      "claim": "已梳理 world model、active learning 与实验闭环的相邻方法及启动条件。",
+      "source_label": "最新创新路线综述",
+      "source_url": "../literature/protein_routes_01_10_latest_innovation_review_2026-08-30.md",
+      "limitations": "没有项目自己的多 campaign 数据，无法验证识别假设。",
+      "updated_at": "2026-08-30"
+    },
+    {
+      "id": "E09-002",
+      "type": "repository",
+      "status": "partial",
+      "title": "上游数据合同方向已确定",
+      "claim": "Route 06 要求保留 propensity、负结果、失败和成本，为未来 intervention graph 提供基础。",
+      "source_label": "Route 06 PRD",
+      "source_url": "../routes/06-experimental-alignment/PRD.md",
+      "limitations": "字段方向明确但尚无真实三轮数据。",
+      "updated_at": "2026-08-31"
+    },
+    {
+      "id": "E09-003",
+      "type": "gap",
+      "status": "gap",
+      "title": "跨 campaign 数据完全缺失",
+      "claim": "当前没有满足可比性、干预 overlap 和 family held-out 的 campaign 集合。",
+      "source_label": "Route 09 PRD",
+      "source_url": "../routes/09-interventional-world-model/PRD.md",
+      "limitations": "这是路线启动的结构性 blocker，不能用公开静态序列库替代。",
+      "updated_at": "2026-08-31"
+    }
+  ],
+  "updates": [
+    {
+      "id": "U09-001",
+      "date": "2026-08-31",
+      "summary": "世界模型路线降级为长期数据合同，不进入 Year-1 主训练",
+      "changes": ["要求从 Route 06 第一轮记录 propensity", "未满足识别条件时禁止 causal claim", "设定 5–20 campaign 启动范围"],
+      "evidence_refs": ["E09-001", "E09-003"]
+    }
+  ],
+  "milestones": [
+    {
+      "id": "M09-0",
+      "title": "Intervention schema adopted",
+      "status": "planned",
+      "definition_of_done": "Route 06/07/08 新记录均写入 action/context/propensity/outcome/cost",
+      "target_window": "Route 06 Round 1 前",
+      "dependencies": ["实验数据治理 owner"]
+    },
+    {
+      "id": "M09-1",
+      "title": "Multi-campaign readiness",
+      "status": "blocked",
+      "definition_of_done": "≥5 个可比 campaign 且 overlap/assay/family audit 通过",
+      "target_window": "Month 12–24",
+      "dependencies": ["Route 06 多轮实验"]
+    },
+    {
+      "id": "M09-2",
+      "title": "Few-shot/causal claim Gate",
+      "status": "blocked",
+      "definition_of_done": "leave-campaign/family-out + prospective intervention 同时成立",
+      "target_window": "Month 18–36",
+      "dependencies": ["M09-1", "识别假设审计"]
+    }
+  ],
+  "risks": [
+    {
+      "level": "high",
+      "title": "Campaign ID 与 assay batch 混杂",
+      "mitigation": "共享 controls、protocol metadata、batch bridge 与 leave-campaign-out。"
+    },
+    {
+      "level": "high",
+      "title": "选择偏差无法校正",
+      "mitigation": "从 Route 06 第一轮开始记录 propensity，并保留随机探索配额。"
+    },
+    {
+      "level": "medium",
+      "title": "跨家族 intervention overlap 太低",
+      "mitigation": "先限制 claim 到可比较 family/context，不强求全蛋白空间统一因果模型。"
+    }
+  ],
+  "metrics": [
+    {
+      "name": "Leave-campaign performance",
+      "target": "超 pooled/nearest/meta baseline",
+      "gate": "新 campaign"
+    },
+    {
+      "name": "Few-shot adaptation",
+      "target": "更少实验达到同等效用",
+      "gate": "matched query/cost"
+    },
+    {
+      "name": "Intervention calibration",
+      "target": "预测 effect 与 prospective 频率一致",
+      "gate": "随机探索子集"
+    }
+  ],
+  "next_actions": [
+    {
+      "title": "把 intervention 字段加入 Route 06 数据合同",
+      "owner": "Data + Causal ML",
+      "when": "首轮实验前",
+      "blocked_by": "TargetCard 与实验 LIMS 接口"
+    },
+    {
+      "title": "定义 campaign comparability audit",
+      "owner": "Evaluation",
+      "when": "第二个 campaign 前",
+      "blocked_by": "首轮真实 metadata"
+    }
+  ],
+  "references": [
+    { "label": "Route 09 PRD", "url": "../routes/09-interventional-world-model/PRD.md", "type": "prd" },
+    { "label": "创新路线综述", "url": "../literature/protein_routes_01_10_latest_innovation_review_2026-08-30.md", "type": "review" },
+    { "label": "Route 06 数据上游", "url": "../routes/06-experimental-alignment/PRD.md", "type": "prd" }
+  ]
+}

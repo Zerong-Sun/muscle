@@ -10,6 +10,12 @@ if [[ -z "$python_bin" ]]; then
   exit 69
 fi
 
+node_bin="$(command -v node || true)"
+if [[ -z "$node_bin" ]] || [[ "$("$node_bin" -p 'Number(process.versions.node.split(".")[0])')" -lt 22 ]]; then
+  echo "Node.js 22+ is required for Route dashboard validation." >&2
+  exit 69
+fi
+
 if [[ ! -x .venv/bin/muscle-p0 ]]; then
   "$python_bin" -m venv .venv
   .venv/bin/pip install -e '.[dev]'
@@ -18,6 +24,8 @@ fi
 .venv/bin/ruff check src tests
 .venv/bin/mypy src/muscle_p0
 .venv/bin/pytest --cov=muscle_p0 --cov-report=term-missing --cov-fail-under=80
+"$node_bin" route-dashboard/scripts/validate-data.mjs
+"$node_bin" --test route-dashboard/tests/*.test.mjs
 .venv/bin/muscle-p0 registry validate
 .venv/bin/muscle-p0 registry export-schema
 .venv/bin/muscle-p0 materials validate

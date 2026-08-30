@@ -1,0 +1,222 @@
+{
+  "schema_version": "1.0",
+  "id": "10",
+  "slug": "stratified-hybrid-dynamics",
+  "title": "分层跳跃—松弛混合生成动力学",
+  "short_title": "混合动力学",
+  "subtitle": "Stratified jump–relax hybrid generative dynamics",
+  "status": "independent-poc",
+  "status_label": "独立理论 PoC",
+  "priority": "P2",
+  "stage": "小体系数学与数值验证",
+  "progress": 12,
+  "owner": "Generative Modeling",
+  "updated_at": "2026-08-31",
+  "one_liner": "用离散的大步拓扑/构象跳跃穿越模式，再用连续局部动力学松弛几何，探索比单一扩散或流更高效的多尺度生成过程。",
+  "review": [
+    {
+      "heading": "问题与原理",
+      "paragraphs": [
+        "蛋白设计同时包含离散模式变化与连续几何优化。纯连续扩散可能在远距离模式切换上效率低，纯离散方法又难以保持局部几何和物理可行性。",
+        "Route 10 将状态空间分层：jump kernel 在模式、拓扑或 coarse basin 间移动，relax dynamics 在局部连续流形上恢复结构。需要证明过程稳定、可训练并在相同 NFE/墙钟下优于弱耦合基线。"
+      ]
+    },
+    {
+      "heading": "定位与科学边界",
+      "paragraphs": [
+        "这是独立方法论文线，不依赖 Route 03–09，也不应阻塞主项目。首期限定固定长度小体系和可控 toy/protein benchmark，先检验 jump/relax 的数值价值。",
+        "若只在理论 toy 上成立或优势来自更多函数评估，则不能升级为蛋白平台架构；若小体系稳定且同预算更优，再考虑 motif 或 backbone 任务。"
+      ]
+    }
+  ],
+  "innovations": [
+    "离散 basin jump 与连续局部 relax 的统一生成算子",
+    "按层级状态定义可审计的计算预算与稳定性条件",
+    "模式覆盖、局部几何和 NFE/墙钟三目标联合评价",
+    "从可控小体系逐步升级到 motif/backbone，而非直接训练大模型"
+  ],
+  "methods": [
+    {
+      "phase": 1,
+      "stage": "Theory",
+      "status": "planned",
+      "name": "Jump–relax 目标与稳定性",
+      "purpose": "明确状态分层、转移核、局部流和训练/采样误差。",
+      "inputs": "可控多模态分布、固定计算预算、弱耦合 baseline",
+      "outputs": "目标函数、稳定性假设、可复现实验协议",
+      "exit_criteria": "toy distribution 上无模式塌缩，误差与 NFE 可解释"
+    },
+    {
+      "phase": 2,
+      "stage": "Protein toy",
+      "status": "blocked",
+      "name": "固定长度 backbone/motif PoC",
+      "purpose": "检验离散 jump 是否改善模式覆盖，relax 是否保持局部几何。",
+      "inputs": "小结构集、统一表示、扩散/流/弱耦合 jump baseline",
+      "outputs": "validity、diversity、coverage、geometry、wall-clock",
+      "exit_criteria": "相同 NFE/墙钟下至少两项 Pareto 改善且无明显退化"
+    },
+    {
+      "phase": 3,
+      "stage": "Upgrade decision",
+      "status": "blocked",
+      "name": "功能条件化扩展",
+      "purpose": "只有小体系方法主张成立后加入 motif/function conditioning。",
+      "inputs": "通过 PoC 的 dynamics、冻结 motif benchmark",
+      "outputs": "条件生成与消融结果",
+      "exit_criteria": "增量来自 hybrid dynamics 而非额外网络容量"
+    }
+  ],
+  "decisions": [
+    {
+      "id": "D10-001",
+      "date": "2026-08-30",
+      "status": "accepted",
+      "title": "Route 10 独立且不阻塞主线",
+      "decision": "以小体系理论/数值 PoC 单独推进，不占用 Teacher Gate 或实验主线资源。",
+      "rationale": "方法风险高但可并行，适合在低成本环境中快速证伪。",
+      "owner": "Program Lead"
+    },
+    {
+      "id": "D10-002",
+      "date": "2026-08-31",
+      "status": "accepted",
+      "title": "同预算比较",
+      "decision": "按 NFE 和真实墙钟双重匹配扩散、流和弱耦合 jump–relax baseline。",
+      "rationale": "离散 jump 可能隐藏额外模型调用，单看采样步数不公平。",
+      "owner": "Evaluation Lead"
+    },
+    {
+      "id": "D10-003",
+      "date": "2026-08-31",
+      "status": "open",
+      "title": "状态分层定义",
+      "decision": "在 topology token、coarse structural basin 和 learned discrete latent 中选择可解释且可稳定训练的方案。",
+      "rationale": "状态定义决定 jump 是否具有蛋白语义以及 relax 是否可微/可控。",
+      "owner": "Generative Modeling Lead"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "E10-001",
+      "type": "analysis",
+      "status": "partial",
+      "title": "混合动力学路线已形成 PRD",
+      "claim": "已定义 jump–relax 的研究假设、对照、风险与小体系推进边界。",
+      "source_label": "Route 10 PRD",
+      "source_url": "../routes/10-stratified-hybrid-dynamics/PRD.md",
+      "limitations": "当前是方法设计，没有实现或数值结果。",
+      "updated_at": "2026-08-30"
+    },
+    {
+      "id": "E10-002",
+      "type": "analysis",
+      "status": "partial",
+      "title": "相邻生成方法与创新空间已综述",
+      "claim": "现有扩散、流、离散/连续混合方法为路线提供相邻证据。",
+      "source_label": "最新创新路线综述",
+      "source_url": "../literature/protein_routes_01_10_latest_innovation_review_2026-08-30.md",
+      "limitations": "尚无直接证据证明拟议分层算子优于强蛋白生成基线。",
+      "updated_at": "2026-08-30"
+    },
+    {
+      "id": "E10-003",
+      "type": "gap",
+      "status": "gap",
+      "title": "数值稳定性和蛋白 PoC 缺失",
+      "claim": "尚无 toy convergence、模式覆盖、几何质量或同预算采样结果。",
+      "source_label": "Route 10 README",
+      "source_url": "../routes/10-stratified-hybrid-dynamics/README.md",
+      "limitations": "必须先在小体系关闭，再讨论大规模或功能条件化。",
+      "updated_at": "2026-08-31"
+    }
+  ],
+  "updates": [
+    {
+      "id": "U10-001",
+      "date": "2026-08-31",
+      "summary": "Route 10 被定义为不阻塞主线的独立小体系理论 PoC",
+      "changes": ["同时匹配 NFE 与 wall-clock", "先关闭 toy stability", "保留明确 no-go 与负结果归档"],
+      "evidence_refs": ["E10-001", "E10-003"]
+    }
+  ],
+  "milestones": [
+    {
+      "id": "M10-0",
+      "title": "Toy stability",
+      "status": "planned",
+      "definition_of_done": "多模态 toy 上稳定、无 mode collapse、NFE 与误差曲线完整",
+      "target_window": "Week 1–4（独立）",
+      "dependencies": ["状态分层决策"]
+    },
+    {
+      "id": "M10-1",
+      "title": "Protein small-system PoC",
+      "status": "blocked",
+      "definition_of_done": "同预算优于扩散/流/弱耦合 baseline 的 Pareto 证据",
+      "target_window": "Month 2–4",
+      "dependencies": ["M10-0", "小结构 benchmark"]
+    },
+    {
+      "id": "M10-2",
+      "title": "Independent paper/no-go",
+      "status": "blocked",
+      "definition_of_done": "方法主张可复现，或明确停止并归档负结果",
+      "target_window": "Month 4–6",
+      "dependencies": ["M10-1"]
+    }
+  ],
+  "risks": [
+    {
+      "level": "high",
+      "title": "Jump 破坏局部几何且 relax 无法恢复",
+      "mitigation": "限制 jump 支持集、使用可解释 basin，并单独报告恢复失败。"
+    },
+    {
+      "level": "high",
+      "title": "优势来自额外函数评估",
+      "mitigation": "同时匹配 NFE 和墙钟；所有 jump proposal 与 rejection 都计成本。"
+    },
+    {
+      "level": "medium",
+      "title": "Toy 优势无法迁移到蛋白",
+      "mitigation": "设定明确 no-go；不因理论新颖性跳过小体系蛋白 Gate。"
+    }
+  ],
+  "metrics": [
+    {
+      "name": "Mode coverage",
+      "target": "同预算优于单一 dynamics",
+      "gate": "toy + protein small-system"
+    },
+    {
+      "name": "Local geometry",
+      "target": "jump 后可稳定 relax",
+      "gate": "恢复失败计入分母"
+    },
+    {
+      "name": "Sampling efficiency",
+      "target": "NFE/墙钟 Pareto 改善",
+      "gate": "强 baseline + 相同硬件"
+    }
+  ],
+  "next_actions": [
+    {
+      "title": "冻结 jump state 与 relax kernel 数学定义",
+      "owner": "Generative Modeling",
+      "when": "独立 PoC Week 1",
+      "blocked_by": "状态分层选择"
+    },
+    {
+      "title": "实现 toy 与弱耦合 baseline",
+      "owner": "Research Engineering",
+      "when": "定义冻结后",
+      "blocked_by": "统一 NFE/cost logger"
+    }
+  ],
+  "references": [
+    { "label": "Route 10 PRD", "url": "../routes/10-stratified-hybrid-dynamics/PRD.md", "type": "prd" },
+    { "label": "Route 10 README", "url": "../routes/10-stratified-hybrid-dynamics/README.md", "type": "prd" },
+    { "label": "创新路线综述", "url": "../literature/protein_routes_01_10_latest_innovation_review_2026-08-30.md", "type": "review" }
+  ]
+}

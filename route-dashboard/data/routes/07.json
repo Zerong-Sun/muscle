@@ -1,0 +1,222 @@
+{
+  "schema_version": "1.0",
+  "id": "07",
+  "slug": "geometric-black-box-optimization",
+  "title": "蛋白表示流形上的低查询黑箱优化",
+  "short_title": "几何黑箱优化",
+  "subtitle": "Geometric zeroth-order optimization on protein manifolds",
+  "status": "priority",
+  "status_label": "最快验证路线",
+  "priority": "P0",
+  "stage": "DMS replay 设计",
+  "progress": 34,
+  "owner": "Optimization + Wet Lab",
+  "updated_at": "2026-08-31",
+  "one_liner": "利用预训练蛋白表示的局部几何选择更有效的扰动方向，在相同实验 query 预算下比随机、进化和普通 BO 更快找到高 fitness 变体。",
+  "review": [
+    {
+      "heading": "问题与原理",
+      "paragraphs": [
+        "湿实验优化的核心约束不是反向传播，而是每次 assay query 昂贵。序列空间离散、高维且存在强 epistasis；欧式潜空间扰动可能离开可解码和可折叠区域。",
+        "Route 07 在预训练表示的局部切空间构造成对扰动，用有限 fitness query 估计零阶方向，再通过投影或 decoder 返回有效序列。几何先验负责限制搜索方向，真实 assay 负责提供目标。"
+      ]
+    },
+    {
+      "heading": "价值与可证伪性",
+      "paragraphs": [
+        "它是当前风险最低、最可能先获得 prospective 结果的路线：可先在公开 DMS landscape 回放，无需训练大型生成模型；通过后直接连接 96-well enzyme。",
+        "如果优势只来自更强 encoder、更多无效候选过滤或不同 query 数，主张不成立。因此所有方法必须共享 encoder、候选有效性约束与实验 query budget。"
+      ]
+    }
+  ],
+  "innovations": [
+    "显式估计 protein representation 的局部度量或低秩切空间",
+    "paired perturbation 降低 assay noise 下的零阶梯度方差",
+    "decode validity、diversity 与 fitness query 统一计入预算",
+    "从 held-out DMS 到 96-well prospective 的连续证据链"
+  ],
+  "methods": [
+    {
+      "phase": 1,
+      "stage": "Replay",
+      "status": "in-progress",
+      "name": "Matched-query DMS benchmark",
+      "purpose": "在已知全 landscape 上模拟只允许有限 query 的真实闭环。",
+      "inputs": "3–5 个不同 epistasis/家族 DMS，query budget 32/96/192/384",
+      "outputs": "fitness/query、regret、threshold time、validity 与方差",
+      "exit_criteria": "至少 3 个 held-out landscape，2/3 优于 BO/进化"
+    },
+    {
+      "phase": 2,
+      "stage": "Geometry ablation",
+      "status": "planned",
+      "name": "Euclidean、projected 与 Riemannian ZO",
+      "purpose": "证明收益来自几何，而不是 encoder 或解码过滤。",
+      "inputs": "共享 encoder/decoder、相同初始点、相同 query 和候选 validity",
+      "outputs": "几何消融、noise/epistasis/decoder stress test",
+      "exit_criteria": "低 query slice 显著且跨 encoder 保留趋势"
+    },
+    {
+      "phase": 3,
+      "stage": "Prospective",
+      "status": "blocked",
+      "name": "96-well enzyme 优化",
+      "purpose": "验证 retrospective 优势能否减少真实实验构建数。",
+      "inputs": "冻结 enzyme target/assay、baseline 配额、三轮 96 variants",
+      "outputs": "hit rate、queries-to-threshold、cost/hit 与失败记录",
+      "exit_criteria": "相对 baseline 少测 25–50% 或固定 96 wells 获得更高 fitness"
+    }
+  ],
+  "decisions": [
+    {
+      "id": "D07-001",
+      "date": "2026-08-30",
+      "status": "accepted",
+      "title": "Route 07 作为最先启动的科学线",
+      "decision": "先做 DMS replay，再决定是否投入 96-well prospective。",
+      "rationale": "GPU 和数据成本最低，能最快验证独立方法主张并连接实验。",
+      "owner": "Program Lead"
+    },
+    {
+      "id": "D07-002",
+      "date": "2026-08-31",
+      "status": "accepted",
+      "title": "严格 matched-query",
+      "decision": "random、BO、evolution、Euclidean ZO 与 geometric ZO 使用相同查询、初始点和有效性处理。",
+      "rationale": "排除用更多候选生成或不同过滤预算获得的虚假优势。",
+      "owner": "Evaluation Lead"
+    },
+    {
+      "id": "D07-003",
+      "date": "2026-08-31",
+      "status": "open",
+      "title": "第一组 DMS landscapes",
+      "decision": "从不同长度、epistasis、测量噪声与功能类型中选 3–5 个，并做 family-level held-out。",
+      "rationale": "单一 landscape 不能证明几何搜索的普适性。",
+      "owner": "Optimization Lead"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "E07-001",
+      "type": "literature",
+      "status": "verified",
+      "title": "数学优化与蛋白设计综述已完成",
+      "claim": "已系统整理 BO、进化、零阶优化、潜空间和流形方法的适用条件与评价陷阱。",
+      "source_label": "Route 07 文献综述",
+      "source_url": "../literature/mathematical_optimization_for_protein_design_review_route07_2026-08-30.md",
+      "limitations": "综述建立研究空间，不等于本项目算法已有性能结果。",
+      "updated_at": "2026-08-30"
+    },
+    {
+      "id": "E07-002",
+      "type": "analysis",
+      "status": "verified",
+      "title": "资源与实验回报路径明确",
+      "claim": "DMS replay 可用 1–4×V100 和 0.75k–3k 卡时完成，且可直接量化减少的实验 query。",
+      "source_label": "V100 成本预算",
+      "source_url": "../prd/11-V100资源成本收益与实验项目预算.md",
+      "limitations": "ROM 依赖 encoder、候选批量和具体 landscape，需实际 profile。",
+      "updated_at": "2026-08-31"
+    },
+    {
+      "id": "E07-003",
+      "type": "gap",
+      "status": "gap",
+      "title": "几何增量尚无 benchmark 结果",
+      "claim": "当前没有 matched-query replay 或 prospective plate 结果。",
+      "source_label": "Route 07 PRD",
+      "source_url": "../routes/07-geometric-black-box-optimization/PRD.md",
+      "limitations": "必须冻结 dataset、encoder 和 baseline 后才能关闭。",
+      "updated_at": "2026-08-31"
+    }
+  ],
+  "updates": [
+    {
+      "id": "U07-001",
+      "date": "2026-08-31",
+      "summary": "DMS matched-query replay 被确定为最快科学验证路线",
+      "changes": ["冻结四档 query budget", "确定五类 baseline", "把 prospective plate 置于 replay Gate 之后"],
+      "evidence_refs": ["E07-001", "E07-002"]
+    }
+  ],
+  "milestones": [
+    {
+      "id": "M07-0",
+      "title": "DMS benchmark freeze",
+      "status": "in-progress",
+      "definition_of_done": "3–5 landscapes、family split、query protocol 和 baseline 冻结",
+      "target_window": "Week 1–2",
+      "dependencies": ["dataset license", "encoder freeze"]
+    },
+    {
+      "id": "M07-1",
+      "title": "Matched-query replay",
+      "status": "planned",
+      "definition_of_done": "五类算法、四档 query、noise/epistasis 消融完成",
+      "target_window": "Week 3–6",
+      "dependencies": ["M07-0"]
+    },
+    {
+      "id": "M07-2",
+      "title": "Prospective go/no-go",
+      "status": "blocked",
+      "definition_of_done": "2/3 held-out landscape 优于强基线且效应量足够支持 plate",
+      "target_window": "Week 7–8",
+      "dependencies": ["M07-1", "Route 06 TargetCard"]
+    }
+  ],
+  "risks": [
+    {
+      "level": "high",
+      "title": "利用完整 DMS landscape 造成信息泄漏",
+      "mitigation": "算法只见已查询点；超参在独立 development landscape 冻结。"
+    },
+    {
+      "level": "medium",
+      "title": "潜空间近邻不对应有效序列",
+      "mitigation": "报告 decode failure 和 novelty；把无效候选计入总预算。"
+    },
+    {
+      "level": "medium",
+      "title": "优势只在单一 encoder 存在",
+      "mitigation": "至少两种表示或固定 encoder 的几何消融，分离表示与优化贡献。"
+    }
+  ],
+  "metrics": [
+    {
+      "name": "Fitness per query",
+      "target": "2/3 held-out 优于 BO/进化",
+      "gate": "32/96/192/384 queries"
+    },
+    {
+      "name": "Queries to threshold",
+      "target": "减少 25–50%",
+      "gate": "相同初始点与成功阈值"
+    },
+    {
+      "name": "Validity / diversity",
+      "target": "不低于强 baseline",
+      "gate": "无效候选计入预算"
+    }
+  ],
+  "next_actions": [
+    {
+      "title": "冻结 3–5 个 DMS landscape 和 family split",
+      "owner": "Optimization + Evaluation",
+      "when": "立即，可不等 GPU",
+      "blocked_by": "数据许可与 assay metadata"
+    },
+    {
+      "title": "实现五类 matched-query baseline",
+      "owner": "Optimization",
+      "when": "数据冻结后一周",
+      "blocked_by": "统一 query simulator"
+    }
+  ],
+  "references": [
+    { "label": "Route 07 PRD", "url": "../routes/07-geometric-black-box-optimization/PRD.md", "type": "prd" },
+    { "label": "数学优化综述", "url": "../literature/mathematical_optimization_for_protein_design_review_route07_2026-08-30.md", "type": "review" },
+    { "label": "创新路线图", "url": "../prd/09-Route03至10创新项目路线图.md", "type": "review" }
+  ]
+}

@@ -1,0 +1,222 @@
+{
+  "schema_version": "1.0",
+  "id": "05",
+  "slug": "hierarchical-adaptive-compute",
+  "title": "分层多粒度与自适应计算",
+  "short_title": "分层计算",
+  "subtitle": "Hierarchical multi-granularity adaptive compute",
+  "status": "deferred",
+  "status_label": "Gate 后扩模",
+  "priority": "P2",
+  "stage": "架构假设与数据依赖",
+  "progress": 10,
+  "owner": "Architecture",
+  "updated_at": "2026-08-31",
+  "one_liner": "让模型在链、结构域、残基和原子层级动态分配计算，把昂贵的细粒度更新集中到真正决定功能和几何的区域。",
+  "review": [
+    {
+      "heading": "问题与原理",
+      "paragraphs": [
+        "长链、复合物和 all-atom 表示的成本主要来自对所有位置施加同等细粒度计算，但多数背景区域并不需要每一步都更新。Route 05 用 coarse token 建立全局上下文，再由 router 选择结构域、界面或活性位点进入 fine expert。",
+        "训练需要 paired coarse/fine target、路由监督和预算约束。评价不能只看 FLOPs，而要同时测 wall-clock、通信、显存、功能区域质量和整体结构退化。"
+      ]
+    },
+    {
+      "heading": "定位与启动条件",
+      "paragraphs": [
+        "它可能成为统一模型扩展到长链/all-atom 的关键架构，但开发和数据成本最高，且容易被工程优化伪装成方法创新。当前不进入首期训练。",
+        "只有 Route 03 的 competence routing 或 Route 04 的 process value 显示出稳定的局部计算信号，并且 paired data 能以可接受成本生成，才启动正式训练。"
+      ]
+    }
+  ],
+  "innovations": [
+    "链/结构域/残基/原子多粒度 token 的条件切换",
+    "按功能区域与不确定性分配 fine expert 预算",
+    "训练时预算正则与推理时 wall-clock 联合优化",
+    "把 process value 或 competence 信号用于 compute routing"
+  ],
+  "methods": [
+    {
+      "phase": 1,
+      "stage": "Data PoC",
+      "status": "planned",
+      "name": "Paired coarse/fine 数据定义",
+      "purpose": "证明 coarse state 与局部 fine target 可稳定对齐。",
+      "inputs": "结构域、界面、活性位点、all-atom 标签和 teacher trajectory",
+      "outputs": "paired dataset、mapping error 与 coverage 报告",
+      "exit_criteria": "映射误差和缺失率低于预注册阈值"
+    },
+    {
+      "phase": 2,
+      "stage": "Small model",
+      "status": "blocked",
+      "name": "固定层级与 learned router 对照",
+      "purpose": "分离多粒度表示收益和动态路由收益。",
+      "inputs": "100–300M backbone、paired labels、固定 FLOPs budget",
+      "outputs": "dense、fixed hierarchy、learned routing 三组曲线",
+      "exit_criteria": "功能区域 +15% 或质量不降且 wall-clock −30%"
+    },
+    {
+      "phase": 3,
+      "stage": "Scale",
+      "status": "blocked",
+      "name": "长链与 all-atom 扩展",
+      "purpose": "验证路由是否在真正受显存和通信限制的规模上仍有收益。",
+      "inputs": "通过 Gate 的 router、80GB 集群、长链/complex benchmark",
+      "outputs": "quality–latency–memory Pareto",
+      "exit_criteria": "端到端墙钟收益保留，通信开销不吞噬理论 FLOPs 节省"
+    }
+  ],
+  "decisions": [
+    {
+      "id": "D05-001",
+      "date": "2026-08-30",
+      "status": "accepted",
+      "title": "Route 05 延后",
+      "decision": "不进入首期 90 天 full run；只保留数据与小模型设计。",
+      "rationale": "V100 架构不匹配，正式训练成本高，且依赖 Route 03/04 的局部信号。",
+      "owner": "Program Lead"
+    },
+    {
+      "id": "D05-002",
+      "date": "2026-08-31",
+      "status": "accepted",
+      "title": "Wall-clock 而非理论 FLOPs 作为效率主指标",
+      "decision": "所有路由收益必须报告真实墙钟、峰值显存和通信开销。",
+      "rationale": "稀疏/层级模型经常因 kernel 和通信导致理论节省无法兑现。",
+      "owner": "Systems Lead"
+    },
+    {
+      "id": "D05-003",
+      "date": "2026-08-31",
+      "status": "open",
+      "title": "Fine expert 的最小粒度",
+      "decision": "在 residue block、structure domain 和 atom neighborhood 中通过小模型消融选择。",
+      "rationale": "过细会造成路由抖动和通信成本，过粗则失去局部计算优势。",
+      "owner": "Architecture Lead"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "E05-001",
+      "type": "analysis",
+      "status": "partial",
+      "title": "多粒度与 MoE 文献支持",
+      "claim": "相邻工作支持条件计算和多粒度表示能降低部分任务成本。",
+      "source_label": "Route 03–06 综述",
+      "source_url": "../prd/06-Route03至06技术路线综述.md",
+      "limitations": "尚不能证明蛋白 all-atom 端到端 wall-clock 或功能区域增益。",
+      "updated_at": "2026-08-30"
+    },
+    {
+      "id": "E05-002",
+      "type": "analysis",
+      "status": "verified",
+      "title": "V100-only 成本不合理",
+      "claim": "正式 Route 05 在 V100 上的显存、慢速系数和总卡时不符合当前年度计划。",
+      "source_label": "V100 成本预算",
+      "source_url": "../prd/11-V100资源成本收益与实验项目预算.md",
+      "limitations": "属于 ROM；最终仍需用目标代码的 1% scaling pilot 校准。",
+      "updated_at": "2026-08-31"
+    },
+    {
+      "id": "E05-003",
+      "type": "gap",
+      "status": "gap",
+      "title": "Paired coarse/fine 标签缺失",
+      "claim": "尚无冻结的数据规模、标签误差和 router 监督覆盖率。",
+      "source_label": "Route 05 PRD",
+      "source_url": "../routes/05-hierarchical-moe/PRD.md",
+      "limitations": "不关闭该 gap 就不能估计真实训练量。",
+      "updated_at": "2026-08-31"
+    }
+  ],
+  "updates": [
+    {
+      "id": "U05-001",
+      "date": "2026-08-31",
+      "summary": "Route 05 收缩为 Gate 后的小模型与 paired-data 路线",
+      "changes": ["取消首期正式训练", "把真实 wall-clock 设为效率主指标", "明确依赖 Route 03/04 局部信号"],
+      "evidence_refs": ["E05-001", "E05-002"]
+    }
+  ],
+  "milestones": [
+    {
+      "id": "M05-0",
+      "title": "Paired data feasibility",
+      "status": "planned",
+      "definition_of_done": "1k–10k paired 样本、mapping audit 与成本测算",
+      "target_window": "Gate M 后",
+      "dependencies": ["Route 03/04 局部信号", "teacher license"]
+    },
+    {
+      "id": "M05-1",
+      "title": "Small-router ablation",
+      "status": "blocked",
+      "definition_of_done": "dense/fixed/learned routing matched-budget 对照完成",
+      "target_window": "Month 6–9",
+      "dependencies": ["M05-0", "80GB pilot"]
+    },
+    {
+      "id": "M05-2",
+      "title": "Scale/no-scale decision",
+      "status": "blocked",
+      "definition_of_done": "质量—墙钟—显存 Pareto 明确优于 dense baseline",
+      "target_window": "Month 9+",
+      "dependencies": ["M05-1"]
+    }
+  ],
+  "risks": [
+    {
+      "level": "high",
+      "title": "理论稀疏但真实更慢",
+      "mitigation": "从第一天记录 kernel、通信、padding 和 wall-clock，不只报告激活参数。"
+    },
+    {
+      "level": "high",
+      "title": "Router collapse",
+      "mitigation": "负载均衡、预算约束、expert usage audit 和 OOD stress test。"
+    },
+    {
+      "level": "medium",
+      "title": "局部质量提升但全局几何破坏",
+      "mitigation": "同时冻结全局结构、界面与功能区域指标，要求 Pareto 改善。"
+    }
+  ],
+  "metrics": [
+    {
+      "name": "Functional-region quality",
+      "target": "+15%",
+      "gate": "matched wall-clock"
+    },
+    {
+      "name": "End-to-end wall-clock",
+      "target": "−30% 且质量不降",
+      "gate": "真实 kernel/通信"
+    },
+    {
+      "name": "Router stability",
+      "target": "无 collapse，OOD 可校准",
+      "gate": "expert usage + held-out family"
+    }
+  ],
+  "next_actions": [
+    {
+      "title": "定义 paired coarse/fine 最小数据合同",
+      "owner": "Architecture + Data",
+      "when": "Route 03 M0 后",
+      "blocked_by": "可用 trajectory 与 output-use 权限"
+    },
+    {
+      "title": "制作 1% 80GB scaling benchmark",
+      "owner": "Systems",
+      "when": "正式立项前",
+      "blocked_by": "候选架构和目标长度桶"
+    }
+  ],
+  "references": [
+    { "label": "Route 05 PRD", "url": "../routes/05-hierarchical-moe/PRD.md", "type": "prd" },
+    { "label": "Route 05 长版分析", "url": "../routes/05-hierarchical-moe/PRD(3).md", "type": "review" },
+    { "label": "资源预算", "url": "../prd/11-V100资源成本收益与实验项目预算.md", "type": "review" }
+  ]
+}

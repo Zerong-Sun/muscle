@@ -1,0 +1,222 @@
+{
+  "schema_version": "1.0",
+  "id": "04",
+  "slug": "cross-generator-process-value",
+  "title": "跨生成器过程价值与自适应分支",
+  "short_title": "过程价值",
+  "subtitle": "Cross-generator process value and adaptive branching",
+  "status": "priority",
+  "status_label": "首期优先 PoC",
+  "priority": "P0",
+  "stage": "轨迹接口与反事实设计",
+  "progress": 28,
+  "owner": "Generation + Evaluation",
+  "updated_at": "2026-08-31",
+  "one_liner": "把生成中间状态视为可评估、可停止、可回退和可分支的决策过程，并要求价值模型从一个 generator 迁移到另一个 generator。",
+  "review": [
+    {
+      "heading": "问题与原理",
+      "paragraphs": [
+        "终局 verifier 只回答最终样本好不好，无法定位失败从哪一步开始，也不能判断继续采样是否值得。Route 04 对同一中间 state 采多个 continuation，用未来成功分布训练 process-value model。",
+        "策略层根据价值、置信度、失败区域和剩余预算选择 continue、early-stop、rollback 或 branch。目标函数直接使用 unique success/GPU-hour，因此计算节省是方法的一部分。"
+      ]
+    },
+    {
+      "heading": "为什么有创新性",
+      "paragraphs": [
+        "已有 reward/value 方法常与单一 sampler 绑定，容易记住特定噪声调度和内部自评分。本路线把跨 generator 保留率作为核心 Gate：在 Complexa 轨迹训练后，必须能迁移到 RFD3 或其他 held-out generator。",
+        "路线的上限不是多一个评分器，而是建立可复用的推理时 compute controller。若跨生成器不成立，则收缩为特定 sampler 的工程优化。"
+      ]
+    }
+  ],
+  "innovations": [
+    "counterfactual continuation 估计中间状态未来成功分布",
+    "全局、残基区域和失败类型的 distributional process value",
+    "跨 generator 迁移作为主要科学主张",
+    "early-stop、rollback、branch 联合优化 unique success/GPU-hour"
+  ],
+  "methods": [
+    {
+      "phase": 1,
+      "stage": "Trajectory smoke",
+      "status": "in-progress",
+      "name": "统一中间状态与失败 taxonomy",
+      "purpose": "让不同 generator 的 state、时间和 artifact 可以比较并恢复。",
+      "inputs": "Complexa/RFD3 100–500 条可读轨迹、统一 condition、artifact hash",
+      "outputs": "TrajectoryRecord、state mapping、failure labels",
+      "exit_criteria": "轨迹可重放、lineage 完整、不同 generator 字段不混淆"
+    },
+    {
+      "phase": 2,
+      "stage": "Replay PoC",
+      "status": "planned",
+      "name": "反事实 continuation 数据集",
+      "purpose": "从相同 anchor 采 4–8 个后续，估计 future-success distribution。",
+      "inputs": "冻结 anchor、多个 seed/continuation、独立 terminal judge",
+      "outputs": "state→future outcome 配对数据与置信区间",
+      "exit_criteria": "terminal-only、global value、distributional value 可公平比较"
+    },
+    {
+      "phase": 3,
+      "stage": "Policy",
+      "status": "planned",
+      "name": "停止、回退与分支策略",
+      "purpose": "在固定生成预算下提高唯一成功数，而非增加平均自评分。",
+      "inputs": "校准 value、剩余步数、失败区域、compute budget",
+      "outputs": "controller policy 与跨 generator 结果",
+      "exit_criteria": "unique success +20% 或质量不降且 compute −25%"
+    }
+  ],
+  "decisions": [
+    {
+      "id": "D04-001",
+      "date": "2026-08-30",
+      "status": "accepted",
+      "title": "Route 04 进入首期 P0",
+      "decision": "与 Route 07/08 并行做 90 天判定性 PoC，不等待统一大模型。",
+      "rationale": "方法创新强、可用现有 teacher 轨迹启动，并能直接产生推理成本收益。",
+      "owner": "Program Lead"
+    },
+    {
+      "id": "D04-002",
+      "date": "2026-08-31",
+      "status": "accepted",
+      "title": "跨 generator 是硬 Gate",
+      "decision": "source generator 的提升不能单独构成通过；held-out generator 至少保留 50% source gain。",
+      "rationale": "排除记忆单一 sampler 内部动力学的伪创新。",
+      "owner": "Evaluation Lead"
+    },
+    {
+      "id": "D04-003",
+      "date": "2026-08-31",
+      "status": "provisional",
+      "title": "Source/held-out 配置",
+      "decision": "暂定 Complexa 为 source、RFD3 为 held-out；以 Wave 01 的轨迹可读性和许可决定是否互换。",
+      "rationale": "当前只有代码接口证据，没有真实轨迹产量。",
+      "owner": "Generation Lead"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "E04-001",
+      "type": "repository",
+      "status": "verified",
+      "title": "Trajectory 与恢复接口已版本化",
+      "claim": "统一 TrajectoryRecord、artifact hash、attempt 持久化与 resume 已通过工程测试。",
+      "source_label": "P0 验证报告",
+      "source_url": "../p0/evidence/verification-report.md",
+      "limitations": "未证明第三方模型真实输出可无损映射到统一 state。",
+      "updated_at": "2026-08-31"
+    },
+    {
+      "id": "E04-002",
+      "type": "analysis",
+      "status": "partial",
+      "title": "跨生成器 process value 技术综述",
+      "claim": "现有方法为终局 reward、过程监督和推理时控制提供相邻证据，但缺少本项目要求的完整跨 generator 验证。",
+      "source_label": "创新路线综述",
+      "source_url": "../literature/protein_routes_01_10_latest_innovation_review_2026-08-30.md",
+      "limitations": "综述证据不能替代本项目 matched-compute 实验。",
+      "updated_at": "2026-08-30"
+    },
+    {
+      "id": "E04-003",
+      "type": "gap",
+      "status": "gap",
+      "title": "真实 trajectory 和 transfer 结果缺失",
+      "claim": "尚无真实 GPU trajectory、AUC(t)、ECE(t) 或 held-out generator 增益。",
+      "source_label": "Gate T",
+      "source_url": "../p0/evidence/gate-t.md",
+      "limitations": "必须先关闭模型权重、许可、镜像和 GPU Gate。",
+      "updated_at": "2026-08-31"
+    }
+  ],
+  "updates": [
+    {
+      "id": "U04-001",
+      "date": "2026-08-31",
+      "summary": "跨生成器 process-value 被确定为首期 P0 主论文线",
+      "changes": ["冻结跨 generator 保留率 Gate", "统一 trajectory/attempt/artifact 接口", "保留真实轨迹为外部 blocker"],
+      "evidence_refs": ["E04-001", "E04-003"]
+    }
+  ],
+  "milestones": [
+    {
+      "id": "M04-0",
+      "title": "Trajectory smoke",
+      "status": "blocked",
+      "definition_of_done": "100–500 条真实可读轨迹，state/artifact/condition lineage 100%",
+      "target_window": "Week 1–2",
+      "dependencies": ["Wave 01", "license review"]
+    },
+    {
+      "id": "M04-1",
+      "title": "Counterfactual replay",
+      "status": "planned",
+      "definition_of_done": "每个 anchor 4–8 continuations，terminal/global/distributional value 对照完成",
+      "target_window": "Week 3–7",
+      "dependencies": ["M04-0", "independent judge"]
+    },
+    {
+      "id": "M04-2",
+      "title": "跨 generator Gate",
+      "status": "planned",
+      "definition_of_done": "held-out 保留≥50% source gain，且 unique success/cost 达阈值",
+      "target_window": "Week 8–12",
+      "dependencies": ["M04-1"]
+    }
+  ],
+  "risks": [
+    {
+      "level": "high",
+      "title": "轨迹状态不可跨模型对齐",
+      "mitigation": "使用物理/结构可解释 state 特征；保留 generator-specific adapter 与 shared latent 两级。"
+    },
+    {
+      "level": "high",
+      "title": "Value 只学到 terminal judge 偏差",
+      "mitigation": "两名独立 judge、不同终局指标、wet-lab 子集和 judge-swap 消融。"
+    },
+    {
+      "level": "medium",
+      "title": "分支增加总算力而非节省",
+      "mitigation": "所有策略按相同 GPU-hour 预算比较，报告 unique success/GPU-hour。"
+    }
+  ],
+  "metrics": [
+    {
+      "name": "Unique success",
+      "target": "+20% 或 compute −25%",
+      "gate": "matched GPU-hour"
+    },
+    {
+      "name": "Cross-generator retention",
+      "target": "≥50% source gain",
+      "gate": "held-out generator"
+    },
+    {
+      "name": "Process calibration",
+      "target": "AUC(t)/ECE(t) 优于 terminal-only",
+      "gate": "按时间和失败区域切片"
+    }
+  ],
+  "next_actions": [
+    {
+      "title": "验证 Complexa/RFD3 真实 trajectory dump",
+      "owner": "Generation",
+      "when": "Wave 01",
+      "blocked_by": "80GB GPU、权重和许可"
+    },
+    {
+      "title": "冻结 state schema 与 failure taxonomy v1",
+      "owner": "Evaluation",
+      "when": "首批 20 条轨迹后",
+      "blocked_by": "真实 artifact 样本"
+    }
+  ],
+  "references": [
+    { "label": "Route 04 PRD", "url": "../routes/04-joint-flow-codesign/PRD.md", "type": "prd" },
+    { "label": "Route 04 长版分析", "url": "../routes/04-joint-flow-codesign/PRD(5).md", "type": "review" },
+    { "label": "首期执行规划", "url": "../prd/12-GPU到手即运行前置任务与首期执行规划.md", "type": "review" }
+  ]
+}

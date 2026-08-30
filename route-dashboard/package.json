@@ -1,0 +1,12 @@
+{
+  "name": "muscle-route-dashboard",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "validate": "node scripts/validate-data.mjs",
+    "test": "node --test --experimental-test-coverage tests/*.test.mjs"
+  }
+}

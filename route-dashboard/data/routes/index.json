@@ -1,0 +1,16 @@
+{
+  "schema_version": "1.0",
+  "version": "portfolio-v1.0",
+  "updated_at": "2026-08-31",
+  "scope": "Route 03–10; Route 00–02 are archived and excluded from current training",
+  "routes": [
+    { "id": "03", "file": "03.json" },
+    { "id": "04", "file": "04.json" },
+    { "id": "05", "file": "05.json" },
+    { "id": "06", "file": "06.json" },
+    { "id": "07", "file": "07.json" },
+    { "id": "08", "file": "08.json" },
+    { "id": "09", "file": "09.json" },
+    { "id": "10", "file": "10.json" }
+  ]
+}

@@ -1,0 +1,222 @@
+{
+  "schema_version": "1.0",
+  "id": "06",
+  "slug": "prospective-experimental-alignment",
+  "title": "前瞻实验对齐与闭环学习",
+  "short_title": "实验闭环",
+  "subtitle": "Prospective experimental alignment",
+  "status": "preparation",
+  "status_label": "等待 Target 与 Assay",
+  "priority": "P1",
+  "stage": "实验设计与数据合同",
+  "progress": 16,
+  "owner": "Wet Lab + Active Learning",
+  "updated_at": "2026-08-31",
+  "one_liner": "把真实实验结果、失败构建和选择 propensity 写回 acquisition、校准与训练，让系统跨轮变得更准、更便宜，而不是只展示一次最佳 hit。",
+  "review": [
+    {
+      "heading": "问题与原理",
+      "paragraphs": [
+        "计算 proxy 与表达、稳定性、亲和力或催化活性存在系统偏差。只在公开数据上回放无法证明设计系统会从真实失败中学习，也容易因只报告成功样本形成选择偏差。",
+        "Route 06 为每轮候选记录生成策略、propensity、阴性结果、构建失败和 assay 不确定性；下一轮 acquisition 同时优化预期效用、信息增益、成本与多样性。"
+      ]
+    },
+    {
+      "heading": "首个项目与上限",
+      "paragraphs": [
+        "首个 prospective 建议选已有 assay 的 96-well enzyme 项目：周期和单构建成本低于 binder，更适合验证 Route 07 的低 query 优化和 Route 08 的多保真选择。",
+        "真正的上限是形成带 propensity 的跨轮专有数据资产。少于三轮只能证明一次命中，不能声称闭环持续改善；没有现成 assay 时应先单列开发周期和预算。"
+      ]
+    }
+  ],
+  "innovations": [
+    "同时保留正例、负例、构建失败与选择 propensity",
+    "跨轮校准、hit rate 与 cost/hit 联合 Gate",
+    "Route 07/08 的 acquisition 和 fidelity 决策统一写入实验日志",
+    "按 campaign/family 留出，避免把同轮适配误认为泛化"
+  ],
+  "methods": [
+    {
+      "phase": 1,
+      "stage": "Preregistration",
+      "status": "in-progress",
+      "name": "TargetCard 与 assay 冻结",
+      "purpose": "在看到模型候选前定义 target、读出、对照、容量、失败政策和成本。",
+      "inputs": "target/结构、阳性阴性对照、plate capacity、CRO/内部实验流程",
+      "outputs": "签字 TargetCard、assay SOP、预算和盲法",
+      "exit_criteria": "owner、readout、turnaround、all-in cost 和 build failure policy 完整"
+    },
+    {
+      "phase": 2,
+      "stage": "Round 1",
+      "status": "blocked",
+      "name": "Baseline-controlled 96-well",
+      "purpose": "建立随机/规则/现有模型 baseline，并测真实实验噪声。",
+      "inputs": "96 variants、预注册比例、重复孔和 controls",
+      "outputs": "完整阳性/阴性/失败数据与成本账本",
+      "exit_criteria": "所有预注册候选均有 disposition，禁止只保留成功样本"
+    },
+    {
+      "phase": 3,
+      "stage": "Rounds 2–3",
+      "status": "blocked",
+      "name": "闭环 acquisition 与校准",
+      "purpose": "用上一轮结果更新 Route 07/08/模型校准，并检验跨轮改善。",
+      "inputs": "Round 1/2 全量结果、propensity、成本、uncertainty",
+      "outputs": "三轮 hit/calibration/cost 曲线和 leave-campaign-out 数据",
+      "exit_criteria": "三轮中 hit rate、校准、cost/hit 至少两项持续改善"
+    }
+  ],
+  "decisions": [
+    {
+      "id": "D06-001",
+      "date": "2026-08-30",
+      "status": "provisional",
+      "title": "首个 prospective 采用 96-well enzyme",
+      "decision": "若能获得成熟 assay，优先用 enzyme 而不是 binder 启动三轮闭环。",
+      "rationale": "成本和周期更适合验证学习闭环，且可直接承接 DMS/Route 07。",
+      "owner": "Wet-lab Lead"
+    },
+    {
+      "id": "D06-002",
+      "date": "2026-08-31",
+      "status": "accepted",
+      "title": "负结果与构建失败必须保留",
+      "decision": "所有被选择候选均记录 disposition；失败构建不从 denominator 删除。",
+      "rationale": "避免选择偏差并支持真实 cost/hit 与失败模型。",
+      "owner": "Evaluation Lead"
+    },
+    {
+      "id": "D06-003",
+      "date": "2026-08-31",
+      "status": "open",
+      "title": "内部实验还是 CRO",
+      "decision": "根据 assay 成熟度、原始数据交付、失败重做和盲法条款报价后决定。",
+      "rationale": "网页合成价不等于 all-in assay 成本。",
+      "owner": "Program + Wet Lab"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "E06-001",
+      "type": "analysis",
+      "status": "verified",
+      "title": "96/384 构建成本与周期 ROM",
+      "claim": "已建立 enzyme/binder 三档构建、assay、复验和三轮预算模型。",
+      "source_label": "V100 资源与实验预算",
+      "source_url": "../prd/11-V100资源成本收益与实验项目预算.md",
+      "limitations": "仍需具体 target、地区税运、表达体系和 CRO 报价替换 ROM。",
+      "updated_at": "2026-08-31"
+    },
+    {
+      "id": "E06-002",
+      "type": "repository",
+      "status": "partial",
+      "title": "TargetCard 模板已定义",
+      "claim": "target、assay、controls、盲法、成本和失败政策字段已经版本化。",
+      "source_label": "TargetCard 模板",
+      "source_url": "../p0/experiments/target-card.example.yaml",
+      "limitations": "模板尚未填写真实 target，也没有三名负责人签字。",
+      "updated_at": "2026-08-31"
+    },
+    {
+      "id": "E06-003",
+      "type": "gap",
+      "status": "gap",
+      "title": "真实 assay 与 prospective 数据缺失",
+      "claim": "尚未选定 target、assay、供应商或第一轮候选。",
+      "source_label": "Pre-GPU checklist",
+      "source_url": "../p0/runtime/pre-gpu-checklist.yaml",
+      "limitations": "不影响 GPU Wave 00，但阻塞任何湿实验收益主张。",
+      "updated_at": "2026-08-31"
+    }
+  ],
+  "updates": [
+    {
+      "id": "U06-001",
+      "date": "2026-08-31",
+      "summary": "实验闭环默认方案与 TargetCard 数据合同完成",
+      "changes": ["暂定 96-well enzyme 为首个 prospective", "要求保留负结果与构建失败", "完成三轮成本 ROM"],
+      "evidence_refs": ["E06-001", "E06-002"]
+    }
+  ],
+  "milestones": [
+    {
+      "id": "M06-0",
+      "title": "Target/assay freeze",
+      "status": "blocked",
+      "definition_of_done": "TargetCard、SOP、controls、报价、盲法和 owner 签字",
+      "target_window": "Week 0–4",
+      "dependencies": ["target owner", "assay/CRO quote"]
+    },
+    {
+      "id": "M06-1",
+      "title": "Round 1 complete",
+      "status": "blocked",
+      "definition_of_done": "96 个 disposition、原始 readout、失败和成本完整",
+      "target_window": "Month 2–4",
+      "dependencies": ["M06-0", "Route 07 candidate policy"]
+    },
+    {
+      "id": "M06-2",
+      "title": "Three-round learning Gate",
+      "status": "blocked",
+      "definition_of_done": "至少两项：hit rate↑、calibration↑、cost/hit↓",
+      "target_window": "Month 6–12",
+      "dependencies": ["M06-1", "Route 08 fidelity logs"]
+    }
+  ],
+  "risks": [
+    {
+      "level": "high",
+      "title": "Assay 未成熟导致模型与实验混杂",
+      "mitigation": "先做 controls/重复性/动态范围 pilot；assay 失败不归因于模型。"
+    },
+    {
+      "level": "high",
+      "title": "只报告 hits 造成选择偏差",
+      "mitigation": "预注册候选清单，保留 propensity、失败和阴性，原始数据不可变。"
+    },
+    {
+      "level": "medium",
+      "title": "三轮周期超出算法迭代速度",
+      "mitigation": "并行准备下一轮数据管线，但不在前一轮解盲前改 primary metric。"
+    }
+  ],
+  "metrics": [
+    {
+      "name": "Experimental hit rate",
+      "target": "跨轮持续上升",
+      "gate": "保留全 denominator"
+    },
+    {
+      "name": "Cost per confirmed hit",
+      "target": "相对 baseline 下降",
+      "gate": "含失败构建与复验"
+    },
+    {
+      "name": "Calibration",
+      "target": "预测概率与实验频率一致",
+      "gate": "每轮和 held-out family"
+    }
+  ],
+  "next_actions": [
+    {
+      "title": "选定一个有成熟 assay 的 enzyme target",
+      "owner": "Wet Lab",
+      "when": "GPU Wave 00 前后均可",
+      "blocked_by": "项目 owner 与样品/实验条件"
+    },
+    {
+      "title": "取得 96-well all-in 报价和原始数据条款",
+      "owner": "Program Ops",
+      "when": "Target 确定后一周",
+      "blocked_by": "construct 长度、表达体系、readout"
+    }
+  ],
+  "references": [
+    { "label": "Route 06 PRD", "url": "../routes/06-experimental-alignment/PRD.md", "type": "prd" },
+    { "label": "Route 06 长版分析", "url": "../routes/06-experimental-alignment/PRD(2).md", "type": "review" },
+    { "label": "实验预算", "url": "../prd/11-V100资源成本收益与实验项目预算.md", "type": "review" }
+  ]
+}

@@ -1,0 +1,222 @@
+{
+  "schema_version": "1.0",
+  "id": "03",
+  "slug": "competence-aware-distillation",
+  "title": "多教师能力蒸馏与区域—时间路由",
+  "short_title": "能力蒸馏",
+  "subtitle": "Competence-aware multi-teacher distillation",
+  "status": "gated",
+  "status_label": "等待 Teacher Gate",
+  "priority": "P1",
+  "stage": "Teacher 准入与数据设计",
+  "progress": 18,
+  "owner": "Model + Evaluation",
+  "updated_at": "2026-08-31",
+  "one_liner": "不是把多个 teacher 的答案平均起来，而是学习每个 teacher 在任务、区域、时间和 OOD 条件下何时可信，并把这种能力路由蒸馏进统一 student。",
+  "review": [
+    {
+      "heading": "问题与原理",
+      "paragraphs": [
+        "蛋白设计 teacher 的优势高度异质：结构生成、序列设计、动力学采样和复合物判定并不共享同一误差分布。固定加权蒸馏会把局部强 teacher 的信号与其盲区一起压进 student。",
+        "本路线先构造任务×区域×扩散时间×OOD slice 的 competence label，再以校准后的 gating 网络选择 soft target、trajectory state 或 abstention。student 学到的是条件化能力组合，而不是单一平均教师。"
+      ]
+    },
+    {
+      "heading": "预期价值与边界",
+      "paragraphs": [
+        "若成立，它能把异构 teacher 的互补能力压缩到一个可部署模型，同时在 teacher disagreement 或分布外样本上主动拒答。最高价值在于跨任务统一与可解释路由，而非单榜平均提升。",
+        "该路线成本高、许可敏感，并依赖真实 teacher 产量与独立 judge。Teacher Gate 未通过前不训练 M0/M1；V100 只用于短序列 cache、小模型和 scaling pilot。"
+      ]
+    }
+  ],
+  "innovations": [
+    "任务×残基区域×生成时间三维 competence routing",
+    "teacher disagreement 与 OOD calibration 共同驱动 abstention",
+    "trajectory/process target 与 terminal target 联合蒸馏",
+    "独立 judge 完全隔离于训练、选择和 reward"
+  ],
+  "methods": [
+    {
+      "phase": 1,
+      "stage": "T0",
+      "status": "in-progress",
+      "name": "Teacher 准入与切片基准",
+      "purpose": "冻结 teacher、judge、许可、checkpoint、输入输出和分层能力矩阵。",
+      "inputs": "Complexa、RFD3、DPLM-2、LigandMPNN、BioEmu；Protenix/Chai 独立判定",
+      "outputs": "按 task/length/OOD/region/time 的能力与成本表",
+      "exit_criteria": "至少六模型真实 GPU 可复现，两名 judge 隔离，测速 CV<20%"
+    },
+    {
+      "phase": 2,
+      "stage": "M0",
+      "status": "planned",
+      "name": "150–300M competence student",
+      "purpose": "先用低成本 student 验证路由是否优于 best teacher、uniform ensemble 和固定蒸馏。",
+      "inputs": "合法 teacher cache、slice labels、uncertainty/disagreement、trajectory subset",
+      "outputs": "M0 checkpoint、router、校准曲线和失败切片",
+      "exit_criteria": "至少一个 OOD/disagreement slice 超 best teacher，且不牺牲主任务"
+    },
+    {
+      "phase": 3,
+      "stage": "M1",
+      "status": "blocked",
+      "name": "0.8–1.5B 统一 student",
+      "purpose": "在 M0 的有效归因成立后扩大容量和任务覆盖。",
+      "inputs": "通过 Gate M 的 M0 设计、规模化 teacher cache、A100/H100 训练集群",
+      "outputs": "统一 protein design student 与部署版 router",
+      "exit_criteria": "计算和湿实验增量同时成立，generalist tax 在预注册阈值内"
+    }
+  ],
+  "decisions": [
+    {
+      "id": "D03-001",
+      "date": "2026-08-30",
+      "status": "accepted",
+      "title": "Route 00–02 不作为前置训练",
+      "decision": "直接从现有公开 teacher 与统一控制面开始，不先训练共享平台或 RFD3 领域微调。",
+      "rationale": "避免把尚未验证的基础设施包装成独立路线，并把预算留给可证伪的新方法。",
+      "owner": "Program Lead"
+    },
+    {
+      "id": "D03-002",
+      "date": "2026-08-31",
+      "status": "accepted",
+      "title": "Judge 与训练视图隔离",
+      "decision": "Protenix-v2 与 Chai-1 仅做冻结评价，不进入训练、筛选、阈值调参或 reward。",
+      "rationale": "防止 teacher—judge 循环和自评分泄漏。",
+      "owner": "Evaluation Lead"
+    },
+    {
+      "id": "D03-003",
+      "date": "2026-08-31",
+      "status": "open",
+      "title": "M0 主干与 tokenizer",
+      "decision": "在 DPLM-2 表示、独立 encoder 和结构 token 方案间做 1% scaling pilot 后决定。",
+      "rationale": "当前没有足够证据支持直接锁定昂贵的 M1 架构。",
+      "owner": "Model Lead"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "E03-001",
+      "type": "repository",
+      "status": "verified",
+      "title": "七模型代码来源已冻结",
+      "claim": "七个官方仓库已固定到 40 位 commit，并验证关键源码与许可证路径。",
+      "source_label": "模型来源验证",
+      "source_url": "../p0/evidence/model-source-verification.json",
+      "limitations": "只证明代码 provenance；checkpoint、镜像、许可签字仍未冻结。",
+      "updated_at": "2026-08-31"
+    },
+    {
+      "id": "E03-002",
+      "type": "benchmark",
+      "status": "partial",
+      "title": "统一控制面与 mock 链路",
+      "claim": "schema、adapter contract、恢复、成本与 Gate 工程链路已通过测试。",
+      "source_label": "P0 验证报告",
+      "source_url": "../p0/evidence/verification-report.md",
+      "limitations": "mock 不提供真实 GPU 吞吐、显存或科学效果证据。",
+      "updated_at": "2026-08-31"
+    },
+    {
+      "id": "E03-003",
+      "type": "gap",
+      "status": "gap",
+      "title": "Competence routing 增量尚未验证",
+      "claim": "尚无 matched-compute 实验证明 region×time routing 超过 best teacher 或平均 ensemble。",
+      "source_label": "Gate T",
+      "source_url": "../p0/evidence/gate-t.md",
+      "limitations": "需要真实 teacher cache、冻结 benchmark 和 M0 ablation。",
+      "updated_at": "2026-08-31"
+    }
+  ],
+  "updates": [
+    {
+      "id": "U03-001",
+      "date": "2026-08-31",
+      "summary": "Teacher Gate 控制面与七模型来源完成仓库级冻结",
+      "changes": ["固定七个官方代码 commit", "建立两名 judge 隔离", "新增 V100/80GB 分波次预检"],
+      "evidence_refs": ["E03-001", "E03-002"]
+    }
+  ],
+  "milestones": [
+    {
+      "id": "M03-0",
+      "title": "Teacher Gate T",
+      "status": "blocked",
+      "definition_of_done": "模型/许可/benchmark/GPU/lineage/cost 全部通过",
+      "target_window": "Week 0–2",
+      "dependencies": ["GPU Wave 00/01/02", "benchmark v1", "license review"]
+    },
+    {
+      "id": "M03-1",
+      "title": "M0 路由消融",
+      "status": "planned",
+      "definition_of_done": "uniform、best teacher、global router、region×time router matched-compute 对照完成",
+      "target_window": "Month 2–4",
+      "dependencies": ["M03-0"]
+    },
+    {
+      "id": "M03-2",
+      "title": "M1 扩模决策",
+      "status": "planned",
+      "definition_of_done": "M0 科学增量和单位成本同时过 Gate M",
+      "target_window": "Month 5+",
+      "dependencies": ["M03-1", "A100/H100 scaling pilot"]
+    }
+  ],
+  "risks": [
+    {
+      "level": "high",
+      "title": "Teacher 输出许可不可用于训练",
+      "mitigation": "每个模型生成 dated output-use snapshot；不明确的模型 quarantine。"
+    },
+    {
+      "level": "high",
+      "title": "Router 学到 judge 或数据泄漏",
+      "mitigation": "judge 完全冻结，按 family/time/structure cluster 划分，训练视图审计。"
+    },
+    {
+      "level": "medium",
+      "title": "V100 上 M1 不经济或放不下",
+      "mitigation": "V100 仅做 cache/M0；M1 用 1% pilot 比较 A100/H100 后再采购。"
+    }
+  ],
+  "metrics": [
+    {
+      "name": "OOD slice quality",
+      "target": "至少一类显著超 best teacher",
+      "gate": "matched compute + 独立 judge"
+    },
+    {
+      "name": "Calibration / abstention",
+      "target": "ECE 改善且 selective risk 下降",
+      "gate": "family/time held-out"
+    },
+    {
+      "name": "Generalist tax",
+      "target": "非主任务退化不超过预注册阈值",
+      "gate": "统一 benchmark v1"
+    }
+  ],
+  "next_actions": [
+    {
+      "title": "完成 V100 Wave 00 与 80GB Wave 01",
+      "owner": "Platform",
+      "when": "GPU 到手后 48 小时",
+      "blocked_by": "checkpoint、许可和镜像 digest"
+    },
+    {
+      "title": "冻结 teacher slice 与 M0 最小数据量",
+      "owner": "Evaluation + Model",
+      "when": "Gate T 后一周",
+      "blocked_by": "真实 throughput 与 usable labels/hour"
+    }
+  ],
+  "references": [
+    { "label": "Route 03 PRD", "url": "../routes/03-teacher-distillation/PRD.md", "type": "prd" },
+    { "label": "Teacher 注册表", "url": "../prd/08-Teacher模型与Baseline注册表.md", "type": "review" },
+    { "label": "模型材料目录", "url": "../p0/materials/models.yaml", "type": "code" }
+  ]
+}

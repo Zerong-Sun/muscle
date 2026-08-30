@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Muscle Route 03–10 研发档案：综述、进展、决策、方法、证据和下一步。"
+    />
+    <title>Muscle · Route 研发档案</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <noscript>此页面需要 JavaScript 才能读取 Route 档案。</noscript>
+    <div id="app" class="app-shell" aria-live="polite">
+      <header class="topbar">
+        <a class="brand" href="#route=03&view=overview" aria-label="返回 Route 03">
+          <span class="brand-mark" aria-hidden="true">M</span>
+          <span>
+            <strong>Muscle</strong>
+            <small>Route 研发档案</small>
+          </span>
+        </a>
+        <div class="portfolio-stats" id="portfolio-stats" aria-label="项目组合摘要"></div>
+        <div class="topbar-actions">
+          <label class="search-box">
+            <span aria-hidden="true">⌕</span>
+            <span class="sr-only">搜索路线</span>
+            <input id="route-search" type="search" placeholder="搜索 Route、方法或证据" />
+          </label>
+          <a class="quiet-button" href="./README.md">维护说明</a>
+        </div>
+      </header>
+
+      <aside class="sidebar">
+        <div class="sidebar-heading">
+          <p class="eyebrow">PORTFOLIO · 03–10</p>
+          <h1>研发路线</h1>
+          <p>Route 00–02 已归档，不进入本期训练。</p>
+        </div>
+        <div class="filter-row" id="status-filters" aria-label="按状态筛选"></div>
+        <nav id="route-list" class="route-list" aria-label="Route 列表"></nav>
+        <footer class="sidebar-footer">
+          <span class="pulse-dot" aria-hidden="true"></span>
+          <span id="data-version">正在读取档案…</span>
+        </footer>
+      </aside>
+
+      <main id="main-content" class="main-content">
+        <section id="route-hero" class="route-hero skeleton" aria-label="路线摘要"></section>
+        <nav id="view-tabs" class="view-tabs" role="tablist" aria-label="档案栏目"></nav>
+        <section
+          id="route-content"
+          class="route-content skeleton"
+          role="tabpanel"
+          aria-live="polite"
+        ></section>
+      </main>
+    </div>
+
+    <template id="error-template">
+      <div class="empty-state">
+        <span class="empty-icon" aria-hidden="true">!</span>
+        <h2>档案读取失败</h2>
+        <p>请从仓库根目录启动 HTTP 服务，并检查 Route JSON 是否通过校验。</p>
+        <code>python3 -m http.server 4173</code>
+      </div>
+    </template>
+
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>
