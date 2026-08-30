@@ -1,0 +1,103 @@
+{
+  "$defs": {
+    "OutputType": {
+      "enum": [
+        "structure",
+        "sequence",
+        "trajectory",
+        "logits",
+        "embedding",
+        "ensemble",
+        "score",
+        "confidence"
+      ],
+      "title": "OutputType",
+      "type": "string"
+    },
+    "TaskType": {
+      "enum": [
+        "monomer",
+        "complex",
+        "protein_binder",
+        "motif_scaffolding",
+        "ligand_smoke",
+        "inverse_folding",
+        "dynamics"
+      ],
+      "title": "TaskType",
+      "type": "string"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "batch_sizes": {
+      "default": [
+        1
+      ],
+      "items": {
+        "type": "integer"
+      },
+      "title": "Batch Sizes",
+      "type": "array"
+    },
+    "chemistry_range": {
+      "default": [],
+      "items": {
+        "type": "string"
+      },
+      "title": "Chemistry Range",
+      "type": "array"
+    },
+    "outputs": {
+      "items": {
+        "$ref": "#/$defs/OutputType"
+      },
+      "title": "Outputs",
+      "type": "array"
+    },
+    "supported_length_max": {
+      "anyOf": [
+        {
+          "minimum": 1,
+          "type": "integer"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Supported Length Max"
+    },
+    "supported_length_min": {
+      "anyOf": [
+        {
+          "minimum": 1,
+          "type": "integer"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Supported Length Min"
+    },
+    "supports_trajectory": {
+      "default": false,
+      "title": "Supports Trajectory",
+      "type": "boolean"
+    },
+    "task_types": {
+      "items": {
+        "$ref": "#/$defs/TaskType"
+      },
+      "title": "Task Types",
+      "type": "array"
+    }
+  },
+  "required": [
+    "task_types",
+    "outputs"
+  ],
+  "title": "Capability",
+  "type": "object"
+}

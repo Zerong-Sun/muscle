@@ -1,0 +1,2 @@
+[gpu]
+muscle-p0 ansible_host=REPLACE_WITH_TERRAFORM_OUTPUT ansible_user=ubuntu work_disk_device=/dev/vdb enable_cos_sync=false

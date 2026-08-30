@@ -1,0 +1,31 @@
+benchmark_name: muscle-binder-motif
+version: v1
+minimum_conditions: 500
+maximum_conditions: 2000
+minimum_holdout_conditions: 100
+primary_task: protein_binder
+transfer_task: motif_scaffolding
+sources:
+  - name: proteina-complexa-bindcraft
+    kind: git
+    uri: https://github.com/NVIDIA-BioNeMo/Proteina-Complexa.git
+    revision: 54058860d43444c7289873f77d3e50b5b02348cd
+    snapshot: 54058860d43444c7289873f77d3e50b5b02348cd
+    required_paths:
+      - configs/targets/targets_dict.yaml
+      - assets/target_data/bindcraft_targets
+    use: public binder task definitions
+  - name: motifbench-v1
+    kind: git
+    uri: https://github.com/blt2114/MotifBench.git
+    revision: d5a714c6a376c701e29dfa66d42a1b13c5e339e0
+    snapshot: d5a714c6a376c701e29dfa66d42a1b13c5e339e0
+    required_paths:
+      - test_cases.csv
+      - motif_pdbs
+    use: public motif task definitions and official success criteria
+  - name: rcsb-pdb
+    kind: external_manifest
+    uri: https://www.rcsb.org/
+    snapshot: pending-query-date-and-manifest-sha256
+    use: target/family/temporal expansion without duplicate padding

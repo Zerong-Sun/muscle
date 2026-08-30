@@ -1,0 +1,13 @@
+[Unit]
+Description=Copy Muscle P0 evidence to private COS via rclone
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+EnvironmentFile=/etc/muscle-p0/cos.env
+ExecStart=/usr/bin/rclone copy /mnt/muscle/evidence ${MUSCLE_COS_DEST} --config /etc/muscle-p0/rclone.conf --checksum --immutable
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ReadWritePaths=/mnt/muscle/evidence

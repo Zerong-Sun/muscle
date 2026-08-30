@@ -1,0 +1,87 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "candidate_id": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Candidate Id"
+    },
+    "cluster_id": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Cluster Id"
+    },
+    "condition_id": {
+      "title": "Condition Id",
+      "type": "string"
+    },
+    "failure_tags": {
+      "default": [],
+      "items": {
+        "type": "string"
+      },
+      "title": "Failure Tags",
+      "type": "array"
+    },
+    "is_unique_success": {
+      "default": false,
+      "title": "Is Unique Success",
+      "type": "boolean"
+    },
+    "run_id": {
+      "title": "Run Id",
+      "type": "string"
+    },
+    "score_vector": {
+      "additionalProperties": {
+        "type": "number"
+      },
+      "title": "Score Vector",
+      "type": "object"
+    },
+    "sequence": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Sequence"
+    },
+    "structure_artifact_id": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Structure Artifact Id"
+    }
+  },
+  "required": [
+    "run_id",
+    "condition_id"
+  ],
+  "title": "CandidateRecord",
+  "type": "object"
+}

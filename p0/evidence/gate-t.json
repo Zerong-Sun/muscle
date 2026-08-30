@@ -1,0 +1,348 @@
+{
+  "blockers": [
+    "Model commits/checkpoints/images/licenses are not fully frozen.",
+    "Benchmark v1 has not been frozen with an encrypted holdout.",
+    "Real Linux/NVIDIA pilot evidence is not present.",
+    "Real-GPU repeatability evidence is incomplete or exceeds 20% variation.",
+    "The readable real trajectory set is outside the required 100-500 range.",
+    "The cost ledger is missing real evidence or failed integrity validation.",
+    "Real-run model, container, checkpoint, or artifact lineage is incomplete."
+  ],
+  "checks": [
+    {
+      "evidence": [
+        "/Users/zero/project/muscle/p0/model_cards"
+      ],
+      "expected": "seven model cards and at least two isolated judges",
+      "message": "Model registry is valid.",
+      "name": "model_registry",
+      "observed": {
+        "cards": 7,
+        "errors": [],
+        "judges": [
+          "chai-1",
+          "protenix-v2"
+        ]
+      },
+      "status": "pass"
+    },
+    {
+      "evidence": [
+        "/Users/zero/project/muscle/p0/model_cards"
+      ],
+      "expected": "commit, checkpoint SHA256, container digest, cutoff and reviewed license snapshot",
+      "message": "Model artifacts remain unfrozen.",
+      "name": "frozen_model_artifacts",
+      "observed": {
+        "incomplete_cards": [
+          "bioemu-v1.2",
+          "chai-1",
+          "dplm2-650m",
+          "ligandmpnn",
+          "proteina-complexa",
+          "protenix-v2",
+          "rfd3"
+        ],
+        "issues": {
+          "bioemu-v1.2": [
+            "checkpoint SHA256 is missing",
+            "container image digest is not frozen",
+            "model card lineage or license snapshot is incomplete",
+            "repository commit is not frozen"
+          ],
+          "chai-1": [
+            "checkpoint SHA256 is missing",
+            "container image digest is not frozen",
+            "model card lineage or license snapshot is incomplete",
+            "repository commit is not frozen"
+          ],
+          "dplm2-650m": [
+            "checkpoint SHA256 is missing",
+            "container image digest is not frozen",
+            "model card lineage or license snapshot is incomplete",
+            "repository commit is not frozen"
+          ],
+          "ligandmpnn": [
+            "checkpoint SHA256 is missing",
+            "container image digest is not frozen",
+            "model card lineage or license snapshot is incomplete",
+            "repository commit is not frozen"
+          ],
+          "proteina-complexa": [
+            "checkpoint SHA256 is missing",
+            "container image digest is not frozen",
+            "model card lineage or license snapshot is incomplete",
+            "repository commit is not frozen"
+          ],
+          "protenix-v2": [
+            "checkpoint SHA256 is missing",
+            "container image digest is not frozen",
+            "model card lineage or license snapshot is incomplete",
+            "repository commit is not frozen"
+          ],
+          "rfd3": [
+            "checkpoint SHA256 is missing",
+            "container image digest is not frozen",
+            "model card lineage or license snapshot is incomplete",
+            "repository commit is not frozen"
+          ]
+        }
+      },
+      "status": "needs_review"
+    },
+    {
+      "evidence": [
+        "/Users/zero/project/muscle/p0/model_cards"
+      ],
+      "expected": "Protenix-v2 and Chai-1 are judges and cannot enter training/selection views",
+      "message": "Judge role isolation is enforced.",
+      "name": "judge_isolation",
+      "observed": [
+        "chai-1",
+        "protenix-v2"
+      ],
+      "status": "pass"
+    },
+    {
+      "evidence": [
+        "/Users/zero/project/muscle/p0/benchmarks/v1/split-manifest.json"
+      ],
+      "expected": "500-2,000 unique conditions with at least 100 encrypted holdout conditions",
+      "message": "Only 74 unique source conditions are available.",
+      "name": "benchmark_v1",
+      "observed": {
+        "by_source": {
+          "motifbench-v1": 30,
+          "proteina-complexa-alpha_proteo_targets": 16,
+          "proteina-complexa-bindcraft_targets": 28
+        },
+        "by_task": {
+          "motif_scaffolding": 30,
+          "protein_binder": 44
+        },
+        "condition_count": 74,
+        "gate_minimum_met": false,
+        "source_snapshots": {
+          "motifbench-v1": "d5a714c6a376c701e29dfa66d42a1b13c5e339e0",
+          "proteina-complexa-bindcraft": "54058860d43444c7289873f77d3e50b5b02348cd"
+        }
+      },
+      "status": "fail"
+    },
+    {
+      "evidence": [
+        "/Users/zero/project/muscle/outputs/p0/pilot/runs.jsonl"
+      ],
+      "expected": "at least six real-GPU models, including both independent judges",
+      "message": "Real GPU evidence is incomplete.",
+      "name": "gpu_smoke",
+      "observed": {
+        "successful_judges": [],
+        "successful_models": []
+      },
+      "status": "needs_review"
+    },
+    {
+      "evidence": [
+        "/Users/zero/project/muscle/outputs/p0/pilot/runs.jsonl"
+      ],
+      "expected": "maximum timing coefficient of variation < 0.20",
+      "message": "No repeated real-GPU timing groups are available.",
+      "name": "repeatability",
+      "observed": {
+        "groups": 0,
+        "max_coefficient_of_variation": null,
+        "missing_models": [],
+        "repeated_models": []
+      },
+      "status": "needs_review"
+    },
+    {
+      "evidence": [
+        "/Users/zero/project/muscle/outputs/p0/pilot/trajectories.jsonl"
+      ],
+      "expected": "100-500 readable trajectory records",
+      "message": "Trajectory smoke set is incomplete.",
+      "name": "trajectory_smoke",
+      "observed": {
+        "all_trajectory_count": 0,
+        "real_trajectory_count": 0
+      },
+      "status": "needs_review"
+    },
+    {
+      "evidence": [
+        "/Users/zero/project/muscle/p0/evidence/cost-ledger.json"
+      ],
+      "expected": "GPU-hour, wall time, retries and unique successes from real runs",
+      "message": "Cost ledger lacks real-run evidence.",
+      "name": "cost_ledger",
+      "observed": {
+        "amounts_by_currency": {},
+        "by_model": {
+          "bioemu-v1.2": {
+            "failed_runs": 0,
+            "gpu_hours": 0.0,
+            "mock_runs": 54,
+            "mock_unique_successes": 198,
+            "mock_usable_labels": 378,
+            "real_runs": 0,
+            "retries": 0,
+            "runs": 54,
+            "samples_attempted": 0,
+            "samples_succeeded": 0,
+            "successful_runs": 54,
+            "unique_success_per_gpu_hour": 0.0,
+            "unique_successes": 0,
+            "usable_labels": 0,
+            "usable_labels_per_gpu_hour": 0.0,
+            "wall_seconds": 0.0
+          },
+          "chai-1": {
+            "failed_runs": 0,
+            "gpu_hours": 0.0,
+            "mock_runs": 144,
+            "mock_unique_successes": 528,
+            "mock_usable_labels": 1008,
+            "real_runs": 0,
+            "retries": 0,
+            "runs": 144,
+            "samples_attempted": 0,
+            "samples_succeeded": 0,
+            "successful_runs": 144,
+            "unique_success_per_gpu_hour": 0.0,
+            "unique_successes": 0,
+            "usable_labels": 0,
+            "usable_labels_per_gpu_hour": 0.0,
+            "wall_seconds": 0.0
+          },
+          "dplm2-650m": {
+            "failed_runs": 0,
+            "gpu_hours": 0.0,
+            "mock_runs": 72,
+            "mock_unique_successes": 264,
+            "mock_usable_labels": 504,
+            "real_runs": 0,
+            "retries": 0,
+            "runs": 72,
+            "samples_attempted": 0,
+            "samples_succeeded": 0,
+            "successful_runs": 72,
+            "unique_success_per_gpu_hour": 0.0,
+            "unique_successes": 0,
+            "usable_labels": 0,
+            "usable_labels_per_gpu_hour": 0.0,
+            "wall_seconds": 0.0
+          },
+          "ligandmpnn": {
+            "failed_runs": 0,
+            "gpu_hours": 0.0,
+            "mock_runs": 90,
+            "mock_unique_successes": 330,
+            "mock_usable_labels": 630,
+            "real_runs": 0,
+            "retries": 0,
+            "runs": 90,
+            "samples_attempted": 0,
+            "samples_succeeded": 0,
+            "successful_runs": 90,
+            "unique_success_per_gpu_hour": 0.0,
+            "unique_successes": 0,
+            "usable_labels": 0,
+            "usable_labels_per_gpu_hour": 0.0,
+            "wall_seconds": 0.0
+          },
+          "proteina-complexa": {
+            "failed_runs": 0,
+            "gpu_hours": 0.0,
+            "mock_runs": 90,
+            "mock_unique_successes": 330,
+            "mock_usable_labels": 630,
+            "real_runs": 0,
+            "retries": 0,
+            "runs": 90,
+            "samples_attempted": 0,
+            "samples_succeeded": 0,
+            "successful_runs": 90,
+            "unique_success_per_gpu_hour": 0.0,
+            "unique_successes": 0,
+            "usable_labels": 0,
+            "usable_labels_per_gpu_hour": 0.0,
+            "wall_seconds": 0.0
+          },
+          "protenix-v2": {
+            "failed_runs": 0,
+            "gpu_hours": 0.0,
+            "mock_runs": 144,
+            "mock_unique_successes": 528,
+            "mock_usable_labels": 1008,
+            "real_runs": 0,
+            "retries": 0,
+            "runs": 144,
+            "samples_attempted": 0,
+            "samples_succeeded": 0,
+            "successful_runs": 144,
+            "unique_success_per_gpu_hour": 0.0,
+            "unique_successes": 0,
+            "usable_labels": 0,
+            "usable_labels_per_gpu_hour": 0.0,
+            "wall_seconds": 0.0
+          },
+          "rfd3": {
+            "failed_runs": 0,
+            "gpu_hours": 0.0,
+            "mock_runs": 144,
+            "mock_unique_successes": 528,
+            "mock_usable_labels": 1008,
+            "real_runs": 0,
+            "retries": 0,
+            "runs": 144,
+            "samples_attempted": 0,
+            "samples_succeeded": 0,
+            "successful_runs": 144,
+            "unique_success_per_gpu_hour": 0.0,
+            "unique_successes": 0,
+            "usable_labels": 0,
+            "usable_labels_per_gpu_hour": 0.0,
+            "wall_seconds": 0.0
+          }
+        },
+        "mock_run_count": 738,
+        "model_count": 7,
+        "note": "MOCK-GPU runs validate orchestration only and are excluded from Gate totals.",
+        "real_run_count": 0,
+        "run_count": 738,
+        "total_gpu_hours": 0,
+        "total_retries": 0,
+        "total_unique_successes": 0,
+        "total_wall_seconds": 0
+      },
+      "status": "needs_review"
+    },
+    {
+      "evidence": [
+        "/Users/zero/project/muscle/outputs/p0/pilot/runs.jsonl"
+      ],
+      "expected": "100% real runs trace model/config/condition/artifacts",
+      "message": "No complete real-run lineage is available.",
+      "name": "lineage",
+      "observed": {
+        "real_run_count": 0
+      },
+      "status": "needs_review"
+    }
+  ],
+  "evaluated_at": "2026-08-30T16:16:34.370050Z",
+  "gate": "T",
+  "next_actions": [
+    "Run registry validation after installing weights and recording immutable hashes.",
+    "Build at least 500 unique conditions and seal at least 100 holdout conditions.",
+    "Execute the frozen pilot plan on the approved 80/96GB GPU host.",
+    "Repeat identical model/config timing groups and investigate unstable groups.",
+    "Collect and hash 100-500 readable Complexa/RFD3 trajectory records.",
+    "Regenerate the cost ledger directly from the immutable run ledger.",
+    "Re-run incomplete cases with frozen lineage and readable hashed artifacts."
+  ],
+  "schema_version": "1.0",
+  "status": "fail"
+}

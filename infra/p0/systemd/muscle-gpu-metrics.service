@@ -1,0 +1,7 @@
+[Unit]
+Description=Capture Muscle P0 NVIDIA metrics
+After=network.target
+
+[Service]
+Type=oneshot
+ExecStart=/bin/bash -lc '/usr/bin/nvidia-smi --query-gpu=timestamp,uuid,name,memory.used,memory.total,utilization.gpu,power.draw --format=csv,noheader,nounits >> /mnt/muscle/evidence/monitoring/gpu.csv'

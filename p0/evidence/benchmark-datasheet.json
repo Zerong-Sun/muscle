@@ -1,0 +1,22 @@
+{
+  "frozen_manifest": null,
+  "primary_endpoint": "binder independent-judge unique success per GPU-hour",
+  "source_build": {
+    "by_source": {
+      "motifbench-v1": 30,
+      "proteina-complexa-alpha_proteo_targets": 16,
+      "proteina-complexa-bindcraft_targets": 28
+    },
+    "by_task": {
+      "motif_scaffolding": 30,
+      "protein_binder": 44
+    },
+    "condition_count": 74,
+    "gate_minimum_met": false,
+    "source_snapshots": {
+      "motifbench-v1": "d5a714c6a376c701e29dfa66d42a1b13c5e339e0",
+      "proteina-complexa-bindcraft": "54058860d43444c7289873f77d3e50b5b02348cd"
+    }
+  },
+  "transfer_endpoint": "official MotifBench v1 metrics"
+}

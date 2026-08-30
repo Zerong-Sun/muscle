@@ -1,0 +1,21 @@
+models:
+  - proteina-complexa
+  - rfd3
+  - dplm2-650m
+  - ligandmpnn
+  - bioemu-v1.2
+  - protenix-v2
+  - chai-1
+task_types:
+  - monomer
+  - complex
+  - protein_binder
+  - motif_scaffolding
+  - ligand_smoke
+batch_sizes: [1, 4, 16]
+seeds: [11, 22, 33]
+cache_modes: [cold, warm]
+gpu_count: 4
+required_length_buckets:
+  monomer: [100, 300, 600]
+  complex: ["300+150", "600+300"]

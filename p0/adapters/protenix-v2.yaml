@@ -1,0 +1,10 @@
+model_name: protenix-v2
+image: muscle/protenix:v2
+image_digest: null
+executable: [/opt/muscle-adapter]
+environment:
+  MUSCLE_MODEL_NAME: protenix-v2
+  MUSCLE_FROZEN_JUDGE: "1"
+mounts:
+  - type=bind,src=/mnt/muscle/checkpoints/protenix-v2,dst=/checkpoints,readonly
+timeout_seconds: 43200

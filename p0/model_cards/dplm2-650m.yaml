@@ -1,0 +1,35 @@
+schema_version: "1.0"
+model_name: dplm2-650m
+role: teacher
+version: 650m
+repository: https://github.com/bytedance/dplm
+commit: null
+checkpoint_uri: hf://airkingbd/dplm2_650m
+checkpoint_sha256: null
+container_digest: null
+training_data_cutoff: null
+access_tier: research_only
+license:
+  code_license: Apache-2.0
+  weight_license: Apache-2.0 per repository; snapshot required
+  data_license: pending review
+  output_terms: pending legal snapshot
+  inference_allowed: true
+  output_training_allowed: null
+  derivative_model_allowed: null
+  commercial_use_allowed: null
+  snapshot_uri: null
+  snapshot_sha256: null
+  reviewed_at: null
+  reviewer: null
+capability:
+  task_types: [monomer, inverse_folding, motif_scaffolding]
+  outputs: [sequence, structure, logits, embedding, trajectory]
+  batch_sizes: [1, 4, 16]
+  supports_trajectory: true
+  supported_length_min: 10
+  supported_length_max: 800
+  chemistry_range: [protein]
+trajectory_or_logits_available: true
+known_failure_slices:
+  - Structure tokens do not constitute all-atom geometry truth.

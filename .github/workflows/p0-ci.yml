@@ -1,0 +1,21 @@
+name: p0-ci
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  cpu:
+    runs-on: ubuntu-22.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install -e '.[dev]'
+      - run: ruff check src tests
+      - run: mypy src/muscle_p0
+      - run: pytest --cov=muscle_p0 --cov-report=term-missing --cov-fail-under=80
+      - run: muscle-p0 registry validate
+      - run: muscle-p0 registry export-schema
+      - run: muscle-p0 doctor

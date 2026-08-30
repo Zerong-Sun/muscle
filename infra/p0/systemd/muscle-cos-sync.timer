@@ -1,0 +1,11 @@
+[Unit]
+Description=Sync Muscle P0 evidence to private COS every five minutes
+
+[Timer]
+OnBootSec=5min
+OnUnitActiveSec=5min
+RandomizedDelaySec=30s
+Persistent=true
+
+[Install]
+WantedBy=timers.target

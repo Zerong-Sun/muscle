@@ -1,0 +1,412 @@
+{
+  "$defs": {
+    "AccessTier": {
+      "enum": [
+        "commercial",
+        "research_only",
+        "quarantine"
+      ],
+      "title": "AccessTier",
+      "type": "string"
+    },
+    "Capability": {
+      "additionalProperties": false,
+      "properties": {
+        "batch_sizes": {
+          "default": [
+            1
+          ],
+          "items": {
+            "type": "integer"
+          },
+          "title": "Batch Sizes",
+          "type": "array"
+        },
+        "chemistry_range": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Chemistry Range",
+          "type": "array"
+        },
+        "outputs": {
+          "items": {
+            "$ref": "#/$defs/OutputType"
+          },
+          "title": "Outputs",
+          "type": "array"
+        },
+        "supported_length_max": {
+          "anyOf": [
+            {
+              "minimum": 1,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Supported Length Max"
+        },
+        "supported_length_min": {
+          "anyOf": [
+            {
+              "minimum": 1,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Supported Length Min"
+        },
+        "supports_trajectory": {
+          "default": false,
+          "title": "Supports Trajectory",
+          "type": "boolean"
+        },
+        "task_types": {
+          "items": {
+            "$ref": "#/$defs/TaskType"
+          },
+          "title": "Task Types",
+          "type": "array"
+        }
+      },
+      "required": [
+        "task_types",
+        "outputs"
+      ],
+      "title": "Capability",
+      "type": "object"
+    },
+    "LicenseGrant": {
+      "additionalProperties": false,
+      "properties": {
+        "code_license": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Code License"
+        },
+        "commercial_use_allowed": {
+          "anyOf": [
+            {
+              "type": "boolean"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Commercial Use Allowed"
+        },
+        "data_license": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Data License"
+        },
+        "derivative_model_allowed": {
+          "anyOf": [
+            {
+              "type": "boolean"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Derivative Model Allowed"
+        },
+        "inference_allowed": {
+          "anyOf": [
+            {
+              "type": "boolean"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Inference Allowed"
+        },
+        "output_terms": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Output Terms"
+        },
+        "output_training_allowed": {
+          "anyOf": [
+            {
+              "type": "boolean"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Output Training Allowed"
+        },
+        "reviewed_at": {
+          "anyOf": [
+            {
+              "format": "date-time",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Reviewed At"
+        },
+        "reviewer": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Reviewer"
+        },
+        "snapshot_sha256": {
+          "anyOf": [
+            {
+              "pattern": "^[0-9a-f]{64}$",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Snapshot Sha256"
+        },
+        "snapshot_uri": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Snapshot Uri"
+        },
+        "weight_license": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Weight License"
+        }
+      },
+      "title": "LicenseGrant",
+      "type": "object"
+    },
+    "ModelRole": {
+      "enum": [
+        "teacher",
+        "baseline",
+        "judge"
+      ],
+      "title": "ModelRole",
+      "type": "string"
+    },
+    "OutputType": {
+      "enum": [
+        "structure",
+        "sequence",
+        "trajectory",
+        "logits",
+        "embedding",
+        "ensemble",
+        "score",
+        "confidence"
+      ],
+      "title": "OutputType",
+      "type": "string"
+    },
+    "TaskType": {
+      "enum": [
+        "monomer",
+        "complex",
+        "protein_binder",
+        "motif_scaffolding",
+        "ligand_smoke",
+        "inverse_folding",
+        "dynamics"
+      ],
+      "title": "TaskType",
+      "type": "string"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "access_tier": {
+      "$ref": "#/$defs/AccessTier"
+    },
+    "capability": {
+      "$ref": "#/$defs/Capability"
+    },
+    "checkpoint_sha256": {
+      "anyOf": [
+        {
+          "pattern": "^[0-9a-f]{64}$",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Checkpoint Sha256"
+    },
+    "checkpoint_uri": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Checkpoint Uri"
+    },
+    "commit": {
+      "anyOf": [
+        {
+          "pattern": "^[0-9a-f]{40}$",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Commit"
+    },
+    "container_digest": {
+      "anyOf": [
+        {
+          "pattern": "^sha256:[0-9a-f]{64}$",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Container Digest"
+    },
+    "known_failure_slices": {
+      "default": [],
+      "items": {
+        "type": "string"
+      },
+      "title": "Known Failure Slices",
+      "type": "array"
+    },
+    "license": {
+      "$ref": "#/$defs/LicenseGrant"
+    },
+    "model_name": {
+      "minLength": 1,
+      "title": "Model Name",
+      "type": "string"
+    },
+    "notes": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Notes"
+    },
+    "repository": {
+      "title": "Repository",
+      "type": "string"
+    },
+    "role": {
+      "$ref": "#/$defs/ModelRole"
+    },
+    "schema_version": {
+      "const": "1.0",
+      "default": "1.0",
+      "title": "Schema Version",
+      "type": "string"
+    },
+    "training_data_cutoff": {
+      "anyOf": [
+        {
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "description": "Latest included training-data date in ISO-8601 YYYY-MM-DD form.",
+      "title": "Training Data Cutoff"
+    },
+    "trajectory_or_logits_available": {
+      "title": "Trajectory Or Logits Available",
+      "type": "boolean"
+    },
+    "version": {
+      "minLength": 1,
+      "title": "Version",
+      "type": "string"
+    }
+  },
+  "required": [
+    "model_name",
+    "role",
+    "version",
+    "repository",
+    "access_tier",
+    "license",
+    "capability",
+    "trajectory_or_logits_available"
+  ],
+  "title": "ModelCard",
+  "type": "object"
+}

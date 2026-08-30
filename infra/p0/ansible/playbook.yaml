@@ -1,0 +1,209 @@
+---
+- name: Configure Muscle P0 GPU host
+  hosts: gpu
+  become: true
+  vars:
+    nvidia_container_keyring: /usr/share/keyrings/nvidia-container-toolkit-keyring.gpg
+    work_disk_device: /dev/vdb
+    enable_cos_sync: false
+  tasks:
+    - name: Require x86_64 Ubuntu 22.04
+      ansible.builtin.assert:
+        that:
+          - ansible_architecture == "x86_64"
+          - ansible_distribution == "Ubuntu"
+          - ansible_distribution_version is version('22.04', '==')
+
+    - name: Install base packages
+      ansible.builtin.apt:
+        update_cache: true
+        name:
+          - age
+          - ca-certificates
+          - curl
+          - docker.io
+          - e2fsprogs
+          - git
+          - jq
+          - prometheus-node-exporter
+          - python3-venv
+          - rclone
+          - software-properties-common
+        state: present
+
+    - name: Add Python 3.11 package repository
+      ansible.builtin.apt_repository:
+        repo: ppa:deadsnakes/ppa
+        state: present
+
+    - name: Install Python 3.11 runtime
+      ansible.builtin.apt:
+        update_cache: true
+        name: [python3.11, python3.11-venv]
+        state: present
+
+    - name: Resolve work disk facts
+      ansible.builtin.command: lsblk -bndo SIZE,TYPE,MOUNTPOINT {{ work_disk_device }}
+      register: work_disk
+      changed_when: false
+
+    - name: Require explicit unmounted 2TB-class block device
+      ansible.builtin.assert:
+        that:
+          - work_disk_device not in ['/dev/sda', '/dev/vda', '/dev/nvme0n1']
+          - (work_disk.stdout.split()[0] | int) >= 1900000000000
+          - work_disk.stdout.split()[1] == 'disk'
+          - work_disk.stdout.split() | length == 2
+        fail_msg: "Refusing to format an unexpected, small, or mounted work disk."
+
+    - name: Probe work disk filesystem
+      ansible.builtin.command: blkid -s TYPE -o value {{ work_disk_device }}
+      register: work_disk_filesystem
+      changed_when: false
+      failed_when: work_disk_filesystem.rc not in [0, 2]
+
+    - name: Create ext4 filesystem on blank approved work disk
+      ansible.builtin.command: mkfs.ext4 -F -L muscle-p0-work {{ work_disk_device }}
+      when: work_disk_filesystem.stdout | trim == ''
+      changed_when: true
+
+    - name: Require an ext4 work filesystem
+      ansible.builtin.assert:
+        that:
+          - (work_disk_filesystem.stdout | trim) in ['', 'ext4']
+        fail_msg: "Existing work disk filesystem is not ext4; refusing to mount it as ext4."
+
+    - name: Create work mount point
+      ansible.builtin.file:
+        path: /mnt/muscle
+        state: directory
+        mode: "0750"
+
+    - name: Read work disk UUID
+      ansible.builtin.command: blkid -s UUID -o value {{ work_disk_device }}
+      register: work_disk_uuid
+      changed_when: false
+
+    - name: Persist work disk mount
+      ansible.builtin.lineinfile:
+        path: /etc/fstab
+        line: "UUID={{ work_disk_uuid.stdout | trim }} /mnt/muscle ext4 defaults,nofail 0 2"
+        regexp: '^UUID=.* /mnt/muscle '
+        state: present
+
+    - name: Mount work disk
+      ansible.builtin.command: mount /mnt/muscle
+      args:
+        creates: /mnt/muscle/lost+found
+
+    - name: Install NVIDIA container repository key
+      ansible.builtin.shell: >-
+        curl -fsSL https://nvidia.github.io/libnvidia-container/gpgkey |
+        gpg --dearmor -o {{ nvidia_container_keyring }}
+      args:
+        creates: "{{ nvidia_container_keyring }}"
+
+    - name: Configure NVIDIA container repository
+      ansible.builtin.get_url:
+        url: https://nvidia.github.io/libnvidia-container/stable/deb/nvidia-container-toolkit.list
+        dest: /etc/apt/sources.list.d/nvidia-container-toolkit.list
+        mode: "0644"
+
+    - name: Install NVIDIA container toolkit
+      ansible.builtin.apt:
+        update_cache: true
+        name: nvidia-container-toolkit
+        state: present
+
+    - name: Configure Docker NVIDIA runtime
+      ansible.builtin.command: nvidia-ctk runtime configure --runtime=docker
+      changed_when: true
+      notify: Restart Docker
+
+    - name: Create data directories
+      ansible.builtin.file:
+        path: "{{ item }}"
+        state: directory
+        owner: "{{ ansible_user }}"
+        group: "{{ ansible_user }}"
+        mode: "0750"
+      loop:
+        - /mnt/muscle/checkpoints
+        - /mnt/muscle/runs
+        - /mnt/muscle/cache
+        - /mnt/muscle/evidence
+        - /mnt/muscle/evidence/monitoring
+
+    - name: Install GPU metric units
+      ansible.builtin.copy:
+        src: "../systemd/{{ item }}"
+        dest: "/etc/systemd/system/{{ item }}"
+        mode: "0644"
+      loop:
+        - muscle-gpu-metrics.service
+        - muscle-gpu-metrics.timer
+      notify: Reload systemd
+
+    - name: Enable GPU metric capture
+      ansible.builtin.systemd:
+        name: muscle-gpu-metrics.timer
+        state: started
+        enabled: true
+        daemon_reload: true
+
+    - name: Create COS secret directory
+      ansible.builtin.file:
+        path: /etc/muscle-p0
+        state: directory
+        owner: root
+        group: root
+        mode: "0700"
+
+    - name: Install optional COS sync units
+      ansible.builtin.copy:
+        src: "../systemd/{{ item }}"
+        dest: "/etc/systemd/system/{{ item }}"
+        mode: "0644"
+      loop:
+        - muscle-cos-sync.service
+        - muscle-cos-sync.timer
+      notify: Reload systemd
+
+    - name: Enable COS sync only after secrets are injected
+      ansible.builtin.systemd:
+        name: muscle-cos-sync.timer
+        state: started
+        enabled: true
+        daemon_reload: true
+      when: enable_cos_sync | bool
+
+    - name: Verify NVIDIA driver is at least 550
+      ansible.builtin.shell: >-
+        set -o pipefail && nvidia-smi --query-gpu=driver_version --format=csv,noheader |
+        awk -F. '($1 < 550) { exit 1 }'
+      args:
+        executable: /bin/bash
+      changed_when: false
+
+    - name: Verify every GPU has at least 80GB memory
+      ansible.builtin.shell: >-
+        set -o pipefail && nvidia-smi --query-gpu=memory.total --format=csv,noheader,nounits |
+        awk '($1 < 80000) { exit 1 }'
+      args:
+        executable: /bin/bash
+      changed_when: false
+
+    - name: Verify at least four GPUs are visible
+      ansible.builtin.shell: test "$(nvidia-smi --list-gpus | wc -l)" -ge 4
+      changed_when: false
+
+  handlers:
+    - name: Reload systemd
+      ansible.builtin.systemd:
+        daemon_reload: true
+
+    - name: Restart Docker
+      ansible.builtin.service:
+        name: docker
+        state: restarted
+        enabled: true

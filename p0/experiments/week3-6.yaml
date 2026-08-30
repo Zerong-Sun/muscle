@@ -1,0 +1,21 @@
+status: preregistration-template
+gate_dependency: Gate T must pass before these experiments begin.
+primary_task: protein_binder
+transfer_task: motif_scaffolding
+routes:
+  route04:
+    primary_metric: unique_success_per_gpu_hour
+    baselines: [fixed_steps, best_of_n, uncertainty_early_stop]
+    minimum_data: 5000 anchor states and 4-8 continuations per state
+  route07:
+    primary_metric: best_fitness_per_query
+    baselines: [bayesian_optimization, evolution, euclidean_zo]
+    minimum_data: 3 held-out DMS landscapes
+  route08:
+    primary_metric: decision_change_per_physics_cost
+    baselines: [ai_only, fixed_top_k, uniform, uncertainty_escalation]
+    budget_rule: sum(cost(action)) equals frozen B_physics
+prohibited_before_gate_t:
+  - formal distillation
+  - paper-level comparison
+  - large-scale trajectory generation

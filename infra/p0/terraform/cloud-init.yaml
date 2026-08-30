@@ -1,0 +1,20 @@
+#cloud-config
+package_update: true
+packages:
+  - ca-certificates
+  - curl
+  - git
+  - jq
+  - age
+  - nvme-cli
+  - python3
+  - python3-venv
+write_files:
+  - path: /etc/sysctl.d/99-muscle-p0.conf
+    permissions: "0644"
+    content: |
+      fs.file-max=2097152
+      vm.max_map_count=1048576
+runcmd:
+  - [mkdir, -p, /mnt/muscle/checkpoints, /mnt/muscle/runs, /mnt/muscle/cache]
+  - [chmod, "0750", /mnt/muscle]

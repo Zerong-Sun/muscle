@@ -1,0 +1,64 @@
+{
+  "artifacts": [
+    {
+      "path": "p0/evidence/benchmark-datasheet.json",
+      "sha256": "9551a20363aed3153768ee55ac107ac0971c287bafdef7b5e7130b5709a00b62",
+      "size_bytes": 662
+    },
+    {
+      "path": "p0/evidence/benchmark-source-report.json",
+      "sha256": "fd1e7575061659ddc9f06d1d19969675a911141bef242f0f6a32dd8a0b637094",
+      "size_bytes": 446
+    },
+    {
+      "path": "p0/evidence/cost-ledger.json",
+      "sha256": "9473d3455371a02b0f0bb9b176075a914f260dde3f79c9d10758ade99738094b",
+      "size_bytes": 3705
+    },
+    {
+      "path": "p0/evidence/failure-samples.json",
+      "sha256": "8b76c51e1eb7aca8133aac81c744eb49ea70967dd56669503bfc221306ae1f40",
+      "size_bytes": 42
+    },
+    {
+      "path": "p0/evidence/gate-t.json",
+      "sha256": "702aa6f5770c3e31befc3b5a72db330b64afe8ed0f271f96c79a81a6447c96b4",
+      "size_bytes": 11731
+    },
+    {
+      "path": "p0/evidence/gate-t.md",
+      "sha256": "f2b24aab80bdcbf606ad73a62b4086ab8a5deef83850a45aa59fc6aa082142e3",
+      "size_bytes": 2435
+    },
+    {
+      "path": "p0/evidence/leakage-audit.json",
+      "sha256": "aaaf46e2d9aaa3aa9ca9ff967b5f47b5d126a78c87a91757356a3072c20aa083",
+      "size_bytes": 116
+    },
+    {
+      "path": "p0/evidence/license-matrix.json",
+      "sha256": "720bee2cbd2c05a4d70af267dadb6319134d00d14bccd5682006f499b7e83491",
+      "size_bytes": 3075
+    },
+    {
+      "path": "p0/evidence/lineage-audit.json",
+      "sha256": "d5efdc3497599f03323ea0dafe71d52391d9117e0f669c32236fbe0e34217558",
+      "size_bytes": 89
+    },
+    {
+      "path": "p0/evidence/model-registry.json",
+      "sha256": "687984803be3a888a183b6eacec8734756fe4edb0c632b40b54546719b3a9015",
+      "size_bytes": 10703
+    },
+    {
+      "path": "p0/evidence/repeatability-report.json",
+      "sha256": "662afcfcba601594c98c13229d2299be87bf277e7498fb45f64deeb25c957ee6",
+      "size_bytes": 214
+    },
+    {
+      "path": "p0/evidence/verification-report.md",
+      "sha256": "22e2a3f400add6db3d877ac2810b754cd39a2b7681ee5ff5cda08ee3dde2d55f",
+      "size_bytes": 3954
+    }
+  ]
+}

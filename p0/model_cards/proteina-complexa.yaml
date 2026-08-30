@@ -1,0 +1,36 @@
+schema_version: "1.0"
+model_name: proteina-complexa
+role: teacher
+version: "1.1.0"
+repository: https://github.com/NVIDIA-BioNeMo/Proteina-Complexa
+commit: null
+checkpoint_uri: ngc://models/nvidia/proteina_complexa
+checkpoint_sha256: null
+container_digest: null
+training_data_cutoff: null
+access_tier: research_only
+license:
+  code_license: Apache-2.0
+  weight_license: NVIDIA Open Model License
+  data_license: mixed; requires snapshot review
+  output_terms: derivative/output use requires snapshot review
+  inference_allowed: true
+  output_training_allowed: true
+  derivative_model_allowed: true
+  commercial_use_allowed: true
+  snapshot_uri: null
+  snapshot_sha256: null
+  reviewed_at: null
+  reviewer: null
+capability:
+  task_types: [protein_binder, motif_scaffolding, ligand_smoke, complex]
+  outputs: [structure, sequence, trajectory, score]
+  batch_sizes: [1, 4, 16]
+  supports_trajectory: true
+  supported_length_min: 30
+  supported_length_max: 1200
+  chemistry_range: [protein, ligand, motif]
+trajectory_or_logits_available: true
+known_failure_slices:
+  - Long complexes and batch 16 may exceed 80GB.
+  - Internal AF2/RF3 rewards are not independent judges.

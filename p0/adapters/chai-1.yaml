@@ -1,0 +1,10 @@
+model_name: chai-1
+image: muscle/chai:latest-public
+image_digest: null
+executable: [/opt/muscle-adapter]
+environment:
+  MUSCLE_MODEL_NAME: chai-1
+  MUSCLE_FROZEN_JUDGE: "1"
+mounts:
+  - type=bind,src=/mnt/muscle/checkpoints/chai-1,dst=/checkpoints,readonly
+timeout_seconds: 43200

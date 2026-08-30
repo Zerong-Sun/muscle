@@ -1,0 +1,102 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "benchmark_name": {
+      "title": "Benchmark Name",
+      "type": "string"
+    },
+    "created_at": {
+      "format": "date-time",
+      "title": "Created At",
+      "type": "string"
+    },
+    "holdout_ciphertext_sha256": {
+      "pattern": "^[0-9a-f]{64}$",
+      "title": "Holdout Ciphertext Sha256",
+      "type": "string"
+    },
+    "holdout_ciphertext_uri": {
+      "title": "Holdout Ciphertext Uri",
+      "type": "string"
+    },
+    "holdout_count": {
+      "minimum": 0,
+      "title": "Holdout Count",
+      "type": "integer"
+    },
+    "holdout_sha256": {
+      "pattern": "^[0-9a-f]{64}$",
+      "title": "Holdout Sha256",
+      "type": "string"
+    },
+    "latest_training_cutoff": {
+      "anyOf": [
+        {
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Latest Training Cutoff"
+    },
+    "public_count": {
+      "minimum": 0,
+      "title": "Public Count",
+      "type": "integer"
+    },
+    "public_sha256": {
+      "pattern": "^[0-9a-f]{64}$",
+      "title": "Public Sha256",
+      "type": "string"
+    },
+    "schema_version": {
+      "const": "1.0",
+      "default": "1.0",
+      "title": "Schema Version",
+      "type": "string"
+    },
+    "snapshot_hash": {
+      "pattern": "^[0-9a-f]{64}$",
+      "title": "Snapshot Hash",
+      "type": "string"
+    },
+    "source_snapshots": {
+      "additionalProperties": {
+        "type": "string"
+      },
+      "title": "Source Snapshots",
+      "type": "object"
+    },
+    "split_strategy": {
+      "title": "Split Strategy",
+      "type": "string"
+    },
+    "total_count": {
+      "minimum": 0,
+      "title": "Total Count",
+      "type": "integer"
+    },
+    "version": {
+      "title": "Version",
+      "type": "string"
+    }
+  },
+  "required": [
+    "benchmark_name",
+    "version",
+    "public_count",
+    "holdout_count",
+    "total_count",
+    "public_sha256",
+    "holdout_sha256",
+    "holdout_ciphertext_sha256",
+    "holdout_ciphertext_uri",
+    "split_strategy",
+    "snapshot_hash"
+  ],
+  "title": "SplitManifest",
+  "type": "object"
+}

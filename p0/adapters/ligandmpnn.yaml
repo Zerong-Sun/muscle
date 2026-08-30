@@ -1,0 +1,8 @@
+model_name: ligandmpnn
+image: muscle/ligandmpnn:latest-public
+image_digest: null
+executable: [/opt/muscle-adapter]
+environment: {MUSCLE_MODEL_NAME: ligandmpnn}
+mounts:
+  - type=bind,src=/mnt/muscle/checkpoints/ligandmpnn,dst=/checkpoints,readonly
+timeout_seconds: 43200

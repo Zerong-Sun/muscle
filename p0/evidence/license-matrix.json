@@ -1,0 +1,95 @@
+{
+  "models": [
+    {
+      "access_tier": "research_only",
+      "code_license": "MIT",
+      "inference_allowed": true,
+      "model_name": "bioemu-v1.2",
+      "output_terms": "pending model-card review",
+      "output_training_allowed": null,
+      "reviewed_at": null,
+      "role": "teacher",
+      "snapshot_sha256": null,
+      "training_view_eligible": false,
+      "weight_license": "pending model-card snapshot"
+    },
+    {
+      "access_tier": "research_only",
+      "code_license": "Apache-2.0 per repository; snapshot required",
+      "inference_allowed": true,
+      "model_name": "chai-1",
+      "output_terms": "frozen judge outputs excluded from training",
+      "output_training_allowed": false,
+      "reviewed_at": null,
+      "role": "judge",
+      "snapshot_sha256": null,
+      "training_view_eligible": false,
+      "weight_license": "pending model-card snapshot"
+    },
+    {
+      "access_tier": "research_only",
+      "code_license": "Apache-2.0",
+      "inference_allowed": true,
+      "model_name": "dplm2-650m",
+      "output_terms": "pending legal snapshot",
+      "output_training_allowed": null,
+      "reviewed_at": null,
+      "role": "teacher",
+      "snapshot_sha256": null,
+      "training_view_eligible": false,
+      "weight_license": "Apache-2.0 per repository; snapshot required"
+    },
+    {
+      "access_tier": "research_only",
+      "code_license": "MIT",
+      "inference_allowed": true,
+      "model_name": "ligandmpnn",
+      "output_terms": "pending legal snapshot",
+      "output_training_allowed": null,
+      "reviewed_at": null,
+      "role": "teacher",
+      "snapshot_sha256": null,
+      "training_view_eligible": false,
+      "weight_license": "MIT per repository; snapshot required"
+    },
+    {
+      "access_tier": "research_only",
+      "code_license": "Apache-2.0",
+      "inference_allowed": true,
+      "model_name": "proteina-complexa",
+      "output_terms": "derivative/output use requires snapshot review",
+      "output_training_allowed": true,
+      "reviewed_at": null,
+      "role": "teacher",
+      "snapshot_sha256": null,
+      "training_view_eligible": false,
+      "weight_license": "NVIDIA Open Model License"
+    },
+    {
+      "access_tier": "research_only",
+      "code_license": "Apache-2.0",
+      "inference_allowed": true,
+      "model_name": "protenix-v2",
+      "output_terms": "frozen judge outputs excluded from training",
+      "output_training_allowed": false,
+      "reviewed_at": null,
+      "role": "judge",
+      "snapshot_sha256": null,
+      "training_view_eligible": false,
+      "weight_license": "Apache-2.0 per repository; snapshot required"
+    },
+    {
+      "access_tier": "research_only",
+      "code_license": "BSD-3-Clause",
+      "inference_allowed": true,
+      "model_name": "rfd3",
+      "output_terms": "pending checkpoint snapshot",
+      "output_training_allowed": null,
+      "reviewed_at": null,
+      "role": "teacher",
+      "snapshot_sha256": null,
+      "training_view_eligible": false,
+      "weight_license": "pending checkpoint snapshot"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+schema_version: "1.0"
+model_name: protenix-v2
+role: judge
+version: v2
+repository: https://github.com/bytedance/Protenix
+commit: null
+checkpoint_uri: official://protenix-v2
+checkpoint_sha256: null
+container_digest: null
+training_data_cutoff: null
+access_tier: research_only
+license:
+  code_license: Apache-2.0
+  weight_license: Apache-2.0 per repository; snapshot required
+  data_license: pending review
+  output_terms: frozen judge outputs excluded from training
+  inference_allowed: true
+  output_training_allowed: false
+  derivative_model_allowed: false
+  commercial_use_allowed: true
+  snapshot_uri: null
+  snapshot_sha256: null
+  reviewed_at: null
+  reviewer: null
+capability:
+  task_types: [monomer, complex, protein_binder, motif_scaffolding, ligand_smoke]
+  outputs: [structure, score, confidence]
+  batch_sizes: [1, 4, 16]
+  supports_trajectory: false
+  supported_length_min: 10
+  supported_length_max: 1600
+  chemistry_range: [protein, ligand, dna, rna]
+trajectory_or_logits_available: false
+known_failure_slices:
+  - Pair representation memory grows rapidly for long complexes.
+notes: Frozen judge; never available to training, selection, reward shaping, or threshold tuning.

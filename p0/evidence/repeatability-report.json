@@ -1,0 +1,9 @@
+{
+  "groups": [],
+  "maximum_coefficient_of_variation": null,
+  "missing_models": [],
+  "note": "MOCK-GPU measurements are excluded.",
+  "passes": false,
+  "real_repeated_group_count": 0,
+  "repeated_models": []
+}

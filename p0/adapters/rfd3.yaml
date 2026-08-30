@@ -1,0 +1,8 @@
+model_name: rfd3
+image: muscle/rfd3:production
+image_digest: null
+executable: [/opt/muscle-adapter]
+environment: {MUSCLE_MODEL_NAME: rfd3}
+mounts:
+  - type=bind,src=/mnt/muscle/checkpoints/rfd3,dst=/checkpoints,readonly
+timeout_seconds: 43200

@@ -1,0 +1,35 @@
+schema_version: "1.0"
+model_name: bioemu-v1.2
+role: teacher
+version: "1.2"
+repository: https://github.com/microsoft/bioemu
+commit: null
+checkpoint_uri: package://bioemu/1.2
+checkpoint_sha256: null
+container_digest: null
+training_data_cutoff: null
+access_tier: research_only
+license:
+  code_license: MIT
+  weight_license: pending model-card snapshot
+  data_license: pending review
+  output_terms: pending model-card review
+  inference_allowed: true
+  output_training_allowed: null
+  derivative_model_allowed: null
+  commercial_use_allowed: null
+  snapshot_uri: null
+  snapshot_sha256: null
+  reviewed_at: null
+  reviewer: null
+capability:
+  task_types: [monomer, dynamics]
+  outputs: [structure, ensemble, trajectory]
+  batch_sizes: [1, 4, 16]
+  supports_trajectory: true
+  supported_length_min: 10
+  supported_length_max: 600
+  chemistry_range: [protein_monomer]
+trajectory_or_logits_available: true
+known_failure_slices:
+  - Not a direct terminal judge for multichain or ligand systems.

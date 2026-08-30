@@ -1,0 +1,380 @@
+{
+  "cards": [
+    {
+      "access_tier": "research_only",
+      "capability": {
+        "batch_sizes": [
+          1,
+          4,
+          16
+        ],
+        "chemistry_range": [
+          "protein_monomer"
+        ],
+        "outputs": [
+          "structure",
+          "ensemble",
+          "trajectory"
+        ],
+        "supported_length_max": 600,
+        "supported_length_min": 10,
+        "supports_trajectory": true,
+        "task_types": [
+          "monomer",
+          "dynamics"
+        ]
+      },
+      "checkpoint_uri": "package://bioemu/1.2",
+      "complete_for_gate": false,
+      "eligible_for_training_view": false,
+      "known_failure_slices": [
+        "Not a direct terminal judge for multichain or ligand systems."
+      ],
+      "license": {
+        "code_license": "MIT",
+        "data_license": "pending review",
+        "inference_allowed": true,
+        "output_terms": "pending model-card review",
+        "training_eligible": false,
+        "weight_license": "pending model-card snapshot"
+      },
+      "model_name": "bioemu-v1.2",
+      "repository": "https://github.com/microsoft/bioemu",
+      "role": "teacher",
+      "schema_version": "1.0",
+      "trajectory_or_logits_available": true,
+      "version": "1.2"
+    },
+    {
+      "access_tier": "research_only",
+      "capability": {
+        "batch_sizes": [
+          1,
+          4,
+          16
+        ],
+        "chemistry_range": [
+          "protein",
+          "ligand",
+          "dna",
+          "rna"
+        ],
+        "outputs": [
+          "structure",
+          "score",
+          "confidence"
+        ],
+        "supported_length_max": 1600,
+        "supported_length_min": 10,
+        "supports_trajectory": false,
+        "task_types": [
+          "monomer",
+          "complex",
+          "protein_binder",
+          "motif_scaffolding",
+          "ligand_smoke"
+        ]
+      },
+      "checkpoint_uri": "official://chai-1",
+      "complete_for_gate": false,
+      "eligible_for_training_view": false,
+      "known_failure_slices": [
+        "Long complex and MSA settings can exceed 48GB."
+      ],
+      "license": {
+        "code_license": "Apache-2.0 per repository; snapshot required",
+        "data_license": "pending review",
+        "derivative_model_allowed": false,
+        "inference_allowed": true,
+        "output_terms": "frozen judge outputs excluded from training",
+        "output_training_allowed": false,
+        "training_eligible": false,
+        "weight_license": "pending model-card snapshot"
+      },
+      "model_name": "chai-1",
+      "notes": "Frozen judge; never available to training, selection, reward shaping, or threshold tuning.",
+      "repository": "https://github.com/chaidiscovery/chai-lab",
+      "role": "judge",
+      "schema_version": "1.0",
+      "trajectory_or_logits_available": false,
+      "version": "latest-public"
+    },
+    {
+      "access_tier": "research_only",
+      "capability": {
+        "batch_sizes": [
+          1,
+          4,
+          16
+        ],
+        "chemistry_range": [
+          "protein"
+        ],
+        "outputs": [
+          "sequence",
+          "structure",
+          "logits",
+          "embedding",
+          "trajectory"
+        ],
+        "supported_length_max": 800,
+        "supported_length_min": 10,
+        "supports_trajectory": true,
+        "task_types": [
+          "monomer",
+          "inverse_folding",
+          "motif_scaffolding"
+        ]
+      },
+      "checkpoint_uri": "hf://airkingbd/dplm2_650m",
+      "complete_for_gate": false,
+      "eligible_for_training_view": false,
+      "known_failure_slices": [
+        "Structure tokens do not constitute all-atom geometry truth."
+      ],
+      "license": {
+        "code_license": "Apache-2.0",
+        "data_license": "pending review",
+        "inference_allowed": true,
+        "output_terms": "pending legal snapshot",
+        "training_eligible": false,
+        "weight_license": "Apache-2.0 per repository; snapshot required"
+      },
+      "model_name": "dplm2-650m",
+      "repository": "https://github.com/bytedance/dplm",
+      "role": "teacher",
+      "schema_version": "1.0",
+      "trajectory_or_logits_available": true,
+      "version": "650m"
+    },
+    {
+      "access_tier": "research_only",
+      "capability": {
+        "batch_sizes": [
+          1,
+          4,
+          16
+        ],
+        "chemistry_range": [
+          "protein",
+          "ligand"
+        ],
+        "outputs": [
+          "sequence",
+          "logits",
+          "score"
+        ],
+        "supported_length_max": 1600,
+        "supported_length_min": 10,
+        "supports_trajectory": false,
+        "task_types": [
+          "inverse_folding",
+          "protein_binder",
+          "motif_scaffolding",
+          "ligand_smoke",
+          "complex"
+        ]
+      },
+      "checkpoint_uri": "github-release://dauparas/LigandMPNN/model_params",
+      "complete_for_gate": false,
+      "eligible_for_training_view": false,
+      "known_failure_slices": [
+        "Likelihood and recovery are not functional truth."
+      ],
+      "license": {
+        "code_license": "MIT",
+        "commercial_use_allowed": true,
+        "data_license": "pending review",
+        "inference_allowed": true,
+        "output_terms": "pending legal snapshot",
+        "training_eligible": false,
+        "weight_license": "MIT per repository; snapshot required"
+      },
+      "model_name": "ligandmpnn",
+      "repository": "https://github.com/dauparas/LigandMPNN",
+      "role": "teacher",
+      "schema_version": "1.0",
+      "trajectory_or_logits_available": true,
+      "version": "latest-public"
+    },
+    {
+      "access_tier": "research_only",
+      "capability": {
+        "batch_sizes": [
+          1,
+          4,
+          16
+        ],
+        "chemistry_range": [
+          "protein",
+          "ligand",
+          "motif"
+        ],
+        "outputs": [
+          "structure",
+          "sequence",
+          "trajectory",
+          "score"
+        ],
+        "supported_length_max": 1200,
+        "supported_length_min": 30,
+        "supports_trajectory": true,
+        "task_types": [
+          "protein_binder",
+          "motif_scaffolding",
+          "ligand_smoke",
+          "complex"
+        ]
+      },
+      "checkpoint_uri": "ngc://models/nvidia/proteina_complexa",
+      "complete_for_gate": false,
+      "eligible_for_training_view": false,
+      "known_failure_slices": [
+        "Long complexes and batch 16 may exceed 80GB.",
+        "Internal AF2/RF3 rewards are not independent judges."
+      ],
+      "license": {
+        "code_license": "Apache-2.0",
+        "commercial_use_allowed": true,
+        "data_license": "mixed; requires snapshot review",
+        "derivative_model_allowed": true,
+        "inference_allowed": true,
+        "output_terms": "derivative/output use requires snapshot review",
+        "output_training_allowed": true,
+        "training_eligible": true,
+        "weight_license": "NVIDIA Open Model License"
+      },
+      "model_name": "proteina-complexa",
+      "repository": "https://github.com/NVIDIA-BioNeMo/Proteina-Complexa",
+      "role": "teacher",
+      "schema_version": "1.0",
+      "trajectory_or_logits_available": true,
+      "version": "1.1.0"
+    },
+    {
+      "access_tier": "research_only",
+      "capability": {
+        "batch_sizes": [
+          1,
+          4,
+          16
+        ],
+        "chemistry_range": [
+          "protein",
+          "ligand",
+          "dna",
+          "rna"
+        ],
+        "outputs": [
+          "structure",
+          "score",
+          "confidence"
+        ],
+        "supported_length_max": 1600,
+        "supported_length_min": 10,
+        "supports_trajectory": false,
+        "task_types": [
+          "monomer",
+          "complex",
+          "protein_binder",
+          "motif_scaffolding",
+          "ligand_smoke"
+        ]
+      },
+      "checkpoint_uri": "official://protenix-v2",
+      "complete_for_gate": false,
+      "eligible_for_training_view": false,
+      "known_failure_slices": [
+        "Pair representation memory grows rapidly for long complexes."
+      ],
+      "license": {
+        "code_license": "Apache-2.0",
+        "commercial_use_allowed": true,
+        "data_license": "pending review",
+        "derivative_model_allowed": false,
+        "inference_allowed": true,
+        "output_terms": "frozen judge outputs excluded from training",
+        "output_training_allowed": false,
+        "training_eligible": false,
+        "weight_license": "Apache-2.0 per repository; snapshot required"
+      },
+      "model_name": "protenix-v2",
+      "notes": "Frozen judge; never available to training, selection, reward shaping, or threshold tuning.",
+      "repository": "https://github.com/bytedance/Protenix",
+      "role": "judge",
+      "schema_version": "1.0",
+      "trajectory_or_logits_available": false,
+      "version": "v2"
+    },
+    {
+      "access_tier": "research_only",
+      "capability": {
+        "batch_sizes": [
+          1,
+          4,
+          16
+        ],
+        "chemistry_range": [
+          "protein",
+          "ligand",
+          "motif"
+        ],
+        "outputs": [
+          "structure",
+          "trajectory"
+        ],
+        "supported_length_max": 1200,
+        "supported_length_min": 10,
+        "supports_trajectory": true,
+        "task_types": [
+          "monomer",
+          "complex",
+          "protein_binder",
+          "motif_scaffolding",
+          "ligand_smoke"
+        ]
+      },
+      "checkpoint_uri": "foundry://rfd3/latest",
+      "complete_for_gate": false,
+      "eligible_for_training_view": false,
+      "known_failure_slices": [
+        "Foundry and RF3/MPNN errors are correlated and are not independent evidence."
+      ],
+      "license": {
+        "code_license": "BSD-3-Clause",
+        "data_license": "pending review",
+        "inference_allowed": true,
+        "output_terms": "pending checkpoint snapshot",
+        "training_eligible": false,
+        "weight_license": "pending checkpoint snapshot"
+      },
+      "model_name": "rfd3",
+      "repository": "https://github.com/RosettaCommons/foundry",
+      "role": "teacher",
+      "schema_version": "1.0",
+      "trajectory_or_logits_available": true,
+      "version": "foundry-production"
+    }
+  ],
+  "validation": {
+    "card_count": 7,
+    "complete_for_gate": [],
+    "errors": [],
+    "judges": [
+      "chai-1",
+      "protenix-v2"
+    ],
+    "missing_required_models": [],
+    "models": [
+      "bioemu-v1.2",
+      "chai-1",
+      "dplm2-650m",
+      "ligandmpnn",
+      "proteina-complexa",
+      "protenix-v2",
+      "rfd3"
+    ],
+    "training_view": [],
+    "valid": true
+  }
+}

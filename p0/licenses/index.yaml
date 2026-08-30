@@ -1,0 +1,26 @@
+schema_version: "1.0"
+policy: >-
+  Public availability is not permission to train on outputs. Unknown or unreviewed
+  terms remain quarantined until an identified reviewer freezes a dated source snapshot.
+models:
+  - model_name: proteina-complexa
+    status: pending_review
+    snapshot_path: null
+  - model_name: rfd3
+    status: pending_review
+    snapshot_path: null
+  - model_name: dplm2-650m
+    status: pending_review
+    snapshot_path: null
+  - model_name: ligandmpnn
+    status: pending_review
+    snapshot_path: null
+  - model_name: bioemu-v1.2
+    status: pending_review
+    snapshot_path: null
+  - model_name: protenix-v2
+    status: pending_review
+    snapshot_path: null
+  - model_name: chai-1
+    status: pending_review
+    snapshot_path: null

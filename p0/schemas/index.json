@@ -1,0 +1,15 @@
+{
+  "schemas": [
+    "ModelCard.schema.json",
+    "LicenseGrant.schema.json",
+    "Capability.schema.json",
+    "BenchmarkCondition.schema.json",
+    "SplitManifest.schema.json",
+    "RunRecord.schema.json",
+    "CandidateRecord.schema.json",
+    "TrajectoryRecord.schema.json",
+    "ArtifactRef.schema.json",
+    "CostEvent.schema.json",
+    "GateDecision.schema.json"
+  ]
+}

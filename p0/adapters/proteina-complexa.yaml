@@ -1,0 +1,8 @@
+model_name: proteina-complexa
+image: muscle/proteina-complexa:1.1.0
+image_digest: null
+executable: [/opt/muscle-adapter]
+environment: {MUSCLE_MODEL_NAME: proteina-complexa}
+mounts:
+  - type=bind,src=/mnt/muscle/checkpoints/proteina-complexa,dst=/checkpoints,readonly
+timeout_seconds: 43200

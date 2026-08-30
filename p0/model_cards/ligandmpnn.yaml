@@ -1,0 +1,35 @@
+schema_version: "1.0"
+model_name: ligandmpnn
+role: teacher
+version: latest-public
+repository: https://github.com/dauparas/LigandMPNN
+commit: null
+checkpoint_uri: github-release://dauparas/LigandMPNN/model_params
+checkpoint_sha256: null
+container_digest: null
+training_data_cutoff: null
+access_tier: research_only
+license:
+  code_license: MIT
+  weight_license: MIT per repository; snapshot required
+  data_license: pending review
+  output_terms: pending legal snapshot
+  inference_allowed: true
+  output_training_allowed: null
+  derivative_model_allowed: null
+  commercial_use_allowed: true
+  snapshot_uri: null
+  snapshot_sha256: null
+  reviewed_at: null
+  reviewer: null
+capability:
+  task_types: [inverse_folding, protein_binder, motif_scaffolding, ligand_smoke, complex]
+  outputs: [sequence, logits, score]
+  batch_sizes: [1, 4, 16]
+  supports_trajectory: false
+  supported_length_min: 10
+  supported_length_max: 1600
+  chemistry_range: [protein, ligand]
+trajectory_or_logits_available: true
+known_failure_slices:
+  - Likelihood and recovery are not functional truth.
