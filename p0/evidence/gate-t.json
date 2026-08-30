@@ -47,44 +47,37 @@
           "bioemu-v1.2": [
             "checkpoint SHA256 is missing",
             "container image digest is not frozen",
-            "model card lineage or license snapshot is incomplete",
-            "repository commit is not frozen"
+            "model card lineage or license snapshot is incomplete"
           ],
           "chai-1": [
             "checkpoint SHA256 is missing",
             "container image digest is not frozen",
-            "model card lineage or license snapshot is incomplete",
-            "repository commit is not frozen"
+            "model card lineage or license snapshot is incomplete"
           ],
           "dplm2-650m": [
             "checkpoint SHA256 is missing",
             "container image digest is not frozen",
-            "model card lineage or license snapshot is incomplete",
-            "repository commit is not frozen"
+            "model card lineage or license snapshot is incomplete"
           ],
           "ligandmpnn": [
             "checkpoint SHA256 is missing",
             "container image digest is not frozen",
-            "model card lineage or license snapshot is incomplete",
-            "repository commit is not frozen"
+            "model card lineage or license snapshot is incomplete"
           ],
           "proteina-complexa": [
             "checkpoint SHA256 is missing",
             "container image digest is not frozen",
-            "model card lineage or license snapshot is incomplete",
-            "repository commit is not frozen"
+            "model card lineage or license snapshot is incomplete"
           ],
           "protenix-v2": [
             "checkpoint SHA256 is missing",
             "container image digest is not frozen",
-            "model card lineage or license snapshot is incomplete",
-            "repository commit is not frozen"
+            "model card lineage or license snapshot is incomplete"
           ],
           "rfd3": [
             "checkpoint SHA256 is missing",
             "container image digest is not frozen",
-            "model card lineage or license snapshot is incomplete",
-            "repository commit is not frozen"
+            "model card lineage or license snapshot is incomplete"
           ]
         }
       },
@@ -332,7 +325,7 @@
       "status": "needs_review"
     }
   ],
-  "evaluated_at": "2026-08-30T16:16:34.370050Z",
+  "evaluated_at": "2026-08-30T19:09:43.308561Z",
   "gate": "T",
   "next_actions": [
     "Run registry validation after installing weights and recording immutable hashes.",

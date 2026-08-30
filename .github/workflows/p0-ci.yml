@@ -18,4 +18,6 @@ jobs:
       - run: pytest --cov=muscle_p0 --cov-report=term-missing --cov-fail-under=80
       - run: muscle-p0 registry validate
       - run: muscle-p0 registry export-schema
+      - run: muscle-p0 materials validate
+      - run: muscle-p0 runtime preflight --profile p0/runtime/gpu-handoff.example.yaml --level repo
       - run: muscle-p0 doctor

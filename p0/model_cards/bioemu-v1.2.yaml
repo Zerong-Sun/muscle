@@ -3,7 +3,7 @@ model_name: bioemu-v1.2
 role: teacher
 version: "1.2"
 repository: https://github.com/microsoft/bioemu
-commit: null
+commit: 4af8c55ba0b8ab850b825bd246644ff4049b29b9
 checkpoint_uri: package://bioemu/1.2
 checkpoint_sha256: null
 container_digest: null

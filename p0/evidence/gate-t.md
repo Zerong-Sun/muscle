@@ -1,7 +1,7 @@
 # Gate T Evidence Report
 
 - Status: **FAIL**
-- Evaluated at: `2026-08-30T16:16:34.370050+00:00`
+- Evaluated at: `2026-08-30T19:09:43.308561+00:00`
 - Benchmark snapshot: `not frozen`
 
 ## Checks

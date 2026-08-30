@@ -1,0 +1,16 @@
+{
+  "schema_version": "1.0",
+  "verified_at": "2026-08-31",
+  "verification_method": "git ls-remote HEAD followed by filtered clone, detached checkout and required-path validation",
+  "status": "pass",
+  "models": {
+    "bioemu-v1.2": "4af8c55ba0b8ab850b825bd246644ff4049b29b9",
+    "chai-1": "66c38d1fe5c6756a89ff8596b1dea87d305ec06f",
+    "dplm2-650m": "8a2e15e53416b4536f03f79ad1f6f6a9cbd5e19d",
+    "ligandmpnn": "26ec57ac976ade5379920dbd43c7f97a91cf82de",
+    "proteina-complexa": "54058860d43444c7289873f77d3e50b5b02348cd",
+    "protenix-v2": "4c355be4553512f72453ecbfb65e69f4c35d1413",
+    "rfd3": "aad357b776e3c0d6b973080f8f8c4bcf3ed21e40"
+  },
+  "boundary": "This verifies code provenance only. Checkpoint bytes, license snapshots, training cutoffs and container digests remain external launch-time evidence."
+}

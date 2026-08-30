@@ -25,6 +25,7 @@
         ]
       },
       "checkpoint_uri": "package://bioemu/1.2",
+      "commit": "4af8c55ba0b8ab850b825bd246644ff4049b29b9",
       "complete_for_gate": false,
       "eligible_for_training_view": false,
       "known_failure_slices": [
@@ -76,6 +77,7 @@
         ]
       },
       "checkpoint_uri": "official://chai-1",
+      "commit": "66c38d1fe5c6756a89ff8596b1dea87d305ec06f",
       "complete_for_gate": false,
       "eligible_for_training_view": false,
       "known_failure_slices": [
@@ -127,6 +129,7 @@
         ]
       },
       "checkpoint_uri": "hf://airkingbd/dplm2_650m",
+      "commit": "8a2e15e53416b4536f03f79ad1f6f6a9cbd5e19d",
       "complete_for_gate": false,
       "eligible_for_training_view": false,
       "known_failure_slices": [
@@ -176,6 +179,7 @@
         ]
       },
       "checkpoint_uri": "github-release://dauparas/LigandMPNN/model_params",
+      "commit": "26ec57ac976ade5379920dbd43c7f97a91cf82de",
       "complete_for_gate": false,
       "eligible_for_training_view": false,
       "known_failure_slices": [
@@ -227,6 +231,7 @@
         ]
       },
       "checkpoint_uri": "ngc://models/nvidia/proteina_complexa",
+      "commit": "54058860d43444c7289873f77d3e50b5b02348cd",
       "complete_for_gate": false,
       "eligible_for_training_view": false,
       "known_failure_slices": [
@@ -282,6 +287,7 @@
         ]
       },
       "checkpoint_uri": "official://protenix-v2",
+      "commit": "4c355be4553512f72453ecbfb65e69f4c35d1413",
       "complete_for_gate": false,
       "eligible_for_training_view": false,
       "known_failure_slices": [
@@ -335,6 +341,7 @@
         ]
       },
       "checkpoint_uri": "foundry://rfd3/latest",
+      "commit": "aad357b776e3c0d6b973080f8f8c4bcf3ed21e40",
       "complete_for_gate": false,
       "eligible_for_training_view": false,
       "known_failure_slices": [

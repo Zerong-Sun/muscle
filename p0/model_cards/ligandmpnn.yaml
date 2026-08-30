@@ -3,7 +3,7 @@ model_name: ligandmpnn
 role: teacher
 version: latest-public
 repository: https://github.com/dauparas/LigandMPNN
-commit: null
+commit: 26ec57ac976ade5379920dbd43c7f97a91cf82de
 checkpoint_uri: github-release://dauparas/LigandMPNN/model_params
 checkpoint_sha256: null
 container_digest: null

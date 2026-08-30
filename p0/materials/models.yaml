@@ -1,0 +1,194 @@
+schema_version: "1.0"
+frozen_at: "2026-08-31"
+policy: >-
+  Git revisions and official documentation are frozen before GPU rental. Checkpoint
+  bytes, license snapshots and image digests are frozen only after controlled download;
+  no moving tag, auto-updated package or unverified output may enter a real pilot.
+models:
+  - model_name: proteina-complexa
+    repository: https://github.com/NVIDIA-BioNeMo/Proteina-Complexa
+    revision: 54058860d43444c7289873f77d3e50b5b02348cd
+    required_paths: [README.md, LICENSE, env/docker/Dockerfile, configs/targets/targets_dict.yaml]
+    documentation:
+      - https://github.com/NVIDIA-BioNeMo/Proteina-Complexa
+      - https://research.nvidia.com/labs/genair/proteina-complexa/
+    code_license_source: https://github.com/NVIDIA-BioNeMo/Proteina-Complexa/blob/54058860d43444c7289873f77d3e50b5b02348cd/LICENSE
+    checkpoint:
+      kind: ngc
+      locator: ngc://models/nvidia/proteina_complexa
+      auth_environment: [NGC_API_KEY]
+      expected_subdir: proteina-complexa
+      acquisition:
+        - Build the official env/docker/Dockerfile at the pinned revision.
+        - Run `complexa init` in an isolated writable cache.
+        - Run `complexa download`; copy resolved model assets into the expected subdir.
+        - Record every file SHA256 and the final aggregate checkpoint hash.
+      checksum_policy: sha256_after_download
+      license_acceptance_required: true
+    minimum_vram_gib: 40
+    preferred_vram_gib: 80
+    bf16_required: false
+    first_wave: large_memory
+    notes:
+      - Internal AF2/RF3 rewards are not independent final judges.
+      - Do not schedule long-complex or batch-16 jobs on V100 32GB.
+
+  - model_name: rfd3
+    repository: https://github.com/RosettaCommons/foundry
+    revision: aad357b776e3c0d6b973080f8f8c4bcf3ed21e40
+    required_paths: [README.md, LICENSE.md, pyproject.toml, models/rfd3/README.md]
+    documentation:
+      - https://github.com/RosettaCommons/foundry/blob/production/models/rfd3/README.md
+      - https://github.com/RosettaCommons/foundry/tree/production/models/rfd3/docs
+    code_license_source: https://github.com/RosettaCommons/foundry/blob/aad357b776e3c0d6b973080f8f8c4bcf3ed21e40/LICENSE.md
+    checkpoint:
+      kind: official_cli
+      locator: foundry://rfd3
+      auth_environment: []
+      expected_subdir: rfd3
+      acquisition:
+        - Install `rc-foundry[rfd3]` from the pinned source image.
+        - Run `foundry install rfd3 --checkpoint-dir /checkpoints/rfd3`.
+        - Run `foundry list-installed` and record the resolved model variant.
+        - Record every file SHA256 and the final aggregate checkpoint hash.
+      checksum_policy: sha256_after_download
+      license_acceptance_required: true
+    minimum_vram_gib: 16
+    preferred_vram_gib: 32
+    bf16_required: false
+    first_wave: v100
+    notes:
+      - First wave uses 100–300 residue, batch-1 conditions and trajectory dump.
+
+  - model_name: dplm2-650m
+    repository: https://github.com/bytedance/dplm
+    revision: 8a2e15e53416b4536f03f79ad1f6f6a9cbd5e19d
+    required_paths: [README.md, LICENSE, scripts/install.sh, run/scaffold_generate_dplm2.py]
+    documentation:
+      - https://github.com/bytedance/dplm
+      - https://huggingface.co/airkingbd/dplm2_650m
+    code_license_source: https://github.com/bytedance/dplm/blob/8a2e15e53416b4536f03f79ad1f6f6a9cbd5e19d/LICENSE
+    checkpoint:
+      kind: huggingface
+      locator: hf://airkingbd/dplm2_650m
+      auth_environment: [HF_TOKEN]
+      expected_subdir: dplm2-650m
+      acquisition:
+        - Download the exact Hugging Face snapshot revision exposed at launch time.
+        - Store the Hugging Face commit hash in the acquisition report.
+        - Record every file SHA256 and the final aggregate checkpoint hash.
+      checksum_policy: sha256_after_download
+      license_acceptance_required: false
+    minimum_vram_gib: 24
+    preferred_vram_gib: 32
+    bf16_required: false
+    first_wave: v100
+    notes:
+      - First wave uses small batch embedding/logit and short motif smoke only.
+
+  - model_name: ligandmpnn
+    repository: https://github.com/dauparas/LigandMPNN
+    revision: 26ec57ac976ade5379920dbd43c7f97a91cf82de
+    required_paths: [README.md, LICENSE, run.py, get_model_params.sh]
+    documentation:
+      - https://github.com/dauparas/LigandMPNN
+    code_license_source: https://github.com/dauparas/LigandMPNN/blob/26ec57ac976ade5379920dbd43c7f97a91cf82de/LICENSE
+    checkpoint:
+      kind: github_release
+      locator: github://dauparas/LigandMPNN/model_params
+      auth_environment: []
+      expected_subdir: ligandmpnn
+      acquisition:
+        - Run the pinned `get_model_params.sh` in an isolated download container.
+        - Require `ligandmpnn_v_32_010_25.pt` and the selected side-chain checkpoint.
+        - Record every file SHA256 and the final aggregate checkpoint hash.
+      checksum_policy: sha256_after_download
+      license_acceptance_required: false
+    minimum_vram_gib: 8
+    preferred_vram_gib: 16
+    bf16_required: false
+    first_wave: v100
+    notes:
+      - This is the first real adapter to validate because it is small and deterministic enough for interface debugging.
+
+  - model_name: bioemu-v1.2
+    repository: https://github.com/microsoft/bioemu
+    revision: 4af8c55ba0b8ab850b825bd246644ff4049b29b9
+    required_paths: [README.md, LICENSE, pyproject.toml, src/bioemu/sample.py]
+    documentation:
+      - https://github.com/microsoft/bioemu
+      - https://huggingface.co/microsoft/bioemu-v1.2
+    code_license_source: https://github.com/microsoft/bioemu/blob/4af8c55ba0b8ab850b825bd246644ff4049b29b9/LICENSE
+    checkpoint:
+      kind: package_cache
+      locator: hf://microsoft/bioemu-v1.2
+      auth_environment: [HF_TOKEN]
+      expected_subdir: bioemu-v1.2
+      acquisition:
+        - Install `bioemu[cuda]` from the pinned repository image.
+        - Invoke checkpoint resolution for `bioemu-v1.2` with HF_HOME on the mounted checkpoint volume.
+        - Precompute/cache SO(3) data and provide an audited A3M for network-free inference.
+        - Record every file SHA256 and the final aggregate checkpoint hash.
+      checksum_policy: sha256_after_download
+      license_acceptance_required: true
+    minimum_vram_gib: 24
+    preferred_vram_gib: 32
+    bf16_required: false
+    first_wave: v100
+    notes:
+      - BioEmu is monomer-only and must not be used as complex truth.
+
+  - model_name: protenix-v2
+    repository: https://github.com/bytedance/Protenix
+    revision: 4c355be4553512f72453ecbfb65e69f4c35d1413
+    required_paths: [README.md, LICENSE, setup.py, inference_demo.sh]
+    documentation:
+      - https://github.com/bytedance/Protenix
+      - https://github.com/bytedance/Protenix/blob/main/docs/training_inference_instructions.md
+    code_license_source: https://github.com/bytedance/Protenix/blob/4c355be4553512f72453ecbfb65e69f4c35d1413/LICENSE
+    checkpoint:
+      kind: official_cli
+      locator: protenix://protenix-v2
+      auth_environment: []
+      expected_subdir: protenix-v2
+      acquisition:
+        - Build the official Docker environment at the pinned Git revision.
+        - Run one controlled `protenix pred` for model `protenix-v2` to materialize official assets.
+        - Move the resolved assets to the read-only expected subdir and disable network for pilot inference.
+        - Record every file SHA256 and the final aggregate checkpoint hash.
+      checksum_policy: sha256_after_download
+      license_acceptance_required: false
+    minimum_vram_gib: 32
+    preferred_vram_gib: 80
+    bf16_required: false
+    first_wave: large_memory
+    notes:
+      - V100 fallback must use fp32 and short inputs; default bf16 kernels are not valid on V100.
+      - Frozen judge outputs are excluded from training, selection and reward shaping.
+
+  - model_name: chai-1
+    repository: https://github.com/chaidiscovery/chai-lab
+    revision: 66c38d1fe5c6756a89ff8596b1dea87d305ec06f
+    required_paths: [README.md, LICENSE, pyproject.toml, examples/predict_structure.py]
+    documentation:
+      - https://github.com/chaidiscovery/chai-lab
+    code_license_source: https://github.com/chaidiscovery/chai-lab/blob/66c38d1fe5c6756a89ff8596b1dea87d305ec06f/LICENSE
+    checkpoint:
+      kind: package_cache
+      locator: official://chai-1
+      auth_environment: [HF_TOKEN]
+      expected_subdir: chai-1
+      acquisition:
+        - Install the pinned repository in its own image.
+        - Set CHAI_DOWNLOADS_DIR to the mounted expected subdir.
+        - Run the official minimal example once with network enabled to materialize weights.
+        - Re-run the same example with network disabled and record every file SHA256.
+      checksum_policy: sha256_after_download
+      license_acceptance_required: true
+    minimum_vram_gib: 48
+    preferred_vram_gib: 80
+    bf16_required: true
+    first_wave: large_memory
+    notes:
+      - V100 is not an approved Chai-1 host because the official package requires CUDA BF16 support.
+      - Repeat 2–3 times because a fixed seed may not imply bitwise reproducibility.

@@ -1,0 +1,44 @@
+schema_version: "1.0"
+status: preregistered
+objective: >-
+  Build a biologically meaningful binder/motif benchmark; do not satisfy the 500-condition
+  gate by padding unrelated monomers, random PDB complexes, duplicate targets or repeated seeds.
+minimum_unique_conditions: 500
+maximum_unique_conditions: 2000
+minimum_holdout_conditions: 100
+minimum_by_task:
+  protein_binder: 250
+  motif_scaffolding: 100
+required_fields:
+  - source_name
+  - source_version
+  - source_uri
+  - source_license
+  - target_id
+  - target_family
+  - length
+  - primary_metric
+task_requirements:
+  protein_binder:
+    - target structure or sequence is resolvable from a frozen source
+    - designed chain and target chain roles are explicit
+    - target family is biological, not merely the PDB entry ID
+    - hotspot residues are present or the no-hotspot protocol is explicit
+  motif_scaffolding:
+    - motif coordinates and residue mapping are resolvable
+    - scaffold length and redesign mask are explicit
+    - the official success metric or an independently reviewed equivalent is frozen
+leakage_keys:
+  - target_id
+  - target_family
+  - sequence_identity_cluster
+  - structure_cluster
+exclusions:
+  - duplicate target under a different seed
+  - same target/family split across public and holdout
+  - synthetic placeholder conditions in a scientific benchmark
+  - entries without resolvable source assets
+  - post-cutoff examples placed in a training-visible split
+review:
+  required_reviewers: [evaluation_lead, domain_scientist, holdout_owner]
+  negative_and_excluded_records_retained: true

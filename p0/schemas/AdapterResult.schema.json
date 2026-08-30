@@ -1,0 +1,212 @@
+{
+  "$defs": {
+    "AdapterCandidate": {
+      "additionalProperties": false,
+      "properties": {
+        "cluster_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Cluster Id"
+        },
+        "failure_tags": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Failure Tags",
+          "type": "array"
+        },
+        "is_unique_success": {
+          "default": false,
+          "title": "Is Unique Success",
+          "type": "boolean"
+        },
+        "score_vector": {
+          "additionalProperties": {
+            "type": "number"
+          },
+          "title": "Score Vector",
+          "type": "object"
+        },
+        "sequence": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Sequence"
+        },
+        "structure_file": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Structure File"
+        }
+      },
+      "title": "AdapterCandidate",
+      "type": "object"
+    },
+    "RunStatus": {
+      "enum": [
+        "planned",
+        "success",
+        "failed",
+        "not_applicable"
+      ],
+      "title": "RunStatus",
+      "type": "string"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "candidates": {
+      "default": [],
+      "items": {
+        "$ref": "#/$defs/AdapterCandidate"
+      },
+      "title": "Candidates",
+      "type": "array"
+    },
+    "energy_wh": {
+      "anyOf": [
+        {
+          "type": "number"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Energy Wh"
+    },
+    "failure_class": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Failure Class"
+    },
+    "gpu_type": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Gpu Type"
+    },
+    "gpu_uuids": {
+      "default": [],
+      "items": {
+        "type": "string"
+      },
+      "title": "Gpu Uuids",
+      "type": "array"
+    },
+    "output_manifest": {
+      "anyOf": [
+        {
+          "format": "path",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Output Manifest"
+    },
+    "peak_vram_mb": {
+      "anyOf": [
+        {
+          "type": "number"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Peak Vram Mb"
+    },
+    "samples_attempted": {
+      "default": 0,
+      "title": "Samples Attempted",
+      "type": "integer"
+    },
+    "samples_succeeded": {
+      "default": 0,
+      "title": "Samples Succeeded",
+      "type": "integer"
+    },
+    "status": {
+      "$ref": "#/$defs/RunStatus"
+    },
+    "stderr_tail": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Stderr Tail"
+    },
+    "trajectory_files": {
+      "default": [],
+      "items": {
+        "type": "string"
+      },
+      "title": "Trajectory Files",
+      "type": "array"
+    },
+    "trajectory_state_counts": {
+      "additionalProperties": {
+        "type": "integer"
+      },
+      "title": "Trajectory State Counts",
+      "type": "object"
+    },
+    "unique_successes": {
+      "default": 0,
+      "title": "Unique Successes",
+      "type": "integer"
+    },
+    "usable_labels": {
+      "default": 0,
+      "title": "Usable Labels",
+      "type": "integer"
+    }
+  },
+  "required": [
+    "status"
+  ],
+  "title": "AdapterResult",
+  "type": "object"
+}

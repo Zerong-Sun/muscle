@@ -195,6 +195,7 @@ def freeze_benchmark(
     minimum: int = 500,
     maximum: int = 2000,
     holdout_minimum: int = 100,
+    minimum_by_task: dict[str, int] | None = None,
 ) -> SplitManifest:
     if not minimum <= len(conditions) <= maximum:
         raise ValueError(f"benchmark must contain {minimum}-{maximum} unique conditions")
@@ -202,6 +203,16 @@ def freeze_benchmark(
         raise ValueError("holdout ciphertext URI must be an external object URI")
     if not source_snapshots:
         raise ValueError("at least one pinned source snapshot is required")
+    task_counts: dict[str, int] = defaultdict(int)
+    for condition in conditions:
+        task_counts[str(condition.task_type)] += 1
+    missing_task_counts = {
+        task: minimum_count - task_counts.get(task, 0)
+        for task, minimum_count in (minimum_by_task or {}).items()
+        if task_counts.get(task, 0) < minimum_count
+    }
+    if missing_task_counts:
+        raise ValueError(f"benchmark task minimums are not met: {missing_task_counts}")
     outputs = (public_output, manifest_output, sealed_holdout_output)
     if len({path.resolve() for path in outputs}) != len(outputs):
         raise ValueError("benchmark outputs must be three distinct paths")

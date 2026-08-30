@@ -14,9 +14,25 @@ variable "image_id" {
 }
 
 variable "instance_type" {
-  description = "Approved 4x96GB instance type"
+  description = "Approved V100-32GB or 80/96GB GPU instance type"
   type        = string
   default     = "PNV6.16XLARGE640"
+}
+
+variable "instance_charge_type" {
+  description = "POSTPAID_BY_HOUR for pilots or PREPAID after a capacity decision"
+  type        = string
+  default     = "POSTPAID_BY_HOUR"
+  validation {
+    condition     = contains(["POSTPAID_BY_HOUR", "PREPAID"], var.instance_charge_type)
+    error_message = "instance_charge_type must be POSTPAID_BY_HOUR or PREPAID."
+  }
+}
+
+variable "prepaid_period_months" {
+  description = "Used only when instance_charge_type is PREPAID"
+  type        = number
+  default     = 1
 }
 
 variable "ssh_key_name" {

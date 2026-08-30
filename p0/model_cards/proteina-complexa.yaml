@@ -3,7 +3,7 @@ model_name: proteina-complexa
 role: teacher
 version: "1.1.0"
 repository: https://github.com/NVIDIA-BioNeMo/Proteina-Complexa
-commit: null
+commit: 54058860d43444c7289873f77d3e50b5b02348cd
 checkpoint_uri: ngc://models/nvidia/proteina_complexa
 checkpoint_sha256: null
 container_digest: null

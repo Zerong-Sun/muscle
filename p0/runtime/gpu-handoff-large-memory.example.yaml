@@ -1,0 +1,26 @@
+schema_version: "1.0"
+profile_name: replace-with-rental-id
+provider: tencent
+region: ap-beijing
+instance_type: replace-with-4x80gb-instance
+billing_mode: on_demand
+hourly_instance_price_rmb: null
+expected_gpu_count: 4
+allowed_gpu_name_patterns: [A100, H100, H800, H20, "96GB"]
+minimum_gpu_memory_mib: 80000
+minimum_driver_major: 550
+minimum_host_memory_gib: 256
+minimum_work_disk_free_gib: 1500
+work_dir: /mnt/muscle
+checkpoint_dir: /mnt/muscle/checkpoints
+cache_dir: /mnt/muscle/cache
+required_models:
+  - ligandmpnn
+  - dplm2-650m
+  - rfd3
+  - bioemu-v1.2
+  - proteina-complexa
+  - protenix-v2
+  - chai-1
+require_docker: true
+require_nvidia_container_runtime: true

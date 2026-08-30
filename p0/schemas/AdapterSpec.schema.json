@@ -1,0 +1,71 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "environment": {
+      "additionalProperties": {
+        "type": "string"
+      },
+      "title": "Environment",
+      "type": "object"
+    },
+    "environment_from_host": {
+      "default": [],
+      "items": {
+        "type": "string"
+      },
+      "title": "Environment From Host",
+      "type": "array"
+    },
+    "executable": {
+      "default": [
+        "/opt/muscle-adapter"
+      ],
+      "items": {
+        "type": "string"
+      },
+      "title": "Executable",
+      "type": "array"
+    },
+    "image": {
+      "title": "Image",
+      "type": "string"
+    },
+    "image_digest": {
+      "anyOf": [
+        {
+          "pattern": "^sha256:[0-9a-f]{64}$",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Image Digest"
+    },
+    "model_name": {
+      "title": "Model Name",
+      "type": "string"
+    },
+    "mounts": {
+      "default": [],
+      "items": {
+        "type": "string"
+      },
+      "title": "Mounts",
+      "type": "array"
+    },
+    "timeout_seconds": {
+      "default": 43200,
+      "minimum": 1,
+      "title": "Timeout Seconds",
+      "type": "integer"
+    }
+  },
+  "required": [
+    "model_name",
+    "image"
+  ],
+  "title": "AdapterSpec",
+  "type": "object"
+}

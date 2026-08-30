@@ -5,13 +5,42 @@ checkpoint、原始 trajectory、运行输出、云凭据、holdout 明文和解
 
 ## 快速开始
 
+GPU 采购前先执行完整发布审计：
+
+```bash
+infra/p0/pre-gpu-release-check.sh
+```
+
+该脚本验证代码、类型、测试覆盖率、模型资料目录、两档 handoff、三阶段计划和 Gate 报告；Gate
+因缺少真实权重/GPU 而返回 FAIL 是当前预期状态，不会被误报为工程测试失败。
+
 ```bash
 python3.11 -m venv .venv
 .venv/bin/pip install -e '.[dev]'
 .venv/bin/muscle-p0 registry validate
 .venv/bin/muscle-p0 doctor
 .venv/bin/muscle-p0 registry export-schema
+.venv/bin/muscle-p0 materials validate
+.venv/bin/muscle-p0 runtime preflight \
+  --profile p0/runtime/gpu-handoff.example.yaml --level repo
 ```
+
+## GPU 到手后的入口
+
+先把 [V100 或大显存 handoff 模板](runtime/README.md)复制到未跟踪的
+`p0/private/gpu-handoff.yaml`，再运行：
+
+```bash
+infra/p0/prepare-gpu-host.sh p0/private/gpu-handoff.yaml
+muscle-p0 materials plan
+# 完成 checkpoint/license/image/benchmark freeze 后：
+muscle-p0 runtime preflight --profile p0/private/gpu-handoff.yaml --level launch
+infra/p0/run-first-wave.sh p0/private/gpu-handoff.yaml
+```
+
+固定模型源码和 checkpoint 获取说明见 [materials/models.yaml](materials/models.yaml)；首期按
+`wave00-v100-interface → wave01-large-memory-smoke → wave02-repeatability-throughput` 推进。
+V100 只批准 wave 00；Chai-1 和 Complexa/长 complex 使用 80GB-class。
 
 全新工作目录复现可使用已提交的 `uv.lock`：`uv sync --extra dev --locked`。
 
@@ -47,8 +76,9 @@ Benchmark source 已固定到 Git commit，可重复抓取和解析：
 固定的 Complexa + MotifBench 公共源当前产生 74 个去重 conditions；必须从经审计 RCSB manifest
 补足至少 500 个，工具才允许 freeze。不得用 seed 或重复任务补齐。
 
-真实执行前必须把七张卡片的 `commit`、`checkpoint_sha256`、`container_digest`、许可快照
-和训练 cutoff 替换为实测值，并把 adapter image 固定到 `sha256` digest。
+七个官方 Git commit 已于 2026-08-31 固定并验证。真实执行前仍必须把七张卡片的
+`checkpoint_sha256`、`container_digest`、许可快照和训练 cutoff 替换为下载/审核实测值，
+并把 adapter image 固定到 `sha256` digest。
 
 ## Holdout
 

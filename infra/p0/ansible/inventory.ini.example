@@ -1,2 +1,2 @@
 [gpu]
-muscle-p0 ansible_host=REPLACE_WITH_TERRAFORM_OUTPUT ansible_user=ubuntu work_disk_device=/dev/vdb enable_cos_sync=false
+muscle-p0 ansible_host=REPLACE_WITH_TERRAFORM_OUTPUT ansible_user=ubuntu work_disk_device=/dev/vdb enable_cos_sync=false minimum_gpu_count=4 minimum_gpu_memory_mb=32000 minimum_driver_major=525 minimum_work_disk_bytes=1900000000000

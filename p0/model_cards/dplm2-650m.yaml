@@ -3,7 +3,7 @@ model_name: dplm2-650m
 role: teacher
 version: 650m
 repository: https://github.com/bytedance/dplm
-commit: null
+commit: 8a2e15e53416b4536f03f79ad1f6f6a9cbd5e19d
 checkpoint_uri: hf://airkingbd/dplm2_650m
 checkpoint_sha256: null
 container_digest: null

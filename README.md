@@ -25,6 +25,9 @@ Muscle 是一个面向下一代蛋白质设计模型的研发规划仓库。目�
 
 - [Route 03–10 创新项目路线图（当前决策入口）](prd/09-Route03至10创新项目路线图.md)
 - [Route 03–10 研发时间、资源与里程碑执行规划](prd/10-Route03至10研发时间资源与里程碑规划.md)
+- [Route 03–10 V100 资源、成本、收益与实验项目预算](prd/11-V100资源成本收益与实验项目预算.md)
+- [GPU 到手即运行：前置任务、部署与首期执行规划](prd/12-GPU到手即运行前置任务与首期执行规划.md)
+- [明日 GPU 上线前发布审计与执行清单](prd/13-明日GPU上线前发布审计与执行清单.md)
 - [Teacher 模型、Baseline 与独立裁判注册表](prd/08-Teacher模型与Baseline注册表.md)
 - [路线选择矩阵](prd/01-路线选择矩阵.md)
 - [统一评估框架](prd/02-统一评估框架.md)
@@ -41,8 +44,12 @@ Muscle 是一个面向下一代蛋白质设计模型的研发规划仓库。目�
 七模型命令适配器、pilot 计划与恢复、DuckDB/Parquet 成本台账、腾讯云部署模板和证据报告。
 入口见 [P0 README](p0/README.md)。
 
-当前模型 commit、checkpoint、容器 digest 和真实 GPU pilot 尚未由云端环境冻结，因此 Gate T 必须
-保持 `NEEDS_REVIEW`；本地 mock 结果不会计入 Gate。
+当前代码 commit 已冻结，但 checkpoint、容器 digest、许可快照、完整 benchmark 和真实 GPU pilot
+尚未由云端环境冻结，因此 Gate T 必须保持预期的 `FAIL`；本地 mock 结果不会计入 Gate。
+
+七个官方模型代码 commit、checkpoint 获取入口、V100/80GB 分波次配置、GPU handoff profile、
+repo/host/launch 三层 preflight 与一键准备/首期运行脚本已经版本化。租到 GPU 后的入口见
+[GPU 到手即运行规划](prd/12-GPU到手即运行前置任务与首期执行规划.md)。
 
 原有规划文档和 Route 00–02 目录保留在仓库中，作为本轮拆分与收敛的历史输入，不代表当前执行范围。
 

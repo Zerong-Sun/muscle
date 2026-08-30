@@ -1,0 +1,27 @@
+schema_version: "1.0"
+status: template
+target_id: null
+target_family: null
+task_type: enzyme | protein_binder | small_molecule_binder | motif_scaffolding
+sequence_or_structure_uri: null
+source_version: null
+source_license: null
+target_length: null
+partner_or_ligand: null
+hotspot_or_active_site_residues: []
+assay:
+  primary_readout: null
+  orthogonal_confirmation: null
+  positive_control: null
+  negative_control: null
+  plate_capacity: 96
+  turnaround_days: null
+  all_in_cost_per_construct_rmb: null
+  build_failure_policy: retain_and_report
+holdout:
+  training_family_excluded: true
+  selection_blinded: true
+approval:
+  domain_scientist: null
+  evaluation_lead: null
+  wet_lab_lead: null

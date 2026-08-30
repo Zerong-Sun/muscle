@@ -1,0 +1,82 @@
+schema_version: "1.0"
+updated_at: "2026-08-31"
+policy: A task is done only when its evidence path exists and passes its validator.
+tasks:
+  - id: repo-ci
+    status: done
+    blocking: true
+    evidence: [tests, .github/workflows/p0-ci.yml]
+    validator: pytest + ruff + mypy
+  - id: model-code-freeze
+    status: done
+    blocking: true
+    evidence: [p0/materials/models.yaml, p0/evidence/model-source-verification.json]
+    validator: muscle-p0 materials validate
+  - id: interface-schemas
+    status: done
+    blocking: true
+    evidence: [p0/schemas/index.json]
+    validator: muscle-p0 registry export-schema
+  - id: staged-wave-plans
+    status: done
+    blocking: true
+    evidence:
+      - p0/pilot/wave00-v100-interface.yaml
+      - p0/pilot/wave01-large-memory-smoke.yaml
+      - p0/pilot/wave02-repeatability-throughput.yaml
+    validator: muscle-p0 runtime preflight --level repo
+  - id: scientific-primary-task
+    status: provisional_default_pending_owner_signoff
+    blocking: true
+    evidence: [p0/experiments/primary-task.yaml]
+    validator: signed TaskCard
+  - id: benchmark-curation
+    status: pending_domain_review
+    blocking: true
+    evidence: [p0/benchmarks/curation-policy.yaml]
+    validator: 500-2000 unique conditions; binder>=250; motif>=100
+  - id: holdout-owner-and-key
+    status: pending_owner
+    blocking: true
+    evidence: []
+    validator: benchmark freeze + audit; private age key remains off host
+  - id: commercial-use-boundary
+    status: pending_owner_decision
+    blocking: true
+    evidence: [p0/licenses/index.yaml]
+    validator: dated reviewer-signed model license snapshots
+  - id: gpu-handoff
+    status: pending_gpu_rental
+    blocking: true
+    evidence: [p0/runtime/gpu-handoff.example.yaml]
+    validator: muscle-p0 runtime profile-validate
+  - id: gpu-host
+    status: pending_gpu_rental
+    blocking: true
+    evidence: []
+    validator: muscle-p0 runtime preflight --level host
+  - id: checkpoints
+    status: pending_gpu_or_download_host
+    blocking: true
+    evidence: []
+    validator: muscle-p0 materials hash-checkpoint for every required model
+  - id: model-specific-images
+    status: pending_gpu_or_build_host
+    blocking: true
+    evidence: [infra/p0/adapters/README.md]
+    validator: digest-pinned image and model-card digest agree
+  - id: launch-readiness
+    status: pending_external_dependencies
+    blocking: true
+    evidence: []
+    validator: muscle-p0 runtime preflight --level launch
+  - id: real-wave00
+    status: pending_launch_readiness
+    blocking: true
+    evidence: []
+    validator: zero silent failures; complete lineage; resume is idempotent
+  - id: gate-t
+    status: fail_expected
+    blocking: true
+    evidence: [p0/evidence/gate-t.json]
+    validator: muscle-p0 gate evaluate

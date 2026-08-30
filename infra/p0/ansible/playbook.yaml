@@ -6,6 +6,10 @@
     nvidia_container_keyring: /usr/share/keyrings/nvidia-container-toolkit-keyring.gpg
     work_disk_device: /dev/vdb
     enable_cos_sync: false
+    minimum_gpu_count: 4
+    minimum_gpu_memory_mb: 32000
+    minimum_driver_major: 525
+    minimum_work_disk_bytes: 1900000000000
   tasks:
     - name: Require x86_64 Ubuntu 22.04
       ansible.builtin.assert:
@@ -47,11 +51,11 @@
       register: work_disk
       changed_when: false
 
-    - name: Require explicit unmounted 2TB-class block device
+    - name: Require explicit unmounted work block device
       ansible.builtin.assert:
         that:
           - work_disk_device not in ['/dev/sda', '/dev/vda', '/dev/nvme0n1']
-          - (work_disk.stdout.split()[0] | int) >= 1900000000000
+          - (work_disk.stdout.split()[0] | int) >= (minimum_work_disk_bytes | int)
           - work_disk.stdout.split()[1] == 'disk'
           - work_disk.stdout.split() | length == 2
         fail_msg: "Refusing to format an unexpected, small, or mounted work disk."
@@ -177,24 +181,25 @@
         daemon_reload: true
       when: enable_cos_sync | bool
 
-    - name: Verify NVIDIA driver is at least 550
+    - name: Verify NVIDIA driver meets the selected profile
       ansible.builtin.shell: >-
         set -o pipefail && nvidia-smi --query-gpu=driver_version --format=csv,noheader |
-        awk -F. '($1 < 550) { exit 1 }'
+        awk -F. -v minimum={{ minimum_driver_major | int }} '($1 < minimum) { exit 1 }'
       args:
         executable: /bin/bash
       changed_when: false
 
-    - name: Verify every GPU has at least 80GB memory
+    - name: Verify every GPU meets the selected memory tier
       ansible.builtin.shell: >-
         set -o pipefail && nvidia-smi --query-gpu=memory.total --format=csv,noheader,nounits |
-        awk '($1 < 80000) { exit 1 }'
+        awk -v minimum={{ minimum_gpu_memory_mb | int }} '($1 < minimum) { exit 1 }'
       args:
         executable: /bin/bash
       changed_when: false
 
-    - name: Verify at least four GPUs are visible
-      ansible.builtin.shell: test "$(nvidia-smi --list-gpus | wc -l)" -ge 4
+    - name: Verify the selected GPU count is visible
+      ansible.builtin.shell: >-
+        test "$(nvidia-smi --list-gpus | wc -l)" -ge {{ minimum_gpu_count | int }}
       changed_when: false
 
   handlers:

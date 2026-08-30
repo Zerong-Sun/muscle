@@ -5,7 +5,7 @@ import platform
 import shutil
 import subprocess
 from pathlib import Path
-from typing import Annotated
+from typing import Annotated, Literal
 
 import typer
 
@@ -19,10 +19,17 @@ from .benchmark import (
 )
 from .evidence import write_evidence_index, write_supporting_evidence
 from .gate import evaluate_gate, render_markdown, write_gate_outputs
-from .io import load_jsonl, load_yaml, write_jsonl
+from .io import load_jsonl, load_yaml, write_json, write_jsonl
 from .ledger import write_ledger_outputs
+from .materials import (
+    acquisition_plan,
+    checkpoint_inventory,
+    fetch_material_code,
+    validate_material_catalog,
+)
 from .models import BenchmarkCondition, GateDecision
 from .pilot import expand_matrix, read_plan, run_plan, write_plan
+from .preflight import load_runtime_profile, run_preflight
 from .registry import export_schemas, load_cards, validate_registry
 from .sources import fetch_git_sources, ingest_sources, load_source_specs, write_fetch_report
 
@@ -32,11 +39,15 @@ benchmark_app = typer.Typer(help="Benchmark v1 build, freeze and audit")
 pilot_app = typer.Typer(help="Pilot planning and execution")
 ledger_app = typer.Typer(help="Cost and throughput ledger")
 gate_app = typer.Typer(help="Gate T evaluation and reporting")
+materials_app = typer.Typer(help="Pinned model code and checkpoint acquisition catalog")
+runtime_app = typer.Typer(help="GPU handoff profile and strict preflight checks")
 app.add_typer(registry_app, name="registry")
 app.add_typer(benchmark_app, name="benchmark")
 app.add_typer(pilot_app, name="pilot")
 app.add_typer(ledger_app, name="ledger")
 app.add_typer(gate_app, name="gate")
+app.add_typer(materials_app, name="materials")
+app.add_typer(runtime_app, name="runtime")
 
 
 def _root() -> Path:
@@ -83,6 +94,73 @@ def doctor(root: Annotated[Path, typer.Option()] = Path(".")) -> None:
             "adapters": adapters,
         }
     )
+
+
+@materials_app.command("validate")
+def materials_validate(
+    catalog: Annotated[Path, typer.Option()] = Path("p0/materials/models.yaml"),
+    cards_dir: Annotated[Path, typer.Option()] = Path("p0/model_cards"),
+) -> None:
+    """Validate pinned code/checkpoint metadata against model cards."""
+    report = validate_material_catalog(catalog, cards_dir)
+    _print(report)
+    if not report["valid"]:
+        raise typer.Exit(1)
+
+
+@materials_app.command("plan")
+def materials_plan(
+    catalog: Annotated[Path, typer.Option()] = Path("p0/materials/models.yaml"),
+) -> None:
+    """Print checkpoint acquisition steps without downloading assets or secrets."""
+    _print(acquisition_plan(catalog))
+
+
+@materials_app.command("fetch-code")
+def materials_fetch_code(
+    catalog: Annotated[Path, typer.Option()] = Path("p0/materials/models.yaml"),
+    cache_dir: Annotated[Path, typer.Option()] = Path("outputs/p0/model-code"),
+    report: Annotated[Path, typer.Option()] = Path("outputs/p0/materials/code-fetch.json"),
+) -> None:
+    """Fetch every official repository at its exact reviewed Git revision."""
+    fetched = fetch_material_code(catalog, cache_dir)
+    write_json(report, {"models": fetched}, overwrite=True)
+    _print({"models": fetched, "report": str(report)})
+
+
+@materials_app.command("hash-checkpoint")
+def materials_hash_checkpoint(
+    path: Annotated[Path, typer.Option()],
+    output: Annotated[Path | None, typer.Option()] = None,
+) -> None:
+    """Hash every checkpoint file and produce a deterministic aggregate digest."""
+    report = checkpoint_inventory(path)
+    if output is not None:
+        write_json(output, report, overwrite=True)
+    _print(report)
+
+
+@runtime_app.command("profile-validate")
+def runtime_profile_validate(
+    profile: Annotated[Path, typer.Option()] = Path("p0/runtime/gpu-handoff.example.yaml"),
+) -> None:
+    """Validate the non-secret GPU handoff profile."""
+    _print(load_runtime_profile(profile).model_dump(mode="json"))
+
+
+@runtime_app.command("preflight")
+def runtime_preflight(
+    profile: Annotated[Path, typer.Option()],
+    level: Annotated[Literal["repo", "host", "launch"], typer.Option()] = "repo",
+    root: Annotated[Path, typer.Option()] = Path("."),
+    output: Annotated[Path, typer.Option()] = Path("outputs/p0/runtime/preflight.json"),
+) -> None:
+    """Run repo-only, host, or strict launch readiness checks."""
+    report = run_preflight(root, load_runtime_profile(profile), level)
+    write_json(output, report, overwrite=True)
+    _print(report)
+    if report["status"] != "pass":
+        raise typer.Exit(2)
 
 
 @registry_app.command("validate")
@@ -180,6 +258,9 @@ def benchmark_freeze(
         if card.training_data_cutoff is not None
     ]
     latest_training_cutoff = max(cutoffs) if cutoffs else None
+    minimum_by_task = {
+        str(key): int(value) for key, value in sources.get("minimum_by_task", {}).items()
+    }
     manifest = freeze_benchmark(
         conditions,
         public_output=public_output,
@@ -189,6 +270,7 @@ def benchmark_freeze(
         age_recipient=age_recipient,
         source_snapshots=snapshots,
         latest_training_cutoff=latest_training_cutoff,
+        minimum_by_task=minimum_by_task,
     )
     _print(manifest.model_dump(mode="json"))
 
@@ -210,6 +292,7 @@ def pilot_plan(
     cards_dir: Annotated[Path, typer.Option()] = Path("p0/model_cards"),
     matrix_path: Annotated[Path, typer.Option()] = Path("p0/pilot/matrix.yaml"),
     output: Annotated[Path, typer.Option()] = Path("outputs/p0/pilot/plan.jsonl"),
+    gpu_count: Annotated[int | None, typer.Option(min=1)] = None,
 ) -> None:
     cards = load_cards(cards_dir)
     conditions = [
@@ -217,7 +300,10 @@ def pilot_plan(
         for value in load_jsonl(conditions_path, BenchmarkCondition)
         if isinstance(value, BenchmarkCondition)
     ]
-    cases = expand_matrix(cards, conditions, load_yaml(matrix_path))
+    matrix = load_yaml(matrix_path)
+    if gpu_count is not None:
+        matrix["gpu_count"] = gpu_count
+    cases = expand_matrix(cards, conditions, matrix)
     write_plan(output, cases)
     _print({"cases": len(cases), "output": str(output)})
 

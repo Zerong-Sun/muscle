@@ -166,3 +166,18 @@ def test_freeze_preflights_all_outputs_before_encryption(
             source_snapshots={"fixture": "a" * 40},
         )
     assert not called
+
+
+def test_freeze_enforces_preregistered_task_minimums(tmp_path: Path) -> None:
+    records = [condition(index) for index in range(500)]
+    with pytest.raises(ValueError, match="task minimums"):
+        freeze_benchmark(
+            records,
+            public_output=tmp_path / "public.jsonl",
+            manifest_output=tmp_path / "manifest.json",
+            sealed_holdout_output=tmp_path / "holdout.age",
+            holdout_ciphertext_uri="cos://private/holdout.age",
+            age_recipient="age1fixture",
+            source_snapshots={"fixture": "a" * 40},
+            minimum_by_task={"protein_binder": 300, "motif_scaffolding": 300},
+        )

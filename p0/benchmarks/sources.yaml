@@ -3,6 +3,9 @@ version: v1
 minimum_conditions: 500
 maximum_conditions: 2000
 minimum_holdout_conditions: 100
+minimum_by_task:
+  protein_binder: 250
+  motif_scaffolding: 100
 primary_task: protein_binder
 transfer_task: motif_scaffolding
 sources:

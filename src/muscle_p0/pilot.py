@@ -48,31 +48,44 @@ class PilotCase(BaseModel):
         return self
 
 
+class PilotMatrix(BaseModel):
+    model_config = ConfigDict(extra="forbid", frozen=True)
+
+    models: tuple[str, ...] = ()
+    task_types: tuple[TaskType, ...] = ()
+    batch_sizes: tuple[int, ...] = (1, 4, 16)
+    seeds: tuple[int, ...] = (11, 22, 33)
+    cache_modes: tuple[str, ...] = ("cold", "warm")
+    gpu_count: int = Field(default=1, ge=1)
+    required_length_buckets: dict[str, tuple[int | str, ...]] = Field(default_factory=dict)
+    purpose: str | None = None
+    maximum_wall_hours: int | None = Field(default=None, ge=1)
+    gate_use: str | None = None
+
+
 def expand_matrix(
     cards: list[ModelCard],
     conditions: list[BenchmarkCondition],
     matrix: dict[str, Any],
 ) -> list[PilotCase]:
+    parsed = PilotMatrix.model_validate(matrix)
     available_models = {card.model_name for card in cards}
-    selected_models = set(matrix.get("models") or available_models)
+    selected_models = set(parsed.models or available_models)
     unknown_models = sorted(selected_models - available_models)
     if unknown_models:
         raise ValueError(f"pilot matrix references unknown models: {unknown_models}")
-    selected_tasks = {str(value) for value in matrix.get("task_types") or []}
+    selected_tasks = {str(value) for value in parsed.task_types}
     unknown_tasks = sorted(selected_tasks - {task.value for task in TaskType})
     if unknown_tasks:
         raise ValueError(f"pilot matrix references unknown task types: {unknown_tasks}")
-    seeds = tuple(int(value) for value in matrix.get("seeds", [11, 22, 33]))
-    batches = tuple(int(value) for value in matrix.get("batch_sizes", [1, 4, 16]))
-    cache_values = tuple(str(value) for value in matrix.get("cache_modes", ["cold", "warm"]))
-    if not set(cache_values).issubset({"cold", "warm"}):
-        raise ValueError(f"unsupported cache modes: {cache_values}")
+    seeds = parsed.seeds
+    batches = parsed.batch_sizes
+    if not set(parsed.cache_modes).issubset({"cold", "warm"}):
+        raise ValueError(f"unsupported cache modes: {parsed.cache_modes}")
     cache_modes = tuple(
-        cast(Literal["cold", "warm"], value) for value in cache_values
+        cast(Literal["cold", "warm"], value) for value in parsed.cache_modes
     )
-    gpu_count = int(matrix.get("gpu_count", 1))
-    if gpu_count < 1:
-        raise ValueError("gpu_count must be at least one")
+    gpu_count = parsed.gpu_count
     condition_by_id = {condition.condition_id: condition for condition in conditions}
     cases: list[PilotCase] = []
     for card in sorted(cards, key=lambda value: value.model_name):

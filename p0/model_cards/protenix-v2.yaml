@@ -3,7 +3,7 @@ model_name: protenix-v2
 role: judge
 version: v2
 repository: https://github.com/bytedance/Protenix
-commit: null
+commit: 4c355be4553512f72453ecbfb65e69f4c35d1413
 checkpoint_uri: official://protenix-v2
 checkpoint_sha256: null
 container_digest: null

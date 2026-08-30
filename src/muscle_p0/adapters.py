@@ -6,7 +6,7 @@ import re
 import subprocess
 from abc import ABC, abstractmethod
 from pathlib import Path
-from typing import Any
+from typing import Any, Literal, cast
 
 from pydantic import BaseModel, ConfigDict, Field
 
@@ -76,6 +76,15 @@ class AdapterCandidate(BaseModel):
     failure_tags: tuple[str, ...] = ()
     cluster_id: str | None = None
     is_unique_success: bool = False
+
+
+class AdapterInput(BaseModel):
+    model_config = ConfigDict(extra="forbid", frozen=True)
+
+    condition: BenchmarkCondition
+    batch_size: int = Field(ge=1)
+    seed: int
+    cache_mode: Literal["cold", "warm"]
 
 
 class AdapterResult(BaseModel):
@@ -191,16 +200,17 @@ class CommandAdapter(ModelAdapter):
                 gpu_uuids=gpu_uuids,
             )
         input_path = work_dir / "input.json"
+        adapter_input = AdapterInput(
+            condition=condition,
+            batch_size=batch_size,
+            seed=seed,
+            cache_mode=cast(Literal["cold", "warm"], cache_mode),
+        )
         input_path.write_text(
             json.dumps(
-                {
-                    "condition": condition.model_dump(
-                        mode="json", exclude_none=True, exclude_computed_fields=True
-                    ),
-                    "batch_size": batch_size,
-                    "seed": seed,
-                    "cache_mode": cache_mode,
-                },
+                adapter_input.model_dump(
+                    mode="json", exclude_none=True, exclude_computed_fields=True
+                ),
                 indent=2,
                 ensure_ascii=False,
             )

@@ -22,12 +22,12 @@
     },
     {
       "path": "p0/evidence/gate-t.json",
-      "sha256": "702aa6f5770c3e31befc3b5a72db330b64afe8ed0f271f96c79a81a6447c96b4",
-      "size_bytes": 11731
+      "sha256": "19ce98a3599f55ed453d5769e93a7b50bc3ac4b7ff031db0b80f8781e317baf0",
+      "size_bytes": 11402
     },
     {
       "path": "p0/evidence/gate-t.md",
-      "sha256": "f2b24aab80bdcbf606ad73a62b4086ab8a5deef83850a45aa59fc6aa082142e3",
+      "sha256": "c52800536316ae300d7bef388ce04f9181048e4ab488196b7eb10d37e504d19d",
       "size_bytes": 2435
     },
     {
@@ -47,8 +47,13 @@
     },
     {
       "path": "p0/evidence/model-registry.json",
-      "sha256": "687984803be3a888a183b6eacec8734756fe4edb0c632b40b54546719b3a9015",
-      "size_bytes": 10703
+      "sha256": "bad981074442de3c3e1d528fcbc1673b7933f64f20fd30d72a4199d8ca506e1d",
+      "size_bytes": 11123
+    },
+    {
+      "path": "p0/evidence/model-source-verification.json",
+      "sha256": "a6feeddd2be6ced17d0440a1f5557ace54ee7a5b730760e2024f8a3e1bcf7a17",
+      "size_bytes": 821
     },
     {
       "path": "p0/evidence/repeatability-report.json",
@@ -57,8 +62,8 @@
     },
     {
       "path": "p0/evidence/verification-report.md",
-      "sha256": "22e2a3f400add6db3d877ac2810b754cd39a2b7681ee5ff5cda08ee3dde2d55f",
-      "size_bytes": 3954
+      "sha256": "d5ea45537228087425b93ad56740618db2fe03b9f3099218a0e1fe0e3a47e0ec",
+      "size_bytes": 5022
     }
   ]
 }

@@ -62,6 +62,8 @@ def validate_registry(cards_dir: Path) -> dict[str, Any]:
 
 
 def export_schemas(output_dir: Path) -> list[Path]:
+    from .adapters import AdapterInput, AdapterResult, AdapterSpec
+    from .materials import MaterialCatalog
     from .models import (
         ArtifactRef,
         BenchmarkCondition,
@@ -74,6 +76,8 @@ def export_schemas(output_dir: Path) -> list[Path]:
         SplitManifest,
         TrajectoryRecord,
     )
+    from .pilot import PilotMatrix
+    from .preflight import RuntimeProfile
 
     model_types = (
         ModelCard,
@@ -87,6 +91,12 @@ def export_schemas(output_dir: Path) -> list[Path]:
         ArtifactRef,
         CostEvent,
         GateDecision,
+        AdapterInput,
+        AdapterResult,
+        AdapterSpec,
+        MaterialCatalog,
+        RuntimeProfile,
+        PilotMatrix,
     )
     output_dir.mkdir(parents=True, exist_ok=True)
     outputs: list[Path] = []

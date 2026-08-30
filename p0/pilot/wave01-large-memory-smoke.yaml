@@ -1,0 +1,11 @@
+models: [proteina-complexa, protenix-v2, chai-1, rfd3]
+task_types: [monomer, complex, protein_binder, motif_scaffolding, ligand_smoke]
+batch_sizes: [1]
+seeds: [11]
+cache_modes: [cold]
+gpu_count: 4
+purpose: >-
+  Validate long-context generators and both frozen independent judges on 80GB-class
+  hardware after wave 00 has proven the host runner and artifact contract.
+maximum_wall_hours: 24
+gate_use: real smoke evidence after license/image/checkpoint freeze

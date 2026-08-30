@@ -39,30 +39,37 @@ resource "tencentcloud_security_group_rule" "egress" {
 }
 
 resource "tencentcloud_instance" "p0" {
-  instance_name                           = var.project_name
-  availability_zone                       = var.availability_zone
-  image_id                                = var.image_id
-  instance_type                           = var.instance_type
-  instance_charge_type                    = "PREPAID"
-  instance_charge_type_prepaid_period     = 1
-  instance_charge_type_prepaid_renew_flag = "NOTIFY_AND_MANUAL_RENEW"
-  system_disk_type                        = "CLOUD_SSD"
-  system_disk_size                        = 200
-  vpc_id                                  = tencentcloud_vpc.p0.id
-  subnet_id                               = tencentcloud_subnet.p0.id
-  orderly_security_groups                 = [tencentcloud_security_group.p0.id]
-  key_name                                = var.ssh_key_name
-  allocate_public_ip                      = true
-  internet_max_bandwidth_out              = 20
-  internet_charge_type                    = "TRAFFIC_POSTPAID_BY_HOUR"
-  user_data_raw                           = file("${path.module}/cloud-init.yaml")
-  tags                                    = { project = var.project_name, phase = "p0" }
+  instance_name        = var.project_name
+  availability_zone    = var.availability_zone
+  image_id             = var.image_id
+  instance_type        = var.instance_type
+  instance_charge_type = var.instance_charge_type
+  instance_charge_type_prepaid_period = (
+    var.instance_charge_type == "PREPAID" ? var.prepaid_period_months : null
+  )
+  instance_charge_type_prepaid_renew_flag = (
+    var.instance_charge_type == "PREPAID" ? "NOTIFY_AND_MANUAL_RENEW" : null
+  )
+  system_disk_type           = "CLOUD_SSD"
+  system_disk_size           = 200
+  vpc_id                     = tencentcloud_vpc.p0.id
+  subnet_id                  = tencentcloud_subnet.p0.id
+  orderly_security_groups    = [tencentcloud_security_group.p0.id]
+  key_name                   = var.ssh_key_name
+  allocate_public_ip         = true
+  internet_max_bandwidth_out = 20
+  internet_charge_type       = "TRAFFIC_POSTPAID_BY_HOUR"
+  user_data_raw              = file("${path.module}/cloud-init.yaml")
+  tags                       = { project = var.project_name, phase = "p0" }
 
   lifecycle {
     prevent_destroy = true
     precondition {
-      condition     = can(regex("(PNV6|A100|H100|H800|H20)", upper(var.instance_type)))
-      error_message = "The selected instance type is not an approved 80/96GB GPU family."
+      condition = can(regex(
+        "(PNV6|A100|H100|H800|H20|GN10XP|GN6E)",
+        upper(var.instance_type)
+      ))
+      error_message = "The selected instance is not an approved V100-32GB or 80/96GB family."
     }
   }
 }

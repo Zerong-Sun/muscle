@@ -1,0 +1,11 @@
+models: [ligandmpnn, dplm2-650m, rfd3, bioemu-v1.2]
+task_types: [monomer, complex, protein_binder, motif_scaffolding, ligand_smoke]
+batch_sizes: [1]
+seeds: [11]
+cache_modes: [cold]
+gpu_count: 4
+purpose: >-
+  Validate the real container interface, GPU visibility, lineage, checkpoint mounts,
+  output normalization and failure classification on V100-compatible short workloads.
+maximum_wall_hours: 12
+gate_use: engineering-only; does not by itself pass Gate T

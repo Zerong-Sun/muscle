@@ -1,0 +1,18 @@
+models:
+  - ligandmpnn
+  - dplm2-650m
+  - rfd3
+  - bioemu-v1.2
+  - proteina-complexa
+  - protenix-v2
+  - chai-1
+task_types: [monomer, complex, protein_binder, motif_scaffolding, ligand_smoke]
+batch_sizes: [1, 4]
+seeds: [11, 22, 33]
+cache_modes: [cold, warm]
+gpu_count: 4
+purpose: >-
+  Measure repeatability, cache effects, OOM boundaries, usable labels per hour and
+  unique success per GPU-hour only after both smoke waves pass.
+maximum_wall_hours: 72
+gate_use: Gate T timing, repeatability, trajectory and cost evidence

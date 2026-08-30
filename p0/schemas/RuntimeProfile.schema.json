@@ -1,0 +1,138 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "allowed_gpu_name_patterns": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Allowed Gpu Name Patterns",
+      "type": "array"
+    },
+    "billing_mode": {
+      "enum": [
+        "on_demand",
+        "monthly",
+        "spot",
+        "unknown"
+      ],
+      "title": "Billing Mode",
+      "type": "string"
+    },
+    "cache_dir": {
+      "default": "/mnt/muscle/cache",
+      "format": "path",
+      "title": "Cache Dir",
+      "type": "string"
+    },
+    "checkpoint_dir": {
+      "default": "/mnt/muscle/checkpoints",
+      "format": "path",
+      "title": "Checkpoint Dir",
+      "type": "string"
+    },
+    "expected_gpu_count": {
+      "minimum": 1,
+      "title": "Expected Gpu Count",
+      "type": "integer"
+    },
+    "hourly_instance_price_rmb": {
+      "anyOf": [
+        {
+          "minimum": 0,
+          "type": "number"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Hourly Instance Price Rmb"
+    },
+    "instance_type": {
+      "title": "Instance Type",
+      "type": "string"
+    },
+    "minimum_driver_major": {
+      "default": 525,
+      "minimum": 1,
+      "title": "Minimum Driver Major",
+      "type": "integer"
+    },
+    "minimum_gpu_memory_mib": {
+      "minimum": 1,
+      "title": "Minimum Gpu Memory Mib",
+      "type": "integer"
+    },
+    "minimum_host_memory_gib": {
+      "default": 64,
+      "minimum": 1,
+      "title": "Minimum Host Memory Gib",
+      "type": "integer"
+    },
+    "minimum_work_disk_free_gib": {
+      "default": 500,
+      "minimum": 1,
+      "title": "Minimum Work Disk Free Gib",
+      "type": "integer"
+    },
+    "profile_name": {
+      "title": "Profile Name",
+      "type": "string"
+    },
+    "provider": {
+      "enum": [
+        "tencent",
+        "aliyun",
+        "other"
+      ],
+      "title": "Provider",
+      "type": "string"
+    },
+    "region": {
+      "title": "Region",
+      "type": "string"
+    },
+    "require_docker": {
+      "default": true,
+      "title": "Require Docker",
+      "type": "boolean"
+    },
+    "require_nvidia_container_runtime": {
+      "default": true,
+      "title": "Require Nvidia Container Runtime",
+      "type": "boolean"
+    },
+    "required_models": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Required Models",
+      "type": "array"
+    },
+    "schema_version": {
+      "const": "1.0",
+      "default": "1.0",
+      "title": "Schema Version",
+      "type": "string"
+    },
+    "work_dir": {
+      "default": "/mnt/muscle",
+      "format": "path",
+      "title": "Work Dir",
+      "type": "string"
+    }
+  },
+  "required": [
+    "profile_name",
+    "provider",
+    "region",
+    "instance_type",
+    "billing_mode",
+    "expected_gpu_count",
+    "allowed_gpu_name_patterns",
+    "minimum_gpu_memory_mib",
+    "required_models"
+  ],
+  "title": "RuntimeProfile",
+  "type": "object"
+}

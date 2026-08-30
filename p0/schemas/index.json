@@ -10,6 +10,12 @@
     "TrajectoryRecord.schema.json",
     "ArtifactRef.schema.json",
     "CostEvent.schema.json",
-    "GateDecision.schema.json"
+    "GateDecision.schema.json",
+    "AdapterInput.schema.json",
+    "AdapterResult.schema.json",
+    "AdapterSpec.schema.json",
+    "MaterialCatalog.schema.json",
+    "RuntimeProfile.schema.json",
+    "PilotMatrix.schema.json"
   ]
 }

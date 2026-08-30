@@ -1,0 +1,178 @@
+{
+  "$defs": {
+    "CheckpointSource": {
+      "additionalProperties": false,
+      "properties": {
+        "acquisition": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Acquisition",
+          "type": "array"
+        },
+        "auth_environment": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Auth Environment",
+          "type": "array"
+        },
+        "checksum_policy": {
+          "const": "sha256_after_download",
+          "default": "sha256_after_download",
+          "title": "Checksum Policy",
+          "type": "string"
+        },
+        "expected_subdir": {
+          "title": "Expected Subdir",
+          "type": "string"
+        },
+        "kind": {
+          "enum": [
+            "huggingface",
+            "ngc",
+            "official_cli",
+            "github_release",
+            "package_cache"
+          ],
+          "title": "Kind",
+          "type": "string"
+        },
+        "license_acceptance_required": {
+          "default": false,
+          "title": "License Acceptance Required",
+          "type": "boolean"
+        },
+        "locator": {
+          "title": "Locator",
+          "type": "string"
+        }
+      },
+      "required": [
+        "kind",
+        "locator",
+        "expected_subdir",
+        "acquisition"
+      ],
+      "title": "CheckpointSource",
+      "type": "object"
+    },
+    "MaterialEntry": {
+      "additionalProperties": false,
+      "properties": {
+        "bf16_required": {
+          "default": false,
+          "title": "Bf16 Required",
+          "type": "boolean"
+        },
+        "checkpoint": {
+          "$ref": "#/$defs/CheckpointSource"
+        },
+        "code_license_source": {
+          "title": "Code License Source",
+          "type": "string"
+        },
+        "documentation": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Documentation",
+          "type": "array"
+        },
+        "first_wave": {
+          "enum": [
+            "v100",
+            "large_memory",
+            "deferred"
+          ],
+          "title": "First Wave",
+          "type": "string"
+        },
+        "minimum_vram_gib": {
+          "minimum": 1,
+          "title": "Minimum Vram Gib",
+          "type": "integer"
+        },
+        "model_name": {
+          "title": "Model Name",
+          "type": "string"
+        },
+        "notes": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Notes",
+          "type": "array"
+        },
+        "preferred_vram_gib": {
+          "minimum": 1,
+          "title": "Preferred Vram Gib",
+          "type": "integer"
+        },
+        "repository": {
+          "title": "Repository",
+          "type": "string"
+        },
+        "required_paths": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Required Paths",
+          "type": "array"
+        },
+        "revision": {
+          "pattern": "^[0-9a-f]{40}$",
+          "title": "Revision",
+          "type": "string"
+        }
+      },
+      "required": [
+        "model_name",
+        "repository",
+        "revision",
+        "required_paths",
+        "documentation",
+        "code_license_source",
+        "checkpoint",
+        "minimum_vram_gib",
+        "preferred_vram_gib",
+        "first_wave"
+      ],
+      "title": "MaterialEntry",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "frozen_at": {
+      "title": "Frozen At",
+      "type": "string"
+    },
+    "models": {
+      "items": {
+        "$ref": "#/$defs/MaterialEntry"
+      },
+      "title": "Models",
+      "type": "array"
+    },
+    "policy": {
+      "title": "Policy",
+      "type": "string"
+    },
+    "schema_version": {
+      "const": "1.0",
+      "default": "1.0",
+      "title": "Schema Version",
+      "type": "string"
+    }
+  },
+  "required": [
+    "frozen_at",
+    "policy",
+    "models"
+  ],
+  "title": "MaterialCatalog",
+  "type": "object"
+}

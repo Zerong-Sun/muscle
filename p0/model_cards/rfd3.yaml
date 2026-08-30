@@ -3,7 +3,7 @@ model_name: rfd3
 role: teacher
 version: foundry-production
 repository: https://github.com/RosettaCommons/foundry
-commit: null
+commit: aad357b776e3c0d6b973080f8f8c4bcf3ed21e40
 checkpoint_uri: foundry://rfd3/latest
 checkpoint_sha256: null
 container_digest: null

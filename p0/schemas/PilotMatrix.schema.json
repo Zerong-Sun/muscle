@@ -1,0 +1,133 @@
+{
+  "$defs": {
+    "TaskType": {
+      "enum": [
+        "monomer",
+        "complex",
+        "protein_binder",
+        "motif_scaffolding",
+        "ligand_smoke",
+        "inverse_folding",
+        "dynamics"
+      ],
+      "title": "TaskType",
+      "type": "string"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "batch_sizes": {
+      "default": [
+        1,
+        4,
+        16
+      ],
+      "items": {
+        "type": "integer"
+      },
+      "title": "Batch Sizes",
+      "type": "array"
+    },
+    "cache_modes": {
+      "default": [
+        "cold",
+        "warm"
+      ],
+      "items": {
+        "type": "string"
+      },
+      "title": "Cache Modes",
+      "type": "array"
+    },
+    "gate_use": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Gate Use"
+    },
+    "gpu_count": {
+      "default": 1,
+      "minimum": 1,
+      "title": "Gpu Count",
+      "type": "integer"
+    },
+    "maximum_wall_hours": {
+      "anyOf": [
+        {
+          "minimum": 1,
+          "type": "integer"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Maximum Wall Hours"
+    },
+    "models": {
+      "default": [],
+      "items": {
+        "type": "string"
+      },
+      "title": "Models",
+      "type": "array"
+    },
+    "purpose": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Purpose"
+    },
+    "required_length_buckets": {
+      "additionalProperties": {
+        "items": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "string"
+            }
+          ]
+        },
+        "type": "array"
+      },
+      "title": "Required Length Buckets",
+      "type": "object"
+    },
+    "seeds": {
+      "default": [
+        11,
+        22,
+        33
+      ],
+      "items": {
+        "type": "integer"
+      },
+      "title": "Seeds",
+      "type": "array"
+    },
+    "task_types": {
+      "default": [],
+      "items": {
+        "$ref": "#/$defs/TaskType"
+      },
+      "title": "Task Types",
+      "type": "array"
+    }
+  },
+  "title": "PilotMatrix",
+  "type": "object"
+}

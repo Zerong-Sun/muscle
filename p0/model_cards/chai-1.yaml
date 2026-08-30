@@ -3,7 +3,7 @@ model_name: chai-1
 role: judge
 version: latest-public
 repository: https://github.com/chaidiscovery/chai-lab
-commit: null
+commit: 66c38d1fe5c6756a89ff8596b1dea87d305ec06f
 checkpoint_uri: official://chai-1
 checkpoint_sha256: null
 container_digest: null

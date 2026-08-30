@@ -1,0 +1,28 @@
+schema_version: "1.0"
+status: provisional_default_pending_owner_signoff
+effective_scope: engineering_smoke_and_benchmark_curation_only
+decision:
+  primary_task: protein_binder
+  transfer_task: motif_scaffolding
+  first_prospective_task: enzyme_96_well
+  primary_metric: independent_judge_unique_success_per_gpu_hour
+  secondary_metrics:
+    - experiment_hit_rate
+    - cost_per_hit_rmb
+    - calibration_ece
+    - novelty
+    - diversity
+  independent_judges: [protenix-v2, chai-1]
+  generator_transfer_test: [proteina-complexa, rfd3]
+  target_length_buckets: [100, 300, 600]
+  complex_length_buckets: ["300+150", "600+300"]
+  commercial_use_requirement: undecided
+approval:
+  program_lead: null
+  evaluation_lead: null
+  wet_lab_lead: null
+  approved_at: null
+guards:
+  - This provisional decision may drive engineering smoke tests but not a scientific claim.
+  - Benchmark v1 cannot freeze until all three owners sign and commercial-use scope is resolved.
+  - Changing the primary task or primary metric creates a new benchmark version.
