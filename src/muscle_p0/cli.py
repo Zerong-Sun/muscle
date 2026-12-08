@@ -49,6 +49,9 @@ app.add_typer(gate_app, name="gate")
 app.add_typer(materials_app, name="materials")
 app.add_typer(runtime_app, name="runtime")
 
+PilotConditionsPath = Annotated[Path, typer.Option("--conditions", exists=True, dir_okay=False)]
+PilotPlanPath = Annotated[Path, typer.Option("--plan", exists=True, dir_okay=False)]
+
 
 def _root() -> Path:
     return Path.cwd()
@@ -288,7 +291,7 @@ def benchmark_audit(
 
 @pilot_app.command("plan")
 def pilot_plan(
-    conditions_path: Annotated[Path, typer.Option("--conditions")],
+    conditions_path: PilotConditionsPath,
     cards_dir: Annotated[Path, typer.Option()] = Path("p0/model_cards"),
     matrix_path: Annotated[Path, typer.Option()] = Path("p0/pilot/matrix.yaml"),
     output: Annotated[Path, typer.Option()] = Path("outputs/p0/pilot/plan.jsonl"),
@@ -350,8 +353,8 @@ def _execute_plan(
 
 @pilot_app.command("run")
 def pilot_run(
-    plan_path: Annotated[Path, typer.Option("--plan")],
-    conditions_path: Annotated[Path, typer.Option("--conditions")],
+    plan_path: PilotPlanPath,
+    conditions_path: PilotConditionsPath,
     cards_dir: Annotated[Path, typer.Option()] = Path("p0/model_cards"),
     specs_dir: Annotated[Path, typer.Option()] = Path("p0/adapters"),
     runs_dir: Annotated[Path, typer.Option()] = Path("outputs/p0/pilot/runs"),
@@ -386,8 +389,8 @@ def pilot_run(
 
 @pilot_app.command("resume")
 def pilot_resume(
-    plan_path: Annotated[Path, typer.Option("--plan")],
-    conditions_path: Annotated[Path, typer.Option("--conditions")],
+    plan_path: PilotPlanPath,
+    conditions_path: PilotConditionsPath,
     cards_dir: Annotated[Path, typer.Option()] = Path("p0/model_cards"),
     specs_dir: Annotated[Path, typer.Option()] = Path("p0/adapters"),
     runs_dir: Annotated[Path, typer.Option()] = Path("outputs/p0/pilot/runs"),

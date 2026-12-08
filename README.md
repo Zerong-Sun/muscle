@@ -25,8 +25,17 @@ Muscle 是一个面向下一代蛋白质设计模型的研发规划仓库。目�
 4. 有稳定实验吞吐后启动 Route 06；有 5–20 个可比 campaign 后启动 Route 09。
 5. Route 10 独立做小体系理论 PoC，不阻塞主线。
 
+## AlkaliProtein 耐碱预测
+
+Mac 开发评估使用 3,942 条观测的本地序列复核快照。当前冻结候选用于回顾性研究，已登记的独立盲测实测为 0 条。公开 v0.6.2 数据包含 3,522 条观测。仓库提供代码和文档，训练结果、权重缓存及本地证据保存在被 Git 忽略的 `outputs/` 下。
+
+- [数据字典、公开版本与本地重建](datasets/alkaliprotein/README.md)
+- [Mac 训练执行记录与复现入口](prd/alkali/mac_training_execution.md) · [冻结模型卡](prd/alkali/mac_training_model_card.md) · [前瞻验证接入](prd/alkali/mac_training_external.md)
+- [研究与训练蓝图](prd/alkali/alkali_training_blueprint.html) · [候选架构规格](prd/alkali/alkali_model_architecture.md)
+
 ## 文档入口
 
+- [项目审阅与修复清单](prd/project_review_2026-12-08.md)
 - [Route 研发档案前端](route-dashboard/README.md)
 - [Route 03–10 创新项目路线图（当前决策入口）](prd/09-Route03至10创新项目路线图.md)
 - [Route 03–10 研发时间、资源与里程碑执行规划](prd/10-Route03至10研发时间资源与里程碑规划.md)

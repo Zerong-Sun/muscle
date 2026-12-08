@@ -19,6 +19,11 @@ jobs:
       - run: node route-dashboard/scripts/validate-data.mjs
       - run: node --test --experimental-test-coverage route-dashboard/tests/*.test.mjs
       - run: ruff check src tests
+      - name: Check AlkaliProtein data and training scripts
+        run: |
+          ruff check --select E9,F datasets/alkaliprotein
+          ruff check datasets/alkaliprotein/mac_training_*.py \
+            datasets/alkaliprotein/verify_dataset.py datasets/alkaliprotein/package_release.py
       - run: mypy src/muscle_p0
       - run: pytest --cov=muscle_p0 --cov-report=term-missing --cov-fail-under=80
       - run: muscle-p0 registry validate

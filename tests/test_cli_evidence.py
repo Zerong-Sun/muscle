@@ -43,6 +43,25 @@ def test_registry_doctor_and_schema_cli(tmp_path: Path) -> None:
     assert len(json.loads(doctor.stdout)["adapters"]) == 7
 
 
+def test_pilot_cli_rejects_missing_required_files(tmp_path: Path) -> None:
+    missing = tmp_path / "missing.jsonl"
+    output = tmp_path / "plan.jsonl"
+    planned = runner.invoke(
+        app, ["pilot", "plan", "--conditions", str(missing), "--output", str(output)]
+    )
+    assert planned.exit_code == 2
+    assert "does not exist" in planned.output
+    assert not output.exists()
+
+    conditions = "p0/pilot/smoke-conditions.jsonl"
+    for command in ("run", "resume"):
+        executed = runner.invoke(
+            app, ["pilot", command, "--conditions", conditions, "--plan", str(missing)]
+        )
+        assert executed.exit_code == 2
+        assert "does not exist" in executed.output
+
+
 def test_benchmark_pilot_resume_and_ledger_cli(tmp_path: Path) -> None:
     conditions = [
         value

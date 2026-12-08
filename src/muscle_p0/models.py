@@ -23,11 +23,11 @@ def _jsonable(value: Any) -> Any:
         }
     if isinstance(value, StrEnum):
         return value.value
-    if isinstance(value, (datetime, date)):
+    if isinstance(value, datetime | date):
         return value.isoformat()
     if isinstance(value, dict):
         return {str(key): _jsonable(item) for key, item in value.items() if item is not None}
-    if isinstance(value, (list, tuple, set)):
+    if isinstance(value, list | tuple | set):
         return [_jsonable(item) for item in value]
     return value
 

@@ -54,21 +54,22 @@ def load_jsonl(path: Path, model_type: type[T] | None = None) -> list[T] | list[
 
 def _atomic_write(path: Path, data: bytes, *, overwrite: bool) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
-    if path.exists() and not overwrite:
-        raise FileExistsError(f"refusing to overwrite immutable artifact: {path}")
     fd, temporary_name = tempfile.mkstemp(prefix=f".{path.name}.", dir=path.parent)
     try:
         with os.fdopen(fd, "wb") as handle:
             handle.write(data)
             handle.flush()
             os.fsync(handle.fileno())
-        os.replace(temporary_name, path)
-    except Exception:
-        try:
-            os.unlink(temporary_name)
-        except FileNotFoundError:
-            pass
-        raise
+        if overwrite:
+            os.replace(temporary_name, path)
+        else:
+            # Publish the completed file only if the destination is still absent.
+            try:
+                os.link(temporary_name, path)
+            except FileExistsError as exc:
+                raise FileExistsError(f"refusing to overwrite immutable artifact: {path}") from exc
+    finally:
+        Path(temporary_name).unlink(missing_ok=True)
 
 
 def write_json(path: Path, value: Any, *, overwrite: bool = False) -> None:

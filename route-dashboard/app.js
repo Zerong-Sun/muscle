@@ -201,21 +201,38 @@ function renderHero(route) {
   append(hero, copy, progress);
 }
 
+function selectView(id) {
+  state.view = id;
+  writeHash();
+  renderTabs();
+  renderContent(getSelectedRoute());
+  document.getElementById(`view-tab-${id}`).focus();
+}
+
 function renderTabs() {
   const container = $("#view-tabs");
   container.replaceChildren();
-  for (const [id, label] of VIEWS) {
-    const button = node("button", `view-tab${state.view === id ? " active" : ""}`, label);
+  for (const [index, [id, label]] of VIEWS.entries()) {
+    const selected = state.view === id;
+    const button = node("button", `view-tab${selected ? " active" : ""}`, label);
     button.type = "button";
     button.id = `view-tab-${id}`;
+    button.tabIndex = selected ? 0 : -1;
     button.setAttribute("role", "tab");
-    button.setAttribute("aria-selected", String(state.view === id));
+    button.setAttribute("aria-selected", String(selected));
     button.setAttribute("aria-controls", "route-content");
-    button.addEventListener("click", () => {
-      state.view = id;
-      writeHash();
-      renderTabs();
-      renderContent(getSelectedRoute());
+    button.addEventListener("click", () => selectView(id));
+    button.addEventListener("keydown", (event) => {
+      let nextIndex;
+      switch (event.key) {
+        case "ArrowLeft": nextIndex = (index + VIEWS.length - 1) % VIEWS.length; break;
+        case "ArrowRight": nextIndex = (index + 1) % VIEWS.length; break;
+        case "Home": nextIndex = 0; break;
+        case "End": nextIndex = VIEWS.length - 1; break;
+        default: return;
+      }
+      event.preventDefault();
+      selectView(VIEWS[nextIndex][0]);
     });
     container.append(button);
   }

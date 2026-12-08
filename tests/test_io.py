@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import os
 from pathlib import Path
 
 import pytest
@@ -14,6 +15,23 @@ def test_atomic_writer_refuses_to_overwrite_immutable_artifact(tmp_path: Path) -
     with pytest.raises(FileExistsError, match="refusing to overwrite"):
         write_json(path, {"version": 2})
     assert path.read_text() == '{\n  "version": 1\n}\n'
+
+
+def test_atomic_writer_preserves_artifact_created_while_flushing(
+    tmp_path: Path, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    path = tmp_path / "artifact.json"
+    real_fsync = os.fsync
+
+    def finish_other_writer(fd: int) -> None:
+        real_fsync(fd)
+        path.write_text("existing artifact\n")
+
+    monkeypatch.setattr(os, "fsync", finish_other_writer)
+    with pytest.raises(FileExistsError, match="refusing to overwrite"):
+        write_json(path, {"version": 2})
+    assert path.read_text() == "existing artifact\n"
+    assert list(tmp_path.iterdir()) == [path]
 
 
 def test_jsonl_round_trip_excludes_computed_fields(tmp_path: Path) -> None:

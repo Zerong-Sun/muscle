@@ -61,12 +61,20 @@ const allowed = {
   priority: new Set(["P0", "P1", "P2", "P3"]),
   decisionStatus: new Set(["accepted", "provisional", "open", "rejected"]),
   evidenceStatus: new Set(["verified", "partial", "pending", "gap"]),
+  evidenceType: new Set(["literature", "repository", "benchmark", "experiment", "analysis", "gap"]),
   milestoneStatus: new Set(["done", "in-progress", "planned", "blocked"]),
   riskLevel: new Set(["low", "medium", "high"]),
+  referenceType: new Set(["prd", "review", "code", "paper", "official"]),
 };
 
 function isRecord(value) {
   return value !== null && typeof value === "object" && !Array.isArray(value);
+}
+
+function isCalendarDate(value) {
+  if (typeof value !== "string" || !isoDate.test(value)) return false;
+  const time = Date.parse(value);
+  return Number.isFinite(time) && new Date(time).toISOString().slice(0, 10) === value;
 }
 
 function requireFields(file, kind, record, fields) {
@@ -102,11 +110,13 @@ function requireStringFields(file, kind, record, fields) {
 function requireStringArray(file, kind, value, { allowEmpty = false } = {}) {
   if (!Array.isArray(value) || (!allowEmpty && value.length === 0)) {
     errors.push(`${file}: ${kind} must be ${allowEmpty ? "an array" : "a non-empty array"}`);
-    return;
+    return false;
   }
   if (value.some((item) => typeof item !== "string" || item.trim() === "")) {
     errors.push(`${file}: ${kind} must contain only non-empty strings`);
+    return false;
   }
+  return true;
 }
 
 async function validateLocalLink(file, url, label) {
@@ -122,7 +132,8 @@ rejectUnknown("index.json", "index", index, indexFields);
 requireFields("index.json", "index", index, indexFields);
 const safeIndex = isRecord(index) ? index : {};
 requireStringFields("index.json", "index", safeIndex, ["schema_version", "version", "updated_at", "scope"]);
-if (!isoDate.test(safeIndex.updated_at ?? "")) errors.push("index.json: updated_at must be YYYY-MM-DD");
+if (safeIndex.schema_version !== "1.0") errors.push("index.json: schema_version must be 1.0");
+if (!isCalendarDate(safeIndex.updated_at)) errors.push("index.json: updated_at must be a valid YYYY-MM-DD date");
 const routeEntries = Array.isArray(safeIndex.routes) ? safeIndex.routes : [];
 if (!Array.isArray(safeIndex.routes)) errors.push("index.json: routes must be an array");
 for (const [entryIndex, entry] of routeEntries.entries()) {
@@ -152,6 +163,10 @@ for (const entry of routeEntries) {
     "schema_version", "id", "slug", "title", "short_title", "subtitle", "status",
     "status_label", "priority", "stage", "owner", "updated_at", "one_liner",
   ]);
+  if (route.schema_version !== "1.0") errors.push(`${entry.file}: schema_version must be 1.0`);
+  if (typeof route.slug !== "string" || !/^[a-z0-9-]+$/.test(route.slug)) {
+    errors.push(`${entry.file}: invalid slug ${route.slug}`);
+  }
   if (entry.id !== route.id) errors.push(`${entry.file}: index id ${entry.id} != route id ${route.id}`);
   if (ids.has(route.id)) errors.push(`${entry.file}: duplicate route id ${route.id}`);
   ids.add(route.id);
@@ -159,7 +174,7 @@ for (const entry of routeEntries) {
   slugs.add(route.slug);
   if (!allowed.routeStatus.has(route.status)) errors.push(`${entry.file}: invalid route status ${route.status}`);
   if (!allowed.priority.has(route.priority)) errors.push(`${entry.file}: invalid priority ${route.priority}`);
-  if (!isoDate.test(route.updated_at)) errors.push(`${entry.file}: updated_at must be YYYY-MM-DD`);
+  if (!isCalendarDate(route.updated_at)) errors.push(`${entry.file}: updated_at must be a valid YYYY-MM-DD date`);
   if (!Number.isInteger(route.progress) || route.progress < 0 || route.progress > 100) {
     errors.push(`${entry.file}: progress must be an integer in [0,100]`);
   }
@@ -171,6 +186,7 @@ for (const entry of routeEntries) {
     }
   }
   if (!arraysValid) continue;
+  if (route.review.length < 2) errors.push(`${entry.file}: review must contain at least two sections`);
   requireStringArray(entry.file, "innovations", route.innovations);
   for (const record of [...route.decisions, ...route.evidence, ...route.updates, ...route.milestones]) {
     if (!isRecord(record)) {
@@ -205,7 +221,7 @@ for (const entry of routeEntries) {
     rejectUnknown(entry.file, `decision ${item.id ?? "?"}`, item, fields);
     requireStringFields(entry.file, `decision ${item.id ?? "?"}`, item, fields);
     if (!allowed.decisionStatus.has(item.status)) errors.push(`${entry.file}: invalid decision status ${item.status}`);
-    if (!isoDate.test(item.date)) errors.push(`${entry.file}: invalid decision date ${item.date}`);
+    if (!isCalendarDate(item.date)) errors.push(`${entry.file}: invalid decision date ${item.date}`);
   }
   for (const item of route.evidence) {
     const fields = [
@@ -215,19 +231,23 @@ for (const entry of routeEntries) {
     rejectUnknown(entry.file, `evidence ${item.id ?? "?"}`, item, fields);
     requireStringFields(entry.file, `evidence ${item.id ?? "?"}`, item, fields);
     if (!allowed.evidenceStatus.has(item.status)) errors.push(`${entry.file}: invalid evidence status ${item.status}`);
-    if (!isoDate.test(item.updated_at)) errors.push(`${entry.file}: invalid evidence date ${item.updated_at}`);
+    if (!allowed.evidenceType.has(item.type)) errors.push(`${entry.file}: invalid evidence type ${item.type}`);
+    if (!isCalendarDate(item.updated_at)) errors.push(`${entry.file}: invalid evidence date ${item.updated_at}`);
     await validateLocalLink(entry.file, item.source_url, "evidence source");
   }
+  const evidenceIds = new Set(route.evidence.filter(isRecord).map((evidence) => evidence.id));
   for (const item of route.updates) {
     const fields = ["id", "date", "summary", "changes", "evidence_refs"];
     if (!requireFields(entry.file, `update ${item?.id ?? "?"}`, item, fields)) continue;
     rejectUnknown(entry.file, `update ${item.id ?? "?"}`, item, fields);
     requireStringFields(entry.file, `update ${item.id ?? "?"}`, item, ["id", "date", "summary"]);
-    if (!isoDate.test(item.date)) errors.push(`${entry.file}: invalid update date ${item.date}`);
+    if (!isCalendarDate(item.date)) errors.push(`${entry.file}: invalid update date ${item.date}`);
     requireStringArray(entry.file, `update ${item.id ?? "?"}.changes`, item.changes);
-    requireStringArray(entry.file, `update ${item.id ?? "?"}.evidence_refs`, item.evidence_refs, { allowEmpty: true });
-    const evidenceIds = new Set(route.evidence.filter(isRecord).map((evidence) => evidence.id));
-    for (const evidenceRef of item.evidence_refs ?? []) {
+    const refsValid = requireStringArray(
+      entry.file, `update ${item.id ?? "?"}.evidence_refs`, item.evidence_refs, { allowEmpty: true },
+    );
+    if (!refsValid) continue;
+    for (const evidenceRef of item.evidence_refs) {
       if (!evidenceIds.has(evidenceRef)) {
         errors.push(`${entry.file}: update ${item.id ?? "?"} has unknown evidence ref ${evidenceRef}`);
       }
@@ -267,6 +287,7 @@ for (const entry of routeEntries) {
     if (!requireFields(entry.file, "reference", reference, fields)) continue;
     rejectUnknown(entry.file, "reference", reference, fields);
     requireStringFields(entry.file, "reference", reference, fields);
+    if (!allowed.referenceType.has(reference.type)) errors.push(`${entry.file}: invalid reference type ${reference.type}`);
     await validateLocalLink(entry.file, reference.url, "reference");
   }
 }
