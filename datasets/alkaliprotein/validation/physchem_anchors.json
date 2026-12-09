@@ -1,0 +1,186 @@
+{
+  "scope": "Selected factual anchors for validating the physicochemical workflow. See source and locator for the published context.",
+  "asp_titration": {
+    "source": "https://doi.org/10.2306/scienceasia1513-1874.2003.29.045",
+    "locator": "Table 1 and text, p. 47",
+    "conditions": {
+      "temperature_c": 25,
+      "buffer": "KNO3",
+      "buffer_molar": 0.1
+    },
+    "pI_by_residue_count": {
+      "3": 3.1,
+      "4": 2.8,
+      "5": 2.7,
+      "6": 2.4
+    }
+  },
+  "nistmab_deamidation": {
+    "source": "https://doi.org/10.3390/antib13030074",
+    "locator": "Supplementary Table S5, NISTmAb Asn rows",
+    "conditions": {
+      "ph": 8,
+      "temperature_c": 40,
+      "buffer": "Tris",
+      "buffer_molar": 0.1
+    },
+    "sites": [
+      {
+        "chain": "L",
+        "position": 136,
+        "dipeptide": "NN",
+        "source_class": "F"
+      },
+      {
+        "chain": "L",
+        "position": 137,
+        "dipeptide": "NF",
+        "source_class": "F"
+      },
+      {
+        "chain": "L",
+        "position": 151,
+        "dipeptide": "NA",
+        "source_class": "F"
+      },
+      {
+        "chain": "L",
+        "position": 157,
+        "dipeptide": "NS",
+        "source_class": "F"
+      },
+      {
+        "chain": "L",
+        "position": 209,
+        "dipeptide": "NR",
+        "source_class": "F"
+      },
+      {
+        "chain": "H",
+        "position": 62,
+        "dipeptide": "NP",
+        "source_class": "F"
+      },
+      {
+        "chain": "H",
+        "position": 78,
+        "dipeptide": "NQ",
+        "source_class": "F"
+      },
+      {
+        "chain": "H",
+        "position": 86,
+        "dipeptide": "NM",
+        "source_class": "F"
+      },
+      {
+        "chain": "H",
+        "position": 104,
+        "dipeptide": "NF",
+        "source_class": "F"
+      },
+      {
+        "chain": "H",
+        "position": 162,
+        "dipeptide": "NS",
+        "source_class": "F"
+      },
+      {
+        "chain": "H",
+        "position": 204,
+        "dipeptide": "NV",
+        "source_class": "F"
+      },
+      {
+        "chain": "H",
+        "position": 206,
+        "dipeptide": "NH",
+        "source_class": "F"
+      },
+      {
+        "chain": "H",
+        "position": 211,
+        "dipeptide": "NT",
+        "source_class": "F"
+      },
+      {
+        "chain": "H",
+        "position": 279,
+        "dipeptide": "NW",
+        "source_class": "F"
+      },
+      {
+        "chain": "H",
+        "position": 300,
+        "dipeptide": "NS",
+        "source_class": "F"
+      },
+      {
+        "chain": "H",
+        "position": 318,
+        "dipeptide": "NG",
+        "source_class": "F"
+      },
+      {
+        "chain": "H",
+        "position": 328,
+        "dipeptide": "NK",
+        "source_class": "F"
+      },
+      {
+        "chain": "H",
+        "position": 364,
+        "dipeptide": "NQ",
+        "source_class": "F"
+      },
+      {
+        "chain": "H",
+        "position": 387,
+        "dipeptide": "NG",
+        "source_class": "T"
+      },
+      {
+        "chain": "H",
+        "position": 392,
+        "dipeptide": "NN",
+        "source_class": "T"
+      },
+      {
+        "chain": "H",
+        "position": 393,
+        "dipeptide": "NY",
+        "source_class": "F"
+      },
+      {
+        "chain": "H",
+        "position": 424,
+        "dipeptide": "NV",
+        "source_class": "F"
+      },
+      {
+        "chain": "H",
+        "position": 437,
+        "dipeptide": "NH",
+        "source_class": "F"
+      }
+    ]
+  },
+  "vansv_cleavage": {
+    "source": "https://doi.org/10.1016/S0021-9258(18)54607-X",
+    "locator": "Figure 2 and product assignment, p. 22552",
+    "conditions": {
+      "ph": 10,
+      "temperature_c": 60,
+      "duration_h": 72,
+      "buffer": "CAPS",
+      "buffer_molar": 0.02
+    },
+    "sequence": "VANSV",
+    "reported_site": {
+      "chain_id": "A",
+      "start": 3,
+      "end": 4,
+      "sequence": "NS"
+    }
+  }
+}

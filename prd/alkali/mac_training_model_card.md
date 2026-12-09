@@ -1,6 +1,6 @@
 # 碱后酶残活候选模型卡
 
-状态为**冻结开发候选**。适用于对同一构建体进行碱处理后、相对于该构建体未处理参照的酶残余活性进行回顾性研究。输出单位为百分比，误差单位为百分点。锁定候选为工况基线 M1 和 ESM‑2 35M 序列候选。预测保留原始尺度，活性超过 100% 的观测可进入拟合。模型锁与身份校验 `outputs/alkali-mac-training/model-lock/lock_manifest.json`
+状态为**冻结开发候选**。本卡记录耐碱项目功能维度中的碱后酶残活端点，以同一构建体的未处理活性为参照。输出单位为百分比，误差单位为百分点。锁定候选为工况基线 M1 和 ESM‑2 35M 序列候选。预测保留原始尺度，活性超过 100% 的观测可进入拟合。模型锁与身份校验 `outputs/alkali-mac-training/model-lock/lock_manifest.json` · [完整性与功能的项目目标](alkali_model_architecture.md)
 
 本卡以仓库根目录为基准列出 `outputs/` 中的本地模型锁、特征和误差产物。代码入口、运行环境和公开数据版本可从执行记录及数据说明查找。 [执行与复现](mac_training_execution.md) · [数据说明](../../datasets/alkaliprotein/README.md)
 

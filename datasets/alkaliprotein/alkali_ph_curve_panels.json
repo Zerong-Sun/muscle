@@ -1,0 +1,18 @@
+[
+  {
+    "source_id": "10.1128/AEM.71.6.3285-3293.2005",
+    "batch_pattern": "baik2005_glcdh_fig1_no_added_nacl_ph[0-9]+p[0-9]+",
+    "panel": "figure_1_no_added_NaCl",
+    "source_url": "https://journals.asm.org/doi/full/10.1128/aem.71.6.3285-3293.2005",
+    "locator": "Materials and Methods, Enzyme inactivation at alkaline pH, and Figure 1 open bars",
+    "reason": "The suffix encodes pH, not a distinct preparation. The source reports pH-varying challenges at common temperature, duration, enzyme concentration, buffer family and no added NaCl. Construct and native readout remain in the grouping key."
+  },
+  {
+    "source_id": "10.1186/s12896-016-0310-9",
+    "batch_pattern": "bai2016_xyn11alc_37c_1h_ph[0-9.]+_readout_ph[0-9.]+",
+    "panel": "figure_2b_purified_xylanases",
+    "source_url": "https://doi.org/10.1186/s12896-016-0310-9",
+    "locator": "Methods, pH activity profile and pH stability, and Figure 2b",
+    "reason": "The suffix encodes pretreatment and assay pH, not a distinct preparation. Readout identifiers and text separate the two exposure buffer ranges and preserve each construct's own assay pH."
+  }
+]

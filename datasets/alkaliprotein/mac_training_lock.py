@@ -15,7 +15,14 @@ from tempfile import TemporaryDirectory
 
 import mac_training_baselines as baseline_code
 import numpy as np
-from audit_prospective import CASE_FIELDS, by_case, read_rows
+from audit_prospective import (
+    CASE_FIELDS,
+    CHAIN_FIELDS,
+    ENCODER_FIELDS,
+    PREDICTION_CASE_FIELDS,
+    by_case,
+    read_rows,
+)
 from build_report_views import digest
 from mac_training_baselines import (
     EXPOSURE_COLUMNS,
@@ -35,15 +42,6 @@ from verify_dataset import require
 TASK = "enzyme_residual_activity_after_alkali"
 UNIT = "percent"
 SOURCE = Path(__file__).with_name("mac_training_baselines.py")
-EMBEDDING_ID = ("repo_id", "revision", "weights_sha256", "pooling", "long_chain_protocol")
-CONDITION_FIELDS = (
-    *(key for key, _ in EXPOSURE_COLUMNS),
-    "denominator",
-    "exposure_alkali",
-    "exposure_metadata_json",
-    "readout_protocol_json",
-)
-SCORING_FIELDS = (*CASE_FIELDS, "construct_id", *CONDITION_FIELDS)
 LABEL_COLUMNS = {
     "value",
     "lower",
@@ -91,7 +89,7 @@ def embedding_data(path):
     caches, provenance = load_embeddings([f"M3_35M={path}"])
     sidecar = provenance["M3_35M"][0]["cache"]
     require(sidecar["model"] == "35m", "Expected the reviewed 35M frozen encoder")
-    return caches, {key: sidecar[key] for key in EMBEDDING_ID}
+    return caches, {key: sidecar[key] for key in ENCODER_FIELDS}
 
 
 def embedding_matrix(caches, rows, chains):
@@ -319,7 +317,7 @@ def write_locks(
 
 
 def load_score_inputs(path):
-    rows = read_rows(str(path), path.read_bytes(), SCORING_FIELDS)
+    rows = read_rows(str(path), path.read_bytes(), PREDICTION_CASE_FIELDS)
     require(rows, "The scoring file has no cases")
     require(not LABEL_COLUMNS.intersection(rows[0]), "The scoring input must be outcome-blinded")
     by_case(rows, "scoring input")
@@ -338,13 +336,7 @@ def prospective_chains(path, rows):
     chain_rows = read_rows(
         str(path),
         path.read_bytes(),
-        (
-            "construct_id",
-            "sequence_sha256",
-            "sequence",
-            "chain_role",
-            "copy_number",
-        ),
+        CHAIN_FIELDS,
     )
     groups = defaultdict(list)
     for row in chain_rows:
@@ -366,7 +358,25 @@ def prospective_chains(path, rows):
     return groups
 
 
-def predict(artifact_path, cases, output, embedding=None, chains_path=None):
+def prediction_input_receipt(artifact_path, cases, chains_path, embedding):
+    require(chains_path is not None, "An input receipt requires the assayed chains file")
+    record = {
+        "schema_version": 1,
+        "model_sha256": digest(artifact_path),
+        "model_lock_manifest_sha256": digest(artifact_path.with_name("lock_manifest.json")),
+        "cases_sha256": digest(cases),
+        "chains_sha256": digest(chains_path),
+    }
+    if embedding is not None:
+        record["embedding"] = {
+            "filename": embedding.name,
+            "sha256": digest(embedding),
+            "metadata_sha256": digest(embedding.with_suffix(embedding.suffix + ".json")),
+        }
+    return record
+
+
+def predict(artifact_path, cases, output, embedding=None, chains_path=None, input_receipt=None):
     manifest = read_json(artifact_path.with_name("lock_manifest.json"))
     artifact = read_json(artifact_path)
     model = artifact["model"]
@@ -378,6 +388,14 @@ def predict(artifact_path, cases, output, embedding=None, chains_path=None):
         artifact["scoring_recipe_sha256"] == scoring_recipe_hash(),
         "Scoring recipe changed since the model was frozen",
     )
+    receipt = None
+    used_embedding = embedding if model == "M3_35M" else None
+    if input_receipt is not None:
+        require(
+            input_receipt.resolve() != output.resolve() and not input_receipt.exists(),
+            "Input receipt must have a separate, unused output path",
+        )
+        receipt = prediction_input_receipt(artifact_path, cases, chains_path, used_embedding)
     rows = load_score_inputs(cases)
     matrix = None
     if model == "M3_35M":
@@ -385,8 +403,15 @@ def predict(artifact_path, cases, output, embedding=None, chains_path=None):
         caches, encoder = embedding_data(embedding)
         require(artifact["encoder"] == encoder, "Inference encoder differs from the locked recipe")
         matrix = embedding_matrix(caches, rows, prospective_chains(chains_path, rows))
+    elif receipt is not None:
+        prospective_chains(chains_path, rows)
     predictions = score_arrays(artifact, rows, matrix)
     require(np.isfinite(predictions).all(), "Nonfinite prediction")
+    if receipt is not None:
+        require(
+            receipt == prediction_input_receipt(artifact_path, cases, chains_path, used_embedding),
+            "A prediction input changed during scoring",
+        )
     output.parent.mkdir(parents=True, exist_ok=True)
     with output.open("x", encoding="utf-8", newline="") as handle:
         writer = csv.DictWriter(
@@ -395,6 +420,12 @@ def predict(artifact_path, cases, output, embedding=None, chains_path=None):
         writer.writeheader()
         for row, value in zip(rows, predictions, strict=True):
             writer.writerow({**{key: row[key] for key in CASE_FIELDS}, "prediction": float(value)})
+    if receipt is not None:
+        receipt["prediction_sha256"] = digest(output)
+        input_receipt.parent.mkdir(parents=True, exist_ok=True)
+        with input_receipt.open("x", encoding="utf-8") as handle:
+            json.dump(receipt, handle, indent=2, allow_nan=False)
+            handle.write("\n")
 
 
 if __name__ == "__main__":
@@ -408,8 +439,13 @@ if __name__ == "__main__":
         p.add_argument(name, type=Path)
     p.add_argument("--embedding", type=Path)
     p.add_argument("--chains", type=Path)
+    p.add_argument(
+        "--input-receipt",
+        type=Path,
+        help="Optional prediction input receipt for prospective registration. Requires --chains.",
+    )
     a = parser.parse_args()
     if a.action == "freeze":
         freeze(a.views, a.baseline, a.embedding, a.output)
     else:
-        predict(a.artifact, a.cases, a.output, a.embedding, a.chains)
+        predict(a.artifact, a.cases, a.output, a.embedding, a.chains, a.input_receipt)

@@ -3,20 +3,21 @@
 import argparse
 import json
 import math
-from collections import Counter
+from collections import Counter, defaultdict
 from dataclasses import dataclass
 from hashlib import sha256
+from itertools import pairwise
 from pathlib import Path
 
 from audit_prospective import (
     CASE_FIELDS,
     COHORT_FIELDS,
+    INPUT_RECEIPT,
     LOCKED_ENZYME_ENDPOINT,
-    POST_FREEZE_PROSPECTIVE,
+    PREDICTION_CASE_FIELDS,
     RESULT_FIELDS,
     audit,
     by_case,
-    check_model_registration,
     checked_bytes,
     read_rows,
     timestamp,
@@ -36,8 +37,27 @@ class RegisteredBatch:
     outcomes: dict
 
 
+def registered_outcomes(plan, fingerprints):
+    if "results.csv" not in fingerprints:
+        return {}
+    return by_case(
+        read_rows(
+            "results.csv",
+            checked_bytes(plan / "results.csv", fingerprints["results.csv"]),
+            RESULT_FIELDS,
+        ),
+        "calibration or evaluation outcomes",
+    )
+
+
 def registered_batch(snapshot, plan, model, role):
     evidence = audit(snapshot, plan, model)
+    require(
+        evidence.get("prediction_input_binding_status") == "verified",
+        "Calibration and final evaluation require a verified prediction input receipt",
+    )
+    # The receipt fixes prediction inputs and outputs. Actual assay conditions,
+    # provenance and sample identity still depend on source review.
     record = json.loads(
         checked_bytes(plan / "registration.json", evidence["registration_file_sha256"])
     )
@@ -45,14 +65,12 @@ def registered_batch(snapshot, plan, model, role):
     for field in ("group_sampling_protocol", "independent_group_review_reference"):
         value = record.get(field)
         require(isinstance(value, str) and value.strip(), f"Missing {field}")
-    lock = evidence.get("model_lock_manifest_sha256")
-    if lock is None:
-        lock = check_model_registration(record, POST_FREEZE_PROSPECTIVE, model)
-    else:
-        checked_bytes(model.with_name("lock_manifest.json"), lock)
+    lock = evidence["model_lock_manifest_sha256"]
+    checked_bytes(model.with_name("lock_manifest.json"), lock)
     artifact = json.loads(checked_bytes(model, evidence["declared_model_sha256"]))
     require((artifact["task_id"], artifact["unit"]) == ENDPOINT, "Unexpected calibration endpoint")
     fingerprints = evidence["checked_file_sha256"]
+    checked_bytes(plan / INPUT_RECEIPT, fingerprints[INPUT_RECEIPT])
     cohort = by_case(
         read_rows(
             "cohort.csv",
@@ -80,16 +98,7 @@ def registered_batch(snapshot, plan, model, role):
             blinded=True,
         )
     }
-    outcomes = {}
-    if "results.csv" in fingerprints:
-        outcomes = by_case(
-            read_rows(
-                "results.csv",
-                checked_bytes(plan / "results.csv", fingerprints["results.csv"]),
-                RESULT_FIELDS,
-            ),
-            "calibration or evaluation outcomes",
-        )
+    outcomes = registered_outcomes(plan, fingerprints)
     if "results_manifest_sha256" in evidence:
         checked_bytes(plan / "results_manifest.json", evidence["results_manifest_sha256"])
     return RegisteredBatch(
@@ -157,6 +166,7 @@ def calibration_report(batch):
         "development_manifest_sha256": batch.evidence["development_manifest_sha256"],
         "frozen_model_sha256": batch.evidence["declared_model_sha256"],
         "model_lock_manifest_sha256": batch.evidence["model_lock_manifest_sha256"],
+        "prediction_input_binding_status": batch.evidence["prediction_input_binding_status"],
         "results_manifest_sha256": batch.evidence.get("results_manifest_sha256"),
         "input_sha256": batch.evidence["checked_file_sha256"],
     }
@@ -265,6 +275,7 @@ def evaluate(snapshot, calibration_plan, calibration_json, final_plan, model):
         "method": METHOD,
         "calibration_sha256": issued_sha,
         "final_registration_sha256": final.evidence["registration_file_sha256"],
+        "prediction_input_binding_status": final.evidence["prediction_input_binding_status"],
         "final_results_manifest_sha256": final.evidence.get("results_manifest_sha256"),
         "final_data_sha256": final.evidence["checked_file_sha256"],
         "registered_cases": len(final.cohort),
@@ -285,6 +296,336 @@ def evaluate(snapshot, calibration_plan, calibration_json, final_plan, model):
     }
 
 
+def registered_profile_groups(plan, registration, hashes):
+    """Load every preregistered group as one complete, fixed-assay pH curve."""
+    grid = registration.get("ph_profile_grid")
+    require(
+        isinstance(grid, list)
+        and len(grid) >= 2
+        and all(type(ph) in (int, float) and math.isfinite(ph) for ph in grid)
+        and len(set(grid)) == len(grid),
+        "Register a pH profile grid with at least two distinct finite numbers",
+    )
+    grid = sorted(grid)
+    cohorts = by_case(
+        read_rows(
+            "cohort.csv",
+            checked_bytes(plan / "cohort.csv", hashes["cohort.csv"]),
+            (*COHORT_FIELDS, "independent_group_id"),
+            blinded=True,
+        ),
+        "pH profile cohorts",
+    )
+    cases = by_case(
+        read_rows(
+            "cases.csv",
+            checked_bytes(plan / "cases.csv", hashes["cases.csv"]),
+            PREDICTION_CASE_FIELDS,
+            blinded=True,
+        ),
+        "pH profile cases",
+    )
+    profiles = defaultdict(list)
+    common_assay = None
+    for key, case in cases.items():
+        exposure = {}
+        for name in ("temperature_c", "duration_h", "alkali_molar", "cycles"):
+            value = case[f"exposure_{name}"]
+            if value.strip():
+                exposure[name] = float(value)
+                require(
+                    math.isfinite(exposure[name])
+                    and (name == "temperature_c" or exposure[name] >= 0),
+                    f"{key}: invalid exposure {name}",
+                )
+        exposure["alkali"] = case["exposure_alkali"]
+        metadata = json.loads(case["exposure_metadata_json"] or "{}")
+        protocol = json.loads(case["readout_protocol_json"] or "{}")
+        require(isinstance(metadata, dict), f"{key}: exposure metadata must be an object")
+        require(
+            all(
+                json.loads(case.get(field) or "[]") == []
+                for field in ("protocol_steps_json", "protocol_steps")
+            )
+            and not metadata.get("protocol_steps"),
+            f"{key}: a pH profile requires a single-stage exposure",
+        )
+        require(
+            not {"ph", "exposure_ph"}.intersection(metadata),
+            f"{key}: declare treatment pH only in exposure_ph",
+        )
+        buffer = metadata.get("buffer")
+        require(
+            {"temperature_c", "duration_h"} <= exposure.keys()
+            and (
+                (isinstance(buffer, str) and bool(buffer.strip()))
+                or (bool(exposure["alkali"].strip()) and exposure.get("alkali_molar", 0) > 0)
+            ),
+            f"{key}: record fixed temperature, duration and a buffer or quantified reagent",
+        )
+        require(
+            isinstance(protocol, dict) and protocol and case["denominator"].strip(),
+            f"{key}: a pH profile requires the registered assay protocol and reference",
+        )
+        assay = {
+            "fixed_exposure": exposure,
+            "fixed_exposure_metadata": metadata,
+            "readout_protocol": protocol,
+            "denominator": case["denominator"],
+        }
+        # Compare complete JSON objects, without stripping buffer or readout details.
+        if common_assay is None:
+            common_assay = assay
+        require(
+            json.dumps(assay, sort_keys=True, allow_nan=False)
+            == json.dumps(common_assay, sort_keys=True, allow_nan=False),
+            f"{key}: a pH profile requires one fixed exposure and readout protocol",
+        )
+        ph = float(case["exposure_ph"])
+        require(math.isfinite(ph), f"{key}: treatment pH must be finite")
+        group = cohorts[key]["independent_group_id"].strip().casefold()
+        profiles[group].append(
+            {
+                "case_id": key,
+                "condition_id": case["condition_id"],
+                "ph": ph,
+                "construct_id": case["construct_id"],
+            }
+        )
+    for group, points in profiles.items():
+        points.sort(key=lambda point: point["ph"])
+        require(
+            [point["ph"] for point in points] == grid
+            and len({point["construct_id"] for point in points}) == 1
+            and len({point["condition_id"] for point in points}) == len(grid),
+            f"{group}: expected one construct and one case per registered pH grid value",
+        )
+    return grid, common_assay, profiles
+
+
+def grid_transition(left, right):
+    if "indeterminate" in (left, right):
+        return None
+    if left == right:
+        return f"same_{left}"
+    return "down" if left == "meets" else "up"
+
+
+def compare_transitions(measured, predicted):
+    crossings = {"up", "down"}
+    if measured is None:
+        return "unadjudicated"
+    if predicted is None:
+        return "withheld_at_crossing" if measured in crossings else "withheld_without_crossing"
+    if measured == predicted:
+        return "matched_crossing" if measured in crossings else "matched_stable_side"
+    if measured in crossings and predicted in crossings:
+        return "reversed_crossing"
+    if measured in crossings:
+        return "missed_crossing"
+    if predicted in crossings:
+        return "false_crossing"
+    return "opposite_stable_side"
+
+
+def validate_threshold(points, predicted_states, outcomes, threshold):
+    """Compare audited outcomes with issued classifications on every registered edge."""
+    from audit_alkali_ph_thresholds import known_status
+
+    grid = []
+    for point, predicted in zip(points, predicted_states, strict=True):
+        case_id = point["case_id"]
+        outcome = outcomes.get(case_id)
+        interval = observed_interval(outcome)
+        measured = known_status(*interval, threshold) if interval is not None else "indeterminate"
+        if measured == "indeterminate":
+            agreement = "unadjudicated"
+        elif predicted == "indeterminate":
+            agreement = "withheld"
+        else:
+            agreement = "matched" if measured == predicted else "wrong_side"
+        grid.append(
+            {
+                "case_id": case_id,
+                "ph": point["ph"],
+                "outcome_status": outcome["outcome_status"]
+                if outcome is not None
+                else "not_recorded",
+                "label_kind": (outcome["label_kind"] or None) if outcome is not None else None,
+                "observed_bounds_pp": [
+                    value if math.isfinite(value) else None for value in interval
+                ]
+                if interval is not None
+                else None,
+                "source_ref": outcome["source_ref"] if outcome is not None else None,
+                "measured_threshold_status": measured,
+                "predicted_threshold_status": predicted,
+                "agreement": agreement,
+            }
+        )
+
+    transitions = []
+    for left, right in pairwise(grid):
+        measured = grid_transition(
+            left["measured_threshold_status"], right["measured_threshold_status"]
+        )
+        predicted = grid_transition(
+            left["predicted_threshold_status"], right["predicted_threshold_status"]
+        )
+        transitions.append(
+            {
+                "ph": [left["ph"], right["ph"]],
+                "measured_transition": measured,
+                "predicted_transition": predicted,
+                "agreement": compare_transitions(measured, predicted),
+            }
+        )
+    states = {point["agreement"] for point in grid}
+    return {
+        "grid": grid,
+        "adjacent_transitions": transitions,
+        "all_measured_grid_points_decidable": "unadjudicated" not in states,
+        "exact_grid_agreement": None if "unadjudicated" in states else states == {"matched"},
+    }
+
+
+def registered_ph_profiles(
+    snapshot, calibration_plan, calibration_json, final_plan, model, threshold
+):
+    """Expose simultaneous intervals only for a matching preregistered pH profile design."""
+    from ph_tolerance_profile import threshold_summary
+
+    require(
+        threshold is None or (type(threshold) in (int, float) and 0 <= threshold <= 100),
+        "Activity threshold must be a percentage from 0 to 100",
+    )
+    evaluated = evaluate(snapshot, calibration_plan, calibration_json, final_plan, model)
+    issued = json.loads(checked_bytes(calibration_json, evaluated["calibration_sha256"]))
+    cal_registration = json.loads(
+        checked_bytes(calibration_plan / "registration.json", issued["registration_sha256"])
+    )
+    final_registration = json.loads(
+        checked_bytes(final_plan / "registration.json", evaluated["final_registration_sha256"])
+    )
+    cal_grid, cal_assay, _ = registered_profile_groups(
+        calibration_plan, cal_registration, issued["input_sha256"]
+    )
+    final_grid, assay, curves = registered_profile_groups(
+        final_plan, final_registration, evaluated["final_data_sha256"]
+    )
+    require(cal_grid == final_grid, "Calibration and final pH profiles must use the same grid")
+    require(
+        json.dumps(cal_assay, sort_keys=True, allow_nan=False)
+        == json.dumps(assay, sort_keys=True, allow_nan=False),
+        "Calibration and final pH profiles must use the same exposure and assay",
+    )
+    model_id = json.loads(checked_bytes(model, issued["frozen_model_sha256"]))["model"]
+    intervals = {row["case_id"]: row for row in evaluated["intervals"]}
+    outcomes = (
+        registered_outcomes(final_plan, evaluated["final_data_sha256"])
+        if threshold is not None
+        else {}
+    )
+    fingerprints = {
+        "calibration_sha256": evaluated["calibration_sha256"],
+        "final_registration_sha256": evaluated["final_registration_sha256"],
+        "frozen_model_sha256": issued["frozen_model_sha256"],
+    }
+    profiles = []
+    for group, curve in sorted(curves.items()):
+        points = []
+        for case in curve:
+            interval = intervals[case["case_id"]]
+            require(
+                interval["independent_group_id"] == group,
+                "Interval group differs from the pH curve",
+            )
+            points.append(
+                {
+                    **case,
+                    "coverage": interval["coverage"],
+                    "endpoint": {
+                        "prediction": interval["prediction_pp"],
+                        "task_id": ENDPOINT[0],
+                        "unit": ENDPOINT[1],
+                        "model_id": model_id,
+                        "support_status": "supported",
+                        "support": {"design": "registered_fixed_exposure_ph_grid"},
+                        "calibration_status": "calibrated",
+                        "uncertainty": {
+                            "lower": interval["lower_pp"],
+                            "upper": interval["upper_pp"],
+                            "level": issued["target_coverage"],
+                            "scope": "simultaneous_ph_grid",
+                            "grid_ph": final_grid,
+                            "independent_group_id": group,
+                            **fingerprints,
+                        },
+                    },
+                }
+            )
+        profile = {
+            "independent_group_id": group,
+            "construct_id": curve[0]["construct_id"],
+            "points": points,
+            "threshold": threshold_summary(points, threshold),
+        }
+        if threshold is not None:
+            profile["threshold_validation"] = validate_threshold(
+                points,
+                profile["threshold"]["grid_status"],
+                outcomes,
+                threshold,
+            )
+        profiles.append(profile)
+    threshold_metrics = {}
+    if threshold is not None:
+        registered_thresholds = final_registration.get("ph_profile_thresholds_percent", [])
+        require(
+            isinstance(registered_thresholds, list)
+            and all(
+                type(value) in (int, float) and 0 <= value <= 100 for value in registered_thresholds
+            ),
+            "Registered pH profile activity thresholds must be percentage numbers from 0 to 100",
+        )
+        validations = [profile["threshold_validation"] for profile in profiles]
+        point_counts = Counter(point["agreement"] for v in validations for point in v["grid"])
+        edge_counts = Counter(
+            edge["agreement"] for v in validations for edge in v["adjacent_transitions"]
+        )
+        threshold_metrics = {
+            "activity_threshold_percent": threshold,
+            "threshold_registration_status": "pre_registered"
+            if threshold in registered_thresholds
+            else "exploratory",
+            "independent_groups": len(validations),
+            "groups_with_all_measured_grid_points_decidable": sum(
+                v["all_measured_grid_points_decidable"] for v in validations
+            ),
+            "groups_with_exact_grid_agreement": sum(
+                v["exact_grid_agreement"] is True for v in validations
+            ),
+            "point_counts": dict(sorted(point_counts.items())),
+            "adjacent_transition_counts": dict(sorted(edge_counts.items())),
+        }
+    return {
+        "schema_version": 1,
+        "status": "registered_ph_profiles",
+        "coverage_status": evaluated["status"],
+        "empirical_group_coverage_bounds": evaluated["empirical_group_coverage_bounds"],
+        "coverage_scope": (
+            "Simultaneous within a sampled group if the registered groups are exchangeable."
+        ),
+        "calibration_independent_groups": issued["independent_groups"],
+        "radius_pp": issued["radius_pp"],
+        "assay": assay,
+        "final_results_manifest_sha256": evaluated["final_results_manifest_sha256"],
+        **fingerprints,
+        "profiles": profiles,
+        **({"threshold_validation_summary": threshold_metrics} if threshold is not None else {}),
+    }
+
+
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     modes = parser.add_subparsers(dest="mode", required=True)
@@ -294,16 +635,31 @@ if __name__ == "__main__":
             "evaluate",
             ("snapshot", "calibration_plan", "calibration_json", "final_plan", "model", "report"),
         ),
+        (
+            "profile",
+            ("snapshot", "calibration_plan", "calibration_json", "final_plan", "model", "report"),
+        ),
     ):
         form = modes.add_parser(command)
         for field in fields:
             form.add_argument(field, type=Path)
+        if command == "profile":
+            form.add_argument("--threshold", type=float)
     args = parser.parse_args()
     if args.mode == "calibrate":
         result = calibrate(args.snapshot, args.calibration_plan, args.model)
-    else:
+    elif args.mode == "evaluate":
         result = evaluate(
             args.snapshot, args.calibration_plan, args.calibration_json, args.final_plan, args.model
+        )
+    else:
+        result = registered_ph_profiles(
+            args.snapshot,
+            args.calibration_plan,
+            args.calibration_json,
+            args.final_plan,
+            args.model,
+            args.threshold,
         )
     args.report.parent.mkdir(parents=True, exist_ok=True)
     with args.report.open("x", encoding="utf-8") as output:

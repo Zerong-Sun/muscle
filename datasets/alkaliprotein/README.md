@@ -2,6 +2,20 @@
 
 数据结构对应训练蓝图的 S0 阶段。每行观测对应一个原始实验读数或一条明确标注的证据。构建、暴露、复测协议和数据来源均通过键连接。
 
+[理化计算使用说明](alkali_physchem.md)包含单点和 pH 扫描命令，可计算电荷和结构特征、定位化学与断裂候选位点，并按原始实验范围回放登记的速率。
+
+## 代码入口与依赖
+
+| 从哪里开始 | 负责什么 |
+| --- | --- |
+| [评分入口](alkali_risk_score.py) · [pH 扫描入口](ph_tolerance_profile.py) | 单点和一批 pH 工况共用端点规则，输出物理完整性、化学完整性、功能保留及证据范围。 |
+| [理化编排](alkali_physchem.py) · [电荷](alkali_physchem_charge.py) · [结构](alkali_physchem_structure.py) · [动力学](alkali_physchem_kinetics.py) | 从序列和工况计算电荷与位点候选。输入坐标时可计算可及性和装配几何。有匹配来源时可回放保留率或原始信号。 |
+| [端点定义](endpoint_registry.py) · [输入检查](alkali_query_inputs.py) · [评分规则](integrity_scores.py) | 核对暴露、端点、单位和分母，约束不同证据可参与的评分。 |
+| [数据准备](build_training_database.py) · [EpHod 辅助任务](mac_training_ephod.md) · [端点训练](train_integrity_endpoints.py) · [冻结模型推理](predict_integrity_endpoints.py) | 重建本地证据视图，按端点冻结模型和训练队列，从已核验的视图加载。 |
+| [前瞻登记审计](audit_prospective.py) · [校准](mac_training_calibration.py) · [公开理化复算](audit_alkali_physchem.py) | 核验模型锁、队列与读数时间顺序，并提供独立于模型训练的公开算例。 |
+
+序列和已登记速率的无模型计算使用 Python 标准库。结构计算和模型工作流可在仓库根目录用 `python -m pip install -e '.[alkali]'` 安装依赖。开发和 CI 使用 `python -m pip install -e '.[dev,alkali]'`。源码中的数据准备与训练脚本从仓库根目录运行。
+
 ## 扩展报告实施
 
 v0.6.2 公开版有 **3,522 条观测、56 个来源记录、43 个任务**。其中 683 条有序列关联，59 条直接读数关联完整受测链候选。发布版含 511 条链记录、5 个实验坐标文件及逐残基结构特征。所有公开观测均在开发集，前瞻盲测为 0。
@@ -131,6 +145,10 @@ v0.6.0 已同步至 [GitHub 发布页](https://github.com/Zerong-Sun/alkali-tole
 将本地复核快照作为 `audit_report_readiness.py` 的第一个参数，另加 `--public-snapshot` 和对应发布快照的路径可生成对外汇总。可以重复传入 `--host-proof`，核验并汇总多批宿主装配证据。本地两批共核实 6 株宿主和 9 对装配。`host_registry_review.csv` 保留本地来源审计。
 
 使用 `audit_coverage.py` 检查工况时间覆盖和研究与家族混杂，`audit_historical.py` 追溯已保存预测的原始留出折，`audit_homology.py` 用 Biopython 1.86 复核全链相似度与开发折。提供 `--pfam-dir` 时还会使用 PyHMMER 0.12.1 检查选定的 Pfam 结构域，并将共享结构域连接纳入开发折。审计清单记录实际使用的模型和版本，扫描范围限于清单列出的模型。
+
+### EpHod 全量辅助数据
+
+本地已整理 9,855 条催化最适 pH 观测，并登记 1,896,603 条来源生物最适生长 pH 预训练记录。两者各自保留官方分区和来源校验值，独立于上述耐碱观测快照。 [训练入口与复现](mac_training_ephod.md#全量辅助训练数据)
 
 ### 私有前瞻数据接入
 

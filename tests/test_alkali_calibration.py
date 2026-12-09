@@ -32,8 +32,14 @@ def write_csv(path, fields, rows):
     return path
 
 
+def fixture_sequence(reference):
+    alphabet = "ACDEFGHIKLMNPQRSTVWY"
+    return "".join(alphabet[i % len(alphabet)] for i in sha256(reference.encode()).digest())
+
+
 def cohort_case(prefix, ordinal):
     key = f"{prefix}-{ordinal}"
+    reference = f"fixture-family-evidence-{key}"
     return {
         "case_id": f"case-{key}",
         "condition_id": f"condition-{key}",
@@ -41,8 +47,8 @@ def cohort_case(prefix, ordinal):
         "unit": UNIT,
         "family_id": f"family-{key}",
         "parent_id": f"parent-{key}",
-        "sequence_sha256": sha256(f"synthetic-byte-id-{key}".encode()).hexdigest(),
-        "family_evidence": f"fixture-family-evidence-{key}",
+        "sequence_sha256": sha256(fixture_sequence(reference).encode("ascii")).hexdigest(),
+        "family_evidence": reference,
         "independent_group_id": f"group-{key}",
     }
 
@@ -75,7 +81,7 @@ def setup_audited_inputs(tmp_path, monkeypatch):
         },
     )
     model_sha = fingerprint(model)
-    write_json(
+    lock = write_json(
         lock_root / "lock_manifest.json",
         {
             "development_manifest_sha256": snapshot_sha,
@@ -83,7 +89,18 @@ def setup_audited_inputs(tmp_path, monkeypatch):
         },
     )
 
-    def plan(name, role, rows, *, overrides=None, registration_overrides=None, radius_report=None):
+    def plan(
+        name,
+        role,
+        rows,
+        *,
+        overrides=None,
+        registration_overrides=None,
+        radius_report=None,
+        bind_inputs=True,
+        input_values=None,
+        prediction_values=None,
+    ):
         folder = tmp_path / name
         folder.mkdir()
         cohort = write_csv(
@@ -93,7 +110,8 @@ def setup_audited_inputs(tmp_path, monkeypatch):
             folder / "predictions.csv",
             (*audit_module.CASE_FIELDS, "prediction"),
             [
-                {key: row[key] for key in audit_module.CASE_FIELDS} | {"prediction": 80}
+                {key: row[key] for key in audit_module.CASE_FIELDS}
+                | {"prediction": (prediction_values or {}).get(row["case_id"], 80)}
                 for row in rows
             ],
         )
@@ -114,6 +132,55 @@ def setup_audited_inputs(tmp_path, monkeypatch):
             "cohort_sha256": fingerprint(cohort),
             "prediction_sha256": fingerprint(predictions),
         }
+        if bind_inputs:
+            case_fields = dict.fromkeys(audit_module.PREDICTION_CASE_FIELDS)
+            for options in (input_values or {}).values():
+                case_fields.update(dict.fromkeys(options))
+            cases = write_csv(
+                folder / "cases.csv",
+                tuple(case_fields),
+                [
+                    {
+                        **{field: row[field] for field in audit_module.CASE_FIELDS},
+                        "construct_id": row["sequence_sha256"],
+                        "exposure_ph": 10,
+                        "exposure_temperature_c": 30,
+                        "exposure_duration_h": 1,
+                        "denominator": "same_construct_untreated",
+                        **(input_values or {}).get(row["case_id"], {}),
+                    }
+                    for row in rows
+                ],
+            )
+            sequences = {
+                row["sequence_sha256"]: fixture_sequence(row["family_evidence"]) for row in rows
+            }
+            chains = write_csv(
+                folder / "chains.csv",
+                audit_module.CHAIN_FIELDS,
+                [
+                    {
+                        "construct_id": key,
+                        "sequence_sha256": key,
+                        "sequence": sequence,
+                        "chain_role": "assayed_enzyme",
+                        "copy_number": 1,
+                    }
+                    for key, sequence in sequences.items()
+                ],
+            )
+            receipt = write_json(
+                folder / audit_module.INPUT_RECEIPT,
+                {
+                    "schema_version": 1,
+                    "model_sha256": model_sha,
+                    "model_lock_manifest_sha256": fingerprint(lock),
+                    "cases_sha256": fingerprint(cases),
+                    "chains_sha256": fingerprint(chains),
+                    "prediction_sha256": fingerprint(predictions),
+                },
+            )
+            registration["prediction_input_receipt_sha256"] = fingerprint(receipt)
         if radius_report:
             registration["calibration_sha256"] = fingerprint(radius_report)
         registration_path = write_json(
@@ -171,6 +238,16 @@ def test_eight_groups_cannot_supply_ninety_percent_rank(setup_audited_inputs):
     assert result["independent_groups"] == 8
     assert result["order_statistic"] == 9
     assert result["radius_pp"] is None
+
+
+def test_legacy_batch_remains_auditable_but_cannot_calibrate(setup_audited_inputs):
+    module, snapshot, model, plan = setup_audited_inputs
+    batch = plan("cal", "calibration", [cohort_case("c", i) for i in range(9)], bind_inputs=False)
+    audit = module.audit(snapshot, batch, model)
+    assert audit["status"] == "consistency_checks_passed"
+    assert audit["prediction_input_binding_status"] == "unverified_legacy"
+    with pytest.raises(ValueError, match="require a verified prediction input receipt"):
+        module.calibrate(snapshot, batch, model)
 
 
 @pytest.mark.parametrize(
@@ -248,6 +325,212 @@ def test_final_distinguishes_containment_miss_and_partial_overlap(calibrated_pai
     }
 
 
+def test_legacy_final_batch_cannot_issue_coverage(calibrated_pair):
+    module, snapshot, model, plan, _, calibration_plan, report = calibrated_pair
+    final_plan = plan(
+        "final",
+        "final_test",
+        [cohort_case("f", i) for i in range(3)],
+        radius_report=report,
+        bind_inputs=False,
+    )
+    audit = module.audit(snapshot, final_plan, model)
+    assert audit["status"] == "consistency_checks_passed"
+    assert audit["prediction_input_binding_status"] == "unverified_legacy"
+    with pytest.raises(ValueError, match="require a verified prediction input receipt"):
+        module.evaluate(snapshot, calibration_plan, report, final_plan, model)
+
+
+def profile_cases(prefix, groups, grid):
+    rows = []
+    inputs = {}
+    for i in range(groups):
+        group = cohort_case(prefix, i)
+        for ph in grid:
+            row = {
+                **group,
+                "case_id": f"{group['case_id']}-ph{ph:g}",
+                "condition_id": f"{group['condition_id']}-ph{ph:g}",
+            }
+            rows.append(row)
+            inputs[row["case_id"]] = {
+                "exposure_ph": ph,
+                "exposure_metadata_json": json.dumps({"buffer": "glycine", "buffer_molar": 0.05}),
+                "readout_protocol_json": json.dumps({"substrate": "xylan", "assay_ph": 8}),
+            }
+    return rows, inputs
+
+
+@pytest.fixture
+def calibrated_profiles(tmp_path, setup_audited_inputs):
+    module, snapshot, model, plan = setup_audited_inputs
+    grid = [9.0, 10.0]
+    rows, inputs = profile_cases("c", 9, grid)
+    prior = plan(
+        "cal",
+        "calibration",
+        rows,
+        input_values=inputs,
+        registration_overrides={"ph_profile_grid": grid},
+    )
+    issued = write_json(tmp_path / "calibration.json", module.calibrate(snapshot, prior, model))
+    return module, snapshot, model, plan, prior, issued, grid
+
+
+@pytest.mark.parametrize("measured", [False, True])
+def test_registered_ph_profile_keeps_thresholds_separate_from_final_coverage(
+    calibrated_profiles, measured
+):
+    module, snapshot, model, plan, prior, issued, grid = calibrated_profiles
+    rows, inputs = profile_cases("f", 3, grid)
+    predictions = {
+        case: (95 if values["exposure_ph"] == grid[0] else 60) for case, values in inputs.items()
+    }
+    final = plan(
+        "final",
+        "final_test",
+        rows,
+        input_values=inputs,
+        prediction_values=predictions,
+        radius_report=issued,
+        registration_overrides={
+            "ph_profile_grid": grid,
+            "ph_profile_thresholds_percent": [50, 80] if measured else [50],
+        },
+        overrides=None if measured else dict.fromkeys(range(len(rows))),
+    )
+    report = module.registered_ph_profiles(snapshot, prior, issued, final, model, 80)
+    assert report["coverage_status"] == ("evaluated" if measured else "final_outcomes_pending")
+    assert report["empirical_group_coverage_bounds"] == ([0.0, 0.0] if measured else None)
+    summary = report["threshold_validation_summary"]
+    assert summary["activity_threshold_percent"] == 80
+    assert summary["threshold_registration_status"] == (
+        "pre_registered" if measured else "exploratory"
+    )
+    assert summary["independent_groups"] == 3
+    assert summary["groups_with_all_measured_grid_points_decidable"] == (3 if measured else 0)
+    assert summary["groups_with_exact_grid_agreement"] == 0
+    assert summary["adjacent_transition_counts"] == (
+        {"false_crossing": 3} if measured else {"unadjudicated": 3}
+    )
+    assert len(report["profiles"]) == 3
+    for profile in report["profiles"]:
+        assert profile["threshold"]["status"] == "calibrated_grid_only"
+        assert profile["threshold"]["brackets_ph"] == [[9.0, 10.0]]
+        assert profile["threshold_validation"]["exact_grid_agreement"] is (
+            False if measured else None
+        )
+
+
+@pytest.mark.parametrize(
+    ("forecast", "measurements", "expected"),
+    (
+        (
+            ["meets", "below"],
+            [after_outcome("right_censored", lower=80), after_outcome("left_censored", upper=79)],
+            "matched_crossing",
+        ),
+        (
+            ["meets", "below"],
+            [after_outcome(value=79), after_outcome(value=80)],
+            "reversed_crossing",
+        ),
+        (
+            ["meets", "meets"],
+            [after_outcome(value=90), after_outcome("interval", lower=69, upper=79)],
+            "missed_crossing",
+        ),
+        (
+            ["indeterminate", "below"],
+            [after_outcome(value=90), after_outcome(value=70)],
+            "withheld_at_crossing",
+        ),
+        (
+            ["meets", "meets"],
+            [after_outcome(value=75), after_outcome(value=70)],
+            "opposite_stable_side",
+        ),
+        (
+            ["meets", "below"],
+            [after_outcome(value=90), after_outcome("left_censored", upper=80)],
+            "unadjudicated",
+        ),
+    ),
+)
+def test_threshold_direction_and_censoring(setup_audited_inputs, forecast, measurements, expected):
+    module, *_ = setup_audited_inputs
+    points = [{"ph": ph, "case_id": str(ph)} for ph in (9, 10)]
+    outcomes = {
+        str(point["ph"]): {"lower": "", "upper": "", **measurement, "source_ref": "fixture"}
+        for point, measurement in zip(points, measurements, strict=True)
+    }
+    result = module.validate_threshold(points, forecast, outcomes, 80)
+    (edge,) = result["adjacent_transitions"]
+    assert edge["agreement"] == expected
+    if expected == "matched_crossing":
+        assert edge["predicted_transition"] == edge["measured_transition"] == "down"
+        assert result["grid"][0]["observed_bounds_pp"] == [80, None]
+        assert result["grid"][1]["observed_bounds_pp"] == [None, 79]
+    if expected == "reversed_crossing":
+        assert edge["predicted_transition"] == "down"
+        assert edge["measured_transition"] == "up"
+
+
+def test_threshold_cannot_bridge_missing_grid_points(setup_audited_inputs):
+    module, *_ = setup_audited_inputs
+    points = [{"ph": ph, "case_id": str(ph)} for ph in (9, 10, 11)]
+    outcomes = {
+        "9": {**after_outcome(value=90), "source_ref": "fixture"},
+        "11": {**after_outcome(value=65), "source_ref": "fixture"},
+    }
+    result = module.validate_threshold(points, ["meets", "meets", "below"], outcomes, 80)
+    assert result["exact_grid_agreement"] is None
+    assert result["grid"][1]["observed_bounds_pp"] is None
+    assert [(e["ph"], e["agreement"]) for e in result["adjacent_transitions"]] == [
+        ([9, 10], "unadjudicated"),
+        ([10, 11], "unadjudicated"),
+    ]
+
+
+@pytest.mark.parametrize(
+    "change",
+    ("missing_point", "changed_buffer", "no_grid", "multiple_stages", "new_grid", "new_buffer"),
+)
+def test_registered_ph_profile_rejects_nonpanel_group(calibrated_profiles, change):
+    module, snapshot, model, plan, prior, issued, grid = calibrated_profiles
+    rows, inputs = profile_cases("f", 3, grid)
+    registration = {"ph_profile_grid": grid}
+    if change == "missing_point":
+        rows.pop()
+    elif change == "changed_buffer":
+        inputs[rows[1]["case_id"]]["exposure_metadata_json"] = json.dumps(
+            {"buffer": "Tris", "buffer_molar": 0.05}
+        )
+    elif change == "multiple_stages":
+        inputs[rows[1]["case_id"]]["protocol_steps_json"] = json.dumps(
+            [{"step": "alkaline treatment"}, {"step": "alkaline retreatment"}]
+        )
+    elif change == "no_grid":
+        registration = {}
+    elif change == "new_grid":
+        grid = [9.0, 11.0]
+        rows, inputs = profile_cases("f", 3, grid)
+        registration = {"ph_profile_grid": grid}
+    elif change == "new_buffer":
+        for value in inputs.values():
+            value["exposure_metadata_json"] = json.dumps({"buffer": "Tris", "buffer_molar": 0.05})
+    final = plan(
+        "final",
+        "final_test",
+        rows,
+        input_values=inputs,
+        radius_report=issued,
+        registration_overrides=registration,
+    )
+    with pytest.raises(ValueError, match="grid|buffer|exposure|condition|fixed"):
+        module.registered_ph_profiles(snapshot, prior, issued, final, model, 80)
+
+
 def test_final_withholds_empirical_bounds_without_quantitative_outcomes(calibrated_pair):
     module, snapshot, model, plan, _, calibration_plan, report = calibrated_pair
     final_plan = plan(
@@ -309,7 +592,9 @@ def test_final_requires_same_lock_as_issued_calibration(calibrated_pair, monkeyp
         return batch
 
     monkeypatch.setattr(module, "registered_batch", register_then_change_lock)
-    with pytest.raises(ValueError, match="same frozen snapshot and model lock"):
+    with pytest.raises(
+        ValueError, match="same frozen snapshot and model lock|does not bind the registered model"
+    ):
         module.evaluate(snapshot, calibration_plan, report, final_plan, model)
 
 
@@ -324,6 +609,8 @@ def test_final_rejects_overlap(calibrated_pair, shared_field):
     if shared_field == "family_id":
         value = value.upper()
     rows[0][shared_field] = value
+    if shared_field == "sequence_sha256":
+        rows[0]["family_evidence"] = cal_rows[0]["family_evidence"]
     final_plan = plan("final", "final_test", rows, radius_report=report)
     with pytest.raises(ValueError, match="overlap|disjoint"):
         module.evaluate(snapshot, calibration_plan, report, final_plan, model)
@@ -372,7 +659,7 @@ def test_final_registration_binds_calibration_protocol_and_time(
 
 def test_fresh_result_hash_requires_separate_manifest_but_legacy_still_works(setup_audited_inputs):
     module, snapshot, model, plan = setup_audited_inputs
-    batch = plan("cal", "calibration", [cohort_case("c", i) for i in range(3)])
+    batch = plan("cal", "calibration", [cohort_case("c", i) for i in range(3)], bind_inputs=False)
     registration = batch / "registration.json"
     record = json.loads(registration.read_text())
     record["results_sha256"] = fingerprint(batch / "results.csv")
@@ -443,3 +730,89 @@ def test_external_score_uses_nearest_bound_and_counts_only_quantitative_families
     assert result["per_family_metrics"]["family-c-1"]["interval_rmse_pp"] == 15
     assert result["pooled_interval_mae_pp"] == pytest.approx(25 / 3)
     assert result["quantitative_family_floor_met"] is True
+
+
+def test_external_ph_support_uses_the_matched_temperature_and_duration(setup_audited_inputs):
+    scorer = import_module("mac_training_external")
+    base = {
+        "exposure_temperature_c": "37.0",
+        "exposure_duration_h": "1.0",
+        "readout_protocol_json": '{"substrate":"xylan","ph":8}',
+        "study_id": "matched-study",
+    }
+    training = [
+        {**base, "exposure_ph": "9"},
+        {**base, "exposure_ph": "10", "readout_protocol_json": "{}"},
+        {**base, "exposure_ph": "11", "exposure_duration_h": "2.0"},
+    ]
+    case = {
+        **base,
+        "exposure_ph": "11",
+        "readout_protocol_json": '{"ph":8,"substrate":"xylan"}',
+    }
+    support = scorer.matched_ph_support(case, training)
+    assert support == {
+        "ph_status": "outside_observed_ph_span",
+        "observed_ph": [9.0, 10.0],
+        "training_observations": 2,
+        "training_studies": 1,
+        "exact_readout_training_observations": 1,
+    }
+    different_duration = {**case, "exposure_duration_h": "0.5"}
+    assert (
+        scorer.matched_ph_support(different_duration, training)["ph_status"]
+        == "no_matched_temperature_and_duration"
+    )
+
+
+def test_formulation_support_excludes_mixed_curves_and_stock_concentration(setup_audited_inputs):
+    scorer = import_module("mac_training_external")
+    base = {
+        "study_id": "source-study",
+        "source_id": "source-study",
+        "construct_id": "enzyme",
+        "batch_id": "series-a",
+        "exposure_alkali": "buffered",
+        "exposure_alkali_molar": "",
+        "exposure_cycles": "",
+        "exposure_temperature_c": "37",
+        "exposure_duration_h": "1.0",
+        "exposure_metadata_json": '{"buffer":"glycine-NaOH","buffer_molar":0.05}',
+        "protocol_steps_json": "[]",
+        "readout_id": "substrate-1-ph8",
+        "readout_protocol_json": '{"substrate":"xylan","ph":8}',
+        "denominator": "same untreated enzyme",
+    }
+    rows = [
+        {**base, "observation_id": "a1", "exposure_ph": "9"},
+        {**base, "observation_id": "b1", "batch_id": "series-b", "exposure_ph": "10"},
+        {**base, "observation_id": "s1", "exposure_ph": "11"},
+        {**base, "observation_id": "r1", "exposure_ph": "12", "readout_protocol_json": "{}"},
+    ]
+    overlay = {
+        row["observation_id"]: {
+            "reviewed_buffer_name": "Glycine–NaOH",
+            "reviewed_exposure_buffer_molar": "" if row["observation_id"] == "s1" else "0.05",
+        }
+        for row in rows
+    }
+    query = {
+        **base,
+        "exposure_ph": "9.5",
+        "exposure_metadata_json": '{"buffer":"glycine-NaOH","buffer_concentration_molar":0.05}',
+    }
+    result = scorer.formulation_support(query, rows, overlay)
+    assert result["same_buffer_name"]["observed_ph"] == [9, 10, 11, 12]
+    assert result["same_buffer_name_and_concentration"]["observed_ph"] == [9, 10, 12]
+    assert result["also_same_readout_and_denominator"]["observed_ph"] == [9, 10]
+    assert result["recorded_panel_brackets"] == []
+
+    rows[1]["batch_id"] = "series-a"
+    result = scorer.formulation_support(query, rows, overlay)
+    assert len(result["recorded_panel_brackets"]) == 1
+    assert result["recorded_panel_brackets"][0]["observed_ph"] == [9, 10]
+
+    result = scorer.formulation_support(
+        {**query, "denominator": "different control"}, rows, overlay
+    )
+    assert result["also_same_readout_and_denominator"]["training_observations"] == 0

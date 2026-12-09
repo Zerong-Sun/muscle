@@ -1,5 +1,6 @@
 """Regression checks for the two supported prospective registration chronologies."""
 
+import csv
 import json
 from hashlib import sha256
 from importlib import import_module
@@ -94,6 +95,142 @@ def test_fresh_model_requires_exact_bytes_in_same_snapshot_lock(validator, tmp_p
 def test_pre_training_model_artifact_remains_optional(validator):
     record = {"model_sha256": "a" * 64}
     assert validator.check_model_registration(record, "pre_training", None) is None
+
+
+def test_prediction_receipt_rejects_same_case_substitution(
+    validator, tmp_path, fresh_record, monkeypatch
+):
+    def csv_file(name, fields, rows):
+        path = tmp_path / name
+        with path.open("w", encoding="utf-8", newline="") as stream:
+            table = csv.DictWriter(stream, fieldnames=fields, lineterminator="\n")
+            table.writeheader()
+            table.writerows(rows)
+        return path
+
+    def fingerprint(path):
+        return sha256(path.read_bytes()).hexdigest()
+
+    manifest = tmp_path / "manifest.json"
+    manifest.write_text("{}")
+    monkeypatch.setattr(validator, "verify", lambda _path: {"observations": [], "chains": []})
+    snapshot = fingerprint(manifest)
+    model = tmp_path / "M1.json"
+    model.write_text(json.dumps({"model": "M1", "development_manifest_sha256": snapshot}))
+    lock = tmp_path / "lock_manifest.json"
+    lock.write_text(
+        json.dumps(
+            {
+                "development_manifest_sha256": snapshot,
+                "models": {"M1": {"model_sha256": fingerprint(model)}},
+            }
+        )
+    )
+
+    case_rows, chain_rows, cohort_rows = [], [], []
+    for i, sequence in enumerate(("ACDE", "FGHI", "KLMN")):
+        identity = {
+            "case_id": f"case-{i}",
+            "condition_id": f"condition-{i}",
+            "task_id": "enzyme_residual_activity_after_alkali",
+            "unit": "percent",
+        }
+        construct = f"construct-{i}"
+        chain_hash = sha256(sequence.encode("ascii")).hexdigest()
+        case_rows.append(
+            {
+                **identity,
+                "construct_id": construct,
+                "exposure_ph": 10,
+                "exposure_temperature_c": 30,
+                "exposure_duration_h": 1,
+                "denominator": "same_construct_untreated",
+            }
+        )
+        chain_rows.append(
+            {
+                "construct_id": construct,
+                "sequence": sequence,
+                "sequence_sha256": chain_hash,
+                "chain_role": "assayed_enzyme",
+                "copy_number": 1,
+            }
+        )
+        cohort_rows.append(
+            {
+                **identity,
+                "family_id": f"family-{i}",
+                "parent_id": f"parent-{i}",
+                "sequence_sha256": chain_hash,
+                "family_evidence": f"fixture-family-{i}",
+            }
+        )
+    cases = csv_file("cases.csv", validator.PREDICTION_CASE_FIELDS, case_rows)
+    chains = csv_file("chains.csv", validator.CHAIN_FIELDS, chain_rows)
+    cohort = csv_file("cohort.csv", validator.COHORT_FIELDS, cohort_rows)
+    predictions = csv_file(
+        "predictions.csv",
+        (*validator.CASE_FIELDS, "prediction"),
+        [
+            {**{key: row[key] for key in validator.CASE_FIELDS}, "prediction": 80}
+            for row in case_rows
+        ],
+    )
+    receipt = tmp_path / validator.INPUT_RECEIPT
+    receipt.write_text(
+        json.dumps(
+            {
+                "schema_version": 1,
+                "model_sha256": fingerprint(model),
+                "model_lock_manifest_sha256": fingerprint(lock),
+                "cases_sha256": fingerprint(cases),
+                "chains_sha256": fingerprint(chains),
+                "prediction_sha256": fingerprint(predictions),
+            }
+        )
+    )
+    record = {
+        **fresh_record,
+        "development_manifest_sha256": snapshot,
+        "model_sha256": fingerprint(model),
+        "cohort_sha256": fingerprint(cohort),
+        "prediction_sha256": fingerprint(predictions),
+        "prediction_input_receipt_sha256": fingerprint(receipt),
+        "reservation_reference": "fixture registration",
+        "prediction_receipt_reference": "fixture receipt",
+        "homology_review_reference": "fixture homology review",
+    }
+    registration = tmp_path / "registration.json"
+    registration.write_text(json.dumps(record))
+    report = validator.audit(tmp_path, tmp_path, model)
+    assert report["prediction_input_binding_status"] == "verified"
+    assert report["checked_file_sha256"]["cases.csv"] == fingerprint(cases)
+
+    original_cases = cases.read_bytes()
+    cases.write_bytes(original_cases.replace(b",10,", b",12,", 1))
+    with pytest.raises(ValueError, match="cases.csv changed after audit"):
+        validator.audit(tmp_path, tmp_path, model)
+    cases.write_bytes(original_cases)
+
+    original_predictions = predictions.read_bytes()
+    predictions.write_bytes(original_predictions.replace(b",80", b",99", 1))
+    registration.write_text(json.dumps({**record, "prediction_sha256": fingerprint(predictions)}))
+    with pytest.raises(ValueError, match="does not bind the registered model and predictions"):
+        validator.audit(tmp_path, tmp_path, model)
+    predictions.write_bytes(original_predictions)
+
+    cohort_rows[0]["sequence_sha256"] = sha256(b"RRRR").hexdigest()
+    csv_file("cohort.csv", validator.COHORT_FIELDS, cohort_rows)
+    record["cohort_sha256"] = fingerprint(cohort)
+    registration.write_text(json.dumps(record))
+    with pytest.raises(ValueError, match="prediction input chain hashes differ from the cohort"):
+        validator.audit(tmp_path, tmp_path, model)
+
+    record.pop("prediction_input_receipt_sha256")
+    registration.write_text(json.dumps(record))
+    assert validator.audit(tmp_path, tmp_path, model)["prediction_input_binding_status"] == (
+        "unverified_legacy"
+    )
 
 
 @pytest.mark.parametrize("kind", ["cohort.csv", "predictions.csv"])

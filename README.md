@@ -27,10 +27,15 @@ Muscle 是一个面向下一代蛋白质设计模型的研发规划仓库。目�
 
 ## AlkaliProtein 耐碱预测
 
-Mac 开发评估使用 3,942 条观测的本地序列复核快照。当前冻结候选用于回顾性研究，已登记的独立盲测实测为 0 条。公开 v0.6.2 数据包含 3,522 条观测。仓库提供代码和文档，训练结果、权重缓存及本地证据保存在被 Git 忽略的 `outputs/` 下。
+项目目标是在给定碱暴露条件下，同时评估蛋白的**物理完整性、化学完整性和功能保留**。当前同样品完整性实测较少，Mac 阶段先对碱后酶残活这一功能端点做定量训练。序列和结构的理化分析也为完整性风险提供理性筛选依据。
+
+Mac 开发评估使用 3,942 条观测的本地序列复核快照。当前冻结的碱后酶残活候选使用其中 62 条观测进行拟合，已登记的独立盲测实测为 0 条。公开 v0.6.2 数据包含 3,522 条观测。仓库提供代码和文档，训练结果、权重缓存及本地证据保存在被 Git 忽略的 `outputs/` 下。
 
 - [数据字典、公开版本与本地重建](datasets/alkaliprotein/README.md)
+- [无训练理化计算与公开数据复核](datasets/alkaliprotein/alkali_physchem.md) · [六项验收与修复清单](prd/alkali/repository_review_2026-12-09.md)
 - [Mac 训练执行记录与复现入口](prd/alkali/mac_training_execution.md) · [冻结模型卡](prd/alkali/mac_training_model_card.md) · [前瞻验证接入](prd/alkali/mac_training_external.md)
+- [2026-12-09 完整性与功能训练结果](prd/alkali/integrity_training_results_2026-12-09.md)
+- [八轮优化、pH 扫描与序列负分表](prd/alkali/optimization_v2_results.md)
 - [研究与训练蓝图](prd/alkali/alkali_training_blueprint.html) · [候选架构规格](prd/alkali/alkali_model_architecture.md)
 
 ## 文档入口

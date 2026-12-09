@@ -4,6 +4,8 @@
 
 本记录对应 `alkali_mac_training_plan_2026-12-07.html` 的 Mac 优先执行方案。下文以仓库根目录为基准列出 `outputs/` 中的本地运行产物。公开快照及本地重建条件见数据说明。 [数据说明](../../datasets/alkaliprotein/README.md) · [研究与训练蓝图](alkali_training_blueprint.html)
 
+项目目标覆盖蛋白的物理完整性、化学完整性和功能保留。受完整性实测覆盖限制，本轮先在碱后酶残活这一功能端点上拟合并冻结候选。下文的「主端点」指本轮主要评估的功能读数。理化和结构特征在该端点的消融衡量其对残活预测的贡献，完整性风险需用对应的物理与化学实测验证。 [架构规格](alkali_model_architecture.md)
+
 ## 数据冻结与准入
 
 使用 `local-v0.6.2-sequence-review` 的 3,942 条观测和 3,247 个构建体。观测中 3,326 条可关联序列，229 条具备完整受测链证据。按直接定量、无已知重复、受测链证据以及端点和来源核验，118 条进入开发评估，涉及 49 个构建体、49 条唯一链和 14 项研究。冻结清单 `outputs/alkali-mac-training/views/views_manifest.json` · 端点字典 `outputs/alkali-mac-training/views/endpoint_dictionary.csv` · 序列覆盖核验 `outputs/alkali-mac-training/views/sequence_coverage_summary.json`

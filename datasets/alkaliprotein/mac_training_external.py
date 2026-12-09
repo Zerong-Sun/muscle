@@ -3,12 +3,14 @@
 from __future__ import annotations
 
 import argparse
+import csv
 import json
 import math
-from collections import defaultdict
+from collections import Counter, defaultdict
 from pathlib import Path
 from statistics import fmean
 
+from audit_alkali_ph_thresholds import PANEL_REVIEWS, collect_curves
 from audit_homology import ALPHABET, ENCODE_UNKNOWN, aligner
 from audit_prospective import (
     CASE_FIELDS,
@@ -56,7 +58,193 @@ def nearest_chain(sequence, references):
     }
 
 
-def external_support(artifact, views, cases, chains):
+def same_temperature_and_duration(case, training):
+    fields = ("exposure_temperature_c", "exposure_duration_h")
+    has_conditions = all(case.get(field) not in (None, "") for field in fields)
+    return has_conditions, [
+        row
+        for row in training
+        if has_conditions
+        and row["exposure_ph"] not in (None, "")
+        and all(
+            row[field] not in (None, "") and float(row[field]) == float(case[field])
+            for field in fields
+        )
+    ]
+
+
+def matched_ph_support(case, training):
+    """Describe the observed pH grid at the query's exact temperature and duration."""
+    has_conditions, matches = same_temperature_and_duration(case, training)
+    grid = sorted({float(row["exposure_ph"]) for row in matches})
+    phase = "case_value_missing"
+    if has_conditions and case.get("exposure_ph") not in (None, ""):
+        ph = float(case["exposure_ph"])
+        if not grid:
+            phase = "no_matched_temperature_and_duration"
+        elif ph in grid:
+            phase = "observed_ph"
+        elif grid[0] < ph < grid[-1]:
+            phase = "between_observed_ph_values"
+        else:
+            phase = "outside_observed_ph_span"
+    readout = json.loads(case.get("readout_protocol_json") or "{}")
+    return {
+        "ph_status": phase,
+        "observed_ph": grid,
+        "training_observations": len(matches),
+        "training_studies": len({row["study_id"] for row in matches}),
+        "exact_readout_training_observations": sum(
+            bool(readout) and json.loads(row["readout_protocol_json"] or "{}") == readout
+            for row in matches
+        ),
+    }
+
+
+def native_buffer_overlay(path, training):
+    with path.open(encoding="utf-8", newline="") as stream:
+        entries = list(csv.DictReader(stream, delimiter="\t"))
+    original = {row["observation_id"]: row for row in training}
+    joined = {row["observation_id"]: row for row in entries}
+    require(
+        len(joined) == len(entries) and joined.keys() == original.keys(),
+        "Buffer overlay cohort mismatch",
+    )
+    for key, entry in joined.items():
+        row = original[key]
+        require(
+            entry["exposure_id"] == row["exposure_id"]
+            and entry["study_id"] == row["study_id"]
+            and float(entry["exposure_ph"]) == float(row["exposure_ph"]),
+            f"Buffer overlay exposure mismatch for {key}",
+        )
+        require(
+            entry["concentration_basis"]
+            in {"reported_incubation_buffer", "buffer_stock_before_mixing"}
+            and entry["reviewed_buffer_name"].strip()
+            and (
+                entry["concentration_basis"] == "reported_incubation_buffer"
+                or not entry["reviewed_exposure_buffer_molar"]
+            ),
+            f"Invalid buffer overlay evidence for {key}",
+        )
+    return joined
+
+
+def buffer_name(value):
+    require(value is None or isinstance(value, str), "Exposure buffer must be a name")
+    if not value:
+        return None
+    text = " ".join(value.casefold().replace("–", "-").split())
+    reviewed_aliases = {"britton-robinson universal buffer": "britton-robinson"}
+    return reviewed_aliases.get(text, text)
+
+
+def buffer_molarity(*values):
+    require(not any(isinstance(value, bool) for value in values), "Buffer molarity must be numeric")
+    concentrations = {float(value) for value in values if value not in (None, "")}
+    require(
+        len(concentrations) <= 1
+        and all(math.isfinite(value) and value > 0 for value in concentrations),
+        "Exposure buffer molarity must be a single positive concentration",
+    )
+    return next(iter(concentrations), None)
+
+
+def supported_grid(rows, ph):
+    return {
+        "observed_ph": sorted({float(row["exposure_ph"]) for row in rows}),
+        "training_observations": len(rows),
+        "training_studies": len({row["study_id"] for row in rows}),
+        "observations_at_query_ph": sum(float(row["exposure_ph"]) == ph for row in rows),
+    }
+
+
+def bracketing_panels(rows, ph):
+    if ph is None or not rows:
+        return []
+    selected = {row["observation_id"]: row for row in rows}
+    reviews = json.loads(PANEL_REVIEWS.read_text(encoding="utf-8"))
+    curves, _ = collect_curves(selected, dict.fromkeys(selected, ("", "")), reviews)
+    return [
+        {
+            "source_panel": curve["panel"],
+            "study_id": curve["context"]["study_id"],
+            "construct_id": curve["context"]["construct_id"],
+            "readout_id": curve["context"]["readout_id"],
+            "observed_ph": [point["ph"] for point in curve["grid"]],
+        }
+        for curve in curves
+        if curve["grid"][0]["ph"] < ph < curve["grid"][-1]["ph"]
+    ]
+
+
+def reported_formulation(row, overlay):
+    if overlay is not None:
+        entry = overlay[row["observation_id"]]
+        return entry["reviewed_buffer_name"], buffer_molarity(
+            entry["reviewed_exposure_buffer_molar"]
+        )
+    details = json.loads(row.get("exposure_metadata_json") or "{}")
+    return details.get("buffer"), buffer_molarity(
+        details.get("buffer_molar"), details.get("buffer_concentration_molar")
+    )
+
+
+def formulation_support(case, training, overlay=None):
+    details = json.loads(case.get("exposure_metadata_json") or "{}")
+    query_name = buffer_name(details.get("buffer"))
+    query_molarity = buffer_molarity(
+        details.get("buffer_molar"), details.get("buffer_concentration_molar")
+    )
+    ph = float(case["exposure_ph"]) if case.get("exposure_ph") not in (None, "") else None
+    readout = json.loads(case.get("readout_protocol_json") or "{}")
+    _, matches = same_temperature_and_duration(case, training)
+    name_matches = []
+    same_concentration = []
+    assay_compatible = []
+    reported_names = Counter()
+    known_concentrations = 0
+    for row in matches:
+        name, molarity = reported_formulation(row, overlay)
+        if name:
+            reported_names[name] += 1
+        if name and molarity is not None:
+            known_concentrations += 1
+        if not query_name or buffer_name(name) != query_name:
+            continue
+        name_matches.append(row)
+        if query_molarity is None or molarity != query_molarity:
+            continue
+        same_concentration.append(row)
+        if (
+            readout
+            and readout == json.loads(row["readout_protocol_json"] or "{}")
+            and case["denominator"] == row["denominator"]
+        ):
+            assay_compatible.append(row)
+    return {
+        "query_buffer_name": query_name,
+        "query_reported_exposure_buffer_molar": query_molarity,
+        "query_buffer_status": (
+            "name_not_reported"
+            if not query_name
+            else "concentration_not_reported"
+            if query_molarity is None
+            else "name_and_concentration_reported"
+        ),
+        "formulation_metadata_basis": "reviewed_overlay" if overlay is not None else "frozen_views",
+        "buffer_names_at_same_temperature_and_duration": dict(sorted(reported_names.items())),
+        "training_rows_with_buffer_name": sum(reported_names.values()),
+        "training_rows_with_buffer_name_and_concentration": known_concentrations,
+        "same_buffer_name": supported_grid(name_matches, ph),
+        "same_buffer_name_and_concentration": supported_grid(same_concentration, ph),
+        "also_same_readout_and_denominator": supported_grid(assay_compatible, ph),
+        "recorded_panel_brackets": bracketing_panels(assay_compatible, ph),
+    }
+
+
+def external_support(artifact, views, cases, chains, buffer_overlay=None):
     from mac_training_baselines import read_table
     from mac_training_lock import load_score_inputs, prospective_chains, read_json
 
@@ -73,6 +261,9 @@ def external_support(artifact, views, cases, chains):
         for row in read_table(views, "observations.csv", manifest)
         if row["model_eligible"] == "true" and row["task_id"] == TASK and row["unit"] == UNIT
     ]
+    overlay = (
+        native_buffer_overlay(buffer_overlay, training) if buffer_overlay is not None else None
+    )
     ids = {row["construct_id"] for row in training}
     references = {}
     for row in read_table(views, "constructs.csv", manifest):
@@ -107,6 +298,12 @@ def external_support(artifact, views, cases, chains):
                 "case_id": row["case_id"],
                 "condition_id": row["condition_id"],
                 "condition_support": flag,
+                "training_at_same_temperature_and_duration": matched_ph_support(row, training),
+                **(
+                    {"reviewed_formulation_support": formulation_support(row, training, overlay)}
+                    if overlay is not None
+                    else {}
+                ),
                 "nearest_training_sequence_by_chain": [
                     {
                         "sequence_sha256": c["sequence_sha256"],
@@ -124,6 +321,7 @@ def external_support(artifact, views, cases, chains):
         "training_observations": len(training),
         "training_studies": model["training_studies"],
         "structure_mode": "sequence_and_condition_or_condition_only",
+        **({"buffer_overlay_sha256": digest(buffer_overlay)} if overlay is not None else {}),
         "cases": support,
     }
 
@@ -213,12 +411,13 @@ if __name__ == "__main__":
     support = sub.add_parser("support")
     for name in ("artifact", "views", "cases", "chains", "output"):
         support.add_argument(name, type=Path)
+    support.add_argument("--buffer-overlay", type=Path)
     score = sub.add_parser("score")
     for name in ("snapshot", "plan_dir", "model", "output"):
         score.add_argument(name, type=Path)
     args = parser.parse_args()
     result = (
-        external_support(args.artifact, args.views, args.cases, args.chains)
+        external_support(args.artifact, args.views, args.cases, args.chains, args.buffer_overlay)
         if args.action == "support"
         else score_outcomes(args.snapshot, args.plan_dir, args.model)
     )
