@@ -10,6 +10,7 @@ from collections import Counter, defaultdict
 from pathlib import Path
 from statistics import fmean
 
+from alkali_query_inputs import optional_bound
 from audit_alkali_ph_thresholds import PANEL_REVIEWS, collect_curves
 from audit_homology import ALPHABET, ENCODE_UNKNOWN, aligner
 from audit_prospective import (
@@ -383,8 +384,8 @@ def score_outcomes(snapshot, plan_dir, model):
             lo = hi = float(row["value"])
             point_errors[family].append(abs(prediction - lo))
         else:
-            lo = float(row["lower"]) if row["lower"] else -math.inf
-            hi = float(row["upper"]) if row["upper"] else math.inf
+            lo = optional_bound(row["lower"], -math.inf)
+            hi = optional_bound(row["upper"], math.inf)
         errors[family].append(abs(prediction - min(max(prediction, lo), hi)))
     record["per_family_metrics"] = {
         family: {

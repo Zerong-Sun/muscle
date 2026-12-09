@@ -20,7 +20,8 @@
 
 ## 代码质量
 
-- [x] 修复无模型命令在干净环境中因导入 NumPy 而失败的问题。共享输入验证留在标准库路径，模型依赖按需加载。将结构与模型依赖登记为 `alkali` 安装选项，CI 安装该选项。 [输入校验模块](../../datasets/alkaliprotein/alkali_query_inputs.py) · [依赖](../../pyproject.toml) · [CI 配置](../../.github/workflows/p0-ci.yml)
+- [x] 修复无模型命令在干净环境中因导入 NumPy 而失败的问题。共享输入验证留在标准库路径，模型依赖按需加载。将结构与模型依赖登记为 `alkali` 安装选项，CI 安装该选项。阈值审计与冻结表读取不再经 baseline 导入 NumPy；EpHod 打包路径也按需加载。 [输入校验模块](../../datasets/alkaliprotein/alkali_query_inputs.py) · [依赖](../../pyproject.toml) · [CI 配置](../../.github/workflows/p0-ci.yml)
+- [x] 数值测量边界 `0` 与空白界分开解析，左删失上界为 0 时按低于阈值处理，不再判为无法裁决。 [区间边界](../../datasets/alkaliprotein/alkali_query_inputs.py) · [校准回归](../../tests/test_alkali_calibration.py)
 - [x] 补齐关键数据流与约束的注释。变更的 Python 文件通过 Ruff 全部现行项目规则，既有 CI 的 Ruff 范围及 P0 的 mypy 通过。复算脚本可从固定的公开来源恢复所需输入，并校验 SHA-256。 [复算脚本](../../datasets/alkaliprotein/audit_alkali_physchem.py) · [原始读数位置](../../datasets/alkaliprotein/validation/physchem_anchors.json)
 
 ## 测试覆盖

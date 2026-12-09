@@ -9,7 +9,8 @@ from itertools import combinations
 from pathlib import Path
 
 import numpy as np
-from build_report_views import digest
+from alkali_query_inputs import label_interval
+from build_report_views import digest, read_frozen_table
 from verify_dataset import require
 
 AMINO_ACIDS = "ACDEFGHIKLMNPQRSTVWY"
@@ -73,13 +74,7 @@ STRUCTURE_QUALITY_FIELDS = ["coord_coverage", "ca_coverage"]
 
 
 def read_table(directory, filename, manifest):
-    entry = manifest["tables"][filename]
-    path = directory / filename
-    require(digest(path) == entry["sha256"], f"{filename}: freeze checksum differs")
-    with path.open(encoding="utf-8", newline="") as handle:
-        rows = list(csv.DictReader(handle))
-    require(len(rows) == entry["rows"], f"{filename}: freeze row count differs")
-    return rows
+    return read_frozen_table(directory, filename, manifest)
 
 
 def number(value, logarithmic=False):
@@ -205,19 +200,6 @@ def fit_transform_state(train, categories=None, *, scale_floor=0.0):
 def transform(values, categories, state):
     design = transform_columns(values, categories, state)
     return (design[:, np.asarray(state["keep"], dtype=bool)] - state["center"]) / state["divisor"]
-
-
-def label_interval(row):
-    kind = row["label_kind"]
-    if kind == "point":
-        return (float(row["value"]),) * 2
-    lower = -np.inf if not row["lower"] else float(row["lower"])
-    upper = np.inf if not row["upper"] else float(row["upper"])
-    require(
-        kind in {"interval", "left_censored", "right_censored"} and lower <= upper,
-        f"Invalid bound for {row['observation_id']}",
-    )
-    return lower, upper
 
 
 def group_weights(rows):

@@ -9,6 +9,7 @@ from hashlib import sha256
 from itertools import pairwise
 from pathlib import Path
 
+from alkali_query_inputs import optional_bound
 from audit_prospective import (
     CASE_FIELDS,
     COHORT_FIELDS,
@@ -112,9 +113,7 @@ def observed_interval(row):
     if row["label_kind"] == "point":
         point = float(row["value"])
         return point, point
-    lower = float(row["lower"]) if row["lower"] else -math.inf
-    upper = float(row["upper"]) if row["upper"] else math.inf
-    return lower, upper
+    return optional_bound(row["lower"], -math.inf), optional_bound(row["upper"], math.inf)
 
 
 def calibration_report(batch):

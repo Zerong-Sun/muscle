@@ -9,8 +9,9 @@ from collections import Counter, defaultdict
 from itertools import pairwise
 from pathlib import Path
 
+from alkali_query_inputs import label_interval
 from build_dataset import digest
-from mac_training_baselines import label_interval, read_table
+from build_report_views import read_frozen_table
 from verify_dataset import read_checked_table, require
 
 TASK = "enzyme_residual_activity_after_alkali"
@@ -109,7 +110,7 @@ def load_heldout(views, rounds):
         for row in observations
         if row["task_id"] == TASK and row["unit"] == "percent" and row["model_eligible"] == "true"
     }
-    splits = read_table(views, "split_manifest.csv", manifest)
+    splits = read_frozen_table(views, "split_manifest.csv", manifest)
     identity_threshold = str(manifest["split_audit"]["primary_threshold_pct"])
     test_groups = {}
     for slot in splits:

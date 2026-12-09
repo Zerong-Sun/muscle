@@ -10,6 +10,7 @@ from itertools import combinations
 from pathlib import Path
 
 import numpy as np
+from alkali_query_inputs import optional_bound
 from build_report_views import digest
 from mac_training_baselines import (
     conditions,
@@ -99,8 +100,8 @@ def fallback_audit(baselines, view_hash):
         for key, base in full.items():
             row = covered.get(key, base)
             prediction = float(row["prediction"])
-            lower = float(row["lower"]) if row["lower"] else -np.inf
-            upper = float(row["upper"]) if row["upper"] else np.inf
+            lower = optional_bound(row["lower"], -np.inf)
+            upper = optional_bound(row["upper"], np.inf)
             errors[row["study_id"]].append(abs(prediction - min(max(prediction, lower), upper)))
         scores[model] = {
             "structure_rows": len(covered),

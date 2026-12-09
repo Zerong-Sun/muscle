@@ -36,6 +36,27 @@ def finite_number(value, field):
     return number
 
 
+def optional_bound(value, unbounded):
+    """Return one side of a censored interval. Numeric zero is a real bound."""
+    if value is None or value == "":
+        return unbounded
+    return float(value)
+
+
+def label_interval(row):
+    kind = row["label_kind"]
+    if kind == "point":
+        lower = upper = float(row["value"])
+    else:
+        lower = optional_bound(row["lower"], -math.inf)
+        upper = optional_bound(row["upper"], math.inf)
+    require(
+        kind in {"point", "interval", "left_censored", "right_censored"} and lower <= upper,
+        f"Invalid bound for {row['observation_id']}",
+    )
+    return lower, upper
+
+
 def parse_exposure(case):
     exposure = optional_object(case, "exposure")
     details = optional_object(case, "exposure_metadata")

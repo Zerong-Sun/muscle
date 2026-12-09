@@ -11,6 +11,7 @@ from pathlib import Path
 from statistics import fmean
 
 import numpy as np
+from alkali_query_inputs import optional_bound
 from build_report_views import digest
 from mac_training_baselines import read_table
 from mac_training_diagnostics import EXPOSURE, RESIDUAL, exposure_support, fallback_audit
@@ -130,8 +131,8 @@ def status_for_folds(observations, constructs, memberships):
 
 
 def interval_distance(row):
-    low = float(row["lower"]) if row["lower"] else -math.inf
-    high = float(row["upper"]) if row["upper"] else math.inf
+    low = optional_bound(row["lower"], -math.inf)
+    high = optional_bound(row["upper"], math.inf)
     prediction = float(row["prediction"])
     require(low <= high and math.isfinite(prediction), "Invalid held prediction or label bounds")
     return abs(prediction - min(max(prediction, low), high))

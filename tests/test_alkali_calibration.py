@@ -476,6 +476,28 @@ def test_threshold_direction_and_censoring(setup_audited_inputs, forecast, measu
         assert edge["measured_transition"] == "up"
 
 
+def test_zero_measurement_bounds_remain_closed(setup_audited_inputs):
+    module, *_ = setup_audited_inputs
+    points = [{"ph": ph, "case_id": str(ph)} for ph in (9, 10)]
+    outcomes = {
+        "9": {"lower": "", "upper": 0, **after_outcome("left_censored"), "source_ref": "fixture"},
+        "10": {"lower": 0, "upper": 0, **after_outcome("interval"), "source_ref": "fixture"},
+    }
+    result = module.validate_threshold(points, ["below", "below"], outcomes, 50)
+    assert result["grid"][0]["observed_bounds_pp"] == [None, 0]
+    assert result["grid"][0]["measured_threshold_status"] == "below"
+    assert result["grid"][1]["observed_bounds_pp"] == [0, 0]
+    assert result["grid"][1]["measured_threshold_status"] == "below"
+    assert result["exact_grid_agreement"] is True
+
+    at_zero = {
+        "9": {"lower": 0, "upper": "", **after_outcome("right_censored"), "source_ref": "fixture"}
+    }
+    retained = module.validate_threshold([points[0]], ["meets"], at_zero, 0)
+    assert retained["grid"][0]["observed_bounds_pp"] == [0, None]
+    assert retained["grid"][0]["measured_threshold_status"] == "meets"
+
+
 def test_threshold_cannot_bridge_missing_grid_points(setup_audited_inputs):
     module, *_ = setup_audited_inputs
     points = [{"ph": ph, "case_id": str(ph)} for ph in (9, 10, 11)]

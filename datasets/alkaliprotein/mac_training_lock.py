@@ -15,6 +15,7 @@ from tempfile import TemporaryDirectory
 
 import mac_training_baselines as baseline_code
 import numpy as np
+from alkali_query_inputs import optional_bound
 from audit_prospective import (
     CASE_FIELDS,
     CHAIN_FIELDS,
@@ -144,8 +145,8 @@ def assess_calibration(baseline, baseline_metrics, model_names, primary_ids, fro
             require(oid not in seen[model], f"Repeated held observation for {model}: {oid}")
             seen[model].add(oid)
             val = float(row["prediction"])
-            lo = float(row["lower"]) if row["lower"] else -np.inf
-            hi = float(row["upper"]) if row["upper"] else np.inf
+            lo = optional_bound(row["lower"], -np.inf)
+            hi = optional_bound(row["upper"], np.inf)
             scores[model][row["group_id"]].append(abs(val - min(max(val, lo), hi)))
     result = {}
     for model, groups in scores.items():

@@ -63,6 +63,16 @@ def digest(path):
         return file_digest(handle, "sha256").hexdigest()
 
 
+def read_frozen_table(directory, filename, manifest):
+    entry = manifest["tables"][filename]
+    path = directory / filename
+    require(digest(path) == entry["sha256"], f"{filename}: freeze checksum differs")
+    with path.open(encoding="utf-8", newline="") as handle:
+        rows = list(csv.DictReader(handle))
+    require(len(rows) == entry["rows"], f"{filename}: freeze row count differs")
+    return rows
+
+
 def build(snapshot, archive_path, directory):
     tables = verify(snapshot)
     observations = {row["observation_id"]: row for row in tables["observations"]}

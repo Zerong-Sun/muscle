@@ -20,8 +20,6 @@ import tempfile
 import time
 from pathlib import Path
 
-import numpy as np
-
 REVISION = "e823cd2f1172258dc1e81cc00326e6975f22d10a"
 SOURCES = {
     "ephod/__init__.py": "40f97e8cfcc7db2837669605c964c0f0eb03621da2dfb26f5f7afae9e1b6acbf",
@@ -76,6 +74,8 @@ def read_fasta(path):
 
 
 def capture(args, records):
+    import numpy as np
+
     if args.run_dir.exists():
         raise FileExistsError(f"EpHod capture output already exists: {args.run_dir}")
     for relative, expected in SOURCES.items():
@@ -170,6 +170,8 @@ def capture(args, records):
 
 
 def read_matrix(path, columns, ids):
+    import numpy as np
+
     rows = {}
     with path.open(encoding="utf-8", newline="") as stream:
         reader = csv.reader(stream)
@@ -190,6 +192,8 @@ def read_matrix(path, columns, ids):
 
 
 def pack(args, records):
+    import numpy as np
+
     capture_manifest = args.run_dir / "capture.json"
     metadata = json.loads(capture_manifest.read_text(encoding="utf-8"))
     if (
