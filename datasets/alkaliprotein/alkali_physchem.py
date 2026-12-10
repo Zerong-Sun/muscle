@@ -190,6 +190,7 @@ def mechanism_sites(chains, ph, review_windows, surface, deamidation=None):
                     {
                         **common,
                         "mechanism": "asn_deamidation",
+                        "mechanism_module": "M1",
                         "review_priority": -2 if prioritized else None,
                         "status": "sequence_review_only"
                         if prioritized
@@ -205,6 +206,7 @@ def mechanism_sites(chains, ph, review_windows, surface, deamidation=None):
                     {
                         **common,
                         "mechanism": "gln_deamidation",
+                        "mechanism_module": "M1",
                         "review_priority": None,
                         "status": "sequence_context_only",
                     }
@@ -214,6 +216,7 @@ def mechanism_sites(chains, ph, review_windows, surface, deamidation=None):
                     {
                         **common,
                         "mechanism": "asp_isoasp_isomerization_context",
+                        "mechanism_module": "M1",
                         "review_priority": None,
                         "status": "sequence_context_only",
                         "source": ASP_ISOMERIZATION_SOURCE,
@@ -224,6 +227,7 @@ def mechanism_sites(chains, ph, review_windows, surface, deamidation=None):
                     {
                         **common,
                         "mechanism": "cysteine_redox_context",
+                        "mechanism_module": "M3",
                         "review_priority": None,
                         "status": "free_thiol_and_disulfide_status_unverified",
                     }
@@ -235,6 +239,7 @@ def mechanism_sites(chains, ph, review_windows, surface, deamidation=None):
                         "end": start + 1,
                         "sequence": motif,
                         "mechanism": "asn_ser_peptide_cleavage_context",
+                        "mechanism_module": "M2",
                         "review_priority": -1,
                         "status": "sequence_review_only",
                         "source": SEQUENCE_EFFECTS_SOURCE,
@@ -252,6 +257,7 @@ def mechanism_sites(chains, ph, review_windows, surface, deamidation=None):
                     "motif": peptide,
                     "context_sequence": row["context_sequence"],
                     "mechanism": row["mechanism_or_axis"],
+                    "mechanism_module": "M2",
                     "review_priority": row["review_priority"],
                     "status": "sequence_review_only",
                     "negative_score": None,
@@ -270,6 +276,24 @@ def mechanism_sites(chains, ph, review_windows, surface, deamidation=None):
     )
     backbone.sort(key=lambda row: (row["chain_id"], row["start"], row["end"]))
     return chemical, backbone
+
+
+def mechanism_module_reports(chains, conditions):
+    """Run the four mechanism modules on each canonical chain from its sequence alone."""
+    from mechanisms import score_construct, summarize
+
+    exposure = {
+        key: conditions.get(key)
+        for key in ("ph", "temperature_c", "alkali")
+        if conditions.get(key) is not None
+    }
+    reports = {}
+    for chain, sequence in chains.items():
+        try:
+            reports[chain] = summarize(score_construct(sequence, exposure=exposure))
+        except ValueError as exc:
+            reports[chain] = {"status": "not_scored", "reason": str(exc)}
+    return reports
 
 
 def build_physchem_report(case, chains, copies, termini, review_windows):
@@ -322,6 +346,7 @@ def build_physchem_report(case, chains, copies, termini, review_windows):
         "whole_chemical": whole_kinetic_outcome(kinetics, "unchanged_construct"),
         "chemical_sites": chemical,
         "backbone_candidates": backbone,
+        "mechanisms": mechanism_module_reports(chains, conditions),
         "kinetics": kinetics,
     }
 
@@ -527,6 +552,29 @@ def physchem_table_rows(calculation):
                 "native_unit": "angstrom^2" if row.get("native_sasa_a2") is not None else None,
             }
             yield from deamidation_table_rows(row)
+    for chain, report in calculation.get("mechanisms", {}).items():
+        if "modules" not in report:
+            continue
+        for code, module in report["modules"].items():
+            yield {
+                "section": "physchem_mechanism_module",
+                "mechanism_or_axis": f"mechanism.{code}",
+                "chain_id": chain,
+                "native_value": module["protein_score"],
+                "native_unit": "alkali lability score 0-10, higher is less stable",
+                "status": module["status"],
+                "observation_text": module["name"],
+            }
+        prior = report["chemical_prior"]
+        yield {
+            "section": "physchem_mechanism_module",
+            "mechanism_or_axis": "mechanism.chemical_prior",
+            "chain_id": chain,
+            "native_value": prior["score"],
+            "native_unit": "alkali lability score 0-10, higher is less stable",
+            "status": prior["status"],
+            "observation_text": f"{prior['combination']} ({prior['module']})",
+        }
     for row in calculation["kinetics"]["matched"]:
         signal_estimate = row.get("status") == "conditioned_parent_signal_estimate"
         bounds = (

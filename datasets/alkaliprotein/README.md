@@ -30,6 +30,7 @@ A 层才是正式拟合候选。催化最适 pH 和宿主生长 pH 属于辅助�
 | --- | --- |
 | [评分入口](alkali_risk_score.py) · [pH 扫描入口](ph_tolerance_profile.py) | 单点和一批 pH 工况共用端点规则，输出物理完整性、化学完整性、功能保留及证据范围。 |
 | [理化编排](alkali_physchem.py) · [电荷](alkali_physchem_charge.py) · [结构](alkali_physchem_structure.py) · [动力学](alkali_physchem_kinetics.py) | 从序列和工况计算电荷与位点候选。输入坐标时可计算可及性和装配几何。有匹配来源时可回放保留率或原始信号。 |
+| [机制模块](mechanisms/coordinator.py) · [文献库](mechanism_library/README.md) · [规则声明](validation/mechanisms/) | M1 脱酰胺/异构化、M2 肽键断裂、M3 β-消除/消旋、M4 交联/氧化各自给出 0–10 的蛋白分，协调层并排报告，并取最高值作为未校准的化学排序先验。规则来自文献库，不拟合实测。 |
 | [端点定义](endpoint_registry.py) · [输入检查](alkali_query_inputs.py) · [评分规则](integrity_scores.py) | 核对暴露、端点、单位和分母，约束不同证据可参与的评分。 |
 | [数据准备](build_training_database.py) · [EpHod 辅助任务](mac_training_ephod.md) · [端点训练](train_integrity_endpoints.py) · [冻结模型推理](predict_integrity_endpoints.py) | 重建本地证据视图，按端点冻结模型和训练队列，从已核验的视图加载。 |
 | [前瞻登记审计](audit_prospective.py) · [校准](mac_training_calibration.py) · [公开理化复算](audit_alkali_physchem.py) | 核验模型锁、队列与读数时间顺序，并提供独立于模型训练的公开算例。 |

@@ -1,0 +1,143 @@
+{
+  "about": "Module M2, backbone cleavage and hydrolysis. Every rule scores one peptide bond. None of the cited papers gives a rate that transfers to an arbitrary bond, so each rule carries an ordinal band ordered by the published relative statements.",
+  "payload": {
+    "module": "M2",
+    "name": "Backbone cleavage / hydrolysis",
+    "unit": "peptide_bond",
+    "rules": [
+      {
+        "id": "asn_pro_ammonia",
+        "mechanism": "asn_pro_ammonia_cleavage_context",
+        "match": {"left": "N", "right": "P"},
+        "band": "elevated",
+        "regime": {
+          "alkali": "ammonia",
+          "ph_min": 7.0,
+          "applied_gate": true,
+          "require_exposure": true,
+          "measured_conditions": "Ammonia treatment of peptides; Asn-Pro was the bond reported as clearly cleaved."
+        },
+        "sources": [],
+        "external_sources": ["https://doi.org/10.1046/j.1399-3011.2003.00089.x"],
+        "basis": "Only applied when the exposure declares ammonia, as in the existing sequence review."
+      },
+      {
+        "id": "asp_pro",
+        "mechanism": "asp_pro_cleavage",
+        "match": {"left": "D", "right": "P"},
+        "band": "elevated",
+        "regime": {
+          "ph_min": 4.0,
+          "ph_max": 5.5,
+          "applied_gate": false,
+          "measured_conditions": "YARD(X)PLGYT decapeptides, pH 4.0-5.5, 25/40/60 C."
+        },
+        "sources": ["li2009", "piszkiewicz1970"],
+        "basis": "Asp-Pro was the fastest of the four Asp-X bonds and did not follow Arrhenius behaviour, so it is not extrapolated outside the measured pH."
+      },
+      {
+        "id": "asp_x",
+        "mechanism": "asp_x_hydrolysis",
+        "match": {"left": "D", "right": "*"},
+        "band": "context",
+        "regime": {
+          "ph_min": 0.3,
+          "ph_max": 10.0,
+          "applied_gate": false,
+          "measured_conditions": "VYPDGA pH-rate profile, pH 0.3-10."
+        },
+        "sources": ["oliyai1993", "li2009"],
+        "basis": "Asp-X hydrolysis depends on the ionization of the Asp side chain; the ionized form reacts faster."
+      },
+      {
+        "id": "y_asp",
+        "mechanism": "y_asp_hydrolysis",
+        "match": {"left": "*", "right": "D"},
+        "band": "context",
+        "regime": {
+          "ph_min": 1.0,
+          "ph_max": 10.0,
+          "applied_gate": false,
+          "measured_conditions": "VYYDXA hexapeptides at pH 1.0 and 10.0, 70 C, as tabulated by Vlasak 2011."
+        },
+        "sources": ["oliyai1994"],
+        "basis": "Replacing Pro by Gly on the amino side raised Y-Asp hydrolysis. Only that contrast was reported, so no residue on the amino side is given a higher band."
+      },
+      {
+        "id": "asn_ser",
+        "mechanism": "asn_ser_peptide_cleavage_context",
+        "match": {"left": "N", "right": "S"},
+        "band": "elevated",
+        "regime": {
+          "ph_min": 7.0,
+          "applied_gate": true,
+          "measured_conditions": "Small Asn peptides; cleavage at Asn-Ser competes with deamidation at neutral to alkaline pH."
+        },
+        "sources": [],
+        "external_sources": ["https://pubmed.ncbi.nlm.nih.gov/1939272/"],
+        "basis": "Kept from the existing sequence review so the physchem backbone candidates do not change."
+      },
+      {
+        "id": "gly_gly_or_gly_ser",
+        "mechanism": "alkaline_gly_gly_gly_ser_hydrolysis",
+        "match": {"left": "G", "right": "GS"},
+        "band": "high",
+        "regime": {
+          "ph_min": 7.0,
+          "applied_gate": true,
+          "measured_conditions": "Di- and tripeptides at pH 12.6, 30 C."
+        },
+        "sources": ["noll1974", "vlasak2011"],
+        "basis": "Gly-Gly and Gly-Ser hydrolysed at similar rates, at least twice the dozen other dipeptides."
+      },
+      {
+        "id": "x_ser",
+        "mechanism": "alkaline_x_ser_hydrolysis",
+        "match": {"left": "*", "right": "S"},
+        "band": "elevated",
+        "regime": {
+          "ph_min": 7.0,
+          "applied_gate": true,
+          "measured_conditions": "Di- and tripeptides at pH 12.6, 30 C."
+        },
+        "sources": ["noll1974", "vlasak2011"],
+        "basis": "Xaa-Ser hydrolysed about three times faster than Xaa-Thr."
+      },
+      {
+        "id": "x_thr",
+        "mechanism": "alkaline_x_thr_hydrolysis",
+        "match": {"left": "*", "right": "T"},
+        "band": "context",
+        "regime": {
+          "ph_min": 7.0,
+          "applied_gate": true,
+          "measured_conditions": "Di- and tripeptides at pH 12.6, 30 C."
+        },
+        "sources": ["noll1974", "vlasak2011"],
+        "basis": "Slower than Xaa-Ser by about threefold."
+      },
+      {
+        "id": "igg_hinge_window",
+        "mechanism": "hinge_window_context",
+        "match": {"window": "SCDKTHT"},
+        "band": "context",
+        "regime": {
+          "ph_min": 5.2,
+          "ph_max": 10.0,
+          "applied_gate": false,
+          "measured_conditions": "Hinge SCDKTHT cleavage at pH 5.2, -20 to 40 C; IgG1 hinge beta-elimination and hydrolysis at pH 7-10, 45 C."
+        },
+        "sources": ["cordoba2005", "cohen2007"],
+        "basis": "Every bond inside the matched hinge window. The individual cleaved bonds are not transcribed."
+      }
+    ],
+    "not_scored": [
+      {
+        "id": "uncatalysed_peptide_bond",
+        "sources": ["radzicka1996", "smith1998"],
+        "reason": "Only the titles are checked, so the baseline peptide-bond rate is not used."
+      }
+    ]
+  },
+  "payload_sha256": "e9fed7e51fb53e7d9bbdfadbf3c7af1dc5b5bf30bfad0d9baa2ee07c422fa9e0"
+}

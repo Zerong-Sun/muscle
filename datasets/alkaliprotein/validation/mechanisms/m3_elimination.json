@@ -1,0 +1,153 @@
+{
+  "about": "Module M3, beta-elimination and racemization. Volkin and Klibanov give first-order cystine rates at 100 C; those are converted to a half-life only at the two transcribed pH points. Every other rule carries an ordinal band. Rules that apply also name the intermediate they produce, which module M4 reads.",
+  "payload": {
+    "module": "M3",
+    "name": "Beta-elimination / racemization",
+    "unit": "residue",
+    "rules": [
+      {
+        "id": "cystine_volkin_rate",
+        "mechanism": "cystine_beta_elimination",
+        "match": {"residues": "C", "thiol_state": "disulfide"},
+        "rate_per_h_by_ph": {"6.0": 0.06, "8.0": 0.8},
+        "rate_uncertainty_per_h_by_ph": {"6.0": 0.02, "8.0": 0.3},
+        "regime": {
+          "ph_values": [6.0, 8.0],
+          "temperature_c_values": [100.0],
+          "applied_gate": false,
+          "require_exposure": true,
+          "measured_conditions": "Cystine beta-elimination in a dozen proteins at 100 C; the rate barely depends on sequence or residual structure."
+        },
+        "intermediates": {"C": ["dehydroalanine", "persulfide"]},
+        "sources": ["volkin1987"],
+        "basis": "Half-life = ln 2 / k, scored on the M1 curve. Not interpolated between the two pH points."
+      },
+      {
+        "id": "cystine_volkin_range",
+        "mechanism": "cystine_beta_elimination",
+        "match": {"residues": "C", "thiol_state": "disulfide"},
+        "band": "high",
+        "regime": {
+          "ph_min": 4.0,
+          "ph_max": 8.0,
+          "temperature_c_values": [100.0],
+          "applied_gate": false,
+          "require_exposure": true,
+          "measured_conditions": "100 C, pH 4-8."
+        },
+        "intermediates": {"C": ["dehydroalanine", "persulfide"]},
+        "sources": ["volkin1987"],
+        "basis": "Inside the measured pH span, between the transcribed rate points."
+      },
+      {
+        "id": "cystine_alkali",
+        "mechanism": "cystine_beta_elimination",
+        "match": {"residues": "C", "thiol_state": "disulfide"},
+        "band": "elevated",
+        "regime": {
+          "ph_min": 10.0,
+          "applied_gate": true,
+          "measured_conditions": "0.2 M NaOH, 25 C. Solvent-accessible disulfides were the ones cleaved."
+        },
+        "intermediates": {"C": ["dehydroalanine", "persulfide"]},
+        "sources": ["florence1980", "nashef1977"],
+        "basis": "The rate constants are in the subscription text only, so the disulfide gets a band."
+      },
+      {
+        "id": "cysteine_thiol_state_unknown",
+        "mechanism": "cysteine_beta_elimination_state_unknown",
+        "match": {"residues": "C", "thiol_state": "unknown"},
+        "band": "context",
+        "regime": {
+          "ph_min": 10.0,
+          "applied_gate": true,
+          "measured_conditions": "Strong alkali, reviewed for cysteine and cystine."
+        },
+        "intermediates": {"C": ["dehydroalanine"]},
+        "sources": ["whitaker1983", "florence1980"],
+        "basis": "Without coordinates or a declared disulfide the residue is not promoted to the cystine bands."
+      },
+      {
+        "id": "free_cysteine",
+        "mechanism": "cysteine_beta_elimination",
+        "match": {"residues": "C", "thiol_state": "free"},
+        "band": "context",
+        "regime": {
+          "ph_min": 10.0,
+          "applied_gate": true,
+          "measured_conditions": "Strong alkali, reviewed for cysteine and cystine."
+        },
+        "intermediates": {"C": ["dehydroalanine"]},
+        "sources": ["whitaker1983"],
+        "basis": "A free thiol can still eliminate to dehydroalanine under strong alkali."
+      },
+      {
+        "id": "modified_ser_thr",
+        "mechanism": "ser_thr_beta_elimination_modified",
+        "match": {"residues": "ST", "modification": ["phospho", "glyco"]},
+        "band": "elevated",
+        "regime": {
+          "ph_min": 10.0,
+          "applied_gate": true,
+          "measured_conditions": "Hydroxide eliminates phosphate or glycoside from Ser and Thr residues in alkali-treated proteins."
+        },
+        "intermediates": {"S": ["dehydroalanine"], "T": ["methyldehydroalanine"]},
+        "sources": ["friedman1999", "whitaker1983"],
+        "basis": "A phosphate or glycoside is a better leaving group than the hydroxyl."
+      },
+      {
+        "id": "ser_thr",
+        "mechanism": "ser_thr_beta_elimination",
+        "match": {"residues": "ST"},
+        "band": "context",
+        "regime": {
+          "ph_min": 10.0,
+          "applied_gate": true,
+          "measured_conditions": "Hydroxide eliminates water from Ser residues in alkali-treated proteins."
+        },
+        "intermediates": {"S": ["dehydroalanine"], "T": ["methyldehydroalanine"]},
+        "sources": ["friedman1999", "whitaker1983"],
+        "basis": "Unmodified hydroxyl as the leaving group."
+      },
+      {
+        "id": "asp_promoted_racemization",
+        "mechanism": "asp_racemization_promoted_by_successor",
+        "match": {"residues": "D", "next": "SV"},
+        "band": "elevated",
+        "regime": {
+          "ph_min": 7.0,
+          "applied_gate": true,
+          "measured_conditions": "VYYDXA hexapeptides at pH 10.0, 70 C, as tabulated by Vlasak 2011."
+        },
+        "intermediates": {},
+        "sources": ["oliyai1994"],
+        "basis": "Ser or Val after Asp promoted racemization and peptide-bond hydrolysis under alkaline conditions."
+      },
+      {
+        "id": "succinimide_racemization",
+        "mechanism": "succinimide_racemization",
+        "match": {"residues": "ND"},
+        "band": "context",
+        "couples_with": "M1",
+        "regime": {
+          "ph_min": 5.0,
+          "ph_max": 12.0,
+          "extrapolate_above_ph_max": true,
+          "applied_gate": false,
+          "measured_conditions": "VYPNGA at pH 7.4, 37 C; succinimide pathway over pH 5-12, extrapolated above pH 12 like M1."
+        },
+        "intermediates": {},
+        "sources": ["geiger1987", "patel1990b"],
+        "basis": "Racemization at Asn and Asp runs through the same succinimide as M1. The M1 half-life is not copied here."
+      }
+    ],
+    "not_scored": [
+      {
+        "id": "residue_specific_racemization",
+        "sources": ["friedman1985", "masters1979", "liardon1983", "bada1972"],
+        "reason": "Residue-specific racemization rates for the other chiral residues are only checked at title level."
+      }
+    ]
+  },
+  "payload_sha256": "3fe28a0f162a98f2d5e0d8f8b115c153e1f9a0809aa3d9293f50ea5eb74b2bc3"
+}

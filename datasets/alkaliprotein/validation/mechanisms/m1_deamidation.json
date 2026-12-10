@@ -1,0 +1,43 @@
+{
+  "about": "Module M1, deamidation and isomerization. The residue scores come from the existing alkali-lability score: Robinson pentapeptide half-lives, the Sydow attack geometry and, with coordinates, the Robinson helix and hydrogen-bond retardation. This file only declares the module boundary, its pH regime and the labelled assumptions.",
+  "payload": {
+    "module": "M1",
+    "name": "Deamidation / isomerization",
+    "unit": "residue",
+    "engine": "alkali_lability_score.score_chain",
+    "residues": "NQD",
+    "regime": {
+      "ph_min": 5.0,
+      "ph_max": 12.0,
+      "extrapolate_above_ph_max": true,
+      "applied_gate": false,
+      "measured_conditions": "Succinimide pathway reported from pH 5 to 12 for Val-Tyr-Pro-Asn-Gly-Ala; pentapeptide half-lives measured at pH 7.4, 37 C, 0.15 M Tris-HCl. The route is base catalysed, so above pH 12 the ranking still applies as an extrapolation; below pH 5 the side chain is hydrolysed directly and the pentapeptide ranking does not apply.",
+      "sources": ["patel1990b", "robinson2004"]
+    },
+    "sources": ["robinson2001", "robinson2004", "patel1990b"],
+    "assumptions": [
+      {
+        "id": "gln_tenfold_slower",
+        "text": "Gln takes the Asn neighbour rank slowed tenfold. The factor is not a measured table."
+      },
+      {
+        "id": "asp_ranked_by_asn",
+        "text": "Asp is ranked with the matched Asn pentapeptide table. It is not a measured Asp half-life."
+      }
+    ],
+    "stepwise_reference": {
+      "paper_id": "geiger1987",
+      "peptide": "VYPNGA",
+      "conditions": "pH 7.4, 37 C",
+      "deamidation_half_life_days": 1.4,
+      "succinimide_hydrolysis_half_life_hours": 2.3,
+      "racemization_half_life_hours": 19.5,
+      "used_in_score": false
+    },
+    "direction_checks": {
+      "sydow2014": "computed_in_tests_not_fitted",
+      "lorenzo2015": "not_computed_needs_uniprot_sequences"
+    }
+  },
+  "payload_sha256": "4c2b9ccbac3d5475444ec7350e8ba9cfe598c1ac4aac805d6d01d9eddd6f255b"
+}

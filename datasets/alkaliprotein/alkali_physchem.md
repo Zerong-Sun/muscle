@@ -41,6 +41,7 @@ python3 datasets/alkaliprotein/ph_tolerance_profile.py --physchem-only \
 - `physchem.charge.reference_ph` 默认是 7，用于报告净电荷差。按位点覆盖默认 pKa 时，在 `physchem.charge.pka_overrides` 中写入 `{"chain_id":"A","position":1,"residue":"D","pka":3.9,"source":"合成算例"}`。位点从 1 编号，并须匹配原序列。经来源确认在模型中应视作不滴定的侧链可用 `"pka": null`。净电荷采用 EMBOSS 固定 pKa 和独立质子化假设。缓冲液和温度作为工况记录。 [EMBOSS pKa 参数表](https://github.com/kimrutherford/EMBOSS/blob/474664aa2e37f669a216cb21a80899bb0499163f/emboss/data/Epk.dat)
 - 可在工况中直接填 `ionic_strength_molar`，或在 `physchem.ionic_species` 中列出最终溶液的各离子，例如 `[{"ion":"Na+","molar":0.15,"charge":1},{"ion":"Cl-","molar":0.15,"charge":-1}]`。从足量且电荷平衡的输入计算离子强度。扫描沿用所填写的离子组成。
 - `review_priority` 是核对顺序，例如碱性工况的 N–G 脱酰胺提示，和明确氨处理时的 N–P 主链位点提示。坐标按输入链编号。未触发提示的位置仍可能有损伤，位点提示不提供断裂率或整分子化学保留率。 [肽段原始实验](https://pubmed.ncbi.nlm.nih.gov/1939272/) · [氨暴露切割研究](https://doi.org/10.1046/j.1399-3011.2003.00089.x)
+- 每个位点行带 `mechanism_module`，指明它属于哪个机制模块：Asn、Gln 和 Asp–Gly 归 M1，Asn–Ser 和氨处理的 Asn–Pro 归 M2，Cys 归 M3。`physchem.mechanisms` 按链给出 M1 脱酰胺/异构化、M2 肽键断裂、M3 β-消除/消旋、M4 交联/氧化四个蛋白分（0–10，越高越不稳定），以及取四者最高值的化学先验。工况取 `ph`、`temperature_c` 和 `alkali`，只用序列。先验只用于排序，没有校准，不进入 `indices`，`negative_score` 仍为空。表格输出对应 `physchem_mechanism_module` 行。 [机制模块说明](mechanism_library/README.md)
 
 **已有坐标时**，可在 `physchem.structure` 下提供以下对象。示例假定查询链模板名为 `H`，`copy` 为 2，且文件内的 A、B 两链均对应 `H`。
 

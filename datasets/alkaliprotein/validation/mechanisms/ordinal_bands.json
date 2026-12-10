@@ -1,0 +1,13 @@
+{
+  "about": "Predeclared ordinal bands shared by the M2, M3 and M4 mechanism modules. A band is an order, not a rate. Values were fixed before any comparison and are not fitted to capacity, activity or modification data.",
+  "payload": {
+    "bands": {
+      "context": 2.5,
+      "elevated": 5.0,
+      "high": 7.5
+    },
+    "baseline": "A unit with no applicable rule takes the alkali-lability score of the 2000-day slow placeholder from alkali_lability_score, so every module shares the floor that M1 already uses.",
+    "meaning": "Within one module a higher band marks a published faster or more prevalent route. Across modules the bands are only a ranking prior; a band score is never converted to a half-life, a rate or a retained fraction."
+  },
+  "payload_sha256": "489eb68731c0147bd6ea4046da383604dd3942f11fbaed931f26ba6d96c0ee66"
+}

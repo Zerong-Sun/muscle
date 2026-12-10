@@ -1,0 +1,69 @@
+{
+  "about": "Module M4, crosslinking and oxidation. Crosslinks need a dehydroalanine-type intermediate from M3, so a nucleophile only scores when M3 reports one on the same chain. Oxidation under alkali is a concomitant reaction and only scores when the exposure declares an oxidant.",
+  "payload": {
+    "module": "M4",
+    "name": "Crosslinking / oxidation",
+    "unit": "residue",
+    "acceptor_intermediates": ["dehydroalanine", "methyldehydroalanine"],
+    "rules": [
+      {
+        "id": "lysinoalanine",
+        "mechanism": "lysinoalanine_crosslink",
+        "match": {"residues": "K", "requires_intermediate": true},
+        "band": "elevated",
+        "regime": {"applied_gate": false, "measured_conditions": "Alkali-treated proteins; Lys epsilon-amine adds to dehydroalanine."},
+        "sources": ["friedman1999", "friedman1984a", "friedman1984b"],
+        "basis": "Two steps: elimination to dehydroalanine, then addition of the Lys amine."
+      },
+      {
+        "id": "lanthionine",
+        "mechanism": "lanthionine_crosslink",
+        "match": {"residues": "C", "requires_intermediate": true},
+        "band": "elevated",
+        "regime": {"applied_gate": false, "measured_conditions": "Alkali-treated proteins; a Cys thiol adds to dehydroalanine."},
+        "sources": ["friedman1999", "nashef1977"],
+        "basis": "Same elimination-addition route with a thiol as the nucleophile."
+      },
+      {
+        "id": "histidinoalanine",
+        "mechanism": "histidinoalanine_crosslink",
+        "match": {"residues": "H", "requires_intermediate": true},
+        "band": "context",
+        "regime": {"applied_gate": false, "measured_conditions": "Alkali-treated proteins."},
+        "sources": ["friedman1999"],
+        "basis": "Listed with the same route; no rate relative to lysinoalanine is used."
+      },
+      {
+        "id": "ornithinoalanine",
+        "mechanism": "ornithinoalanine_crosslink",
+        "match": {"residues": "R", "requires_intermediate": true},
+        "band": "context",
+        "regime": {"applied_gate": false, "measured_conditions": "Alkali-treated proteins; ornithine arises from Arg first."},
+        "sources": ["friedman1999", "friedman1984a"],
+        "basis": "Needs the Arg to ornithine step before the addition."
+      },
+      {
+        "id": "oxidation_susceptible",
+        "mechanism": "side_chain_oxidation",
+        "match": {"residues": "MCHYWF"},
+        "band": "context",
+        "regime": {
+          "oxidant_not_absent": true,
+          "require_exposure": true,
+          "applied_gate": false,
+          "measured_conditions": "Reviewed oxidation-prone residues. Under alkali this is a concomitant reaction, not the hydroxide pathway."
+        },
+        "sources": ["grassi2019", "li1995", "torosantucci2014"],
+        "basis": "All six residues share one band because the reviews give no transferable order."
+      }
+    ],
+    "not_scored": [
+      {
+        "id": "methionine_site_measurements",
+        "sources": ["sankar2018"],
+        "reason": "Site measurements are CC BY-NC-ND and stay out of the repository; the paper is a method entry only."
+      }
+    ]
+  },
+  "payload_sha256": "1579de1af84266cbd05dd5418e2e6df550529cc38e801226f50bab57199710e1"
+}
