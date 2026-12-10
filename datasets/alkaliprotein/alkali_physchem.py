@@ -17,7 +17,13 @@ def physicochemical_options(case):
     options = case.get("physchem")
     if not isinstance(options, dict):
         raise ValueError("physchem must be an object")
-    unknown = options.keys() - {"charge", "structure", "kinetics", "ionic_species"}
+    unknown = options.keys() - {
+        "charge",
+        "deamidation_observations",
+        "ionic_species",
+        "kinetics",
+        "structure",
+    }
     if unknown:
         raise ValueError(f"Unknown physchem fields: {', '.join(sorted(unknown))}")
     for key in ("charge", "structure"):
@@ -25,7 +31,64 @@ def physicochemical_options(case):
             raise ValueError(f"physchem.{key} must be an object")
     if "kinetics" in options and not isinstance(options["kinetics"], list):
         raise ValueError("physchem.kinetics must be a list of sourced rate records")
+    if "deamidation_observations" in options and not isinstance(
+        options["deamidation_observations"], list
+    ):
+        raise ValueError("physchem.deamidation_observations must be a list of site objects")
     return options
+
+
+def deamidation_observation_lookup(entries, chains):
+    """Index declared S1–S12 observations by Asn coordinate."""
+    lookup = {}
+    for entry in entries:
+        if not isinstance(entry, dict):
+            raise ValueError("Each deamidation observation must be an object")
+        chain, position = entry.get("chain_id"), entry.get("position")
+        sequence = chains.get(chain) if isinstance(chain, str) else None
+        if (
+            sequence is None
+            or type(position) is not int
+            or not 1 <= position <= len(sequence)
+            or sequence[position - 1] != "N"
+        ):
+            raise ValueError("Deamidation observations must name an Asn by chain and position")
+        if (chain, position) in lookup:
+            raise ValueError(f"Repeated deamidation observations for {chain}:{position}")
+        source = nonempty_text(entry.get("source"), "deamidation_observations.source")
+        observations = entry.get("observations")
+        glycosylated = entry.get("glycosylated", False)
+        if type(glycosylated) is not bool:
+            raise ValueError("deamidation_observations.glycosylated must be true or false")
+        lookup[(chain, position)] = {
+            "observations": observations,
+            "glycosylated": glycosylated,
+            "source": source,
+        }
+    return lookup
+
+
+def asn_deamidation_coefficient(sequence, offset, declared):
+    from alkali_deamidation_coefficient import deamidation_coefficient
+
+    if offset == 0 or offset == len(sequence) - 1:
+        return {
+            "pentapeptide": None,
+            "half_life_days": None,
+            "half_life_basis": "chain_terminal_asn",
+            "deamidation_coefficient_days": None,
+            "status": "chain_terminal_asn",
+        }
+    result = deamidation_coefficient(
+        sequence[offset - 1],
+        "N",
+        sequence[offset + 1],
+        declared["observations"] if declared else None,
+        glycosylated=bool(declared and declared["glycosylated"]),
+    )
+    if declared:
+        result["structure_observation_source"] = declared["source"]
+    return result
 
 
 def resolve_structure_paths(cases, base):
@@ -101,7 +164,8 @@ def ionic_strength_report(conditions, options):
     }
 
 
-def mechanism_sites(chains, ph, review_windows, surface):
+def mechanism_sites(chains, ph, review_windows, surface, deamidation=None):
+    deamidation = deamidation or {}
     chemical, backbone = [], []
     for chain, sequence in chains.items():
         for offset, residue in enumerate(sequence):
@@ -131,6 +195,9 @@ def mechanism_sites(chains, ph, review_windows, surface):
                         if prioritized
                         else "sequence_context_only",
                         "source": DEAMIDATION_STRUCTURE_SOURCE,
+                        "deamidation_coefficient": asn_deamidation_coefficient(
+                            sequence, offset, deamidation.get((chain, start))
+                        ),
                     }
                 )
             elif residue == "Q":
@@ -231,7 +298,10 @@ def build_physchem_report(case, chains, copies, termini, review_windows):
             chains, copies, structure_options, ph, reference_ph, charge_report=charge
         )
         surface = surface_lookup(structure)
-    chemical, backbone = mechanism_sites(chains, ph, review_windows, surface)
+    deamidation = deamidation_observation_lookup(
+        options.get("deamidation_observations", []), chains
+    )
+    chemical, backbone = mechanism_sites(chains, ph, review_windows, surface, deamidation)
     local_charge = [
         local_charge_window(row, charge, chains[row["chain_id"]])
         for row in review_windows
@@ -314,6 +384,39 @@ def local_charge_window(row, charge, sequence):
         "reference_sidechain_charge_e": reference,
         "delta_sidechain_charge_e": value - reference if value is not None else None,
     }
+
+
+def deamidation_table_rows(row):
+    result = row.get("deamidation_coefficient")
+    if not result or result["half_life_days"] is None:
+        return
+    from alkali_deamidation_coefficient import load_model
+
+    model = load_model()
+    site = {key: row[key] for key in ("chain_id", "start", "end", "context_sequence")}
+    yield {
+        "section": "physchem_deamidation",
+        "mechanism_or_axis": "pentapeptide_half_life",
+        **site,
+        "native_value": result["half_life_days"],
+        "native_unit": "days at pH 7.4, 37 °C, 0.15 M Tris-HCl",
+        "status": result["half_life_basis"],
+        "observation_text": result["pentapeptide"],
+        "source": model["half_life_source"]["url"],
+        "source_locator": model["half_life_source"]["locator"],
+    }
+    if result["deamidation_coefficient_days"] is not None:
+        yield {
+            "section": "physchem_deamidation",
+            "mechanism_or_axis": "deamidation_coefficient",
+            **site,
+            "native_value": result["deamidation_coefficient_days"],
+            "native_unit": "days, smaller is more labile",
+            "status": result["status"],
+            "source": model["coefficient_source"]["url"],
+            "source_locator": model["coefficient_source"]["locator"],
+            "observation_text": result.get("structure_observation_source"),
+        }
 
 
 def physchem_table_rows(calculation):
@@ -423,6 +526,7 @@ def physchem_table_rows(calculation):
                 "native_value": row.get("native_sasa_a2"),
                 "native_unit": "angstrom^2" if row.get("native_sasa_a2") is not None else None,
             }
+            yield from deamidation_table_rows(row)
     for row in calculation["kinetics"]["matched"]:
         signal_estimate = row.get("status") == "conditioned_parent_signal_estimate"
         bounds = (

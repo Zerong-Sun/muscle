@@ -96,6 +96,29 @@ python3 datasets/alkaliprotein/ph_tolerance_profile.py --physchem-only \
 }
 ```
 
+## Asn 脱酰胺系数
+
+每个非末端 Asn 都按 Robinson 五肽表给出半衰期。表中 306 个 GlyXxxAsnYyyGly 的半衰期来自 pH 7.4、37.0 °C、0.15 M Tris·HCl，单位是天。后继为 Pro、Asn 或 Gln 时，用同一方法里给出的估计值 500、40、60 天。链末端 Asn 没有完整五肽上下文，半衰期留空。
+
+这个半衰期只排序内禀序列敏感性，不换算成给定碱暴露下的修饰百分比。已登记的碱暴露速率仍走 `physchem.kinetics`。
+
+有结构观测时，可在 `physchem.deamidation_observations` 中逐个 Asn 填写原文的 S1–S12。系数按 \(C_D = 0.01 \times t_{1/2} \times e^{0.48 \times f(S)}\) 计算，数值越小越容易脱酰胺。十二项必须全部给出，缺项不补零。血红蛋白 β 链 Lys-Asn145-His 的原文算例复算为 **1.70** 天。
+
+```json
+"deamidation_observations": [{
+  "chain_id": "A",
+  "position": 4,
+  "source": "填写结构观测的来源",
+  "observations": {
+    "S1": 0, "S2": 0, "S3": 0, "S4": 0, "S5": 1,
+    "S6": 0, "S7": 1, "S8": 0, "S9": 1,
+    "S10": 0, "S11": 1, "S12": 5
+  }
+}]
+```
+
+Sydow 等 2014 用 37 个抗体在 pH 6.0、40 °C、2 周下的肽图，把热点定义为构象柔性、后继残基大小和二级结构，分类器是剪枝决策树，并用 40 轮蒙特卡洛交叉验证对照纯序列规则。NGOME-Lite 用序列倾向和局部结构保护估计完整蛋白的半衰期。这两套都还没有可复算的公开参数表，因此不并进当前系数。 [五肽半衰期表](https://doi.org/10.1073/pnas.98.3.944) · [脱酰胺系数](https://doi.org/10.1073/pnas.071066498) · [Sydow 等](https://doi.org/10.1371/journal.pone.0100736) · [NGOME-Lite](https://doi.org/10.1016/j.ymeth.2020.11.001)
+
 `chemical_site` 对应 `unmodified_site_molar_fraction`，要求一个残基的准确位置。`scissile_bond` 对应 `intact_bond_molar_fraction`，要求相邻两个残基的准确位置。整构建体的 `intact_construct` 和 `unchanged_construct` 分别要求 `recovered_full_length_construct_amount` 和 `recovered_chemically_unchanged_construct_amount`。同源记录用 `population_id` 标明同一测量群体后，多个已列举位点可给出这些事件均未发生的范围。计算层的结果留在 `physchem`，`indices` 继续按实测或校准证据计分。 [速率匹配与量纲](alkali_physchem_kinetics.py)
 
 源模型若以拟合起点估计同一位点的母体信号，可用 `reference: same_construct_fitted_initial_parent_signal` 和 `source.quantity: normalized_unmodified_site_signal_proxy`。匹配结果进入 `signal_fraction`，该位点的分子保留比例、负分和联合界限留空。 [Pilhál 等原文](https://doi.org/10.1038/s42004-024-01374-1)
