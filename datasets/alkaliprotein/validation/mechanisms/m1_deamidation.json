@@ -10,6 +10,7 @@
       "ph_min": 5.0,
       "ph_max": 12.0,
       "extrapolate_above_ph_max": true,
+      "applies_when_unspecified": true,
       "applied_gate": false,
       "measured_conditions": "Succinimide pathway reported from pH 5 to 12 for Val-Tyr-Pro-Asn-Gly-Ala; pentapeptide half-lives measured at pH 7.4, 37 C, 0.15 M Tris-HCl. The route is base catalysed, so above pH 12 the ranking still applies as an extrapolation; below pH 5 the side chain is hydrolysed directly and the pentapeptide ranking does not apply.",
       "sources": ["patel1990b", "robinson2004"]
@@ -39,5 +40,5 @@
       "lorenzo2015": "not_computed_needs_uniprot_sequences"
     }
   },
-  "payload_sha256": "4c2b9ccbac3d5475444ec7350e8ba9cfe598c1ac4aac805d6d01d9eddd6f255b"
+  "payload_sha256": "17a7521ab86f65f1bb75728bbc73ae1810a52c197c5d3afa6bd7d5cdd4fcc24b"
 }

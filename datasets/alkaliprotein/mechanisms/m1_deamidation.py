@@ -37,7 +37,7 @@ def structure_geometry(chain, sequence):
     return geometry
 
 
-def score_sequence(sequence, *, exposure, geometry=None):
+def score_sequence(sequence, *, exposure=None, geometry=None):
     """Score Asn, Gln and Asp. Below pH 5 they fall back to the slow floor."""
     sequence = canonical_sequence(sequence)
     exposure = normalize_exposure(exposure)

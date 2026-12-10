@@ -6,6 +6,7 @@ Asp-Pro above other Asp-X, Gly-Gly and Gly-Ser above Xaa-Ser, Xaa-Ser above Xaa-
 """
 
 from .common import (
+    CANONICAL,
     ModuleResult,
     band_score,
     canonical_sequence,
@@ -20,9 +21,12 @@ from .common import (
 )
 
 CODE = "M2"
+UNKNOWN = "X"
 
 
 def _matches(match, left, right):
+    if UNKNOWN in (left, right):
+        return False
     return (match["left"] == "*" or left in match["left"]) and (
         match["right"] == "*" or right in match["right"]
     )
@@ -37,13 +41,22 @@ def _window_bonds(sequence, window):
         start = sequence.find(window, start + 1)
 
 
-def score_sequence(sequence, *, exposure):
-    """Score every peptide bond. A bond's position is that of its amino-side residue."""
-    sequence = canonical_sequence(sequence)
+def rule_sites(sequence, *, exposure=None, rule_ids=None):
+    """List the bonds matched by the declared rules, applied or not.
+
+    The sequence may contain `X`; a bond next to an unknown residue matches no rule.
+    """
+    if not isinstance(sequence, str) or not sequence or set(sequence) - CANONICAL - {UNKNOWN}:
+        raise ValueError("Sequence must be a nonempty protein chain")
     exposure = normalize_exposure(exposure)
     model = load_model("m2_cleavage")
+    rules = [rule for rule in model["rules"] if rule_ids is None or rule["id"] in rule_ids]
+    return _sites(sequence, exposure, rules)
+
+
+def _sites(sequence, exposure, rules):
     sites = []
-    for rule in model["rules"]:
+    for rule in rules:
         regime = regime_status(rule["regime"], exposure)
         score = band_score(rule["band"])
         match = rule["match"]
@@ -67,6 +80,15 @@ def score_sequence(sequence, *, exposure):
                 )
             )
     sites.sort(key=lambda entry: (entry["start"], entry["rule"]))
+    return sites
+
+
+def score_sequence(sequence, *, exposure=None):
+    """Score every peptide bond. A bond's position is that of its amino-side residue."""
+    sequence = canonical_sequence(sequence)
+    exposure = normalize_exposure(exposure)
+    model = load_model("m2_cleavage")
+    sites = _sites(sequence, exposure, model["rules"])
     scores = unit_scores(len(sequence) - 1, sites)
     protein = mean_score(scores)
     return ModuleResult(

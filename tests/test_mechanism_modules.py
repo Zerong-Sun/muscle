@@ -49,12 +49,35 @@ def test_tampered_rule_file_is_rejected(common, tmp_path, monkeypatch):
     document["payload"]["rules"][0]["band"] = "high"
     (tmp_path / "m2_cleavage.json").write_text(json.dumps(document), encoding="utf-8")
     monkeypatch.setattr(common, "MODEL_DIR", tmp_path)
-    common.load_model.cache_clear()
+    common._verified_model.cache_clear()
     try:
         with pytest.raises(ValueError, match="digest"):
             common.load_model("m2_cleavage")
     finally:
-        common.load_model.cache_clear()
+        common._verified_model.cache_clear()
+
+
+def test_results_cannot_alter_the_cached_rule_files(common):
+    m2 = module("m2_cleavage")
+    result = m2.score_sequence("AS", exposure={})
+    result.not_scored[0]["reason"] = "changed by a caller"
+    assert common.load_model("m2_cleavage")["not_scored"][0]["reason"] != "changed by a caller"
+
+
+def test_unstated_ph_does_not_fire_acid_and_alkaline_rules_together(mechanisms, common):
+    report = mechanisms.score_construct("ADPASGGSADNGK", exposure={})
+    fired = {
+        code: {entry["rule"] for entry in report["modules"][code]["sites"] if entry["applied"]}
+        for code in mechanisms.MODULES
+    }
+    assert fired["M2"] == set()
+    assert fired["M3"] == {"succinimide_racemization"}
+    m1_regimes = {entry["regime"] for entry in report["modules"]["M1"]["sites"]}
+    assert m1_regimes == {common.UNSPECIFIED}
+    m2_regimes = {entry["regime"] for entry in report["modules"]["M2"]["sites"]}
+    assert m2_regimes == {common.REQUIRES_EXPOSURE}
+    ammonia = module("m2_cleavage").score_sequence("ANPA", exposure={"alkali": "ammonia"})
+    assert applied(ammonia, "asn_pro_ammonia")[0]["regime"] == common.UNSPECIFIED
 
 
 def test_bands_are_an_order_between_the_floor_and_the_open_end(common):
@@ -169,9 +192,72 @@ def test_m3_volkin_rates_apply_only_at_their_measured_points(mechanisms, common)
         "ACAACA", exposure={"ph": 7, "temperature_c": 100}, disulfides=[(2, 5)]
     )
     assert not applied(between, "cystine_volkin_rate")
-    assert applied(between, "cystine_volkin_range")
+    bound = applied(between, "cystine_volkin_between")
+    assert [entry["start"] for entry in bound] == [2, 5]
+    assert bound[0]["score"] == pytest.approx(score.lability_score(math.log(2) / 0.06 / 24))
+    below = m3.score_sequence(
+        "ACAACA", exposure={"ph": 5, "temperature_c": 100}, disulfides=[(2, 5)]
+    )
+    assert applied(below, "cystine_volkin_range")[0]["score"] == common.band_score("high")
     unstated = m3.score_sequence("ACAACA", exposure={}, disulfides=[(2, 5)])
-    assert not applied(unstated, "cystine_volkin_rate")
+    assert not applied(unstated)
+
+
+def test_m3_cystine_score_does_not_dip_between_the_volkin_points(mechanisms):
+    m3 = module("m3_elimination")
+    scores = [
+        m3.score_sequence(
+            "ACAACA", exposure={"ph": ph, "temperature_c": 100}, disulfides=[(2, 5)]
+        ).unit_scores[1]
+        for ph in (5, 6, 6.5, 7, 7.5, 8)
+    ]
+    assert scores == sorted(scores)
+
+
+def _cysteine_model(chains):
+    """A minimal Biopython model: one Cys per chain with its SG at the given point."""
+    pytest.importorskip("Bio")
+    from Bio.PDB.Atom import Atom
+    from Bio.PDB.Chain import Chain
+    from Bio.PDB.Model import Model
+    from Bio.PDB.Residue import Residue
+
+    model = Model(0)
+    for chain_id, residues in chains.items():
+        chain = Chain(chain_id)
+        for residue_id, coord in residues:
+            residue = Residue(residue_id, "CYS", "")
+            residue.add(Atom("SG", coord, 0.0, 1.0, " ", " SG ", 1, "S"))
+            chain.add(residue)
+        model.add(chain)
+    return model
+
+
+def test_coordinates_find_intra_and_interchain_disulfides(mechanisms):
+    coordinator = import_module("mechanisms.coordinator")
+    model = _cysteine_model(
+        {
+            "A": [((" ", 2, " "), (0.0, 0.0, 0.0)), ((" ", 4, " "), (2.0, 0.0, 0.0))],
+            "B": [((" ", 1, " "), (10.0, 0.0, 0.0)), ((" ", 3, " "), (30.0, 0.0, 0.0))],
+            "C": [((" ", 1, " "), (10.0, 2.0, 0.0)), ((" ", 5, "A"), (0.0, 2.0, 0.0))],
+        }
+    )
+    assert coordinator.disulfide_pairs(model["A"], "ACACA") == [(2, 4)]
+    assert coordinator.interchain_disulfides(model["A"], "ACACA") == [2]
+    assert coordinator.interchain_disulfides(model["B"], "CAC") == [1]
+    assert coordinator.disulfide_pairs(model["B"], "CAC") == []
+    with pytest.raises(ValueError, match="insertion code"):
+        coordinator.disulfide_pairs(model["C"], "CAAAC")
+    report = mechanisms.score_construct("CAC", exposure=CIP, chain=model["B"])
+    assert report["interchain_disulfides"] == [1]
+    free = [entry for entry in report["modules"]["M3"]["sites"] if entry["start"] == 3]
+    assert {entry["thiol_state"] for entry in free} == {"free"}
+    (cystine,) = [
+        entry
+        for entry in report["modules"]["M3"]["sites"]
+        if entry["applied"] and entry["rule"] == "cystine_alkali"
+    ]
+    assert cystine["start"] == 1 and cystine["interchain_disulfide"]
 
 
 def test_m3_modifications_and_racemization(mechanisms, common):
@@ -269,3 +355,41 @@ def test_physchem_reports_modules_and_tags_existing_rows(monkeypatch):
     }
     assert set().union(*rows) <= set(risk.TABLE_FIELDS)
     assert report["indices"]["total"]["negative_score"] is None
+
+
+def test_physchem_asn_ser_rows_come_from_module_m2(monkeypatch):
+    monkeypatch.syspath_prepend(str(SCRIPTS))
+    risk = import_module("alkali_risk_score")
+    m2 = import_module("mechanisms.m2_cleavage")
+    common = import_module("mechanisms.common")
+    sequence = "ANSGGNSKNSA"
+    for ph in (None, 5, 7, 13.7):
+        conditions = {} if ph is None else {"ph": ph}
+        case = {"case_id": "ns", "sequence": sequence, "physchem": {}, "conditions": conditions}
+        rows = risk.build_risk_report(case)["physchem"]["backbone_candidates"]
+        expected = [
+            (entry["start"], entry["end"])
+            for entry in m2.rule_sites(sequence, exposure=conditions, rule_ids={"asn_ser"})
+            if entry["regime"] == common.WITHIN
+        ]
+        assert [(row["start"], row["end"]) for row in rows] == expected
+        assert len(expected) == (3 if ph is not None and ph >= 7 else 0)
+
+
+def test_physchem_keeps_unknown_residues_and_impossible_ph_out_of_the_modules(monkeypatch):
+    monkeypatch.syspath_prepend(str(SCRIPTS))
+    risk = import_module("alkali_risk_score")
+    unknown = {"case_id": "x", "sequence": "ANSXNSA", "physchem": {}, "conditions": {"ph": 10}}
+    calculation = risk.build_risk_report(unknown)["physchem"]
+    assert calculation["mechanisms"]["A"] == {"status": "non_canonical_sequence"}
+    assert [row["start"] for row in calculation["backbone_candidates"]] == [2, 5]
+    impossible = {**unknown, "sequence": "ANSA", "conditions": {"ph": 15}}
+    calculation = risk.build_risk_report(impossible)["physchem"]
+    assert calculation["mechanisms"]["A"] == {"status": "exposure_outside_module_range"}
+    assert calculation["backbone_candidates"] == []
+    physchem = import_module("alkali_physchem")
+    assert not [
+        row
+        for row in physchem.physchem_table_rows(calculation)
+        if row["section"] == "physchem_mechanism_module"
+    ]

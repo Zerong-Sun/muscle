@@ -18,6 +18,8 @@
 
 Noll 的读数只在 pH 12.6、30 °C 一个点上，原文尚未读到，`content_basis` 为 `secondary_citation`。pH ≥ 7 的门槛是本仓库的操作化，JSON 中记为 `applied_gate: true`。
 
-一根肽键命中多条规则时取最高档。超出规则工况的命中会列出，但不计分。工况未写 pH 时按档计分，状态记为 `exposure_unspecified`。只有声明了工况才适用的规则（如氨处理）不会因为工况缺失而计分。
+一根肽键命中多条规则时取最高档。超出规则工况的命中会列出，但不计分。工况未写 pH 时，M2 的规则都不计分，状态记为 `requires_declared_exposure`：酸性的 Asp–Pro 和碱性的 Xaa–Ser 不能在同一个未知工况下同时成立。唯一例外是氨处理的 Asn–Pro：工况写明用氨即为碱性，pH 可以不写，状态记为 `exposure_unspecified`。
+
+理化层的 Asn–Ser 主链候选直接取本模块 `asn_ser` 规则在实测 pH 范围内的命中，不再另写一套规则。
 
 不可计算：无催化肽键水解的基准速率（Radzicka 1996、Smith 1998）只核对了题录。

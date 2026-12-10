@@ -30,16 +30,24 @@ THIOL_STATES = frozenset({"disulfide", "free", "unknown"})
 MODIFICATIONS = frozenset({"phospho", "glyco"})
 
 
-def thiol_states(sequence, disulfides=None):
+def thiol_states(sequence, disulfides=None, interchain=()):
     """Return a state per Cys position from declared disulfide pairs.
 
     `disulfides=None` means nothing is known, so every Cys is `unknown`. An empty
     collection means the caller checked and found no disulfide, so every Cys is free.
+    `interchain` lists Cys positions bonded to another chain; they count as cystine.
     """
     cysteines = [index + 1 for index, residue in enumerate(sequence) if residue == "C"]
+    for position in interchain:
+        if type(position) is not int or not 1 <= position <= len(sequence):
+            raise ValueError(f"Disulfide position {position} is outside the chain")
+        if sequence[position - 1] != "C":
+            raise ValueError(f"Disulfide position {position} is not Cys")
     if disulfides is None:
-        return {position: "unknown" for position in cysteines}
-    bonded = set()
+        states = {position: "unknown" for position in cysteines}
+        states.update(dict.fromkeys(interchain, "disulfide"))
+        return states
+    bonded = set(interchain)
     for pair in disulfides:
         first, second = pair
         for position in (first, second):
@@ -81,6 +89,9 @@ def _matches(match, sequence, position, states, modifications):
 
 def _rule_score(rule, exposure):
     """Return the score and, for a Volkin rate point, the half-life behind it."""
+    if "rate_lower_bound_per_h" in rule:
+        hours = math.log(2) / rule["rate_lower_bound_per_h"]["rate"]
+        return lability_score(hours / 24), hours
     if "rate_per_h_by_ph" not in rule:
         return band_score(rule["band"]), None
     ph = exposure["ph"]
@@ -91,11 +102,14 @@ def _rule_score(rule, exposure):
     return None, None
 
 
-def score_sequence(sequence, *, exposure, disulfides=None, modifications=None):
+def score_sequence(
+    sequence, *, exposure=None, disulfides=None, modifications=None, interchain_disulfides=()
+):
     sequence = canonical_sequence(sequence)
     exposure = normalize_exposure(exposure)
     model = load_model("m3_elimination")
-    states = thiol_states(sequence, disulfides)
+    states = thiol_states(sequence, disulfides, interchain_disulfides)
+    interchain = set(interchain_disulfides)
     modifications = validate_modifications(sequence, modifications)
     sites, intermediates = [], []
     for rule in model["rules"]:
@@ -108,6 +122,7 @@ def score_sequence(sequence, *, exposure, disulfides=None, modifications=None):
             extra = {}
             if residue == "C":
                 extra["thiol_state"] = states[position]
+                extra["interchain_disulfide"] = position in interchain
             if position in modifications:
                 extra["modification"] = modifications[position]
             if hours is not None:

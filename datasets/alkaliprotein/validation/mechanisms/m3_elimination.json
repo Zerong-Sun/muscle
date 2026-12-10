@@ -15,12 +15,27 @@
           "ph_values": [6.0, 8.0],
           "temperature_c_values": [100.0],
           "applied_gate": false,
-          "require_exposure": true,
           "measured_conditions": "Cystine beta-elimination in a dozen proteins at 100 C; the rate barely depends on sequence or residual structure."
         },
         "intermediates": {"C": ["dehydroalanine", "persulfide"]},
         "sources": ["volkin1987"],
         "basis": "Half-life = ln 2 / k, scored on the M1 curve. Not interpolated between the two pH points."
+      },
+      {
+        "id": "cystine_volkin_between",
+        "mechanism": "cystine_beta_elimination",
+        "match": {"residues": "C", "thiol_state": "disulfide"},
+        "rate_lower_bound_per_h": {"ph": 6.0, "rate": 0.06},
+        "regime": {
+          "ph_min": 6.0,
+          "ph_max": 8.0,
+          "temperature_c_values": [100.0],
+          "applied_gate": false,
+          "measured_conditions": "100 C, between the transcribed pH 6 and pH 8 rate points."
+        },
+        "intermediates": {"C": ["dehydroalanine", "persulfide"]},
+        "sources": ["volkin1987"],
+        "basis": "The rate rises from pH 6 to pH 8, so a pH between them scores at least the pH 6 point. This is a lower bound, not an interpolation."
       },
       {
         "id": "cystine_volkin_range",
@@ -29,15 +44,14 @@
         "band": "high",
         "regime": {
           "ph_min": 4.0,
-          "ph_max": 8.0,
+          "ph_max": 6.0,
           "temperature_c_values": [100.0],
           "applied_gate": false,
-          "require_exposure": true,
-          "measured_conditions": "100 C, pH 4-8."
+          "measured_conditions": "100 C, pH 4-6, below the slower transcribed rate point."
         },
         "intermediates": {"C": ["dehydroalanine", "persulfide"]},
         "sources": ["volkin1987"],
-        "basis": "Inside the measured pH span, between the transcribed rate points."
+        "basis": "Inside the measured pH span but below pH 6, where no rate is transcribed."
       },
       {
         "id": "cystine_alkali",
@@ -133,6 +147,7 @@
           "ph_min": 5.0,
           "ph_max": 12.0,
           "extrapolate_above_ph_max": true,
+          "applies_when_unspecified": true,
           "applied_gate": false,
           "measured_conditions": "VYPNGA at pH 7.4, 37 C; succinimide pathway over pH 5-12, extrapolated above pH 12 like M1."
         },
@@ -149,5 +164,5 @@
       }
     ]
   },
-  "payload_sha256": "3fe28a0f162a98f2d5e0d8f8b115c153e1f9a0809aa3d9293f50ea5eb74b2bc3"
+  "payload_sha256": "be0b13248e569709002a90815660926b98316bf95e8847760beaf6f4d9e2d156"
 }

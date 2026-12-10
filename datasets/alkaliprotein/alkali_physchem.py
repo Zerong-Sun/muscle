@@ -8,7 +8,6 @@ PHYSICOCHEMICAL_SCOPE = (
     "Calculated charge and native geometry are descriptors. Sequence contexts are review "
     "priorities. Kinetic results retain the validated event, construct and exposure scope."
 )
-SEQUENCE_EFFECTS_SOURCE = "https://pubmed.ncbi.nlm.nih.gov/1939272/"
 DEAMIDATION_STRUCTURE_SOURCE = "https://doi.org/10.1073/pnas.051002498"
 ASP_ISOMERIZATION_SOURCE = "https://doi.org/10.1023/A:1018981231468"
 
@@ -164,7 +163,38 @@ def ionic_strength_report(conditions, options):
     }
 
 
-def mechanism_sites(chains, ph, review_windows, surface, deamidation=None):
+def module_exposure(conditions):
+    """Translate query conditions into module exposure, or None when out of range."""
+    from mechanisms.common import normalize_exposure
+
+    try:
+        return normalize_exposure(
+            {
+                key: conditions.get(key)
+                for key in ("ph", "temperature_c", "alkali")
+                if conditions.get(key) is not None
+            }
+        )
+    except ValueError:
+        return None
+
+
+def cleavage_review_sites(chains, exposure):
+    """Asn-Ser bonds that module M2 scores inside its published pH span."""
+    if exposure is None:
+        return []
+    from mechanisms.common import WITHIN
+    from mechanisms.m2_cleavage import rule_sites
+
+    return [
+        {**entry, "chain_id": chain}
+        for chain, sequence in chains.items()
+        for entry in rule_sites(sequence, exposure=exposure, rule_ids={"asn_ser"})
+        if entry["regime"] == WITHIN
+    ]
+
+
+def mechanism_sites(chains, ph, review_windows, surface, deamidation=None, exposure=None):
     deamidation = deamidation or {}
     chemical, backbone = [], []
     for chain, sequence in chains.items():
@@ -232,19 +262,26 @@ def mechanism_sites(chains, ph, review_windows, surface, deamidation=None):
                         "status": "free_thiol_and_disulfide_status_unverified",
                     }
                 )
-            if motif == "NS" and is_alkaline:
-                backbone.append(
-                    {
-                        **common,
-                        "end": start + 1,
-                        "sequence": motif,
-                        "mechanism": "asn_ser_peptide_cleavage_context",
-                        "mechanism_module": "M2",
-                        "review_priority": -1,
-                        "status": "sequence_review_only",
-                        "source": SEQUENCE_EFFECTS_SOURCE,
-                    }
-                )
+    for entry in cleavage_review_sites(chains, exposure):
+        chain, start = entry["chain_id"], entry["start"]
+        sequence = chains[chain]
+        backbone.append(
+            {
+                "chain_id": chain,
+                "start": start,
+                "end": entry["end"],
+                "sequence": entry["residues"],
+                "context_sequence": sequence[max(0, start - 5) : start + 4],
+                "motif": entry["residues"],
+                "native_sasa_a2": surface.get((chain, start)),
+                "negative_score": None,
+                "mechanism": entry["mechanism"],
+                "mechanism_module": "M2",
+                "review_priority": -1,
+                "status": "sequence_review_only",
+                "source": entry["external_sources"][0],
+            }
+        )
     for row in review_windows:
         if row["mechanism_or_axis"] == "asn_pro_ammonia_cleavage_context":
             peptide = chains[row["chain_id"]][row["start"] - 1 : row["end"]]
@@ -278,21 +315,19 @@ def mechanism_sites(chains, ph, review_windows, surface, deamidation=None):
     return chemical, backbone
 
 
-def mechanism_module_reports(chains, conditions):
+def mechanism_module_reports(chains, exposure):
     """Run the four mechanism modules on each canonical chain from its sequence alone."""
     from mechanisms import score_construct, summarize
+    from mechanisms.common import CANONICAL
 
-    exposure = {
-        key: conditions.get(key)
-        for key in ("ph", "temperature_c", "alkali")
-        if conditions.get(key) is not None
-    }
     reports = {}
     for chain, sequence in chains.items():
-        try:
+        if exposure is None:
+            reports[chain] = {"status": "exposure_outside_module_range"}
+        elif set(sequence) - CANONICAL:
+            reports[chain] = {"status": "non_canonical_sequence"}
+        else:
             reports[chain] = summarize(score_construct(sequence, exposure=exposure))
-        except ValueError as exc:
-            reports[chain] = {"status": "not_scored", "reason": str(exc)}
     return reports
 
 
@@ -325,7 +360,10 @@ def build_physchem_report(case, chains, copies, termini, review_windows):
     deamidation = deamidation_observation_lookup(
         options.get("deamidation_observations", []), chains
     )
-    chemical, backbone = mechanism_sites(chains, ph, review_windows, surface, deamidation)
+    exposure = module_exposure(conditions)
+    chemical, backbone = mechanism_sites(
+        chains, ph, review_windows, surface, deamidation, exposure=exposure
+    )
     local_charge = [
         local_charge_window(row, charge, chains[row["chain_id"]])
         for row in review_windows
@@ -346,7 +384,7 @@ def build_physchem_report(case, chains, copies, termini, review_windows):
         "whole_chemical": whole_kinetic_outcome(kinetics, "unchanged_construct"),
         "chemical_sites": chemical,
         "backbone_candidates": backbone,
-        "mechanisms": mechanism_module_reports(chains, conditions),
+        "mechanisms": mechanism_module_reports(chains, exposure),
         "kinetics": kinetics,
     }
 

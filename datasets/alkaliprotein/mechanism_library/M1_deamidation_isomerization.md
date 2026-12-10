@@ -10,7 +10,7 @@
 | 螺旋位置 S1–S3、氢键 S6–S8 | Robinson 2001 原文定义，从坐标读取 | 系数为发表值 |
 | 适用 pH | Patel 1990 第 II 篇：pH 5–12 走琥珀酰亚胺路径 | `direct_measurement` |
 
-工况 pH 低于 5 时，位点记为 `outside_published_regime`，分数退回慢侧底线：酸性侧改走侧链直接水解，五肽排序不再适用。高于 12 时这条碱催化路径不会停下，分数照算，状态记为 `extrapolated_above_measured_ph`。0.5 M NaOH 柱清洗落在这一档。
+工况 pH 低于 5 时，位点记为 `outside_published_regime`，分数退回慢侧底线：酸性侧改走侧链直接水解，五肽排序不再适用。高于 12 时这条碱催化路径不会停下，分数照算，状态记为 `extrapolated_above_measured_ph`。0.5 M NaOH 柱清洗落在这一档。工况没写 pH 时照常计分，状态记为 `exposure_unspecified`，因为五肽半衰期本来就是在 pH 7.4 测的；M2–M4 中依赖 pH 门槛的规则这时都不计分。
 
 不可计算：S4、S5、S9–S12 需要人工判断，不补零。NGOME 与 DeamiDATE 没有可复算的系数。Geiger 1987 的分步半衰期（脱酰胺 1.4 天、琥珀酰亚胺水解 2.3 小时、消旋 19.5 小时）只作对照，不进分数。
 

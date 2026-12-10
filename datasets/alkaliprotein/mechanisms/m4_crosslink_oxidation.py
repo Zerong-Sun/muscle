@@ -24,7 +24,7 @@ CODE = "M4"
 DEPENDS = "depends_on_m3_intermediate"
 
 
-def score_sequence(sequence, *, exposure, intermediates=()):
+def score_sequence(sequence, *, exposure=None, intermediates=()):
     sequence = canonical_sequence(sequence)
     exposure = normalize_exposure(exposure)
     model = load_model("m4_crosslink_oxidation")

@@ -5,6 +5,7 @@ higher score is less stable. A unit without an applicable rule sits on the same 
 floor that M1 uses. Ordinal bands are declared once and are an order, not a rate.
 """
 
+import copy
 import csv
 import json
 import math
@@ -91,8 +92,13 @@ def payload_digest(payload):
     return sha256(body).hexdigest()
 
 
-@cache
 def load_model(name):
+    """Return a private copy of one declared rule file."""
+    return copy.deepcopy(_verified_model(name))
+
+
+@cache
+def _verified_model(name):
     """Load one declared rule file after checking its digest and cited papers."""
     document = json.loads((MODEL_DIR / f"{name}.json").read_text(encoding="utf-8"))
     payload = document["payload"]
@@ -106,6 +112,8 @@ def load_model(name):
             raise ValueError(f"{name} rule {rule['id']} cites nothing")
         if "band" in rule and rule["band"] not in bands():
             raise ValueError(f"{name} rule {rule['id']} names an undeclared band")
+        if not {"band", "rate_per_h_by_ph", "rate_lower_bound_per_h"} & rule.keys():
+            raise ValueError(f"{name} rule {rule['id']} has neither a band nor a rate")
     for row in payload.get("not_scored", []):
         cited.update(row["sources"])
     describe_sources(sorted(cited))
@@ -165,18 +173,20 @@ def normalize_exposure(exposure=None):
 def regime_status(regime, exposure):
     """Say whether a rule applies under this exposure.
 
-    A bound that the exposure does not state leaves the rule usable, flagged as
-    unspecified, unless the rule needs a declared exposure to mean anything. A
-    base-catalysed route measured up to some pH keeps applying above it when the rule
-    says so, flagged as an extrapolation, because the route does not stop there.
+    A bound that the exposure does not state keeps the rule off, because rules for
+    acid and for alkali would otherwise fire together. `applies_when_unspecified`
+    names the fields a rule may leave open (true for all of them); such a rule is used
+    and flagged as unspecified. A base-catalysed route measured up to some pH keeps
+    applying above it when the rule says so, flagged as an extrapolation.
     """
-    failed = unknown = extrapolated = False
+    failed = extrapolated = False
+    unknown = set()
     ph = exposure["ph"]
     for bound in ("ph_min", "ph_max", "ph_values"):
         if bound not in regime:
             continue
         if ph is None:
-            unknown = True
+            unknown.add("ph")
         elif bound == "ph_min" and ph < regime[bound]:
             failed = True
         elif bound == "ph_max" and ph > regime[bound]:
@@ -189,23 +199,26 @@ def regime_status(regime, exposure):
     if "temperature_c_values" in regime:
         temperature = exposure["temperature_c"]
         if temperature is None:
-            unknown = True
+            unknown.add("temperature_c")
         elif not any(math.isclose(temperature, v) for v in regime["temperature_c_values"]):
             failed = True
     if "alkali" in regime:
         if exposure["alkali"] is None:
-            unknown = True
+            unknown.add("alkali")
         elif exposure["alkali"] != regime["alkali"]:
             failed = True
-    if regime.get("oxidant_not_absent"):
+    if regime.get("oxidant_required"):
         if exposure["oxidant_present"] is None:
-            unknown = True
+            unknown.add("oxidant_present")
         elif not exposure["oxidant_present"]:
             failed = True
     if failed:
         return OUTSIDE
     if unknown:
-        return REQUIRES_EXPOSURE if regime.get("require_exposure") else UNSPECIFIED
+        tolerated = regime.get("applies_when_unspecified", False)
+        if tolerated is True or (isinstance(tolerated, list) and unknown <= set(tolerated)):
+            return UNSPECIFIED
+        return REQUIRES_EXPOSURE
     return EXTRAPOLATED if extrapolated else WITHIN
 
 

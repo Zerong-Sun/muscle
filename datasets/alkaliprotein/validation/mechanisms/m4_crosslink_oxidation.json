@@ -48,8 +48,7 @@
         "match": {"residues": "MCHYWF"},
         "band": "context",
         "regime": {
-          "oxidant_not_absent": true,
-          "require_exposure": true,
+          "oxidant_required": true,
           "applied_gate": false,
           "measured_conditions": "Reviewed oxidation-prone residues. Under alkali this is a concomitant reaction, not the hydroxide pathway."
         },
@@ -65,5 +64,5 @@
       }
     ]
   },
-  "payload_sha256": "1579de1af84266cbd05dd5418e2e6df550529cc38e801226f50bab57199710e1"
+  "payload_sha256": "1a0f54db0b0fc4b4e1ccd7af120ea64743a3764e5f50c8c306aac2691a99b6e9"
 }

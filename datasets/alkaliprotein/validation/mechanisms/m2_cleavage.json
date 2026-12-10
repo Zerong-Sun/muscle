@@ -14,12 +14,12 @@
           "alkali": "ammonia",
           "ph_min": 7.0,
           "applied_gate": true,
-          "require_exposure": true,
+          "applies_when_unspecified": ["ph"],
           "measured_conditions": "Ammonia treatment of peptides; Asn-Pro was the bond reported as clearly cleaved."
         },
         "sources": [],
         "external_sources": ["https://doi.org/10.1046/j.1399-3011.2003.00089.x"],
-        "basis": "Only applied when the exposure declares ammonia, as in the existing sequence review."
+        "basis": "Only applied when the exposure declares ammonia, as in the existing sequence review. Declared ammonia is alkaline, so an unstated pH does not block the rule."
       },
       {
         "id": "asp_pro",
@@ -139,5 +139,5 @@
       }
     ]
   },
-  "payload_sha256": "e9fed7e51fb53e7d9bbdfadbf3c7af1dc5b5bf30bfad0d9baa2ee07c422fa9e0"
+  "payload_sha256": "4d3644ae83f596ff4b3607653f64ee012feb728a0c81a8a90cd4fea6bcfce616"
 }

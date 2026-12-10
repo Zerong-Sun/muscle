@@ -20,22 +20,55 @@ COMBINATION = "max_of_module_protein_scores"
 PRIOR_STATUS = "ranking_prior_not_calibrated"
 
 
-def disulfide_pairs(chain, sequence):
-    """Return Cys pairs whose SG atoms sit within bonding distance."""
-    cysteines = []
+def _sulfur_atoms(chain, *, numbered=True):
+    """Yield Cys SG coordinates. A numbered chain must map residues to sequence indices."""
     for residue in chain:
-        if residue.id[0] != " " or residue.get_resname() != "CYS" or "SG" not in residue:
+        hetero, position, insertion = residue.id
+        if hetero != " " or residue.get_resname() != "CYS":
             continue
-        position = residue.id[1]
-        if 1 <= position <= len(sequence) and sequence[position - 1] == "C":
-            cysteines.append((position, residue["SG"].coord))
+        if numbered and insertion != " ":
+            raise ValueError(f"Residue {position} has insertion code {insertion!r}")
+        if "SG" in residue:
+            yield position, residue["SG"].coord
+
+
+def _bonded(left, right):
+    return math.dist(left, right) <= DISULFIDE_MAX_A
+
+
+def disulfide_pairs(chain, sequence):
+    """Return Cys pairs of this chain whose SG atoms sit within bonding distance."""
+    cysteines = [
+        (position, coord)
+        for position, coord in _sulfur_atoms(chain)
+        if 1 <= position <= len(sequence) and sequence[position - 1] == "C"
+    ]
     pairs = []
     for index, (first, left) in enumerate(cysteines):
         for second, right in cysteines[index + 1 :]:
-            distance = math.sqrt(sum((left[axis] - right[axis]) ** 2 for axis in range(3)))
-            if distance <= DISULFIDE_MAX_A:
+            if _bonded(left, right):
                 pairs.append((first, second))
     return pairs
+
+
+def interchain_disulfides(chain, sequence):
+    """Return Cys positions of this chain bonded to a Cys in another chain of the model."""
+    model = chain.get_parent()
+    if model is None:
+        return []
+    others = [
+        coord
+        for other in model
+        if other.id != chain.id
+        for _, coord in _sulfur_atoms(other, numbered=False)
+    ]
+    return sorted(
+        position
+        for position, coord in _sulfur_atoms(chain)
+        if 1 <= position <= len(sequence)
+        and sequence[position - 1] == "C"
+        and any(_bonded(coord, other) for other in others)
+    )
 
 
 def residue_prior(length, results):
@@ -64,9 +97,9 @@ def chemical_prior(results):
         for code, result in results.items()
         if result.protein_score is not None
     }
-    module = max(scored, key=scored.get)
+    module = max(scored, key=scored.get) if scored else None
     return {
-        "score": scored[module],
+        "score": scored.get(module),
         "module": module,
         "combination": COMBINATION,
         "status": PRIOR_STATUS,
@@ -75,13 +108,21 @@ def chemical_prior(results):
 
 
 def score_construct(
-    sequence, *, exposure=None, chain=None, disulfides=None, modifications=None, geometry=None
+    sequence,
+    *,
+    exposure=None,
+    chain=None,
+    disulfides=None,
+    interchain=None,
+    modifications=None,
+    geometry=None,
 ):
     """Score one chain with M1–M4 and the coordinated chemical prior.
 
     `chain` is a Biopython chain in the same numbering as `sequence`. It supplies the
-    M1 attack geometry and protection, and the disulfides M3 needs, unless those are
-    given explicitly through `geometry` and `disulfides`.
+    M1 attack geometry and protection, the intra-chain disulfides and the Cys bonded
+    to other chains of the same model, unless those are given explicitly through
+    `geometry`, `disulfides` and `interchain`.
     """
     sequence = canonical_sequence(sequence)
     exposure = normalize_exposure(exposure)
@@ -90,8 +131,15 @@ def score_construct(
             geometry = m1_deamidation.structure_geometry(chain, sequence)
         if disulfides is None:
             disulfides = disulfide_pairs(chain, sequence)
+        if interchain is None:
+            interchain = interchain_disulfides(chain, sequence)
+    interchain = list(interchain or [])
     elimination = m3_elimination.score_sequence(
-        sequence, exposure=exposure, disulfides=disulfides, modifications=modifications
+        sequence,
+        exposure=exposure,
+        disulfides=disulfides,
+        modifications=modifications,
+        interchain_disulfides=interchain,
     )
     results = {
         "M1": m1_deamidation.score_sequence(sequence, exposure=exposure, geometry=geometry),
@@ -106,6 +154,7 @@ def score_construct(
         "exposure": exposure,
         "structure": "coordinates" if chain is not None else "sequence_only",
         "disulfides": None if disulfides is None else [list(pair) for pair in disulfides],
+        "interchain_disulfides": interchain,
         "modules": {code: results[code].to_dict() for code in MODULES},
         "chemical_prior": chemical_prior(results),
         "residue_prior": residue_prior(len(sequence), results),
