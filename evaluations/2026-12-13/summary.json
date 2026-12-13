@@ -1,0 +1,680 @@
+{
+  "binding": {
+    "observations": 3522,
+    "release_manifest_sha256": "908d2a1816761c47d1cbb30ac9e61c308cfd961b212ff63ef470f61e66923822",
+    "scenarios": {
+      "as_recorded": {
+        "panels": {
+          "synthetic_three_helix_haptoglobin_affinity": {
+            "complete": 0,
+            "covered": {
+              "M1": 42,
+              "M2": 0,
+              "M3": 42,
+              "M4": 0
+            },
+            "methods": {
+              "M1": {
+                "correct": 517,
+                "half_credit": 0.6304878048780488,
+                "rho": -0.3726599176622278,
+                "tied": 0,
+                "total": 820,
+                "wrong": 303
+              },
+              "M2": null,
+              "M3": {
+                "correct": 359,
+                "half_credit": 0.5097560975609756,
+                "rho": -0.03432051273227608,
+                "tied": 118,
+                "total": 820,
+                "wrong": 343
+              },
+              "M4": null,
+              "constant": {
+                "correct": 0,
+                "half_credit": 0.5,
+                "rho": null,
+                "tied": 820,
+                "total": 820,
+                "wrong": 0
+              },
+              "equal": null,
+              "max": {
+                "correct": 517,
+                "half_credit": 0.6304878048780488,
+                "rho": -0.3726599176622278,
+                "tied": 0,
+                "total": 820,
+                "wrong": 303
+              },
+              "other_panel": null,
+              "percentile": null,
+              "simple_count": {
+                "correct": 266,
+                "half_credit": 0.526219512195122,
+                "rho": -0.08140339321843325,
+                "tied": 331,
+                "total": 820,
+                "wrong": 223
+              },
+              "without_M1": null,
+              "without_M2": null,
+              "without_M3": null,
+              "without_M4": null
+            },
+            "rows": 42
+          },
+          "synthetic_tpr_ch1_affinity": {
+            "complete": 0,
+            "covered": {
+              "M1": 16,
+              "M2": 0,
+              "M3": 16,
+              "M4": 0
+            },
+            "methods": {
+              "M1": {
+                "correct": 35,
+                "half_credit": 0.3050847457627119,
+                "rho": 0.5435103244837757,
+                "tied": 2,
+                "total": 118,
+                "wrong": 81
+              },
+              "M2": null,
+              "M3": {
+                "correct": 64,
+                "half_credit": 0.7203389830508474,
+                "rho": -0.6620743839192075,
+                "tied": 42,
+                "total": 118,
+                "wrong": 12
+              },
+              "M4": null,
+              "constant": {
+                "correct": 0,
+                "half_credit": 0.5,
+                "rho": null,
+                "tied": 118,
+                "total": 118,
+                "wrong": 0
+              },
+              "equal": null,
+              "max": {
+                "correct": 35,
+                "half_credit": 0.3050847457627119,
+                "rho": 0.5435103244837757,
+                "tied": 2,
+                "total": 118,
+                "wrong": 81
+              },
+              "other_panel": null,
+              "percentile": null,
+              "simple_count": {
+                "correct": 81,
+                "half_credit": 0.7923728813559322,
+                "rho": -0.7548737967254388,
+                "tied": 25,
+                "total": 118,
+                "wrong": 12
+              },
+              "without_M1": null,
+              "without_M2": null,
+              "without_M3": null,
+              "without_M4": null
+            },
+            "rows": 16
+          }
+        },
+        "summary": {
+          "M1": {
+            "beats_controls_on_both": false,
+            "macro": 0.4677862753203803,
+            "worst": 0.3050847457627119,
+            "worst_margin": -0.4872881355932203
+          },
+          "M2": null,
+          "M3": {
+            "beats_controls_on_both": false,
+            "macro": 0.6150475403059115,
+            "worst": 0.5097560975609756,
+            "worst_margin": -0.12073170731707317
+          },
+          "M4": null,
+          "constant": {
+            "beats_controls_on_both": false,
+            "macro": 0.5,
+            "worst": 0.5,
+            "worst_margin": -0.2923728813559322
+          },
+          "equal": null,
+          "max": {
+            "beats_controls_on_both": false,
+            "macro": 0.4677862753203803,
+            "worst": 0.3050847457627119,
+            "worst_margin": -0.4872881355932203
+          },
+          "other_panel": null,
+          "percentile": null,
+          "simple_count": {
+            "beats_controls_on_both": false,
+            "macro": 0.6592961967755271,
+            "worst": 0.526219512195122,
+            "worst_margin": -0.10426829268292681
+          },
+          "without_M1": null,
+          "without_M2": null,
+          "without_M3": null,
+          "without_M4": null
+        }
+      },
+      "nominal_ph_sensitivity": {
+        "panels": {
+          "synthetic_three_helix_haptoglobin_affinity": {
+            "complete": 42,
+            "covered": {
+              "M1": 42,
+              "M2": 42,
+              "M3": 42,
+              "M4": 42
+            },
+            "methods": {
+              "M1": {
+                "correct": 517,
+                "half_credit": 0.6304878048780488,
+                "rho": -0.3726599176622278,
+                "tied": 0,
+                "total": 820,
+                "wrong": 303
+              },
+              "M2": {
+                "correct": 613,
+                "half_credit": 0.7792682926829269,
+                "rho": -0.7084007817107454,
+                "tied": 52,
+                "total": 820,
+                "wrong": 155
+              },
+              "M3": {
+                "correct": 445,
+                "half_credit": 0.5804878048780487,
+                "rho": -0.22937969391338742,
+                "tied": 62,
+                "total": 820,
+                "wrong": 313
+              },
+              "M4": {
+                "correct": 389,
+                "half_credit": 0.5134146341463415,
+                "rho": -0.060537250506144315,
+                "tied": 64,
+                "total": 820,
+                "wrong": 367
+              },
+              "constant": {
+                "correct": 0,
+                "half_credit": 0.5,
+                "rho": null,
+                "tied": 820,
+                "total": 820,
+                "wrong": 0
+              },
+              "equal": {
+                "correct": 625,
+                "half_credit": 0.7621951219512195,
+                "rho": -0.6750143110544824,
+                "tied": 0,
+                "total": 820,
+                "wrong": 195
+              },
+              "max": {
+                "correct": 389,
+                "half_credit": 0.5134146341463415,
+                "rho": -0.060537250506144315,
+                "tied": 64,
+                "total": 820,
+                "wrong": 367
+              },
+              "other_panel": {
+                "correct": 445,
+                "half_credit": 0.5804878048780487,
+                "rho": -0.22937969391338742,
+                "tied": 62,
+                "total": 820,
+                "training_sensitivity": {
+                  "deletions": 16,
+                  "grid_count": 286,
+                  "held_range": [
+                    0.5804878048780487,
+                    0.5951219512195122
+                  ],
+                  "selection_changes": 6,
+                  "tied_best": 1,
+                  "train_half_credit": 0.6779661016949152
+                },
+                "wrong": 313
+              },
+              "percentile": {
+                "correct": 598,
+                "half_credit": 0.7329268292682927,
+                "rho": -0.6240466726984422,
+                "tied": 6,
+                "total": 820,
+                "wrong": 216
+              },
+              "simple_count": {
+                "correct": 266,
+                "half_credit": 0.526219512195122,
+                "rho": -0.08140339321843325,
+                "tied": 331,
+                "total": 820,
+                "wrong": 223
+              },
+              "without_M1": {
+                "correct": 636,
+                "half_credit": 0.7774390243902439,
+                "rho": -0.7196015204545647,
+                "tied": 3,
+                "total": 820,
+                "wrong": 181
+              },
+              "without_M2": {
+                "correct": 517,
+                "half_credit": 0.6304878048780488,
+                "rho": -0.3600618179375505,
+                "tied": 0,
+                "total": 820,
+                "wrong": 303
+              },
+              "without_M3": {
+                "correct": 616,
+                "half_credit": 0.751219512195122,
+                "rho": -0.6619285429533661,
+                "tied": 0,
+                "total": 820,
+                "wrong": 204
+              },
+              "without_M4": {
+                "correct": 601,
+                "half_credit": 0.7329268292682927,
+                "rho": -0.6112923098664373,
+                "tied": 0,
+                "total": 820,
+                "wrong": 219
+              }
+            },
+            "rows": 42
+          },
+          "synthetic_tpr_ch1_affinity": {
+            "complete": 16,
+            "covered": {
+              "M1": 16,
+              "M2": 16,
+              "M3": 16,
+              "M4": 16
+            },
+            "methods": {
+              "M1": {
+                "correct": 35,
+                "half_credit": 0.3050847457627119,
+                "rho": 0.5435103244837757,
+                "tied": 2,
+                "total": 118,
+                "wrong": 81
+              },
+              "M2": {
+                "correct": 33,
+                "half_credit": 0.4025423728813559,
+                "rho": 0.2938219849420462,
+                "tied": 29,
+                "total": 118,
+                "wrong": 56
+              },
+              "M3": {
+                "correct": 69,
+                "half_credit": 0.6779661016949152,
+                "rho": -0.540352510078628,
+                "tied": 22,
+                "total": 118,
+                "wrong": 27
+              },
+              "M4": {
+                "correct": 27,
+                "half_credit": 0.4025423728813559,
+                "rho": 0.2951040096626335,
+                "tied": 41,
+                "total": 118,
+                "wrong": 50
+              },
+              "constant": {
+                "correct": 0,
+                "half_credit": 0.5,
+                "rho": null,
+                "tied": 118,
+                "total": 118,
+                "wrong": 0
+              },
+              "equal": {
+                "correct": 51,
+                "half_credit": 0.4322033898305085,
+                "rho": 0.17378516637919467,
+                "tied": 0,
+                "total": 118,
+                "wrong": 67
+              },
+              "max": {
+                "correct": 34,
+                "half_credit": 0.2966101694915254,
+                "rho": 0.549410029498525,
+                "tied": 2,
+                "total": 118,
+                "wrong": 82
+              },
+              "other_panel": {
+                "correct": 37,
+                "half_credit": 0.3135593220338983,
+                "rho": 0.5095734539593336,
+                "tied": 0,
+                "total": 118,
+                "training_sensitivity": {
+                  "deletions": 42,
+                  "grid_count": 286,
+                  "held_range": [
+                    0.3050847457627119,
+                    0.4703389830508475
+                  ],
+                  "selection_changes": 18,
+                  "tied_best": 2,
+                  "train_half_credit": 0.7878048780487805
+                },
+                "wrong": 81
+              },
+              "percentile": {
+                "correct": 47,
+                "half_credit": 0.3983050847457627,
+                "rho": 0.2754053060416051,
+                "tied": 0,
+                "total": 118,
+                "wrong": 71
+              },
+              "simple_count": {
+                "correct": 81,
+                "half_credit": 0.7923728813559322,
+                "rho": -0.7548737967254388,
+                "tied": 25,
+                "total": 118,
+                "wrong": 12
+              },
+              "without_M1": {
+                "correct": 55,
+                "half_credit": 0.5084745762711864,
+                "rho": -0.041699645386978804,
+                "tied": 10,
+                "total": 118,
+                "wrong": 53
+              },
+              "without_M2": {
+                "correct": 51,
+                "half_credit": 0.4322033898305085,
+                "rho": 0.13843903084444323,
+                "tied": 0,
+                "total": 118,
+                "wrong": 67
+              },
+              "without_M3": {
+                "correct": 36,
+                "half_credit": 0.3050847457627119,
+                "rho": 0.530192033021272,
+                "tied": 0,
+                "total": 118,
+                "wrong": 82
+              },
+              "without_M4": {
+                "correct": 54,
+                "half_credit": 0.4576271186440678,
+                "rho": 0.12518423001891144,
+                "tied": 0,
+                "total": 118,
+                "wrong": 64
+              }
+            },
+            "rows": 16
+          }
+        },
+        "summary": {
+          "M1": {
+            "beats_controls_on_both": false,
+            "macro": 0.4677862753203803,
+            "worst": 0.3050847457627119,
+            "worst_margin": -0.4872881355932203
+          },
+          "M2": {
+            "beats_controls_on_both": false,
+            "macro": 0.5909053327821414,
+            "worst": 0.4025423728813559,
+            "worst_margin": -0.3898305084745763
+          },
+          "M3": {
+            "beats_controls_on_both": false,
+            "macro": 0.629226953286482,
+            "worst": 0.5804878048780487,
+            "worst_margin": -0.11440677966101698
+          },
+          "M4": {
+            "beats_controls_on_both": false,
+            "macro": 0.4579785035138487,
+            "worst": 0.4025423728813559,
+            "worst_margin": -0.3898305084745763
+          },
+          "constant": {
+            "beats_controls_on_both": false,
+            "macro": 0.5,
+            "worst": 0.5,
+            "worst_margin": -0.2923728813559322
+          },
+          "equal": {
+            "beats_controls_on_both": false,
+            "macro": 0.597199255890864,
+            "worst": 0.4322033898305085,
+            "worst_margin": -0.3601694915254237
+          },
+          "max": {
+            "beats_controls_on_both": false,
+            "macro": 0.40501240181893344,
+            "worst": 0.2966101694915254,
+            "worst_margin": -0.4957627118644068
+          },
+          "other_panel": {
+            "beats_controls_on_both": false,
+            "macro": 0.4470235634559735,
+            "worst": 0.3135593220338983,
+            "worst_margin": -0.4788135593220339
+          },
+          "percentile": {
+            "beats_controls_on_both": false,
+            "macro": 0.5656159570070277,
+            "worst": 0.3983050847457627,
+            "worst_margin": -0.3940677966101695
+          },
+          "simple_count": {
+            "beats_controls_on_both": false,
+            "macro": 0.6592961967755271,
+            "worst": 0.526219512195122,
+            "worst_margin": 0.0
+          },
+          "without_M1": {
+            "beats_controls_on_both": false,
+            "macro": 0.6429568003307151,
+            "worst": 0.5084745762711864,
+            "worst_margin": -0.2838983050847458
+          },
+          "without_M2": {
+            "beats_controls_on_both": false,
+            "macro": 0.5313455973542787,
+            "worst": 0.4322033898305085,
+            "worst_margin": -0.3601694915254237
+          },
+          "without_M3": {
+            "beats_controls_on_both": false,
+            "macro": 0.528152128978917,
+            "worst": 0.3050847457627119,
+            "worst_margin": -0.4872881355932203
+          },
+          "without_M4": {
+            "beats_controls_on_both": false,
+            "macro": 0.5952769739561803,
+            "worst": 0.4576271186440678,
+            "worst_margin": -0.3347457627118644
+          }
+        }
+      }
+    },
+    "status": "retrospective_reference_chains_only"
+  },
+  "external": {
+    "all_three_domain_groups": 0,
+    "bli_rows": 0,
+    "chemical_functional_groups": 0,
+    "domain_rows": {
+      "chemical": 33,
+      "functional": 13,
+      "physical": 18
+    },
+    "frozen_enzyme": {
+      "distinct_times": 7,
+      "interval_constant_pct": 57.0,
+      "interval_mae_floor_pp": 15.857142857142858,
+      "interval_optima_pct": [
+        55.0,
+        59.0
+      ],
+      "point_constant_pct": 57.0,
+      "point_mae_floor_pp": 17.571428571428573,
+      "rows": 7,
+      "scope": "Best constant chosen after observing all labels. This bounds equal-weight error only when identical inputs omit duration. Reading ranges describe digitization uncertainty. No model, blind-test or cross-family performance is estimated.",
+      "sequences": 1,
+      "studies": 1
+    },
+    "manifest_sha256": "60cec933dba0a12e0458d9e698d878ac94a45eb79144ae2ca79140d8072e0a20",
+    "matched_groups": 53,
+    "physical_chemical_groups": 5,
+    "physical_functional_groups": 0,
+    "prospective_rows": 0,
+    "retrospective_rows": 64,
+    "rows": 64,
+    "scope": "Groups match study, construct, chain and reported exposure, including duration. A shared condition does not establish a shared aliquot. BLI counts explicit method mentions only. Cohort status follows archive annotations.",
+    "sequences": 7,
+    "studies": 10,
+    "verified_files": [
+      "README_zh.md",
+      "alkaliprotein_external_test.csv",
+      "frozen_enzyme_test.csv"
+    ]
+  },
+  "metadata": {
+    "data_revision": "fcbab36a6a096b0be9cd9fb55bb3cc8b65c55a38",
+    "date": "2026-12-13",
+    "plan_sha256": "126963cc424a8e05982b646a8439085f5944be5f6a22057d0d07d65d013f8d37",
+    "retrospective": true,
+    "rules_sha256": "a4d29967c23b8638e3bd47278198cfdd2c48810ca8a16ea259bcf509c7de9f6e",
+    "schema": "alkaliprotein.aggregate_audit.v1"
+  },
+  "public_endpoints": {
+    "checks": {
+      "distinct_test_observations": 55,
+      "heldout_predictions_sha256": "68c3cbd31af7afcc45431d1baeb42404b4e593563294bec45293d2e69b425f06",
+      "joint_strict_fold_status": {
+        "insufficient_independent_training_support": 6
+      },
+      "predictions_checked": 1009,
+      "reviewed_candidates": 59,
+      "scored_joint_strict_folds": 0,
+      "snapshot_manifest_sha256": "908d2a1816761c47d1cbb30ac9e61c308cfd961b212ff63ef470f61e66923822",
+      "split_manifest_sha256": "f22b658e2cd944b95c99691d0487416d1a402a1eafadc9bb0acf37c76b21435b"
+    },
+    "performance": {
+      "column_dbc10": {
+        "same_family_new_variant": {
+          "constructs": 7,
+          "folds": 7,
+          "observations": 27,
+          "studies": 1,
+          "study_macro_interval_mae_pp": {
+            "conditions": 13.591255112484355,
+            "conditions_esm35_half": 14.02434609092331,
+            "constant": 23.491359330309432,
+            "esm150": 15.141618411301037,
+            "esm35": 15.281241144949142,
+            "nested_selection": 15.467413411708481,
+            "physchem": 16.678869698468723
+          }
+        }
+      },
+      "enzyme_residual_activity_after_alkali": {
+        "leave_family_out": {
+          "constructs": 10,
+          "folds": 3,
+          "observations": 28,
+          "studies": 3,
+          "study_macro_interval_mae_pp": {
+            "conditions": 49.07035389717941,
+            "conditions_esm35_half": 45.01888721719703,
+            "conditions_phopt": 40.968418569479525,
+            "conditions_phopt_phenv": 44.09907673926197,
+            "conditions_phopt_shrunk": 43.07831325235611,
+            "constant": 33.203050328187224,
+            "esm150": 78.58657795513658,
+            "esm35": 42.29717233116634,
+            "esm35_phopt_phenv": 37.058094940187125,
+            "nested_selection": 49.07035389717941,
+            "physchem": 35.56587883985266,
+            "physchem_phopt_phenv": 36.90221911549148
+          }
+        },
+        "leave_study_out": {
+          "constructs": 10,
+          "folds": 3,
+          "observations": 28,
+          "studies": 3,
+          "study_macro_interval_mae_pp": {
+            "conditions": 49.07035389717941,
+            "conditions_esm35_half": 45.01888721719703,
+            "conditions_phopt": 40.968418569479525,
+            "conditions_phopt_phenv": 44.09907673926197,
+            "conditions_phopt_shrunk": 43.07831325235611,
+            "constant": 33.203050328187224,
+            "esm150": 78.58657795513658,
+            "esm35": 42.29717233116634,
+            "esm35_phopt_phenv": 37.058094940187125,
+            "nested_selection": 49.07035389717941,
+            "physchem": 35.56587883985266,
+            "physchem_phopt_phenv": 36.90221911549148
+          }
+        },
+        "same_family_new_variant": {
+          "constructs": 9,
+          "folds": 9,
+          "observations": 21,
+          "studies": 2,
+          "study_macro_interval_mae_pp": {
+            "conditions": 20.265709724701175,
+            "conditions_esm35_half": 17.00418629469516,
+            "conditions_phopt": 51.10621738741834,
+            "conditions_phopt_phenv": 32.191718673622404,
+            "conditions_phopt_shrunk": 35.86770561730657,
+            "constant": 20.323288282356526,
+            "esm150": 11.959655643675774,
+            "esm35": 13.780106455684217,
+            "esm35_phopt_phenv": 14.466641835540372,
+            "nested_selection": 18.22980448185694,
+            "physchem": 18.41435490207674,
+            "physchem_phopt_phenv": 19.004891983190838
+          }
+        }
+      }
+    },
+    "scope": "Historical development folds only. The fixed half-average combines endpoint predictions before interval error evaluation. No mechanism weights or new training."
+  }
+}
