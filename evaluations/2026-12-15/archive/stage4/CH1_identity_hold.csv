@@ -1,0 +1,4 @@
+branch,role,sample_id,identity_ref,analyte_lot,raw_ref,review_ref,status
+CH1,reference,,,,,,not_verified
+CH1,comparison,,,,,,not_verified
+CH1,blank,,,,,,not_verified

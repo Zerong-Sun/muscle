@@ -1,0 +1,10 @@
+family,phase,block_id,blind_id,record_status,review_ref,failure_reason
+A,pilot,A-P01,,,,
+A,pilot,A-P02,,,,
+A,pilot,A-P03,,,,
+G,pilot,G-P01,,,,
+G,pilot,G-P02,,,,
+G,pilot,G-P03,,,,
+L,pilot,L-P01,,,,
+L,pilot,L-P02,,,,
+L,pilot,L-P03,,,,

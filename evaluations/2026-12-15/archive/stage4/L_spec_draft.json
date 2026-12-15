@@ -1,0 +1,76 @@
+{
+  "family": "L",
+  "materials": [
+    "Capto L",
+    "MabSelect VL"
+  ],
+  "primary": "retention_delta_pp",
+  "status": "draft",
+  "analysis": "paired_t_two_sided_95_all_required_v1",
+  "expected_scope": null,
+  "planned_confirmation_n": null,
+  "locked_before_outcomes": false,
+  "pilot_report_ref": null,
+  "approval_ref": null,
+  "sample_size_ref": null,
+  "freeze_ref": null,
+  "policy_id": null,
+  "conditions": {
+    "analyte_id": null,
+    "assay_protocol": null,
+    "rt_min": null,
+    "planned_final_cycle": null,
+    "format_subclass_light_chain": null,
+    "bed_ml": null,
+    "bed_height_cm": null,
+    "assay_conc_mg_ml": null,
+    "assay_pH": null,
+    "assay_temp_C": null
+  },
+  "cip_protocols": [
+    null,
+    null
+  ],
+  "process": {
+    "cip": [
+      {
+        "cip_protocol": null,
+        "cip_approval_ref": null,
+        "agent": null,
+        "concentration_M": null,
+        "contact_min": null,
+        "cip_pH": null,
+        "cip_temp_C": null
+      },
+      {
+        "cip_protocol": null,
+        "cip_approval_ref": null,
+        "agent": null,
+        "concentration_M": null,
+        "contact_min": null,
+        "cip_pH": null,
+        "cip_temp_C": null
+      }
+    ],
+    "feed_conc_mg_ml": null,
+    "interim_cycle": null,
+    "target_loaded_g": {
+      "interim": null,
+      "endpoint": null
+    }
+  },
+  "ledger_required": null,
+  "currency": null,
+  "limits": {
+    "initial_ratio_pct": null,
+    "retention_delta_pp": null,
+    "endpoint_delta_mg_ml": null,
+    "min_dbc10_mg_ml": null,
+    "min_recovery_pct": null,
+    "min_purity_pct": null,
+    "max_off_target_pct": null,
+    "max_pressure_drop_bar": null,
+    "max_leached_ligand_ppm": null,
+    "max_hcp_ppm": null
+  }
+}

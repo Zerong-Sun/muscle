@@ -1,0 +1,5 @@
+sd_pp,excess_over_threshold_pp,half_width_pp,precision_n,power80_n,joint_n,achieved_width_pp,primary_power,evidence
+3,5,5,4,6,6,3.1483069196879527,0.8987716052936386,hypothetical_only
+5,5,5,7,10,10,3.5767845299416994,0.8030962086759166,hypothetical_only
+8,5,5,13,23,23,3.4594594206620295,0.817106721399453,hypothetical_only
+10,5,5,18,34,34,3.48916494963352,0.8077766855149763,hypothetical_only

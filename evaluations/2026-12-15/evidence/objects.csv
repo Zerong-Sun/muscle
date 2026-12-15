@@ -1,0 +1,5 @@
+family,material_scope,recognition_context,structure_evidence,project_structure,validated_interface,comparison_focus,project_function_pairs,verified_improvement,reference
+A,commercial Protein A resin,IgG Fc,文献典型结构域为三螺旋束,unmatched,false,分开比较初始载量和使用期损失及合格克成本,0,false,https://pubmed.ncbi.nlm.nih.gov/9425032/
+L,commercial Protein L resin,compatible kappa variable domain,文献典型结构域为一条螺旋与四股片层,unmatched,false,按轻链与分子格式比较选择性和全流程回收,0,false,https://pubmed.ncbi.nlm.nih.gov/7947810/
+G,commercial Protein G resin,IgG Fc and Fab,文献典型结合域具有螺旋和片层,unmatched,false,统一物种亚型与片段及容量和清洗口径,0,false,https://pubmed.ncbi.nlm.nih.gov/3131664/
+CH1,synthetic TPR reference,Fab CH1 as target,参考单体核心预测一致但复合物界面不可靠,reference_only,false,先核对原型和材料身份及项目功能读数,0,false,structure_qc.csv

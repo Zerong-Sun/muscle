@@ -1,0 +1,5 @@
+family,reference,comparison,target_check,cleaning_check,public_endpoint,decision,missing,evidence
+A,MabSelect SuRe LX,MabSelect PrismA,锁定同一实际 IgG 物种亚型与进料,厂商范围有交集但需本项目批准,同研究第100轮绝对量可复算,优先做进料配对可行性核查,项目柱与原始回收杂质成本记录,A_lifetime A_pcc A_buffer A_guide A_single
+L,Capto L,MabSelect VL,核对实际轻链亚型及 Fab 或整抗格式,各自常规清洗按材料加工艺判读,有单品实际复用和双品加速数据,保留两款对照并优先核实目标物选择性,同一真实进料两产品末轮绝对容量及质量,L_initial L_equivalent L_reuse L_external Dong_A Dong_B
+G,POROS MabCapture G Select,NMab ProtG,核实实际物种与亚型及整抗或片段,未确认主对照共同清洗范围,突破和停留时间口径不匹配,保留待核不排名,两产品书面兼容性及同口径基线与复用数据,G_poros G_nmab G_ark G_agilent
+CH1,合成 TPR 专利例13参照,未确认,核对受测材料身份及分析物批次,项目工况待确认,历史数据缺本项目配对,仅登记不与商业柱合并,真实受测材料与基线及处理后功能原始读数,prior_stage2

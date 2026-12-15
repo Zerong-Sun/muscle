@@ -1,0 +1,3 @@
+family,material,draw,model,monomer_mean_plddt,monomer_ptm,complex_global_iptm,ligand_fab_iptm_min,ligand_fab_iptm_max,shared_contacts_between_draws,core_rmsd_between_draws_A,whole_rmsd_between_draws_A,matched_experimental_fab_lot,binding_ddg
+CH1,synthetic TPR reference,0,Boltz-1,0.8970960974693298,0.6700791120529175,0.4780990481376648,0.11389562487602234,0.12805579602718353,0,0.3168583284911079,3.080501510754214,False,
+CH1,synthetic TPR reference,1,Boltz-1,0.8958817720413208,0.6710858941078186,0.4828907549381256,0.09796899557113647,0.11608383059501648,0,0.3168583284911079,3.080501510754214,False,

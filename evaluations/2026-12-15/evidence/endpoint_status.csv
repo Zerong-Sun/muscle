@@ -1,0 +1,5 @@
+family,feasibility,pilot_blocks,confirmation_blocks,approved_limits,project_cost_per_qualified_g,decision,reason
+A,pending_input,0,0,false,,hold,缺项目牌号及带料原始读数
+L,pending_input,0,0,false,,hold,缺匹配轻链与同料液的末轮配对
+G,pending_input,0,0,false,,hold,缺相同突破定义及经核实清洗依据
+CH1,pending_identity,0,0,false,,hold,缺受测材料身份与配对功能证据

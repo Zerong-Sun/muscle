@@ -1,0 +1,112 @@
+{
+  "scope": "published commercial references only",
+  "source_rows": 51,
+  "direction": "second minus first within pair",
+  "pairs": {
+    "A": [
+      "MabSelect SuRe LX",
+      "MabSelect PrismA"
+    ],
+    "G": [
+      "POROS MabCapture G Select",
+      "NMab ProtG"
+    ],
+    "L": [
+      "Capto L",
+      "MabSelect VL"
+    ]
+  },
+  "A": {
+    "conventional": {
+      "MabSelect SuRe LX": {
+        "1": {
+          "dbc10_mg_ml": 50.3,
+          "retained_pct": 100.0
+        },
+        "51": {
+          "dbc10_mg_ml": 46.1,
+          "retained_pct": 91.650099
+        },
+        "100": {
+          "dbc10_mg_ml": 40.8,
+          "retained_pct": 81.11332
+        }
+      },
+      "MabSelect PrismA": {
+        "1": {
+          "dbc10_mg_ml": 68.2,
+          "retained_pct": 100.0
+        },
+        "51": {
+          "dbc10_mg_ml": 65.0,
+          "retained_pct": 95.307918
+        },
+        "100": {
+          "dbc10_mg_ml": 62.3,
+          "retained_pct": 91.348974
+        }
+      }
+    },
+    "load_rt_min": 4,
+    "assay_rt_min": null,
+    "cycle_1_delta_mg_ml": 17.9,
+    "cycle_100_delta_mg_ml": 21.5,
+    "cycle_100_retention_delta_pp": 10.235654,
+    "difference_in_change_mg_ml": 3.6,
+    "pcc_retention_delta_pp": 8.0,
+    "rounding_sensitivity": {
+      "lowest_pp": 9.91525887048275,
+      "highest_pp": 10.555895962306408,
+      "printed_precision_only": true,
+      "is_confidence_interval": false
+    },
+    "cycle_51_delta_mg_ml": 18.9,
+    "buffer_vs_feed_adjustment": null
+  },
+  "G": {
+    "delta_mg_ml": null,
+    "reason": "unmatched RT, range versus bound, no common CIP"
+  },
+  "L": {
+    "mAb_initial_delta_mg_ml": 37.0,
+    "accelerated_equivalent_80_retention_delta_pp": 40.0,
+    "loaded_endpoint_delta_mg_ml": null,
+    "capto_feed_80_retention_pct": {
+      "qualifier": "greater_than",
+      "bound": 90.0
+    }
+  },
+  "project_measurements": 0,
+  "project_cost_per_qualified_g": null,
+  "single_captures": {
+    "A_single_if_both_pass_equal_bed_only": {
+      "recovered_g_l": [
+        43.0,
+        61.11
+      ],
+      "break_even_total_cost_ratio": 1.4211627906976745,
+      "break_even_premium_pct": 42.116279069767444,
+      "lifetime_cost": null
+    },
+    "VL_minus_LX_pp_different_processes": {
+      "Dong_A": {
+        "yield_pct": -19.6,
+        "sec_monomer_pct": 12.2,
+        "process_yield_pct": 0.9
+      },
+      "Dong_B": {
+        "yield_pct": -29.0,
+        "sec_monomer_pct": 7.0,
+        "process_yield_pct": 0.9
+      }
+    }
+  },
+  "source_rows_by_table": {
+    "source_registry": 27,
+    "supplement": 17,
+    "single_capture": 7
+  },
+  "source_rows_are_independent_studies": false,
+  "stage4_status": "draft_no_project_measurements",
+  "release_authorized": false
+}

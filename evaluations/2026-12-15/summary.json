@@ -1,0 +1,443 @@
+{
+  "date": "2026-12-15",
+  "scope": "public research and retrospective quality review",
+  "clinical_or_project_readouts": 0,
+  "stage4_software": "verified",
+  "stage4_project_validation": "pending",
+  "accepted_improvements": 0,
+  "release_authorized": false,
+  "tests_passed": 231,
+  "calibrated_design_weights": null,
+  "commercial": {
+    "scope": "published commercial references only",
+    "source_rows": 51,
+    "direction": "second minus first within pair",
+    "pairs": {
+      "A": [
+        "MabSelect SuRe LX",
+        "MabSelect PrismA"
+      ],
+      "G": [
+        "POROS MabCapture G Select",
+        "NMab ProtG"
+      ],
+      "L": [
+        "Capto L",
+        "MabSelect VL"
+      ]
+    },
+    "A": {
+      "conventional": {
+        "MabSelect SuRe LX": {
+          "1": {
+            "dbc10_mg_ml": 50.3,
+            "retained_pct": 100.0
+          },
+          "51": {
+            "dbc10_mg_ml": 46.1,
+            "retained_pct": 91.650099
+          },
+          "100": {
+            "dbc10_mg_ml": 40.8,
+            "retained_pct": 81.11332
+          }
+        },
+        "MabSelect PrismA": {
+          "1": {
+            "dbc10_mg_ml": 68.2,
+            "retained_pct": 100.0
+          },
+          "51": {
+            "dbc10_mg_ml": 65.0,
+            "retained_pct": 95.307918
+          },
+          "100": {
+            "dbc10_mg_ml": 62.3,
+            "retained_pct": 91.348974
+          }
+        }
+      },
+      "load_rt_min": 4,
+      "assay_rt_min": null,
+      "cycle_1_delta_mg_ml": 17.9,
+      "cycle_100_delta_mg_ml": 21.5,
+      "cycle_100_retention_delta_pp": 10.235654,
+      "difference_in_change_mg_ml": 3.6,
+      "pcc_retention_delta_pp": 8.0,
+      "rounding_sensitivity": {
+        "lowest_pp": 9.91525887048275,
+        "highest_pp": 10.555895962306408,
+        "printed_precision_only": true,
+        "is_confidence_interval": false
+      },
+      "cycle_51_delta_mg_ml": 18.9,
+      "buffer_vs_feed_adjustment": null
+    },
+    "G": {
+      "delta_mg_ml": null,
+      "reason": "unmatched RT, range versus bound, no common CIP"
+    },
+    "L": {
+      "mAb_initial_delta_mg_ml": 37.0,
+      "accelerated_equivalent_80_retention_delta_pp": 40.0,
+      "loaded_endpoint_delta_mg_ml": null,
+      "capto_feed_80_retention_pct": {
+        "qualifier": "greater_than",
+        "bound": 90.0
+      }
+    },
+    "project_measurements": 0,
+    "project_cost_per_qualified_g": null,
+    "single_captures": {
+      "A_single_if_both_pass_equal_bed_only": {
+        "recovered_g_l": [
+          43.0,
+          61.11
+        ],
+        "break_even_total_cost_ratio": 1.4211627906976745,
+        "break_even_premium_pct": 42.116279069767444,
+        "lifetime_cost": null
+      },
+      "VL_minus_LX_pp_different_processes": {
+        "Dong_A": {
+          "yield_pct": -19.6,
+          "sec_monomer_pct": 12.2,
+          "process_yield_pct": 0.9
+        },
+        "Dong_B": {
+          "yield_pct": -29.0,
+          "sec_monomer_pct": 7.0,
+          "process_yield_pct": 0.9
+        }
+      }
+    },
+    "source_rows_by_table": {
+      "source_registry": 27,
+      "supplement": 17,
+      "single_capture": 7
+    },
+    "source_rows_are_independent_studies": false,
+    "stage4_status": "draft_no_project_measurements",
+    "release_authorized": false
+  },
+  "inventory": {
+    "date": "2026-12-15",
+    "table_or_view_rows": {
+      "assessment": 4,
+      "conditional_sample_sizes": 4,
+      "decisions": 4,
+      "endpoint_status": 4,
+      "model_audit": 2,
+      "objects": 4,
+      "project_decision": 0,
+      "project_ledger": 0,
+      "project_observations": 0,
+      "project_registry": 0,
+      "public_calculation": 1,
+      "public_capture_metrics": 7,
+      "score_check": 20,
+      "score_comparison": 20,
+      "single_capture": 7,
+      "source_registry": 27,
+      "specification": 3,
+      "structure_qc": 2,
+      "supplement": 17
+    },
+    "source_sha256": {
+      "legacy.csv": "b8729bad636a74293e2889d04c05089bcc9c83fef8c2c3cccc6425e1399b97cd",
+      "capture.csv": "1133a807f7da7c9bdabf284a1ede516f3ae7c0f451726fb4b669227b16682882",
+      "supplement.csv": "21caf13feafe03079332a3b245d34f1230e48ec97610640499c3a0fee6e7b2be",
+      "readiness.csv": "2c60fe673b71592c5546fcd2f8468bd4befd0980d42bdf26ff67511ad55d0181",
+      "structure_qc.csv": "1cda4b810fee4886b70718a3e6212c8416cac158cf20eeb647db057cdd7a4c1f",
+      "objects.csv": "79e43d7d300be984ed8a78d02b1c720d4468bf09ea3d3f061a2e09ebdf06b150",
+      "model_audit.csv": "8b952864ac7e7438de4d11becd4ac195dafeb2846d28d39e54e5039ac009fe40",
+      "score_comparison.csv": "90082d282cafc009c452252497bbe8912ff6eac9b208a0ac93d76241bd62bde2",
+      "endpoint_status.csv": "410d20389efcb6b85cc51dacb302e2a41c18086dc6a43a0d6381698444abd350"
+    },
+    "confirmation_status": "unlocked / no project readouts"
+  },
+  "assessment": [
+    {
+      "family": "A",
+      "material_scope": "commercial Protein A resin",
+      "project_structure": "unmatched",
+      "validated_interface": false,
+      "comparison_focus": "分开比较初始载量和使用期损失及合格克成本",
+      "pilot_blocks": 0,
+      "confirmation_blocks": 0,
+      "decision": "hold",
+      "reason": "缺项目牌号及带料原始读数"
+    },
+    {
+      "family": "CH1",
+      "material_scope": "synthetic TPR reference",
+      "project_structure": "reference_only",
+      "validated_interface": false,
+      "comparison_focus": "先核对原型和材料身份及项目功能读数",
+      "pilot_blocks": 0,
+      "confirmation_blocks": 0,
+      "decision": "hold",
+      "reason": "缺受测材料身份与配对功能证据"
+    },
+    {
+      "family": "G",
+      "material_scope": "commercial Protein G resin",
+      "project_structure": "unmatched",
+      "validated_interface": false,
+      "comparison_focus": "统一物种亚型与片段及容量和清洗口径",
+      "pilot_blocks": 0,
+      "confirmation_blocks": 0,
+      "decision": "hold",
+      "reason": "缺相同突破定义及经核实清洗依据"
+    },
+    {
+      "family": "L",
+      "material_scope": "commercial Protein L resin",
+      "project_structure": "unmatched",
+      "validated_interface": false,
+      "comparison_focus": "按轻链与分子格式比较选择性和全流程回收",
+      "pilot_blocks": 0,
+      "confirmation_blocks": 0,
+      "decision": "hold",
+      "reason": "缺匹配轻链与同料液的末轮配对"
+    }
+  ],
+  "structure_qc": [
+    {
+      "family": "CH1",
+      "material": "synthetic TPR reference",
+      "draw": 0,
+      "model": "Boltz-1",
+      "monomer_mean_plddt": 0.8970960974693298,
+      "monomer_ptm": 0.6700791120529175,
+      "complex_global_iptm": 0.4780990481376648,
+      "ligand_fab_iptm_min": 0.11389562487602234,
+      "ligand_fab_iptm_max": 0.12805579602718353,
+      "shared_contacts_between_draws": 0,
+      "core_rmsd_between_draws_A": 0.3168583284911079,
+      "whole_rmsd_between_draws_A": 3.080501510754214,
+      "matched_experimental_fab_lot": false,
+      "binding_ddg": null
+    },
+    {
+      "family": "CH1",
+      "material": "synthetic TPR reference",
+      "draw": 1,
+      "model": "Boltz-1",
+      "monomer_mean_plddt": 0.8958817720413208,
+      "monomer_ptm": 0.6710858941078186,
+      "complex_global_iptm": 0.4828907549381256,
+      "ligand_fab_iptm_min": 0.09796899557113647,
+      "ligand_fab_iptm_max": 0.11608383059501648,
+      "shared_contacts_between_draws": 0,
+      "core_rmsd_between_draws_A": 0.3168583284911079,
+      "whole_rmsd_between_draws_A": 3.080501510754214,
+      "matched_experimental_fab_lot": false,
+      "binding_ddg": null
+    }
+  ],
+  "score_check": [
+    {
+      "panel": "synthetic_three_helix_haptoglobin_affinity",
+      "scenario": "as_recorded",
+      "method": "equal",
+      "recalculated": null,
+      "half_credit": null,
+      "complete": 0,
+      "n": 42
+    },
+    {
+      "panel": "synthetic_three_helix_haptoglobin_affinity",
+      "scenario": "as_recorded",
+      "method": "max",
+      "recalculated": 0.6304878048780488,
+      "half_credit": 0.6304878048780488,
+      "complete": 0,
+      "n": 42
+    },
+    {
+      "panel": "synthetic_three_helix_haptoglobin_affinity",
+      "scenario": "as_recorded",
+      "method": "other_panel",
+      "recalculated": null,
+      "half_credit": null,
+      "complete": 0,
+      "n": 42
+    },
+    {
+      "panel": "synthetic_three_helix_haptoglobin_affinity",
+      "scenario": "as_recorded",
+      "method": "percentile",
+      "recalculated": null,
+      "half_credit": null,
+      "complete": 0,
+      "n": 42
+    },
+    {
+      "panel": "synthetic_three_helix_haptoglobin_affinity",
+      "scenario": "as_recorded",
+      "method": "simple_count",
+      "recalculated": 0.526219512195122,
+      "half_credit": 0.526219512195122,
+      "complete": 0,
+      "n": 42
+    },
+    {
+      "panel": "synthetic_three_helix_haptoglobin_affinity",
+      "scenario": "nominal_ph_sensitivity",
+      "method": "equal",
+      "recalculated": 0.7621951219512195,
+      "half_credit": 0.7621951219512195,
+      "complete": 42,
+      "n": 42
+    },
+    {
+      "panel": "synthetic_three_helix_haptoglobin_affinity",
+      "scenario": "nominal_ph_sensitivity",
+      "method": "max",
+      "recalculated": 0.5134146341463415,
+      "half_credit": 0.5134146341463415,
+      "complete": 42,
+      "n": 42
+    },
+    {
+      "panel": "synthetic_three_helix_haptoglobin_affinity",
+      "scenario": "nominal_ph_sensitivity",
+      "method": "other_panel",
+      "recalculated": 0.5804878048780487,
+      "half_credit": 0.5804878048780487,
+      "complete": 42,
+      "n": 42
+    },
+    {
+      "panel": "synthetic_three_helix_haptoglobin_affinity",
+      "scenario": "nominal_ph_sensitivity",
+      "method": "percentile",
+      "recalculated": 0.7329268292682927,
+      "half_credit": 0.7329268292682927,
+      "complete": 42,
+      "n": 42
+    },
+    {
+      "panel": "synthetic_three_helix_haptoglobin_affinity",
+      "scenario": "nominal_ph_sensitivity",
+      "method": "simple_count",
+      "recalculated": 0.526219512195122,
+      "half_credit": 0.526219512195122,
+      "complete": 42,
+      "n": 42
+    },
+    {
+      "panel": "synthetic_tpr_ch1_affinity",
+      "scenario": "as_recorded",
+      "method": "equal",
+      "recalculated": null,
+      "half_credit": null,
+      "complete": 0,
+      "n": 16
+    },
+    {
+      "panel": "synthetic_tpr_ch1_affinity",
+      "scenario": "as_recorded",
+      "method": "max",
+      "recalculated": 0.3050847457627119,
+      "half_credit": 0.3050847457627119,
+      "complete": 0,
+      "n": 16
+    },
+    {
+      "panel": "synthetic_tpr_ch1_affinity",
+      "scenario": "as_recorded",
+      "method": "other_panel",
+      "recalculated": null,
+      "half_credit": null,
+      "complete": 0,
+      "n": 16
+    },
+    {
+      "panel": "synthetic_tpr_ch1_affinity",
+      "scenario": "as_recorded",
+      "method": "percentile",
+      "recalculated": null,
+      "half_credit": null,
+      "complete": 0,
+      "n": 16
+    },
+    {
+      "panel": "synthetic_tpr_ch1_affinity",
+      "scenario": "as_recorded",
+      "method": "simple_count",
+      "recalculated": 0.7923728813559322,
+      "half_credit": 0.7923728813559322,
+      "complete": 0,
+      "n": 16
+    },
+    {
+      "panel": "synthetic_tpr_ch1_affinity",
+      "scenario": "nominal_ph_sensitivity",
+      "method": "equal",
+      "recalculated": 0.4322033898305085,
+      "half_credit": 0.4322033898305085,
+      "complete": 16,
+      "n": 16
+    },
+    {
+      "panel": "synthetic_tpr_ch1_affinity",
+      "scenario": "nominal_ph_sensitivity",
+      "method": "max",
+      "recalculated": 0.2966101694915254,
+      "half_credit": 0.2966101694915254,
+      "complete": 16,
+      "n": 16
+    },
+    {
+      "panel": "synthetic_tpr_ch1_affinity",
+      "scenario": "nominal_ph_sensitivity",
+      "method": "other_panel",
+      "recalculated": 0.3135593220338983,
+      "half_credit": 0.3135593220338983,
+      "complete": 16,
+      "n": 16
+    },
+    {
+      "panel": "synthetic_tpr_ch1_affinity",
+      "scenario": "nominal_ph_sensitivity",
+      "method": "percentile",
+      "recalculated": 0.3983050847457627,
+      "half_credit": 0.3983050847457627,
+      "complete": 16,
+      "n": 16
+    },
+    {
+      "panel": "synthetic_tpr_ch1_affinity",
+      "scenario": "nominal_ph_sensitivity",
+      "method": "simple_count",
+      "recalculated": 0.7923728813559322,
+      "half_credit": 0.7923728813559322,
+      "complete": 16,
+      "n": 16
+    }
+  ],
+  "model_audit": [
+    {
+      "model": "MaskRGNN",
+      "readout_scope": "history_only",
+      "native_fields": "ppl",
+      "archived_examples": 10,
+      "adapter_role": "report_only",
+      "alkali_calibration": "missing",
+      "project_release": false,
+      "notes": "仅限核对过的历史版本且权重来源待核"
+    },
+    {
+      "model": "ProteinMPNN",
+      "readout_scope": "history_only",
+      "native_fields": "score|global_score",
+      "archived_examples": 3,
+      "adapter_role": "report_only",
+      "alkali_calibration": "missing",
+      "project_release": false,
+      "notes": "历史样例含1条输入与2条样本"
+    }
+  ]
+}

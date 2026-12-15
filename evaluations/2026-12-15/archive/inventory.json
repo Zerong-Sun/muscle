@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-15",
+  "table_or_view_rows": {
+    "assessment": 4,
+    "conditional_sample_sizes": 4,
+    "decisions": 4,
+    "endpoint_status": 4,
+    "model_audit": 2,
+    "objects": 4,
+    "project_decision": 0,
+    "project_ledger": 0,
+    "project_observations": 0,
+    "project_registry": 0,
+    "public_calculation": 1,
+    "public_capture_metrics": 7,
+    "score_check": 20,
+    "score_comparison": 20,
+    "single_capture": 7,
+    "source_registry": 27,
+    "specification": 3,
+    "structure_qc": 2,
+    "supplement": 17
+  },
+  "source_sha256": {
+    "legacy.csv": "b8729bad636a74293e2889d04c05089bcc9c83fef8c2c3cccc6425e1399b97cd",
+    "capture.csv": "1133a807f7da7c9bdabf284a1ede516f3ae7c0f451726fb4b669227b16682882",
+    "supplement.csv": "21caf13feafe03079332a3b245d34f1230e48ec97610640499c3a0fee6e7b2be",
+    "readiness.csv": "2c60fe673b71592c5546fcd2f8468bd4befd0980d42bdf26ff67511ad55d0181",
+    "structure_qc.csv": "1cda4b810fee4886b70718a3e6212c8416cac158cf20eeb647db057cdd7a4c1f",
+    "objects.csv": "79e43d7d300be984ed8a78d02b1c720d4468bf09ea3d3f061a2e09ebdf06b150",
+    "model_audit.csv": "8b952864ac7e7438de4d11becd4ac195dafeb2846d28d39e54e5039ac009fe40",
+    "score_comparison.csv": "90082d282cafc009c452252497bbe8912ff6eac9b208a0ac93d76241bd62bde2",
+    "endpoint_status.csv": "410d20389efcb6b85cc51dacb302e2a41c18086dc6a43a0d6381698444abd350"
+  },
+  "confirmation_status": "unlocked / no project readouts"
+}

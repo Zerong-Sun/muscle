@@ -1,0 +1,3 @@
+model,readout_scope,native_fields,archived_examples,adapter_role,alkali_calibration,project_release,notes
+ProteinMPNN,history_only,score|global_score,3,report_only,missing,false,历史样例含1条输入与2条样本
+MaskRGNN,history_only,ppl,10,report_only,missing,false,仅限核对过的历史版本且权重来源待核
