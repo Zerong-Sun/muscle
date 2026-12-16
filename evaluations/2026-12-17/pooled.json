@@ -1,0 +1,79 @@
+{
+  "observations": 3718,
+  "parents": 218,
+  "test_clusters": 14,
+  "results": [
+    {
+      "mode": "constant",
+      "clusters": 15,
+      "mae": 6.6683552153055246,
+      "seed_sd": 0.49803696671586767
+    },
+    {
+      "mode": "constant",
+      "clusters": 36,
+      "mae": 6.782745095073497,
+      "seed_sd": 0.41335058019439447
+    },
+    {
+      "mode": "constant",
+      "clusters": 73,
+      "mae": 6.512768804208744,
+      "seed_sd": 0.08106552582170523
+    },
+    {
+      "mode": "constant",
+      "clusters": 146,
+      "mae": 6.46099229515327,
+      "seed_sd": 0.0
+    },
+    {
+      "mode": "identity",
+      "clusters": 15,
+      "mae": 8.009726314605821,
+      "seed_sd": 1.7778196451378079
+    },
+    {
+      "mode": "identity",
+      "clusters": 36,
+      "mae": 6.994011692019886,
+      "seed_sd": 0.6785475607389058
+    },
+    {
+      "mode": "identity",
+      "clusters": 73,
+      "mae": 6.655821327315758,
+      "seed_sd": 0.4378792887140353
+    },
+    {
+      "mode": "identity",
+      "clusters": 146,
+      "mae": 6.18612039751363,
+      "seed_sd": 0.0
+    },
+    {
+      "mode": "rules",
+      "clusters": 15,
+      "mae": 8.130117065471554,
+      "seed_sd": 1.8402528232048234
+    },
+    {
+      "mode": "rules",
+      "clusters": 36,
+      "mae": 7.033747756713862,
+      "seed_sd": 0.6268829344320108
+    },
+    {
+      "mode": "rules",
+      "clusters": 73,
+      "mae": 6.633841517572371,
+      "seed_sd": 0.41920477324321437
+    },
+    {
+      "mode": "rules",
+      "clusters": 146,
+      "mae": 6.157071218864045,
+      "seed_sd": 0.0
+    }
+  ]
+}
