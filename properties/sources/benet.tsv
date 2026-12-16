@@ -1,0 +1,22 @@
+material	pH	buffer	stress_temp_c	days_after_t0	assay	endpoint	mean	sem	n	unit	denominator_or_signal	source_location
+amneal_exenatide	4.5	30 mM sodium acetate	37	28	RP-LC UV280	parent_peak	88.6	0.7	3	percent	reported parent-peak percentage; exact calculation formula unstated	§3.2 Fig. 2A
+amneal_exenatide	4.5	30 mM sodium acetate	37	28	SEC-UV280	monomer	95.7	0.8	3	percent	reported monomer-sized peak percentage of SEC profile	§3.3 Fig. 3A
+amneal_exenatide	4.5	30 mM sodium acetate	37	0	far-UV CD/CDPro	alpha_helix	72.3	6.1	3	percent	estimated secondary structure fraction in measured ensemble	§3.5 Fig. 4G
+amneal_exenatide	4.5	30 mM sodium acetate	37	28	far-UV CD/CDPro	alpha_helix	57.1	1.6	3	percent	estimated secondary structure fraction in measured ensemble	§3.5 Fig. 4G–I
+amneal_exenatide	6.5	30 mM sodium phosphate	37	14	SEC-UV280	smaller_species	9.0	2.5	3	percent	reported lower-sized peak percentage of SEC profile	§3.3 Fig. 3C
+amneal_exenatide	6.5	30 mM sodium phosphate	37	28	SEC-UV280	smaller_species	30.3	16.4	3	percent	reported lower-sized peak percentage of SEC profile	§3.3 Fig. 3C
+amneal_exenatide	6.5	30 mM sodium phosphate	37	0	far-UV CD/CDPro	alpha_helix	70.9	2.2	3	percent	estimated secondary structure fraction in measured ensemble	§3.5 Fig. 4G
+amneal_exenatide	6.5	30 mM sodium phosphate	37	28	far-UV CD/CDPro	alpha_helix	30.1	5.1	3	percent	estimated secondary structure fraction in measured ensemble	§3.5 Fig. 4G–I
+amneal_exenatide	7.5	30 mM HEPES	37	28	RP-LC UV280	parent_peak	30.9	1.6	3	percent	reported parent-peak percentage; exact calculation formula unstated	§3.2 Fig. 2A
+amneal_exenatide	7.5	30 mM HEPES	37	28	RP-LC UV280	deamidation_peak_group	67.0	2.2	3	percent	reported deamidation-peak percentage; exact calculation formula unstated	§3.2 Fig. 2C
+amneal_exenatide	7.5	30 mM HEPES	37	28	RP-LC UV280	total_auc_vs_day0	71.9	10.1	3	percent	sum of detected RP-LC areas relative to same-condition day-0 total area	§3.2 Fig. S1B; Benet dissertation p. 67
+amneal_exenatide	7.5	30 mM HEPES	37	28	SEC-UV280	aggregate_peaks	77.4	2.9	3	percent	reported aggregate-sized peak percentage of SEC profile	§3.3 Fig. 3B
+amneal_exenatide	7.5	30 mM HEPES	37	28	SEC-UV280	total_auc_vs_day0	61.6	0.3	3	percent	sum of detected SEC areas relative to same-condition day-0 total area	§3.3 Fig. S1D
+amneal_exenatide	7.5	30 mM HEPES	37	0	far-UV CD/CDPro	alpha_helix	76.6	2.6	3	percent	estimated secondary structure fraction in measured ensemble	§3.5 Fig. 4G
+amneal_exenatide	7.5	30 mM HEPES	37	28	far-UV CD/CDPro	alpha_helix	25.4	1.3	3	percent	estimated secondary structure fraction in measured ensemble	§3.5 Fig. 4G–I
+amneal_exenatide	8.5	30 mM HEPBS	37	28	RP-LC UV280	parent_peak	20.3	1.1	3	percent	reported parent-peak percentage; exact calculation formula unstated	§3.2 Fig. 2A
+amneal_exenatide	8.5	30 mM HEPBS	37	28	RP-LC UV280	deamidation_peak_group	77.8	1.9	3	percent	reported deamidation-peak percentage; exact calculation formula unstated	§3.2 Fig. 2C
+amneal_exenatide	8.5	30 mM HEPBS	37	28	RP-LC UV280	total_auc_vs_day0	70.9	9.8	3	percent	sum of detected RP-LC areas relative to same-condition day-0 total area	§3.2 Fig. S1B; Benet dissertation p. 67
+amneal_exenatide	8.5	30 mM HEPBS	37	28	SEC-UV280	total_auc_vs_day0	61.1	12.1	3	percent	sum of detected SEC areas relative to same-condition day-0 total area	§3.3 Fig. S1D
+amneal_exenatide	8.5	30 mM HEPBS	37	0	far-UV CD/CDPro	alpha_helix	73.7	3.4	3	percent	estimated secondary structure fraction in measured ensemble	§3.5 Fig. 4G
+amneal_exenatide	8.5	30 mM HEPBS	37	28	far-UV CD/CDPro	alpha_helix	18.8	4.0	3	percent	estimated secondary structure fraction in measured ensemble	§3.5 Fig. 4G–I

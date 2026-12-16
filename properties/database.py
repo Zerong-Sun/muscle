@@ -225,7 +225,7 @@ def ingest(db, source, views):
     return records
 
 
-def build(target: Path, source=None, views=None, extra=None):
+def build(target: Path, source=None, views=None, extra=None, review=None):
     """Construct in isolation, then atomically replace only the requested database."""
     if target.suffix != ".duckdb" or (not source and not extra):
         raise ValueError("Specify an input and a .duckdb output")
@@ -238,6 +238,10 @@ def build(target: Path, source=None, views=None, extra=None):
         path = Path(tmp) / "properties.duckdb"
         with duckdb.connect(str(path)) as db:
             records = ingest(db, source, views) if source else []
+            if source:
+                from .expansion import load
+
+                load(db, review)
             if extra:
                 records.extend(
                     Assay.model_validate_json(line)

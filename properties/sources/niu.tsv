@@ -1,0 +1,10 @@
+chain	site	weeks	exposure_ph	exposure_temperature_c	duration_h	exposure_buffer	bar_x_px	bar_top_y_px	figure_read_percent	figure_read_lower_percent	figure_read_upper_percent	scope
+H	N328	2	8.0	40	336	100 mM Tris	104	384	0.7	0	1.41	experimental peptide map column; digitization interval only
+H	N328	4	8.0	40	672	100 mM Tris	113	382	1.64	0.94	2.34	experimental peptide map column; digitization interval only
+H	N328	8	8.0	40	1344	100 mM Tris	123	368	8.2	7.5	8.91	experimental peptide map column; digitization interval only
+H	N387	2	8.0	40	336	100 mM Tris	180	348	17.58	16.88	18.28	experimental peptide map column; digitization interval only
+H	N387	4	8.0	40	672	100 mM Tris	190	311	34.92	34.22	35.62	experimental peptide map column; digitization interval only
+H	N387	8	8.0	40	1344	100 mM Tris	199	288	45.7	45.0	46.41	experimental peptide map column; digitization interval only
+H	N392	2	8.0	40	336	100 mM Tris	257	345	18.98	18.28	19.69	experimental peptide map column; digitization interval only
+H	N392	4	8.0	40	672	100 mM Tris	267	301	39.61	38.91	40.31	experimental peptide map column; digitization interval only
+H	N392	8	8.0	40	1344	100 mM Tris	276	284	47.58	46.88	48.28	experimental peptide map column; digitization interval only

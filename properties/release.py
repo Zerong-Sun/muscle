@@ -23,10 +23,18 @@ def package(source, output):
             redistribution IS DISTINCT FROM 'reviewed' OR partition IS DISTINCT FROM
             'development'""").fetchone()[0]:
             raise ValueError("Non-releasable rows")
-        for table, n in [("assays", 28), ("evidence", 3522), ("site_measurements", 12)]:
+        for table, n in [
+            ("assays", 28),
+            ("evidence", 3522),
+            ("site_measurements", 12),
+            ("analytical", 4837),
+            ("linked_runs", 64),
+        ]:
             if db.execute(f"SELECT count(*) FROM {table}").fetchone()[0] != n:
                 raise ValueError(f"Unexpected row count in {table}")
-            db.table(table).order("observation_id").write_parquet(str(data / f"{table}.parquet"))
+            db.table(table).order(
+                "group_key" if table == "linked_runs" else "observation_id"
+            ).write_parquet(str(data / f"{table}.parquet"))
     (output / "assay.schema.json").write_text(
         json.dumps(Assay.model_json_schema(), indent=2) + "\n"
     )

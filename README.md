@@ -1,5 +1,9 @@
 # Muscle · 多环境蛋白质理化性质研究
 
+[多环境化学分析数据库 v0.2.0 · 扩充计划与验收](properties/sources/README.md)
+
+新增分析表覆盖酸碱、温度、时间、氧化、葡萄糖、光照及压力展开中点。本地新增 4,983 条读数，Hub 版新增 4,837 条。其中 64 个实验可按编号联结化学修饰、SEC 和 SPR。新增数据单独计数，不改变原有酶残活训练集。
+
 **同一对蛋白质变体，换一个环境后，功能差距会如何变化？** Muscle 研究酸碱、温度、静水压力与暴露时间对体外蛋白质性质的影响。我们分别记录化学变化、物理完整性和功能保留，检验化学分析实测与分子动力学（MD）能否帮助预测新样品的表现。
 
 [数据库与训练指南](properties/README.md) · [研究方案](prd/conditioned_protein_properties.md) · [化学证据与验证设计](prd/chemical_evidence_research_design.md) · [历史回测](evaluations/2026-12-16/training.md) · [过往研究](archive/README.md)
@@ -17,12 +21,12 @@ v0.1.0 已实现 CPU 训练、分组留出、区间与单侧删失处理、配�
 
 ## 数据版本
 
-| 版本 | 原始观测 | 碱后训练记录 | 碱热训练记录 |
+| 版本 | 原库观测 | 碱后训练记录 | 碱热训练记录 |
 |---|---:|---:|---:|
-| [Muscle Properties v0.1.0 · 私有 Hub](https://huggingface.co/datasets/kongdee/muscle-properties) | 3,522 | 28 | 0 |
+| [Muscle Properties v0.2.0 · 私有 Hub](https://huggingface.co/datasets/kongdee/muscle-properties) | 3,522 | 28 | 0 |
 | 本地序列复核版 | 3,942 | 62 | 25 |
 
-两版部分重叠，不能相加。Hub 版只使用 [AlkaliProtein 已发布快照](https://huggingface.co/datasets/kongdee/alkaliprotein/tree/567938c6f27d7ef207afb2a0bc94dbe6b8d0be44)，保留逐条来源和使用条款。[无需私有权限的重建步骤](properties/README.md#从公开上游重建)可复现相同的训练行和分组。
+两版部分重叠，不能相加。Hub 版的原库部分使用 [AlkaliProtein 已发布快照](https://huggingface.co/datasets/kongdee/alkaliprotein/tree/567938c6f27d7ef207afb2a0bc94dbe6b8d0be44)，保留逐条来源和使用条款。[无需私有权限的重建步骤](properties/README.md#从公开上游重建)可复现相同的训练行和分组。
 
 ## 三步运行
 

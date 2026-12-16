@@ -15,6 +15,7 @@ def main():
     make.add_argument("--source", type=Path)
     make.add_argument("--views", type=Path, default=Path("outputs/alkali-mac-training/views"))
     make.add_argument("--extra", type=Path)
+    make.add_argument("--review", type=Path)
     make.add_argument("--db", type=Path, required=True)
     run = subs.add_parser("train")
     run.add_argument("--db", type=Path, required=True)
@@ -30,7 +31,7 @@ def main():
     score.add_argument("--input", type=Path, required=True)
     args = cli.parse_args()
     if args.action == "build":
-        build(args.db, args.source, args.views, args.extra)
+        build(args.db, args.source, args.views, args.extra, args.review)
     elif args.action == "train":
         print(
             json.dumps(

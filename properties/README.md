@@ -1,5 +1,9 @@
 # Muscle Properties · 数据库与训练指南
 
+[多环境化学分析数据库 v0.2.0 · 扩充计划与验收](sources/README.md)
+
+新增分析表覆盖酸碱、温度、时间、氧化、葡萄糖、光照及压力展开中点。本地新增 4,983 条读数，Hub 版新增 4,837 条。其中 64 个实验可按编号联结化学修饰、SEC 和 SPR。新增数据单独计数，不改变原有酶残活训练集。
+
 [项目首页](../README.md) · [输入样例](examples/synthetic.jsonl) · [训练代码](train.py) · [模型回测](../evaluations/2026-12-16/training.md) · [数据库卡](dataset_card.md)
 
 所有命令在仓库根目录运行。使用 Python 3.11–3.13，执行 `python -m pip install -r properties/requirements.txt`。下列下载命令使用 Hugging Face CLI。只运行合成示例无需 Hub 账号。
@@ -17,7 +21,7 @@ python -m properties build --source outputs/properties/upstream --db outputs/pro
 
 核对每个来源表的哈希和行数。只有固定的上游版本使用 [随代码发布的分组映射](release_groups.json)。它取自原联合严格切分的 40% 同源阈值测试分组，只含公开版本准入的 28 个观测编号及其组、构建体编号。请勿把其他版本手工套到此映射上。使用 `python -m properties.release outputs/properties/upstream outputs/new-release` 可生成可上传包，只接受该固定版本和全新输出目录。
 
-有私有仓库访问权限时也可直接 [下载已验收的 DuckDB](https://huggingface.co/datasets/kongdee/muscle-properties/tree/5f0ddd803551329bd05b02014d3d1712bcca51ae)。如本地已有序列复核快照和冻结视图，可另建完整版。
+有私有仓库访问权限时也可直接 [下载已验收的 DuckDB](https://huggingface.co/datasets/kongdee/muscle-properties/tree/8c89d2028baee9fb4c6d23fe0f0dbc64ddae1060)。如本地已有序列复核快照和冻结视图，可另建本地版。要同时载入本地专用的三项研究，请按上方扩充计划加入 --review 参数。
 
 ```bash
 python -m properties build --source outputs/alkaliprotein/local-v0.6.2-sequence-review \
