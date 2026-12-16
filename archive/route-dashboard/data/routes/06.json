@@ -115,7 +115,7 @@
       "title": "TargetCard 模板已定义",
       "claim": "target、assay、controls、盲法、成本和失败政策字段已经版本化。",
       "source_label": "TargetCard 模板",
-      "source_url": "../p0/experiments/target-card.example.yaml",
+      "source_url": "../../p0/experiments/target-card.example.yaml",
       "limitations": "模板尚未填写真实 target，也没有三名负责人签字。",
       "updated_at": "2026-08-31"
     },
@@ -126,7 +126,7 @@
       "title": "真实 assay 与 prospective 数据缺失",
       "claim": "尚未选定 target、assay、供应商或第一轮候选。",
       "source_label": "Pre-GPU checklist",
-      "source_url": "../p0/runtime/pre-gpu-checklist.yaml",
+      "source_url": "../../p0/runtime/pre-gpu-checklist.yaml",
       "limitations": "不影响 GPU Wave 00，但阻塞任何湿实验收益主张。",
       "updated_at": "2026-08-31"
     }

@@ -16,9 +16,9 @@ jobs:
         with:
           node-version: "22"
       - run: pip install -e '.[dev,alkali]'
-      - run: node route-dashboard/scripts/validate-data.mjs
-      - run: node --test --experimental-test-coverage route-dashboard/tests/*.test.mjs
-      - run: ruff check src tests
+      - run: node archive/route-dashboard/scripts/validate-data.mjs
+      - run: node --test --experimental-test-coverage archive/route-dashboard/tests/*.test.mjs
+      - run: ruff check src tests properties
       - name: Check AlkaliProtein data and training scripts
         run: |
           ruff check --select E9,F datasets/alkaliprotein

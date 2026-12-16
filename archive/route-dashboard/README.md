@@ -11,7 +11,7 @@
 python3 -m http.server 4173
 ```
 
-打开 `http://127.0.0.1:4173/route-dashboard/`。不要直接双击 `index.html`，浏览器的 `file://`
+打开 `http://127.0.0.1:4173/archive/route-dashboard/`。不要直接双击 `index.html`，浏览器的 `file://`
 安全策略会阻止读取 JSON。
 
 ## 更新一条 Route
@@ -24,8 +24,8 @@ python3 -m http.server 4173
 6. 使用 Node.js 22+ 做本地校验与单元测试：
 
 ```bash
-node route-dashboard/scripts/validate-data.mjs
-npm --prefix route-dashboard test
+node archive/route-dashboard/scripts/validate-data.mjs
+npm --prefix archive/route-dashboard test
 ```
 
 完整字段约束见 `data/route.schema.json`。新增 Route 时，同时更新 `data/routes/index.json`；当前项目

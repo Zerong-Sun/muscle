@@ -13,7 +13,7 @@
 
 项目暂定 primary task 为 `protein_binder`，迁移任务为 `motif_scaffolding`，首个湿实验为
 `enzyme_96_well`；该默认值只允许驱动工程 smoke 和数据整理，正式 benchmark 冻结前仍需负责人签字。
-机器可读版本见 [primary-task.yaml](../p0/experiments/primary-task.yaml)。
+机器可读版本见 [primary-task.yaml](../../p0/experiments/primary-task.yaml)。
 
 ## 1. 今晚已经完成、无需等 GPU 的事项
 

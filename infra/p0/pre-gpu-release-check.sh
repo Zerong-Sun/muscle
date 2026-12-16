@@ -21,11 +21,11 @@ if [[ ! -x .venv/bin/muscle-p0 ]]; then
   .venv/bin/pip install -e '.[dev]'
 fi
 
-.venv/bin/ruff check src tests
+.venv/bin/ruff check src tests properties
 .venv/bin/mypy src/muscle_p0
 .venv/bin/pytest --cov=muscle_p0 --cov-report=term-missing --cov-fail-under=80
-"$node_bin" route-dashboard/scripts/validate-data.mjs
-"$node_bin" --test route-dashboard/tests/*.test.mjs
+"$node_bin" archive/route-dashboard/scripts/validate-data.mjs
+"$node_bin" --test archive/route-dashboard/tests/*.test.mjs
 .venv/bin/muscle-p0 registry validate
 .venv/bin/muscle-p0 registry export-schema
 .venv/bin/muscle-p0 materials validate

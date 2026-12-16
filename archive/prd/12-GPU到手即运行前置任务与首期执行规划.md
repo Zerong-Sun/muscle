@@ -40,7 +40,7 @@
 | 数据与评估 | 部分完成 | Complexa + MotifBench 已固定并得到 74 conditions；还缺 426+ 经审计条件 |
 | 测试 | 本机通过 | Ruff、strict Mypy、53 项单测、81.05% 覆盖率；mock 只验证工程，不进入 Gate |
 
-模型源码验证证据见 [model-source-verification.json](../p0/evidence/model-source-verification.json)，完整获取目录见 [models.yaml](../p0/materials/models.yaml)。
+模型源码验证证据见 [model-source-verification.json](../../p0/evidence/model-source-verification.json)，完整获取目录见 [models.yaml](../../p0/materials/models.yaml)。
 
 ## 2. GPU 到手前必须完成的任务总表
 
@@ -217,7 +217,7 @@ muscle-p0 materials hash-checkpoint \
 /opt/muscle-adapter infer /work/input.json /work
 ```
 
-输出必须符合 [AdapterResult Schema](../p0/schemas/AdapterResult.schema.json)。把 checkpoint aggregate SHA、image RepoDigest、训练 cutoff 和许可 reviewer 写回 ModelCard；同一 image digest 同时写入 adapter spec。Tag `latest` 可以保留作人类标签，但真实运行只接受 `@sha256:`。
+输出必须符合 [AdapterResult Schema](../../p0/schemas/AdapterResult.schema.json)。把 checkpoint aggregate SHA、image RepoDigest、训练 cutoff 和许可 reviewer 写回 ModelCard；同一 image digest 同时写入 adapter spec。Tag `latest` 可以保留作人类标签，但真实运行只接受 `@sha256:`。
 
 ### Step 5：冻结 benchmark
 
@@ -411,16 +411,16 @@ Route 06：把真实实验写回下一轮 acquisition 和 calibration
 
 | 入口 | 用途 |
 |---|---|
-| [P0 README](../p0/README.md) | 命令总入口 |
-| [GPU handoff](../p0/runtime/README.md) | 用户需要提供的信息 |
-| [模型资料目录](../p0/materials/models.yaml) | 固定 repo、checkpoint、许可和硬件要求 |
-| [V100 wave 00](../p0/pilot/wave00-v100-interface.yaml) | 首个真实接口 wave |
-| [80GB wave 01](../p0/pilot/wave01-large-memory-smoke.yaml) | teacher/judge smoke |
-| [Repeatability wave 02](../p0/pilot/wave02-repeatability-throughput.yaml) | 吞吐、成本、边界 |
-| [Prepare script](../infra/p0/prepare-gpu-host.sh) | 主机一键准备 |
-| [First-wave script](../infra/p0/run-first-wave.sh) | 严格 preflight 后运行/恢复 |
-| [Terraform/Ansible](../infra/p0/README.md) | 腾讯云或已有主机部署 |
-| [Schema index](../p0/schemas/index.json) | 所有输入输出接口 |
+| [P0 README](../../p0/README.md) | 命令总入口 |
+| [GPU handoff](../../p0/runtime/README.md) | 用户需要提供的信息 |
+| [模型资料目录](../../p0/materials/models.yaml) | 固定 repo、checkpoint、许可和硬件要求 |
+| [V100 wave 00](../../p0/pilot/wave00-v100-interface.yaml) | 首个真实接口 wave |
+| [80GB wave 01](../../p0/pilot/wave01-large-memory-smoke.yaml) | teacher/judge smoke |
+| [Repeatability wave 02](../../p0/pilot/wave02-repeatability-throughput.yaml) | 吞吐、成本、边界 |
+| [Prepare script](../../infra/p0/prepare-gpu-host.sh) | 主机一键准备 |
+| [First-wave script](../../infra/p0/run-first-wave.sh) | 严格 preflight 后运行/恢复 |
+| [Terraform/Ansible](../../infra/p0/README.md) | 腾讯云或已有主机部署 |
+| [Schema index](../../p0/schemas/index.json) | 所有输入输出接口 |
 
 ## 10. 租 GPU 时需要发给 Codex 的最小信息
 

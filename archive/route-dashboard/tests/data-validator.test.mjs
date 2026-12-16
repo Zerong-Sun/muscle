@@ -11,10 +11,11 @@ const repoRoot = resolve(dashboardRoot, "..");
 
 async function fixture() {
   const root = await mkdtemp(join(tmpdir(), "muscle-route-validator-"));
-  const dashboard = join(root, "route-dashboard");
+  const dashboard = join(root, "archive", "route-dashboard");
   await cp(dashboardRoot, dashboard, { recursive: true });
-  for (const directory of ["p0", "routes", "prd", "literature"]) {
-    await symlink(join(repoRoot, directory), join(root, directory));
+  await symlink(resolve(repoRoot, "../p0"), join(root, "p0"));
+  for (const directory of [ "routes", "prd", "literature"]) {
+    await symlink(join(repoRoot, directory), join(root, "archive", directory));
   }
   return {
     root,

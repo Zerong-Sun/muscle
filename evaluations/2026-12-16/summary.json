@@ -1,0 +1,87 @@
+{
+  "chemical_domain_rows": 147,
+  "eligible_by_task": {
+    "column_dbc10": 27,
+    "enzyme_residual_activity_after_alkali": 62,
+    "enzyme_residual_activity_after_alkali_heat": 25,
+    "insulin_fibrillation_lag_vs_formulation_control": 1,
+    "insulin_other_related_substances_fraction": 2,
+    "reference_thermal_transition_shift_after_alkali": 1
+  },
+  "enzyme_residual_activity_after_alkali": {
+    "condition_baseline": {
+      "correct": 0,
+      "incorrect": 0,
+      "study_macro_concordance": 0.5,
+      "ties": 51
+    },
+    "distinct_pairs_within_context": 26,
+    "eligible_rows": 62,
+    "esm35_baseline": {
+      "correct": 20,
+      "incorrect": 31,
+      "study_macro_concordance": 0.50702,
+      "ties": 0
+    },
+    "exposure_duration_h": {
+      "repeated": 6,
+      "reversals": 0,
+      "separated_gaps": 3
+    },
+    "exposure_ph": {
+      "repeated": 8,
+      "reversals": 0,
+      "separated_gaps": 3
+    },
+    "exposure_temperature_c": {
+      "repeated": 0,
+      "reversals": 0,
+      "separated_gaps": 0
+    },
+    "matched_blocks": 14,
+    "ordered_strict_groups": 3,
+    "ordered_studies": 5,
+    "pair_condition_comparisons": 58,
+    "rows_in_matched_blocks": 45,
+    "strictly_ordered": 51
+  },
+  "enzyme_residual_activity_after_alkali_heat": {
+    "distinct_pairs_within_context": 34,
+    "eligible_rows": 25,
+    "exposure_duration_h": {
+      "repeated": 6,
+      "reversals": 0,
+      "separated_gaps": 0
+    },
+    "exposure_ph": {
+      "repeated": 0,
+      "reversals": 0,
+      "separated_gaps": 0
+    },
+    "exposure_temperature_c": {
+      "repeated": 0,
+      "reversals": 0,
+      "separated_gaps": 0
+    },
+    "matched_blocks": 4,
+    "ordered_studies": 2,
+    "pair_condition_comparisons": 46,
+    "rows_in_matched_blocks": 20,
+    "strictly_ordered": 27
+  },
+  "inputs_sha256": {
+    "constructs.csv": "b65832172f79b409ed656576c7933b32f2d7665f018adeadeb7c21034f778a19",
+    "heldout_predictions.csv": "fc5ec61baaaf7c897e94b29162f8542e0ebeb249785b4c43913223d2304dd713",
+    "observations.csv": "f671cddfb5d1b04a06c1a0127db0f4b39debdeee6c40a3e67b16d8ca1041d260",
+    "report.json": "e45d22203088beb312b864fb0d2a1ed5336b33256d69c1777d83a0f44550e9ae",
+    "split_manifest.csv": "f22b658e2cd944b95c99691d0487416d1a402a1eafadc9bb0acf37c76b21435b",
+    "views_manifest.json": "a598a5ec0055ae8c8eb84c9d38b98a212f2fc2a7449cbceda3287c050bd3b521"
+  },
+  "observations": 3942,
+  "ph_below_7_by_task": {
+    "lysate_soluble_tmt_relative_abundance_after_heat_ph": 16
+  },
+  "ph_below_7_eligible": 0,
+  "site_annotated_eligible": 0,
+  "site_annotated_rows": 142
+}

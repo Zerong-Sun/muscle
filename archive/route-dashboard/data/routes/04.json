@@ -104,7 +104,7 @@
       "title": "Trajectory 与恢复接口已版本化",
       "claim": "统一 TrajectoryRecord、artifact hash、attempt 持久化与 resume 已通过工程测试。",
       "source_label": "P0 验证报告",
-      "source_url": "../p0/evidence/verification-report.md",
+      "source_url": "../../p0/evidence/verification-report.md",
       "limitations": "未证明第三方模型真实输出可无损映射到统一 state。",
       "updated_at": "2026-08-31"
     },
@@ -126,7 +126,7 @@
       "title": "真实 trajectory 和 transfer 结果缺失",
       "claim": "尚无真实 GPU trajectory、AUC(t)、ECE(t) 或 held-out generator 增益。",
       "source_label": "Gate T",
-      "source_url": "../p0/evidence/gate-t.md",
+      "source_url": "../../p0/evidence/gate-t.md",
       "limitations": "必须先关闭模型权重、许可、镜像和 GPU Gate。",
       "updated_at": "2026-08-31"
     }

@@ -104,7 +104,7 @@
       "title": "七模型代码来源已冻结",
       "claim": "七个官方仓库已固定到 40 位 commit，并验证关键源码与许可证路径。",
       "source_label": "模型来源验证",
-      "source_url": "../p0/evidence/model-source-verification.json",
+      "source_url": "../../p0/evidence/model-source-verification.json",
       "limitations": "只证明代码 provenance；checkpoint、镜像、许可签字仍未冻结。",
       "updated_at": "2026-08-31"
     },
@@ -115,7 +115,7 @@
       "title": "统一控制面与 mock 链路",
       "claim": "schema、adapter contract、恢复、成本与 Gate 工程链路已通过测试。",
       "source_label": "P0 验证报告",
-      "source_url": "../p0/evidence/verification-report.md",
+      "source_url": "../../p0/evidence/verification-report.md",
       "limitations": "mock 不提供真实 GPU 吞吐、显存或科学效果证据。",
       "updated_at": "2026-08-31"
     },
@@ -126,7 +126,7 @@
       "title": "Competence routing 增量尚未验证",
       "claim": "尚无 matched-compute 实验证明 region×time routing 超过 best teacher 或平均 ensemble。",
       "source_label": "Gate T",
-      "source_url": "../p0/evidence/gate-t.md",
+      "source_url": "../../p0/evidence/gate-t.md",
       "limitations": "需要真实 teacher cache、冻结 benchmark 和 M0 ablation。",
       "updated_at": "2026-08-31"
     }
@@ -217,6 +217,6 @@
   "references": [
     { "label": "Route 03 PRD", "url": "../routes/03-teacher-distillation/PRD.md", "type": "prd" },
     { "label": "Teacher 注册表", "url": "../prd/08-Teacher模型与Baseline注册表.md", "type": "review" },
-    { "label": "模型材料目录", "url": "../p0/materials/models.yaml", "type": "code" }
+    { "label": "模型材料目录", "url": "../../p0/materials/models.yaml", "type": "code" }
   ]
 }

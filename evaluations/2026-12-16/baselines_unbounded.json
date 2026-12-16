@@ -1,0 +1,137 @@
+[
+  {
+    "snapshot": "local",
+    "task_id": "enzyme_residual_activity_after_alkali",
+    "rows": 62,
+    "groups": 5,
+    "mode": "condition",
+    "rank_weight": 0.1,
+    "metrics": {
+      "interval_mae": 39.35489646940085,
+      "order_agreement": 0.5,
+      "gap_interval_mae": 32.10473684210526,
+      "ordered_pairs": 51,
+      "studies_with_pairs": 5
+    }
+  },
+  {
+    "snapshot": "local",
+    "task_id": "enzyme_residual_activity_after_alkali",
+    "rows": 62,
+    "groups": 5,
+    "mode": "composition",
+    "rank_weight": 0.1,
+    "metrics": {
+      "interval_mae": 30.17012698109533,
+      "order_agreement": 0.6245614035087719,
+      "gap_interval_mae": 31.49109263293181,
+      "ordered_pairs": 51,
+      "studies_with_pairs": 5
+    }
+  },
+  {
+    "snapshot": "local",
+    "task_id": "enzyme_residual_activity_after_alkali",
+    "rows": 62,
+    "groups": 5,
+    "mode": "interaction",
+    "rank_weight": 0.1,
+    "metrics": {
+      "interval_mae": 23.124342549198033,
+      "order_agreement": 0.6134502923976608,
+      "gap_interval_mae": 31.791875496457457,
+      "ordered_pairs": 51,
+      "studies_with_pairs": 5
+    }
+  },
+  {
+    "snapshot": "local",
+    "task_id": "enzyme_residual_activity_after_alkali_heat",
+    "rows": 25,
+    "groups": 2,
+    "mode": "condition",
+    "rank_weight": 0.1,
+    "metrics": {
+      "interval_mae": 29.35844617902262,
+      "order_agreement": 0.5,
+      "gap_interval_mae": 17.923076923076923,
+      "ordered_pairs": 27,
+      "studies_with_pairs": 2
+    }
+  },
+  {
+    "snapshot": "local",
+    "task_id": "enzyme_residual_activity_after_alkali_heat",
+    "rows": 25,
+    "groups": 2,
+    "mode": "composition",
+    "rank_weight": 0.1,
+    "metrics": {
+      "interval_mae": 147.15943455569703,
+      "order_agreement": 0.75,
+      "gap_interval_mae": 16.70195264146477,
+      "ordered_pairs": 27,
+      "studies_with_pairs": 2
+    }
+  },
+  {
+    "snapshot": "local",
+    "task_id": "enzyme_residual_activity_after_alkali_heat",
+    "rows": 25,
+    "groups": 2,
+    "mode": "interaction",
+    "rank_weight": 0.1,
+    "metrics": {
+      "interval_mae": 260.9349988988212,
+      "order_agreement": 0.7307692307692308,
+      "gap_interval_mae": 16.565083533397797,
+      "ordered_pairs": 27,
+      "studies_with_pairs": 2
+    }
+  },
+  {
+    "snapshot": "hub",
+    "task_id": "enzyme_residual_activity_after_alkali",
+    "rows": 28,
+    "groups": 2,
+    "mode": "condition",
+    "rank_weight": 0.1,
+    "metrics": {
+      "interval_mae": 38.9656755149884,
+      "order_agreement": 0.5,
+      "gap_interval_mae": 23.944444444444443,
+      "ordered_pairs": 12,
+      "studies_with_pairs": 2
+    }
+  },
+  {
+    "snapshot": "hub",
+    "task_id": "enzyme_residual_activity_after_alkali",
+    "rows": 28,
+    "groups": 2,
+    "mode": "composition",
+    "rank_weight": 0.1,
+    "metrics": {
+      "interval_mae": 54.407947662492155,
+      "order_agreement": 0.5,
+      "gap_interval_mae": 23.944444444444443,
+      "ordered_pairs": 12,
+      "studies_with_pairs": 2
+    }
+  },
+  {
+    "snapshot": "hub",
+    "task_id": "enzyme_residual_activity_after_alkali",
+    "rows": 28,
+    "groups": 2,
+    "mode": "interaction",
+    "rank_weight": 0.1,
+    "metrics": {
+      "interval_mae": 73.07635216381217,
+      "order_agreement": 0.9444444444444444,
+      "gap_interval_mae": 23.88348578819807,
+      "ordered_pairs": 12,
+      "studies_with_pairs": 2
+    }
+  }
+]
