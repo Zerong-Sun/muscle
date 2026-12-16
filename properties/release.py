@@ -10,7 +10,9 @@ import duckdb
 from .database import RELEASE, Assay, build, digest
 
 
-def package(source, output, thermal=None):
+def package(source, output, thermal=None, catalog=None):
+    if catalog and not thermal:
+        raise ValueError("v0.4 requires the v0.3 input")
     if digest(source / "manifest.json") != RELEASE:
         raise ValueError("Not the reviewed AlkaliProtein release")
     output.mkdir(parents=True, exist_ok=False)
@@ -23,6 +25,12 @@ def package(source, output, thermal=None):
 
         with duckdb.connect(str(database)) as db:
             load(db, thermal)
+            if catalog:
+                from .catalog import extend
+
+                extend(db, catalog)
+                for name in ("stability", "literature_readouts", "multi_ph"):
+                    db.table(name).write_parquet(str(data / f"{name}.parquet"))
             db.table("thermal").write_parquet(str(data / "thermal.parquet"))
     with duckdb.connect(str(database), read_only=True) as db:
         if db.execute("""SELECT count(*) FROM evidence WHERE
@@ -66,6 +74,20 @@ def package(source, output, thermal=None):
 ΔTm 与处理后残活分开评估。GitHub 复核和其他本地配对资料未上传。""",
             )
         )
+    if catalog:
+        path = output / "README.md"
+        configs = "".join(
+            f"- config_name: {name}\n  data_files:\n  - split: inventory\n"
+            f"    path: data/{name}.parquet\n"
+            for name in ("stability", "literature_readouts", "multi_ph")
+        )
+        card = path.read_text().replace(
+            "---\n\n# Muscle Properties · v0.3.0",
+            configs
+            + "---\n\n# Muscle Properties · v0.4.0\n\n"
+            + Path(__file__).with_name("catalog_card.md").read_text(),
+        )
+        path.write_text(card)
     files = sorted(p for p in output.rglob("*") if p.is_file())
     (output / "SHA256SUMS").write_text(
         "".join(f"{digest(p)}  {p.relative_to(output)}\n" for p in files)
@@ -77,5 +99,6 @@ if __name__ == "__main__":
     parser.add_argument("source", type=Path)
     parser.add_argument("output", type=Path)
     parser.add_argument("--thermal", type=Path)
+    parser.add_argument("--catalog", type=Path)
     args = parser.parse_args()
-    package(args.source, args.output, args.thermal)
+    package(args.source, args.output, args.thermal, args.catalog)

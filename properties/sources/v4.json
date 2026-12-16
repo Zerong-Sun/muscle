@@ -1,0 +1,15 @@
+{
+  "raw/data/subsets/mutation_ddg/test.parquet": "d776b34f375bdd9e31f83c6954853f31e32a453f8eed2462b3d19d34b25570fb",
+  "raw/data/subsets/mutation_ddg/train.parquet": "90553e511bfe8a8853a1cea8f06e1f6e73661aad1019cea6e63a215c075ecc1c",
+  "raw/data/subsets/mutation_ddg/validation.parquet": "845481ce7651595931964ba118bf03766da0daa6ed6571345002d2ebed0e3d47",
+  "raw/data/subsets/mutation_dg/test.parquet": "7a425d6e686b342b7950c082db65b0a8458c9af9b4dca2b6a08d020012f17a87",
+  "raw/data/subsets/mutation_dg/train.parquet": "64e3afeec24ec7b620c434dabeab756d574b90b96154eec3f3b8ba34cdcaa4c6",
+  "raw/data/subsets/mutation_dg/validation.parquet": "adb5c796ee90f911b57227e37edc1eb2678bd3866fbc328efaabbe773c9321df",
+  "raw/data/subsets/mutation_tm/test.parquet": "ffe1359e0963bfee679f2479f1bd2f353d1ebd89895a83ca511fdd5dec0bbf41",
+  "raw/data/subsets/mutation_tm/train.parquet": "f214bcbd54feabcf4c710099f642a860212927dae345281a38663a6cea7ff2dc",
+  "raw/data/subsets/mutation_tm/validation.parquet": "70038b7d8be835462177a51cc807e64df9edbc8e42fafd2ca039e1aa42f898b3",
+  "11880144.xml": "63c393763a413cfe80676ec9f6b259f21e5ce4dd5d04f914c623b1ff18740f84",
+  "12472202.xml": "9b062c393fec6d1bb990a95cd6c30b9944543047cc88e0eca425a53bd3e86977",
+  "6748611.xml": "24d948285fa82c71c08d5b782d687ab21ff83bb54cf991b10b8d6ad684ea046f",
+  "9519010.xml": "143bbef7d24f5fa67047d6aa52d026d82ba37d9ac12dc4a7706958a9f58c14d1"
+}
