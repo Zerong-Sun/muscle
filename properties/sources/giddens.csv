@@ -1,0 +1,16 @@
+sample,environment,h2o2_pct,hours,temp_c,met101_y,f_peptide_y,text_pct
+NISTmAb Bex,Bex,0,,,217,18,
+NISTmAb Ctrl,Ctrl,0,32,25,213,17,
+0.3 %Nox0.5hr,Nox,0.3,0.5,25,208,28,94.6
+0.3 %Nox1hr,Nox,0.3,1,25,198,33,
+0.3 %Nox2hr,Nox,0.3,2,25,164,38,
+0.3 %Nox4hr,Nox,0.3,4,25,137,46,
+0.3 %Nox6hr,Nox,0.3,6,25,109,54,
+0.3 %Nox8hr,Nox,0.3,8,25,83,64,
+0.3 %Nox16hr,Nox,0.3,16,25,14,89,
+0.3 %Nox32hr,Nox,0.3,32,25,10,104,53.7
+0.3 %CPA2hr,CPA,0.3,2,,77,52,
+0.3 %CPA4hr,CPA,0.3,4,,63,69,
+0.3 %CPA6hr,CPA,0.3,6,,37,77,
+0.0375 %CPA16hr,CPA,0.0375,16,,105,45,
+3 %CPA1hr,CPA,3,1,,29,84,
