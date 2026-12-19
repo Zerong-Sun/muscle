@@ -65,9 +65,30 @@ def test_raw_and_old_targets():
     }
 
 
+def published_sources(cases):
+    labels = {r["pmcid"]: r["category"] for r in data("groups")}
+    assert set(labels) == {r["pmcid"] for r in cases}
+    assert labels == {"PMC" + i: b for b, ids in audit.BUCKETS.items() for i in ids.split()}
+    edges = data("edges")
+    for edge in edges:
+        assert {edge["pmcid"], edge["other"]} <= labels.keys()
+        for key in ("n_same_names", "parent_flag"):
+            edge[key] = int(edge[key])
+    return labels, edges
+
+
+@pytest.mark.skipif(
+    not (audit.ROOT / "outputs/properties/v6/documents").exists(),
+    reason="local article archive required",
+)
+def test_published_sources_match_articles():
+    cases = audit.all_cases()
+    assert audit.sources(cases) == published_sources(cases)
+
+
 def test_graph_and_component_holdout():
     cases = audit.all_cases()
-    labels, edges = audit.sources(cases)
+    labels, edges = published_sources(cases)
     folds = data("folds")
     assert Counter(r["scheme"] for r in folds) == {
         "paper": 29,
@@ -108,7 +129,7 @@ def test_weighted_absolute_error_solution():
 
 def test_external_outcomes_cannot_change_predictions():
     cases = audit.all_cases()
-    labels, edges = audit.sources(cases)
+    labels, edges = published_sources(cases)
     changed = [dict(r, y=-99) if r["batch"] == "v10" else r for r in cases]
     result, folds = audit.evaluate(changed, labels, edges)
     assert len(result) == 3332
