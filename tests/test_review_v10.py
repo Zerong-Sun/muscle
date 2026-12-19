@@ -136,8 +136,11 @@ def test_external_outcomes_cannot_change_predictions():
     assert len(folds) == 64
     for actual, saved in zip(result, data("predictions"), strict=True):
         assert actual["case_id"] == saved["case_id"]
-        assert actual["predicted"] == float(saved["predicted"])
-        assert (actual["observed"] != float(saved["observed"])) == (actual["scheme"] == "new")
+        assert actual["predicted"] == pytest.approx(float(saved["predicted"]), abs=1e-12, rel=0)
+        if actual["scheme"] == "new":
+            assert actual["observed"] == -99
+        else:
+            assert actual["observed"] == pytest.approx(float(saved["observed"]), abs=1e-12, rel=0)
 
 
 def test_uncertainty_and_scores():

@@ -32,7 +32,10 @@ def load(name):
 
 def test_training_only():
     fitted = freeze.freeze()
-    assert fitted == json.loads((room.REPORT / "frozen.json").read_text())
+    expected = json.loads((room.REPORT / "frozen.json").read_text())
+    # Linear algebra backends can differ in the last few digits.
+    expected["history"] = pytest.approx(expected["history"], abs=1e-12, rel=0)
+    assert fitted == expected
     assert fitted["history"]["increment"] == pytest.approx(-13.1761904)
     assert len(fitted["training_papers"]) == 10
     reserved = {
