@@ -1,0 +1,15 @@
+pmcid,material,series,temperature_c,assay,time_day,value_pct,quality,locator
+PMC7132411,pembrolizumab,5C,5,competitive ELISA,0,96,reported,Table 3 r3 c2 D0
+PMC7132411,pembrolizumab,5C,5,competitive ELISA,1,89,reported,Table 3 r3 c3 D1
+PMC7132411,pembrolizumab,5C,5,competitive ELISA,2,,untested,Table 3 r3 c4 D2
+PMC7132411,pembrolizumab,5C,5,competitive ELISA,3,,untested,Table 3 r3 c4 D3
+PMC7132411,pembrolizumab,5C,5,competitive ELISA,4,,untested,Table 3 r3 c4 D4
+PMC7132411,pembrolizumab,5C,5,competitive ELISA,7,101,reported,Table 3 r3 c5 D7
+PMC7132411,pembrolizumab,5C,5,competitive ELISA,14,97,reported,Table 3 r3 c6 D14
+PMC7132411,pembrolizumab,20C,20,competitive ELISA,0,98,reported,Table 3 r6 c2 D0
+PMC7132411,pembrolizumab,20C,20,competitive ELISA,1,105,reported,Table 3 r6 c3 D1
+PMC7132411,pembrolizumab,20C,20,competitive ELISA,2,,untested,Table 3 r6 c4 D2
+PMC7132411,pembrolizumab,20C,20,competitive ELISA,3,,untested,Table 3 r6 c4 D3
+PMC7132411,pembrolizumab,20C,20,competitive ELISA,4,,untested,Table 3 r6 c4 D4
+PMC7132411,pembrolizumab,20C,20,competitive ELISA,7,98,reported,Table 3 r6 c5 D7
+PMC7132411,pembrolizumab,20C,20,competitive ELISA,14,,untested,Table 3 r6 c6 D14

@@ -1,0 +1,9 @@
+pmcid,locator,marker,time_min,x_px,y_px,zero_y_px,hundred_y_px,residual_pct,readout_3px_pp,source_phrase,review_note_zh,quality,source_sha256
+PMC6556019,"Fig 3c, body p13",blue square,30,101,346,561,336,95.6,1.33,65 °C for 12 h,两图均标60度，温度归属不清。,quarantine,c7855abf96e666234a75381c84bb9dd812312e3e963623efda8afb0750921f2a
+PMC6556019,"Fig 3d, body p13",blue square,30,510,401,559,335,70.5,1.34,65 °C for 12 h,两图均标60度，温度归属不清。,quarantine,c7855abf96e666234a75381c84bb9dd812312e3e963623efda8afb0750921f2a
+PMC11438973,"Fig 8, body p26",red open circle,360,179,514,549,101,7.8,0.67,80% decrease at 6 h,正文对应剩余约20%，图读约8%。,quarantine,d1550887f62eb466b40022cc0aa99c80a9abd32792125830bd1dcc99e062eeca
+PMC11438973,"Fig 8, body p26",red filled circle,4320,672,127,549,101,94.2,0.67,96 h,横轴按图约72小时，正文称96小时。,quarantine,d1550887f62eb466b40022cc0aa99c80a9abd32792125830bd1dcc99e062eeca
+PMC11277018,"Fig 3B, body p13",blue circle,240,688,131,225,116,86.2,2.75,75% after 4 h,正文数值接近误差棒下端，低于点中心。,quarantine,16bb8f01216946b5679fa6dab4b8009abcea4f56972cf8ab4ddfb461c91e0b45
+PMC3462767,"Fig 3, body p12",black square,10,187,334,361,15,7.8,0.87,about 95% of the original,正文称剩余约95%，与图不符。,quarantine,0ef0eb4c6d44fa7b2c08e0a89d6295fc8a1e135e3472a693ab73b3eda86c64a2
+PMC11156721,"Fig 2b, body p26",black circle,0,950,251,537,148,73.5,0.77,retained 80%,起点远低于100%。,quarantine,03dfa85bbfec1003dcdfbcfe2b05cb092ee9dc2fe9569199779da035595edb57
+PMC11156721,"Fig 2b, body p26",black circle,240,1572,189,537,148,89.5,0.77,retained 80%,末点与正文概述有差异。,quarantine,03dfa85bbfec1003dcdfbcfe2b05cb092ee9dc2fe9569199779da035595edb57

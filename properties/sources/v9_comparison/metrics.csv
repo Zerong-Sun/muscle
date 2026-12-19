@@ -1,0 +1,59 @@
+pmcid,scope,source,endpoint,n,pearson,spearman
+PMC7114132,measurement,final_Tm,raw_T50,51,0.55078483,0.434031
+PMC7114132,measurement,raw_tm,raw_T50,51,0.57651477,0.48276955
+PMC7114132,measurement,final_dTm,final_ddG,51,-0.75942939,-0.76289593
+PMC7114132,measurement,final_Tm,raw_tm,51,0.9266831,0.95438914
+PMC7114132,available,Rosetta total,final_dTm,51,-0.16575111,-0.21095023
+PMC7114132,available,Rosetta total,raw_T50,51,-0.14946572,-0.19273674
+PMC7114132,available,Rosetta total,final_ddG,51,0.14988677,0.08552036
+PMC7114132,available,FoldX total energy,final_dTm,51,-0.3203599,-0.32633484
+PMC7114132,available,FoldX total energy,raw_T50,51,-0.20707296,-0.14114719
+PMC7114132,available,FoldX total energy,final_ddG,51,0.38187942,0.3439819
+PMC7114132,available,DeepDDG,final_dTm,51,-0.1494052,-0.13507093
+PMC7114132,available,DeepDDG,raw_T50,51,-0.08612018,-0.03109019
+PMC7114132,available,DeepDDG,final_ddG,51,0.20762354,0.27629584
+PMC7114132,available,Automute dTm,final_dTm,50,0.01560585,0.01330196
+PMC7114132,available,Automute dTm,raw_T50,50,0.10849797,0.12871002
+PMC7114132,available,Automute dTm,final_ddG,50,-0.04271433,-0.01733577
+PMC7114132,available,Automute ddg,final_dTm,50,0.14517685,0.08266289
+PMC7114132,available,Automute ddg,raw_T50,50,-0.0098418,-0.04779633
+PMC7114132,available,Automute ddg,final_ddG,50,-0.13713148,-0.04606259
+PMC7114132,available,Hotmusic dTm,final_dTm,51,0.10007495,0.11805964
+PMC7114132,available,Hotmusic dTm,raw_T50,51,0.07092096,0.0781798
+PMC7114132,available,Hotmusic dTm,final_ddG,51,-0.12991599,-0.05692565
+PMC7114132,available,SDM ddg,final_dTm,51,0.01384337,0.04701783
+PMC7114132,available,SDM ddg,raw_T50,51,0.20174419,0.21479487
+PMC7114132,available,SDM ddg,final_ddG,51,-0.14741977,-0.08027876
+PMC7114132,available,PopMusic ddg,final_dTm,51,-0.12239679,-0.16815621
+PMC7114132,available,PopMusic ddg,raw_T50,51,-0.02122792,-0.06684468
+PMC7114132,available,PopMusic ddg,final_ddG,51,0.16015449,0.10751861
+PMC7114132,available,Elaspic ddg,final_dTm,51,-0.17167538,-0.18081448
+PMC7114132,available,Elaspic ddg,raw_T50,51,-0.1630431,-0.1264849
+PMC7114132,available,Elaspic ddg,final_ddG,51,0.24654648,0.23221719
+PMC7114132,common,Rosetta total,final_dTm,50,-0.16571936,-0.2107563
+PMC7114132,common,Rosetta total,raw_T50,50,-0.14984763,-0.19665754
+PMC7114132,common,Rosetta total,final_ddG,50,0.15516163,0.09032413
+PMC7114132,common,FoldX total energy,final_dTm,50,-0.32304776,-0.32830732
+PMC7114132,common,FoldX total energy,raw_T50,50,-0.20843638,-0.14642463
+PMC7114132,common,FoldX total energy,final_ddG,50,0.37855272,0.34252101
+PMC7114132,common,DeepDDG,final_dTm,50,-0.14973407,-0.13757833
+PMC7114132,common,DeepDDG,raw_T50,50,-0.08667895,-0.02895906
+PMC7114132,common,DeepDDG,final_ddG,50,0.21701791,0.2872578
+PMC7114132,common,Automute dTm,final_dTm,50,0.01560585,0.01330196
+PMC7114132,common,Automute dTm,raw_T50,50,0.10849797,0.12871002
+PMC7114132,common,Automute dTm,final_ddG,50,-0.04271433,-0.01733577
+PMC7114132,common,Automute ddg,final_dTm,50,0.14517685,0.08266289
+PMC7114132,common,Automute ddg,raw_T50,50,-0.0098418,-0.04779633
+PMC7114132,common,Automute ddg,final_ddG,50,-0.13713148,-0.04606259
+PMC7114132,common,Hotmusic dTm,final_dTm,50,0.1023203,0.1174126
+PMC7114132,common,Hotmusic dTm,raw_T50,50,0.07192715,0.07931515
+PMC7114132,common,Hotmusic dTm,final_ddG,50,-0.12293376,-0.05042259
+PMC7114132,common,SDM ddg,final_dTm,50,0.01376467,0.04975268
+PMC7114132,common,SDM ddg,raw_T50,50,0.20174376,0.21713654
+PMC7114132,common,SDM ddg,final_ddG,50,-0.14831212,-0.090717
+PMC7114132,common,PopMusic ddg,final_dTm,50,-0.12747754,-0.16961606
+PMC7114132,common,PopMusic ddg,raw_T50,50,-0.02210054,-0.06786255
+PMC7114132,common,PopMusic ddg,final_ddG,50,0.1513561,0.09518093
+PMC7114132,common,Elaspic ddg,final_dTm,50,-0.17402739,-0.18002401
+PMC7114132,common,Elaspic ddg,raw_T50,50,-0.16455835,-0.13216155
+PMC7114132,common,Elaspic ddg,final_ddG,50,0.24163513,0.22112845

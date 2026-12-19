@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="800" viewBox="0 0 800 400" role="img" aria-labelledby="title desc">
+<title id="title">新方法相对旧温差公式的平均绝对误差差值</title>
+<desc id="desc">左侧代表新方法误差更小。五组重抽区间均包含零，新增四篇不画区间。</desc>
+<style>text{font-family:"PingFang SC","Noto Sans CJK SC",sans-serif;fill:#242633;font-size:16px;font-variant-numeric:tabular-nums}.muted{font-size:14px;fill:#565E72}.head{font-family:Songti SC,"Source Han Serif SC",serif;font-weight:600;font-size:24px}</style>
+<rect width="800" height="400" fill="#F5F6F9"/>
+<text x="22" y="37" class="head">换一批论文，误差优势会改变方向</text>
+<text x="22" y="67" class="muted">平均绝对误差差值（自然对数）</text>
+<text x="295" y="67" class="muted">← 新方法误差更小</text><text x="502" y="67" class="muted">旧公式误差更小 →</text>
+<text x="766" y="67" text-anchor="end" class="muted">差值</text>
+<path d="M270.8 82V328" stroke="#BDC1CD" stroke-width="0.7"/><text x="270.8" y="352" text-anchor="middle" class="muted">-0.6</text>
+<path d="M339.2 82V328" stroke="#BDC1CD" stroke-width="0.7"/><text x="339.2" y="352" text-anchor="middle" class="muted">-0.4</text>
+<path d="M407.6 82V328" stroke="#BDC1CD" stroke-width="0.7"/><text x="407.6" y="352" text-anchor="middle" class="muted">-0.2</text>
+<path d="M476 82V328" stroke="#565E72" stroke-width="1.3"/><text x="476" y="352" text-anchor="middle" class="muted">0</text>
+<path d="M544.4 82V328" stroke="#BDC1CD" stroke-width="0.7"/><text x="544.4" y="352" text-anchor="middle" class="muted">+0.2</text>
+<path d="M612.8 82V328" stroke="#BDC1CD" stroke-width="0.7"/><text x="612.8" y="352" text-anchor="middle" class="muted">+0.4</text>
+<text x="22" y="106">逐篇留出</text><text x="199" y="106" text-anchor="end" class="muted">29 篇</text><text x="766" y="106" text-anchor="end">-0.024</text>
+<path d="M388.2844472252219 101H533.432121266854" stroke="#565E72" stroke-width="2.5" stroke-linecap="round"/>
+<circle cx="467.7060593843054" cy="101" r="5.2" fill="#A6473B" stroke="#F5F6F9" stroke-width="1"/>
+<text x="22" y="147">按来源留出</text><text x="199" y="147" text-anchor="end" class="muted">29 篇</text><text x="766" y="147" text-anchor="end">-0.031</text>
+<path d="M387.7466424566948 142H531.2091280141148" stroke="#565E72" stroke-width="2.5" stroke-linecap="round"/>
+<circle cx="465.41284450072556" cy="142" r="5.2" fill="#A6473B" stroke="#F5F6F9" stroke-width="1"/>
+<text x="22" y="188">按大类留出</text><text x="199" y="188" text-anchor="end" class="muted">29 篇</text><text x="766" y="188" text-anchor="end">-0.011</text>
+<path d="M382.2800653515342 183H543.1441803627553" stroke="#565E72" stroke-width="2.5" stroke-linecap="round"/>
+<circle cx="472.39523457615155" cy="183" r="5.2" fill="#A6473B" stroke="#F5F6F9" stroke-width="1"/>
+<text x="22" y="229">重放 v0.8</text><text x="199" y="229" text-anchor="end" class="muted">9 篇</text><text x="766" y="229" text-anchor="end">+0.187</text>
+<path d="M452.30924545410085 224H645.7831867250152" stroke="#565E72" stroke-width="2.5" stroke-linecap="round"/>
+<circle cx="540.0221709993776" cy="224" r="5.2" fill="#A6473B" stroke="#F5F6F9" stroke-width="1"/>
+<text x="22" y="270">重放 v0.9</text><text x="199" y="270" text-anchor="end" class="muted">11 篇</text><text x="766" y="270" text-anchor="end">-0.254</text>
+<path d="M265.03964885216186 265H489.896018503963" stroke="#565E72" stroke-width="2.5" stroke-linecap="round"/>
+<circle cx="389.28870705089395" cy="265" r="5.2" fill="#A6473B" stroke="#F5F6F9" stroke-width="1"/>
+<text x="22" y="311">新增论文</text><text x="199" y="311" text-anchor="end" class="muted">4 篇</text><text x="766" y="311" text-anchor="end">+0.133</text>
+<circle cx="521.4218337637484" cy="306" r="5.2" fill="#A6473B" stroke="#F5F6F9" stroke-width="1"/>
+<text x="22" y="382" class="muted">横线为按关联来源重抽的 95% 区间。新增仅 4 篇，只显示点估计。来源为 contrasts.csv。</text></svg>

@@ -1,0 +1,80 @@
+pmcid,doi,arm_id,material,arm,role,condition,ph,temperature_c,duration_h,linkage,quality,note_zh
+PMC11435379,10.3390/pharmaceutics16091222,PMC11435379|cetuximab|40 °C,cetuximab,40 °C,treated,heat40,,40,1,same_arm,reported,5 mg/mL
+PMC11435379,10.3390/pharmaceutics16091222,PMC11435379|cetuximab|60 °C,cetuximab,60 °C,treated,heat60,,60,1,same_arm,reported,5 mg/mL
+PMC11435379,10.3390/pharmaceutics16091222,PMC11435379|cetuximab|1 FTC,cetuximab,1 FTC,treated,ft1,,,,same_arm,reported,5 mg/mL，室温至 −20 °C
+PMC11435379,10.3390/pharmaceutics16091222,PMC11435379|cetuximab|3 FTC,cetuximab,3 FTC,treated,ft3,,,,same_arm,reported,5 mg/mL，室温至 −20 °C
+PMC11435379,10.3390/pharmaceutics16091222,PMC11435379|cetuximab|Agitation 24 h,cetuximab,Agitation 24 h,treated,shake24,,,24,same_arm,reported,5 mg/mL，300 rpm
+PMC11435379,10.3390/pharmaceutics16091222,PMC11435379|cetuximab|Accelerated Light 24 h,cetuximab,Accelerated Light 24 h,treated,light24,,,24,same_arm,reported,5 mg/mL，250 W/m²
+PMC11435379,10.3390/pharmaceutics16091222,PMC11435379|cetuximab|Daylight 24 h,cetuximab,Daylight 24 h,treated,daylight24,,,24,same_arm,reported,5 mg/mL，10 至 31 °C
+PMC9025134,10.3390/pharmaceutics14040692,PMC9025134|nivolumab|40 °C 1 h,nivolumab,40 °C 1 h,treated,heat40,,40,1,same_arm,reported,10 mg/mL
+PMC9025134,10.3390/pharmaceutics14040692,PMC9025134|nivolumab|60 °C 1 h,nivolumab,60 °C 1 h,treated,heat60,,60,1,same_arm,reported,10 mg/mL
+PMC9025134,10.3390/pharmaceutics14040692,PMC9025134|nivolumab|FTC 1,nivolumab,FTC 1,treated,ft1,,,,same_arm,reported,10 mg/mL，室温至 −20 °C
+PMC9025134,10.3390/pharmaceutics14040692,PMC9025134|nivolumab|FTC 5,nivolumab,FTC 5,treated,ft5,,,,same_arm,reported,10 mg/mL，室温至 −20 °C
+PMC9025134,10.3390/pharmaceutics14040692,PMC9025134|nivolumab|Agitation 24 h,nivolumab,Agitation 24 h,treated,shake24,,,24,same_arm,reported,10 mg/mL，300 rpm
+PMC9025134,10.3390/pharmaceutics14040692,PMC9025134|nivolumab|Light stress 24 h,nivolumab,Light stress 24 h,treated,light24,,,24,same_arm,reported,10 mg/mL，250 W/m²
+PMC9025134,10.3390/pharmaceutics14040692,PMC9025134|nivolumab|NaCl,nivolumab,NaCl,treated,salt,,,,same_arm,reported,2 mg/mL，1.5 M NaCl
+PMC6290686,10.1007/s11095-018-2545-8,PMC6290686|mAb1|AAPH Oxidized,mAb1,AAPH Oxidized,treated,oxidation,,,120,same_arm,reported,室温，未给数值
+PMC6290686,10.1007/s11095-018-2545-8,PMC6290686|mAb4|AAPH Oxidized,mAb4,AAPH Oxidized,treated,oxidation,,,480,fraction_review,fraction_uncertain,室温，图 1c 记录分离富集，肽图和 SPR 是否均取同一分离部分待核实
+PMC5098445,10.1080/19420862.2016.1231277,PMC5098445|AK18|untreated,AK18,untreated,reference,reference,,,,same_arm,reported,XGFR，表 3 KD 与表 4 修饰肽。缺测及不适用不填零
+PMC5098445,10.1080/19420862.2016.1231277,PMC5098445|AK18|oxidized,AK18,oxidized,treated,oxidation,5,40,24,one_sided,kd_not_determined,XGFR，表 3 KD 与表 4 修饰肽。缺测及不适用不填零
+PMC5098445,10.1080/19420862.2016.1231277,PMC5098445|L31D11|untreated,L31D11,untreated,reference,reference,,,,same_arm,reported,XGFR，表 3 KD 与表 4 修饰肽。缺测及不适用不填零
+PMC5098445,10.1080/19420862.2016.1231277,PMC5098445|L31D11|oxidized,L31D11,oxidized,treated,oxidation,5,40,24,same_arm,reported,XGFR，表 3 KD 与表 4 修饰肽。缺测及不适用不填零
+PMC5098445,10.1080/19420862.2016.1231277,PMC5098445|F13B5|untreated,F13B5,untreated,reference,reference,,,,one_sided,site_not_applicable,XGFR，表 3 KD 与表 4 修饰肽。缺测及不适用不填零
+PMC5098445,10.1080/19420862.2016.1231277,PMC5098445|F13B5|oxidized,F13B5,oxidized,treated,oxidation,5,40,24,one_sided,site_not_applicable,XGFR，表 3 KD 与表 4 修饰肽。缺测及不适用不填零
+PMC11225922,10.1080/19420862.2024.2374607,PMC11225922|mAb-A|pH 5.5/40ºC 2 Weeks,mAb-A,pH 5.5/40ºC 2 Weeks,treated,accelerated,5.5,40,336,same_arm,reported,处理组匹配，未逐次配对。按补充原表相对活性列取均值。
+PMC11225922,10.1080/19420862.2024.2374607,PMC11225922|mAb-A|pH 5.5/40ºC 4 Weeks,mAb-A,pH 5.5/40ºC 4 Weeks,treated,accelerated,5.5,40,672,same_arm,reported,处理组匹配，未逐次配对。按补充原表相对活性列取均值。
+PMC11225922,10.1080/19420862.2024.2374607,PMC11225922|mAb-A|pH 5.5/40ºC Initial,mAb-A,pH 5.5/40ºC Initial,reference,accelerated,5.5,,0,same_arm,reported,处理组匹配，未逐次配对。按补充原表相对活性列取均值。
+PMC11225922,10.1080/19420862.2024.2374607,PMC11225922|mAb-A|pH 7.4/40ºC 2 Weeks,mAb-A,pH 7.4/40ºC 2 Weeks,treated,accelerated,7.4,40,336,same_arm,reported,处理组匹配，未逐次配对。按补充原表相对活性列取均值。
+PMC11225922,10.1080/19420862.2024.2374607,PMC11225922|mAb-A|pH 7.4/40ºC 4 Weeks,mAb-A,pH 7.4/40ºC 4 Weeks,treated,accelerated,7.4,40,672,same_arm,reported,处理组匹配，未逐次配对。按补充原表相对活性列取均值。
+PMC11225922,10.1080/19420862.2024.2374607,PMC11225922|mAb-A|pH 7.4/40ºC Initial,mAb-A,pH 7.4/40ºC Initial,reference,accelerated,7.4,,0,same_arm,reported,处理组匹配，未逐次配对。按补充原表相对活性列取均值。
+PMC11225922,10.1080/19420862.2024.2374607,PMC11225922|mAb-B|pH 6.0/40ºC 1 Week,mAb-B,pH 6.0/40ºC 1 Week,treated,accelerated,6.0,40,168,same_arm,reported,处理组匹配，未逐次配对。按补充原表相对活性列取均值。
+PMC11225922,10.1080/19420862.2024.2374607,PMC11225922|mAb-B|pH 6.0/40ºC 2 Weeks,mAb-B,pH 6.0/40ºC 2 Weeks,treated,accelerated,6.0,40,336,same_arm,reported,处理组匹配，未逐次配对。按补充原表相对活性列取均值。
+PMC11225922,10.1080/19420862.2024.2374607,PMC11225922|mAb-B|pH 6.0/40ºC Initial,mAb-B,pH 6.0/40ºC Initial,reference,accelerated,6.0,,0,same_arm,reported,处理组匹配，未逐次配对。按补充原表相对活性列取均值。
+PMC11225922,10.1080/19420862.2024.2374607,PMC11225922|mAb-B|pH 7.4/40ºC 1 Week,mAb-B,pH 7.4/40ºC 1 Week,treated,accelerated,7.4,40,168,same_arm,reported,处理组匹配，未逐次配对。按补充原表相对活性列取均值。
+PMC11225922,10.1080/19420862.2024.2374607,PMC11225922|mAb-B|pH 7.4/40ºC 2 Weeks,mAb-B,pH 7.4/40ºC 2 Weeks,treated,accelerated,7.4,40,336,same_arm,reported,处理组匹配，未逐次配对。按补充原表相对活性列取均值。
+PMC11225922,10.1080/19420862.2024.2374607,PMC11225922|mAb-B|pH 7.4/40ºC Initial,mAb-B,pH 7.4/40ºC Initial,reference,accelerated,7.4,,0,same_arm,reported,处理组匹配，未逐次配对。按补充原表相对活性列取均值。
+PMC11225922,10.1080/19420862.2024.2374607,PMC11225922|mAb-C|pH 5.5/40ºC 2 Weeks,mAb-C,pH 5.5/40ºC 2 Weeks,treated,accelerated,5.5,40,336,same_arm,reported,处理组匹配，未逐次配对。按补充原表相对活性列取均值。
+PMC11225922,10.1080/19420862.2024.2374607,PMC11225922|mAb-C|pH 5.5/40ºC 4 Weeks,mAb-C,pH 5.5/40ºC 4 Weeks,treated,accelerated,5.5,40,672,same_arm,reported,处理组匹配，未逐次配对。按补充原表相对活性列取均值。
+PMC11225922,10.1080/19420862.2024.2374607,PMC11225922|mAb-C|pH 5.5/40ºC Initial,mAb-C,pH 5.5/40ºC Initial,reference,accelerated,5.5,,0,same_arm,reported,处理组匹配，未逐次配对。按补充原表相对活性列取均值。
+PMC11225922,10.1080/19420862.2024.2374607,PMC11225922|mAb-D|pH 5.5/40ºC 2 Weeks,mAb-D,pH 5.5/40ºC 2 Weeks,treated,accelerated,5.5,40,336,same_arm,reported,处理组匹配，未逐次配对。按补充原表相对活性列取均值。
+PMC11225922,10.1080/19420862.2024.2374607,PMC11225922|mAb-D|pH 5.5/40ºC 4 Weeks,mAb-D,pH 5.5/40ºC 4 Weeks,treated,accelerated,5.5,40,672,same_arm,reported,处理组匹配，未逐次配对。按补充原表相对活性列取均值。
+PMC11225922,10.1080/19420862.2024.2374607,PMC11225922|mAb-D|pH 5.5/40ºC Initial,mAb-D,pH 5.5/40ºC Initial,reference,accelerated,5.5,,0,same_arm,reported,处理组匹配，未逐次配对。按补充原表相对活性列取均值。
+PMC11225922,10.1080/19420862.2024.2374607,PMC11225922|mAb-D|pH 7.4/40ºC 2 Weeks,mAb-D,pH 7.4/40ºC 2 Weeks,treated,accelerated,7.4,40,336,same_arm,reported,处理组匹配，未逐次配对。按补充原表相对活性列取均值。
+PMC11225922,10.1080/19420862.2024.2374607,PMC11225922|mAb-D|pH 7.4/40ºC 4 Weeks,mAb-D,pH 7.4/40ºC 4 Weeks,treated,accelerated,7.4,40,672,same_arm,reported,处理组匹配，未逐次配对。按补充原表相对活性列取均值。
+PMC11225922,10.1080/19420862.2024.2374607,PMC11225922|mAb-D|pH 7.4/40ºC Initial,mAb-D,pH 7.4/40ºC Initial,reference,accelerated,7.4,,0,physical_function_only,no_separate_chemistry,未重复使用另一 pH 初始修饰比例
+PMC6748592,10.1080/19420862.2019.1631117,PMC6748592|MAB1 Wild-type|37 °C series week 0,MAB1 Wild-type,37 °C series week 0,reference,reference,7.5,,0,function_only,reported,表 1 各温度系列分别留存零周，不作为独立材料。表 1 无逐格化学百分比。
+PMC6748592,10.1080/19420862.2019.1631117,PMC6748592|MAB1 Wild-type|37 °C series week 2,MAB1 Wild-type,37 °C series week 2,treated,incubation,7.5,37,336,function_only,reported,表 1 各温度系列分别留存零周，不作为独立材料。表 1 无逐格化学百分比。
+PMC6748592,10.1080/19420862.2019.1631117,PMC6748592|MAB1 Wild-type|37 °C series week 4,MAB1 Wild-type,37 °C series week 4,treated,incubation,7.5,37,672,function_only,reported,表 1 各温度系列分别留存零周，不作为独立材料。表 1 无逐格化学百分比。
+PMC6748592,10.1080/19420862.2019.1631117,PMC6748592|MAB1 G34H|37 °C series week 0,MAB1 G34H,37 °C series week 0,reference,reference,7.5,,0,function_only,reported,表 1 各温度系列分别留存零周，不作为独立材料。表 1 无逐格化学百分比。
+PMC6748592,10.1080/19420862.2019.1631117,PMC6748592|MAB1 G34H|37 °C series week 2,MAB1 G34H,37 °C series week 2,treated,incubation,7.5,37,336,function_only,reported,表 1 各温度系列分别留存零周，不作为独立材料。表 1 无逐格化学百分比。
+PMC6748592,10.1080/19420862.2019.1631117,PMC6748592|MAB1 G34H|37 °C series week 4,MAB1 G34H,37 °C series week 4,treated,incubation,7.5,37,672,function_only,reported,表 1 各温度系列分别留存零周，不作为独立材料。表 1 无逐格化学百分比。
+PMC6748592,10.1080/19420862.2019.1631117,PMC6748592|MAB1 G34R|37 °C series week 0,MAB1 G34R,37 °C series week 0,reference,reference,7.5,,0,function_only,reported,表 1 各温度系列分别留存零周，不作为独立材料。表 1 无逐格化学百分比。
+PMC6748592,10.1080/19420862.2019.1631117,PMC6748592|MAB1 G34R|37 °C series week 2,MAB1 G34R,37 °C series week 2,treated,incubation,7.5,37,336,function_only,reported,表 1 各温度系列分别留存零周，不作为独立材料。表 1 无逐格化学百分比。
+PMC6748592,10.1080/19420862.2019.1631117,PMC6748592|MAB1 G34R|37 °C series week 4,MAB1 G34R,37 °C series week 4,treated,incubation,7.5,37,672,function_only,reported,表 1 各温度系列分别留存零周，不作为独立材料。表 1 无逐格化学百分比。
+PMC6748592,10.1080/19420862.2019.1631117,PMC6748592|MAB1 G34Q|37 °C series week 0,MAB1 G34Q,37 °C series week 0,reference,reference,7.5,,0,function_only,reported,表 1 各温度系列分别留存零周，不作为独立材料。表 1 无逐格化学百分比。
+PMC6748592,10.1080/19420862.2019.1631117,PMC6748592|MAB1 G34Q|37 °C series week 2,MAB1 G34Q,37 °C series week 2,treated,incubation,7.5,37,336,function_only,reported,表 1 各温度系列分别留存零周，不作为独立材料。表 1 无逐格化学百分比。
+PMC6748592,10.1080/19420862.2019.1631117,PMC6748592|MAB1 G34Q|37 °C series week 4,MAB1 G34Q,37 °C series week 4,treated,incubation,7.5,37,672,function_only,reported,表 1 各温度系列分别留存零周，不作为独立材料。表 1 无逐格化学百分比。
+PMC6748592,10.1080/19420862.2019.1631117,PMC6748592|MAB1 G34K|37 °C series week 0,MAB1 G34K,37 °C series week 0,reference,reference,7.5,,0,function_only,reported,表 1 各温度系列分别留存零周，不作为独立材料。表 1 无逐格化学百分比。
+PMC6748592,10.1080/19420862.2019.1631117,PMC6748592|MAB1 G34K|37 °C series week 2,MAB1 G34K,37 °C series week 2,treated,incubation,7.5,37,336,function_only,reported,表 1 各温度系列分别留存零周，不作为独立材料。表 1 无逐格化学百分比。
+PMC6748592,10.1080/19420862.2019.1631117,PMC6748592|MAB1 G34K|37 °C series week 4,MAB1 G34K,37 °C series week 4,treated,incubation,7.5,37,672,function_only,reported,表 1 各温度系列分别留存零周，不作为独立材料。表 1 无逐格化学百分比。
+PMC6748592,10.1080/19420862.2019.1631117,PMC6748592|MAB1 G34A|37 °C series week 0,MAB1 G34A,37 °C series week 0,reference,reference,7.5,,0,function_only,reported,表 1 各温度系列分别留存零周，不作为独立材料。表 1 无逐格化学百分比。
+PMC6748592,10.1080/19420862.2019.1631117,PMC6748592|MAB1 G34A|37 °C series week 2,MAB1 G34A,37 °C series week 2,treated,incubation,7.5,37,336,function_only,reported,表 1 各温度系列分别留存零周，不作为独立材料。表 1 无逐格化学百分比。
+PMC6748592,10.1080/19420862.2019.1631117,PMC6748592|MAB1 G34A|37 °C series week 4,MAB1 G34A,37 °C series week 4,treated,incubation,7.5,37,672,function_only,reported,表 1 各温度系列分别留存零周，不作为独立材料。表 1 无逐格化学百分比。
+PMC6748592,10.1080/19420862.2019.1631117,PMC6748592|MAB1 G34Y|37 °C series week 0,MAB1 G34Y,37 °C series week 0,reference,reference,7.5,,0,function_only,reported,表 1 各温度系列分别留存零周，不作为独立材料。表 1 无逐格化学百分比。
+PMC6748592,10.1080/19420862.2019.1631117,PMC6748592|MAB1 G34Y|37 °C series week 2,MAB1 G34Y,37 °C series week 2,treated,incubation,7.5,37,336,function_only,reported,表 1 各温度系列分别留存零周，不作为独立材料。表 1 无逐格化学百分比。
+PMC6748592,10.1080/19420862.2019.1631117,PMC6748592|MAB1 G34Y|37 °C series week 4,MAB1 G34Y,37 °C series week 4,treated,incubation,7.5,37,672,function_only,reported,表 1 各温度系列分别留存零周，不作为独立材料。表 1 无逐格化学百分比。
+PMC6748592,10.1080/19420862.2019.1631117,PMC6748592|MAB1 G34S|37 °C series week 0,MAB1 G34S,37 °C series week 0,reference,reference,7.5,,0,function_only,reported,表 1 各温度系列分别留存零周，不作为独立材料。表 1 无逐格化学百分比。
+PMC6748592,10.1080/19420862.2019.1631117,PMC6748592|MAB1 G34S|37 °C series week 2,MAB1 G34S,37 °C series week 2,treated,incubation,7.5,37,336,function_only,reported,表 1 各温度系列分别留存零周，不作为独立材料。表 1 无逐格化学百分比。
+PMC6748592,10.1080/19420862.2019.1631117,PMC6748592|MAB1 G34S|37 °C series week 4,MAB1 G34S,37 °C series week 4,treated,incubation,7.5,37,672,function_only,reported,表 1 各温度系列分别留存零周，不作为独立材料。表 1 无逐格化学百分比。
+PMC6748592,10.1080/19420862.2019.1631117,PMC6748592|MAB1 Wild-type|45 °C series week 0,MAB1 Wild-type,45 °C series week 0,reference,reference,7.5,,0,function_only,reported,表 1 各温度系列分别留存零周，不作为独立材料。表 1 无逐格化学百分比。
+PMC6748592,10.1080/19420862.2019.1631117,PMC6748592|MAB1 Wild-type|45 °C series week 2,MAB1 Wild-type,45 °C series week 2,treated,incubation,7.5,45,336,function_only,reported,表 1 各温度系列分别留存零周，不作为独立材料。表 1 无逐格化学百分比。
+PMC6748592,10.1080/19420862.2019.1631117,PMC6748592|MAB1 Wild-type|45 °C series week 4,MAB1 Wild-type,45 °C series week 4,treated,incubation,7.5,45,672,function_only,reported,表 1 各温度系列分别留存零周，不作为独立材料。表 1 无逐格化学百分比。
+PMC6748592,10.1080/19420862.2019.1631117,PMC6748592|MAB1 G34K|45 °C series week 0,MAB1 G34K,45 °C series week 0,reference,reference,7.5,,0,function_only,reported,表 1 各温度系列分别留存零周，不作为独立材料。表 1 无逐格化学百分比。
+PMC6748592,10.1080/19420862.2019.1631117,PMC6748592|MAB1 G34K|45 °C series week 2,MAB1 G34K,45 °C series week 2,treated,incubation,7.5,45,336,function_only,reported,表 1 各温度系列分别留存零周，不作为独立材料。表 1 无逐格化学百分比。
+PMC6748592,10.1080/19420862.2019.1631117,PMC6748592|MAB1 G34K|45 °C series week 4,MAB1 G34K,45 °C series week 4,treated,incubation,7.5,45,672,function_only,reported,表 1 各温度系列分别留存零周，不作为独立材料。表 1 无逐格化学百分比。
+PMC6748592,10.1080/19420862.2019.1631117,PMC6748592|MAB1 G34R|45 °C series week 0,MAB1 G34R,45 °C series week 0,reference,reference,7.5,,0,function_only,reported,表 1 各温度系列分别留存零周，不作为独立材料。表 1 无逐格化学百分比。
+PMC6748592,10.1080/19420862.2019.1631117,PMC6748592|MAB1 G34R|45 °C series week 2,MAB1 G34R,45 °C series week 2,treated,incubation,7.5,45,336,function_only,reported,表 1 各温度系列分别留存零周，不作为独立材料。表 1 无逐格化学百分比。
+PMC6748592,10.1080/19420862.2019.1631117,PMC6748592|MAB1 G34R|45 °C series week 4,MAB1 G34R,45 °C series week 4,treated,incubation,7.5,45,672,function_only,reported,表 1 各温度系列分别留存零周，不作为独立材料。表 1 无逐格化学百分比。
+PMC6748592,10.1080/19420862.2019.1631117,PMC6748592|MAB1 G34Q|45 °C series week 0,MAB1 G34Q,45 °C series week 0,reference,reference,7.5,,0,function_only,reported,表 1 各温度系列分别留存零周，不作为独立材料。表 1 无逐格化学百分比。
+PMC6748592,10.1080/19420862.2019.1631117,PMC6748592|MAB1 G34Q|45 °C series week 2,MAB1 G34Q,45 °C series week 2,treated,incubation,7.5,45,336,function_only,reported,表 1 各温度系列分别留存零周，不作为独立材料。表 1 无逐格化学百分比。
+PMC6748592,10.1080/19420862.2019.1631117,PMC6748592|MAB1 G34Q|45 °C series week 4,MAB1 G34Q,45 °C series week 4,treated,incubation,7.5,45,672,function_only,reported,表 1 各温度系列分别留存零周，不作为独立材料。表 1 无逐格化学百分比。

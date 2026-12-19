@@ -1,0 +1,4 @@
+pmcid,method,endpoint,n,groups,row_mae_c,group_mae_c,lo_c,hi_c,delta_zero_c,delta_lo_c,delta_hi_c,groups_lower_error
+PMC7114132,no_change,final_dTm,50,30,2.6658535,2.7585114,2.0787698,3.5072718,0.0,0.0,0.0,0
+PMC7114132,Automute dTm,final_dTm,50,30,4.3629366,4.333811,3.3254899,5.4378443,1.5752996,0.5573368,2.6148488,9
+PMC7114132,Hotmusic dTm,final_dTm,50,30,2.9960431,3.0105899,2.2184593,3.8518666,0.2520785,-0.4958612,0.9993173,13

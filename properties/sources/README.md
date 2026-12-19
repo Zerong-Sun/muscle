@@ -1,5 +1,11 @@
 # 多环境化学分析数据库扩充计划与验收 · v0.2.0
 
+[最新复验报告](../../evaluations/2026-12-19/v10/README.md) · [历次进展](../../evaluations/README.md)
+
+[数据室 v0.6 · 论文与附件更新手册](v6_literature/README.md) · [检索文献](../../evaluations/2026-12-18/v6/library.html)
+
+[亲和配基碱浸后 BLI 与 SPR 方法参考](affinity_alkali/README.md) · 两份原文，六组条件，单列为方法资料。
+
 2026-12-16 · [训练与重建](../README.md) · [导入器](../expansion.py) · [输入哈希](checksums.json) · [验收测试](../../tests/test_analytical_expansion.py)
 
 目标是让同一处理后的化学、物理和功能结果可以一起查询，并保留无法可靠关联的独立证据。第一批优先覆盖 pH、温度、时间、氧化剂、葡萄糖、光照和静水压力。在同类材料中优先整理有处理编号的原始补充表。

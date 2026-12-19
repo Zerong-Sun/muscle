@@ -1,0 +1,13 @@
+cluster,accession,pdb,acc_match,length,mismatches,matches,strict,chosen,url
+P01006,P01006,3ssi,True,113,0,1,True,True,https://www.rcsb.org/structure/3SSI
+P0CG48,P0CG48,1ubq,False,76,0,9,False,True,https://www.rcsb.org/structure/1UBQ
+P00644,P00644,1stn,True,149,0,1,True,True,https://www.rcsb.org/structure/1STN
+P62898,P00044,1chh,True,108,2,1,False,False,https://www.rcsb.org/structure/1CHH
+P62898,P00044,1ycc,True,108,0,1,True,True,https://www.rcsb.org/structure/1YCC
+P05798,P05798,1rgg,True,96,0,1,True,True,https://www.rcsb.org/structure/1RGG
+P61991,P39476,1bnz,False,64,0,1,False,True,https://www.rcsb.org/structure/1BNZ
+P61991,P39476,1c8c,True,64,2,1,False,False,https://www.rcsb.org/structure/1C8C
+Q16595,Q16595,1ekg,True,127,3,1,False,True,https://www.rcsb.org/structure/1EKG
+P00720,P00720,1l63,True,164,4,1,False,False,https://www.rcsb.org/structure/1L63
+P00720,P00720,2lzm,True,164,2,1,False,True,https://www.rcsb.org/structure/2LZM
+P80040,P80040,1guy,True,309,1,1,False,True,https://www.rcsb.org/structure/1GUY

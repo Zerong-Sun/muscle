@@ -1,0 +1,4 @@
+pmcid,scope,n,higher,lower,equal,hits,accuracy,error_bars_overlap,locator
+PMC13042536,predicted_up,34,30,4,0,30,0.8823529411764706,1,Supplement Table S3 pp32–33
+PMC13042536,predicted_down,34,4,30,0,30,0.8823529411764706,1,Supplement Table S3 pp32–33
+PMC13042536,all,68,34,34,0,60,0.8823529411764706,2,Supplement Table S3 pp32–33

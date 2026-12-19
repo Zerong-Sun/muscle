@@ -1,0 +1,21 @@
+{
+  "model": "biohub/esm2_t12_35M_UR50D",
+  "revision": "6fbf070e65b0b7291e7bbcd451118c216cff79d8",
+  "weights_sha256": "e35647818e0e064351d4531ed480d225a002567b4b2b93ad3a9246d753150fc0",
+  "pooling": "last_hidden_state_mean_non_special_residues",
+  "source": "v6_development_tm",
+  "cohort": "screened_s2",
+  "articles": 17,
+  "development_rows": 240,
+  "comparisons": 857,
+  "n_variants": 72,
+  "n_parents": 9,
+  "n_files": 33,
+  "n_unique_files": 29,
+  "n_cache_rows": 1285,
+  "n_distinct_cache_keys": 747,
+  "inventory_sha256": "f0de5baefd0c23528e2f0cff7e0825498f11712d835cadac4e8075969d0a3207",
+  "n_matched_variants": 0,
+  "n_matched_parents": 0,
+  "inference_performed": false
+}

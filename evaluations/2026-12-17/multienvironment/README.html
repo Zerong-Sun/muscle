@@ -1,0 +1,158 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>跨环境评分开发报告：四种模型均未超过零变化基线</title><style>
+*{box-sizing:border-box}body{margin:0;background:#F5F6F9;color:#242633;font:17px/1.75 "PingFang SC","Noto Sans CJK SC",sans-serif;overflow-wrap:anywhere}a,button{color:#A6473B;text-underline-offset:4px}nav{position:fixed;left:0;top:0;width:286px;height:100vh;overflow:auto;border-right:1px solid #BDC1CD;background:#F5F6F9;padding:76px 22px 24px;z-index:2}nav ul{padding:0;list-style:none}nav li{margin:14px 0;font-size:14px}nav a{color:#565E72;text-decoration:none}nav a:hover{color:#A6473B}button{background:#F5F6F9;border:1px solid #BDC1CD;padding:8px 12px;cursor:pointer;font:inherit;font-size:14px}#menu{position:fixed;left:20px;top:18px;z-index:3}main{max-width:760px;padding:64px 28px 110px;margin:auto}article{margin-left:286px}body.hide article{margin:0}.hide nav{display:none}h1,h2,h3{font:600 48px/1.4 "Songti SC","Noto Serif CJK SC",serif;margin:14px 0 28px}h2{font-size:26px;display:inline}h3{font-size:21px}summary{cursor:pointer;padding:20px 0}summary::marker{color:#A6473B}details{margin-top:3.5em;border-top:1px solid #BDC1CD;scroll-margin-top:64px}p{margin:0 0 1.75em}table{width:100%;border-collapse:collapse;font-size:15px}td,th{vertical-align:top;padding:10px 8px;border-bottom:1px solid #BDC1CD;text-align:left}th{color:#565E72}.table,pre{overflow:auto;margin-bottom:28px}pre{font-size:14px}small{font-size:14px;color:#565E72;letter-spacing:2px}
+@media(max-width:900px){article{margin:0}body{font-size:16px}main{padding:84px 19px}h1{font-size:32px}h2{font-size:22px}table{min-width:470px}}
+@media print{nav,button{display:none}article{margin:0}main{padding:0}body{font-size:11pt}h1{font-size:24pt}h2{font-size:16pt}}
+</style><button id="menu" aria-controls="toc">目录</button><nav id="toc"><b>目录</b><ul>
+<li><a href="#s1">为什么暂缓跨环境选优</a></li>
+<li><a href="#s2">959 个比较来自哪些测量</a></li>
+<li><a href="#s3">酶残活的排序和差值是否可靠</a></li>
+<li><a href="#s4">化学信息能否降低抗体结合变化的误差</a></li>
+<li><a href="#s5">压力数据能说明什么</a></li>
+<li><a href="#s6">建议先补齐哪些证据</a></li>
+<li><a href="#s7">如何复算并解读示例</a></li>
+<li><a href="#s8">原稿与参考资料</a></li>
+</ul>
+<button id="all">全部展开</button> <button id="none">全部折叠</button></nav><article><main><small>MUSCLE　研究与评估　2026.12.18</small><h1 id="跨环境评分开发报告四种模型均未超过零变化基线">跨环境评分开发报告：四种模型均未超过零变化基线</h1>
+<p>2026 年 12 月 17 日，我们用本地 v0.5 数据检验模型能否预测两个蛋白质变体的热转变温度（Tm）差距随 pH 的变化。假定差距不变，平均绝对误差为 <strong>2.002 °C</strong>。表现最好的交互模型误差为 <strong>2.274 °C</strong>。<a href="results.json">逐组结果</a>显示，删去任一组重新训练，结论都不变。</p>
+<p>建议按<a href="../../../prd/multienvironment_dry_plan_2026-12-17.html">研究计划</a>第 9 节暂停选优，优先核对实验记录。此次只评估了训练分区，未验证新材料。整理日期为 2026 年 12 月 18 日。</p>
+<details id="s1" open><summary><h2>为什么暂缓跨环境选优</h2></summary><p>在低、高两个 pH 下分别计算变体 A 与 B 的 Tm 差距，再用高 pH 的差距减去低 pH 的差距，得到变化量 D。零变化基线始终预测 D 为零。下表列出<a href="results.json">开发集结果</a>中预测与实测 D 的平均绝对误差（MAE），数值越小越好。</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>方法</th>
+<th style="text-align: right;">D 的 MAE（°C）</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>零变化，亦为加性模型的 D</td>
+<td style="text-align: right;">2.002</td>
+</tr>
+<tr>
+<td>线性</td>
+<td style="text-align: right;">2.347</td>
+</tr>
+<tr>
+<td>类别规则</td>
+<td style="text-align: right;">2.274</td>
+</tr>
+<tr>
+<td>样条</td>
+<td style="text-align: right;">2.429</td>
+</tr>
+<tr>
+<td>窗口</td>
+<td style="text-align: right;">2.354</td>
+</tr>
+<tr>
+<td>置换样条</td>
+<td style="text-align: right;">2.515</td>
+</tr>
+</tbody>
+</table></div>
+<p>样条逐组删除后相比零变化仍多错 0.117–0.613 °C。</p>
+<p><strong>区间与拒判</strong>　内层留组取各组最大绝对误差的经验 90% 分位数向上取整。样条外层覆盖 99.71%，平均宽 74.29 °C，方向可判率 0%。区间不承诺新组覆盖。</p>
+<p><strong>失败案例</strong>　最大失误在 <a href="https://pubmed.ncbi.nlm.nih.gov/1747370/">PMID 1747370</a> 训练行 488、620、490、623，实测 D 为 +29.0 °C，预测 −11.31 °C，保留供回查。</p>
+</details><details id="s2" open><summary><h2>959 个比较来自哪些测量</h2></summary><p>同一亲本、相同测量协议和一对 pH 组成一个面板。两条变体在两个 pH 下各测一次，构成一个四格比较。多个比较可以重复使用同一读数。</p>
+<p>按 <a href="../feasibility/tm_review.csv">40 篇清单</a>逐篇复算。1,882 个同分类比较中 61 个配方或状态不匹配，198 个浓度缺失，664 个保留在验证和测试分区。</p>
+<p>仅取训练分区（train） 的 959 个，149 面板、11 组。先把论文编号（PMID）、同源簇或序列相同的记录合并，间接相连的记录也归入同一组，再构造比较。上游簇不能保证骨架独立。全体 959 个的 实验温度字段（exp_temperature） 均为空，批次、扫描和误差未证实，不能标为协议合格。严格集有 181 个同替换异位点比较，开发集仅 16 个。</p>
+<p>每次留一个连通组。先在面板内平均，再组内平均，最后组等权。直接拟合 D，岭惩罚 1，无截距。线性模型用残基组成变化乘 pH 差，规则模型按六类残基合并，样条在 5、7 加折点，窗口在线性模型上增加左右各三位的组成差。置换为每次拟合打乱训练 D 一次，仅作诊断。</p>
+<p><a href="https://pubmed.ncbi.nlm.nih.gov/14635128/">麦芽糖结合蛋白摘要</a>只能核实替换背景，未据 CGH-10 名称补浓度。<a href="https://pubmed.ncbi.nlm.nih.gov/15515183/">泛素摘要</a>对应的 550 个比较仍算一个组。<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3318136/">溶菌酶</a>有多 pH 测量，未取得经核对的完整四格。上述核查不等于 40 篇全文复核。</p>
+</details><details id="s3" open><summary><h2>酶残活的排序和差值是否可靠</h2></summary><p><a href="../../2026-12-16/training.md">碱后残活</a>有 62 行、5 组，碱热残活有 25 行、2 组。<a href="results.json">本轮结果</a>显示，碱后排序方向有一定区分度，但对差距大小的估计仍不够精确。</p>
+<p>沿用<a href="../../../properties/train.py">原训练器</a>，每次留出一个严格组，各项研究权重相同。碱后交互加排序的一致率 76.9%，差值区间误差 31.90 个百分点，工况基线 32.10，去排序为 31.84。</p>
+<p>内层按组最大越界距离校准，组等权区间与观测相交率 97.14%，平均宽 169.38 个百分点。碱热仅两组，无法嵌套校准，差值误差 17.95，工况基线 17.92。没有可联合的酶化学、单体和 分子动力学（MD）记录。</p>
+<p><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4287003/">脂肪酶图 6</a>的四轮残活约为 35% 和 15%，未证实质谱同分样，不并入碱后任务。</p>
+</details><details id="s4" open><summary><h2>化学信息能否降低抗体结合变化的误差</h2></summary><p>保留工况直接预测路径后，加入化学或物理信息的模型均未超过训练均值基线。<a href="../feasibility/README.md">原先的探索分析</a>仅用预测的化学变化推断功能，不能直接套用其结论。</p>
+<p>N30 指抗体第 30 位天冬酰胺的脱酰胺读数。SEC 指体积排阻色谱测得的高分子组分。交叉拟合时，每个训练样品的辅助预测都来自未使用该样品的模型。</p>
+<p>其余抗体来源只有样品标签、工况或批次关联，故继续使用<a href="../feasibility/README.md">同一材料</a>的 32 对，固定 N30 与 SEC。只用训练折内按 pH 变化交叉拟合的辅助预测，第二阶段保留直接工况输入。表内为结合变化 MAE，单位为百分点。</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>输入</th>
+<th style="text-align: right;">留出一种 pH 变化</th>
+<th style="text-align: right;">留出一种设计</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>训练均值</td>
+<td style="text-align: right;">8.73</td>
+<td style="text-align: right;">8.22</td>
+</tr>
+<tr>
+<td>工况</td>
+<td style="text-align: right;">13.67</td>
+<td style="text-align: right;">12.03</td>
+</tr>
+<tr>
+<td>工况二次项及交互</td>
+<td style="text-align: right;">13.37</td>
+<td style="text-align: right;">127.96</td>
+</tr>
+<tr>
+<td>加 N30</td>
+<td style="text-align: right;">13.33</td>
+<td style="text-align: right;">10.76</td>
+</tr>
+<tr>
+<td>加 SEC</td>
+<td style="text-align: right;">12.14</td>
+<td style="text-align: right;">11.07</td>
+</tr>
+<tr>
+<td>两者</td>
+<td style="text-align: right;">12.04</td>
+<td style="text-align: right;">10.54</td>
+</tr>
+<tr>
+<td>两者训练内打乱一次</td>
+<td style="text-align: right;">16.62</td>
+<td style="text-align: right;">11.02</td>
+</tr>
+</tbody>
+</table></div>
+<p>直接路径下没有复现旧版仅用 N30 代理时相对均值的优势。二次模型留出严苛处理设计（harsh）时误差达 246.77 个百分点，未事后截断。不能推断跨材料收益。</p>
+</details><details id="s5" open><summary><h2>压力数据能说明什么</h2></summary><p><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC2373970/">RNase A 原表 2</a>的<a href="rnase.csv">转录表</a>分列天然与重组野生型（WT）、两个谱带和两个单位。只比较 10 个变体的 45 对，压力两谱带有 3 对方向不同，热扫描有 2 对，酰胺带跨轴有 4 对。缓冲条件不同，单亲本描述不能解释为卸压后功能或模型验证。</p>
+</details><details id="s6" open><summary><h2>建议先补齐哪些证据</h2></summary><p>建议先由数据整理人员核对 40 篇来源的构建体、缓冲配方、扫描条件、误差与批次。完成后由评估人员复算可用组数，建模人员再按相同分组重跑基线。具体人员和日期待定。只有在独立材料上通过预设标准，才考虑前瞻验证。</p>
+<p>尚缺逐篇协议准入、独立材料、匹配结构与轨迹、完整功能候选池及用途门槛和预算。未完成单点与差值联合损失、冻结语言模型和结构对照、新工况双留出、偏好概率、通用功能评分、MD 消融和 A–D 同预算选优。尚未设定最小实用改善量 δ 或筛选名额 k，没有启动新 MD、候选生成、前瞻或湿实验。</p>
+</details><details id="s7" open><summary><h2>如何复算并解读示例</h2></summary><p><a href="../../../properties/multienvironment.py">实现代码</a>和<a href="../../../tests/test_multienvironment.py">测试文件</a>可从仓库根目录运行。</p>
+<p>仓库根目录使用 Python 3.11 和 <a href="../../../properties/requirements.txt">properties/requirements.txt</a>。输入为<a href="../triplets/README.md">本地 v0.5</a>，窗口对照另读 v4/raw/data/subsets/mutation_tm/train.parquet。数据库、训练序列和压力表均校验 SHA-256。缺少训练序列时跳过窗口，并在汇总注明。原始行和模型仅留本地。</p>
+<div class="sourceCode" id="cb1"><pre class="sourceCode bash"><code class="sourceCode bash"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="va">d</span><span class="op">=</span>evaluations/2026-12-17/multienvironment</span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="ex">.venv/bin/python</span> <span class="at">-m</span> properties.multienvironment</span>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a><span class="ex">.venv/bin/python</span> <span class="at">-m</span> properties.multienvironment <span class="at">--compare</span> <span class="st">&quot;</span><span class="va">$d</span><span class="st">/example.json&quot;</span></span>
+<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a><span class="ex">.venv/bin/python</span> <span class="at">-m</span> pytest tests/test_multienvironment.py</span></code></pre></div>
+<p>输出目录为 <code>outputs/properties/multienvironment</code>。</p>
+<p>inventory.json 含四格、来源和去向，rows 依次为低 pH 的 A、B 和高 pH 的 A、B 在对应分区 parquet 的零起始行号。sources.json 按 PMID 汇总。</p>
+<p>heldout.json 含训练视图、面板、留出组、两个实测差距、D 和各模型的预测及半宽。model.json 存开发用样条系数与校准半宽。酶文件按任务、模式和排序权重分开，含留组预测、差值误差和全量模型。chemistry.json 存样品对和预测。summary.json 可与本目录 results.json 对照。</p>
+<p>seconds.json 记录阶段墙钟时间，本机一次 Tm 约 0.47 秒、酶 1.15 秒、抗体 0.01 秒，不含启动和数据库验哈希。没有外部推理或模拟费用数据。</p>
+<p><a href="example.json">示例</a>的 ma 和 mb 各为原残基、替换残基、从 1 起算的位置，lo 和 hi 为两个 pH。仅适用于同亲本、同协议单替换差距变化。调用方须核实亲本和协议，接口不能验证构建体。位置只用于窗口对照。全训练集样条示例返回 −0.96 °C，经验区间 [−13.74, 11.82]，跨零拒判。D 表示高 pH 的 A−B 减低 pH 的 A−B，不能据此确定任一条件的赢家。接口在训练 pH 范围 2.0–10.4 外、条件倒序或特征无法区分时拒判。示例使用训练记录，性能以留组预测为准。</p>
+</details><details id="s8" open><summary><h2>原稿与参考资料</h2></summary><p><a href="report_2026-12-17.original.md">2026 年 12 月 17 日开发报告原稿</a></p>
+<ul>
+<li><a href="results.json">逐组结果（results.json）</a></li>
+<li><a href="../../../prd/multienvironment_dry_plan_2026-12-17.html">研究计划（multienvironment_dry_plan_2026-12-17.md）</a></li>
+<li><a href="https://pubmed.ncbi.nlm.nih.gov/1747370/">PMID 1747370</a></li>
+<li><a href="../feasibility/tm_review.csv">40 篇清单（tm_review.csv）</a></li>
+<li><a href="https://pubmed.ncbi.nlm.nih.gov/14635128/">麦芽糖结合蛋白摘要</a></li>
+<li><a href="https://pubmed.ncbi.nlm.nih.gov/15515183/">泛素摘要</a></li>
+<li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3318136/">溶菌酶</a></li>
+<li><a href="../../2026-12-16/training.md">碱后残活（training.md）</a></li>
+<li><a href="../../../properties/train.py">原训练器（train.py）</a></li>
+<li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4287003/">脂肪酶图 6</a></li>
+<li><a href="../feasibility/README.md">原先的探索分析（README.md）</a></li>
+<li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC2373970/">RNase A 原表 2</a></li>
+<li><a href="rnase.csv">转录表（rnase.csv）</a></li>
+<li><a href="../../../properties/multienvironment.py">实现代码（multienvironment.py）</a></li>
+<li><a href="../../../tests/test_multienvironment.py">测试文件（test_multienvironment.py）</a></li>
+<li><a href="../../../properties/requirements.txt">properties/requirements.txt（requirements.txt）</a></li>
+<li><a href="../triplets/README.md">本地 v0.5（README.md）</a></li>
+<li><a href="example.json">示例（example.json）</a></li>
+</ul>
+</details></main></article><script>
+const mobile=matchMedia('(max-width:900px)'),menu=document.querySelector('#menu'),items=document.querySelectorAll('details');
+function show(on){document.body.classList.toggle('hide',!on);menu.textContent=on?'收起目录':'打开目录';menu.setAttribute('aria-expanded',on)}
+show(!mobile.matches);menu.onclick=()=>show(document.body.classList.contains('hide'));
+document.querySelector('#all').onclick=()=>items.forEach(x=>x.open=true);
+document.querySelector('#none').onclick=()=>items.forEach(x=>x.open=false);
+document.querySelectorAll('nav a').forEach(a=>a.onclick=()=>{document.querySelector(a.hash).open=true;if(mobile.matches)show(false)});
+window.onbeforeprint=()=>items.forEach(x=>x.open=true)
+</script></html>

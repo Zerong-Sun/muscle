@@ -1,0 +1,20 @@
+pmcid,material,temperature_c,day,n57_pct,free_chain_pct,n57_x,n57_y,fragment_x,fragment_y,pixel_allowance,quality,locator
+PMC9709354,infliximab ASAP,30,3,1.042,0.1,60.4,161,377.4,164,5,overlap,Table 1 + Fig 5A/B 30 °C day 3
+PMC9709354,infliximab ASAP,30,7,1.314,0.336,93.6,158,411.4,144,5,overlap,Table 1 + Fig 5A/B 30 °C day 7
+PMC9709354,infliximab ASAP,30,10,1.495,0.313,118.5,156,436.8,146,5,overlap,Table 1 + Fig 5A/B 30 °C day 10
+PMC9709354,infliximab ASAP,30,15,2.039,0.501,160.0,150,479.2,130,3,digitized,Table 1 + Fig 5A/B 30 °C day 15
+PMC9709354,infliximab ASAP,30,30,3.308,0.643,284.5,136,606.5,118,3,digitized,Table 1 + Fig 5A/B 30 °C day 30
+PMC9709354,infliximab ASAP,35,3,1.042,0.159,60.4,161,377.4,159,5,overlap,Table 1 + Fig 5A/B 35 °C day 3
+PMC9709354,infliximab ASAP,35,7,1.495,0.348,93.6,156,411.4,143,5,overlap,Table 1 + Fig 5A/B 35 °C day 7
+PMC9709354,infliximab ASAP,35,10,2.13,0.525,118.5,149,436.8,128,5,overlap,Table 1 + Fig 5A/B 35 °C day 10
+PMC9709354,infliximab ASAP,35,15,2.583,0.643,160.0,144,479.2,118,3,digitized,Table 1 + Fig 5A/B 35 °C day 15
+PMC9709354,infliximab ASAP,35,30,4.215,0.82,284.5,126,606.5,103,3,digitized,Table 1 + Fig 5A/B 35 °C day 30
+PMC9709354,infliximab ASAP,40,3,1.042,0.466,60.4,161,377.4,133,5,overlap,Table 1 + Fig 5A/B 40 °C day 3
+PMC9709354,infliximab ASAP,40,7,2.221,0.808,93.6,148,411.4,104,3,digitized,Table 1 + Fig 5A/B 40 °C day 7
+PMC9709354,infliximab ASAP,40,10,3.218,0.973,118.5,137,436.8,90,3,digitized,Table 1 + Fig 5A/B 40 °C day 10
+PMC9709354,infliximab ASAP,40,15,3.852,1.233,160.0,130,479.2,68,3,digitized,Table 1 + Fig 5A/B 40 °C day 15
+PMC9709354,infliximab ASAP,40,30,6.39,1.599,284.5,102,606.5,37,3,digitized,Table 1 + Fig 5A/B 40 °C day 30
+PMC9709354,infliximab ASAP,45,3,2.583,0.82,60.4,144,377.4,103,3,digitized,Table 1 + Fig 5A/B 45 °C day 3
+PMC9709354,infliximab ASAP,45,7,3.852,1.044,93.6,130,411.4,84,3,digitized,Table 1 + Fig 5A/B 45 °C day 7
+PMC9709354,infliximab ASAP,45,10,5.846,1.363,118.5,108,436.8,57,3,digitized,Table 1 + Fig 5A/B 45 °C day 10
+PMC9709354,infliximab ASAP,45,15,8.565,1.493,160.0,78,479.2,46,3,digitized,Table 1 + Fig 5A/B 45 °C day 15

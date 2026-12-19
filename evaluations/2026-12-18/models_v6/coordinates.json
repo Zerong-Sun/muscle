@@ -1,0 +1,197 @@
+{
+  "1bnz": {
+    "archive_url": "https://files.wwpdb.org/pub/pdb/data/structures/divided/mmCIF/bn/1bnz.cif.gz",
+    "cif_sha256": "46490ec3749db94dc9b832e2baa8e57a15131e6bc2c9f9869aeb8d953f0f2c34",
+    "entry_url": "https://www.rcsb.org/structure/1BNZ",
+    "sources": [
+      {
+        "name": "RCSB Protein Data Bank",
+        "url": "https://data.rcsb.org/rest/v1/core/entry/1bnz",
+        "retrieved_at": "2026-12-18T10:57:32.494235+00:00",
+        "supports_claim": true,
+        "kind": "evidence",
+        "request_url": "https://data.rcsb.org/rest/v1/core/entry/1bnz"
+      }
+    ],
+    "checked_sources": []
+  },
+  "1c8c": {
+    "archive_url": "https://files.wwpdb.org/pub/pdb/data/structures/divided/mmCIF/c8/1c8c.cif.gz",
+    "cif_sha256": "3c417e187d84c245b93a415a8638e24bdfc420a618ad87de679ca70c2766011c",
+    "entry_url": "https://www.rcsb.org/structure/1C8C",
+    "sources": [
+      {
+        "name": "RCSB Protein Data Bank",
+        "url": "https://data.rcsb.org/rest/v1/core/entry/1c8c",
+        "retrieved_at": "2026-12-18T10:57:33.264791+00:00",
+        "supports_claim": true,
+        "kind": "evidence",
+        "request_url": "https://data.rcsb.org/rest/v1/core/entry/1c8c"
+      }
+    ],
+    "checked_sources": []
+  },
+  "1chh": {
+    "archive_url": "https://files.wwpdb.org/pub/pdb/data/structures/divided/mmCIF/ch/1chh.cif.gz",
+    "cif_sha256": "cbb6c6c416ef13b6ee84bd29b6163554432356c88099e1985f3be7c23d2f1755",
+    "entry_url": "https://www.rcsb.org/structure/1CHH",
+    "sources": [
+      {
+        "name": "RCSB Protein Data Bank",
+        "url": "https://www.rcsb.org/structure/1CHH",
+        "retrieved_at": "2026-12-18T10:33:42.267516+00:00",
+        "supports_claim": true,
+        "kind": "evidence",
+        "request_url": "https://data.rcsb.org/rest/v1/core/entry/1chh",
+        "canonical_url": "https://www.rcsb.org/structure/1CHH"
+      }
+    ],
+    "checked_sources": []
+  },
+  "1ekg": {
+    "archive_url": "https://files.wwpdb.org/pub/pdb/data/structures/divided/mmCIF/ek/1ekg.cif.gz",
+    "cif_sha256": "21d9009f82c235e5034f322f7d159fe07ef7e509e15964610b9691422c0967f2",
+    "entry_url": "https://www.rcsb.org/structure/1EKG",
+    "sources": [
+      {
+        "name": "RCSB Protein Data Bank",
+        "url": "https://data.rcsb.org/rest/v1/core/entry/1ekg",
+        "retrieved_at": "2026-12-18T10:57:34.832107+00:00",
+        "supports_claim": true,
+        "kind": "evidence",
+        "request_url": "https://data.rcsb.org/rest/v1/core/entry/1ekg"
+      }
+    ],
+    "checked_sources": []
+  },
+  "1guy": {
+    "archive_url": "https://files.wwpdb.org/pub/pdb/data/structures/divided/mmCIF/gu/1guy.cif.gz",
+    "cif_sha256": "52f4f15e197e71b52e43c50f654b9d8aea9d0289e9676ad0e3f21db0e3f136db",
+    "entry_url": "https://www.rcsb.org/structure/1GUY",
+    "sources": [
+      {
+        "name": "RCSB Protein Data Bank",
+        "url": "https://data.rcsb.org/rest/v1/core/entry/1guy",
+        "retrieved_at": "2026-12-18T10:57:35.609416+00:00",
+        "supports_claim": true,
+        "kind": "evidence",
+        "request_url": "https://data.rcsb.org/rest/v1/core/entry/1guy"
+      }
+    ],
+    "checked_sources": []
+  },
+  "1l63": {
+    "archive_url": "https://files.wwpdb.org/pub/pdb/data/structures/divided/mmCIF/l6/1l63.cif.gz",
+    "cif_sha256": "86e536589631e9da02ff4a374911f0375519ad322f86a15ce936a81901a79e42",
+    "entry_url": "https://www.rcsb.org/structure/1L63",
+    "sources": [
+      {
+        "name": "RCSB Protein Data Bank",
+        "url": "https://data.rcsb.org/rest/v1/core/entry/1l63",
+        "retrieved_at": "2026-12-18T10:33:39.144787+00:00",
+        "supports_claim": true,
+        "kind": "evidence",
+        "request_url": "https://data.rcsb.org/rest/v1/core/entry/1l63"
+      }
+    ],
+    "checked_sources": []
+  },
+  "1rgg": {
+    "archive_url": "https://files.wwpdb.org/pub/pdb/data/structures/divided/mmCIF/rg/1rgg.cif.gz",
+    "cif_sha256": "accfee18cfd1b92508918c1f87f88b2e6112ce176f615ada347b82433628cc1b",
+    "entry_url": "https://www.rcsb.org/structure/1RGG",
+    "sources": [
+      {
+        "name": "RCSB Protein Data Bank",
+        "url": "https://data.rcsb.org/rest/v1/core/entry/1rgg",
+        "retrieved_at": "2026-12-18T10:57:34.041603+00:00",
+        "supports_claim": true,
+        "kind": "evidence",
+        "request_url": "https://data.rcsb.org/rest/v1/core/entry/1rgg"
+      }
+    ],
+    "checked_sources": []
+  },
+  "1stn": {
+    "archive_url": "https://files.wwpdb.org/pub/pdb/data/structures/divided/mmCIF/st/1stn.cif.gz",
+    "cif_sha256": "ebd8b4aa5b6d630a723e752013a6794f8636882db0d5d6064461be3c4be64ef9",
+    "entry_url": "https://www.rcsb.org/structure/1STN",
+    "sources": [
+      {
+        "name": "RCSB Protein Data Bank",
+        "url": "https://www.rcsb.org/structure/1STN",
+        "retrieved_at": "2026-12-18T10:57:36.371836+00:00",
+        "supports_claim": true,
+        "kind": "evidence",
+        "request_url": "https://data.rcsb.org/rest/v1/core/entry/1stn",
+        "canonical_url": "https://www.rcsb.org/structure/1STN"
+      }
+    ],
+    "checked_sources": []
+  },
+  "1ubq": {
+    "archive_url": "https://files.wwpdb.org/pub/pdb/data/structures/divided/mmCIF/ub/1ubq.cif.gz",
+    "cif_sha256": "056f98710cb2b36f633c45e41902a02eb446e82871da21ff2dd44f74a56ca0f6",
+    "entry_url": "https://www.rcsb.org/structure/1UBQ",
+    "sources": [
+      {
+        "name": "RCSB Protein Data Bank",
+        "url": "https://data.rcsb.org/rest/v1/core/entry/1ubq",
+        "retrieved_at": "2026-12-18T10:33:39.154525+00:00",
+        "supports_claim": true,
+        "kind": "evidence",
+        "request_url": "https://data.rcsb.org/rest/v1/core/entry/1ubq"
+      }
+    ],
+    "checked_sources": []
+  },
+  "1ycc": {
+    "archive_url": "https://files.wwpdb.org/pub/pdb/data/structures/divided/mmCIF/yc/1ycc.cif.gz",
+    "cif_sha256": "d4a99912c749c14806e77553c9119a5200ffce4882a27eb510dba339d41df8a5",
+    "entry_url": "https://www.rcsb.org/structure/1YCC",
+    "sources": [
+      {
+        "name": "RCSB Protein Data Bank",
+        "url": "https://www.rcsb.org/structure/1YCC",
+        "retrieved_at": "2026-12-18T10:33:42.096076+00:00",
+        "supports_claim": true,
+        "kind": "evidence",
+        "request_url": "https://data.rcsb.org/rest/v1/core/entry/1ycc",
+        "canonical_url": "https://www.rcsb.org/structure/1YCC"
+      }
+    ],
+    "checked_sources": []
+  },
+  "2lzm": {
+    "archive_url": "https://files.wwpdb.org/pub/pdb/data/structures/divided/mmCIF/lz/2lzm.cif.gz",
+    "cif_sha256": "9fa81cd0454d37c53cd5046b96ef7d993a99c249e77a2da4dc3adf7cdc263d90",
+    "entry_url": "https://www.rcsb.org/structure/2LZM",
+    "sources": [
+      {
+        "name": "RCSB Protein Data Bank",
+        "url": "https://data.rcsb.org/rest/v1/core/entry/2lzm",
+        "retrieved_at": "2026-12-18T10:33:39.127404+00:00",
+        "supports_claim": true,
+        "kind": "evidence",
+        "request_url": "https://data.rcsb.org/rest/v1/core/entry/2lzm"
+      }
+    ],
+    "checked_sources": []
+  },
+  "3ssi": {
+    "archive_url": "https://files.wwpdb.org/pub/pdb/data/structures/divided/mmCIF/ss/3ssi.cif.gz",
+    "cif_sha256": "fa326cebf4bdd22a25ca2d9140847ec7c75a9e708780f69b97a9066325f5dd3b",
+    "entry_url": "https://www.rcsb.org/structure/3SSI",
+    "sources": [
+      {
+        "name": "RCSB Protein Data Bank",
+        "url": "https://data.rcsb.org/rest/v1/core/entry/3ssi",
+        "retrieved_at": "2026-12-18T10:33:42.143233+00:00",
+        "supports_claim": true,
+        "kind": "evidence",
+        "request_url": "https://data.rcsb.org/rest/v1/core/entry/3ssi"
+      }
+    ],
+    "checked_sources": []
+  }
+}

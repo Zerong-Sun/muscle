@@ -1,0 +1,276 @@
+pmcid,material,arm,channel,endpoint,raw,value,unit,error,error_type,locator,quality
+PMC10215015,mAb-a,"pH 5, 0",charge,Acid Peaks,15.9,15.9,%,,,Table 1 r3 c4,reported
+PMC10215015,mAb-a,"pH 5, 0",charge,Main Peak,57.0,57.0,%,,,Table 1 r3 c5,reported
+PMC10215015,mAb-a,"pH 5, 0",charge,Basic Peaks,27.1,27.1,%,,,Table 1 r3 c6,reported
+PMC10215015,mAb-a,"pH 5, 0",chemical,Asu D55,3.5,3.5,%,,,Table 1 r3 c7,reported
+PMC10215015,mAb-a,"pH 5, 0",chemical,Iso D55,6.6,6.6,%,,,Table 1 r3 c8,reported
+PMC10215015,mAb-a,"pH 5, 0",chemical,Sum,10.1,10.1,%,,,Table 1 r3 c9,reported
+PMC10215015,mAb-a,"pH 5, 5d",charge,Acid Peaks,5.7,5.7,%,,,Table 1 r4 c4,reported
+PMC10215015,mAb-a,"pH 5, 5d",charge,Main Peak,21.4,21.4,%,,,Table 1 r4 c5,reported
+PMC10215015,mAb-a,"pH 5, 5d",charge,Basic Peaks,72.9,72.9,%,,,Table 1 r4 c6,reported
+PMC10215015,mAb-a,"pH 5, 5d",chemical,Asu D55,16.8,16.8,%,,,Table 1 r4 c7,reported
+PMC10215015,mAb-a,"pH 5, 5d",chemical,Iso D55,26.5,26.5,%,,,Table 1 r4 c8,reported
+PMC10215015,mAb-a,"pH 5, 5d",chemical,Sum,43.3,43.3,%,,,Table 1 r4 c9,reported
+PMC10215015,mAb-a,"pH 6, 0",charge,Acid Peaks,16.2,16.2,%,,,Table 1 r5 c4,reported
+PMC10215015,mAb-a,"pH 6, 0",charge,Main Peak,59.1,59.1,%,,,Table 1 r5 c5,reported
+PMC10215015,mAb-a,"pH 6, 0",charge,Basic Peaks,24.7,24.7,%,,,Table 1 r5 c6,reported
+PMC10215015,mAb-a,"pH 6, 0",chemical,Asu D55,2.5,2.5,%,,,Table 1 r5 c7,reported
+PMC10215015,mAb-a,"pH 6, 0",chemical,Iso D55,5.1,5.1,%,,,Table 1 r5 c8,reported
+PMC10215015,mAb-a,"pH 6, 0",chemical,Sum,7.6,7.6,%,,,Table 1 r5 c9,reported
+PMC10215015,mAb-a,"pH 6, 5d",charge,Acid Peaks,11.5,11.5,%,,,Table 1 r6 c4,reported
+PMC10215015,mAb-a,"pH 6, 5d",charge,Main Peak,42.7,42.7,%,,,Table 1 r6 c5,reported
+PMC10215015,mAb-a,"pH 6, 5d",charge,Basic Peaks,45.8,45.8,%,,,Table 1 r6 c6,reported
+PMC10215015,mAb-a,"pH 6, 5d",chemical,Asu D55,6.5,6.5,%,,,Table 1 r6 c7,reported
+PMC10215015,mAb-a,"pH 6, 5d",chemical,Iso D55,12.5,12.5,%,,,Table 1 r6 c8,reported
+PMC10215015,mAb-a,"pH 6, 5d",chemical,Sum,19.0,19.0,%,,,Table 1 r6 c9,reported
+PMC10215015,mAb-a,"pH 7, 0",charge,Acid Peaks,16.9,16.9,%,,,Table 1 r7 c4,reported
+PMC10215015,mAb-a,"pH 7, 0",charge,Main Peak,61.4,61.4,%,,,Table 1 r7 c5,reported
+PMC10215015,mAb-a,"pH 7, 0",charge,Basic Peaks,21.7,21.7,%,,,Table 1 r7 c6,reported
+PMC10215015,mAb-a,"pH 7, 0",chemical,Asu D55,2.1,2.1,%,,,Table 1 r7 c7,reported
+PMC10215015,mAb-a,"pH 7, 0",chemical,Iso D55,4.4,4.4,%,,,Table 1 r7 c8,reported
+PMC10215015,mAb-a,"pH 7, 0",chemical,Sum,6.5,6.5,%,,,Table 1 r7 c9,reported
+PMC10215015,mAb-a,"pH 7, 5d",charge,Acid Peaks,18.2,18.2,%,,,Table 1 r8 c4,reported
+PMC10215015,mAb-a,"pH 7, 5d",charge,Main Peak,62.0,62.0,%,,,Table 1 r8 c5,reported
+PMC10215015,mAb-a,"pH 7, 5d",charge,Basic Peaks,19.8,19.8,%,,,Table 1 r8 c6,reported
+PMC10215015,mAb-a,"pH 7, 5d",chemical,Asu D55,2.3,2.3,%,,,Table 1 r8 c7,reported
+PMC10215015,mAb-a,"pH 7, 5d",chemical,Iso D55,6.0,6.0,%,,,Table 1 r8 c8,reported
+PMC10215015,mAb-a,"pH 7, 5d",chemical,Sum,8.3,8.3,%,,,Table 1 r8 c9,reported
+PMC10525203,mAb,A,chemical,N-1,78.2,78.2,%,,,Table 2 r3 c2,fraction_conflict
+PMC10525203,mAb,A,chemical,N-327,8.5,8.5,%,,,Table 2 r3 c3,fraction_conflict
+PMC10525203,mAb,A,chemical,N386/391,5.0,5.0,%,,,Table 2 r3 c4,fraction_conflict
+PMC10525203,mAb,A,chemical,N-terminal clipping,1.4,1.4,%,,,Table 2 r3 c5,fraction_conflict
+PMC10525203,mAb,B,chemical,N-1,44.4,44.4,%,,,Table 2 r4 c2,fraction_conflict
+PMC10525203,mAb,B,chemical,N-327,2.6,2.6,%,,,Table 2 r4 c3,fraction_conflict
+PMC10525203,mAb,B,chemical,N386/391,4.7,4.7,%,,,Table 2 r4 c4,fraction_conflict
+PMC10525203,mAb,B,chemical,N-terminal clipping,2.9,2.9,%,,,Table 2 r4 c5,fraction_conflict
+PMC10525203,mAb,C,chemical,N-1,4.6,4.6,%,,,Table 2 r5 c2,fraction_conflict
+PMC10525203,mAb,C,chemical,N-327,30.3,30.3,%,,,Table 2 r5 c3,fraction_conflict
+PMC10525203,mAb,C,chemical,N386/391,7.4,7.4,%,,,Table 2 r5 c4,fraction_conflict
+PMC10525203,mAb,C,chemical,N-terminal clipping,5.2,5.2,%,,,Table 2 r5 c5,fraction_conflict
+PMC10525203,mAb,D,chemical,N-1,1.4,1.4,%,,,Table 2 r6 c2,fraction_conflict
+PMC10525203,mAb,D,chemical,N-327,11.3,11.3,%,,,Table 2 r6 c3,fraction_conflict
+PMC10525203,mAb,D,chemical,N386/391,11.5,11.5,%,,,Table 2 r6 c4,fraction_conflict
+PMC10525203,mAb,D,chemical,N-terminal clipping,8.5,8.5,%,,,Table 2 r6 c5,fraction_conflict
+PMC10525203,mAb,E,chemical,N-1,0.4,0.4,%,,,Table 2 r7 c2,fraction_conflict
+PMC10525203,mAb,E,chemical,N-327,0.8,0.8,%,,,Table 2 r7 c3,fraction_conflict
+PMC10525203,mAb,E,chemical,N386/391,5.8,5.8,%,,,Table 2 r7 c4,fraction_conflict
+PMC10525203,mAb,E,chemical,N-terminal clipping,5.8,5.8,%,,,Table 2 r7 c5,fraction_conflict
+PMC10525203,mAb,F,chemical,N-1,0.5,0.5,%,,,Table 2 r8 c2,fraction_conflict
+PMC10525203,mAb,F,chemical,N-327,0.7,0.7,%,,,Table 2 r8 c3,fraction_conflict
+PMC10525203,mAb,F,chemical,N386/391,4.9,4.9,%,,,Table 2 r8 c4,fraction_conflict
+PMC10525203,mAb,F,chemical,N-terminal clipping,27.1,27.1,%,,,Table 2 r8 c5,fraction_conflict
+PMC10525203,mAb,B,function,ELISA relative potency,84,84,%,,,Figure 6B printed label B,fraction_conflict
+PMC10525203,mAb,C,function,ELISA relative potency,77,77,%,,,Figure 6B printed label C,fraction_conflict
+PMC10525203,mAb,D,function,ELISA relative potency,87,87,%,,,Figure 6B printed label D,fraction_conflict
+PMC10525203,mAb,E,function,ELISA relative potency,93,93,%,,,Figure 6B printed label E,fraction_conflict
+PMC10525203,mAb,F,function,ELISA relative potency,93,93,%,,,Figure 6B printed label F,fraction_conflict
+PMC10525203,mAb,G,function,ELISA relative potency,94,94,%,,,Figure 6B printed label G,fraction_conflict
+PMC10761137,mAb1,PAA Control,physical,Tmα (°C),-,,°C,,,Table S1 r2 c2,no_peak
+PMC10761137,mAb1,PAA Control,physical,Tmβ (°C),-,,°C,,,Table S1 r2 c3,no_peak
+PMC10761137,mAb1,PAA Control,physical,Tm1 (°C),68.6±0.0,68.6,°C,0.0,as_reported,Table S1 r2 c4,reported
+PMC10761137,mAb1,PAA Control,physical,Tm2 (°C),77.1±0.0,77.1,°C,0.0,as_reported,Table S1 r2 c5,reported
+PMC10761137,mAb1,PAA Control,physical,Tm3 (°C),83.5±0.0,83.5,°C,0.0,as_reported,Table S1 r2 c6,reported
+PMC10761137,mAb1,PAA 5%,physical,Tmα (°C),61.3±0.1,61.3,°C,0.1,as_reported,Table S1 r3 c2,reported
+PMC10761137,mAb1,PAA 5%,physical,Tmβ (°C),-,,°C,,,Table S1 r3 c3,no_peak
+PMC10761137,mAb1,PAA 5%,physical,Tm1 (°C),68.2±0.1,68.2,°C,0.1,as_reported,Table S1 r3 c4,reported
+PMC10761137,mAb1,PAA 5%,physical,Tm2 (°C),77.2±0.0,77.2,°C,0.0,as_reported,Table S1 r3 c5,reported
+PMC10761137,mAb1,PAA 5%,physical,Tm3 (°C),83.7±0.0,83.7,°C,0.0,as_reported,Table S1 r3 c6,reported
+PMC10761137,mAb1,PAA 25%,physical,Tmα (°C),60.4±0.0,60.4,°C,0.0,as_reported,Table S1 r4 c2,reported
+PMC10761137,mAb1,PAA 25%,physical,Tmβ (°C),-,,°C,,,Table S1 r4 c3,no_peak
+PMC10761137,mAb1,PAA 25%,physical,Tm1 (°C),68.1±0.1,68.1,°C,0.1,as_reported,Table S1 r4 c4,reported
+PMC10761137,mAb1,PAA 25%,physical,Tm2 (°C),77.2±0.0,77.2,°C,0.0,as_reported,Table S1 r4 c5,reported
+PMC10761137,mAb1,PAA 25%,physical,Tm3 (°C),83.7±0.0,83.7,°C,0.0,as_reported,Table S1 r4 c6,reported
+PMC10761137,mAb1,PAA 50%,physical,Tmα (°C),60.6±0.0,60.6,°C,0.0,as_reported,Table S1 r5 c2,reported
+PMC10761137,mAb1,PAA 50%,physical,Tmβ (°C),71.3±0.3,71.3,°C,0.3,as_reported,Table S1 r5 c3,reported
+PMC10761137,mAb1,PAA 50%,physical,Tm1 (°C),-,,°C,,,Table S1 r5 c4,no_peak
+PMC10761137,mAb1,PAA 50%,physical,Tm2 (°C),77.1±0.0,77.1,°C,0.0,as_reported,Table S1 r5 c5,reported
+PMC10761137,mAb1,PAA 50%,physical,Tm3 (°C),-,,°C,,,Table S1 r5 c6,no_peak
+PMC10761137,mAb1,PAA 100%,physical,Tmα (°C),60.6±0.0,60.6,°C,0.0,as_reported,Table S1 r6 c2,reported
+PMC10761137,mAb1,PAA 100%,physical,Tmβ (°C),70.8±0.4,70.8,°C,0.4,as_reported,Table S1 r6 c3,reported
+PMC10761137,mAb1,PAA 100%,physical,Tm1 (°C),-,,°C,,,Table S1 r6 c4,no_peak
+PMC10761137,mAb1,PAA 100%,physical,Tm2 (°C),77.1±0.0,77.1,°C,0.0,as_reported,Table S1 r6 c5,reported
+PMC10761137,mAb1,PAA 100%,physical,Tm3 (°C),-,,°C,,,Table S1 r6 c6,no_peak
+PMC10761137,mAb1,PAA Control,physical,HMMS%,0.48,0.48,%,,,Table S6 r2 c2,reported
+PMC10761137,mAb1,PAA 5%,physical,HMMS%,0.51,0.51,%,,,Table S6 r3 c2,reported
+PMC10761137,mAb1,PAA 25%,physical,HMMS%,0.55,0.55,%,,,Table S6 r4 c2,reported
+PMC10761137,mAb1,PAA 50%,physical,HMMS%,0.61,0.61,%,,,Table S6 r5 c2,reported
+PMC10761137,mAb1,PAA 100%,physical,HMMS%,0.91,0.91,%,,,Table S6 r6 c2,reported
+PMC11684140,Pembrolizumab IgG4,overall,chemical,extent QCLMa,62.8,62.8,%,,,Table IV r3 c2,reported
+PMC11684140,Pembrolizumab IgG4,overall,chemical,extent HPLC CExb,56.2,56.2,%,,,Table IV r3 c3,reported
+PMC11684140,Evolocumab IgG4,overall,chemical,extent QCLMa,76.2,76.2,%,,,Table IV r4 c2,reported
+PMC11684140,Evolocumab IgG4,overall,chemical,extent HPLC CExb,72.4,72.4,%,,,Table IV r4 c3,reported
+PMC11684140,Briakinumab IgG4,overall,chemical,extent QCLMa,11.4,11.4,%,,,Table IV r5 c2,reported
+PMC11684140,Briakinumab IgG4,overall,chemical,extent HPLC CExb,15.3*,15.3,%,,,Table IV r5 c3,gradient_note
+PMC11684140,Trastuzumab IgG4,overall,chemical,extent QCLMa,92.4,92.4,%,,,Table IV r6 c2,reported
+PMC11684140,Trastuzumab IgG4,overall,chemical,extent HPLC CExb,89.5,89.5,%,,,Table IV r6 c3,reported
+PMC13509498,OR,glycation,chemical,LC:V3,0.16 ± 0.07,0.16,%,0.07,SD n=3,Table 3 r3 c4,reported
+PMC13509498,BS1,glycation,chemical,LC:V3,0.14 ± 0.05,0.14,%,0.05,SD n=3,Table 3 r3 c5,reported
+PMC13509498,BS2,glycation,chemical,LC:V3,0.10 ± 0.04,0.10,%,0.04,SD n=3,Table 3 r3 c6,reported
+PMC13509498,BS3,glycation,chemical,LC:V3,0.15 ± 0.04,0.15,%,0.04,SD n=3,Table 3 r3 c7,reported
+PMC13509498,OR,glycation,chemical,LC:V4,1.09 ± 0.12,1.09,%,0.12,SD n=3,Table 3 r4 c4,reported
+PMC13509498,BS1,glycation,chemical,LC:V4,0.86 ± 0.12,0.86,%,0.12,SD n=3,Table 3 r4 c5,reported
+PMC13509498,BS2,glycation,chemical,LC:V4,0.71 ± 0.20,0.71,%,0.20,SD n=3,Table 3 r4 c6,reported
+PMC13509498,BS3,glycation,chemical,LC:V4,0.96 ± 0.14,0.96,%,0.14,SD n=3,Table 3 r4 c7,reported
+PMC13509498,OR,glycation,chemical,LC:V5,9.71 ± 0.69,9.71,%,0.69,SD n=3,Table 3 r5 c4,reported
+PMC13509498,BS1,glycation,chemical,LC:V5,10.0 ± 0.78,10.0,%,0.78,SD n=3,Table 3 r5 c5,reported
+PMC13509498,BS2,glycation,chemical,LC:V5,10.2 ± 0.63,10.2,%,0.63,SD n=3,Table 3 r5 c6,reported
+PMC13509498,BS3,glycation,chemical,LC:V5,9.46 ± 0.58,9.46,%,0.58,SD n=3,Table 3 r5 c7,reported
+PMC13509498,OR,glycation,chemical,LC:V7,16.0 ± 1.00,16.0,%,1.00,SD n=3,Table 3 r6 c4,reported
+PMC13509498,BS1,glycation,chemical,LC:V7,16.6 ± 1.01,16.6,%,1.01,SD n=3,Table 3 r6 c5,reported
+PMC13509498,BS2,glycation,chemical,LC:V7,15.4 ± 0.87,15.4,%,0.87,SD n=3,Table 3 r6 c6,reported
+PMC13509498,BS3,glycation,chemical,LC:V7,15.7 ± 0.92,15.7,%,0.92,SD n=3,Table 3 r6 c7,reported
+PMC13509498,OR,glycation,chemical,LC:V8,1.95 ± 0.21,1.95,%,0.21,SD n=3,Table 3 r7 c4,reported
+PMC13509498,BS1,glycation,chemical,LC:V8,2.00 ± 0.18,2.00,%,0.18,SD n=3,Table 3 r7 c5,reported
+PMC13509498,BS2,glycation,chemical,LC:V8,1.35 ± 0.27,1.35,%,0.27,SD n=3,Table 3 r7 c6,reported
+PMC13509498,BS3,glycation,chemical,LC:V8,1.52 ± 0.21,1.52,%,0.21,SD n=3,Table 3 r7 c7,reported
+PMC13509498,OR,glycation,chemical,HC:V7,13.7 ± 0.92,13.7,%,0.92,SD n=3,Table 3 r8 c4,reported
+PMC13509498,BS1,glycation,chemical,HC:V7,14.2 ± 0.71,14.2,%,0.71,SD n=3,Table 3 r8 c5,reported
+PMC13509498,BS2,glycation,chemical,HC:V7,14.0 ± 0.80,14.0,%,0.80,SD n=3,Table 3 r8 c6,reported
+PMC13509498,BS3,glycation,chemical,HC:V7,13.3 ± 0.87,13.3,%,0.87,SD n=3,Table 3 r8 c7,reported
+PMC13509498,OR,glycation,chemical,HC:V10,0.81 ± 0.11,0.81,%,0.11,SD n=3,Table 3 r9 c4,reported
+PMC13509498,BS1,glycation,chemical,HC:V10,0.63 ± 0.13,0.63,%,0.13,SD n=3,Table 3 r9 c5,reported
+PMC13509498,BS2,glycation,chemical,HC:V10,0.55 ± 0.10,0.55,%,0.10,SD n=3,Table 3 r9 c6,reported
+PMC13509498,BS3,glycation,chemical,HC:V10,0.78 ± 0.12,0.78,%,0.12,SD n=3,Table 3 r9 c7,reported
+PMC13509498,OR,glycation,chemical,HC:V15,1.23 ± 0.14,1.23,%,0.14,SD n=3,Table 3 r10 c4,reported
+PMC13509498,BS1,glycation,chemical,HC:V15,1.15 ± 0.17,1.15,%,0.17,SD n=3,Table 3 r10 c5,reported
+PMC13509498,BS2,glycation,chemical,HC:V15,1.35 ± 0.16,1.35,%,0.16,SD n=3,Table 3 r10 c6,reported
+PMC13509498,BS3,glycation,chemical,HC:V15,1.41 ± 0.11,1.41,%,0.11,SD n=3,Table 3 r10 c7,reported
+PMC13509498,OR,glycation,chemical,HC:V20,0.50 ± 0.14,0.50,%,0.14,SD n=3,Table 3 r11 c4,reported
+PMC13509498,BS1,glycation,chemical,HC:V20,0.46 ± 0.10,0.46,%,0.10,SD n=3,Table 3 r11 c5,reported
+PMC13509498,BS2,glycation,chemical,HC:V20,0.42 ± 0.10,0.42,%,0.10,SD n=3,Table 3 r11 c6,reported
+PMC13509498,BS3,glycation,chemical,HC:V20,0.44 ± 0.12,0.44,%,0.12,SD n=3,Table 3 r11 c7,reported
+PMC5384710,mAb-A,Control,chemical,Non-ox,97.5,97.5,%,,,Table 2 r3 c2,reported
+PMC5384710,mAb-A,Control,chemical,1-ox,1.9,1.9,%,,,Table 2 r3 c3,reported
+PMC5384710,mAb-A,Control,chemical,2-ox,0.6,0.6,%,,,Table 2 r3 c4,reported
+PMC5384710,mAb-A,Control,chemical,3-ox,ND,,%,,,Table 2 r3 c5,not_detected
+PMC5384710,mAb-A,Control,chemical,Total Oxidized*,2.5,2.5,%,,,Table 2 r3 c6,reported
+PMC5384710,mAb-A,Back Row,chemical,Non-ox,97.0,97.0,%,,,Table 2 r4 c2,reported
+PMC5384710,mAb-A,Back Row,chemical,1-ox,2.2,2.2,%,,,Table 2 r4 c3,reported
+PMC5384710,mAb-A,Back Row,chemical,2-ox,0.8,0.8,%,,,Table 2 r4 c4,reported
+PMC5384710,mAb-A,Back Row,chemical,3-ox,ND,,%,,,Table 2 r4 c5,not_detected
+PMC5384710,mAb-A,Back Row,chemical,Total Oxidized*,3.0,3.0,%,,,Table 2 r4 c6,reported
+PMC5384710,mAb-A,Middle Row,chemical,Non-ox,96.8,96.8,%,,,Table 2 r5 c2,reported
+PMC5384710,mAb-A,Middle Row,chemical,1-ox,2.2,2.2,%,,,Table 2 r5 c3,reported
+PMC5384710,mAb-A,Middle Row,chemical,2-ox,1.0,1.0,%,,,Table 2 r5 c4,reported
+PMC5384710,mAb-A,Middle Row,chemical,3-ox,ND,,%,,,Table 2 r5 c5,not_detected
+PMC5384710,mAb-A,Middle Row,chemical,Total Oxidized*,3.2,3.2,%,,,Table 2 r5 c6,reported
+PMC5384710,mAb-A,Front Row,chemical,Non-ox,86.7,86.7,%,,,Table 2 r6 c2,reported
+PMC5384710,mAb-A,Front Row,chemical,1-ox,3.2,3.2,%,,,Table 2 r6 c3,reported
+PMC5384710,mAb-A,Front Row,chemical,2-ox,8.8,8.8,%,,,Table 2 r6 c4,reported
+PMC5384710,mAb-A,Front Row,chemical,3-ox,1.2,1.2,%,,,Table 2 r6 c5,reported
+PMC5384710,mAb-A,Front Row,chemical,Total Oxidized*,13.3,13.3,%,,,Table 2 r6 c6,reported
+PMC5384710,mAb-A,UV 4h WL 30h (20% ICH),chemical,Non-ox,83.1,83.1,%,,,Table 2 r7 c2,reported
+PMC5384710,mAb-A,UV 4h WL 30h (20% ICH),chemical,1-ox,3.1,3.1,%,,,Table 2 r7 c3,reported
+PMC5384710,mAb-A,UV 4h WL 30h (20% ICH),chemical,2-ox,11.7,11.7,%,,,Table 2 r7 c4,reported
+PMC5384710,mAb-A,UV 4h WL 30h (20% ICH),chemical,3-ox,2.0,2.0,%,,,Table 2 r7 c5,reported
+PMC5384710,mAb-A,UV 4h WL 30h (20% ICH),chemical,Total Oxidized*,16.9,16.9,%,,,Table 2 r7 c6,reported
+PMC5384710,mAb-A,100 µM Peracetic Acid,chemical,Non-ox,80.9,80.9,%,,,Table 2 r8 c2,reported
+PMC5384710,mAb-A,100 µM Peracetic Acid,chemical,1-ox,12.4,12.4,%,,,Table 2 r8 c3,reported
+PMC5384710,mAb-A,100 µM Peracetic Acid,chemical,2-ox,4.1,4.1,%,,,Table 2 r8 c4,reported
+PMC5384710,mAb-A,100 µM Peracetic Acid,chemical,3-ox,2.6,2.6,%,,,Table 2 r8 c5,reported
+PMC5384710,mAb-A,100 µM Peracetic Acid,chemical,Total Oxidized*,19.1,19.1,%,,,Table 2 r8 c6,reported
+PMC5397608,study material 1,"40 °C, 0 days",physical,monomer area,79.10,79.10,%,,,Table 3 r2 c3,reported
+PMC5397608,study material 1,"40 °C, 180 days",physical,monomer area,62.22,62.22,%,,,Table 3 r2 c4,reported
+PMC5397608,study material 2,"40 °C, 0 days",physical,monomer area,97.02,97.02,%,,,Table 3 r3 c3,reported
+PMC5397608,study material 2,"40 °C, 180 days",physical,monomer area,93.80,93.80,%,,,Table 3 r3 c4,reported
+PMC7153825,Combo,"25 °C, 3 months",chemical,"HC Asn-388, Asn-393",4.3,4.3,%,,,Table 1 r3 c3,reported
+PMC7153825,Combo,"25 °C, 3 months",chemical,HC Asn-329,5.3,5.3,%,,,Table 1 r3 c4,reported
+PMC7153825,Combo,"25 °C, 3 months",chemical,mAb-B LC Asn-30,18.6,18.6,%,,,Table 1 r3 c5,reported
+PMC7153825,mAb-A,"25 °C, 3 months",chemical,"HC Asn-388, Asn-393",3.5,3.5,%,,,Table 1 r4 c3,reported
+PMC7153825,mAb-A,"25 °C, 3 months",chemical,HC Asn-329,5.6,5.6,%,,,Table 1 r4 c4,reported
+PMC7153825,mAb-A,"25 °C, 3 months",chemical,mAb-B LC Asn-30,NA,,%,,,Table 1 r4 c5,not_applicable
+PMC7153825,mAb-A fraction by HIC,"25 °C, 3 months",chemical,"HC Asn-388, Asn-393",3.8,3.8,%,,,Table 1 r5 c3,reported
+PMC7153825,mAb-A fraction by HIC,"25 °C, 3 months",chemical,HC Asn-329,6.6,6.6,%,,,Table 1 r5 c4,reported
+PMC7153825,mAb-A fraction by HIC,"25 °C, 3 months",chemical,mAb-B LC Asn-30,NA,,%,,,Table 1 r5 c5,not_applicable
+PMC7153825,mAb-B,"25 °C, 3 months",chemical,"HC Asn-388, Asn-393",4.2,4.2,%,,,Table 1 r6 c3,reported
+PMC7153825,mAb-B,"25 °C, 3 months",chemical,HC Asn-329,ND,,%,,,Table 1 r6 c4,not_detected
+PMC7153825,mAb-B,"25 °C, 3 months",chemical,mAb-B LC Asn-30,14.3,14.3,%,,,Table 1 r6 c5,reported
+PMC7153825,mAb-B fraction by HIC,"25 °C, 3 months",chemical,"HC Asn-388, Asn-393",3.9,3.9,%,,,Table 1 r7 c3,reported
+PMC7153825,mAb-B fraction by HIC,"25 °C, 3 months",chemical,HC Asn-329,ND,,%,,,Table 1 r7 c4,not_detected
+PMC7153825,mAb-B fraction by HIC,"25 °C, 3 months",chemical,mAb-B LC Asn-30,13.4,13.4,%,,,Table 1 r7 c5,reported
+PMC7153825,Combo,"40 °C, 3 months",chemical,"HC Asn-388, Asn-393",8.8,8.8,%,,,Table 1 r8 c3,reported
+PMC7153825,Combo,"40 °C, 3 months",chemical,HC Asn-329,47.4,47.4,%,,,Table 1 r8 c4,reported
+PMC7153825,Combo,"40 °C, 3 months",chemical,mAb-B LC Asn-30,60.0,60.0,%,,,Table 1 r8 c5,reported
+PMC7153825,mAb-A,"40 °C, 3 months",chemical,"HC Asn-388, Asn-393",8.7,8.7,%,,,Table 1 r9 c3,reported
+PMC7153825,mAb-A,"40 °C, 3 months",chemical,HC Asn-329,48.3,48.3,%,,,Table 1 r9 c4,reported
+PMC7153825,mAb-A,"40 °C, 3 months",chemical,mAb-B LC Asn-30,NA,,%,,,Table 1 r9 c5,not_applicable
+PMC7153825,mAb-A fraction by HIC,"40 °C, 3 months",chemical,"HC Asn-388, Asn-393",8.6,8.6,%,,,Table 1 r10 c3,reported
+PMC7153825,mAb-A fraction by HIC,"40 °C, 3 months",chemical,HC Asn-329,48.3,48.3,%,,,Table 1 r10 c4,reported
+PMC7153825,mAb-A fraction by HIC,"40 °C, 3 months",chemical,mAb-B LC Asn-30,NA,,%,,,Table 1 r10 c5,not_applicable
+PMC7153825,mAb-B,"40 °C, 3 months",chemical,"HC Asn-388, Asn-393",6.9,6.9,%,,,Table 1 r11 c3,reported
+PMC7153825,mAb-B,"40 °C, 3 months",chemical,HC Asn-329,8.8,8.8,%,,,Table 1 r11 c4,reported
+PMC7153825,mAb-B,"40 °C, 3 months",chemical,mAb-B LC Asn-30,33.6,33.6,%,,,Table 1 r11 c5,reported
+PMC7153825,mAb-B fraction by HIC,"40 °C, 3 months",chemical,"HC Asn-388, Asn-393",9.2,9.2,%,,,Table 1 r12 c3,reported
+PMC7153825,mAb-B fraction by HIC,"40 °C, 3 months",chemical,HC Asn-329,10.8,10.8,%,,,Table 1 r12 c4,reported
+PMC7153825,mAb-B fraction by HIC,"40 °C, 3 months",chemical,mAb-B LC Asn-30,45.9,45.9,%,,,Table 1 r12 c5,reported
+PMC7299211,trastuzumab,4ºC,charge,Acidic,15.70%,15.70,%,,,Table 1 r2 c2,reported
+PMC7299211,trastuzumab,4ºC,charge,Main,74.80%,74.80,%,,,Table 1 r2 c3,reported
+PMC7299211,trastuzumab,4ºC,charge,Basic,9.50%,9.50,%,,,Table 1 r2 c4,reported
+PMC7299211,trastuzumab,Low pH 1day,charge,Acidic,15.72%,15.72,%,,,Table 1 r3 c2,reported
+PMC7299211,trastuzumab,Low pH 1day,charge,Main,74.64%,74.64,%,,,Table 1 r3 c3,reported
+PMC7299211,trastuzumab,Low pH 1day,charge,Basic,9.64%,9.64,%,,,Table 1 r3 c4,reported
+PMC7299211,trastuzumab,Low pH 7day,charge,Acidic,13.85%,13.85,%,,,Table 1 r4 c2,reported
+PMC7299211,trastuzumab,Low pH 7day,charge,Main,73.34%,73.34,%,,,Table 1 r4 c3,reported
+PMC7299211,trastuzumab,Low pH 7day,charge,Basic,12.81%,12.81,%,,,Table 1 r4 c4,reported
+PMC7299211,trastuzumab,High pH 7day,charge,Acidic,80.92%,80.92,%,,,Table 1 r5 c2,reported
+PMC7299211,trastuzumab,High pH 7day,charge,Main,17.31%,17.31,%,,,Table 1 r5 c3,reported
+PMC7299211,trastuzumab,High pH 7day,charge,Basic,1.77%,1.77,%,,,Table 1 r5 c4,reported
+PMC7299211,trastuzumab,50ºC,charge,Acidic,21.35%,21.35,%,,,Table 1 r6 c2,reported
+PMC7299211,trastuzumab,50ºC,charge,Main,56.83%,56.83,%,,,Table 1 r6 c3,reported
+PMC7299211,trastuzumab,50ºC,charge,Basic,21.82%,21.82,%,,,Table 1 r6 c4,reported
+PMC7299211,trastuzumab,Light 1x,charge,Acidic,39.07%,39.07,%,,,Table 1 r7 c2,reported
+PMC7299211,trastuzumab,Light 1x,charge,Main,41.30%,41.30,%,,,Table 1 r7 c3,reported
+PMC7299211,trastuzumab,Light 1x,charge,Basic,19.63,19.63,%,,,Table 1 r7 c4,reported
+PMC8070435,mAb1,AAPH Control,physical,Aggregates (%),1.0,1.0,%,,,Table 1 r2 c2,reported
+PMC8070435,mAb1,AAPH Control,physical,Monomer (%),98.8,98.8,%,,,Table 1 r2 c3,reported
+PMC8070435,mAb1,AAPH Control,physical,Fragments (%),0.2,0.2,%,,,Table 1 r2 c4,reported
+PMC8070435,mAb1,1 mM AAPH,physical,Aggregates (%),33.7,33.7,%,,,Table 1 r3 c2,reported
+PMC8070435,mAb1,1 mM AAPH,physical,Monomer (%),65.9,65.9,%,,,Table 1 r3 c3,reported
+PMC8070435,mAb1,1 mM AAPH,physical,Fragments (%),0.4,0.4,%,,,Table 1 r3 c4,reported
+PMC8070435,mAb1,3 mM AAPH,physical,Aggregates (%),50.5,50.5,%,,,Table 1 r4 c2,reported
+PMC8070435,mAb1,3 mM AAPH,physical,Monomer (%),48.9,48.9,%,,,Table 1 r4 c3,reported
+PMC8070435,mAb1,3 mM AAPH,physical,Fragments (%),0.6,0.6,%,,,Table 1 r4 c4,reported
+PMC8070435,mAb1,5 mM AAPH,physical,Aggregates (%),55.8,55.8,%,,,Table 1 r5 c2,reported
+PMC8070435,mAb1,5 mM AAPH,physical,Monomer (%),43.5,43.5,%,,,Table 1 r5 c3,reported
+PMC8070435,mAb1,5 mM AAPH,physical,Fragments (%),0.7,0.7,%,,,Table 1 r5 c4,reported
+PMC7467420,rituximab,treated,chemical,MS Met(O),17.9 ± 1.3,17.9,%,1.3,as_reported,Table 1 MS c2,reported
+PMC7467420,adalimumab,treated,chemical,MS Met(O),21.3 ± 1.2,21.3,%,1.2,as_reported,Table 1 MS c3,reported
+PMC8541347,LMU1,"COP −A −P, initial, 0 m",formulation,residual moisture,0.50 ± 0.04,0.50,%,0.04,"SD of mean, n=3 vials",Table 1 LMU1 row1 data1,reported
+PMC8541347,LMU1,"COP −A −P, 4 °C, 3 m",formulation,residual moisture,0.88 ± 0.04,0.88,%,0.04,"SD of mean, n=3 vials",Table 1 LMU1 row1 data2,reported
+PMC8541347,LMU1,"COP −A −P, 4 °C, 6 m",formulation,residual moisture,0.92 ± 0.03,0.92,%,0.03,"SD of mean, n=3 vials",Table 1 LMU1 row1 data3,reported
+PMC8541347,LMU1,"COP −A −P, 25 °C, 1 m",formulation,residual moisture,0.68 ± 0.00,0.68,%,0.00,"SD of mean, n=3 vials",Table 1 LMU1 row1 data4,reported
+PMC8541347,LMU1,"COP −A −P, 25 °C, 3 m",formulation,residual moisture,1.13 ± 0.01,1.13,%,0.01,"SD of mean, n=3 vials",Table 1 LMU1 row1 data5,reported
+PMC8541347,LMU1,"COP −A −P, 40 °C, 1 m",formulation,residual moisture,0.68 ± 0.02,0.68,%,0.02,"SD of mean, n=3 vials",Table 1 LMU1 row1 data6,reported
+PMC8541347,LMU1,"COP −A −P, 40 °C, 3 m",formulation,residual moisture,1.02 ± 0.03,1.02,%,0.03,"SD of mean, n=3 vials",Table 1 LMU1 row1 data7,reported
+PMC8541347,LMU1,"COP +A +P, initial, 0 m",formulation,residual moisture,0.50 ± 0.04,0.50,%,0.04,"SD of mean, n=3 vials",Table 1 LMU1 row2 data1,reported
+PMC8541347,LMU1,"COP +A +P, 4 °C, 3 m",formulation,residual moisture,0.78 ± 0.04,0.78,%,0.04,"SD of mean, n=3 vials",Table 1 LMU1 row2 data2,reported
+PMC8541347,LMU1,"COP +A +P, 4 °C, 6 m",formulation,residual moisture,0.61 ± 0.02,0.61,%,0.02,"SD of mean, n=3 vials",Table 1 LMU1 row2 data3,reported
+PMC8541347,LMU1,"COP +A +P, 25 °C, 1 m",formulation,residual moisture,0.57 ± 0.02,0.57,%,0.02,"SD of mean, n=3 vials",Table 1 LMU1 row2 data4,reported
+PMC8541347,LMU1,"COP +A +P, 25 °C, 3 m",formulation,residual moisture,0.81 ± 0.02,0.81,%,0.02,"SD of mean, n=3 vials",Table 1 LMU1 row2 data5,reported
+PMC8541347,LMU1,"COP +A +P, 40 °C, 1 m",formulation,residual moisture,0.66 ± 0.01,0.66,%,0.01,"SD of mean, n=3 vials",Table 1 LMU1 row2 data6,reported
+PMC8541347,LMU1,"COP +A +P, 40 °C, 3 m",formulation,residual moisture,0.84 ± 0.01,0.84,%,0.01,"SD of mean, n=3 vials",Table 1 LMU1 row2 data7,reported
+PMC8541347,LMU1,"Glass, initial, 0 m",formulation,residual moisture,0.38 ± 0.08,0.38,%,0.08,"SD of mean, n=3 vials",Table 1 LMU1 row3 data1,reported
+PMC8541347,LMU1,"Glass, 4 °C, 3 m",formulation,residual moisture,0.65 ± 0.08,0.65,%,0.08,"SD of mean, n=3 vials",Table 1 LMU1 row3 data2,reported
+PMC8541347,LMU1,"Glass, 4 °C, 6 m",formulation,residual moisture,0.47 ± 0.03,0.47,%,0.03,"SD of mean, n=3 vials",Table 1 LMU1 row3 data3,reported
+PMC8541347,LMU1,"Glass, 25 °C, 1 m",formulation,residual moisture,0.48 ± 0.03,0.48,%,0.03,"SD of mean, n=3 vials",Table 1 LMU1 row3 data4,reported
+PMC8541347,LMU1,"Glass, 25 °C, 3 m",formulation,residual moisture,0.68 ± 0.02,0.68,%,0.02,"SD of mean, n=3 vials",Table 1 LMU1 row3 data5,reported
+PMC8541347,LMU1,"Glass, 40 °C, 1 m",formulation,residual moisture,0.54 ± 0.02,0.54,%,0.02,"SD of mean, n=3 vials",Table 1 LMU1 row3 data6,reported
+PMC8541347,LMU1,"Glass, 40 °C, 3 m",formulation,residual moisture,0.60 ± 0.06,0.60,%,0.06,"SD of mean, n=3 vials",Table 1 LMU1 row3 data7,reported
+PMC8541347,LMU2,"COP −A −P, initial, 0 m",formulation,residual moisture,1.17 ± 0.05,1.17,%,0.05,"SD of mean, n=3 vials",Table 1 LMU2 row1 data1,reported
+PMC8541347,LMU2,"COP −A −P, 4 °C, 12 m",formulation,residual moisture,1.71 ± 0.11,1.71,%,0.11,"SD of mean, n=3 vials",Table 1 LMU2 row1 data2,reported
+PMC8541347,LMU2,"COP −A −P, 25 °C, 1 m",formulation,residual moisture,1.24 ± 0.11,1.24,%,0.11,"SD of mean, n=3 vials",Table 1 LMU2 row1 data3,reported
+PMC8541347,LMU2,"COP −A −P, 25 °C, 3 m",formulation,residual moisture,1.74 ± 0.07,1.74,%,0.07,"SD of mean, n=3 vials",Table 1 LMU2 row1 data4,reported
+PMC8541347,LMU2,"COP −A −P, 40 °C, 1 m",formulation,residual moisture,1.17 ± 0.04,1.17,%,0.04,"SD of mean, n=3 vials",Table 1 LMU2 row1 data5,reported
+PMC8541347,LMU2,"COP −A −P, 40 °C, 3 m",formulation,residual moisture,1.68 ± 0.01,1.68,%,0.01,"SD of mean, n=3 vials",Table 1 LMU2 row1 data6,reported
+PMC8541347,LMU2,"COP +A +P, initial, 0 m",formulation,residual moisture,1.17 ± 0.05,1.17,%,0.05,"SD of mean, n=3 vials",Table 1 LMU2 row2 data1,reported
+PMC8541347,LMU2,"COP +A +P, 4 °C, 12 m",formulation,residual moisture,1.30 ± 0.03,1.30,%,0.03,"SD of mean, n=3 vials",Table 1 LMU2 row2 data2,reported
+PMC8541347,LMU2,"COP +A +P, 25 °C, 1 m",formulation,residual moisture,1.26 ± 0.09,1.26,%,0.09,"SD of mean, n=3 vials",Table 1 LMU2 row2 data3,reported
+PMC8541347,LMU2,"COP +A +P, 25 °C, 3 m",formulation,residual moisture,1.21 ± 0.03,1.21,%,0.03,"SD of mean, n=3 vials",Table 1 LMU2 row2 data4,reported
+PMC8541347,LMU2,"COP +A +P, 40 °C, 1 m",formulation,residual moisture,1.20 ± 0.06,1.20,%,0.06,"SD of mean, n=3 vials",Table 1 LMU2 row2 data5,reported
+PMC8541347,LMU2,"COP +A +P, 40 °C, 3 m",formulation,residual moisture,1.23 ± 0.07,1.23,%,0.07,"SD of mean, n=3 vials",Table 1 LMU2 row2 data6,reported
+PMC8541347,LMU2,"Glass, initial, 0 m",formulation,residual moisture,1.03 ± 0.07,1.03,%,0.07,"SD of mean, n=3 vials",Table 1 LMU2 row3 data1,reported
+PMC8541347,LMU2,"Glass, 4 °C, 12 m",formulation,residual moisture,1.19 ± 0.15,1.19,%,0.15,"SD of mean, n=3 vials",Table 1 LMU2 row3 data2,reported
+PMC8541347,LMU2,"Glass, 25 °C, 1 m",formulation,residual moisture,1.06 ± 0.12,1.06,%,0.12,"SD of mean, n=3 vials",Table 1 LMU2 row3 data3,reported
+PMC8541347,LMU2,"Glass, 25 °C, 3 m",formulation,residual moisture,1.28 ± 0.08,1.28,%,0.08,"SD of mean, n=3 vials",Table 1 LMU2 row3 data4,reported
+PMC8541347,LMU2,"Glass, 40 °C, 1 m",formulation,residual moisture,1.20 ± 0.09,1.20,%,0.09,"SD of mean, n=3 vials",Table 1 LMU2 row3 data5,reported
+PMC8541347,LMU2,"Glass, 40 °C, 3 m",formulation,residual moisture,1.37 ± 0.03,1.37,%,0.03,"SD of mean, n=3 vials",Table 1 LMU2 row3 data6,reported

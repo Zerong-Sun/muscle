@@ -1,0 +1,174 @@
+pmcid,panel,material,reference,temperature_c,half_raw,half_unit,half_min,status,locator,tm_status
+PMC5376179,5376179_65_main,T2r2,1,65,48,h,2880.0,reported,Table 2 r2 c4,not_matched
+PMC5376179,5376179_65_main,T2r3,0,65,51,h,3060.0,reported,Table 2 r3 c4,not_matched
+PMC5376179,5376179_65_main,T2r4,0,65,53,h,3180.0,reported,Table 2 r4 c4,not_matched
+PMC5376179,5376179_65_main,T2r5,0,65,43,h,2580.0,reported,Table 2 r5 c4,not_matched
+PMC5376179,5376179_65_main,T2r6,0,65,36,h,2160.0,reported,Table 2 r6 c4,not_matched
+PMC3448673,3448673_50_main,T1r2,1,50,33.9,min,33.9,beyond_window,Table 1 r2 c4,not_matched
+PMC3448673,3448673_50_main,T1r3,0,50,15.7,min,15.7,reported,Table 1 r3 c4,not_matched
+PMC3448673,3448673_50_main,T1r4,0,50,73.9,min,73.9,beyond_window,Table 1 r4 c4,not_matched
+PMC3448673,3448673_50_main,T1r5,0,50,15.5,min,15.5,reported,Table 1 r5 c4,not_matched
+PMC6940790,6940790_60_main,T1r2,1,60,45,min,45.0,reported,Table 1 r2 c3,not_matched
+PMC6940790,6940790_60_main,T1r3,0,60,46.32,min,46.32,reported,Table 1 r3 c3,not_matched
+PMC6940790,6940790_60_main,T1r4,0,60,45.71,min,45.71,reported,Table 1 r4 c3,not_matched
+PMC6940790,6940790_60_main,T1r5,0,60,45.98,min,45.98,reported,Table 1 r5 c3,not_matched
+PMC6940790,6940790_60_main,T1r6,0,60,298.02,min,298.02,reported,Table 1 r6 c3,not_matched
+PMC6940790,6940790_60_main,T1r7,0,60,45.48,min,45.48,reported,Table 1 r7 c3,not_matched
+PMC6940790,6940790_60_main,T1r8,0,60,46.34,min,46.34,reported,Table 1 r8 c3,not_matched
+PMC6940790,6940790_60_main,T1r9,0,60,105.9,min,105.9,reported,Table 1 r9 c3,not_matched
+PMC6940790,6940790_60_main,T1r10,0,60,136.74,min,136.74,reported,Table 1 r10 c3,not_matched
+PMC6940790,6940790_60_main,T1r11,0,60,183.75,min,183.75,reported,Table 1 r11 c3,not_matched
+PMC6940790,6940790_60_main,T1r12,0,60,447.85,min,447.85,reported,Table 1 r12 c3,not_matched
+PMC6940790,6940790_60_main,T1r13,0,60,468.21,min,468.21,reported,Table 1 r13 c3,not_matched
+PMC10782431,10782431_50_main,T1r2,1,50,4.7 ± 0.9a,h,282.0,historical,Table 1 r2 c2,not_matched
+PMC10782431,10782431_50_main,T1r3,0,50,2.6 ± 0.1,h,156.0,reported,Table 1 r3 c2,not_matched
+PMC10782431,10782431_50_main,T1r4,0,50,ND,h,,missing,Table 1 r4 c2,not_matched
+PMC10782431,10782431_50_main,T1r5,0,50,2.3 ± 0.4,h,138.0,reported,Table 1 r5 c2,not_matched
+PMC10782431,10782431_50_main,T1r6,0,50,6.9 ± 0.6,h,414.0,reported,Table 1 r6 c2,not_matched
+PMC10782431,10782431_50_main,T1r7,0,50,2.3 ± 0.2,h,138.0,reported,Table 1 r7 c2,not_matched
+PMC10782431,10782431_50_main,T1r8,0,50,6.6 ± 0.8,h,396.0,reported,Table 1 r8 c2,not_matched
+PMC10782431,10782431_50_main,T1r9,0,50,10.5 ± 4.1,h,630.0,beyond_window,Table 1 r9 c2,not_matched
+PMC10782431,10782431_50_main,T1r10,0,50,7.6 ± 0.2,h,456.0,reported,Table 1 r10 c2,not_matched
+PMC7568399,7568399_55_main,T1r2,1,55,11.6,min,11.6,reported,Table 1 r2 c5,matched
+PMC7568399,7568399_55_main,T1r3,0,55,19,min,19.0,reported,Table 1 r3 c5,not_matched
+PMC7568399,7568399_55_main,T1r4,0,55,150,min,150.0,reported,Table 1 r4 c5,matched
+PMC7568399,7568399_55_main,T1r5,0,55,8.7,min,8.7,reported,Table 1 r5 c5,not_matched
+PMC7568399,7568399_55_main,T1r6,0,55,5.45,min,5.45,reported,Table 1 r6 c5,not_matched
+PMC7568399,7568399_55_main,T1r7,0,55,7.85,min,7.85,reported,Table 1 r7 c5,not_matched
+PMC7568399,7568399_55_main,T1r8,0,55,17,min,17.0,reported,Table 1 r8 c5,not_matched
+PMC7568399,7568399_55_main,T1r9,0,55,3,min,3.0,reported,Table 1 r9 c5,not_matched
+PMC7568399,7568399_55_main,T1r10,0,55,8.1,min,8.1,reported,Table 1 r10 c5,not_matched
+PMC7568399,7568399_55_main,T1r11,0,55,16,min,16.0,reported,Table 1 r11 c5,not_matched
+PMC7568399,7568399_55_main,T1r12,0,55,13,min,13.0,reported,Table 1 r12 c5,not_matched
+PMC7568399,7568399_55_main,T1r13,0,55,10.4,min,10.4,reported,Table 1 r13 c5,not_matched
+PMC7568399,7568399_55_main,T1r14,0,55,12,min,12.0,reported,Table 1 r14 c5,not_matched
+PMC7568399,7568399_55_main,T1r15,0,55,20.7,min,20.7,reported,Table 1 r15 c5,not_matched
+PMC7568399,7568399_55_main,T1r16,0,55,11.3,min,11.3,reported,Table 1 r16 c5,not_matched
+PMC7568399,7568399_55_main,T1r17,0,55,14,min,14.0,reported,Table 1 r17 c5,not_matched
+PMC7568399,7568399_55_main,T1r18,0,55,23,min,23.0,reported,Table 1 r18 c5,not_matched
+PMC7568399,7568399_55_main,T1r19,0,55,12,min,12.0,reported,Table 1 r19 c5,not_matched
+PMC7568399,7568399_55_main,T1r20,0,55,13.7,min,13.7,reported,Table 1 r20 c5,not_matched
+PMC7568399,7568399_55_main,T1r21,0,55,10.9,min,10.9,reported,Table 1 r21 c5,not_matched
+PMC7568399,7568399_55_main,T1r22,0,55,3.8,min,3.8,reported,Table 1 r22 c5,not_matched
+PMC7568399,7568399_55_main,T1r23,0,55,6,min,6.0,reported,Table 1 r23 c5,not_matched
+PMC7568399,7568399_57_main,T2r2,1,57,2,min,2.0,reported,Table 2 r2 c3,matched
+PMC7568399,7568399_57_main,T2r3,0,57,40,min,40.0,reported,Table 2 r3 c3,matched
+PMC7568399,7568399_57_main,T2r4,0,57,142,min,142.0,reported,Table 2 r4 c3,not_matched
+PMC7568399,7568399_57_main,T2r5,0,57,71,min,71.0,reported,Table 2 r5 c3,not_matched
+PMC7568399,7568399_57_main,T2r6,0,57,101,min,101.0,reported,Table 2 r6 c3,not_matched
+PMC7568399,7568399_57_main,T2r7,0,57,210,min,210.0,reported,Table 2 r7 c3,matched
+PMC7568399,7568399_57_main,T2r8,0,57,599,min,599.0,reported,Table 2 r8 c3,not_matched
+PMC7568399,7568399_57_main,T2r9,0,57,482,min,482.0,reported,Table 2 r9 c3,not_matched
+PMC7568399,7568399_57_main,T2r10,0,57,859,min,859.0,reported,Table 2 r10 c3,not_matched
+PMC7568399,7568399_57_main,T2r11,0,57,1258,min,1258.0,reported,Table 2 r11 c3,matched
+PMC7568399,7568399_57_main,T2r12,0,57,2498,min,2498.0,reported,Table 2 r12 c3,matched
+PMC7568399,7568399_57_main,T2r13,0,57,3371,min,3371.0,reported,Table 2 r13 c3,matched
+PMC5855647,5855647_55_main,T1r2,1,55,75.3,min,75.3,reported,Table 1 r2 c2,matched
+PMC5855647,5855647_55_main,T1r3,0,55,407.7,min,407.7,beyond_window,Table 1 r3 c2,matched
+PMC5855647,5855647_55_main,T1r4,0,55,315.1,min,315.1,beyond_window,Table 1 r4 c2,matched
+PMC5855647,5855647_55_main,T1r5,0,55,239.0,min,239.0,beyond_window,Table 1 r5 c2,matched
+PMC5855647,5855647_55_main,T1r6,0,55,57.3,min,57.3,reported,Table 1 r6 c2,matched
+PMC5855647,5855647_55_main,T1r7,0,55,110.0,min,110.0,reported,Table 1 r7 c2,matched
+PMC5855647,5855647_55_main,T1r8,0,55,216.6,min,216.6,beyond_window,Table 1 r8 c2,matched
+PMC5855647,5855647_55_main,T1r9,0,55,462.1,min,462.1,beyond_window,Table 1 r9 c2,matched
+PMC6995580,6995580_40_main,T1r2,1,40,35.7,min,35.7,reported,Table 1 r2 c2,matched
+PMC6995580,6995580_40_main,T1r3,0,40,27.4,min,27.4,reported,Table 1 r3 c2,matched
+PMC6995580,6995580_40_main,T1r4,0,40,169.1,min,169.1,reported,Table 1 r4 c2,matched
+PMC8753991,8753991_70_buffer,T2r2,1,70,23,min,23.0,reported,Table 2 r2 c2,not_matched
+PMC8753991,8753991_70_buffer,T2r3,0,70,22,min,22.0,reported,Table 2 r3 c2,not_matched
+PMC8753991,8753991_70_buffer,T2r4,0,70,28,min,28.0,reported,Table 2 r4 c2,not_matched
+PMC8753991,8753991_70_buffer,T2r5,0,70,25,min,25.0,reported,Table 2 r5 c2,not_matched
+PMC8753991,8753991_70_buffer,T2r6,0,70,22,min,22.0,reported,Table 2 r6 c2,not_matched
+PMC8753991,8753991_70_buffer,T2r7,0,70,40,min,40.0,reported,Table 2 r7 c2,not_matched
+PMC8753991,8753991_70_mixture,T2r2,1,70,89,min,89.0,beyond_window,Table 2 r2 c3,not_matched
+PMC8753991,8753991_70_mixture,T2r3,0,70,61,min,61.0,beyond_window,Table 2 r3 c3,not_matched
+PMC8753991,8753991_70_mixture,T2r4,0,70,107,min,107.0,beyond_window,Table 2 r4 c3,not_matched
+PMC8753991,8753991_70_mixture,T2r5,0,70,76,min,76.0,beyond_window,Table 2 r5 c3,not_matched
+PMC8753991,8753991_70_mixture,T2r6,0,70,57,min,57.0,reported,Table 2 r6 c3,not_matched
+PMC8753991,8753991_70_mixture,T2r7,0,70,105,min,105.0,beyond_window,Table 2 r7 c3,not_matched
+PMC8867573,8867573_80_main,T1r2,1,80,1.5 ± 0.2,h,90.0,reported,Table 1 r2 c2,not_matched
+PMC8867573,8867573_80_main,T1r3,0,80,,h,,missing,Table 1 r3 c2,not_matched
+PMC8867573,8867573_80_main,T1r4,0,80,2.7 ± 0.4,h,162.0,reported,Table 1 r4 c2,not_matched
+PMC8867573,8867573_80_main,T1r5,0,80,,h,,missing,Table 1 r5 c2,not_matched
+PMC8867573,8867573_70_main,T1r2,1,70,3.5 ± 0.3,h,210.0,reported,Table 1 r2 c3,not_matched
+PMC8867573,8867573_70_main,T1r3,0,70,0.6 ± 0.1,h,36.0,reported,Table 1 r3 c3,not_matched
+PMC8867573,8867573_70_main,T1r4,0,70,5.4 ± 0.4,h,324.0,reported,Table 1 r4 c3,not_matched
+PMC8867573,8867573_70_main,T1r5,0,70,0.3 ± 0.01,h,18.0,assay_context,Table 1 r5 c3,not_matched
+PMC8867573,8867573_60_main,T1r2,1,60,,h,,missing,Table 1 r2 c4,not_matched
+PMC8867573,8867573_60_main,T1r3,0,60,4.7 ± 0.6,h,282.0,reported,Table 1 r3 c4,not_matched
+PMC8867573,8867573_60_main,T1r4,0,60,,h,,missing,Table 1 r4 c4,not_matched
+PMC8867573,8867573_60_main,T1r5,0,60,2.1 ± 0.2,h,126.0,assay_context,Table 1 r5 c4,not_matched
+PMC7435748,7435748_60_main,T5r3,1,60,540,min,540.0,historical,Table 5 r3 c1,historical
+PMC7435748,7435748_60_main,T1r3,0,60,900,min,900.0,reported,Table 1 r3 c2,historical
+PMC7435748,7435748_60_main,T1r4,0,60,360,min,360.0,reported,Table 1 r4 c2,historical
+PMC7435748,7435748_60_main,T1r5,0,60,1680,min,1680.0,reported,Table 1 r5 c2,historical
+PMC7435748,7435748_60_main,T1r6,0,60,540,min,540.0,reported,Table 1 r6 c2,historical
+PMC7435748,7435748_60_main,T1r7,0,60,600,min,600.0,reported,Table 1 r7 c2,historical
+PMC7435748,7435748_70_main,T5r3,1,70,85,min,85.0,historical,Table 5 r3 c2,historical
+PMC7435748,7435748_70_main,T1r3,0,70,135,min,135.0,reported,Table 1 r3 c3,historical
+PMC7435748,7435748_70_main,T1r4,0,70,75,min,75.0,reported,Table 1 r4 c3,historical
+PMC7435748,7435748_70_main,T1r5,0,70,165,min,165.0,reported,Table 1 r5 c3,historical
+PMC7435748,7435748_70_main,T1r6,0,70,115,min,115.0,reported,Table 1 r6 c3,historical
+PMC7435748,7435748_70_main,T1r7,0,70,120,min,120.0,reported,Table 1 r7 c3,historical
+PMC7435748,7435748_80_main,T5r3,1,80,16,min,16.0,historical,Table 5 r3 c3,historical
+PMC7435748,7435748_80_main,T1r3,0,80,33,min,33.0,reported,Table 1 r3 c4,historical
+PMC7435748,7435748_80_main,T1r4,0,80,10,min,10.0,reported,Table 1 r4 c4,historical
+PMC7435748,7435748_80_main,T1r5,0,80,47,min,47.0,reported,Table 1 r5 c4,historical
+PMC7435748,7435748_80_main,T1r6,0,80,17,min,17.0,reported,Table 1 r6 c4,historical
+PMC7435748,7435748_80_main,T1r7,0,80,30,min,30.0,reported,Table 1 r7 c4,historical
+PMC3777949,3777949_80_main,T3r3,1,80,35.75,h,2145.0,state_change,Table 3 r3 c3,not_matched
+PMC3777949,3777949_80_main,T3r9,0,80,55.67,h,3340.2,state_change,Table 3 r9 c3,not_matched
+PMC3777949,3777949_80_main,T3r15,0,80,20.39,h,1223.4,state_change,Table 3 r15 c3,not_matched
+PMC3777949,3777949_90_main,T3r3,1,90,8.20,h,492.0,state_change,Table 3 r3 c4,not_matched
+PMC3777949,3777949_90_main,T3r9,0,90,12.63,h,757.8,state_change,Table 3 r9 c4,not_matched
+PMC3777949,3777949_90_main,T3r15,0,90,4.94,h,296.4,state_change,Table 3 r15 c4,not_matched
+PMC3777949,3777949_100_main,T3r3,1,100,3.12,h,187.2,state_change,Table 3 r3 c5,not_matched
+PMC3777949,3777949_100_main,T3r9,0,100,3.58,h,214.8,state_change,Table 3 r9 c5,not_matched
+PMC3777949,3777949_100_main,T3r15,0,100,1.90,h,114.0,state_change,Table 3 r15 c5,not_matched
+PMC7045587,7045587_80_A,m0,1,80,150 min (48.8%),min,150.0,threshold,Table 3 r3 c3,not_matched
+PMC7045587,7045587_90_A,m0,1,90,35 min (52.9%),min,35.0,threshold,Table 3 r3 c4,not_matched
+PMC7045587,7045587_80_A,m1,0,80,230 min (53.2%),min,230.0,threshold,Table 3 r4 c2,not_matched
+PMC7045587,7045587_90_A,m1,0,90,55 min (51.3%),min,55.0,threshold,Table 3 r4 c3,not_matched
+PMC7045587,7045587_80_A,m2,0,80,110 min (52.2%),min,110.0,threshold,Table 3 r5 c2,not_matched
+PMC7045587,7045587_90_A,m2,0,90,20 min (46.2%),min,20.0,threshold,Table 3 r5 c3,not_matched
+PMC7045587,7045587_80_A,m3,0,80,130 min (48.5%),min,130.0,threshold,Table 3 r6 c2,not_matched
+PMC7045587,7045587_90_A,m3,0,90,25 min (47.5%),min,25.0,threshold,Table 3 r6 c3,not_matched
+PMC7045587,7045587_80_A,m4,0,80,190 min (51.7%),min,190.0,threshold,Table 3 r7 c2,not_matched
+PMC7045587,7045587_90_A,m4,0,90,45 min (49.2%),min,45.0,threshold,Table 3 r7 c3,not_matched
+PMC7045587,7045587_80_A,m5,0,80,260 min (47.5%),min,260.0,threshold,Table 3 r8 c2,not_matched
+PMC7045587,7045587_90_A,m5,0,90,65 min (52.4%),min,65.0,threshold,Table 3 r8 c3,not_matched
+PMC7045587,7045587_80_A,m6,0,80,320 min (47.8%),min,320.0,threshold,Table 3 r9 c2,not_matched
+PMC7045587,7045587_90_A,m6,0,90,85 min (48.3%),min,85.0,threshold,Table 3 r9 c3,not_matched
+PMC7045587,7045587_80_B,m0,1,80,130 min (52.6%),min,130.0,threshold,Table 3 r10 c3,not_matched
+PMC7045587,7045587_90_B,m0,1,90,28 min (49.8%),min,28.0,threshold,Table 3 r10 c4,not_matched
+PMC7045587,7045587_80_B,m1,0,80,210 min (53.6%),min,210.0,threshold,Table 3 r11 c2,not_matched
+PMC7045587,7045587_90_B,m1,0,90,45 min (52.3%),min,45.0,threshold,Table 3 r11 c3,not_matched
+PMC7045587,7045587_80_B,m2,0,80,100 min (52.6%),min,100.0,threshold,Table 3 r12 c2,not_matched
+PMC7045587,7045587_90_B,m2,0,90,15 min (54.2%),min,15.0,threshold,Table 3 r12 c3,not_matched
+PMC7045587,7045587_80_B,m3,0,80,110 min (53.6%),min,110.0,threshold,Table 3 r13 c2,not_matched
+PMC7045587,7045587_90_B,m3,0,90,20 min (48.6%),min,20.0,threshold,Table 3 r13 c3,not_matched
+PMC7045587,7045587_80_B,m4,0,80,160 min (47.1%),min,160.0,threshold,Table 3 r14 c2,not_matched
+PMC7045587,7045587_90_B,m4,0,90,35 min (53.5%),min,35.0,threshold,Table 3 r14 c3,not_matched
+PMC7045587,7045587_80_B,m5,0,80,230 min (51.7%),min,230.0,threshold,Table 3 r15 c2,not_matched
+PMC7045587,7045587_90_B,m5,0,90,50 min (49.5%),min,50.0,threshold,Table 3 r15 c3,not_matched
+PMC7045587,7045587_80_B,m6,0,80,270 min (53.0%),min,270.0,threshold,Table 3 r16 c2,not_matched
+PMC7045587,7045587_90_B,m6,0,90,65 min (48.3%),min,65.0,threshold,Table 3 r16 c3,not_matched
+PMC3964248,3964248_60_main,c2,1,60,5 min,min,5.0,reported,Table 1 r5 c2,not_matched
+PMC3964248,3964248_60_main,c3,0,60,14 h,h,840.0,reported,Table 1 r5 c3,not_matched
+PMC3964248,3964248_60_main,c4,0,60,<5 min,min,,censored,Table 1 r5 c4,not_matched
+PMC3964248,3964248_60_main,c5,0,60,>5 min,min,,censored,Table 1 r5 c5,not_matched
+PMC4103834,4103834_45_main,T1r2,0,45,72,min,72.0,historical,Table 1 r2 c7,not_matched
+PMC4103834,4103834_45_main,T1r3,1,45,102,min,102.0,reported,Table 1 r3 c7,not_matched
+PMC4103834,4103834_45_main,T1r4,0,45,150,min,150.0,reported,Table 1 r4 c7,not_matched
+PMC10956057,10956057_80_main,part1,1,80,18,min,18.0,host_change,Table 6 r2 c5,not_matched
+PMC10956057,10956057_80_main,part2,0,80,9,min,9.0,host_change,Table 6 r2 c5,not_matched
+PMC6148764,6148764_50_main,T1r2,1,50,2.3 ± 0.1,min,2.3,reported,Table 1 r2 c3,method_conflict
+PMC6148764,6148764_50_main,T1r3,0,50,9.2 ± 0.4,min,9.2,reported,Table 1 r3 c3,method_conflict
+PMC6148764,6148764_50_main,T1r4,0,50,9.3 ± 0.5,min,9.3,reported,Table 1 r4 c3,method_conflict
+PMC6148764,6148764_50_main,T1r5,0,50,10.2 ± 0.4,min,10.2,reported,Table 1 r5 c3,method_conflict
+PMC6148764,6148764_50_main,T1r6,0,50,11.0 ± 0.5,min,11.0,reported,Table 1 r6 c3,method_conflict
+PMC6148764,6148764_50_main,T1r7,0,50,15.2 ± 0.9,min,15.2,reported,Table 1 r7 c3,method_conflict
+PMC6148764,6148764_50_main,T4r3,0,50,7.2 ± 0.3,min,7.2,reported,Table 4 r3 c3,not_matched
+PMC6148764,6148764_50_main,T4r4,0,50,4.7 ± 0.3,min,4.7,reported,Table 4 r4 c3,not_matched
+PMC6148764,6148764_50_main,T4r6,0,50,< 2.3 ± 0.1,min,,censored,Table 4 r6 c3,not_matched
+PMC6148764,6148764_50_main,T4r8,0,50,6.4 ± 0.4,min,6.4,reported,Table 4 r8 c3,not_matched

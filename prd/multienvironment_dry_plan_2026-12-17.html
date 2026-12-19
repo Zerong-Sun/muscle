@@ -1,0 +1,520 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>蛋白质跨环境评分研究计划：先核实测量，再决定是否选优</title><style>
+*{box-sizing:border-box}body{margin:0;background:#F5F6F9;color:#242633;font:17px/1.75 "PingFang SC","Noto Sans CJK SC",sans-serif;overflow-wrap:anywhere}a,button{color:#A6473B;text-underline-offset:4px}nav{position:fixed;left:0;top:0;width:286px;height:100vh;overflow:auto;border-right:1px solid #BDC1CD;background:#F5F6F9;padding:76px 22px 24px;z-index:2}nav ul{padding:0;list-style:none}nav li{margin:14px 0;font-size:14px}nav a{color:#565E72;text-decoration:none}nav a:hover{color:#A6473B}button{background:#F5F6F9;border:1px solid #BDC1CD;padding:8px 12px;cursor:pointer;font:inherit;font-size:14px}#menu{position:fixed;left:20px;top:18px;z-index:3}main{max-width:760px;padding:64px 28px 110px;margin:auto}article{margin-left:286px}body.hide article{margin:0}.hide nav{display:none}h1,h2,h3{font:600 48px/1.4 "Songti SC","Noto Serif CJK SC",serif;margin:14px 0 28px}h2{font-size:26px;display:inline}h3{font-size:21px}summary{cursor:pointer;padding:20px 0}summary::marker{color:#A6473B}details{margin-top:3.5em;border-top:1px solid #BDC1CD;scroll-margin-top:64px}p{margin:0 0 1.75em}table{width:100%;border-collapse:collapse;font-size:15px}td,th{vertical-align:top;padding:10px 8px;border-bottom:1px solid #BDC1CD;text-align:left}th{color:#565E72}.table,pre{overflow:auto;margin-bottom:28px}pre{font-size:14px}small{font-size:14px;color:#565E72;letter-spacing:2px}
+@media(max-width:900px){article{margin:0}body{font-size:16px}main{padding:84px 19px}h1{font-size:32px}h2{font-size:22px}table{min-width:470px}}
+@media print{nav,button{display:none}article{margin:0}main{padding:0}body{font-size:11pt}h1{font-size:24pt}h2{font-size:16pt}}
+</style><button id="menu" aria-controls="toc">目录</button><nav id="toc"><b>目录</b><ul>
+<li><a href="#s1">1　现有数据支持哪些预测</a></li>
+<li><a href="#s2">2　怎样比较两个变体在两种条件下的差距</a></li>
+<li><a href="#s3">3　单一抗体的化学信息能说明什么</a></li>
+<li><a href="#s4">4　怎样记录处理、恢复和测量条件</a></li>
+<li><a href="#s5">5　怎样训练评分器并判断差距</a></li>
+<li><a href="#s6">6　怎样检验化学信息与分子动力学的贡献</a></li>
+<li><a href="#s7">7　已有方法覆盖了哪些问题</a></li>
+<li><a href="#s8">8　怎样公平比较通用模型与专用评分器</a></li>
+<li><a href="#s9">9　达到哪些标准才能进入实验</a></li>
+<li><a href="#s10">10　各阶段交付什么，如何验收</a></li>
+<li><a href="#s11">原稿与参考资料</a></li>
+</ul>
+<button id="all">全部展开</button> <button id="none">全部折叠</button></nav><article><main><small>MUSCLE　研究与评估　2026.12.18</small><h1 id="蛋白质跨环境评分研究计划先核实测量再决定是否选优">蛋白质跨环境评分研究计划：先核实测量，再决定是否选优</h1>
+<p>本计划用于决定何时可以根据蛋白质序列和处理条件筛选候选。2026 年 12 月 17 日的<a href="../evaluations/2026-12-17/multienvironment/README.html">开发回测</a>显示，四种模型预测变体间热转变温度（Tm）差距随 pH 的变化，误差都高于“差距不变”的基线。<strong>建议暂停模型选优，优先核对原文和独立材料。</strong></p>
+<p>本版于 2026 年 12 月 18 日整理，沿用本地 v0.5 快照。第 1 至 3 节保留立项时的数据和探索结果，第 4 至 10 节说明拟采用的方法和验收条件。具体执行进度见<a href="../evaluations/2026-12-17/multienvironment/results.json">逐组结果</a>。</p>
+<details id="s1" open><summary><h2>1　现有数据支持哪些预测</h2></summary><p>本轮只检验已有数据能否支持跨环境比较。平均绝对误差（MAE）衡量预测值与实测值平均相差多少，越小越好。留组评估每次把一整组相关记录留作评估，避免同一来源同时参与训练和验证。ΔTm 表示变体与亲本的热转变温度之差。</p>
+<p>代码基线为 f8174ad。<a href="../properties/train.py">现有训练器</a>已实现工况、序列组成、交互特征、区间和单侧删失损失、同工况配对排序、跨任务系数共享与可选的分子动力学（MD）接触比例。具备分组留出、模型保存和推理能力。训练入口与数据版本需要分别看待。</p>
+<div class="table"><table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th>证据层</th>
+<th>能确认的规模和结果</th>
+<th>解释边界</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="../evaluations/2026-12-16/training.md">酶残活回测</a></td>
+<td>碱后 62 行、5 组。交互模型研究等权排序一致率 76.90%，绝对区间误差 25.25 个百分点</td>
+<td>可判 51 次，差值误差 31.90，工况基线 32.10。方向改善，幅度仍不可靠</td>
+</tr>
+<tr>
+<td><a href="../evaluations/2026-12-16/README.md">碱热与旧模型</a></td>
+<td>碱热 25 行、2 组，交互误差 24.62，工况基线 17.91。旧碱后冻结模型一致率 50.7%</td>
+<td>基线版本与验证口径不同。旧碱后仅 8 对跨 pH 复测，未确认反转</td>
+</tr>
+<tr>
+<td><a href="../evaluations/2026-12-17/README.md">热转变任务</a></td>
+<td>ΔTm 有 218 个亲本、3,128 对亲本与变体。规则加入后 MAE 从 6.157 到 6.133 °C</td>
+<td>仅 14 个测试簇，已查看测试结果。小样本未见稳定收益</td>
+</tr>
+<tr>
+<td><a href="../evaluations/2026-12-17/catalog/README.md">稳定性目录</a></td>
+<td>合并四个端点后有 352 条亲本、6,497 对亲本与变体</td>
+<td>序列、同源簇与独立结构骨架须分开计数</td>
+</tr>
+<tr>
+<td><a href="../evaluations/2026-12-17/triplets/README.md">化学、物理和功能三联实测</a></td>
+<td>本地 88 工况、76 对变化，5 个来源、4 个材料名。Hub 版 81 工况、70 对变化</td>
+<td>64 个有分样记录的工况来自同一种材料。两版重叠</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>关键断点</strong>　87 条酶残活行合计只有 39 条序列、6 个严格组。可匹配的化学、单体、MD 和压力输入目前各为零。现有联合分支通过了合成测试。第 3 节的回顾单独使用抗体数据，尚无跨序列化学或 MD 增益证据。</p>
+<p><a href="alkali/decision_brief_2026-12-13.md">历史化学模块</a>可保留作位点风险基线。旧模型查看过外推异常后调整了标准化限制。相应指标只用于开发判断，不进入新方案的独立确认。</p>
+<p><strong>立项时的开发任务</strong>　从 <a href="../properties/catalog.py">catalog.py</a> 读取热转变证据，在构造配对前冻结分组。让 <a href="../properties/triplets.py">triplets.py</a> 的分析字段经过样品核验后再进入训练视图。为评分器增加差值误差、区间校准和拒判输出。现有训练器只有一个 MD 接触比例，尚未实现环境历程编码及多重复轨迹汇总。</p>
+</details><details id="s2" open><summary><h2>2　怎样比较两个变体在两种条件下的差距</h2></summary><p>假设同一亲本的两个变体 A、B 在两个 pH 都测了热转变温度 Tm。先在每个 pH 求 A 减 B，再求两次差距之差 D。举例说，A 先领先 3 °C，换条件后落后 1 °C，则 D 为 −4 °C。相同的算法也可在同协议残活上用百分点计算。</p>
+<p><strong>为何需要四格</strong>　若模型在原单位上只把序列得分与环境得分相加，预测的 D 必然为零。分别把两个 pH 下的平均 Tm 预测得很准，仍可能完全错过哪个变体更适合新环境。D 能直接检验这一缺点。</p>
+<div class="table"><table>
+<colgroup>
+<col style="width: 15%" />
+<col style="width: 21%" />
+<col style="width: 21%" />
+<col style="width: 21%" />
+<col style="width: 21%" />
+</colgroup>
+<thead>
+<tr>
+<th>Tm 匹配规则</th>
+<th style="text-align: right;">亲本</th>
+<th style="text-align: right;">论文</th>
+<th style="text-align: right;">四格数</th>
+<th style="text-align: right;">训练 / 验证 / 测试</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>同论文、同方法和有名称的缓冲分类</td>
+<td style="text-align: right;">16</td>
+<td style="text-align: right;">40</td>
+<td style="text-align: right;">1,882</td>
+<td style="text-align: right;">1,007 / 364 / 511</td>
+</tr>
+<tr>
+<td>再匹配已录入配方和状态</td>
+<td style="text-align: right;">16</td>
+<td style="text-align: right;">37</td>
+<td style="text-align: right;">1,821</td>
+<td style="text-align: right;">959 / 351 / 511</td>
+</tr>
+<tr>
+<td>再要求缓冲浓度列有值</td>
+<td style="text-align: right;">15</td>
+<td style="text-align: right;">36</td>
+<td style="text-align: right;">1,623</td>
+<td style="text-align: right;">959 / 351 / 313</td>
+</tr>
+<tr>
+<td>上一行再限低 pH &lt; 7 &lt; 高 pH</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">49</td>
+<td style="text-align: right;">49 / 0 / 0</td>
+</tr>
+</tbody>
+</table></div>
+<p><a href="../evaluations/2026-12-17/feasibility/results.json">立项时的只读筛查</a>没有读取稳定性标签。不同 pH 区间和变体组合会重用读数，1,623 个比较仅来自 282 个面板，验证分区只有一个亲本。匹配列可能共同缺失。上述数字是回查上限，pH 7 仅为覆盖分界。</p>
+<h3 id="两项比增加样本行数更有用的工作">两项比增加样本行数更有用的工作</h3>
+<p>先核<a href="https://pubmed.ncbi.nlm.nih.gov/14635128/">麦芽糖结合蛋白原文</a>。跨 7 的 68 个候选测试比较全部因缓冲浓度列为空被筛掉。即使全部补回，也只有一个测试亲本。首轮用全 pH 范围开发，跨 7 子集暂不做确认性结论。</p>
+<p>再建一个检验位置信息的子集。1,623 个候选比较中有 <strong>181 个替换类型相同、位点不同</strong>。同一背景下它们在现有组成和替换规则模型中必然并列。逐条核对单替换、批次及测量误差后，用它们检验局部结构、蛋白语言模型和 MD 的额外价值。验证分区占其中 155 个，必须另找独立材料复验。</p>
+<p><strong>执行进度</strong>　<a href="../evaluations/2026-12-17/multienvironment/README.html">开发报告</a>只读取训练分区的 959 个四格标签。按来源、同源簇和共享序列合并后得到 11 个连通组。组间是否具有独立结构骨架仍待核实。</p>
+</details><details id="s3" open><summary><h2>3　单一抗体的化学信息能说明什么</h2></summary><p><strong>两轮分析的输入不同。</strong> 下表中，第二阶段只用预测的 N30 位点脱酰胺变化推断结合变化。<a href="../evaluations/2026-12-17/multienvironment/results.json">后续回测</a>保留了工况直接预测路径，加入 N30 后两种留出方式的误差分别为 13.33 和 10.76 个百分点，均高于训练均值基线。两轮使用相同材料，仍缺独立复验。SEC 指体积排阻色谱，用于测量高分子组分。</p>
+<p>初次分析用<a href="https://doi.org/10.1016/j.ijbiomac.2026.152614">曲妥珠单抗多因素研究</a>的 64 个处理编号进行了小规模回顾。相同设计内形成 32 对 pH 变化，每个编号只用一次。目标是较高 pH 相对较低 pH 的 HER2 结合变化。32 对中结合都下降，幅度从 2.7 到 41.7 个百分点。固定猜下降就能全对，因此比较幅度误差。</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>可用信息与预测方式</th>
+<th style="text-align: right;">留出一种 pH 变化</th>
+<th style="text-align: right;">留出一种实验设计</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>训练分组的平均变化</td>
+<td style="text-align: right;">8.73</td>
+<td style="text-align: right;">8.22</td>
+</tr>
+<tr>
+<td>工况直接预测</td>
+<td style="text-align: right;">13.67</td>
+<td style="text-align: right;">12.03</td>
+</tr>
+<tr>
+<td>工况先预测结合，再校准</td>
+<td style="text-align: right;">10.53</td>
+<td style="text-align: right;">11.72</td>
+</tr>
+<tr>
+<td>工况先预测 N30 脱酰胺变化，再推断结合</td>
+<td style="text-align: right;"><strong>6.57</strong></td>
+<td style="text-align: right;"><strong>6.96</strong></td>
+</tr>
+<tr>
+<td>训练中打乱 N30 配对，200 次的中位数</td>
+<td style="text-align: right;">9.24</td>
+<td style="text-align: right;">9.45</td>
+</tr>
+<tr>
+<td>检测后才可用的实测 SEC 高分子组分变化</td>
+<td style="text-align: right;">6.24</td>
+<td style="text-align: right;">9.37</td>
+</tr>
+<tr>
+<td>检测后才可用的实测 N30 变化</td>
+<td style="text-align: right;">3.46</td>
+<td style="text-align: right;">3.26</td>
+</tr>
+</tbody>
+</table></div>
+<p>表中为折等权平均绝对误差，单位为百分点，越低越好。四种 pH 变化各 8 对，两个实验设计各 16 对。同一批数据拆两种方式。第一阶段只在训练分组内学习化学变化，第二阶段只看训练分组内部交叉拟合的预测，测试样品不提供任何处理后实测。详见<a href="../evaluations/2026-12-17/feasibility/README.md">完整对照和逐折说明</a>。</p>
+<p><strong>可支持的判断</strong>　训练中保留化学与处理编号的对应关系值得继续研究。N30 路线在四个 pH 变化折中赢了均值基线三次，留出 5.5→8 时误差为 8.31，反而高于均值的 6.08。两个设计互留时只赢一折。实测值用于解释已有损伤，可见信息更多，不能把 3.46 当作设计前性能。</p>
+<p><strong>最关键的复验</strong>　在另一来源预先固定化学通道或只在训练分组选通道，配上更强的工况非线性模型。分别留材料、实验室和条件，追踪同一模型何时失败。此次研究没有序列变化，数据少且已被反复查看，不能证明修饰导致失活或新序列偏好有效。</p>
+</details><details id="s4" open><summary><h2>4　怎样记录处理、恢复和测量条件</h2></summary><p>分子动力学（MD）模拟用于观察结构随时间的变化。每个处理步骤都应保留顺序，避免把处理后的检测结果当作设计前输入。</p>
+<p>研究对象先限于可溯源的体外纯化蛋白。首个功能目标定为工业酶在规定处理和恢复后保留的活性。抗体结合单列为验证化学信息价值的任务。每次预测都要指定候选、处理步骤、恢复条件、复测协议和用途。</p>
+<div class="table"><table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th>轴或过程</th>
+<th>输入要记录什么</th>
+<th>独立输出与核查</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>酸、碱和时间</td>
+<td>连续 pH、测量温度、试剂、缓冲与离子、时长、中和与复测</td>
+<td>分开原位活性、恢复后活性与最适 pH。强碱浓度不直接填为实测 pH</td>
+</tr>
+<tr>
+<td>温度与循环</td>
+<td>等温或扫描、温度及时间、升降温和恢复顺序</td>
+<td>Tm、等温损失、循环后保留率分列。扫描中点不能作同期输入</td>
+</tr>
+<tr>
+<td>静水压力</td>
+<td>绝压与单位、温度、保压及卸压顺序</td>
+<td>展开中点 Pm、可逆性、卸压后功能分列。不能用柱压降替换</td>
+</tr>
+<tr>
+<td>后续条件</td>
+<td>盐、溶剂、氧化、光照及冻融次序</td>
+<td>在已有轴出现相同材料对照后再加交互。未知值保留缺失标记</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>三类读数</strong>　化学层记录位点、肽段和产物比例。物理层区分单体、聚集、片段和相变。功能层分开初始值、处理后绝对值及保留率。活性为 50、保留 90% 的候选最终为 45，活性为 100、保留 70% 的候选最终为 70。若目的是最终产出，第二条更优。相对标准品的读数也可能超过 100%。</p>
+<p><strong>样品关联</strong>　同一样品或明确分样才做逐样品联合监督。同批次仅用于批次级分析，同处理标签仅作对照，独立来源只训练相应单项。存受测链哈希、构建体、批次、分装、原始表图、许可、检测限、单位和分母。区分未测、未报、未检出、区间和真零。</p>
+<p><strong>评分结果</strong>　返回每个端点估计与区间、同条件差值、谁更优及可信度、适用工况和拒判原因。用户指定最低功能和完整性门槛后，按最差工况下的保守功能排序。没有联合校准时分别报风险，禁止把边际概率直接相乘。</p>
+</details><details id="s5" open><summary><h2>5　怎样训练评分器并判断差距</h2></summary><p><strong>先做可解释的小模型。</strong> 以现有 <a href="../properties/README.md">properties</a> 为入口。序列分支保留组成、替换类型、位点窗口和冻结的蛋白语言模型表征。结构可用时再加局部几何、溶剂暴露和接触。环境分支用连续变量、分类变量和缺失标记。先用样条和带正则的低秩交互，再检验更复杂的网络是否改善独立组结果。</p>
+<div class="table"><table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th>阶段</th>
+<th>训练目标</th>
+<th>必留的对照</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A　预测端点</td>
+<td>按端点和单位分别拟合。区间内误差记零，单侧删失只惩罚越界。分开点值误差</td>
+<td>均值、工况、序列、两者相加、可交互模型</td>
+</tr>
+<tr>
+<td>B　学习差距</td>
+<td>对同协议 A、B 计算差值 G。再对完整四格计算 D = G₂ − G₁</td>
+<td>从单点直接相减、D 恒为零、加入差值损失、再加入 D 损失</td>
+</tr>
+<tr>
+<td>C　学习偏好</td>
+<td>先对端点方向统一，再由效用差形成有温度参数的逻辑概率，按训练内留组结果校准</td>
+<td>只用分数排序和加配对损失。无证据的微差不生成胜负</td>
+</tr>
+<tr>
+<td>D　增加监督</td>
+<td>仅对观测到的化学、物理和功能标签计算损失，保留直接预测功能的路径</td>
+<td>功能单独、加化学、加物理、两者都加，另做打乱对照</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>损失与权重</strong>　建议从各端点区间损失、同条件差值损失、四格差值损失和可判对的排序损失加权求和。先在面板内归一，再按独立组等权。不同任务尺度只从训练分组估计。各项权重允许为零，按分组内验证逐项加入。相同观测派生的比较不增加独立样本量。</p>
+<p><strong>区分共享收益和负迁移</strong>　对每个端点分别训练专用模型，与共享编码器和分端点输出的模型同折比较。若共享后某个端点持续变差，就隔离该分支。用相同独立亲本数画学习曲线，区分规则能否省数据、能否省计算。</p>
+<p><strong>序列偏好如何落地</strong>　对有方向的效用 U，二选一概率取 sigmoid((U_A − U_B)/τ)，交换 A、B 后互补。若观测差值区间与事先定义的最小有意义差异带相交，训练胜负时跳过，评估时报告覆盖率。只有同背景单替换能支持局部偏好，多处变化仅评价整条序列。改变生成器分布的偏好对齐属于后续独立任务。</p>
+</details><details id="s6" open><summary><h2>6　怎样检验化学信息与分子动力学的贡献</h2></summary><p><strong>化学监督的检验</strong>　按<a href="chemical_evidence_research_design.md">样品关系</a>先整理可审计的化学事实。M1–M4 的脱酰胺与异构化、断裂、消除与消旋、交联与氧化规则只作可关闭的特征。分别评估是否发生、程度和功能后果。多位点肽段保留一次观测，不复制标签。对没有修饰却失活、有修饰仍有功能、单体完整却失活的样品单列误差。</p>
+<p>设计前模型只能使用推理时拿得到的序列、结构、环境和预先计算的特征。若用两阶段方案，训练内交叉拟合产生化学和物理预测，功能模型同时保留直接路径。允许利用基线或早期检测的更新模型必须写明信息截止点，单独计费、单独排名。</p>
+<div class="table"><table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr>
+<th>动力学比较</th>
+<th>相同样品、相同分组下的检验</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>静态结构能否解释</td>
+<td>先做局部环境、静态电荷与结构特征，测它们比序列和工况增加多少信息</td>
+</tr>
+<tr>
+<td>传统 MD 是否增加信息</td>
+<td>记录结构链、质子化方式、模拟条件、力场、水模型和独立重复。比较局部暴露分布、接触占有、水化和重复间方差</td>
+</tr>
+<tr>
+<td>AI 构象模型能否代替部分计算</td>
+<td>对同结构、同统计量比较静态、AI 构象集合和传统 MD。平衡构象排序不能解释为真实时间</td>
+</tr>
+<tr>
+<td>何时值得计算</td>
+<td>统一硬件口径、候选数和筛选名额，计入失败与重跑。只在训练内确定哪些不确定候选需要额外模拟</td>
+</tr>
+</tbody>
+</table></div>
+<p>先用 <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11643217/">mdCATH</a>检验摘要跨重复是否稳定，再寻找条件匹配的真实样品。帧先按轨迹汇总，所有重复归同一组。固定质子化与恒 pH 分开。常规固定拓扑轨迹不能直接给化学产率，短时轨迹也不能换算数周残活。</p>
+<p><strong>最小消融</strong>　在相同可评样品、相同功能标签和相同静态模型下，比较无新增信息、只加化学监督、只加 MD、两者都加。再比较等成本增加功能标签的收益。将有缺测的全量样本和各项齐全的样本分表报告，防止样品选择偏差冒充方法增益。</p>
+</details><details id="s7" open><summary><h2>7　已有方法覆盖了哪些问题</h2></summary><div class="table"><table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th>对手与原始文献</th>
+<th>它已覆盖的能力</th>
+<th>本研究必须额外证明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC1160136/">I-Mutant2.0</a>、<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11313349/">PON-Tm</a>、<a href="https://www.nature.com/articles/s41467-023-44113-1">EF-UniKP</a></td>
+<td>条件化稳定性、ΔTm 或酶动力学预测。PON-Tm 可使用野生型 Tm</td>
+<td>按有无亲本实测分组比较。验证换环境后差距变化和恢复后功能</td>
+</tr>
+<tr>
+<td><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13737711/">PhyFold</a>、<a href="https://www.nature.com/articles/ncomms14561">压力热力学模型</a></td>
+<td>三轴耦合折叠动力学或压力相关物理预测</td>
+<td>给出独立读数误差，证明模型能迁移到新材料和恢复协议</td>
+</tr>
+<tr>
+<td><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10984128/">Hoffmann 等</a>、<a href="https://pubmed.ncbi.nlm.nih.gov/39311379/">自动肽图与蛋白语言模型</a></td>
+<td>静态结构与 MD 对照、修饰概率和程度预测</td>
+<td>在不看处理后实测时，对功能后果和筛选决策有帮助</td>
+</tr>
+<tr>
+<td><a href="https://www.nature.com/articles/s41467-025-67609-4">SPURS</a>、<a href="https://pubmed.ncbi.nlm.nih.gov/40638710/">BioEmu</a>、<a href="https://www.nature.com/articles/s42004-025-01737-2">aSAMt</a></td>
+<td>快速稳定性预测、平衡构象及温度条件构象生成</td>
+<td>同样本校准到具体实验端点，比较绝对误差、选优和计算开销</td>
+</tr>
+<tr>
+<td><a href="https://www.nature.com/articles/s41592-026-03137-3">ProteinDPO</a>、<a href="https://www.nature.com/articles/s41467-026-69855-6">ORI</a></td>
+<td>实测偏好对齐生成器，或按热目标生成并检验残活</td>
+<td>把测试对象限定为有完整读数的候选池，验证跨工况决策增益</td>
+</tr>
+<tr>
+<td><a href="https://www.nature.com/articles/s43588-026-01049-y">MutexaGPT</a>、<a href="https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities/">通用模型技术报告</a></td>
+<td>自然语言驱动物理模拟，直接排序变体，部分任务已有实验设计验证</td>
+<td>比较通用大模型单独决策与加用专用评分器的结果</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="哪些证据能支持新增贡献">哪些证据能支持新增贡献</h3>
+<p><strong>数据贡献</strong>　让每次序列比较都能回到同一组测量。公开合规的四格索引、可判边界、失败记录和选择偏差审计。保留“有化学变化但功能没掉”一类反例。若只能复核一个家族，结论就限于该家族。</p>
+<p><strong>方法贡献</strong>　检验训练期的化学标签能否改善对未检测候选的判断。用同替换异位点、配方混杂、跨环境差距变化三个难例集逐一证伪。若配对打乱后增益仍在，应回查来源和额外训练效应。</p>
+<p><strong>信息从哪里来</strong>　同一个确定性评分器在推理时只能利用已有输入。训练中的配对化学读数能提供额外约束，但无法恢复从未记录的批次差异。让对手也得到相同历史记录，再比较收益是否保留，才能区分数据优势和模型优势。</p>
+<p><strong>应用贡献</strong>　在同样的检测名额下证明错选代价变小，并明确哪些情况应当拒判。<a href="multienvironment_literature_2026-12-17.md">文献与数据清单</a>记录了竞争者和局限。现阶段没有足够证据主张首创。</p>
+</details><details id="s8" open><summary><h2>8　怎样公平比较通用模型与专用评分器</h2></summary><p>第 8 节的 A 至 D 表示四种参评系统，系统 D 与第 2 节的差距变化量 D 分开记。下列对照尚未执行。</p>
+<p><a href="https://cdn.openai.com/pdf/gpt-6-a-universal-foundation-model-for-protein-biology.pdf#page=39">OpenAI 的 2026 年技术报告</a>在室温折叠稳定性任务中，让通用模型直接给每组 50 条变体排序，265 组上 GPT-6.2 平均秩相关为 0.57。它是开发方报告，公开数据也可能有预训练重叠。这个数与本项目的残活一致率不能直接比较。<a href="https://arxiv.org/abs/2609.28921">PFArena 预印本</a>也提示需要控制可见的历史样例。</p>
+<div class="table"><table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th>组别</th>
+<th>允许使用的信息</th>
+<th>要回答的问题</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A　通用模型直接排序</td>
+<td>同一亲本、匿名候选、协议、目标与约束</td>
+<td>纯推理已经能解决多少</td>
+</tr>
+<tr>
+<td>B　通用模型加工具</td>
+<td>加同等历史数据、结构及常规工具，禁止检索测试答案</td>
+<td>强智能体是主要参照</td>
+</tr>
+<tr>
+<td>C　专用评分器</td>
+<td>同版本历史数据、工况、同等可用的结构或 MD</td>
+<td>独立使用能否替代部分推理</td>
+</tr>
+<tr>
+<td>D　B 加专用评分器</td>
+<td>让 B 选择是否调用 C，总预算不变</td>
+<td>与 B 配对比较，量化接入后的净收益</td>
+</tr>
+</tbody>
+</table></div>
+<p>固定已实测的候选集合、名额 k、主功能目标和约束。分别做无该亲本历史与有等量历史的测试。固定版本、提示词、工具权限、重试和总成本，候选顺序随机重复，保留失败与拒答。对输出只含名次的方法比较选优结果，不凭空补出数值预测。公开集为开发证据，最终需时间隔离或未公开的整批资料。</p>
+<p><strong>如何打分</strong>　在有完整测量的面板上，报告前 k 名达标比例、错过的最优可行候选与入选最佳者之间的功能差、没有选中任何合格者的频率。没有可行候选的面板另评能否拒判。开放生成的新序列在干研究中没有真实标签，不能靠自己的打分器认定命中。</p>
+<p><strong>如何下结论</strong>　D 稳定优于 B 才支持工具增益。C 优于 B 支持独立使用。相同质量下更廉价或更快属于工程贡献。若仅缩短时间，按每百条成本和延迟报告。若质量与成本均无优势，保留证据库和评测工具，停止扩大专用模型。</p>
+</details><details id="s9" open><summary><h2>9　达到哪些标准才能进入实验</h2></summary><p><strong>先按依赖关系分组，再构造比较。</strong> 亲本、受测链、同源簇、来源、同批样品、反向替换、重复发表和派生标签要能追到共同组。未知结构骨架数保持未知。跨任务共享的样品全部进同一折。独立亲本测试按来源与同源关系的连通组隔离。另设新亲本与未见工况同时留出。已知亲本留条件测试允许同一亲本出现，整组留出未见的处理历程，分别标记插值和外推。</p>
+<div class="table"><table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th>关口</th>
+<th>主检验</th>
+<th>失败时怎么处理</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>数据</td>
+<td>键冲突和禁止的跨折重叠均为零。抽查四格原文、量纲、方向、批次和恢复协议</td>
+<td>不完整证据降为单项或仅保留出处</td>
+</tr>
+<tr>
+<td>条件</td>
+<td>以独立组等权比较 D 的 MAE，对手含零变化、传统拟合和最强同信息模型</td>
+<td>无优势时只报告同条件性能</td>
+</tr>
+<tr>
+<td>化学与 MD</td>
+<td>固定主终点为同工况功能差值的区间误差。按缺失、亲本、来源复验</td>
+<td>仅改善修饰预测则保留风险模型。MD 不抵成本就退出常规推理</td>
+</tr>
+<tr>
+<td>选优</td>
+<td>比较系统 D 和 B 的达标率与错选损失，另看最差工况和拒判覆盖率</td>
+<td>只在有优势的用途部署，证据不足则暂缓</td>
+</tr>
+<tr>
+<td>独立确认</td>
+<td>新来源整批只开封一次。冻结代码、模型、提示、折分、阈值和原始输出</td>
+<td>失败结果保留。再开发需另找确认集</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>量化判据建议</strong>　开发期先要求换掉最大来源后改善方向不变。确认期按独立组配对，预设误差改善的最小实用值 δ。只有相对最强可比对手的误差下降量，其 95% 区间下界高于 δ，且达标率与可判覆盖不越过预设退化界限，才支持扩展。优先检验一个主要假设，其他端点按层级检验或校正。组数过少时展示各组差值和删组敏感性，不靠几千个配对制造窄区间。</p>
+<p>δ 和 k 由复测噪声、用途损失与预算共同确定，现有证据无法代填。用开发组的配对改善量标准差 s 估算独立组需求。若希望以双侧 5% 水平和 80% 功效检出超出门槛的差距 h，正态近似需约 7.84 × (s/h)² 组。再按实际异质性和缺测模拟核查。区间预测另报覆盖率、宽度与拒判后的覆盖范围。</p>
+</details><details id="s10" open><summary><h2>10　各阶段交付什么，如何验收</h2></summary><p>建议由数据整理人员负责原文和样品核对，建模人员交付训练代码与逐组预测，评估人员复算并记录是否通过第 9 节标准。具体负责人、启动日期和预算待定。第一阶段尚未完成全文核对，第二阶段已有基线结果，但未通过条件检验。后续周次为建议安排。</p>
+<p>现阶段只做已有数据的复核、训练和回顾性验证。资料缺口不能靠延长训练或增加模拟帧来填补。</p>
+<div class="table"><table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th>阶段</th>
+<th>要交付的文件或结果</th>
+<th>如何决定下一步</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>第 1 周　数据</td>
+<td>建四格清单、原文定位、剔除原因、同源和来源连通组。按<a href="../evaluations/2026-12-17/feasibility/tm_review.csv">40 篇待核表</a>复核重点论文</td>
+<td>统计真正可用亲本和误差，保留独立材料</td>
+</tr>
+<tr>
+<td>第 2 周　基线</td>
+<td>全 pH 的 Tm 差距变化和同工况残活分开跑。保存逐组预测、置换、删组及校准结果</td>
+<td>比较无交互、工况样条、规则、冻结序列和结构。先找误差来源</td>
+</tr>
+<tr>
+<td>第 3–4 周　化学</td>
+<td>复核第二种材料和工业酶的处理后功能。运行交叉拟合与四组消融，冻结通道选择</td>
+<td>没有可匹配的多变体功能时，化学结论限于材料内</td>
+</tr>
+<tr>
+<td>第 5–6 周　动力学</td>
+<td>静态、AI 构象与 MD 的配对评估。并行核验压力变体表</td>
+<td>报每百候选成本、跨重复方差和实际增益。压力先做单亲本</td>
+</tr>
+<tr>
+<td>第 7–8 周　选优</td>
+<td>冻结评分接口、模型卡和基准，做 A 至 D 组回顾。提交含失败案例的决策报告</td>
+<td>没有新独立组就只发布开发报告，不进入确认性实验</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="第一周最值得通读的三份资料">第一周最值得通读的三份资料</h3>
+<p><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3318136/">溶菌酶多 pH 研究</a>报告野生型与 8 个变体、13 个 pH，优先核对可用读数、缓冲及同源重复。<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4287003/">脂肪酶热循环研究</a>可核对初始比活、保留率及质谱记录的对应关系。<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC2373970/">RNase A 压力研究</a>有 10 个变体和野生型，压力与热扫描缓冲液不同，分开评估，不能代替卸压后功能。</p>
+<p><strong>完成定义</strong>　从锁定快照一键生成训练视图和折分，重建评分器与校准器，对指定条件返回预测、比较、区间及证据缺口，并复现独立评估和成本。达到第 9 节标准后才冻结前瞻候选与盲评方案，交由后续实验确认。当前没有启动新 MD、生成候选或湿实验。</p>
+</details><details id="s11" open><summary><h2>原稿与参考资料</h2></summary><p>2026 年 12 月 17 日原稿　<a href="multienvironment_dry_plan_2026-12-17.original.md">Markdown</a>　<a href="multienvironment_dry_plan_2026-12-17.original.docx">Word</a> · <a href="multienvironment_literature_2026-12-17.md">立项文献清单</a></p>
+<ul>
+<li><a href="../evaluations/2026-12-17/multienvironment/README.html">开发回测（README.md）</a></li>
+<li><a href="../evaluations/2026-12-17/multienvironment/results.json">逐组结果（results.json）</a></li>
+<li><a href="../properties/train.py">现有训练器（train.py）</a></li>
+<li><a href="../evaluations/2026-12-16/training.md">酶残活回测（training.md）</a></li>
+<li><a href="../evaluations/2026-12-16/README.md">碱热与旧模型（README.md）</a></li>
+<li><a href="../evaluations/2026-12-17/README.md">热转变任务（README.md）</a></li>
+<li><a href="../evaluations/2026-12-17/catalog/README.md">稳定性目录（README.md）</a></li>
+<li><a href="../evaluations/2026-12-17/triplets/README.md">化学、物理和功能三联实测（README.md）</a></li>
+<li><a href="alkali/decision_brief_2026-12-13.md">历史化学模块（decision_brief_2026-12-13.md）</a></li>
+<li><a href="../properties/catalog.py">catalog.py（catalog.py）</a></li>
+<li><a href="../properties/triplets.py">triplets.py（triplets.py）</a></li>
+<li><a href="../evaluations/2026-12-17/feasibility/results.json">立项时的只读筛查（results.json）</a></li>
+<li><a href="https://pubmed.ncbi.nlm.nih.gov/14635128/">麦芽糖结合蛋白原文</a></li>
+<li><a href="https://doi.org/10.1016/j.ijbiomac.2026.152614">曲妥珠单抗多因素研究</a></li>
+<li><a href="../evaluations/2026-12-17/feasibility/README.md">完整对照和逐折说明（README.md）</a></li>
+<li><a href="../properties/README.md">properties（README.md）</a></li>
+<li><a href="chemical_evidence_research_design.md">样品关系（chemical_evidence_research_design.md）</a></li>
+<li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11643217/">mdCATH</a></li>
+<li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC1160136/">I-Mutant2.0</a></li>
+<li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11313349/">PON-Tm</a></li>
+<li><a href="https://www.nature.com/articles/s41467-023-44113-1">EF-UniKP</a></li>
+<li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13737711/">PhyFold</a></li>
+<li><a href="https://www.nature.com/articles/ncomms14561">压力热力学模型</a></li>
+<li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10984128/">Hoffmann 等</a></li>
+<li><a href="https://pubmed.ncbi.nlm.nih.gov/39311379/">自动肽图与蛋白语言模型</a></li>
+<li><a href="https://www.nature.com/articles/s41467-025-67609-4">SPURS</a></li>
+<li><a href="https://pubmed.ncbi.nlm.nih.gov/40638710/">BioEmu</a></li>
+<li><a href="https://www.nature.com/articles/s42004-025-01737-2">aSAMt</a></li>
+<li><a href="https://www.nature.com/articles/s41592-026-03137-3">ProteinDPO</a></li>
+<li><a href="https://www.nature.com/articles/s41467-026-69855-6">ORI</a></li>
+<li><a href="https://www.nature.com/articles/s43588-026-01049-y">MutexaGPT</a></li>
+<li><a href="https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities/">通用模型技术报告</a></li>
+<li><a href="multienvironment_literature_2026-12-17.md">文献与数据清单（multienvironment_literature_2026-12-17.md）</a></li>
+<li><a href="https://cdn.openai.com/pdf/gpt-6-a-universal-foundation-model-for-protein-biology.pdf#page=39">OpenAI 的 2026 年技术报告</a></li>
+<li><a href="https://arxiv.org/abs/2609.28921">PFArena 预印本</a></li>
+<li><a href="../evaluations/2026-12-17/feasibility/tm_review.csv">40 篇待核表（tm_review.csv）</a></li>
+<li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3318136/">溶菌酶多 pH 研究</a></li>
+<li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4287003/">脂肪酶热循环研究</a></li>
+<li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC2373970/">RNase A 压力研究</a></li>
+</ul>
+</details></main></article><script>
+const mobile=matchMedia('(max-width:900px)'),menu=document.querySelector('#menu'),items=document.querySelectorAll('details');
+function show(on){document.body.classList.toggle('hide',!on);menu.textContent=on?'收起目录':'打开目录';menu.setAttribute('aria-expanded',on)}
+show(!mobile.matches);menu.onclick=()=>show(document.body.classList.contains('hide'));
+document.querySelector('#all').onclick=()=>items.forEach(x=>x.open=true);
+document.querySelector('#none').onclick=()=>items.forEach(x=>x.open=false);
+document.querySelectorAll('nav a').forEach(a=>a.onclick=()=>{document.querySelector(a.hash).open=true;if(mobile.matches)show(false)});
+window.onbeforeprint=()=>items.forEach(x=>x.open=true)
+</script></html>

@@ -1,0 +1,38 @@
+pmcid,panel,material,axis,low,high,span,x,y,start,end,low_origin,high_origin
+PMC10992289,PMC10992289_temperature_A,m4,temperature,60.0,65.0,5.0,0.20633643299782858,0.494696241836107,Table 2 r4 c3 | Table 2 r3 c3,Table 2 r4 c5 | Table 2 r3 c5,none,none
+PMC10992289,PMC10992289_temperature_A,m5,temperature,60.0,65.0,5.0,0.22314355131420976,0.494696241836107,Table 2 r5 c3 | Table 2 r3 c3,Table 2 r5 c5 | Table 2 r3 c5,none,none
+PMC10992289,PMC10992289_temperature_A,m6,temperature,60.0,65.0,5.0,0.723918839226699,0.9858167945227654,Table 2 r6 c3 | Table 2 r3 c3,Table 2 r6 c5 | Table 2 r3 c5,none,none
+PMC10992289,PMC10992289_temperature_A,m7,temperature,60.0,65.0,5.0,1.0116009116784799,1.3029127521808397,Table 2 r7 c3 | Table 2 r3 c3,Table 2 r7 c5 | Table 2 r3 c5,none,none
+PMC10992289,PMC10992289_temperature_A,m8,temperature,60.0,65.0,5.0,1.293584963015623,1.415853163361435,Table 2 r8 c3 | Table 2 r3 c3,Table 2 r8 c5 | Table 2 r3 c5,none,none
+PMC11380507,PMC11380507_temperature_A,m3,temperature,55.0,80.0,25.0,0.6976236864188479,0.4552943558351989,Table 2 r3 c6 | Table 2 r2 c6,Table 2 r3 c7 | Table 2 r2 c7,v8,v8
+PMC11380507,PMC11380507_temperature_A,m4,temperature,55.0,80.0,25.0,0.45316271344388415,0.18726094716864558,Table 2 r4 c6 | Table 2 r2 c6,Table 2 r4 c7 | Table 2 r2 c7,v8,v8
+PMC11618197,PMC11618197_temperature_A,m3,temperature,50.0,90.0,40.0,0.058268908123975824,2.0614230361771577,Table 2 r3 c3 | Table 2 r3 c2,Table 2 r8 c3 | Table 2 r8 c2,v7,v7
+PMC11618197,PMC11618197_temperature_A,m4,temperature,50.0,90.0,40.0,0.6695373149208116,1.1895840668738364,Table 2 r3 c4 | Table 2 r3 c2,Table 2 r8 c4 | Table 2 r8 c2,v7,v7
+PMC11618197,PMC11618197_temperature_A,m5,temperature,50.0,90.0,40.0,0.4098997051760301,3.030823593365261,Table 2 r3 c5 | Table 2 r3 c2,Table 2 r8 c5 | Table 2 r8 c2,v7,v7
+PMC12967774,PMC12967774_temperature_A,m2,temperature,50.0,60.0,10.0,0.9047171664801322,0.5930637220029626,Table 3 r2 c3 p2 | Table 3 r2 c3 p1,Table 3 r2 c4 p2 | Table 3 r2 c4 p1,none,none
+PMC12967774,PMC12967774_temperature_A,m3,temperature,50.0,60.0,10.0,0.7809573252077235,0.322773392263051,Table 3 r2 c3 p3 | Table 3 r2 c3 p1,Table 3 r2 c4 p3 | Table 3 r2 c4 p1,none,none
+PMC12967774,PMC12967774_temperature_A,m4,temperature,50.0,60.0,10.0,1.7531230602216974,0.8266785731844679,Table 3 r2 c3 p4 | Table 3 r2 c3 p1,Table 3 r2 c4 p4 | Table 3 r2 c4 p1,none,none
+PMC12967774,PMC12967774_temperature_A,m5,temperature,50.0,60.0,10.0,1.6348653034550458,0.6690496289808847,Table 3 r2 c3 p5 | Table 3 r2 c3 p1,Table 3 r2 c4 p5 | Table 3 r2 c4 p1,none,none
+PMC4347658,PMC4347658_temperature_B,m7,temperature,60.0,70.0,10.0,0.9134538505389554,0.058840500022933395,Table 1 r7 c5 | Table 1 r6 c5,Table 1 r7 c7 | Table 1 r6 c7,v7,v7
+PMC4347658,PMC4347658_temperature_C,m9,temperature,60.0,70.0,10.0,0.7773392717802934,0.03174869831458027,Table 1 r9 c5 | Table 1 r8 c5,Table 1 r9 c7 | Table 1 r8 c7,v7,v7
+PMC5478988,PMC5478988_temperature_A,m10,temperature,40.0,50.0,10.0,0.11506932978478729,0.20067069546215124,Table 1 r10 c2 | Table 1 r3 c2,Table 1 r10 c3 | Table 1 r3 c3,none,none
+PMC5478988,PMC5478988_temperature_A,m11,temperature,40.0,50.0,10.0,0.25671984684781407,0.5108256237659906,Table 1 r11 c2 | Table 1 r3 c2,Table 1 r11 c3 | Table 1 r3 c3,none,none
+PMC5478988,PMC5478988_temperature_A,m12,temperature,40.0,50.0,10.0,0.3294792011302424,0.6061358035703155,Table 1 r12 c2 | Table 1 r3 c2,Table 1 r12 c3 | Table 1 r3 c3,none,none
+PMC5478988,PMC5478988_temperature_A,m5,temperature,40.0,50.0,10.0,0.19845093872383843,0.28768207245178085,Table 1 r5 c2 | Table 1 r3 c2,Table 1 r5 c3 | Table 1 r3 c3,none,none
+PMC5478988,PMC5478988_temperature_A,m6,temperature,40.0,50.0,10.0,0.23767165187711975,0.36772478012531734,Table 1 r6 c2 | Table 1 r3 c2,Table 1 r6 c3 | Table 1 r3 c3,none,none
+PMC5478988,PMC5478988_temperature_A,m7,temperature,40.0,50.0,10.0,0.15762894420358325,0.2451224580329849,Table 1 r7 c2 | Table 1 r3 c2,Table 1 r7 c3 | Table 1 r3 c3,none,none
+PMC5478988,PMC5478988_temperature_A,m8,temperature,40.0,50.0,10.0,0.024097551579060524,0.10536051565782635,Table 1 r8 c2 | Table 1 r3 c2,Table 1 r8 c3 | Table 1 r3 c3,none,none
+PMC5478988,PMC5478988_temperature_A,m9,temperature,40.0,50.0,10.0,0.047628048989254664,0.10536051565782635,Table 1 r9 c2 | Table 1 r3 c2,Table 1 r9 c3 | Table 1 r3 c3,none,none
+PMC7492553,PMC7492553_ph_A,m4,ph,6.0,10.0,4.0,0.8710660167329287,0.5539521545798043,Table 2 r11 c2 | Table 2 r10 c2,Table 2 r11 c6 | Table 2 r10 c6,none,none
+PMC7492553,PMC7492553_ph_A,m5,ph,6.0,10.0,4.0,0.2620745713332616,0.2185966126586663,Table 2 r12 c2 | Table 2 r10 c2,Table 2 r12 c6 | Table 2 r10 c6,none,none
+PMC7492553,PMC7492553_ph_A,m6,ph,6.0,10.0,4.0,0.925607070607014,1.1085005893596265,Table 2 r13 c2 | Table 2 r10 c2,Table 2 r13 c6 | Table 2 r10 c6,none,none
+PMC7492553,PMC7492553_temperature_A,m4,temperature,20.0,60.0,40.0,0.669009452308329,0.7390218907692533,Table 2 r4 c2 | Table 2 r3 c2,Table 2 r4 c6 | Table 2 r3 c6,v9,v9
+PMC7492553,PMC7492553_temperature_A,m5,temperature,20.0,60.0,40.0,0.27305509943652495,0.3466356353280344,Table 2 r5 c2 | Table 2 r3 c2,Table 2 r5 c6 | Table 2 r3 c6,v9,v9
+PMC7492553,PMC7492553_temperature_A,m6,temperature,20.0,60.0,40.0,1.0336423759038296,0.976041609641993,Table 2 r6 c2 | Table 2 r3 c2,Table 2 r6 c6 | Table 2 r3 c6,v9,v9
+PMC7568399,PMC7568399_temperature_A,m4,temperature,55.0,57.0,2.0,2.559630195983937,2.995732273553991,Table 1 r4 c5 | Table 1 r2 c5,Table 2 r3 c3 | Table 2 r2 c3,v9,v9
+PMC8745443,PMC8745443_temperature_A,m3,temperature,60.0,70.0,10.0,0.41349727980542855,0.42415724112031683,Table 1 r3 c6 field1 | Table 1 r2 c6 field1,Table 1 r3 c6 field3 | Table 1 r2 c6 field3,none,none
+PMC8745443,PMC8745443_temperature_A,m4,temperature,60.0,70.0,10.0,1.5948153935665585,1.5630975751753984,Table 1 r4 c6 field1 | Table 1 r2 c6 field1,Table 1 r4 c6 field3 | Table 1 r2 c6 field3,none,none
+PMC8745443,PMC8745443_temperature_A,m5,temperature,60.0,70.0,10.0,1.3228305311120847,1.2872034584756598,Table 1 r5 c6 field1 | Table 1 r2 c6 field1,Table 1 r5 c6 field3 | Table 1 r2 c6 field3,none,none
+PMC8867573,PMC8867573_temperature_A,m4,temperature,70.0,80.0,10.0,0.43363598507486073,0.5877866649021191,Table 1 r4 c3 | Table 1 r2 c3,Table 1 r4 c2 | Table 1 r2 c2,none,none
+PMC9852402,PMC9852402_temperature_A,m4,temperature,60.0,65.0,5.0,0.5340824859302579,0.28030196515415834,Table 1 r4 c3 | Table 1 r2 c3,Table 1 r4 c4 | Table 1 r2 c4,none,none
+PMC9852402,PMC9852402_temperature_A,m5,temperature,60.0,65.0,5.0,1.0653866410397894,0.37561214495848333,Table 1 r5 c3 | Table 1 r2 c3,Table 1 r5 c4 | Table 1 r2 c4,none,none

@@ -1,0 +1,1811 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>碱敏分：方法依据与计算</title>
+<style>
+:root{--ink:#132b3a;--muted:#526574;--brand:#126c72;--line:#d7e3e7;--paper:#fff;--wash:#eef4f6;--amber:#8a5a12;--rule:#c4d5db}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--wash);color:var(--ink);font:16.5px/1.75 "Iowan Old Style","Palatino Linotype",Palatino,"Songti SC","Source Han Serif SC","Noto Serif CJK SC",serif}
+.banner{background:#102f41;color:#fff;padding:42px max(24px,calc((100vw - 1180px)/2)) 36px;border-bottom:6px solid #2ba49a}
+.eyebrow{font:12px/1.4 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC",sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#96dbd4}
+.banner h1{font-size:34px;line-height:1.35;margin:10px 0 14px;max-width:18em;font-weight:600}
+.banner p{max-width:40em;color:#d4e4ec;margin:0}
+.meta{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}
+.meta span{border:1px solid #426576;padding:4px 10px;border-radius:4px;font:13px/1.4 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC",sans-serif}
+.layout{display:grid;grid-template-columns:220px minmax(0,1fr);gap:28px;max-width:1180px;margin:28px auto 48px;padding:0 22px;align-items:start}
+nav{position:sticky;top:18px;max-height:calc(100vh - 36px);overflow:auto;font:13.5px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC",sans-serif}
+nav strong{display:block;color:var(--brand);margin:0 0 10px 10px;font-weight:650}
+nav a{display:block;padding:6px 10px;color:#3f5869;border-left:2px solid transparent;text-decoration:none}
+nav a:hover{color:var(--brand);border-color:var(--brand);background:#e3edef}
+main{min-width:0;background:var(--paper);border:1px solid var(--line);border-radius:8px;padding:36px 48px 56px}
+main>p.kicker{font:14px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC",sans-serif;color:var(--muted);margin-top:0}
+h2{font-size:1.45rem;line-height:1.35;margin:2.4rem 0 .8rem;padding-top:.6rem;border-top:1px solid var(--line);scroll-margin-top:16px}
+h3{font-size:1.12rem;margin:1.6rem 0 .5rem;color:#0e4c56;scroll-margin-top:16px}
+p{margin:0 0 .95rem}
+a{color:#0d6278}
+code{font:0.88em/1.4 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;background:#eef4f6;border:1px solid #dde7ea;border-radius:3px;padding:1px 4px}
+sup.cite{font-size:.72em;line-height:0;margin-left:.12em}
+sup.cite a{text-decoration:none;font-weight:650}
+.abstract{background:#f4f8f8;border-left:3px solid var(--brand);padding:14px 18px;margin:0 0 1.4rem}
+.abstract p:last-child{margin:0}
+.eq{margin:1.1rem auto 1.15rem;padding:12px 8px 4px;text-align:center;overflow-x:auto}
+.eq .tag{display:block;text-align:right;font:13px/1 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:var(--muted);margin-top:2px}
+math{font-size:1.12em}
+figure{margin:1.2rem 0 1.5rem;padding:12px 12px 8px;border:1px solid var(--line);border-radius:6px;background:#fbfcfd}
+figure svg{display:block;width:100%;height:auto}
+figcaption{font:13.5px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC",sans-serif;color:#3d5563;margin-top:8px}
+figcaption strong{color:#163f51}
+.table-scroll{overflow-x:auto;margin:1rem 0 1.3rem;border:1px solid var(--line);border-radius:6px}
+table{border-collapse:collapse;width:100%;font:14px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC",sans-serif}
+th,td{padding:9px 12px;text-align:left;vertical-align:top;border-bottom:1px solid #e4ecef}
+th{background:#e8f2f3;color:#144f5d;font-weight:650}
+tr:last-child td{border-bottom:0}
+ol.refs{padding-left:1.4rem;font:14.5px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC",sans-serif}
+ol.refs li{margin:.55rem 0;padding-left:.2rem}
+ol.refs li::marker{color:var(--brand);font-weight:650}
+ol.refs a{overflow-wrap:anywhere}
+.note{font:14.5px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC",sans-serif;background:#f7f4ee;border-left:3px solid #c4a46a;padding:10px 14px;margin:0 0 1rem}
+.footer{max-width:1180px;margin:0 auto 36px;padding:0 22px;font:12px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC",sans-serif;color:var(--muted)}
+@media(max-width:900px){
+  .layout{grid-template-columns:1fr}
+  nav{position:static;max-height:220px;background:#e4edef;border-radius:6px;padding:10px}
+  main{padding:22px 18px 36px}
+  .banner h1{font-size:28px}
+}
+@media print{
+  body{background:#fff;font-size:11pt}
+  .banner{background:#fff;color:#102f41;border-bottom:2px solid #126c72;padding:0 0 8mm}
+  .banner p,.eyebrow{color:#526574}
+  .meta{display:none}
+  .layout{display:block;margin:0;padding:0}
+  nav{display:none}
+  main{border:0;padding:0}
+  figure,tr{break-inside:avoid}
+  a{color:inherit;text-decoration:none}
+}
+</style>
+</head>
+<body>
+<header class="banner">
+  <div class="eyebrow">Alkali lability score · Methods · 2026-12-13 复核</div>
+  <h1>碱敏分：位点级的化学排序，<br>以及它在蛋白级还不能做的事</h1>
+  <p>M1 对部分位点有排序信号。整链分数尚未校准，CH1 结合配基的四模块最高分与实测保留率的方向相反。下文将化学风险、位点修饰与功能保留分开核对。</p>
+  <div class="meta">
+    <span>标度 (0, 10)</span>
+    <span>M3 向 M4 提供中间体</span>
+    <span>Lu 全面板脱酰胺 AUC 0.792</span>
+    <span>蛋白级未校准</span>
+  </div>
+</header>
+<div class="layout">
+<nav>
+  <strong>目录</strong>
+  <a href="#abstract">摘要</a>
+  <a href="#background">背景</a>
+  <a href="#place">分数的位置</a>
+  <a href="#scale">共同标度</a>
+  <a href="#ph-scaling">pH 重标与饱和</a>
+  <a href="#modules">四个模块</a>
+  <a href="#m1">M1 脱酰胺</a>
+  <a href="#structure">结构项</a>
+  <a href="#mean">蛋白级聚合</a>
+  <a href="#m2">M2 断裂</a>
+  <a href="#m3">M3 消除与消旋</a>
+  <a href="#m4">M4 交联与氧化</a>
+  <a href="#exposure">工况门控</a>
+  <a href="#reading">怎样读这个分数</a>
+  <a href="#sites">位点级核对</a>
+  <a href="#results">配基核对</a>
+  <a href="#folds">结构与序列</a>
+  <a href="#protein-l">蛋白 L</a>
+  <a href="#protein-g">蛋白 G</a>
+  <a href="#resolution">分辨率</a>
+  <a href="#limits">已知缺陷</a>
+  <a href="#conclusion">结论</a>
+  <a href="#refs">参考文献</a>
+</nav>
+<main>
+
+<p class="kicker">参数与仓库中带摘要校验的规则一致。半衰期曲线、几何因子和分数由这些规则直接算出。本版新增的诊断由 <code>audit_scale_diagnostics.py</code> 产出，自助重抽 4,000 次、置换 4,000 次，随机种子 20261211。文末的剩余容量和保留率来自所引实验与专利，不参与系数。</p>
+
+<h2 id="abstract">摘要</h2>
+<div class="abstract">
+<p>碱暴露同时改写侧链、切断主链，并可能继发交联。这几类反应的定量数据不在同一工况下，也不能由一个半衰期代表分子是否还在。碱敏分把一个残基或一根肽键的碱不稳定性映射到开区间 (0, 10)，可迁移的一级半衰期用同一条由两个锚点确定的曲线换算，没有可迁移速率的反应使用事先固定的三档序数，四个机制模块各自输出位点分。</p>
+<p><strong>M1 的证据集中在位点排序。</strong>Delmar 全部 971 个位点的 AUC 为 0.846，内含的 195 个验证位点为 0.954。Lu 全部 131 株抗体中，753 个候选位点有 41 个被报告，AUC 为 0.792。限于有相应报告的 34 株，219 个候选位点的 AUC 为 0.807。汇总 AUC、链内命中和修饰幅度分别回答不同问题。</p>
+<p><strong>当前协调器仍在使用均分。</strong>四模块各自取均分，再从有证据的模块取最大值。M1 的速率和是单独的诊断量。在 14 条配基上，均分与速率和的秩相关仅为 0.30，91 对中有 34 对次序相反。两种聚合均缺乏整链功能校准。</p>
+<p><strong>实测保留率需要单独验证。</strong>2026-12-13 <a href="alkali_evidence_review_2026-12-13.md">复核报告</a>纳入平局、参考链身份、旧库重复和冻结预测，附模型接口核验范围。本文的原图保留历史版本，阈值分析仅作回顾。</p>
+</div>
+
+<h2 id="background">背景</h2>
+<p>碱敏分的直接用途是指出一条链在声明工况下的化学风险集中在哪些位置，由此为序列改造提供起点。固定主链的序列设计方法近年已经具备承载这类外部判断的条件。下面先梳理这些方法从训练数据获得性质偏好的方式，再看采样过程中引入外部打分的途径，然后交代化学易损性目前在设计流程里的表示形式，最后回到碱性条件下已经积累的工程经验。</p>
+
+<h3>训练数据带来的性质偏好</h3>
+<p>ProteinMPNN 以主链坐标为条件，逐位给出二十种氨基酸的概率<sup class="cite"><a href="#r27">27</a></sup>。围绕它出现了一组改换训练集的版本，每一个面向一种环境耐受性。Ertelt 等收集超嗜热生物的预测结构重新训练得到 HyperMPNN，并用它重设计 I53-50B 五聚体，熔点为 65 °C 的母体在重设计之后于 95 °C 仍保持折叠<sup class="cite"><a href="#r28">28</a></sup>。Lee 等以极端嗜盐古菌的蛋白组训练 HaloMPNN，1,433 个非嗜盐蛋白经重设计后，预测等电点、表面带负电残基比例和核心大疏水残基比例整体向天然嗜盐蛋白靠拢<sup class="cite"><a href="#r29">29</a></sup>。Dillon 等用最适 pH 高于 9 的生物蛋白微调 ProteinMPNN，在 16 个模板、每个模板 48 条设计上，等电点由 7.47 升到 8.95，pH 7 净电荷由 −4.12 升到 +19.13，碱性残基比例由 12.8% 升到 24.2%，同时保持了结构兼容性<sup class="cite"><a href="#r30">30</a></sup>。面向耐酸和可溶性的同类版本也已作为在线工具发布。</p>
+<div class="table-scroll">
+<table>
+<thead><tr><th>版本</th><th>面向的条件</th><th>偏好来源</th><th>已报告的验证</th></tr></thead>
+<tbody>
+<tr><td>HyperMPNN<sup class="cite"><a href="#r28">28</a></sup></td><td>高温</td><td>超嗜热生物的预测结构</td><td>圆二色谱熔点，65 °C 母体在 95 °C 保持折叠</td></tr>
+<tr><td>HaloMPNN<sup class="cite"><a href="#r29">29</a></sup></td><td>高盐</td><td>“salt-in”极端嗜盐古菌蛋白组</td><td>等电点与表面电荷的计算指标位移</td></tr>
+<tr><td>Alkaline-MPNN<sup class="cite"><a href="#r30">30</a></sup></td><td>碱性环境</td><td>最适 pH 高于 9 的生物蛋白</td><td>等电点、净电荷与碱性残基比例的位移</td></tr>
+</tbody>
+</table>
+</div>
+<p>这几项工作共用一种途径：性质偏好以氨基酸组成和表面电荷的形式进入模型，描述的是天然蛋白在某一类环境中长期形成的整体特征。单个位点在某一个化学反应里的快慢属于另一种粒度，由已发表的动力学单独提供，可以与上述偏好并行使用。</p>
+
+<h3>在采样过程中引入外部打分</h3>
+<p>把一个已有的打分接进生成过程，目前有几条成形的路线。Xiong 等指出 ProteinMPNN 属于任意顺序自回归模型，可以按掩码扩散的形式处理，于是外挂一个自由能变化的预测器即可得到以稳定性为条件的逆折叠采样，模型本身不需要重新训练<sup class="cite"><a href="#r31">31</a></sup>。Wang 等的 DRAKES 走的是另一条路，把奖励沿整个采样轨迹反向传播来微调离散扩散模型，并以与预训练模型的 KL 距离约束序列的自然程度<sup class="cite"><a href="#r32">32</a></sup>。近期的 logit 修正方法进一步放宽了对奖励函数的要求，无需梯度即可引导，查表与规则这类不可微的打分也能直接使用<sup class="cite"><a href="#r33">33</a></sup>。多目标场景下，各项打分可以分别计算再按 Pareto 关系聚合<sup class="cite"><a href="#r34">34</a></sup>。</p>
+<p>ProteinMPNN 的序列评分与 MaskRGNN 输出中的困惑度有不同定义。启明现有示例通过了格式核对，尚没有任一指标到碱后保留率的校准关系。四个模块也没有统一、经验证的生成参数。</p>
+
+<h3>化学易损性在设计流程中的表示</h3>
+<p>目前通行的做法是在一级序列上标记模体：NG、NS、NT、NN 提示脱酰胺，DG 提示异构化，N-X-S/T 提示糖基化。结构信息能让这一判断更细。Robinson 与 Robinson 在五肽半衰期之外引入三维环境，给出蛋白中 Asn 不稳定性的定量估计<sup class="cite"><a href="#r5">5</a></sup>。Jia 与 Sun 用溶剂可及面积、晶体学 B 因子、二级结构和二面角训练随机森林，在已有晶体结构的 194 个 Asn 上，对已修饰位点的排序优于单纯依据 NG 模体的判断<sup class="cite"><a href="#r35">35</a></sup>。NGOME 在没有结构时用预测的二级结构与无序程度给出半衰期的保护因子<sup class="cite"><a href="#r36">36</a></sup>。</p>
+<p>把这类判断写进设计环节的工作也已出现。Ertelt 等训练了 18 种翻译后修饰的神经网络预测器并接入 Rosetta，提供一个按预测修饰概率最小化或最大化来重设计位点的流程，并在 Protein A 的 N23 与 N28 上演示了对 Asn 下一位残基的逐一替换<sup class="cite"><a href="#r37">37</a></sup>。Meda 等在纳米抗体的生成模型里把脱酰胺与异构化模体写成奖励项，报告 CDR 区高风险位点的严重性下降；同一工作记录到，按整体偏好训练时 NG 的出现频率可以反向升高，改为按单项性质解耦优化之后才回落<sup class="cite"><a href="#r38">38</a></sup>。这一条线与碱敏分关心的量最接近，已有工作多以中性到生理 pH 的储存条件为背景，端点是修饰比例。碱敏分把工况扩展到强碱，并把主链断裂、β-消除和交联与脱酰胺并列记录。</p>
+
+<h3>碱性条件下的工程经验</h3>
+<p>氢氧化钠清洗下的 Protein A 配基提供了一个完整的案例。该领域很早就把 Asn 的脱酰胺与随之而来的主链断裂认定为主要损伤途径。Linhult 等在结构上略微失稳的 Z(F30A) 框架里逐个替换八个 Asn，发现 23 位替换为 Thr 收益最大，并把该替换移植回 Z 域后在 0.5 M 氢氧化钠的反复清洗中观察到耐受性提高<sup class="cite"><a href="#r39">39</a></sup>。天然 C 域在 23 位本就是 Thr，这与它在各野生型结构域中碱耐受最好一致。由此发展出的商品化配基，可以用高分辨质谱按氢氧化钠浓度和时间追踪具体的脱酰胺位点。</p>
+<p>基于模型打分的路线也已走到量产。Kang 等用蛋白语言模型对一株结合生长激素的 VHH 做单点饱和突变打分，取前 45 个突变体做湿实验，在 0.3 M 氢氧化钠处理 24 小时后有 15 个表现出更强的碱耐受；经第二轮多点组合，所得变体在 0.5 M 氢氧化钠中 6 小时后保留 60%–90% 的动态载量，并在 140 个清洗周期内产量稳定<sup class="cite"><a href="#r40">40</a></sup>。同一工作报告碱处理后的 EC50 与熔点的 Spearman 相关为 −0.29，说明热稳定与碱耐受可以作为两个独立的目标分别处理。酶侧目前成熟的预测工具面向的是最适 pH 这一活性端点<sup class="cite"><a href="#r41">41</a></sup>，碱暴露之后的残留活性属于另一个端点，公开数据相对稀少。</p>
+
+<h3>碱敏分的位置</h3>
+<p>碱敏分保留规则出处与适用工况。本文先对照实际报告的修饰位点，再单独评估碱洗后的结合响应和容量。位点排序的证据不能证明整链功能改善。</p>
+
+<h2 id="place">分数回答的问题</h2>
+<p>碱处理要同时面对三件不同的事：链是否还在、侧链是否已被改写、功能是否还在。功能保留由碱后酶活等实测端点描述。化学完整性来自几类不能互相替代的反应。天冬酰胺脱酰胺在 pH 7.4、37.0 °C 已有一张五肽半衰期表<sup class="cite"><a href="#r1">1</a></sup>。高浓度氢氧化钠下的断裂、消除和交联，多数只有相对快慢，或只在个别蛋白、个别温度下有速率<sup class="cite"><a href="#r13">13</a>,<a href="#r17">17</a>,<a href="#r20">20</a></sup>。</p>
+<p>因此这个分数的用途是：在声明的 pH、温度、碱和氧化剂下，指出哪一类化学过程更可能主导这条链，并在该类内部按已发表的快慢排序。分数高表示更不稳定。<strong>这三个层次的证据强度相差很大</strong>：位点级的排序有四套质谱数据支持（<a href="#sites">位点级核对</a>），蛋白级的聚合本版刚刚改正（<a href="#mean">蛋白级聚合</a>），而跨机制的归并仍是一个未经检验的约定（<a href="#modules">四个模块与化学先验</a>）。完整性指数和碱后残活仍由实测或另行校准的模型给出。化学先验不写入这些指数。</p>
+
+<h2 id="scale">共同标度</h2>
+<p>记半衰期为 <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>t</mi></math>（天）。碱敏分定义为</p>
+<div class="eq">
+<math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
+  <mrow>
+    <mi>ALS</mi><mo>(</mo><mi>t</mi><mo>)</mo>
+    <mo>=</mo>
+    <mfrac>
+      <mn>10</mn>
+      <mrow>
+        <mn>1</mn><mo>+</mo>
+        <msup>
+          <mrow><mo>(</mo><mfrac><mi>t</mi><msub><mi>t</mi><mi>m</mi></msub></mfrac><mo>)</mo></mrow>
+          <mi>α</mi>
+        </msup>
+      </mrow>
+    </mfrac>
+  </mrow>
+</math>
+<span class="tag">(1)</span>
+</div>
+<p><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>α</mi></math> 与 <math xmlns="http://www.w3.org/1998/Math/MathML"><msub><mi>t</mi><mi>m</mi></msub></math> 由两个锚点唯一确定：ALS(0.96 天) = 9，ALS(455 天) = 1。0.96 天和 455 天是已发表五肽表中 Ser–Asn–Gly 与 Pro–Asn–Ile 的半衰期，即这张 306 个实测排列的快端和慢端<sup class="cite"><a href="#r1">1</a></sup>。解得 <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>α</mi><mo>=</mo><mn>0.713255</mn></math>，<math xmlns="http://www.w3.org/1998/Math/MathML"><msub><mi>t</mi><mi>m</mi></msub><mo>=</mo><mn>20.8998</mn></math> 天。复算时求解这两个锚点。表中位的半衰期 20.90 天对应 ALS = 5。曲线在有限 <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>t</mi></math> 上不取 0 或 10。</p>
+
+<figure>
+<svg viewBox="0 0 680 320" role="img" aria-labelledby="fig1t fig1d">
+  <title id="fig1t">碱敏分随半衰期的变化</title>
+  <desc id="fig1d">对数时间轴上的 ALS 曲线。0.96 天对应 9，455 天对应 1，2000 天的占位半衰期对应 0.372。</desc>
+  <line x1="48" y1="28" x2="48" y2="268" stroke="#9aafb8" stroke-width="1"/>
+  <line x1="48" y1="268" x2="640" y2="268" stroke="#9aafb8" stroke-width="1"/>
+  <g stroke="#e3ebef" stroke-width="1">
+    <line x1="48" y1="52" x2="640" y2="52"/>
+    <line x1="48" y1="148" x2="640" y2="148"/>
+    <line x1="48" y1="244" x2="640" y2="244"/>
+  </g>
+  <g fill="#526574" font-family="ui-sans-serif,sans-serif" font-size="11">
+    <text x="40" y="32" text-anchor="end">10</text>
+    <text x="40" y="56" text-anchor="end">9</text>
+    <text x="40" y="152" text-anchor="end">5</text>
+    <text x="40" y="248" text-anchor="end">1</text>
+    <text x="40" y="272" text-anchor="end">0</text>
+    <text x="84" y="284" text-anchor="middle">0.1</text>
+    <text x="202" y="284" text-anchor="middle">1</text>
+    <text x="320" y="284" text-anchor="middle">10</text>
+    <text x="439" y="284" text-anchor="middle">100</text>
+    <text x="557" y="284" text-anchor="middle">1000</text>
+    <text x="344" y="308" text-anchor="middle">半衰期（天，对数坐标）</text>
+  </g>
+  <polyline fill="none" stroke="#126c72" stroke-width="2.2" points="48.0,31.2 53.8,31.5 59.7,31.7 65.5,32.1 71.3,32.4 77.1,32.8 83.0,33.2 88.8,33.6 94.6,34.0 100.4,34.5 106.3,35.1 112.1,35.6 117.9,36.3 123.8,36.9 129.6,37.6 135.4,38.4 141.2,39.3 147.1,40.2 152.9,41.1 158.7,42.2 164.5,43.3 170.4,44.5 176.2,45.8 182.0,47.1 187.9,48.6 193.7,50.2 199.5,51.9 205.3,53.7 211.2,55.6 217.0,57.6 222.8,59.8 228.6,62.1 234.5,64.5 240.3,67.1 246.1,69.8 252.0,72.7 257.8,75.7 263.6,78.8 269.4,82.1 275.3,85.6 281.1,89.2 286.9,93.0 292.8,96.9 298.6,100.9 304.4,105.1 310.2,109.4 316.1,113.8 321.9,118.3 327.7,122.9 333.5,127.6 339.4,132.3 345.2,137.1 351.0,141.9 356.9,146.8 362.7,151.6 368.5,156.4 374.3,161.3 380.2,166.0 386.0,170.7 391.8,175.4 397.6,179.9 403.5,184.4 409.3,188.7 415.1,193.0 421.0,197.1 426.8,201.0 432.6,204.9 438.4,208.6 444.3,212.1 450.1,215.5 455.9,218.7 461.7,221.8 467.6,224.8 473.4,227.5 479.2,230.2 485.1,232.7 490.9,235.1 496.7,237.3 502.5,239.4 508.4,241.4 514.2,243.2 520.0,245.0 525.8,246.6 531.7,248.1 537.5,249.5 543.3,250.9 549.2,252.1 555.0,253.3 560.8,254.4 566.6,255.4 572.5,256.3 578.3,257.2 584.1,258.0 589.9,258.7 595.8,259.4 601.6,260.1 607.4,260.7 613.3,261.2 619.1,261.7 624.9,262.2 630.7,262.6 636.6,263.0"/>
+  <g fill="#102f41">
+    <circle cx="199.9" cy="52" r="3.5"/>
+    <circle cx="219.3" cy="58.5" r="3.2"/>
+    <circle cx="516.8" cy="244" r="3.5"/>
+    <circle cx="592.9" cy="259.1" r="3.2"/>
+  </g>
+  <g fill="#132b3a" font-family="ui-sans-serif,sans-serif" font-size="11">
+    <text x="206" y="46">0.96 天 → 9</text>
+    <text x="226" y="74">1.4 天</text>
+    <text x="470" y="236">455 天 → 1</text>
+    <text x="548" y="250">2,000 天 → 0.372</text>
+  </g>
+</svg>
+<figcaption><strong>图 1.</strong> 式 (1) 的碱敏分。横轴为半衰期的常用对数。实心点是定义锚点，以及 Geiger 与 Clarke 在 pH 7.4、37 °C 测得的六肽脱酰胺半衰期 1.4 天（分数 8.73，只作参照，不进入分数）<sup class="cite"><a href="#r4">4</a></sup>和 2,000 天占位半衰期。</figcaption>
+</figure>
+
+<p>没有适用规则的单元使用 2,000 天的慢侧占位，ALS = 0.372。四个模块共用这个底线。序数档在与任何实测比较之前固定，不针对酶活或修饰率拟合：context = 2.5，elevated = 5.0，high = 7.5。档只表示同一模块内已发表陈述里的相对快慢。档分不反推半衰期，也不在模块之间当成同一种速率。</p>
+<p>同一单元同时命中多条规则时取较高分。位点分是这条标度上唯一有外部核对的量（<a href="#sites">位点级核对</a>）。单元如何汇成蛋白级读数，是另一个问题，见<a href="#mean">蛋白级聚合</a>。</p>
+
+<h2 id="ph-scaling">把这条曲线搬到强碱下会发生什么</h2>
+<p>M1 的半衰期测于 pH 7.4，而本文的配基核对工况是 0.1 M NaOH，即 pH 13。现行规则在 pH 高于 12 时沿用同一张表并标为外推，不按氢氧根浓度放大。这一节把这个选择的代价算出来。</p>
+<p>琥珀酰亚胺路径在 pH 6 以上是特殊碱催化，Patel 与 Borchardt 的 pH–速率曲线给出每个 pH 单位约一个数量级<sup class="cite"><a href="#r3">3</a></sup>。按这条斜率把整张表统一乘以 10<sup>−(pH − 7.4)</sup>，在 pH 13 是 2.51 × 10<sup>−6</sup>。统一乘一个常数是半衰期上的单调变换，<strong>位点次序完全不变</strong>，所以把分数当作序来用是成立的；变的是数值和模块之间的可比性。</p>
+<div class="table-scroll">
+<table>
+<thead><tr><th>五肽上下文</th><th>表中半衰期</th><th>表中分数</th><th>pH 13 重标后</th><th>重标后分数</th></tr></thead>
+<tbody>
+<tr><td>Ser–Asn–Gly</td><td>0.96 天</td><td>9.00</td><td>0.21 秒</td><td>9.9999</td></tr>
+<tr><td>Gly–Asn–Ser</td><td>11.8 天</td><td>6.01</td><td>2.6 秒</td><td>9.999</td></tr>
+<tr><td>Gly–Asn–Thr</td><td>39.8 天</td><td>3.87</td><td>8.6 秒</td><td>9.998</td></tr>
+<tr><td>Pro–Asn–Ile</td><td>455 天</td><td>1.00</td><td>1.6 分钟</td><td>9.991</td></tr>
+<tr><td>无规则占位</td><td>2,000 天</td><td>0.372</td><td>7.2 分钟</td><td>9.974</td></tr>
+</tbody>
+</table>
+</div>
+<p>最快与最慢之间原本相差 8.00 分，重标后只剩 0.009 分，保留了千分之一。在 14 条配基上，计分位点中分数超过 9.99 的比例中位数是 89%（范围 50%–100%，最低的 Sso7d 只有 6 个计分位点）。换句话说，<strong>这条标度的分辨率落在 1–455 天，而柱清洗的接触时间是十分钟量级</strong>：按已发表的 pH 斜率，pH 13 下最慢的占位半衰期也只有 7.2 分钟。两者不重叠。</p>
+<p>由此得到三条使用边界，本版在规则层面执行前两条。其一，pH 高于 12 时只读位点次序，不读位点分的数值差，也不用它估计残留比例。其二，跨模块比较在强碱下失效：M1 全线饱和而 M2–M4 的序数档不随 pH 变化，<a href="#reading">取最大值</a>因此会在高 pH 下系统地偏向 M1。其三，真正可读数值的区间是中度碱性储存条件（pH 8–8.5），这正是<a href="#sites">位点级核对</a>所用数据的区间。为不改动已冻结的规则摘要，重标本身不写进分数，只作为诊断报告。</p>
+
+<figure>
+<svg viewBox="0 0 680 210" role="img" aria-labelledby="fig11t fig11d">
+  <title id="fig11t">pH 重标后碱敏分的压缩</title>
+  <desc id="fig11d">在 pH 7.4 的表上，四个上下文的分数从 9 到 1 展开。按一阶氢氧根依赖重标到 pH 13 后，四个分数都落在 9.99 以上。</desc>
+  <g font-family="ui-sans-serif,sans-serif" font-size="11" fill="#526574">
+    <text x="12" y="20" font-size="12" fill="#132b3a">pH 7.4（表中条件）</text>
+    <text x="360" y="20" font-size="12" fill="#132b3a">pH 13（按一阶氢氧根重标）</text>
+    <line x1="12" y1="178" x2="320" y2="178" stroke="#c4d5db"/>
+    <line x1="360" y1="178" x2="668" y2="178" stroke="#c4d5db"/>
+    <text x="12" y="194">0</text><text x="300" y="194">10</text>
+    <text x="360" y="194">0</text><text x="648" y="194">10</text>
+  </g>
+  <g font-family="ui-sans-serif,sans-serif" font-size="11">
+    <g fill="#126c72">
+      <rect x="12" y="34" width="277" height="16" rx="2" opacity="0.85"/>
+      <rect x="12" y="66" width="185" height="16" rx="2" opacity="0.85"/>
+      <rect x="12" y="98" width="119" height="16" rx="2" opacity="0.85"/>
+      <rect x="12" y="130" width="31" height="16" rx="2" opacity="0.85"/>
+    </g>
+    <g fill="#8a5a12">
+      <rect x="360" y="34" width="308" height="16" rx="2" opacity="0.85"/>
+      <rect x="360" y="66" width="308" height="16" rx="2" opacity="0.85"/>
+      <rect x="360" y="98" width="308" height="16" rx="2" opacity="0.85"/>
+      <rect x="360" y="130" width="307" height="16" rx="2" opacity="0.85"/>
+    </g>
+    <g fill="#fff">
+      <text x="20" y="46">SNG 9.00</text>
+      <text x="20" y="78">GNS 6.01</text>
+      <text x="20" y="110">GNT 3.87</text>
+      <text x="368" y="46">SNG 9.9999</text>
+      <text x="368" y="78">GNS 9.999</text>
+      <text x="368" y="110">GNT 9.998</text>
+      <text x="368" y="142">PNI 9.991</text>
+    </g>
+    <text x="51" y="142" fill="#132b3a">PNI 1.00</text>
+  </g>
+  <g font-family="ui-sans-serif,sans-serif" font-size="11" fill="#8a5a12">
+    <text x="360" y="166">跨度 8.00 → 0.009，保留 0.11%</text>
+  </g>
+</svg>
+<figcaption><strong>图 11.</strong> 同一张五肽表在两个 pH 下的分数。左为表中条件，右为按 Patel 与 Borchardt 的 pH–速率斜率<sup class="cite"><a href="#r3">3</a></sup>统一重标到 pH 13。次序不变，数值几乎全部贴到标度顶端。占位半衰期（未画）重标后为 9.974，与最快的位点相差 0.026。</figcaption>
+</figure>
+
+<h2 id="modules">四个模块与化学先验</h2>
+<p>定量数据的密度差很大。M1 有可复算的半衰期表。M2 所引实验没有一组能转移到任意序列和构象的绝对速率。M3 只有两个温度和 pH 都写明的胱氨酸速率点可以换算。M4 几乎没有可回归的逐位点速率，而且交联在化学上依赖消除产物<sup class="cite"><a href="#r20">20</a></sup>。四个模块因此分开记分。</p>
+
+<figure>
+<svg viewBox="0 0 680 250" role="img" aria-labelledby="fig2t fig2d">
+  <title id="fig2t">四个机制模块汇成化学先验</title>
+  <desc id="fig2d">序列和工况进入四个模块。M3 只把中间体名单交给 M4。四个蛋白分取最大值作为化学先验。</desc>
+  <g font-family="ui-sans-serif,sans-serif" font-size="12" fill="#132b3a">
+    <rect x="250" y="12" width="180" height="36" rx="4" fill="#e8f2f3" stroke="#126c72"/>
+    <text x="340" y="35" text-anchor="middle">序列，以及声明的工况</text>
+    <rect x="16" y="78" width="150" height="52" rx="4" fill="#fff" stroke="#126c72"/>
+    <text x="91" y="100" text-anchor="middle">M1 残基</text>
+    <text x="91" y="118" text-anchor="middle" fill="#526574">半衰期曲线</text>
+    <rect x="182" y="78" width="150" height="52" rx="4" fill="#fff" stroke="#126c72"/>
+    <text x="257" y="100" text-anchor="middle">M2 肽键</text>
+    <text x="257" y="118" text-anchor="middle" fill="#526574">序数档</text>
+    <rect x="348" y="78" width="150" height="52" rx="4" fill="#fff" stroke="#126c72"/>
+    <text x="423" y="100" text-anchor="middle">M3 残基</text>
+    <text x="423" y="118" text-anchor="middle" fill="#526574">速率点或序数档</text>
+    <rect x="514" y="78" width="150" height="52" rx="4" fill="#fff" stroke="#8a5a12"/>
+    <text x="589" y="100" text-anchor="middle">M4 残基</text>
+    <text x="589" y="118" text-anchor="middle" fill="#526574">依赖中间体</text>
+    <path d="M423 130 L423 148 L589 148 L589 130" fill="none" stroke="#8a5a12" stroke-width="1.4"/>
+    <text x="506" y="162" text-anchor="middle" fill="#8a5a12" font-size="11">只交中间体，不交分数</text>
+    <rect x="16" y="184" width="150" height="28" rx="4" fill="#f4f8f8" stroke="#c4d5db"/>
+    <rect x="182" y="184" width="150" height="28" rx="4" fill="#f4f8f8" stroke="#c4d5db"/>
+    <rect x="348" y="184" width="150" height="28" rx="4" fill="#f4f8f8" stroke="#c4d5db"/>
+    <rect x="514" y="184" width="150" height="28" rx="4" fill="#f4f8f8" stroke="#c4d5db"/>
+    <text x="91" y="203" text-anchor="middle">蛋白分</text>
+    <text x="257" y="203" text-anchor="middle">蛋白分</text>
+    <text x="423" y="203" text-anchor="middle">蛋白分</text>
+    <text x="589" y="203" text-anchor="middle">蛋白分</text>
+    <rect x="230" y="222" width="220" height="24" rx="4" fill="#102f41"/>
+    <text x="340" y="238" text-anchor="middle" fill="#fff">化学先验 = 四个蛋白分的最大值</text>
+  </g>
+</svg>
+<figcaption><strong>图 2.</strong> 模块保持独立。M3 在规则适用时把脱氢丙氨酸、甲基脱氢丙氨酸或过硫化物的位置交给 M4。化学先验不把半衰期、档和分数相加或平均，也不换成保留分数。取最大值这一步会偏向覆盖面最宽的模块，因此先验与各模块覆盖率一起报告，见下一节。</figcaption>
+</figure>
+
+<div class="table-scroll">
+<table>
+<thead><tr><th>模块</th><th>反应</th><th>单元</th><th>进入分数的量</th></tr></thead>
+<tbody>
+<tr><td>M1</td><td>脱酰胺 / 异构化</td><td>残基</td><td>五肽半衰期；有坐标时再乘结构因子</td></tr>
+<tr><td>M2</td><td>主链断裂 / 水解</td><td>肽键</td><td>序数档</td></tr>
+<tr><td>M3</td><td>β-消除 / 消旋</td><td>残基</td><td>两个胱氨酸速率点换算为半衰期，其余为序数档</td></tr>
+<tr><td>M4</td><td>交联 / 氧化</td><td>残基</td><td>序数档；交联要有 M3 中间体，氧化要声明氧化剂</td></tr>
+</tbody>
+</table>
+</div>
+
+<h3>序数档模块的蛋白分基本是氨基酸组成</h3>
+<p>一条规则如果对整类残基给同一个档，那么这一类在链上出现多少次就决定了模块蛋白分。把 14 条配基的模块蛋白分对相应残基的出现频率做最小二乘回归，可以直接量出这一点。</p>
+<div class="table-scroll">
+<table>
+<thead><tr><th>模块</th><th>回归用的残基频率</th><th>R²</th><th>最大残差</th><th>读法</th></tr></thead>
+<tbody>
+<tr><td>M4</td><td>K, C, H, R, M, Y, W, F</td><td>1.000</td><td>0.000</td><td>精确等于组成。系数就是档减底线：K 与 C 为 4.628，H 与 R 为 2.128，未声明氧化剂时 M/Y/W/F 为 0</td></tr>
+<tr><td>M2</td><td>S, T, G, D, N</td><td>0.946</td><td>0.098</td><td>残差来自 Gly–Gly、Asn–Pro 等需要具体相邻对的规则</td></tr>
+<tr><td>M1</td><td>N, D, Q</td><td>0.869</td><td>0.122</td><td>残差是五肽表带来的序列上下文，这是 M1 比计数多出来的信息</td></tr>
+<tr><td>M3</td><td>S, T, C</td><td>0.547</td><td>0.243</td><td>残差来自二硫键要由坐标判定，同一个 Cys 可能取胱氨酸档或未知档</td></tr>
+</tbody>
+</table>
+</div>
+<p>M4 的 R² = 1.000 不是拟合得好，而是恒等式：在没有声明氧化剂的工况下，M4 蛋白分 = 0.372 + 4.628 × <i>f</i>(K, C) + 2.128 × <i>f</i>(H, R)。M3 与 M2 的情况接近。只有 M1 的蛋白分带有序列上下文信息，而这部分信息在取平均时又被底线单元稀释。</p>
+
+<h3>取最大值会偏向覆盖面最宽的模块</h3>
+<p>四个蛋白分都是“该模块计分单元的平均”，但四个模块覆盖的残基比例差一个量级：M1 只覆盖 Asn、Asp、Gln，M3 在 pH ≥ 10 覆盖全部 Ser、Thr、Cys，M4 覆盖全部 Lys、Cys、His、Arg。一个只给 context 档但覆盖三成残基的模块，其平均值可以超过一个给出 9 分热点但只覆盖一成残基的模块。因此最大值挑中的往往是覆盖面，不是速率。</p>
+<p>这在配基面板上是可见的：14 条链里，9 条三螺旋与 Ig 结合域由 M1 决定，蛋白 L B1 由 M3 决定，链霉亲和素核心和 VHH 框架由 M2 决定，而 <strong>Sso7d 与 Affitin H4 由 M4 决定，并且 Sso7d 的先验 1.411 是全表最高</strong>。Sso7d 来自嗜酸热硫化叶菌，是结合 DNA 的小蛋白，赖氨酸含量很高，而 Sac7d/Sso7d 系支架恰恰是以耐氢氧化钠清洗作为卖点开发的。这里的先验等于在说“赖氨酸多”，而 M4 的交联规则本身并不按空间距离筛选配对（见 <a href="#m4">M4</a>）。这是一个面效度失败，来源是最大值规则而不是某一条化学规则。</p>
+<p>本版因此把报告方式改为：四个蛋白分并列给出，各自附带该模块的覆盖率（被规则命中的单元数 / 单元总数），由读者按机制选择，而不是先合成一个标量再解释。仍然需要单一数字时，保留最大值并同时打印模块名和覆盖率；当决定先验的模块不是 M1 且覆盖率高于 M1 的两倍时，输出带上 <code>prior_driven_by_coverage</code> 标记。在这 14 条链上，五条由 M1 以外模块决定先验的链里有四条被标记：蛋白 L B1（M3，覆盖率 0.31 对 M1 的 0.14）、Sso7d（M4，0.24 对 0.08）、Affitin H4（M4，0.27 对 0.12）和链霉亲和素核心（M2，0.25 对 0.11）。</p>
+
+<h2 id="m1">M1：脱酰胺与异构化</h2>
+<p>M1 覆盖 Asn、Gln 和 Asp。适用窗口来自模型六肽 Val-Tyr-Pro-Asn-Gly-Ala 的路径：pH 5–12 走琥珀酰亚胺；pH 低于 5 改为侧链直接水解，五肽排序停止，整链退回底线<sup class="cite"><a href="#r3">3</a></sup>。该路径是碱催化的，故 pH 高于 12 仍沿用同一排序，并标为超出实测 pH 的外推。未声明 pH 时 M1 仍计分，并标为工况未指定，因为五肽数据本身测于单一 pH。</p>
+<p>Asn 的半衰期取 pH 7.4、37.0 °C、0.15 M Tris-HCl 下的五肽表，共 18×18 = 306 个实测排列，肽浓度为 0.001 M，发表的或然误差约为 5%<sup class="cite"><a href="#r1">1</a></sup>。C 端邻居为 Asn、Pro 或 Gln 时，使用发表估计值 40、500 和 60 天，不把后来 648 排列中的插值当作实测<sup class="cite"><a href="#r2">2</a></sup>。链内部位点需要前后两个邻居。N 端 Asn 缺少前一位、而后一位在表的每一列都有值时，用该列的平均值。C 端缺少后一位，或后一位不在表内时，使用 2,000 天占位。</p>
+<p>两条排序是明确假设，并且是本方法目前最弱的两个环节，<a href="#limits">已知缺陷</a>一节把它们单列。Asp 借用相同前后邻居的 Asn 半衰期。Gln 取该 Asn 半衰期的 10 倍。统一倍数的直接后果是 Gln 的排序完全是 Asn 排序的单调映射，M1 对 Gln 不提供任何独立于 Asn 的信息；Robinson 等 2004 年另测了 Gln 五肽<sup class="cite"><a href="#r2">2</a></sup>，把那张表接进来是下一版首先要做的事。Asp 的借用还有机制上的问题：Asp 异构化同样经琥珀酰亚胺，但其 pH–速率行为与碱催化的 Asn 脱酰胺不同族，而本文在<a href="#protein-g">蛋白 G</a> 和<a href="#protein-l">蛋白 L</a> 上观察到的分数变化恰好主要由 Asp 项给出。Oliyai 与 Borchardt 测定的 Asp 肽水解速率进入 M2 的序数规则，不替换 M1 的这条排序<sup class="cite"><a href="#r11">11</a>,<a href="#r12">12</a></sup>。其余 17 种残基保持占位半衰期。Geiger 与 Clarke 报告的分步半衰期——脱酰胺 1.4 天、琥珀酰亚胺水解 2.3 小时、消旋 19.5 小时——只作路径参照<sup class="cite"><a href="#r4">4</a></sup>。没有可复算公开系数的预测工具不使用。</p>
+<p>在 pH 5–12 内，半衰期保持测定条件下的数值。Patel 与 Borchardt 的 pH–速率曲线只用来划定路径<sup class="cite"><a href="#r3">3</a></sup>，不把每条五肽按 pH 重标，也不做 Arrhenius 温度校正。M1 比较的是内在序列敏感性。C 端邻居对中性至碱性速率的主导作用，已由六肽序列比较单独测得<sup class="cite"><a href="#r26">26</a>,<a href="#r7">7</a></sup>，并体现在五肽表本身。不重标的代价已在 <a href="#ph-scaling">pH 重标与饱和</a>一节算出：位点次序不受影响，位点分的数值差在强碱下不可读。</p>
+
+<figure>
+<svg viewBox="0 0 680 300" role="img" aria-labelledby="fig3t fig3d">
+  <title id="fig3t">若干序列上下文的碱敏分</title>
+  <desc id="fig3d">由五肽半衰期按式 1 换算。Ser-Asn-Gly 为 9，Pro-Asn-Ile 为 1，占位为 0.372。Gln 为假设的十倍延缓。</desc>
+  <g font-family="ui-sans-serif,sans-serif" font-size="12" fill="#132b3a">
+    <text x="168" y="28">Ser–Asn–Gly · 0.96 天 · 实测</text>
+    <rect x="168" y="34" width="378" height="14" fill="#126c72"/>
+    <text x="552" y="46">9.00</text>
+    <text x="168" y="68">Gly–Asn–Ser · 11.8 天 · 实测</text>
+    <rect x="168" y="74" width="252" height="14" fill="#126c72"/>
+    <text x="426" y="86">6.01</text>
+    <text x="168" y="108">Gly–Asn–Thr · 39.8 天 · 实测</text>
+    <rect x="168" y="114" width="163" height="14" fill="#126c72"/>
+    <text x="337" y="126">3.87</text>
+    <text x="168" y="148">Ser–Gln–Gly · 9.60 天 · Asn 的 10 倍</text>
+    <rect x="168" y="154" width="267" height="14" fill="#8a5a12"/>
+    <text x="441" y="166">6.35</text>
+    <text x="168" y="188">Pro–Asn–Ile · 455 天 · 实测</text>
+    <rect x="168" y="194" width="42" height="14" fill="#126c72"/>
+    <text x="216" y="206">1.00</text>
+    <text x="168" y="228">后接 Pro 的估计 · 500 天</text>
+    <rect x="168" y="234" width="40" height="14" fill="#5c6b73"/>
+    <text x="214" y="246">0.94</text>
+    <text x="168" y="264">无规则 · 2,000 天</text>
+    <rect x="168" y="268" width="16" height="8" fill="#9aafb8"/>
+    <text x="190" y="276">0.37</text>
+  </g>
+</svg>
+<figcaption><strong>图 3.</strong> 同一条曲线上的序列上下文。条长是碱敏分，满标为 10。青色为五肽实测<sup class="cite"><a href="#r1">1</a></sup>，赭色为 Gln 的十倍假设，灰色为发表估计或占位。Asp 与相同邻居的 Asn 取同一分数，图中不另画。</figcaption>
+</figure>
+
+<h2 id="structure">有坐标时的两个结构因子</h2>
+<p>有坐标时，有效半衰期为</p>
+<div class="eq">
+<math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
+  <mrow>
+    <msub><mi>t</mi><mi>eff</mi></msub>
+    <mo>=</mo>
+    <msub><mi>t</mi><mi>seq</mi></msub>
+    <mo>×</mo>
+    <msub><mi>f</mi><mi>geom</mi></msub>
+    <mo>×</mo>
+    <msub><mi>f</mi><mi>prot</mi></msub>
+  </mrow>
+</math>
+<span class="tag">(2)</span>
+</div>
+<p>再代入式 (1)。没有坐标时两个因子都为 1。</p>
+<p>几何因子只用 Sydow 等报告的两个量：侧链羰基碳到下一位主链氮的距离，以及羰基氧–碳–氮夹角<sup class="cite"><a href="#r6">6</a></sup>。Asn 与 Asp 取 Cγ，Gln 取 Cδ；Asp 的两个侧链氧中，取夹角更接近 107° 的一个。它不是那篇抗体研究里的决策树，系数也没有用他们的修饰率拟合。距离远则因子为 1。距离进入 4.8 Å 以内且夹角靠近 107° 时，因子下降，下限为 0.35：</p>
+<div class="eq">
+<math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
+  <mrow>
+    <msub><mi>f</mi><mi>geom</mi></msub>
+    <mo>=</mo>
+    <mn>1</mn>
+    <mo>−</mo>
+    <mn>0.65</mn>
+    <mo>·</mo>
+    <mi>σ</mi><mo>(</mo><mi>d</mi><mo>)</mo>
+    <mo>·</mo>
+    <mi>exp</mi>
+    <mo>[</mo>
+    <mo>−</mo>
+    <msup>
+      <mrow><mo>(</mo><mfrac><mrow><mi>θ</mi><mo>−</mo><mn>107</mn><mo>°</mo></mrow><mn>35</mn><mo>°</mo></mfrac><mo>)</mo></mrow>
+      <mn>2</mn>
+    </msup>
+    <mo>]</mo>
+  </mrow>
+</math>
+<span class="tag">(3)</span>
+</div>
+<p>其中 <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>σ</mi><mo>(</mo><mi>d</mi><mo>)</mo></math> 是以 4.8 Å 为中点、0.45 Å 为宽度的 logistic。式 (3) 的函数形式是本实现对这两个几何量的操作化。下一位主链氮已经作为氢键供体时，短而对准的进攻不再缩短半衰期，<math xmlns="http://www.w3.org/1998/Math/MathML"><msub><mi>f</mi><mi>geom</mi></msub></math> 保持为 1。琥珀酰亚胺需要的正是这个氮<sup class="cite"><a href="#r4">4</a>,<a href="#r5">5</a></sup>。</p>
+
+<figure>
+<svg viewBox="0 0 680 300" role="img" aria-labelledby="fig4t fig4d">
+  <title id="fig4t">几何因子随距离和夹角变化</title>
+  <desc id="fig4d">夹角 107 度时，距离短于约 4.8 埃因子下降到 0.35 附近。夹角 180 度时因子保持接近 1。</desc>
+  <line x1="48" y1="28" x2="48" y2="248" stroke="#9aafb8"/>
+  <line x1="48" y1="248" x2="640" y2="248" stroke="#9aafb8"/>
+  <g stroke="#e3ebef">
+    <line x1="48" y1="42.7" x2="640" y2="42.7"/>
+    <line x1="48" y1="116" x2="640" y2="116"/>
+    <line x1="48" y1="189.3" x2="640" y2="189.3"/>
+    <line x1="48" y1="233.3" x2="640" y2="233.3"/>
+  </g>
+  <polyline fill="none" stroke="#126c72" stroke-width="2.2" points="62.8,232.7 73.9,232.5 85.0,232.2 96.1,231.7 107.2,231.1 118.3,230.3 129.4,229.1 140.5,227.4 151.6,225.2 162.7,222.2 173.8,218.1 184.9,212.7 196.0,205.8 207.1,196.9 218.2,186.1 229.3,173.3 240.4,158.8 251.5,143.3 262.6,127.5 273.7,112.2 284.8,98.2 295.9,86.1 307.0,75.9 318.1,67.7 329.2,61.3 340.3,56.4 351.4,52.7 362.5,50.0 373.6,48.0 384.7,46.5 395.8,45.4 406.9,44.6 418.0,44.1 429.1,43.7 440.2,43.4 451.3,43.2 462.4,43.0 473.5,42.9 484.6,42.9 495.7,42.8 506.8,42.8 517.9,42.7 529.0,42.7 540.1,42.7 551.2,42.7 562.3,42.7 573.4,42.7 584.5,42.7 595.6,42.7 606.7,42.7 617.8,42.7 628.9,42.7 640.0,42.7"/>
+  <polyline fill="none" stroke="#8a5a12" stroke-width="2" points="62.8,120.8 73.9,120.7 85.0,120.6 96.1,120.4 107.2,120.1 118.3,119.8 129.4,119.3 140.5,118.6 151.6,117.7 162.7,116.5 173.8,114.8 184.9,112.6 196.0,109.7 207.1,106.1 218.2,101.6 229.3,96.4 240.4,90.4 251.5,84.0 262.6,77.5 273.7,71.2 284.8,65.5 295.9,60.5 307.0,56.3 318.1,53.0 329.2,50.3 340.3,48.3 351.4,46.8 362.5,45.7 373.6,44.8 384.7,44.2 395.8,43.8 406.9,43.5 418.0,43.3 429.1,43.1 440.2,43.0 451.3,42.9 462.4,42.8 473.5,42.8 484.6,42.7 495.7,42.7 506.8,42.7 517.9,42.7 529.0,42.7 540.1,42.7 551.2,42.7 562.3,42.7 573.4,42.7 584.5,42.7 595.6,42.7 606.7,42.7 617.8,42.7 628.9,42.7 640.0,42.7"/>
+  <polyline fill="none" stroke="#5c6b73" stroke-width="2" points="62.8,45.1 73.9,45.1 85.0,45.1 96.1,45.1 107.2,45.1 118.3,45.1 129.4,45.1 140.5,45.1 151.6,45.0 162.7,45.0 173.8,44.9 184.9,44.9 196.0,44.8 207.1,44.7 218.2,44.5 229.3,44.4 240.4,44.2 251.5,44.0 262.6,43.8 273.7,43.6 284.8,43.4 295.9,43.2 307.0,43.1 318.1,43.0 329.2,42.9 340.3,42.8 351.4,42.8 362.5,42.8 373.6,42.7 384.7,42.7 395.8,42.7 406.9,42.7 418.0,42.7 429.1,42.7 440.2,42.7 451.3,42.7 462.4,42.7 473.5,42.7 484.6,42.7 495.7,42.7 506.8,42.7 517.9,42.7 529.0,42.7 540.1,42.7 551.2,42.7 562.3,42.7 573.4,42.7 584.5,42.7 595.6,42.7 606.7,42.7 617.8,42.7 628.9,42.7 640.0,42.7"/>
+  <g fill="#526574" font-family="ui-sans-serif,sans-serif" font-size="11">
+    <text x="42" y="46" text-anchor="end">1.0</text>
+    <text x="42" y="120" text-anchor="end">0.75</text>
+    <text x="42" y="193" text-anchor="end">0.50</text>
+    <text x="42" y="237" text-anchor="end">0.35</text>
+    <text x="122" y="266" text-anchor="middle">3</text>
+    <text x="196" y="266" text-anchor="middle">4</text>
+    <text x="270" y="266" text-anchor="middle">5</text>
+    <text x="344" y="266" text-anchor="middle">6</text>
+    <text x="492" y="266" text-anchor="middle">8</text>
+    <text x="620" y="266" text-anchor="middle">10 Å</text>
+    <text x="344" y="290" text-anchor="middle">侧链羰基碳到下一位主链氮的距离</text>
+  </g>
+  <g font-family="ui-sans-serif,sans-serif" font-size="12">
+    <line x1="70" y1="16" x2="96" y2="16" stroke="#126c72" stroke-width="2.2"/>
+    <text x="102" y="20" fill="#132b3a">107°</text>
+    <line x1="160" y1="16" x2="186" y2="16" stroke="#8a5a12" stroke-width="2"/>
+    <text x="192" y="20" fill="#132b3a">140°</text>
+    <line x1="250" y1="16" x2="276" y2="16" stroke="#5c6b73" stroke-width="2"/>
+    <text x="282" y="20" fill="#132b3a">180°</text>
+  </g>
+</svg>
+<figcaption><strong>图 4.</strong> 式 (3)。因子小于 1 才缩短半衰期、提高碱敏分。4.8 Å、107° 时因子为 0.675。3.2 Å、107° 时因子为 0.368。夹角偏离 107° 后，近距离几乎不再加速。</figcaption>
+</figure>
+
+<p>保护因子只施加于 Asn，采用 Robinson 发表的结构系数，比例因子 0.48<sup class="cite"><a href="#r5">5</a></sup>。可从坐标读取的是螺旋位置 S1–S3 和氢键 S6–S8。S1、S2、S3 的系数为 1.0、2.5 和 10；S6 与 S7 为 1.0，S8 为 3.0。延缓写成活化能的加项，因而</p>
+<div class="eq">
+<math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
+  <mrow>
+    <msub><mi>f</mi><mi>prot</mi></msub>
+    <mo>=</mo>
+    <mi>exp</mi>
+    <mo>(</mo>
+    <mn>0.48</mn>
+    <mo>×</mo>
+    <mo>∑</mo>
+    <msub><mi>c</mi><mi>k</mi></msub>
+    <msub><mi>n</mi><mi>k</mi></msub>
+    <mo>)</mo>
+  </mrow>
+</math>
+<span class="tag">(4)</span>
+</div>
+<p>氢键沿用发表的重原子距离上限 3.3 Å<sup class="cite"><a href="#r5">5</a></sup>。α 螺旋按连续的 i→i+4 主链氢键认定，孤立的一对氢键不打开螺旋段，这是对原文所用查看标准的操作化。S6、S7 最多计两条最短氢键，S8 最多一条；已计入 S6 或 S7 的接触不重复计入 S8。供体角至少 90° 只在坐标含显式氢时启用。S4、S5 和 S9–S12 需要不能从坐标直接读出的判断，留空。留空不增加保护；其中若干项按“距满额的差额”书写，补零会凭空制造延缓。发表的脱酰胺系数里还有一个 0.01 的前置因子<sup class="cite"><a href="#r5">5</a></sup>。碱敏分使用半衰期本身，不乘这个因子。</p>
+<p>对 Ser–Asn–Gly 的 0.96 天，3.2 Å、107° 的进攻几何把半衰期乘以 0.368，分数从 9.00 升到 9.48。螺旋内部（S3 = 1）把半衰期乘以 121.5，分数降到 2.27。两者同时存在时，有效半衰期为 42.9 天，分数为 3.74：保护因子大于几何加速。Asp 和 Gln 在有坐标时只接受几何因子，不接受这套螺旋与氢键延缓。</p>
+<p>替换侧链后重算时，被替换残基不再提供侧链氢键；主链氢键和螺旋指定保留。折叠被削弱的部分只计原本埋藏、且替换后变小的疏水面积，单价取 Chothia 的约 25 cal mol<sup>−1</sup> Å<sup>−2</sup>，温度取 310.15 K<sup class="cite"><a href="#r25">25</a></sup>。极性残基的替换不按核心拆解计。结果不低于无保护的五肽速率。没有突变体坐标时，替换可能新形成的氢键不计入。</p>
+<h3>这两个因子的标定状态</h3>
+<p>必须讲清楚三件事。第一，式 (3) 的六个常数（0.65、4.8 Å、0.45 Å、107°、35°、下限 0.35）是对 Sydow 等报告的两个几何量的操作化，没有一个来自拟合，也没有一个来自原文给出的数值，它们是本实现的选择。第二，式 (4) 取的是 Robinson 12 项模型中能从坐标直接读出的 6 项，并且不乘原文脱酰胺系数里的 0.01 前置因子；原模型是作为整体标定的，截断之后它不再等同于原文的校准结果。第三，两个结构因子的动态范围合起来约 2.5 个数量级（几何最多乘 0.35，单个 S3 项就乘 121.5），已经接近唯一有实测标定的五肽表的全程（0.96 到 455 天，2.7 个数量级）。也就是说，<strong>未标定的结构项与已标定的序列项在最终分数上权重相当</strong>。</p>
+<p>这不等于结构项没有用。在 Delmar 等 971 个带二元标签的 Asn 上，只用序列分的 AUC 是 0.846，加上距离项（缺夹角，按理想角 107° 取上界）升到 0.869；但在该文发表的 195 个验证位点上，两者分别是 0.954 和 0.949，距离项不再带来增益<sup class="cite"><a href="#r48">48</a></sup>。结论是距离项在大样本上有小幅正贡献，但不足以支撑它目前拥有的权重，这一组常数应当在下一版做敏感性分析与重标定。</p>
+<p>另一处核对方向相反，需要照直写出来。在 Sydow 等 pH 6.0、40 °C、14 天的位点上，只用序列分、两侧按五肽补 Gly：17 个 Asn 的 Spearman ρ = −0.31（95% CI −0.70 到 0.18，置换 p = 0.22），15 个 Asp 的 ρ = +0.39（−0.13 到 0.74，p = 0.16）<sup class="cite"><a href="#r6">6</a></sup>。两者都与 0 不可区分，并且符号相反，Asn 一侧还与预期方向相反。需要说明的是这些位点<strong>全部是已经发生修饰的阳性位点</strong>，这里比较的是修饰幅度而不是能否把热点挑出来，是一个比排序更难的问题；能否挑出热点由<a href="#sites">位点级核对</a>回答。该核对没有用来拟合系数。</p>
+
+<h2 id="mean">蛋白级聚合的两种口径</h2>
+<p>八肽 GSNGASGI 只有第 3 位是 Ser–Asn–Gly，序列分 9.00，其余七个残基为 0.372，算术平均是 1.451。这个数的问题不在于它小，而在于它不对应任何化学量。</p>
+<p>若各位点各自服从一级反应，初始速率可以相加。ALS 是有界的非线性变换。下面比较均分、假设下的初始速率和与已反应位点期望数。</p>
+<div class="eq">
+<math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
+  <mrow>
+    <mi>Λ</mi><mo>=</mo>
+    <munder><mo>∑</mo><mrow><mi>i</mi><mo>∈</mo><mi>covered</mi></mrow></munder>
+    <mfrac><mrow><mi>ln</mi><mn>2</mn></mrow><msub><mi>t</mi><mi>i</mi></msub></mfrac>
+    <mo>,</mo><mspace width="1.4em"/>
+    <mi>E</mi><mo>(</mo><mi>T</mi><mo>)</mo><mo>=</mo>
+    <munder><mo>∑</mo><mrow><mi>i</mi><mo>∈</mo><mi>covered</mi></mrow></munder>
+    <mrow><mo>(</mo><mn>1</mn><mo>−</mo><msup><mn>2</mn><mrow><mo>−</mo><mi>T</mi><mo>/</mo><msub><mi>t</mi><mi>i</mi></msub></mrow></msup><mo>)</mo></mrow>
+  </mrow>
+</math>
+<span class="tag">(5)</span>
+</div>
+<p><i>t<sub>i</sub></i> 是规则给定的有效半衰期，<i>T</i> 是假设接触时间。Λ 表示模型下的初始速率和，单位为天<sup>−1</sup>。<i>E</i>(<i>T</i>) 是模型下已反应位点的期望数。两者剔除慢侧占位，但仍包括借用参数，缺实测速率时只能作描述性比较。</p>
+
+<h3>两种聚合在 14 条配基上并不一致</h3>
+<p>最直接的证据是一个纯粹的记账测试：在八肽后面追加若干个丙氨酸。丙氨酸没有 M1 规则，这条链的化学一点没变。</p>
+<div class="table-scroll">
+<table>
+<thead><tr><th>追加的 Ala</th><th>链长</th><th>算术平均</th><th>覆盖单元上的平均</th><th>Λ（天<sup>−1</sup>）</th><th><i>E</i>(1 天)</th></tr></thead>
+<tbody>
+<tr><td>0</td><td>8</td><td>1.451</td><td>9.000</td><td>0.722</td><td>0.514</td></tr>
+<tr><td>8</td><td>16</td><td>0.911</td><td>9.000</td><td>0.722</td><td>0.514</td></tr>
+<tr><td>24</td><td>32</td><td>0.642</td><td>9.000</td><td>0.722</td><td>0.514</td></tr>
+<tr><td>56</td><td>64</td><td>0.507</td><td>9.000</td><td>0.722</td><td>0.514</td></tr>
+<tr><td>120</td><td>128</td><td>0.440</td><td>9.000</td><td>0.722</td><td>0.514</td></tr>
+</tbody>
+</table>
+</div>
+<p>算术平均下降 3.3 倍，Λ 与 <i>E</i> 一字不动。在 14 条亲和配基上，同样的稀释表现为：算术平均与链长的 Spearman 是 −0.39，Λ 与链长是 +0.46。两种聚合彼此之间只有 ρ = 0.30，<strong>91 对里有 34 对次序相反</strong>。例如蛋白 A E 域的算术平均（0.940）高于蛋白 L B1（0.846），而 Λ 正好反过来（0.175 对 0.675，差近四倍）；与链霉亲和素核心（平均 0.684、Λ 1.590）和 VHH 框架（0.809、1.748）相比，差距更大。链长不同的骨架之间，算术平均基本不可比。</p>
+<p><code>protein_rate_sum</code> 提供上述诊断。当前<a href="#modules">化学先验</a>使用有证据模块的均分最大值。序数档缺少速率单位，不参与 Λ。</p>
+
+<figure>
+<svg viewBox="0 0 680 230" role="img" aria-labelledby="fig5t fig5d">
+  <title id="fig5t">八肽 GSNGASGI 的残基分与蛋白分</title>
+  <desc id="fig5d">第 3 位天冬酰胺为 9.00，其余残基为 0.372，八个残基的平均为 1.451。</desc>
+  <line x1="48" y1="190" x2="640" y2="190" stroke="#9aafb8"/>
+  <g font-family="ui-sans-serif,sans-serif" font-size="12" fill="#132b3a">
+    <rect x="70" y="183" width="36" height="7" fill="#9aafb8"/><text x="88" y="208" text-anchor="middle">G</text>
+    <rect x="140" y="183" width="36" height="7" fill="#9aafb8"/><text x="158" y="208" text-anchor="middle">S</text>
+    <rect x="210" y="39" width="36" height="151" fill="#126c72"/><text x="228" y="208" text-anchor="middle">N</text>
+    <rect x="280" y="183" width="36" height="7" fill="#9aafb8"/><text x="298" y="208" text-anchor="middle">G</text>
+    <rect x="350" y="183" width="36" height="7" fill="#9aafb8"/><text x="368" y="208" text-anchor="middle">A</text>
+    <rect x="420" y="183" width="36" height="7" fill="#9aafb8"/><text x="438" y="208" text-anchor="middle">S</text>
+    <rect x="490" y="183" width="36" height="7" fill="#9aafb8"/><text x="508" y="208" text-anchor="middle">G</text>
+    <rect x="560" y="183" width="36" height="7" fill="#9aafb8"/><text x="578" y="208" text-anchor="middle">I</text>
+  </g>
+  <line x1="48" y1="166" x2="640" y2="166" stroke="#8a5a12" stroke-dasharray="4 3"/>
+  <text x="40" y="26" fill="#526574" font-family="ui-sans-serif,sans-serif" font-size="11" text-anchor="end">10</text>
+  <text x="40" y="194" fill="#526574" font-family="ui-sans-serif,sans-serif" font-size="11" text-anchor="end">0</text>
+  <text x="500" y="160" fill="#8a5a12" font-family="ui-sans-serif,sans-serif" font-size="12">蛋白分 1.451</text>
+</svg>
+<figcaption><strong>图 5.</strong> 计算示例，不是一次碱处理实验。纵轴 0 在基线、10 在顶。虚线是八个残基分的算术平均 1.451。第 3 位的 9.00 被七个底线残基稀释到这个位置，而这七个残基并不是测得稳定，只是没有规则覆盖。按式 (5)，这条链的 Λ = 0.722 天<sup>−1</sup>，覆盖率 1/8。</figcaption>
+</figure>
+
+<h2 id="m2">M2：主链断裂</h2>
+<p>单位是肽键，位置记在氮端残基上。全部使用序数档。蛋白分是 N−1 根肽键的平均。</p>
+<div class="table-scroll">
+<table>
+<thead><tr><th>规则</th><th>档</th><th>启用条件</th><th>依据</th></tr></thead>
+<tbody>
+<tr><td>Gly–Gly、Gly–Ser</td><td>high，7.5</td><td>pH ≥ 7</td><td>二肽与三肽，pH 12.6、30 °C<sup class="cite"><a href="#r13">13</a>,<a href="#r14">14</a></sup></td></tr>
+<tr><td>Xaa–Ser</td><td>elevated，5.0</td><td>pH ≥ 7</td><td>约为 Xaa–Thr 的 3 倍<sup class="cite"><a href="#r13">13</a>,<a href="#r14">14</a></sup></td></tr>
+<tr><td>Xaa–Thr</td><td>context，2.5</td><td>pH ≥ 7</td><td>同上</td></tr>
+<tr><td>Asn–Ser</td><td>elevated，5.0</td><td>pH ≥ 7</td><td>小肽中断裂与脱酰胺竞争，速率约为脱酰胺的十分之一<sup class="cite"><a href="#r7">7</a></sup></td></tr>
+<tr><td>Asn–Pro</td><td>elevated，5.0</td><td>碱为氨</td><td>氨处理中被明确切断的键<sup class="cite"><a href="#r8">8</a></sup></td></tr>
+<tr><td>Asp–Pro</td><td>elevated，5.0</td><td>仅 pH 4.0–5.5</td><td>十肽中最快，且不服从 Arrhenius<sup class="cite"><a href="#r9">9</a>,<a href="#r10">10</a></sup></td></tr>
+<tr><td>Asp–X</td><td>context，2.5</td><td>pH 0.3–10</td><td>VYPDGA 的 pH–速率曲线<sup class="cite"><a href="#r11">11</a></sup></td></tr>
+<tr><td>Y–Asp</td><td>context，2.5</td><td>pH 1–10</td><td>六肽序列比较<sup class="cite"><a href="#r12">12</a></sup></td></tr>
+<tr><td>铰链 SCDKTHT</td><td>context，2.5</td><td>pH 5.2–10</td><td>抗体铰链窗口<sup class="cite"><a href="#r15">15</a>,<a href="#r16">16</a></sup></td></tr>
+</tbody>
+</table>
+</div>
+<p>pH ≥ 7 是把“碱性水解”落到规则上的操作化。Noll 等的相对速率目前经 Vlasak 与 Ionescu 转述，原文尚未逐表复核<sup class="cite"><a href="#r13">13</a>,<a href="#r14">14</a></sup>。Piszkiewicz 等的 Asp–Pro 早期报告只核对了题录<sup class="cite"><a href="#r10">10</a></sup>。酸性下更快的 Asp–Pro 不在碱暴露中计分；pH 高于 10 时 Asp–X 与 Y–Asp 也不再计分。未声明 pH 时，M2 不启用，以免酸性的 Asp–Pro 与碱性的 Xaa–Ser 在未知工况下同时成立。已经声明氨时，Asn–Pro 可以缺省 pH。无催化肽键水解的基准速率本版不评分。Gly–Ser 同时命中 high 与 elevated，肽键取 7.5。</p>
+
+<h2 id="m3">M3：β-消除与消旋</h2>
+<p>唯一换算成半衰期的是 Volkin 与 Klibanov 在 100 °C 测得的胱氨酸 β-消除一级速率：pH 8.0 为 0.8 h<sup>−1</sup>（±0.3 h<sup>−1</sup>），pH 6.0 为 0.06 h<sup>−1</sup>（±0.02 h<sup>−1</sup>）<sup class="cite"><a href="#r17">17</a></sup>。半衰期取 ln 2 / <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>k</mi></math>，再代入式 (1)。pH 8.0 对应 0.866 小时，分数 9.89；pH 6.0 对应 11.6 小时，分数 9.36。标准差随规则保存，不进入分数。两点之间不插值。100 °C、pH 6–8 至少使用较慢的那一点，分数不低于 9.36。100 °C、pH 4–6 没有转录的速率点，取 high。速率点只在温度正好为 100 °C 时使用。</p>
+<p>其余是序数档。胱氨酸在 pH ≥ 10 取 elevated，依据是 0.2 M NaOH、25 °C 下溶剂可及的二硫键被切断<sup class="cite"><a href="#r18">18</a>,<a href="#r21">21</a></sup>。Florence 的速率常数不换进分数。游离半胱氨酸，以及没有坐标也没有声明二硫键时状态未知的半胱氨酸，在 pH ≥ 10 取 context<sup class="cite"><a href="#r19">19</a></sup>。二硫键由坐标判定：同一链或同一模型另一条链上，两个 Cys 的 Sγ 距离不超过 2.5 Å。这个上限是对约 2.05 Å 键长的操作化。链间二硫键记为胱氨酸。</p>
+<p>未修饰的 Ser 和 Thr 在 pH ≥ 10 取 context；已声明磷酸化或糖基化者取 elevated<sup class="cite"><a href="#r20">20</a>,<a href="#r19">19</a></sup>。Ser 产生脱氢丙氨酸，Thr 产生甲基脱氢丙氨酸。Asp 后接 Ser 或 Val 时，消旋取 elevated（pH ≥ 7）<sup class="cite"><a href="#r12">12</a></sup>。Asn 和 Asp 经琥珀酰亚胺的消旋取 context，窗口与 M1 相同，并标明与 M1 耦合；不把 M1 的半衰期抄入 M3<sup class="cite"><a href="#r4">4</a></sup>。适用的消除规则才把中间体交给 M4。其余手性残基的消旋速率本版不评分。除 100 °C 的两个点外，M3 不随温度重标。</p>
+
+<h2 id="m4">M4：交联与氧化</h2>
+<p>交联按消除–加成书写<sup class="cite"><a href="#r20">20</a></sup>。亲核侧链只有在同一条链的其他位点已经存在脱氢丙氨酸或甲基脱氢丙氨酸时才计分。产生中间体的残基本身不再当作亲核体。Lys 形成赖氨酸丙氨酸、Cys 形成羊毛硫氨酸，取 elevated；His 形成组氨酸丙氨酸、Arg 形成鸟氨酸丙氨酸，取 context<sup class="cite"><a href="#r20">20</a>,<a href="#r21">21</a></sup>。没有中间体时这些位点列出，分数保持底线。配对不按空间距离筛选，因此这是链上存在受体，不是某一对残基已经成键。巯基化合物、亚硫酸盐、氨和 ε-氨基酰化等抑制因素保留为化学背景，没有写成规则<sup class="cite"><a href="#r20">20</a></sup>。</p>
+<p>氧化是碱处理中的伴随反应。只有工况明确声明存在氧化剂时，Met、Cys、His、Tyr、Trp 和 Phe 才取 context<sup class="cite"><a href="#r22">22</a>–<a href="#r24">24</a></sup>。六个残基同一档。溶剂可及面积不参与 M4。</p>
+<div class="note">M2、M3、M4 都没有通过位点级核对。本地没有任何一张能给这三类反应打分的位点分辨数据表：高 pH 下的断裂只有一条 VANSV 对照肽（M2 把分数放在实测断裂的 N3–S4 键上，<i>n</i> = 1），交联与氧化没有位点表。M3 唯一的位点表是碱处理卵清蛋白的三个 D-Ser<sup class="cite"><a href="#r49">49</a></sup>，而 M3 给链上全部 38 个 Ser 同一个 context 档，AUC 恰好等于 0.50，即与随机无异；更不利的是，该文报告的 D-Ser 是 Ser164、Ser236 和 Ser320，并指出两个<strong>磷酸化</strong>的 Ser68 与 Ser344 反而不是观察到的消旋位点，这与 M3 给磷酸化 Ser 更高一档的规则方向相反。这三个模块目前应当读作“有出处的机制清单”，不是经过检验的排序器。</div>
+
+<h2 id="exposure">工况门控</h2>
+<p>输入只接受 pH、温度、碱的种类和氧化剂是否存在。pH 须在 0–14.5，或留空。一条规则所要求的量没有给出时，该规则不启用。未写 pH 时，M1 和与之同窗口的琥珀酰亚胺消旋仍按 pH 7.4 的测定排序计分；M2 的酸碱断裂、M3 的强碱消除和 M4 的氧化都不计分。氨、氢氧化铵及其常见写法归为同一种碱。</p>
+
+<figure>
+<svg viewBox="0 0 680 250" role="img" aria-labelledby="fig6t fig6d">
+  <title id="fig6t">主要规则的 pH 窗口</title>
+  <desc id="fig6d">M1 在 pH 5 到 12 适用，高于 12 为外推。碱性断裂从 pH 7 起。Asp-Pro 只在 pH 4 到 5.5。强碱消除从 pH 10 起。Volkin 速率只在 100 摄氏度的两个 pH 点。</desc>
+  <g font-family="ui-sans-serif,sans-serif" font-size="11" fill="#526574">
+    <text x="188" y="28" text-anchor="middle">0</text>
+    <text x="278" y="28" text-anchor="middle">3</text>
+    <text x="368" y="28" text-anchor="middle">6</text>
+    <text x="458" y="28" text-anchor="middle">9</text>
+    <text x="548" y="28" text-anchor="middle">12</text>
+    <text x="623" y="28" text-anchor="middle">14.5</text>
+  </g>
+  <line x1="188" y1="34" x2="623" y2="34" stroke="#9aafb8"/>
+  <g font-family="ui-sans-serif,sans-serif" font-size="12" fill="#132b3a">
+    <text x="180" y="62" text-anchor="end">M1 琥珀酰亚胺</text>
+    <rect x="338" y="48" width="210" height="16" fill="#126c72"/>
+    <rect x="548" y="48" width="75" height="16" fill="#126c72" opacity="0.35"/>
+    <text x="180" y="92" text-anchor="end">M2 碱性 Ser/Thr/Gly</text>
+    <rect x="398" y="78" width="225" height="16" fill="#0e4c56"/>
+    <text x="180" y="122" text-anchor="end">M2 Asp–Pro</text>
+    <rect x="308" y="108" width="45" height="16" fill="#8a5a12"/>
+    <text x="180" y="152" text-anchor="end">M2 Asp–X</text>
+    <rect x="197" y="138" width="291" height="16" fill="#5c6b73"/>
+    <text x="180" y="182" text-anchor="end">M3 强碱消除</text>
+    <rect x="488" y="168" width="135" height="16" fill="#8a5a12"/>
+    <text x="180" y="212" text-anchor="end">M3 胱氨酸速率</text>
+    <circle cx="368" cy="206" r="5" fill="#102f41"/>
+    <circle cx="428" cy="206" r="5" fill="#102f41"/>
+    <text x="440" y="210" fill="#526574">仅 100 °C，pH 6 与 8</text>
+  </g>
+</svg>
+<figcaption><strong>图 6.</strong> 规则启用的 pH 范围。M1 的浅色段是 pH 高于 12 的外推，半衰期仍用 pH 7.4 的表，不按氢氧根浓度放大。Volkin 与 Klibanov 的两个点另外要求温度为 100 °C<sup class="cite"><a href="#r17">17</a></sup>。0.5 M NaOH 的柱清洗落在 M1 的外推段，同时落在 M2 碱性断裂和 M3 强碱消除的窗口内。</figcaption>
+</figure>
+
+<h2 id="reading">分数应当怎样读</h2>
+<p>先看化学先验由哪个模块决定，再读该模块的位点表。M1 蛋白分高，表示按五肽顺序这条链的平均脱酰胺或异构化倾向高；热点通常在 NG、NS，以及结构上靠近、对准且下一位主链氮未被氢键占用的 Asn。M2 蛋白分高，表示碱性下易断的 Gly–Gly、Gly–Ser 或 Xaa–Ser 在整链肽键中所占比例高。M3 只有在 100 °C、pH 6–8、并且二硫键已被坐标或声明确认时，才把 Volkin 与 Klibanov 的速率带进分数；常温强碱下的胱氨酸、Ser 和 Thr 是序数档。M4 升高，表示消除中间体和亲核侧链同时在链上，或另外声明了氧化剂。</p>
+<p>四个蛋白分各自附带有效覆盖率。无证据时化学先验留空，并列时记录所有最高模块。<code>prior_driven_by_coverage</code> 提醒检查模块覆盖差异。M1 在 pH 高于 12 时属外推。方法未给整链保留率。</p>
+<div class="note">序列须为二十种标准氨基酸的单链。未知残基不进入这套蛋白分。规则与系数写在带摘要校验的声明里，档和曲线锚点在比较之前固定。</div>
+
+<h2 id="sites">位点级核对</h2>
+<p>对同一种化学变化，分别检查混合位点排序、同一抗体内排序和已报告位点的修饰幅度。</p>
+<p>Lu 中未被报告的位点为未标注。报告机制可能使 AUC 向任一方向偏移。Lu 和 NGOME 的区间按抗体或蛋白聚类重抽，Delmar 按位点重抽，可能低估相关性造成的不确定性。自助和置换各 4,000 次。Delmar 的基线为 NG，Lu 脱酰胺为 NG/NS，异构化为 DG/DS。</p>
+<div class="table-scroll">
+<table>
+<thead><tr><th>数据</th><th>工况</th><th>位点 / 阳性</th><th>位点分 AUC（95% CI）</th><th>模体基线 AUC</th><th>ΔAUC（95% CI）</th></tr></thead>
+<tbody>
+<tr><td>Delmar 等，34 个 IgG<sup class="cite"><a href="#r48">48</a></sup></td><td>pH 8.0、40 °C</td><td>971 / 163</td><td><strong>0.846</strong>（0.812–0.878）<br><i>p</i> = 0.0002</td><td>0.666（0.629–0.703）</td><td><strong>+0.181</strong>（0.146–0.216）</td></tr>
+<tr><td>同上，发表的验证切分</td><td>pH 8.0、40 °C</td><td>195 / 26</td><td><strong>0.954</strong>（0.919–0.982）<br><i>p</i> = 0.0002</td><td>0.738（0.634–0.835）</td><td><strong>+0.216</strong>（0.130–0.300）</td></tr>
+<tr><td>Lu 等，有脱酰胺报告的 34 株<sup class="cite"><a href="#r47">47</a></sup></td><td>pH 8.5、40 °C、1 周</td><td>219 / 41</td><td><strong>0.807</strong>（0.724–0.883）<br><i>p</i> = 0.0002</td><td>0.675（0.592–0.758）</td><td><strong>+0.132</strong>（0.074–0.194）</td></tr>
+<tr><td>Lu 等，有异构化报告的 7 株</td><td>pH 8.5、40 °C、1 周</td><td>76 / 7</td><td><strong>0.953</strong>（0.903–0.992）<br><i>p</i> = 0.0002</td><td>0.842（0.687–0.932）</td><td><strong>+0.112</strong>（0.045–0.214）</td></tr>
+<tr><td>NGOME 文献汇编<sup class="cite"><a href="#r36">36</a></sup></td><td>混合</td><td>222 / 52</td><td>0.871（0.751–0.964）<br><i>p</i> = 0.0002</td><td>0.854（0.756–0.933）</td><td>+0.017（−0.022–0.060）</td></tr>
+<tr><td>NISTmAb 重链<sup class="cite"><a href="#r50">50</a></sup></td><td>pH 8.0、40 °C</td><td>23 / 2</td><td>0.821（样本过小，不给区间）</td><td>—</td><td>—</td></tr>
+</tbody>
+</table>
+</div>
+<p>Lu 的 34 株子集中，同一抗体内部 220 对的 AUC 为 0.820。41 个报告位点中，分数与修饰幅度的秩相关仅 0.181。异构化全面板为 1,249 个候选位点、7 个报告，AUC 为 0.966。Delmar 验证子集包含于全表，NGOME 相对模体基线的增益区间跨零。</p>
+<p>需要强调三项限制。其一，主要比较来自中度碱性储存或异质汇编，不是 0.1–0.5 M NaOH 柱清洗；把结论外推到强碱要承担 <a href="#ph-scaling">pH 重标</a>一节说明的风险。其二，<strong>核对的只有 M1</strong>；M2 和 M4 缺独立位点表，M3 只有单蛋白反例（见 <a href="#m4">M4</a> 后的说明）。其三，Lu 面板里有 18 个被报告修饰而位点分低于 5 的位点，修饰比例最高的三处是 trastuzumab 的 VL30（NT 模体，67.7%，分 3.50）、gantenerumab 的 VH102（NT，61.7%，分 3.87）和 robatumumab 的 VH100（NF，45.2%，分 3.10）。五肽排序对这类非经典模体的高修饰位点仍然系统性低估，这是 AUC 没有更高的主要来源。</p>
+
+<h2 id="results">亲和配基上的核对</h2>
+<p>氢氧化钠清洗之后测到的是剩余结合容量或结合响应。本节拿来与之比较的，是 M1 里 Asn 高出 2,000 天占位的那一部分再除以链长，记为 Asn 脱酰胺分量。Asp 与 Gln 的超额按同样办法单列。Asp 仍借用相同邻居的 Asn 半衰期，Gln 仍取十倍。这些比对不改系数。</p>
+<p>工况取 0.1 M NaOH 所对应的 pH 13、25 °C。化学先验仍是四个蛋白分里的最大值。这个窗口里 M2、M3 和 M4 对整类残基给同一档，若干骨架的先验因此落在 M1 以外。下面的容量比对使用 Asn 分量。</p>
+
+<div class="table-scroll">
+<table>
+<thead><tr><th>配基</th><th>坐标</th><th>残基</th><th>Asn–Gly</th><th>M1 结构分</th><th>序列化学先验</th></tr></thead>
+<tbody>
+<tr><td>蛋白 A E</td><td>1EDI:A</td><td>56</td><td>1</td><td>0.940</td><td>M1，1.259</td></tr>
+<tr><td>蛋白 A D</td><td>1DEE:G</td><td>54</td><td>1</td><td>0.803</td><td>M1，1.049</td></tr>
+<tr><td>蛋白 A B</td><td>1BDD:A</td><td>60</td><td>1</td><td>1.008</td><td>M1，1.143</td></tr>
+<tr><td>蛋白 A C</td><td>4NPD:A</td><td>58</td><td>1</td><td>0.793</td><td>M1，1.061</td></tr>
+<tr><td>蛋白 A Z</td><td>2SPZ:A</td><td>58</td><td>0</td><td>0.822</td><td>M1，1.097</td></tr>
+<tr><td>蛋白 G B1</td><td>1PGB:A</td><td>56</td><td>2</td><td>1.075</td><td>M1，1.185</td></tr>
+<tr><td>蛋白 G C2</td><td>1FCC:B</td><td>56</td><td>2</td><td>1.066</td><td>M1，1.183</td></tr>
+<tr><td>蛋白 G C3</td><td>1IGD:A</td><td>61</td><td>2</td><td>0.994</td><td>M1，1.116</td></tr>
+<tr><td>蛋白 L B1</td><td>2PTL:A</td><td>78</td><td>2</td><td>0.846</td><td>M3，1.091</td></tr>
+<tr><td>蛋白 L C</td><td>1HEZ:E</td><td>61</td><td>1</td><td>0.927</td><td>M1，0.999</td></tr>
+<tr><td>Sso7d</td><td>1SSO:A</td><td>62</td><td>0</td><td>0.551</td><td>M4，1.411</td></tr>
+<tr><td>Affitin H4</td><td>4CJ2:C</td><td>78</td><td>3</td><td>0.937</td><td>M4，1.298</td></tr>
+<tr><td>链霉亲和素核心</td><td>1KL3:A</td><td>127</td><td>0</td><td>0.684</td><td>M2，1.173</td></tr>
+<tr><td>VHH 框架</td><td>6OS1:B</td><td>128</td><td>0</td><td>0.809</td><td>M2，1.207</td></tr>
+</tbody>
+</table>
+</div>
+<p>2PTL 的 78 个残基含有 B1 之前的接头。Sso7d 与 Affitin H4 的序列先验由 M4 决定，链霉亲和素核心和这套 VHH 框架由 M2 决定，2PTL 这条链由 M3 决定。序数档在这些链上覆盖的残基比 Asn 脱酰胺更多。CaptureSelect CH1-XL、KappaSelect、MabSelect PrismA、Amsphere A3 和 Strep-Tactin XT 没有公开配基序列，表中不列。</p>
+
+<h2 id="folds">序列与主链</h2>
+<p>图 8 按式 (1) 的序列分给四条序列着色。赭色下划线是 Asn–Gly。蛋白 L 的短竖线是专利申请里要替换的 10、45 和 60 位<sup class="cite"><a href="#r44">44</a></sup>。蛋白 G 从 1FCC 链 B 的第二位起按 Gülich 等的编号<sup class="cite"><a href="#r42">42</a></sup>，首位苏氨酸不计入。</p>
+<figure>
+<svg viewBox="0 0 680 430" role="img" aria-labelledby="fig8t fig8d">
+<title id="fig8t">四条配基序列按残基序列分着色</title>
+<desc id="fig8d">颜色是式 1 的序列分。赭色下划线标出 Asn–Gly。蛋白 L 的短竖线标出专利替换的 10、45 和 60 位。</desc>
+<text x="8" y="18" font-family="ui-sans-serif,sans-serif" font-size="12" fill="#0e4c56">蛋白 A Z · 2SPZ 链 A · 序列分</text>
+<rect x="8" y="32" width="19" height="18" fill="#d5e0e4"/>
+<text x="17.5" y="45" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">V</text>
+<text x="17.5" y="30" text-anchor="middle" font-family="ui-sans-serif,sans-serif" font-size="8" fill="#526574">1</text>
+<rect x="28" y="32" width="19" height="18" fill="#4a8f93"/>
+<text x="37.5" y="45" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#f4f8f8">D</text>
+<rect x="48" y="32" width="19" height="18" fill="#7dadb0"/>
+<text x="57.5" y="45" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">N</text>
+<rect x="68" y="32" width="19" height="18" fill="#d5e0e4"/>
+<text x="77.5" y="45" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">K</text>
+<rect x="88" y="32" width="19" height="18" fill="#d5e0e4"/>
+<text x="97.5" y="45" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">F</text>
+<rect x="108" y="32" width="19" height="18" fill="#69a1a4"/>
+<text x="117.5" y="45" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">N</text>
+<rect x="128" y="32" width="19" height="18" fill="#d5e0e4"/>
+<text x="137.5" y="45" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">K</text>
+<rect x="148" y="32" width="19" height="18" fill="#d5e0e4"/>
+<text x="157.5" y="45" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">E</text>
+<rect x="168" y="32" width="19" height="18" fill="#c6d7db"/>
+<text x="177.5" y="45" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">Q</text>
+<rect x="188" y="32" width="19" height="18" fill="#bdd3d6"/>
+<text x="197.5" y="45" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">Q</text>
+<text x="197.5" y="30" text-anchor="middle" font-family="ui-sans-serif,sans-serif" font-size="8" fill="#526574">10</text>
+<rect x="208" y="32" width="19" height="18" fill="#22767b"/>
+<text x="217.5" y="45" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#f4f8f8">N</text>
+<rect x="228" y="32" width="19" height="18" fill="#d5e0e4"/>
+<text x="237.5" y="45" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">A</text>
+<rect x="248" y="32" width="19" height="18" fill="#d5e0e4"/>
+<text x="257.5" y="45" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">F</text>
+<rect x="268" y="32" width="19" height="18" fill="#d5e0e4"/>
+<text x="277.5" y="45" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">Y</text>
+<rect x="288" y="32" width="19" height="18" fill="#d5e0e4"/>
+<text x="297.5" y="45" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">E</text>
+<rect x="308" y="32" width="19" height="18" fill="#d5e0e4"/>
+<text x="317.5" y="45" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">I</text>
+<rect x="328" y="32" width="19" height="18" fill="#d5e0e4"/>
+<text x="337.5" y="45" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">L</text>
+<rect x="348" y="32" width="19" height="18" fill="#d5e0e4"/>
+<text x="357.5" y="45" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">H</text>
+<rect x="368" y="32" width="19" height="18" fill="#d5e0e4"/>
+<text x="377.5" y="45" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">L</text>
+<rect x="388" y="32" width="19" height="18" fill="#d5e0e4"/>
+<text x="397.5" y="45" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">P</text>
+<text x="397.5" y="30" text-anchor="middle" font-family="ui-sans-serif,sans-serif" font-size="8" fill="#526574">20</text>
+<rect x="408" y="32" width="19" height="18" fill="#a6c6c8"/>
+<text x="417.5" y="45" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">N</text>
+<rect x="428" y="32" width="19" height="18" fill="#d5e0e4"/>
+<text x="437.5" y="45" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">L</text>
+<rect x="448" y="32" width="19" height="18" fill="#67a0a3"/>
+<text x="457.5" y="45" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">N</text>
+<rect x="468" y="32" width="19" height="18" fill="#d5e0e4"/>
+<text x="477.5" y="45" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">E</text>
+<rect x="488" y="32" width="19" height="18" fill="#d5e0e4"/>
+<text x="497.5" y="45" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">E</text>
+<rect x="508" y="32" width="19" height="18" fill="#cbdade"/>
+<text x="517.5" y="45" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">Q</text>
+<rect x="528" y="32" width="19" height="18" fill="#d5e0e4"/>
+<text x="537.5" y="45" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">R</text>
+<rect x="548" y="32" width="19" height="18" fill="#20747a"/>
+<text x="557.5" y="45" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#f4f8f8">N</text>
+<rect x="568" y="32" width="19" height="18" fill="#d5e0e4"/>
+<text x="577.5" y="45" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">A</text>
+<rect x="588" y="32" width="19" height="18" fill="#d5e0e4"/>
+<text x="597.5" y="45" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">F</text>
+<text x="597.5" y="30" text-anchor="middle" font-family="ui-sans-serif,sans-serif" font-size="8" fill="#526574">30</text>
+<rect x="8" y="60" width="19" height="18" fill="#d5e0e4"/>
+<text x="17.5" y="73" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">I</text>
+<rect x="28" y="60" width="19" height="18" fill="#9ec1c4"/>
+<text x="37.5" y="73" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">Q</text>
+<rect x="48" y="60" width="19" height="18" fill="#d5e0e4"/>
+<text x="57.5" y="73" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">S</text>
+<rect x="68" y="60" width="19" height="18" fill="#d5e0e4"/>
+<text x="77.5" y="73" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">L</text>
+<rect x="88" y="60" width="19" height="18" fill="#d5e0e4"/>
+<text x="97.5" y="73" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">K</text>
+<rect x="108" y="60" width="19" height="18" fill="#3d868b"/>
+<text x="117.5" y="73" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#f4f8f8">D</text>
+<rect x="128" y="60" width="19" height="18" fill="#c2d5d9"/>
+<text x="137.5" y="73" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">D</text>
+<rect x="148" y="60" width="19" height="18" fill="#d5e0e4"/>
+<text x="157.5" y="73" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">P</text>
+<rect x="168" y="60" width="19" height="18" fill="#d5e0e4"/>
+<text x="177.5" y="73" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">S</text>
+<rect x="188" y="60" width="19" height="18" fill="#a0c2c5"/>
+<text x="197.5" y="73" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">Q</text>
+<text x="197.5" y="58" text-anchor="middle" font-family="ui-sans-serif,sans-serif" font-size="8" fill="#526574">40</text>
+<rect x="208" y="60" width="19" height="18" fill="#d5e0e4"/>
+<text x="217.5" y="73" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">S</text>
+<rect x="228" y="60" width="19" height="18" fill="#d5e0e4"/>
+<text x="237.5" y="73" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">A</text>
+<rect x="248" y="60" width="19" height="18" fill="#98bec0"/>
+<text x="257.5" y="73" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">N</text>
+<rect x="268" y="60" width="19" height="18" fill="#d5e0e4"/>
+<text x="277.5" y="73" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">L</text>
+<rect x="288" y="60" width="19" height="18" fill="#d5e0e4"/>
+<text x="297.5" y="73" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">L</text>
+<rect x="308" y="60" width="19" height="18" fill="#d5e0e4"/>
+<text x="317.5" y="73" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">A</text>
+<rect x="328" y="60" width="19" height="18" fill="#d5e0e4"/>
+<text x="337.5" y="73" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">E</text>
+<rect x="348" y="60" width="19" height="18" fill="#d5e0e4"/>
+<text x="357.5" y="73" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">A</text>
+<rect x="368" y="60" width="19" height="18" fill="#d5e0e4"/>
+<text x="377.5" y="73" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">K</text>
+<rect x="388" y="60" width="19" height="18" fill="#d5e0e4"/>
+<text x="397.5" y="73" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">K</text>
+<text x="397.5" y="58" text-anchor="middle" font-family="ui-sans-serif,sans-serif" font-size="8" fill="#526574">50</text>
+<rect x="408" y="60" width="19" height="18" fill="#d5e0e4"/>
+<text x="417.5" y="73" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">L</text>
+<rect x="428" y="60" width="19" height="18" fill="#388388"/>
+<text x="437.5" y="73" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#f4f8f8">N</text>
+<rect x="448" y="60" width="19" height="18" fill="#22767b"/>
+<text x="457.5" y="73" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#f4f8f8">D</text>
+<rect x="468" y="60" width="19" height="18" fill="#d5e0e4"/>
+<text x="477.5" y="73" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">A</text>
+<rect x="488" y="60" width="19" height="18" fill="#aecacd"/>
+<text x="497.5" y="73" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">Q</text>
+<rect x="508" y="60" width="19" height="18" fill="#d5e0e4"/>
+<text x="517.5" y="73" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">A</text>
+<rect x="528" y="60" width="19" height="18" fill="#d5e0e4"/>
+<text x="537.5" y="73" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">P</text>
+<rect x="548" y="60" width="19" height="18" fill="#d5e0e4"/>
+<text x="557.5" y="73" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">K</text>
+<text x="8" y="110" font-family="ui-sans-serif,sans-serif" font-size="12" fill="#0e4c56">蛋白 A C · 4NPD 链 A · 序列分</text>
+<rect x="8" y="124" width="19" height="18" fill="#d5e0e4"/>
+<text x="17.5" y="137" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">A</text>
+<text x="17.5" y="122" text-anchor="middle" font-family="ui-sans-serif,sans-serif" font-size="8" fill="#526574">1</text>
+<rect x="28" y="124" width="19" height="18" fill="#4a8f93"/>
+<text x="37.5" y="137" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#f4f8f8">D</text>
+<rect x="48" y="124" width="19" height="18" fill="#7dadb0"/>
+<text x="57.5" y="137" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">N</text>
+<rect x="68" y="124" width="19" height="18" fill="#d5e0e4"/>
+<text x="77.5" y="137" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">K</text>
+<rect x="88" y="124" width="19" height="18" fill="#d5e0e4"/>
+<text x="97.5" y="137" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">F</text>
+<rect x="108" y="124" width="19" height="18" fill="#69a1a4"/>
+<text x="117.5" y="137" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">N</text>
+<rect x="128" y="124" width="19" height="18" fill="#d5e0e4"/>
+<text x="137.5" y="137" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">K</text>
+<rect x="148" y="124" width="19" height="18" fill="#d5e0e4"/>
+<text x="157.5" y="137" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">E</text>
+<rect x="168" y="124" width="19" height="18" fill="#c6d7db"/>
+<text x="177.5" y="137" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">Q</text>
+<rect x="188" y="124" width="19" height="18" fill="#bdd3d6"/>
+<text x="197.5" y="137" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">Q</text>
+<text x="197.5" y="122" text-anchor="middle" font-family="ui-sans-serif,sans-serif" font-size="8" fill="#526574">10</text>
+<rect x="208" y="124" width="19" height="18" fill="#22767b"/>
+<text x="217.5" y="137" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#f4f8f8">N</text>
+<rect x="228" y="124" width="19" height="18" fill="#d5e0e4"/>
+<text x="237.5" y="137" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">A</text>
+<rect x="248" y="124" width="19" height="18" fill="#d5e0e4"/>
+<text x="257.5" y="137" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">F</text>
+<rect x="268" y="124" width="19" height="18" fill="#d5e0e4"/>
+<text x="277.5" y="137" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">Y</text>
+<rect x="288" y="124" width="19" height="18" fill="#d5e0e4"/>
+<text x="297.5" y="137" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">E</text>
+<rect x="308" y="124" width="19" height="18" fill="#d5e0e4"/>
+<text x="317.5" y="137" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">I</text>
+<rect x="328" y="124" width="19" height="18" fill="#d5e0e4"/>
+<text x="337.5" y="137" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">L</text>
+<rect x="348" y="124" width="19" height="18" fill="#d5e0e4"/>
+<text x="357.5" y="137" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">H</text>
+<rect x="368" y="124" width="19" height="18" fill="#d5e0e4"/>
+<text x="377.5" y="137" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">L</text>
+<rect x="388" y="124" width="19" height="18" fill="#d5e0e4"/>
+<text x="397.5" y="137" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">P</text>
+<text x="397.5" y="122" text-anchor="middle" font-family="ui-sans-serif,sans-serif" font-size="8" fill="#526574">20</text>
+<rect x="408" y="124" width="19" height="18" fill="#a6c6c8"/>
+<text x="417.5" y="137" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">N</text>
+<rect x="428" y="124" width="19" height="18" fill="#d5e0e4"/>
+<text x="437.5" y="137" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">L</text>
+<rect x="448" y="124" width="19" height="18" fill="#d5e0e4"/>
+<text x="457.5" y="137" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">T</text>
+<rect x="468" y="124" width="19" height="18" fill="#d5e0e4"/>
+<text x="477.5" y="137" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">E</text>
+<rect x="488" y="124" width="19" height="18" fill="#d5e0e4"/>
+<text x="497.5" y="137" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">E</text>
+<rect x="508" y="124" width="19" height="18" fill="#cbdade"/>
+<text x="517.5" y="137" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">Q</text>
+<rect x="528" y="124" width="19" height="18" fill="#d5e0e4"/>
+<text x="537.5" y="137" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">R</text>
+<rect x="548" y="124" width="19" height="18" fill="#103244"/>
+<text x="557.5" y="137" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#f4f8f8">N</text>
+<line x1="549" y1="141" x2="566" y2="141" stroke="#8a5a12" stroke-width="1.4"/>
+<rect x="568" y="124" width="19" height="18" fill="#d5e0e4"/>
+<text x="577.5" y="137" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">G</text>
+<line x1="569" y1="141" x2="586" y2="141" stroke="#8a5a12" stroke-width="1.4"/>
+<rect x="588" y="124" width="19" height="18" fill="#d5e0e4"/>
+<text x="597.5" y="137" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">F</text>
+<text x="597.5" y="122" text-anchor="middle" font-family="ui-sans-serif,sans-serif" font-size="8" fill="#526574">30</text>
+<rect x="8" y="152" width="19" height="18" fill="#d5e0e4"/>
+<text x="17.5" y="165" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">I</text>
+<rect x="28" y="152" width="19" height="18" fill="#9ec1c4"/>
+<text x="37.5" y="165" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">Q</text>
+<rect x="48" y="152" width="19" height="18" fill="#d5e0e4"/>
+<text x="57.5" y="165" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">S</text>
+<rect x="68" y="152" width="19" height="18" fill="#d5e0e4"/>
+<text x="77.5" y="165" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">L</text>
+<rect x="88" y="152" width="19" height="18" fill="#d5e0e4"/>
+<text x="97.5" y="165" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">K</text>
+<rect x="108" y="152" width="19" height="18" fill="#3d868b"/>
+<text x="117.5" y="165" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#f4f8f8">D</text>
+<rect x="128" y="152" width="19" height="18" fill="#c2d5d9"/>
+<text x="137.5" y="165" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">D</text>
+<rect x="148" y="152" width="19" height="18" fill="#d5e0e4"/>
+<text x="157.5" y="165" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">P</text>
+<rect x="168" y="152" width="19" height="18" fill="#d5e0e4"/>
+<text x="177.5" y="165" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">S</text>
+<rect x="188" y="152" width="19" height="18" fill="#d5e0e4"/>
+<text x="197.5" y="165" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">V</text>
+<text x="197.5" y="150" text-anchor="middle" font-family="ui-sans-serif,sans-serif" font-size="8" fill="#526574">40</text>
+<rect x="208" y="152" width="19" height="18" fill="#d5e0e4"/>
+<text x="217.5" y="165" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">S</text>
+<rect x="228" y="152" width="19" height="18" fill="#d5e0e4"/>
+<text x="237.5" y="165" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">K</text>
+<rect x="248" y="152" width="19" height="18" fill="#d5e0e4"/>
+<text x="257.5" y="165" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">E</text>
+<rect x="268" y="152" width="19" height="18" fill="#d5e0e4"/>
+<text x="277.5" y="165" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">I</text>
+<rect x="288" y="152" width="19" height="18" fill="#d5e0e4"/>
+<text x="297.5" y="165" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">L</text>
+<rect x="308" y="152" width="19" height="18" fill="#d5e0e4"/>
+<text x="317.5" y="165" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">A</text>
+<rect x="328" y="152" width="19" height="18" fill="#d5e0e4"/>
+<text x="337.5" y="165" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">E</text>
+<rect x="348" y="152" width="19" height="18" fill="#d5e0e4"/>
+<text x="357.5" y="165" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">A</text>
+<rect x="368" y="152" width="19" height="18" fill="#d5e0e4"/>
+<text x="377.5" y="165" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">K</text>
+<rect x="388" y="152" width="19" height="18" fill="#d5e0e4"/>
+<text x="397.5" y="165" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">K</text>
+<text x="397.5" y="150" text-anchor="middle" font-family="ui-sans-serif,sans-serif" font-size="8" fill="#526574">50</text>
+<rect x="408" y="152" width="19" height="18" fill="#d5e0e4"/>
+<text x="417.5" y="165" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">L</text>
+<rect x="428" y="152" width="19" height="18" fill="#388388"/>
+<text x="437.5" y="165" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#f4f8f8">N</text>
+<rect x="448" y="152" width="19" height="18" fill="#22767b"/>
+<text x="457.5" y="165" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#f4f8f8">D</text>
+<rect x="468" y="152" width="19" height="18" fill="#d5e0e4"/>
+<text x="477.5" y="165" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">A</text>
+<rect x="488" y="152" width="19" height="18" fill="#aecacd"/>
+<text x="497.5" y="165" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">Q</text>
+<rect x="508" y="152" width="19" height="18" fill="#d5e0e4"/>
+<text x="517.5" y="165" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">A</text>
+<rect x="528" y="152" width="19" height="18" fill="#d5e0e4"/>
+<text x="537.5" y="165" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">P</text>
+<rect x="548" y="152" width="19" height="18" fill="#d5e0e4"/>
+<text x="557.5" y="165" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">K</text>
+<text x="8" y="202" font-family="ui-sans-serif,sans-serif" font-size="12" fill="#0e4c56">蛋白 G C2 · Gülich 编号 · 序列分</text>
+<rect x="8" y="216" width="19" height="18" fill="#d5e0e4"/>
+<text x="17.5" y="229" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">T</text>
+<text x="17.5" y="214" text-anchor="middle" font-family="ui-sans-serif,sans-serif" font-size="8" fill="#526574">1</text>
+<rect x="28" y="216" width="19" height="18" fill="#d5e0e4"/>
+<text x="37.5" y="229" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">Y</text>
+<rect x="48" y="216" width="19" height="18" fill="#d5e0e4"/>
+<text x="57.5" y="229" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">K</text>
+<rect x="68" y="216" width="19" height="18" fill="#d5e0e4"/>
+<text x="77.5" y="229" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">L</text>
+<rect x="88" y="216" width="19" height="18" fill="#d5e0e4"/>
+<text x="97.5" y="229" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">V</text>
+<rect x="108" y="216" width="19" height="18" fill="#d5e0e4"/>
+<text x="117.5" y="229" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">I</text>
+<rect x="128" y="216" width="19" height="18" fill="#103546"/>
+<text x="137.5" y="229" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#f4f8f8">N</text>
+<line x1="129" y1="233" x2="146" y2="233" stroke="#8a5a12" stroke-width="1.4"/>
+<rect x="148" y="216" width="19" height="18" fill="#d5e0e4"/>
+<text x="157.5" y="229" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">G</text>
+<line x1="149" y1="233" x2="166" y2="233" stroke="#8a5a12" stroke-width="1.4"/>
+<rect x="168" y="216" width="19" height="18" fill="#d5e0e4"/>
+<text x="177.5" y="229" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">K</text>
+<rect x="188" y="216" width="19" height="18" fill="#d5e0e4"/>
+<text x="197.5" y="229" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">T</text>
+<text x="197.5" y="214" text-anchor="middle" font-family="ui-sans-serif,sans-serif" font-size="8" fill="#526574">10</text>
+<rect x="208" y="216" width="19" height="18" fill="#d5e0e4"/>
+<text x="217.5" y="229" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">L</text>
+<rect x="228" y="216" width="19" height="18" fill="#d5e0e4"/>
+<text x="237.5" y="229" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">K</text>
+<rect x="248" y="216" width="19" height="18" fill="#d5e0e4"/>
+<text x="257.5" y="229" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">G</text>
+<rect x="268" y="216" width="19" height="18" fill="#d5e0e4"/>
+<text x="277.5" y="229" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">E</text>
+<rect x="288" y="216" width="19" height="18" fill="#d5e0e4"/>
+<text x="297.5" y="229" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">T</text>
+<rect x="308" y="216" width="19" height="18" fill="#d5e0e4"/>
+<text x="317.5" y="229" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">T</text>
+<rect x="328" y="216" width="19" height="18" fill="#d5e0e4"/>
+<text x="337.5" y="229" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">T</text>
+<rect x="348" y="216" width="19" height="18" fill="#d5e0e4"/>
+<text x="357.5" y="229" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">E</text>
+<rect x="368" y="216" width="19" height="18" fill="#d5e0e4"/>
+<text x="377.5" y="229" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">A</text>
+<rect x="388" y="216" width="19" height="18" fill="#d5e0e4"/>
+<text x="397.5" y="229" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">V</text>
+<text x="397.5" y="214" text-anchor="middle" font-family="ui-sans-serif,sans-serif" font-size="8" fill="#526574">20</text>
+<rect x="408" y="216" width="19" height="18" fill="#2a7b80"/>
+<text x="417.5" y="229" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#f4f8f8">D</text>
+<rect x="428" y="216" width="19" height="18" fill="#d5e0e4"/>
+<text x="437.5" y="229" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">A</text>
+<rect x="448" y="216" width="19" height="18" fill="#d5e0e4"/>
+<text x="457.5" y="229" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">A</text>
+<rect x="468" y="216" width="19" height="18" fill="#d5e0e4"/>
+<text x="477.5" y="229" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">T</text>
+<rect x="488" y="216" width="19" height="18" fill="#d5e0e4"/>
+<text x="497.5" y="229" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">A</text>
+<rect x="508" y="216" width="19" height="18" fill="#d5e0e4"/>
+<text x="517.5" y="229" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">E</text>
+<rect x="528" y="216" width="19" height="18" fill="#d5e0e4"/>
+<text x="537.5" y="229" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">K</text>
+<rect x="548" y="216" width="19" height="18" fill="#d5e0e4"/>
+<text x="557.5" y="229" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">V</text>
+<rect x="568" y="216" width="19" height="18" fill="#d5e0e4"/>
+<text x="577.5" y="229" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">F</text>
+<rect x="588" y="216" width="19" height="18" fill="#d5e0e4"/>
+<text x="597.5" y="229" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">K</text>
+<text x="597.5" y="214" text-anchor="middle" font-family="ui-sans-serif,sans-serif" font-size="8" fill="#526574">30</text>
+<rect x="8" y="244" width="19" height="18" fill="#cddcdf"/>
+<text x="17.5" y="257" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">Q</text>
+<rect x="28" y="244" width="19" height="18" fill="#d5e0e4"/>
+<text x="37.5" y="257" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">Y</text>
+<rect x="48" y="244" width="19" height="18" fill="#d5e0e4"/>
+<text x="57.5" y="257" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">A</text>
+<rect x="68" y="244" width="19" height="18" fill="#378388"/>
+<text x="77.5" y="257" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#f4f8f8">N</text>
+<rect x="88" y="244" width="19" height="18" fill="#4a8f93"/>
+<text x="97.5" y="257" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#f4f8f8">D</text>
+<rect x="108" y="244" width="19" height="18" fill="#103747"/>
+<text x="117.5" y="257" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#f4f8f8">N</text>
+<line x1="109" y1="261" x2="126" y2="261" stroke="#8a5a12" stroke-width="1.4"/>
+<rect x="128" y="244" width="19" height="18" fill="#d5e0e4"/>
+<text x="137.5" y="257" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">G</text>
+<line x1="129" y1="261" x2="146" y2="261" stroke="#8a5a12" stroke-width="1.4"/>
+<rect x="148" y="244" width="19" height="18" fill="#d5e0e4"/>
+<text x="157.5" y="257" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">V</text>
+<rect x="168" y="244" width="19" height="18" fill="#103445"/>
+<text x="177.5" y="257" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#f4f8f8">D</text>
+<rect x="188" y="244" width="19" height="18" fill="#d5e0e4"/>
+<text x="197.5" y="257" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">G</text>
+<text x="197.5" y="242" text-anchor="middle" font-family="ui-sans-serif,sans-serif" font-size="8" fill="#526574">40</text>
+<rect x="208" y="244" width="19" height="18" fill="#d5e0e4"/>
+<text x="217.5" y="257" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">E</text>
+<rect x="228" y="244" width="19" height="18" fill="#d5e0e4"/>
+<text x="237.5" y="257" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">W</text>
+<rect x="248" y="244" width="19" height="18" fill="#d5e0e4"/>
+<text x="257.5" y="257" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">T</text>
+<rect x="268" y="244" width="19" height="18" fill="#d5e0e4"/>
+<text x="277.5" y="257" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">Y</text>
+<rect x="288" y="244" width="19" height="18" fill="#2d7d82"/>
+<text x="297.5" y="257" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#f4f8f8">D</text>
+<rect x="308" y="244" width="19" height="18" fill="#1e7379"/>
+<text x="317.5" y="257" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#f4f8f8">D</text>
+<rect x="328" y="244" width="19" height="18" fill="#d5e0e4"/>
+<text x="337.5" y="257" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">A</text>
+<rect x="348" y="244" width="19" height="18" fill="#d5e0e4"/>
+<text x="357.5" y="257" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">T</text>
+<rect x="368" y="244" width="19" height="18" fill="#d5e0e4"/>
+<text x="377.5" y="257" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">K</text>
+<rect x="388" y="244" width="19" height="18" fill="#d5e0e4"/>
+<text x="397.5" y="257" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">T</text>
+<text x="397.5" y="242" text-anchor="middle" font-family="ui-sans-serif,sans-serif" font-size="8" fill="#526574">50</text>
+<rect x="408" y="244" width="19" height="18" fill="#d5e0e4"/>
+<text x="417.5" y="257" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">F</text>
+<rect x="428" y="244" width="19" height="18" fill="#d5e0e4"/>
+<text x="437.5" y="257" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">T</text>
+<rect x="448" y="244" width="19" height="18" fill="#d5e0e4"/>
+<text x="457.5" y="257" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">V</text>
+<rect x="468" y="244" width="19" height="18" fill="#d5e0e4"/>
+<text x="477.5" y="257" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">T</text>
+<rect x="488" y="244" width="19" height="18" fill="#d5e0e4"/>
+<text x="497.5" y="257" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">E</text>
+<text x="8" y="294" font-family="ui-sans-serif,sans-serif" font-size="12" fill="#0e4c56">蛋白 L B1 · US 2024/0391984 序列 · 序列分</text>
+<rect x="8" y="308" width="19" height="18" fill="#d5e0e4"/>
+<text x="17.5" y="321" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">S</text>
+<text x="17.5" y="306" text-anchor="middle" font-family="ui-sans-serif,sans-serif" font-size="8" fill="#526574">1</text>
+<rect x="28" y="308" width="19" height="18" fill="#d5e0e4"/>
+<text x="37.5" y="321" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">E</text>
+<rect x="48" y="308" width="19" height="18" fill="#d5e0e4"/>
+<text x="57.5" y="321" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">E</text>
+<rect x="68" y="308" width="19" height="18" fill="#d5e0e4"/>
+<text x="77.5" y="321" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">E</text>
+<rect x="88" y="308" width="19" height="18" fill="#d5e0e4"/>
+<text x="97.5" y="321" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">V</text>
+<rect x="108" y="308" width="19" height="18" fill="#d5e0e4"/>
+<text x="117.5" y="321" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">T</text>
+<rect x="128" y="308" width="19" height="18" fill="#d5e0e4"/>
+<text x="137.5" y="321" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">I</text>
+<rect x="148" y="308" width="19" height="18" fill="#d5e0e4"/>
+<text x="157.5" y="321" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">K</text>
+<rect x="168" y="308" width="19" height="18" fill="#d5e0e4"/>
+<text x="177.5" y="321" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">A</text>
+<rect x="188" y="308" width="19" height="18" fill="#98bec0"/>
+<text x="197.5" y="321" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">N</text>
+<line x1="197.5" y1="326" x2="197.5" y2="330" stroke="#0e4c56" stroke-width="1"/>
+<text x="197.5" y="306" text-anchor="middle" font-family="ui-sans-serif,sans-serif" font-size="8" fill="#526574">10</text>
+<rect x="208" y="308" width="19" height="18" fill="#d5e0e4"/>
+<text x="217.5" y="321" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">L</text>
+<rect x="228" y="308" width="19" height="18" fill="#d5e0e4"/>
+<text x="237.5" y="321" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">I</text>
+<rect x="248" y="308" width="19" height="18" fill="#d5e0e4"/>
+<text x="257.5" y="321" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">F</text>
+<rect x="268" y="308" width="19" height="18" fill="#d5e0e4"/>
+<text x="277.5" y="321" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">A</text>
+<rect x="288" y="308" width="19" height="18" fill="#103344"/>
+<text x="297.5" y="321" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#f4f8f8">N</text>
+<line x1="289" y1="325" x2="306" y2="325" stroke="#8a5a12" stroke-width="1.4"/>
+<rect x="308" y="308" width="19" height="18" fill="#d5e0e4"/>
+<text x="317.5" y="321" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">G</text>
+<line x1="309" y1="325" x2="326" y2="325" stroke="#8a5a12" stroke-width="1.4"/>
+<rect x="328" y="308" width="19" height="18" fill="#d5e0e4"/>
+<text x="337.5" y="321" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">S</text>
+<rect x="348" y="308" width="19" height="18" fill="#d5e0e4"/>
+<text x="357.5" y="321" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">T</text>
+<rect x="368" y="308" width="19" height="18" fill="#c2d5d9"/>
+<text x="377.5" y="321" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">Q</text>
+<rect x="388" y="308" width="19" height="18" fill="#d5e0e4"/>
+<text x="397.5" y="321" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">T</text>
+<text x="397.5" y="306" text-anchor="middle" font-family="ui-sans-serif,sans-serif" font-size="8" fill="#526574">20</text>
+<rect x="408" y="308" width="19" height="18" fill="#d5e0e4"/>
+<text x="417.5" y="321" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">A</text>
+<rect x="428" y="308" width="19" height="18" fill="#d5e0e4"/>
+<text x="437.5" y="321" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">E</text>
+<rect x="448" y="308" width="19" height="18" fill="#d5e0e4"/>
+<text x="457.5" y="321" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">F</text>
+<rect x="468" y="308" width="19" height="18" fill="#d5e0e4"/>
+<text x="477.5" y="321" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">K</text>
+<rect x="488" y="308" width="19" height="18" fill="#d5e0e4"/>
+<text x="497.5" y="321" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">G</text>
+<rect x="508" y="308" width="19" height="18" fill="#d5e0e4"/>
+<text x="517.5" y="321" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">T</text>
+<rect x="528" y="308" width="19" height="18" fill="#d5e0e4"/>
+<text x="537.5" y="321" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">F</text>
+<rect x="548" y="308" width="19" height="18" fill="#d5e0e4"/>
+<text x="557.5" y="321" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">E</text>
+<rect x="568" y="308" width="19" height="18" fill="#d5e0e4"/>
+<text x="577.5" y="321" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">K</text>
+<rect x="588" y="308" width="19" height="18" fill="#d5e0e4"/>
+<text x="597.5" y="321" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">A</text>
+<text x="597.5" y="306" text-anchor="middle" font-family="ui-sans-serif,sans-serif" font-size="8" fill="#526574">30</text>
+<rect x="8" y="336" width="19" height="18" fill="#d5e0e4"/>
+<text x="17.5" y="349" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">T</text>
+<rect x="28" y="336" width="19" height="18" fill="#d5e0e4"/>
+<text x="37.5" y="349" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">S</text>
+<rect x="48" y="336" width="19" height="18" fill="#d5e0e4"/>
+<text x="57.5" y="349" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">E</text>
+<rect x="68" y="336" width="19" height="18" fill="#d5e0e4"/>
+<text x="77.5" y="349" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">A</text>
+<rect x="88" y="336" width="19" height="18" fill="#d5e0e4"/>
+<text x="97.5" y="349" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">Y</text>
+<rect x="108" y="336" width="19" height="18" fill="#d5e0e4"/>
+<text x="117.5" y="349" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">A</text>
+<rect x="128" y="336" width="19" height="18" fill="#d5e0e4"/>
+<text x="137.5" y="349" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">Y</text>
+<rect x="148" y="336" width="19" height="18" fill="#d5e0e4"/>
+<text x="157.5" y="349" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">A</text>
+<rect x="168" y="336" width="19" height="18" fill="#519397"/>
+<text x="177.5" y="349" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#f4f8f8">D</text>
+<rect x="188" y="336" width="19" height="18" fill="#d5e0e4"/>
+<text x="197.5" y="349" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">T</text>
+<text x="197.5" y="334" text-anchor="middle" font-family="ui-sans-serif,sans-serif" font-size="8" fill="#526574">40</text>
+<rect x="208" y="336" width="19" height="18" fill="#d5e0e4"/>
+<text x="217.5" y="349" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">L</text>
+<rect x="228" y="336" width="19" height="18" fill="#d5e0e4"/>
+<text x="237.5" y="349" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">K</text>
+<rect x="248" y="336" width="19" height="18" fill="#d5e0e4"/>
+<text x="257.5" y="349" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">K</text>
+<rect x="268" y="336" width="19" height="18" fill="#4a8f93"/>
+<text x="277.5" y="349" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#f4f8f8">D</text>
+<rect x="288" y="336" width="19" height="18" fill="#103747"/>
+<text x="297.5" y="349" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#f4f8f8">N</text>
+<line x1="289" y1="353" x2="306" y2="353" stroke="#8a5a12" stroke-width="1.4"/>
+<line x1="297.5" y1="354" x2="297.5" y2="358" stroke="#0e4c56" stroke-width="1"/>
+<rect x="308" y="336" width="19" height="18" fill="#d5e0e4"/>
+<text x="317.5" y="349" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">G</text>
+<line x1="309" y1="353" x2="326" y2="353" stroke="#8a5a12" stroke-width="1.4"/>
+<rect x="328" y="336" width="19" height="18" fill="#d5e0e4"/>
+<text x="337.5" y="349" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">E</text>
+<rect x="348" y="336" width="19" height="18" fill="#d5e0e4"/>
+<text x="357.5" y="349" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">Y</text>
+<rect x="368" y="336" width="19" height="18" fill="#d5e0e4"/>
+<text x="377.5" y="349" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">T</text>
+<rect x="388" y="336" width="19" height="18" fill="#d5e0e4"/>
+<text x="397.5" y="349" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">V</text>
+<text x="397.5" y="334" text-anchor="middle" font-family="ui-sans-serif,sans-serif" font-size="8" fill="#526574">50</text>
+<rect x="408" y="336" width="19" height="18" fill="#b5ced1"/>
+<text x="417.5" y="349" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">D</text>
+<rect x="428" y="336" width="19" height="18" fill="#d5e0e4"/>
+<text x="437.5" y="349" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">V</text>
+<rect x="448" y="336" width="19" height="18" fill="#d5e0e4"/>
+<text x="457.5" y="349" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">A</text>
+<rect x="468" y="336" width="19" height="18" fill="#669fa3"/>
+<text x="477.5" y="349" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">D</text>
+<rect x="488" y="336" width="19" height="18" fill="#d5e0e4"/>
+<text x="497.5" y="349" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">K</text>
+<rect x="508" y="336" width="19" height="18" fill="#d5e0e4"/>
+<text x="517.5" y="349" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">G</text>
+<rect x="528" y="336" width="19" height="18" fill="#d5e0e4"/>
+<text x="537.5" y="349" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">Y</text>
+<rect x="548" y="336" width="19" height="18" fill="#d5e0e4"/>
+<text x="557.5" y="349" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">T</text>
+<rect x="568" y="336" width="19" height="18" fill="#d5e0e4"/>
+<text x="577.5" y="349" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">L</text>
+<rect x="588" y="336" width="19" height="18" fill="#bdd2d6"/>
+<text x="597.5" y="349" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">N</text>
+<line x1="597.5" y1="354" x2="597.5" y2="358" stroke="#0e4c56" stroke-width="1"/>
+<text x="597.5" y="334" text-anchor="middle" font-family="ui-sans-serif,sans-serif" font-size="8" fill="#526574">60</text>
+<rect x="8" y="364" width="19" height="18" fill="#d5e0e4"/>
+<text x="17.5" y="377" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">I</text>
+<rect x="28" y="364" width="19" height="18" fill="#d5e0e4"/>
+<text x="37.5" y="377" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">K</text>
+<rect x="48" y="364" width="19" height="18" fill="#d5e0e4"/>
+<text x="57.5" y="377" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">F</text>
+<rect x="68" y="364" width="19" height="18" fill="#d5e0e4"/>
+<text x="77.5" y="377" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">A</text>
+<rect x="88" y="364" width="19" height="18" fill="#d5e0e4"/>
+<text x="97.5" y="377" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">G</text>
+<rect x="108" y="364" width="19" height="18" fill="#d5e0e4"/>
+<text x="117.5" y="377" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">K</text>
+<rect x="128" y="364" width="19" height="18" fill="#d5e0e4"/>
+<text x="137.5" y="377" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">E</text>
+<rect x="148" y="364" width="19" height="18" fill="#d5e0e4"/>
+<text x="157.5" y="377" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">K</text>
+<rect x="168" y="364" width="19" height="18" fill="#d5e0e4"/>
+<text x="177.5" y="377" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">T</text>
+<rect x="188" y="364" width="19" height="18" fill="#d5e0e4"/>
+<text x="197.5" y="377" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">P</text>
+<text x="197.5" y="362" text-anchor="middle" font-family="ui-sans-serif,sans-serif" font-size="8" fill="#526574">70</text>
+<rect x="208" y="364" width="19" height="18" fill="#d5e0e4"/>
+<text x="217.5" y="377" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">E</text>
+<rect x="228" y="364" width="19" height="18" fill="#d5e0e4"/>
+<text x="237.5" y="377" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#132b3a">E</text>
+<text x="8" y="414" font-family="ui-sans-serif,sans-serif" font-size="11" fill="#526574">序列分</text>
+<rect x="58" y="403" width="14" height="14" fill="#d5e0e4"/>
+<text x="76" y="414" font-family="ui-sans-serif,sans-serif" font-size="11" fill="#526574">0.37</text>
+<rect x="116" y="403" width="14" height="14" fill="#8eb8ba"/>
+<text x="134" y="414" font-family="ui-sans-serif,sans-serif" font-size="11" fill="#526574">2.5</text>
+<rect x="174" y="403" width="14" height="14" fill="#126c72"/>
+<text x="192" y="414" font-family="ui-sans-serif,sans-serif" font-size="11" fill="#526574">5</text>
+<rect x="232" y="403" width="14" height="14" fill="#103243"/>
+<text x="250" y="414" font-family="ui-sans-serif,sans-serif" font-size="11" fill="#526574">9</text>
+<line x1="310" y1="410" x2="328" y2="410" stroke="#8a5a12" stroke-width="1.6"/>
+<text x="334" y="414" font-family="ui-sans-serif,sans-serif" font-size="11" fill="#526574">Asn–Gly</text>
+</svg>
+<figcaption><strong>图 8.</strong> 序列分。颜色从占位 0.372 到 9。蛋白 A Z 的 28 位后继是 Ala，C 域同一位置后继是 Gly。蛋白 G 的两处 Asn–Gly 是 N7–G8 与 N36–G37，紧随其后的 D39 序列分同样处在深色。蛋白 L B1 的 15 位与 45 位是 Asn–Gly，10 位与 60 位在未替换序列里分别是 2.19 和 1.10。</figcaption>
+</figure>
+<p>图 7 是同一批坐标的主链。Cα 沿序列做五点滑动平均，再投影到前两个主成分。圆点颜色是式 (2) 的结构分。序列分不低于 7 的残基加赭色圈，这样序列上的热点在结构分被保护压低之后仍然看得见。</p>
+<figure>
+<svg viewBox="0 0 680 560" role="img" aria-labelledby="fig7t fig7d">
+<title id="fig7t">四条亲和配基链的主链轨迹</title>
+<desc id="fig7d">Cα 经五点滑动平均后的投影。圆点颜色是结构分。序列分不低于 7 的残基加赭色圈。蛋白 L 的方框是专利替换位里序列分低于 7 的 10 位和 60 位。</desc>
+<text x="16" y="44" font-family="ui-sans-serif,sans-serif" font-size="13" fill="#132b3a">蛋白 A Z</text>
+<text x="324" y="44" text-anchor="end" font-family="ui-sans-serif,sans-serif" font-size="11" fill="#526574">2SPZ:A</text>
+<polyline fill="none" stroke="#c5d0d4" stroke-width="1.4" points="38.5,105.9 38.4,114.8 43.7,119.1 42.7,131.0 49.8,147.9 67.2,162.3 79.9,167.9 87.6,169.9 101.0,171.1 115.1,167.7 122.5,155.8 132.4,146.7 146.9,146.8 158.3,141.4 166.4,128.9 178.9,124.8 193.9,125.0 209.2,117.0 227.1,112.6 240.1,115.6 246.7,111.1 248.7,104.0 242.5,104.3 231.6,108.2 221.7,107.5 211.3,109.8 199.5,118.6 188.7,126.0 174.6,123.1 161.3,125.1 150.9,135.9 139.1,139.2 124.9,136.2 112.7,142.9 103.9,154.4 92.8,161.7 87.6,175.7 91.5,195.6 100.8,205.6 111.0,211.7 128.4,219.8 144.5,217.6 156.3,210.1 169.0,212.7 182.9,211.8 192.8,199.9 203.6,194.4 218.2,196.3 229.7,189.2 239.7,178.9 253.5,179.8 266.9,180.6 278.1,171.0 289.7,165.4 300.5,169.6 305.5,174.5 308.6,171.9 310.4,177.8"/>
+<polyline fill="none" stroke="#126c72" stroke-opacity="0.18" stroke-width="9" stroke-linecap="round" points="38.5,105.9 38.4,114.8 43.7,119.1 42.7,131.0 49.8,147.9 67.2,162.3 79.9,167.9 87.6,169.9 101.0,171.1 115.1,167.7 122.5,155.8 132.4,146.7 146.9,146.8 158.3,141.4 166.4,128.9 178.9,124.8 193.9,125.0 209.2,117.0 227.1,112.6"/>
+<polyline fill="none" stroke="#126c72" stroke-opacity="0.18" stroke-width="9" stroke-linecap="round" points="231.6,108.2 221.7,107.5 211.3,109.8 199.5,118.6 188.7,126.0 174.6,123.1 161.3,125.1 150.9,135.9 139.1,139.2 124.9,136.2 112.7,142.9 103.9,154.4 92.8,161.7 87.6,175.7 91.5,195.6 100.8,205.6 111.0,211.7 128.4,219.8 144.5,217.6 156.3,210.1 169.0,212.7 182.9,211.8 192.8,199.9 203.6,194.4 218.2,196.3 229.7,189.2 239.7,178.9 253.5,179.8 266.9,180.6 278.1,171.0 289.7,165.4 300.5,169.6 305.5,174.5"/>
+<text x="38.5" y="97.9" text-anchor="middle" font-family="ui-sans-serif,sans-serif" font-size="10" fill="#526574">N</text>
+<text x="310.4" y="169.8" text-anchor="middle" font-family="ui-sans-serif,sans-serif" font-size="10" fill="#526574">C</text>
+<circle cx="38.5" cy="105.9" r="3.1" fill="#d5e0e4" stroke="#fff" stroke-width="0.6"/>
+<circle cx="38.4" cy="114.8" r="3.1" fill="#368287" stroke="#fff" stroke-width="0.6"/>
+<circle cx="43.7" cy="119.1" r="3.1" fill="#b8d0d3" stroke="#fff" stroke-width="0.6"/>
+<circle cx="42.7" cy="131.0" r="3.1" fill="#d5e0e4" stroke="#fff" stroke-width="0.6"/>
+<circle cx="49.8" cy="147.9" r="3.1" fill="#d5e0e4" stroke="#fff" stroke-width="0.6"/>
+<circle cx="67.2" cy="162.3" r="3.1" fill="#bdd2d6" stroke="#fff" stroke-width="0.6"/>
+<circle cx="79.9" cy="167.9" r="3.1" fill="#d5e0e4" stroke="#fff" stroke-width="0.6"/>
+<circle cx="87.6" cy="169.9" r="3.1" fill="#d5e0e4" stroke="#fff" stroke-width="0.6"/>
+<circle cx="101.0" cy="171.1" r="3.1" fill="#c3d6d9" stroke="#fff" stroke-width="0.6"/>
+<circle cx="115.1" cy="167.7" r="3.1" fill="#bad1d4" stroke="#fff" stroke-width="0.6"/>
+<circle cx="122.5" cy="155.8" r="3.1" fill="#e7edef" stroke="#fff" stroke-width="0.6"/>
+<circle cx="132.4" cy="146.7" r="3.1" fill="#d5e0e4" stroke="#fff" stroke-width="0.6"/>
+<circle cx="146.9" cy="146.8" r="3.1" fill="#d5e0e4" stroke="#fff" stroke-width="0.6"/>
+<circle cx="158.3" cy="141.4" r="3.1" fill="#d5e0e4" stroke="#fff" stroke-width="0.6"/>
+<circle cx="166.4" cy="128.9" r="3.1" fill="#d5e0e4" stroke="#fff" stroke-width="0.6"/>
+<circle cx="178.9" cy="124.8" r="3.1" fill="#d5e0e4" stroke="#fff" stroke-width="0.6"/>
+<circle cx="193.9" cy="125.0" r="3.1" fill="#d5e0e4" stroke="#fff" stroke-width="0.6"/>
+<circle cx="209.2" cy="117.0" r="3.1" fill="#d5e0e4" stroke="#fff" stroke-width="0.6"/>
+<circle cx="227.1" cy="112.6" r="3.1" fill="#d5e0e4" stroke="#fff" stroke-width="0.6"/>
+<circle cx="240.1" cy="115.6" r="3.1" fill="#d5e0e4" stroke="#fff" stroke-width="0.6"/>
+<circle cx="246.7" cy="111.1" r="3.1" fill="#b7cfd2" stroke="#fff" stroke-width="0.6"/>
+<circle cx="248.7" cy="104.0" r="3.1" fill="#d5e0e4" stroke="#fff" stroke-width="0.6"/>
+<circle cx="242.5" cy="104.3" r="3.1" fill="#77aaad" stroke="#fff" stroke-width="0.6"/>
+<circle cx="231.6" cy="108.2" r="3.1" fill="#d5e0e4" stroke="#fff" stroke-width="0.6"/>
+<circle cx="221.7" cy="107.5" r="3.1" fill="#d5e0e4" stroke="#fff" stroke-width="0.6"/>
+<circle cx="211.3" cy="109.8" r="3.1" fill="#cadadd" stroke="#fff" stroke-width="0.6"/>
+<circle cx="199.5" cy="118.6" r="3.1" fill="#d5e0e4" stroke="#fff" stroke-width="0.6"/>
+<circle cx="188.7" cy="126.0" r="3.1" fill="#e8eef0" stroke="#fff" stroke-width="0.6"/>
+<circle cx="174.6" cy="123.1" r="3.1" fill="#d5e0e4" stroke="#fff" stroke-width="0.6"/>
+<circle cx="161.3" cy="125.1" r="3.1" fill="#d5e0e4" stroke="#fff" stroke-width="0.6"/>
+<circle cx="150.9" cy="135.9" r="3.1" fill="#d5e0e4" stroke="#fff" stroke-width="0.6"/>
+<circle cx="139.1" cy="139.2" r="3.1" fill="#8fb9bb" stroke="#fff" stroke-width="0.6"/>
+<circle cx="124.9" cy="136.2" r="3.1" fill="#d5e0e4" stroke="#fff" stroke-width="0.6"/>
+<circle cx="112.7" cy="142.9" r="3.1" fill="#d5e0e4" stroke="#fff" stroke-width="0.6"/>
+<circle cx="103.9" cy="154.4" r="3.1" fill="#d5e0e4" stroke="#fff" stroke-width="0.6"/>
+<circle cx="92.8" cy="161.7" r="3.1" fill="#166e74" stroke="#fff" stroke-width="0.6"/>
+<circle cx="87.6" cy="175.7" r="3.1" fill="#a8c7c9" stroke="#fff" stroke-width="0.6"/>
+<circle cx="91.5" cy="195.6" r="3.1" fill="#d5e0e4" stroke="#fff" stroke-width="0.6"/>
+<circle cx="100.8" cy="205.6" r="3.1" fill="#d5e0e4" stroke="#fff" stroke-width="0.6"/>
+<circle cx="111.0" cy="211.7" r="3.1" fill="#9ec1c4" stroke="#fff" stroke-width="0.6"/>
+<circle cx="128.4" cy="219.8" r="3.1" fill="#d5e0e4" stroke="#fff" stroke-width="0.6"/>
+<circle cx="144.5" cy="217.6" r="3.1" fill="#d5e0e4" stroke="#fff" stroke-width="0.6"/>
+<circle cx="156.3" cy="210.1" r="3.1" fill="#d6e1e5" stroke="#fff" stroke-width="0.6"/>
+<circle cx="169.0" cy="212.7" r="3.1" fill="#d5e0e4" stroke="#fff" stroke-width="0.6"/>
+<circle cx="182.9" cy="211.8" r="3.1" fill="#d5e0e4" stroke="#fff" stroke-width="0.6"/>
+<circle cx="192.8" cy="199.9" r="3.1" fill="#d5e0e4" stroke="#fff" stroke-width="0.6"/>
+<circle cx="203.6" cy="194.4" r="3.1" fill="#d5e0e4" stroke="#fff" stroke-width="0.6"/>
+<circle cx="218.2" cy="196.3" r="3.1" fill="#d5e0e4" stroke="#fff" stroke-width="0.6"/>
+<circle cx="229.7" cy="189.2" r="3.1" fill="#d5e0e4" stroke="#fff" stroke-width="0.6"/>
+<circle cx="239.7" cy="178.9" r="3.1" fill="#d5e0e4" stroke="#fff" stroke-width="0.6"/>
+<circle cx="253.5" cy="179.8" r="3.1" fill="#d5e0e4" stroke="#fff" stroke-width="0.6"/>
+<circle cx="266.9" cy="180.6" r="3.1" fill="#e8eef0" stroke="#fff" stroke-width="0.6"/>
+<circle cx="278.1" cy="171.0" r="4.2" fill="#12646c" stroke="#fff" stroke-width="0.6"/>
+<circle cx="289.7" cy="165.4" r="3.1" fill="#d5e0e4" stroke="#fff" stroke-width="0.6"/>
+<circle cx="300.5" cy="169.6" r="3.1" fill="#9ec1c4" stroke="#fff" stroke-width="0.6"/>
+<circle cx="305.5" cy="174.5" r="3.1" fill="#d5e0e4" stroke="#fff" stroke-width="0.6"/>
+<circle cx="308.6" cy="171.9" r="3.1" fill="#d5e0e4" stroke="#fff" stroke-width="0.6"/>
+<circle cx="310.4" cy="177.8" r="3.1" fill="#d5e0e4" stroke="#fff" stroke-width="0.6"/>
+<text x="198.4" y="110.9" text-anchor="middle" font-family="ui-sans-serif,sans-serif" font-size="10" fill="#132b3a" stroke="#fbfcfd" stroke-width="3" paint-order="stroke">N28</text>
+<text x="295.9" y="173.7" text-anchor="middle" font-family="ui-sans-serif,sans-serif" font-size="10" fill="#132b3a" stroke="#fbfcfd" stroke-width="3" paint-order="stroke">D53</text>
+<text x="356" y="44" font-family="ui-sans-serif,sans-serif" font-size="13" fill="#132b3a">蛋白 A C</text>
+<text x="664" y="44" text-anchor="end" font-family="ui-sans-serif,sans-serif" font-size="11" fill="#526574">4NPD:A</text>
+<polyline fill="none" stroke="#c5d0d4" stroke-width="1.4" points="370.9,169.7 378.9,164.2 387.4,158.2 400.8,145.2 415.3,131.3 427.1,117.9 437.3,113.5 444.6,111.2 456.2,109.8 466.2,115.5 472.9,124.7 481.6,126.0 493.2,126.1 501.8,134.3 508.2,140.8 518.9,139.8 530.6,140.8 542.9,144.7 557.1,146.4 568.2,149.8 576.4,161.6 577.2,176.0 572.6,192.3 565.0,202.0 557.6,205.3 546.0,207.7 538.0,208.5 529.5,201.0 517.9,198.1 507.1,202.1 498.9,199.7 488.5,192.9 476.8,194.6 467.1,198.6 458.1,193.8 450.5,186.9 444.5,181.3 446.2,173.2 451.2,159.9 459.8,147.2 470.7,142.1 484.1,142.9 494.1,138.8 505.0,135.3 516.2,140.2 525.3,142.8 535.2,137.3 546.7,136.7 556.9,142.6 565.2,141.6 575.7,136.2 587.0,138.8 596.2,143.2 605.0,139.0 617.5,137.3 631.1,136.8 636.2,135.9 642.9,129.9"/>
+<polyline fill="none" stroke="#126c72" stroke-opacity="0.18" stroke-width="9" stroke-linecap="round" points="415.3,131.3 427.1,117.9 437.3,113.5 444.6,111.2 456.2,109.8 466.2,115.5 472.9,124.7 481.6,126.0 493.2,126.1 501.8,134.3 508.2,140.8 518.9,139.8 530.6,140.8 542.9,144.7 557.1,146.4"/>
+<polyline fill="none" stroke="#126c72" stroke-opacity="0.18" stroke-width="9" stroke-linecap="round" points="577.2,176.0 572.6,192.3 565.0,202.0 557.6,205.3 546.0,207.7 538.0,208.5 529.5,201.0 517.9,198.1 507.1,202.1 498.9,199.7 488.5,192.9 476.8,194.6 467.1,198.6 458.1,193.8 450.5,186.9 444.5,181.3"/>
+<polyline fill="none" stroke="#126c72" stroke-opacity="0.18" stroke-width="9" stroke-linecap="round" points="459.8,147.2 470.7,142.1 484.1,142.9 494.1,138.8 505.0,135.3 516.2,140.2 525.3,142.8 535.2,137.3 546.7,136.7 556.9,142.6 565.2,141.6 575.7,136.2 587.0,138.8 596.2,143.2 605.0,139.0 617.5,137.3 631.1,136.8"/>
+<text x="370.9" y="161.7" text-anchor="middle" font-family="ui-sans-serif,sans-serif" font-size="10" fill="#526574">N</text>
+<text x="642.9" y="121.9" text-anchor="middle" font-family="ui-sans-serif,sans-serif" font-size="10" fill="#526574">C</text>
+<circle cx="370.9" cy="169.7" r="3.1" fill="#d5e0e4" stroke="#fff" stroke-width="0.6"/>
+<circle cx="378.9" cy="164.2" r="3.1" fill="#42898e" stroke="#fff" stroke-width="0.6"/>
+<circle cx="387.4" cy="158.2" r="3.1" fill="#b8d0d3" stroke="#fff" stroke-width="0.6"/>
+<circle cx="400.8" cy="145.2" r="3.1" fill="#d5e0e4" stroke="#fff" stroke-width="0.6"/>
+<circle cx="415.3" cy="131.3" r="3.1" fill="#d5e0e4" stroke="#fff" stroke-width="0.6"/>
+<circle cx="427.1" cy="117.9" r="3.1" fill="#7cadaf" stroke="#fff" stroke-width="0.6"/>
+<circle cx="437.3" cy="113.5" r="3.1" fill="#d5e0e4" stroke="#fff" stroke-width="0.6"/>
+<circle cx="444.6" cy="111.2" r="3.1" fill="#d5e0e4" stroke="#fff" stroke-width="0.6"/>
+<circle cx="456.2" cy="109.8" r="3.1" fill="#c4d7da" stroke="#fff" stroke-width="0.6"/>
+<circle cx="466.2" cy="115.5" r="3.1" fill="#bad1d4" stroke="#fff" stroke-width="0.6"/>
+<circle cx="472.9" cy="124.7" r="3.1" fill="#d5e0e4" stroke="#fff" stroke-width="0.6"/>
+<circle cx="481.6" cy="126.0" r="3.1" fill="#d5e0e4" stroke="#fff" stroke-width="0.6"/>
+<circle cx="493.2" cy="126.1" r="3.1" fill="#d5e0e4" stroke="#fff" stroke-width="0.6"/>
+<circle cx="501.8" cy="134.3" r="3.1" fill="#d5e0e4" stroke="#fff" stroke-width="0.6"/>
+<circle cx="508.2" cy="140.8" r="3.1" fill="#d5e0e4" stroke="#fff" stroke-width="0.6"/>
+<circle cx="518.9" cy="139.8" r="3.1" fill="#d5e0e4" stroke="#fff" stroke-width="0.6"/>
+<circle cx="530.6" cy="140.8" r="3.1" fill="#d5e0e4" stroke="#fff" stroke-width="0.6"/>
+<circle cx="542.9" cy="144.7" r="3.1" fill="#d5e0e4" stroke="#fff" stroke-width="0.6"/>
+<circle cx="557.1" cy="146.4" r="3.1" fill="#d5e0e4" stroke="#fff" stroke-width="0.6"/>
+<circle cx="568.2" cy="149.8" r="3.1" fill="#d5e0e4" stroke="#fff" stroke-width="0.6"/>
+<circle cx="576.4" cy="161.6" r="3.1" fill="#98bdc0" stroke="#fff" stroke-width="0.6"/>
+<circle cx="577.2" cy="176.0" r="3.1" fill="#d5e0e4" stroke="#fff" stroke-width="0.6"/>
+<circle cx="572.6" cy="192.3" r="3.1" fill="#d5e0e4" stroke="#fff" stroke-width="0.6"/>
+<circle cx="565.0" cy="202.0" r="3.1" fill="#d5e0e4" stroke="#fff" stroke-width="0.6"/>
+<circle cx="557.6" cy="205.3" r="3.1" fill="#d5e0e4" stroke="#fff" stroke-width="0.6"/>
+<circle cx="546.0" cy="207.7" r="3.1" fill="#cadadd" stroke="#fff" stroke-width="0.6"/>
+<circle cx="538.0" cy="208.5" r="3.1" fill="#d5e0e4" stroke="#fff" stroke-width="0.6"/>
+<circle cx="529.5" cy="201.0" r="3.1" fill="#c3d6d9" stroke="#fff" stroke-width="0.6"/>
+<circle cx="529.5" cy="201.0" r="5.5" fill="none" stroke="#8a5a12" stroke-width="1.3"/>
+<circle cx="517.9" cy="198.1" r="3.1" fill="#d5e0e4" stroke="#fff" stroke-width="0.6"/>
+<circle cx="507.1" cy="202.1" r="3.1" fill="#d5e0e4" stroke="#fff" stroke-width="0.6"/>
+<circle cx="498.9" cy="199.7" r="3.1" fill="#d5e0e4" stroke="#fff" stroke-width="0.6"/>
+<circle cx="488.5" cy="192.9" r="3.1" fill="#94bcbe" stroke="#fff" stroke-width="0.6"/>
+<circle cx="476.8" cy="194.6" r="3.1" fill="#d5e0e4" stroke="#fff" stroke-width="0.6"/>
+<circle cx="467.1" cy="198.6" r="3.1" fill="#d5e0e4" stroke="#fff" stroke-width="0.6"/>
+<circle cx="458.1" cy="193.8" r="3.1" fill="#d5e0e4" stroke="#fff" stroke-width="0.6"/>
+<circle cx="450.5" cy="186.9" r="4.2" fill="#126b71" stroke="#fff" stroke-width="0.6"/>
+<circle cx="444.5" cy="181.3" r="3.1" fill="#c1d5d8" stroke="#fff" stroke-width="0.6"/>
+<circle cx="446.2" cy="173.2" r="3.1" fill="#d5e0e4" stroke="#fff" stroke-width="0.6"/>
+<circle cx="451.2" cy="159.9" r="3.1" fill="#d5e0e4" stroke="#fff" stroke-width="0.6"/>
+<circle cx="459.8" cy="147.2" r="3.1" fill="#d5e0e4" stroke="#fff" stroke-width="0.6"/>
+<circle cx="470.7" cy="142.1" r="3.1" fill="#d5e0e4" stroke="#fff" stroke-width="0.6"/>
+<circle cx="484.1" cy="142.9" r="3.1" fill="#d5e0e4" stroke="#fff" stroke-width="0.6"/>
+<circle cx="494.1" cy="138.8" r="3.1" fill="#d5e0e4" stroke="#fff" stroke-width="0.6"/>
+<circle cx="505.0" cy="135.3" r="3.1" fill="#d5e0e4" stroke="#fff" stroke-width="0.6"/>
+<circle cx="516.2" cy="140.2" r="3.1" fill="#d5e0e4" stroke="#fff" stroke-width="0.6"/>
+<circle cx="525.3" cy="142.8" r="3.1" fill="#d5e0e4" stroke="#fff" stroke-width="0.6"/>
+<circle cx="535.2" cy="137.3" r="3.1" fill="#d5e0e4" stroke="#fff" stroke-width="0.6"/>
+<circle cx="546.7" cy="136.7" r="3.1" fill="#d5e0e4" stroke="#fff" stroke-width="0.6"/>
+<circle cx="556.9" cy="142.6" r="3.1" fill="#d5e0e4" stroke="#fff" stroke-width="0.6"/>
+<circle cx="565.2" cy="141.6" r="3.1" fill="#d5e0e4" stroke="#fff" stroke-width="0.6"/>
+<circle cx="575.7" cy="136.2" r="3.1" fill="#d5e0e4" stroke="#fff" stroke-width="0.6"/>
+<circle cx="587.0" cy="138.8" r="3.1" fill="#e5ecee" stroke="#fff" stroke-width="0.6"/>
+<circle cx="596.2" cy="143.2" r="4.2" fill="#12646c" stroke="#fff" stroke-width="0.6"/>
+<circle cx="605.0" cy="139.0" r="3.1" fill="#d5e0e4" stroke="#fff" stroke-width="0.6"/>
+<circle cx="617.5" cy="137.3" r="3.1" fill="#adcacc" stroke="#fff" stroke-width="0.6"/>
+<circle cx="631.1" cy="136.8" r="3.1" fill="#d5e0e4" stroke="#fff" stroke-width="0.6"/>
+<circle cx="636.2" cy="135.9" r="3.1" fill="#d5e0e4" stroke="#fff" stroke-width="0.6"/>
+<circle cx="642.9" cy="129.9" r="3.1" fill="#d5e0e4" stroke="#fff" stroke-width="0.6"/>
+<text x="536.5" y="217.6" text-anchor="middle" font-family="ui-sans-serif,sans-serif" font-size="10" fill="#132b3a" stroke="#fbfcfd" stroke-width="3" paint-order="stroke">N28</text>
+<text x="614.1" y="140.8" text-anchor="middle" font-family="ui-sans-serif,sans-serif" font-size="10" fill="#132b3a" stroke="#fbfcfd" stroke-width="3" paint-order="stroke">D53</text>
+<text x="16" y="308" font-family="ui-sans-serif,sans-serif" font-size="13" fill="#132b3a">蛋白 G C2</text>
+<text x="324" y="308" text-anchor="end" font-family="ui-sans-serif,sans-serif" font-size="11" fill="#526574">1FCC:B</text>
+<polyline fill="none" stroke="#c5d0d4" stroke-width="1.4" points="67.3,419.1 83.4,414.0 99.6,411.6 131.2,401.7 162.8,396.0 193.7,387.1 222.8,385.4 252.7,383.5 278.9,387.8 291.1,390.9 293.6,393.8 284.5,393.1 260.5,393.6 229.5,398.0 198.4,402.4 167.4,417.5 136.2,433.5 109.7,448.8 82.4,458.8 64.0,463.1 56.2,457.9 58.2,455.3 63.0,457.0 77.8,454.0 95.7,454.1 108.6,465.8 119.4,473.3 135.0,469.8 149.9,472.2 161.6,482.4 174.7,482.6 191.3,477.9 206.5,484.7 218.4,494.1 233.1,491.0 249.5,489.1 258.3,484.9 263.0,473.5 265.1,452.0 257.3,432.0 238.6,413.8 217.4,397.4 190.1,382.2 161.2,367.6 130.5,358.8 106.3,343.4 92.2,336.1 84.0,336.2 87.5,342.5 103.5,350.2 127.0,362.1 152.4,374.4 184.4,375.3 215.1,379.7 231.2,379.1 246.4,382.0"/>
+<polyline fill="none" stroke="#126c72" stroke-opacity="0.18" stroke-width="9" stroke-linecap="round" points="278.9,387.8 291.1,390.9 293.6,393.8 284.5,393.1 260.5,393.6"/>
+<polyline fill="none" stroke="#126c72" stroke-opacity="0.18" stroke-width="9" stroke-linecap="round" points="56.2,457.9 58.2,455.3 63.0,457.0 77.8,454.0 95.7,454.1 108.6,465.8 119.4,473.3 135.0,469.8 149.9,472.2 161.6,482.4 174.7,482.6 191.3,477.9 206.5,484.7 218.4,494.1 233.1,491.0 249.5,489.1 258.3,484.9 263.0,473.5 265.1,452.0"/>
+<polyline fill="none" stroke="#126c72" stroke-opacity="0.18" stroke-width="9" stroke-linecap="round" points="106.3,343.4 92.2,336.1 84.0,336.2 87.5,342.5 103.5,350.2 127.0,362.1"/>
+<text x="67.3" y="411.1" text-anchor="middle" font-family="ui-sans-serif,sans-serif" font-size="10" fill="#526574">N</text>
+<text x="246.4" y="374.0" text-anchor="middle" font-family="ui-sans-serif,sans-serif" font-size="10" fill="#526574">C</text>
+<circle cx="67.3" cy="419.1" r="3.1" fill="#d5e0e4" stroke="#fff" stroke-width="0.6"/>
+<circle cx="83.4" cy="414.0" r="3.1" fill="#d5e0e4" stroke="#fff" stroke-width="0.6"/>
+<circle cx="99.6" cy="411.6" r="3.1" fill="#d5e0e4" stroke="#fff" stroke-width="0.6"/>
+<circle cx="131.2" cy="401.7" r="3.1" fill="#d5e0e4" stroke="#fff" stroke-width="0.6"/>
+<circle cx="162.8" cy="396.0" r="3.1" fill="#d5e0e4" stroke="#fff" stroke-width="0.6"/>
+<circle cx="193.7" cy="387.1" r="3.1" fill="#d5e0e4" stroke="#fff" stroke-width="0.6"/>
+<circle cx="222.8" cy="385.4" r="3.1" fill="#d5e0e4" stroke="#fff" stroke-width="0.6"/>
+<circle cx="252.7" cy="383.5" r="4.2" fill="#114b58" stroke="#fff" stroke-width="0.6"/>
+<circle cx="252.7" cy="383.5" r="6.6" fill="none" stroke="#8a5a12" stroke-width="1.3"/>
+<circle cx="278.9" cy="387.8" r="3.1" fill="#d5e0e4" stroke="#fff" stroke-width="0.6"/>
+<circle cx="291.1" cy="390.9" r="3.1" fill="#d5e0e4" stroke="#fff" stroke-width="0.6"/>
+<circle cx="293.6" cy="393.8" r="3.1" fill="#d5e0e4" stroke="#fff" stroke-width="0.6"/>
+<circle cx="284.5" cy="393.1" r="3.1" fill="#d5e0e4" stroke="#fff" stroke-width="0.6"/>
+<circle cx="260.5" cy="393.6" r="3.1" fill="#d5e0e4" stroke="#fff" stroke-width="0.6"/>
+<circle cx="229.5" cy="398.0" r="3.1" fill="#d5e0e4" stroke="#fff" stroke-width="0.6"/>
+<circle cx="198.4" cy="402.4" r="3.1" fill="#d5e0e4" stroke="#fff" stroke-width="0.6"/>
+<circle cx="167.4" cy="417.5" r="3.1" fill="#d5e0e4" stroke="#fff" stroke-width="0.6"/>
+<circle cx="136.2" cy="433.5" r="3.1" fill="#d5e0e4" stroke="#fff" stroke-width="0.6"/>
+<circle cx="109.7" cy="448.8" r="3.1" fill="#d5e0e4" stroke="#fff" stroke-width="0.6"/>
+<circle cx="82.4" cy="458.8" r="3.1" fill="#d5e0e4" stroke="#fff" stroke-width="0.6"/>
+<circle cx="64.0" cy="463.1" r="3.1" fill="#d5e0e4" stroke="#fff" stroke-width="0.6"/>
+<circle cx="56.2" cy="457.9" r="3.1" fill="#d5e0e4" stroke="#fff" stroke-width="0.6"/>
+<circle cx="58.2" cy="455.3" r="4.2" fill="#12686f" stroke="#fff" stroke-width="0.6"/>
+<circle cx="63.0" cy="457.0" r="3.1" fill="#d5e0e4" stroke="#fff" stroke-width="0.6"/>
+<circle cx="77.8" cy="454.0" r="3.1" fill="#d5e0e4" stroke="#fff" stroke-width="0.6"/>
+<circle cx="95.7" cy="454.1" r="3.1" fill="#d5e0e4" stroke="#fff" stroke-width="0.6"/>
+<circle cx="108.6" cy="465.8" r="3.1" fill="#d5e0e4" stroke="#fff" stroke-width="0.6"/>
+<circle cx="119.4" cy="473.3" r="3.1" fill="#d5e0e4" stroke="#fff" stroke-width="0.6"/>
+<circle cx="135.0" cy="469.8" r="3.1" fill="#d5e0e4" stroke="#fff" stroke-width="0.6"/>
+<circle cx="149.9" cy="472.2" r="3.1" fill="#d5e0e4" stroke="#fff" stroke-width="0.6"/>
+<circle cx="161.6" cy="482.4" r="3.1" fill="#d5e0e4" stroke="#fff" stroke-width="0.6"/>
+<circle cx="174.7" cy="482.6" r="3.1" fill="#d5e0e4" stroke="#fff" stroke-width="0.6"/>
+<circle cx="191.3" cy="477.9" r="3.1" fill="#cadade" stroke="#fff" stroke-width="0.6"/>
+<circle cx="206.5" cy="484.7" r="3.1" fill="#d5e0e4" stroke="#fff" stroke-width="0.6"/>
+<circle cx="218.4" cy="494.1" r="3.1" fill="#d5e0e4" stroke="#fff" stroke-width="0.6"/>
+<circle cx="233.1" cy="491.0" r="3.1" fill="#dfe8ea" stroke="#fff" stroke-width="0.6"/>
+<circle cx="249.5" cy="489.1" r="3.1" fill="#24777c" stroke="#fff" stroke-width="0.6"/>
+<circle cx="258.3" cy="484.9" r="3.1" fill="#146d73" stroke="#fff" stroke-width="0.6"/>
+<circle cx="258.3" cy="484.9" r="5.5" fill="none" stroke="#8a5a12" stroke-width="1.3"/>
+<circle cx="263.0" cy="473.5" r="3.1" fill="#d5e0e4" stroke="#fff" stroke-width="0.6"/>
+<circle cx="265.1" cy="452.0" r="3.1" fill="#d5e0e4" stroke="#fff" stroke-width="0.6"/>
+<circle cx="257.3" cy="432.0" r="4.2" fill="#103042" stroke="#fff" stroke-width="0.6"/>
+<circle cx="257.3" cy="432.0" r="6.6" fill="none" stroke="#8a5a12" stroke-width="1.3"/>
+<circle cx="238.6" cy="413.8" r="3.1" fill="#d5e0e4" stroke="#fff" stroke-width="0.6"/>
+<circle cx="217.4" cy="397.4" r="3.1" fill="#d5e0e4" stroke="#fff" stroke-width="0.6"/>
+<circle cx="190.1" cy="382.2" r="3.1" fill="#d5e0e4" stroke="#fff" stroke-width="0.6"/>
+<circle cx="161.2" cy="367.6" r="3.1" fill="#d5e0e4" stroke="#fff" stroke-width="0.6"/>
+<circle cx="130.5" cy="358.8" r="3.1" fill="#d5e0e4" stroke="#fff" stroke-width="0.6"/>
+<circle cx="106.3" cy="343.4" r="3.1" fill="#1a7177" stroke="#fff" stroke-width="0.6"/>
+<circle cx="92.2" cy="336.1" r="4.2" fill="#12686f" stroke="#fff" stroke-width="0.6"/>
+<circle cx="84.0" cy="336.2" r="3.1" fill="#d5e0e4" stroke="#fff" stroke-width="0.6"/>
+<circle cx="87.5" cy="342.5" r="3.1" fill="#d5e0e4" stroke="#fff" stroke-width="0.6"/>
+<circle cx="103.5" cy="350.2" r="3.1" fill="#d5e0e4" stroke="#fff" stroke-width="0.6"/>
+<circle cx="127.0" cy="362.1" r="3.1" fill="#d5e0e4" stroke="#fff" stroke-width="0.6"/>
+<circle cx="152.4" cy="374.4" r="3.1" fill="#d5e0e4" stroke="#fff" stroke-width="0.6"/>
+<circle cx="184.4" cy="375.3" r="3.1" fill="#d5e0e4" stroke="#fff" stroke-width="0.6"/>
+<circle cx="215.1" cy="379.7" r="3.1" fill="#d5e0e4" stroke="#fff" stroke-width="0.6"/>
+<circle cx="231.2" cy="379.1" r="3.1" fill="#d5e0e4" stroke="#fff" stroke-width="0.6"/>
+<circle cx="246.4" cy="382.0" r="3.1" fill="#d5e0e4" stroke="#fff" stroke-width="0.6"/>
+<text x="269.2" y="376.4" text-anchor="middle" font-family="ui-sans-serif,sans-serif" font-size="10" fill="#132b3a" stroke="#fbfcfd" stroke-width="3" paint-order="stroke">N7</text>
+<text x="272.8" y="495.6" text-anchor="middle" font-family="ui-sans-serif,sans-serif" font-size="10" fill="#132b3a" stroke="#fbfcfd" stroke-width="3" paint-order="stroke">N36</text>
+<text x="275.1" y="434.7" text-anchor="middle" font-family="ui-sans-serif,sans-serif" font-size="10" fill="#132b3a" stroke="#fbfcfd" stroke-width="3" paint-order="stroke">D39</text>
+<text x="356" y="308" font-family="ui-sans-serif,sans-serif" font-size="13" fill="#132b3a">蛋白 L B1</text>
+<text x="664" y="308" text-anchor="end" font-family="ui-sans-serif,sans-serif" font-size="11" fill="#526574">2PTL:A</text>
+<polyline fill="none" stroke="#c5d0d4" stroke-width="1.4" points="351.1,405.9 353.8,409.9 361.0,410.0 377.6,410.4 394.2,413.9 415.0,410.5 442.1,408.0 468.9,405.2 496.3,405.3 522.4,400.1 548.9,397.5 574.5,390.3 597.8,387.2 611.8,378.1 618.0,377.9 612.9,375.1 597.8,378.7 573.9,381.5 549.3,392.4 522.7,399.7 497.4,413.0 471.4,421.5 446.8,433.1 425.7,441.2 413.3,445.0 409.4,445.6 411.2,453.3 420.8,454.3 434.9,452.0 449.3,459.1 458.7,466.1 471.6,462.3 485.0,462.7 496.0,470.6 504.5,469.7 517.9,464.5 530.2,469.6 539.6,476.1 550.9,472.4 565.9,473.4 581.1,477.7 597.7,476.2 612.1,466.0 622.5,461.0 623.1,455.2 615.0,444.1 600.0,430.5 579.9,423.2 558.3,410.1 537.0,395.3 515.9,381.1 492.6,369.6 472.9,359.9 459.7,360.3 450.9,364.4 450.0,370.5 460.4,379.4 478.4,384.0 496.0,389.0 520.5,389.0 545.3,395.0 569.6,396.8 594.0,403.2 607.0,403.1 619.4,407.1"/>
+<polyline fill="none" stroke="#126c72" stroke-opacity="0.18" stroke-width="9" stroke-linecap="round" points="597.8,387.2 611.8,378.1 618.0,377.9 612.9,375.1 597.8,378.7"/>
+<polyline fill="none" stroke="#126c72" stroke-opacity="0.18" stroke-width="9" stroke-linecap="round" points="409.4,445.6 411.2,453.3 420.8,454.3 434.9,452.0 449.3,459.1 458.7,466.1 471.6,462.3 485.0,462.7 496.0,470.6 504.5,469.7 517.9,464.5 530.2,469.6 539.6,476.1 550.9,472.4 565.9,473.4"/>
+<polyline fill="none" stroke="#126c72" stroke-opacity="0.18" stroke-width="9" stroke-linecap="round" points="472.9,359.9 459.7,360.3 450.9,364.4 450.0,370.5 460.4,379.4 478.4,384.0"/>
+<text x="351.1" y="397.9" text-anchor="middle" font-family="ui-sans-serif,sans-serif" font-size="10" fill="#526574">N</text>
+<text x="619.4" y="399.1" text-anchor="middle" font-family="ui-sans-serif,sans-serif" font-size="10" fill="#526574">C</text>
+<circle cx="351.1" cy="405.9" r="3.1" fill="#d5e0e4" stroke="#fff" stroke-width="0.6"/>
+<circle cx="353.8" cy="409.9" r="3.1" fill="#d5e0e4" stroke="#fff" stroke-width="0.6"/>
+<circle cx="361.0" cy="410.0" r="3.1" fill="#d5e0e4" stroke="#fff" stroke-width="0.6"/>
+<circle cx="377.6" cy="410.4" r="3.1" fill="#d5e0e4" stroke="#fff" stroke-width="0.6"/>
+<circle cx="394.2" cy="413.9" r="3.1" fill="#d5e0e4" stroke="#fff" stroke-width="0.6"/>
+<circle cx="415.0" cy="410.5" r="3.1" fill="#d5e0e4" stroke="#fff" stroke-width="0.6"/>
+<circle cx="442.1" cy="408.0" r="3.1" fill="#d5e0e4" stroke="#fff" stroke-width="0.6"/>
+<circle cx="468.9" cy="405.2" r="3.1" fill="#d5e0e4" stroke="#fff" stroke-width="0.6"/>
+<circle cx="496.3" cy="405.3" r="3.1" fill="#d5e0e4" stroke="#fff" stroke-width="0.6"/>
+<circle cx="522.4" cy="400.1" r="3.1" fill="#cbdade" stroke="#fff" stroke-width="0.6"/>
+<rect x="518.2" y="395.9" width="8.4" height="8.4" fill="none" stroke="#0e4c56" stroke-width="1.1"/>
+<circle cx="548.9" cy="397.5" r="3.1" fill="#d5e0e4" stroke="#fff" stroke-width="0.6"/>
+<circle cx="574.5" cy="390.3" r="3.1" fill="#d5e0e4" stroke="#fff" stroke-width="0.6"/>
+<circle cx="597.8" cy="387.2" r="3.1" fill="#d5e0e4" stroke="#fff" stroke-width="0.6"/>
+<circle cx="611.8" cy="378.1" r="3.1" fill="#d5e0e4" stroke="#fff" stroke-width="0.6"/>
+<circle cx="618.0" cy="377.9" r="4.2" fill="#114755" stroke="#fff" stroke-width="0.6"/>
+<circle cx="618.0" cy="377.9" r="6.6" fill="none" stroke="#8a5a12" stroke-width="1.3"/>
+<circle cx="612.9" cy="375.1" r="3.1" fill="#d5e0e4" stroke="#fff" stroke-width="0.6"/>
+<circle cx="597.8" cy="378.7" r="3.1" fill="#d5e0e4" stroke="#fff" stroke-width="0.6"/>
+<circle cx="573.9" cy="381.5" r="3.1" fill="#d5e0e4" stroke="#fff" stroke-width="0.6"/>
+<circle cx="549.3" cy="392.4" r="3.1" fill="#bfd4d7" stroke="#fff" stroke-width="0.6"/>
+<circle cx="522.7" cy="399.7" r="3.1" fill="#d5e0e4" stroke="#fff" stroke-width="0.6"/>
+<circle cx="497.4" cy="413.0" r="3.1" fill="#d5e0e4" stroke="#fff" stroke-width="0.6"/>
+<circle cx="471.4" cy="421.5" r="3.1" fill="#d5e0e4" stroke="#fff" stroke-width="0.6"/>
+<circle cx="446.8" cy="433.1" r="3.1" fill="#d5e0e4" stroke="#fff" stroke-width="0.6"/>
+<circle cx="425.7" cy="441.2" r="3.1" fill="#d5e0e4" stroke="#fff" stroke-width="0.6"/>
+<circle cx="413.3" cy="445.0" r="3.1" fill="#d5e0e4" stroke="#fff" stroke-width="0.6"/>
+<circle cx="409.4" cy="445.6" r="3.1" fill="#d5e0e4" stroke="#fff" stroke-width="0.6"/>
+<circle cx="411.2" cy="453.3" r="3.1" fill="#d5e0e4" stroke="#fff" stroke-width="0.6"/>
+<circle cx="420.8" cy="454.3" r="3.1" fill="#d5e0e4" stroke="#fff" stroke-width="0.6"/>
+<circle cx="434.9" cy="452.0" r="3.1" fill="#d5e0e4" stroke="#fff" stroke-width="0.6"/>
+<circle cx="449.3" cy="459.1" r="3.1" fill="#d5e0e4" stroke="#fff" stroke-width="0.6"/>
+<circle cx="458.7" cy="466.1" r="3.1" fill="#d5e0e4" stroke="#fff" stroke-width="0.6"/>
+<circle cx="471.6" cy="462.3" r="3.1" fill="#d5e0e4" stroke="#fff" stroke-width="0.6"/>
+<circle cx="485.0" cy="462.7" r="3.1" fill="#d5e0e4" stroke="#fff" stroke-width="0.6"/>
+<circle cx="496.0" cy="470.6" r="3.1" fill="#d5e0e4" stroke="#fff" stroke-width="0.6"/>
+<circle cx="504.5" cy="469.7" r="3.1" fill="#d5e0e4" stroke="#fff" stroke-width="0.6"/>
+<circle cx="517.9" cy="464.5" r="3.1" fill="#d5e0e4" stroke="#fff" stroke-width="0.6"/>
+<circle cx="530.2" cy="469.6" r="3.1" fill="#d5e0e4" stroke="#fff" stroke-width="0.6"/>
+<circle cx="539.6" cy="476.1" r="3.1" fill="#d5e0e4" stroke="#fff" stroke-width="0.6"/>
+<circle cx="550.9" cy="472.4" r="3.1" fill="#317f84" stroke="#fff" stroke-width="0.6"/>
+<circle cx="565.9" cy="473.4" r="3.1" fill="#d5e0e4" stroke="#fff" stroke-width="0.6"/>
+<circle cx="581.1" cy="477.7" r="3.1" fill="#d5e0e4" stroke="#fff" stroke-width="0.6"/>
+<circle cx="597.7" cy="476.2" r="3.1" fill="#d5e0e4" stroke="#fff" stroke-width="0.6"/>
+<circle cx="612.1" cy="466.0" r="3.1" fill="#d5e0e4" stroke="#fff" stroke-width="0.6"/>
+<circle cx="622.5" cy="461.0" r="3.1" fill="#368287" stroke="#fff" stroke-width="0.6"/>
+<circle cx="623.1" cy="455.2" r="4.2" fill="#103949" stroke="#fff" stroke-width="0.6"/>
+<circle cx="623.1" cy="455.2" r="6.6" fill="none" stroke="#8a5a12" stroke-width="1.3"/>
+<circle cx="615.0" cy="444.1" r="3.1" fill="#d5e0e4" stroke="#fff" stroke-width="0.6"/>
+<circle cx="600.0" cy="430.5" r="3.1" fill="#d5e0e4" stroke="#fff" stroke-width="0.6"/>
+<circle cx="579.9" cy="423.2" r="3.1" fill="#d5e0e4" stroke="#fff" stroke-width="0.6"/>
+<circle cx="558.3" cy="410.1" r="3.1" fill="#d5e0e4" stroke="#fff" stroke-width="0.6"/>
+<circle cx="537.0" cy="395.3" r="3.1" fill="#d5e0e4" stroke="#fff" stroke-width="0.6"/>
+<circle cx="515.9" cy="381.1" r="3.1" fill="#96bdbf" stroke="#fff" stroke-width="0.6"/>
+<circle cx="492.6" cy="369.6" r="3.1" fill="#d5e0e4" stroke="#fff" stroke-width="0.6"/>
+<circle cx="472.9" cy="359.9" r="3.1" fill="#d5e0e4" stroke="#fff" stroke-width="0.6"/>
+<circle cx="459.7" cy="360.3" r="3.1" fill="#3c868a" stroke="#fff" stroke-width="0.6"/>
+<circle cx="450.9" cy="364.4" r="3.1" fill="#d5e0e4" stroke="#fff" stroke-width="0.6"/>
+<circle cx="450.0" cy="370.5" r="3.1" fill="#d5e0e4" stroke="#fff" stroke-width="0.6"/>
+<circle cx="460.4" cy="379.4" r="3.1" fill="#d5e0e4" stroke="#fff" stroke-width="0.6"/>
+<circle cx="478.4" cy="384.0" r="3.1" fill="#d5e0e4" stroke="#fff" stroke-width="0.6"/>
+<circle cx="496.0" cy="389.0" r="3.1" fill="#d5e0e4" stroke="#fff" stroke-width="0.6"/>
+<circle cx="520.5" cy="389.0" r="3.1" fill="#d3dfe3" stroke="#fff" stroke-width="0.6"/>
+<rect x="516.3" y="384.8" width="8.4" height="8.4" fill="none" stroke="#0e4c56" stroke-width="1.1"/>
+<circle cx="545.3" cy="395.0" r="3.1" fill="#d5e0e4" stroke="#fff" stroke-width="0.6"/>
+<circle cx="569.6" cy="396.8" r="3.1" fill="#d5e0e4" stroke="#fff" stroke-width="0.6"/>
+<circle cx="594.0" cy="403.2" r="3.1" fill="#d5e0e4" stroke="#fff" stroke-width="0.6"/>
+<circle cx="607.0" cy="403.1" r="3.1" fill="#d5e0e4" stroke="#fff" stroke-width="0.6"/>
+<circle cx="619.4" cy="407.1" r="3.1" fill="#d5e0e4" stroke="#fff" stroke-width="0.6"/>
+<text x="532.2" y="385.0" text-anchor="middle" font-family="ui-sans-serif,sans-serif" font-size="10" fill="#132b3a" stroke="#fbfcfd" stroke-width="3" paint-order="stroke">N10</text>
+<text x="634.8" y="371.5" text-anchor="middle" font-family="ui-sans-serif,sans-serif" font-size="10" fill="#132b3a" stroke="#fbfcfd" stroke-width="3" paint-order="stroke">N15</text>
+<text x="640.2" y="460.7" text-anchor="middle" font-family="ui-sans-serif,sans-serif" font-size="10" fill="#132b3a" stroke="#fbfcfd" stroke-width="3" paint-order="stroke">N45</text>
+<text x="550.5" y="402.0" text-anchor="middle" font-family="ui-sans-serif,sans-serif" font-size="10" fill="#132b3a" stroke="#fbfcfd" stroke-width="3" paint-order="stroke">N60</text>
+<text x="16" y="548" font-family="ui-sans-serif,sans-serif" font-size="11" fill="#526574">结构分</text>
+<circle cx="62" cy="544" r="5" fill="#d5e0e4" stroke="#fff"/>
+<text x="70" y="548" font-family="ui-sans-serif,sans-serif" font-size="11" fill="#526574">0.37</text>
+<circle cx="116" cy="544" r="5" fill="#8eb8ba" stroke="#fff"/>
+<text x="124" y="548" font-family="ui-sans-serif,sans-serif" font-size="11" fill="#526574">2.5</text>
+<circle cx="170" cy="544" r="5" fill="#126c72" stroke="#fff"/>
+<text x="178" y="548" font-family="ui-sans-serif,sans-serif" font-size="11" fill="#526574">5</text>
+<circle cx="224" cy="544" r="5" fill="#103243" stroke="#fff"/>
+<text x="232" y="548" font-family="ui-sans-serif,sans-serif" font-size="11" fill="#526574">9</text>
+<circle cx="300" cy="544" r="5" fill="none" stroke="#8a5a12" stroke-width="1.3"/>
+<text x="310" y="548" font-family="ui-sans-serif,sans-serif" font-size="11" fill="#526574">序列分 ≥ 7</text>
+<rect x="400" y="539" width="9" height="9" fill="none" stroke="#0e4c56"/>
+<text x="414" y="548" font-family="ui-sans-serif,sans-serif" font-size="11" fill="#526574">蛋白 L 专利替换位</text>
+</svg>
+<figcaption><strong>图 7.</strong> 结构分画在主链上。蛋白 A C 域 28 位的序列分是 8.97，螺旋与氢键把它的结构分降到 0.93，所以赭色圈里的点很浅；53 位 Asp 的结构分是 5.53。Z 域 28 位的序列分是 4.72，结构分是 0.05。蛋白 G 的 D39 结构分是 9.10，高于它的序列分 8.83；N36 的序列分是 8.66，保护因子把结构分降到 4.95；N7 的结构分是 7.26。蛋白 L 从图中与专利 B1 重叠的残基画起，编号沿用专利。方框是 10 位和 60 位。</figcaption>
+</figure>
+<p>Yoshida 等在 C 域的 G29A 上再引入 S33E 或 D36R，为的是去掉 VH3 Fab 结合<sup class="cite"><a href="#r43">43</a></sup>。在 4NPD 上，C 的结构分是 0.793，G29A 是 0.779，再加 S33E 是 0.756，再加 D36R 是 0.698。G29 是 C 域唯一的 Asn–Gly 后的那位甘氨酸。S33E 与 D36R 改的是结合面电荷，分数变化来自 Asp 项。</p>
+
+<h2 id="protein-l">蛋白 L：结构域内的容量</h2>
+<p>九个结构域在 0.1 M NaOH、100 个循环后的剩余结合容量见图 9<sup class="cite"><a href="#r44">44</a></sup>。NNN 是未替换序列。QAQ 与 YHY 替换 10、45 和 60 位，C2 与 C3 若另有位点则不放进这三组。</p>
+<p>同一结构域内，容量更高且 Asn 分量更低的配对是 284/395，另有 54 对分量相同；去掉平局后的方向一致率是 0.833。平局计半为 78.73%，其中 345/395 对来自 B3。这里验证的是 M1 子分量。成对计数不独立，按结构域做聚类自助后的 95% 区间是 0.823–0.952。B3 一个结构域有 27 个替换体，ρ = −0.745（95% CI −0.905 到 −0.456，置换 <i>p</i> = 0.0002）。把同一套替换横跨九个结构域看，三组各自都不显著：YHY 的 ρ = −0.578（<i>p</i> = 0.10），QAQ 为 −0.312（<i>p</i> = 0.42），NNN 为 −0.450（<i>p</i> = 0.22）。骨架之间的容量差需要折叠，这几个数不应被当作证据。</p>
+<div class="note">朴素基线在这里更强。B3 的 27 个替换体上，不做任何半衰期换算、直接数这条链还剩几个 Asn，得到 ρ = −0.883，优于 Asn 脱酰胺分量的 −0.745；在全部 58 行上是 −0.775 对 −0.752。这组数据能区分的主要是“去掉了几个 Asn”，位点级的快慢信息在这个端点上没有体现出增量。<a href="#sites">位点级核对</a>里的 ΔAUC 才是序列上下文带来增益的证据，容量数据不是。</div>
+<figure>
+<svg viewBox="0 0 680 300" role="img" aria-labelledby="fig9t fig9d">
+<title id="fig9t">蛋白 L 九个结构域的剩余结合容量</title>
+<desc id="fig9d">100 次 0.1 M NaOH 循环后的剩余结合容量。NNN 为未替换，QAQ 与 YHY 为 10、45、60 位的两套替换。</desc>
+<line x1="46" y1="28" x2="46" y2="238" stroke="#9aafb8"/>
+<line x1="46" y1="238" x2="446" y2="238" stroke="#9aafb8"/>
+<line x1="46" y1="238.0" x2="446" y2="238.0" stroke="#e3ebef"/>
+<text x="40" y="241.0" text-anchor="end" font-family="ui-sans-serif,sans-serif" font-size="10" fill="#526574">0</text>
+<line x1="46" y1="185.5" x2="446" y2="185.5" stroke="#e3ebef"/>
+<text x="40" y="188.5" text-anchor="end" font-family="ui-sans-serif,sans-serif" font-size="10" fill="#526574">20</text>
+<line x1="46" y1="133.0" x2="446" y2="133.0" stroke="#e3ebef"/>
+<text x="40" y="136.0" text-anchor="end" font-family="ui-sans-serif,sans-serif" font-size="10" fill="#526574">40</text>
+<line x1="46" y1="80.5" x2="446" y2="80.5" stroke="#e3ebef"/>
+<text x="40" y="83.5" text-anchor="end" font-family="ui-sans-serif,sans-serif" font-size="10" fill="#526574">60</text>
+<line x1="46" y1="28.0" x2="446" y2="28.0" stroke="#e3ebef"/>
+<text x="40" y="31.0" text-anchor="end" font-family="ui-sans-serif,sans-serif" font-size="10" fill="#526574">80</text>
+<rect x="55.2" y="219.6" width="8" height="18.4" fill="#9aafb8"/>
+<rect x="64.2" y="172.4" width="8" height="65.6" fill="#8a5a12"/>
+<rect x="73.2" y="125.1" width="8" height="112.9" fill="#126c72"/>
+<text x="68.2" y="252" text-anchor="middle" font-family="ui-sans-serif,sans-serif" font-size="11" fill="#132b3a">B1</text>
+<rect x="99.7" y="193.4" width="8" height="44.6" fill="#9aafb8"/>
+<rect x="108.7" y="114.6" width="8" height="123.4" fill="#8a5a12"/>
+<rect x="117.7" y="77.9" width="8" height="160.1" fill="#126c72"/>
+<text x="112.7" y="252" text-anchor="middle" font-family="ui-sans-serif,sans-serif" font-size="11" fill="#132b3a">B2</text>
+<rect x="144.1" y="167.1" width="8" height="70.9" fill="#9aafb8"/>
+<rect x="153.1" y="104.1" width="8" height="133.9" fill="#8a5a12"/>
+<rect x="162.1" y="64.8" width="8" height="173.2" fill="#126c72"/>
+<text x="157.1" y="252" text-anchor="middle" font-family="ui-sans-serif,sans-serif" font-size="11" fill="#132b3a">B3</text>
+<rect x="188.6" y="180.2" width="8" height="57.8" fill="#9aafb8"/>
+<rect x="197.6" y="133.0" width="8" height="105.0" fill="#8a5a12"/>
+<rect x="206.6" y="88.4" width="8" height="149.6" fill="#126c72"/>
+<text x="201.6" y="252" text-anchor="middle" font-family="ui-sans-serif,sans-serif" font-size="11" fill="#132b3a">B4</text>
+<rect x="233.0" y="196.0" width="8" height="42.0" fill="#9aafb8"/>
+<rect x="242.0" y="182.9" width="8" height="55.1" fill="#8a5a12"/>
+<rect x="251.0" y="127.8" width="8" height="110.2" fill="#126c72"/>
+<text x="246.0" y="252" text-anchor="middle" font-family="ui-sans-serif,sans-serif" font-size="11" fill="#132b3a">B5</text>
+<rect x="277.4" y="211.8" width="8" height="26.2" fill="#9aafb8"/>
+<rect x="286.4" y="175.0" width="8" height="63.0" fill="#8a5a12"/>
+<rect x="295.4" y="143.5" width="8" height="94.5" fill="#126c72"/>
+<text x="290.4" y="252" text-anchor="middle" font-family="ui-sans-serif,sans-serif" font-size="11" fill="#132b3a">C2</text>
+<rect x="321.9" y="214.4" width="8" height="23.6" fill="#9aafb8"/>
+<rect x="330.9" y="180.2" width="8" height="57.8" fill="#8a5a12"/>
+<rect x="339.9" y="127.8" width="8" height="110.2" fill="#126c72"/>
+<text x="334.9" y="252" text-anchor="middle" font-family="ui-sans-serif,sans-serif" font-size="11" fill="#132b3a">C3</text>
+<rect x="366.3" y="151.4" width="8" height="86.6" fill="#9aafb8"/>
+<rect x="375.3" y="91.0" width="8" height="147.0" fill="#8a5a12"/>
+<rect x="384.3" y="91.0" width="8" height="147.0" fill="#126c72"/>
+<text x="379.3" y="252" text-anchor="middle" font-family="ui-sans-serif,sans-serif" font-size="11" fill="#132b3a">C4</text>
+<rect x="410.8" y="177.6" width="8" height="60.4" fill="#9aafb8"/>
+<rect x="419.8" y="114.6" width="8" height="123.4" fill="#8a5a12"/>
+<rect x="428.8" y="96.2" width="8" height="141.8" fill="#126c72"/>
+<text x="423.8" y="252" text-anchor="middle" font-family="ui-sans-serif,sans-serif" font-size="11" fill="#132b3a">D1</text>
+<text x="246.0" y="270" text-anchor="middle" font-family="ui-sans-serif,sans-serif" font-size="11" fill="#526574">结构域</text>
+<text x="14" y="133.0" text-anchor="middle" transform="rotate(-90 14 133.0)" font-family="ui-sans-serif,sans-serif" font-size="11" fill="#526574">剩余容量（%）</text>
+<rect x="470" y="39" width="12" height="12" fill="#9aafb8"/>
+<text x="488" y="48" font-family="ui-sans-serif,sans-serif" font-size="12" fill="#132b3a">NNN</text>
+<rect x="470" y="57" width="12" height="12" fill="#8a5a12"/>
+<text x="488" y="66" font-family="ui-sans-serif,sans-serif" font-size="12" fill="#132b3a">QAQ</text>
+<rect x="470" y="75" width="12" height="12" fill="#126c72"/>
+<text x="488" y="84" font-family="ui-sans-serif,sans-serif" font-size="12" fill="#132b3a">YHY</text>
+<text x="470" y="128" font-family="ui-sans-serif,sans-serif" font-size="12" fill="#0e4c56">B1 的超额分量</text>
+<line x1="500" y1="140" x2="500" y2="250" stroke="#9aafb8"/>
+<line x1="500" y1="250" x2="650" y2="250" stroke="#9aafb8"/>
+<text x="496" y="253.0" text-anchor="end" font-family="ui-sans-serif,sans-serif" font-size="9" fill="#526574">0.00</text>
+<text x="496" y="198.0" text-anchor="end" font-family="ui-sans-serif,sans-serif" font-size="9" fill="#526574">0.25</text>
+<text x="496" y="143.0" text-anchor="end" font-family="ui-sans-serif,sans-serif" font-size="9" fill="#526574">0.50</text>
+<rect x="518" y="223.8" width="22" height="26.2" fill="#126c72"/>
+<rect x="518" y="183.8" width="22" height="40.0" fill="#8a5a12"/>
+<rect x="518" y="182.0" width="22" height="1.8" fill="#5c6b73"/>
+<text x="529" y="262" text-anchor="middle" font-family="ui-sans-serif,sans-serif" font-size="10" fill="#132b3a">YHY</text>
+<rect x="566" y="223.8" width="22" height="26.2" fill="#126c72"/>
+<rect x="566" y="188.2" width="22" height="35.6" fill="#8a5a12"/>
+<rect x="566" y="186.4" width="22" height="1.8" fill="#5c6b73"/>
+<text x="577" y="262" text-anchor="middle" font-family="ui-sans-serif,sans-serif" font-size="10" fill="#132b3a">QAQ</text>
+<rect x="614" y="190.6" width="22" height="59.4" fill="#126c72"/>
+<rect x="614" y="157.8" width="22" height="32.8" fill="#8a5a12"/>
+<rect x="614" y="156.1" width="22" height="1.8" fill="#5c6b73"/>
+<text x="625" y="262" text-anchor="middle" font-family="ui-sans-serif,sans-serif" font-size="10" fill="#132b3a">NNN</text>
+<rect x="470" y="274" width="10" height="10" fill="#126c72"/>
+<text x="484" y="283" font-family="ui-sans-serif,sans-serif" font-size="10" fill="#526574">Asn</text>
+<rect x="532" y="274" width="10" height="10" fill="#8a5a12"/>
+<text x="546" y="283" font-family="ui-sans-serif,sans-serif" font-size="10" fill="#526574">Asp</text>
+<rect x="594" y="274" width="10" height="10" fill="#5c6b73"/>
+<text x="608" y="283" font-family="ui-sans-serif,sans-serif" font-size="10" fill="#526574">Gln</text>
+</svg>
+<figcaption><strong>图 9.</strong> 左：100 次循环后的剩余结合容量。C4 上 QAQ 与 YHY 都是 56%。右：B1 上 Asn、Asp、Gln 高出占位的部分。占位 0.372 未画进柱。YHY 与 QAQ 的 Asn 柱同高，差在 Asp 柱。</figcaption>
+</figure>
+<p>B1 的 YHY 与 QAQ 去掉同一批 Asn，Asn 分量都是 0.119，15 位的 Asn–Gly 还在。剩余容量是 43% 与 25%。60 位的酪氨酸比谷氨酰胺更耐碱，五肽表没有这个次序。YHY 的 60 位取占位分 0.372；QAQ 的 60 位是谷氨酰胺，上下文 LQI，半衰期 3,910 天，序列分 0.234。这一位对蛋白分的拉动约 0.002，两套突变的 Gln 分量只差 0.0001。两者的整分差是 0.020，来自 44 位 Asp：后继为 His 时序列分 6.20，后继为 Ala 时 4.78。</p>
+<div class="note">单个分数差无法换算成功能差。旧版把单残基跨度当作<a href="#resolution">分辨率门槛</a>，该启发式尚未与测量误差或重复性校准。</div>
+<p>同一套替换放到九个结构域上，Asn 分量只随剩下的 Asn–Gly 变化，YHY 里只有 B1 还留着 15 位。这九条序列里目前只有 B1 带了 2PTL 的几何，其余只有序列分。</p>
+
+<h2 id="protein-g">蛋白 G：两代替换</h2>
+<p>Gülich 等报告，C2 的 N36A 在氢氧化钠中比野生型更稳，N7A 与野生型相近，N34A 掉得更快，N7,36A 与 N36A 同级<sup class="cite"><a href="#r42">42</a></sup>。以结构分比较，更稳的一方分数更低。四对的差值如下。</p>
+<div class="table-scroll">
+<table>
+<thead><tr><th>更稳的一方</th><th>对照</th><th>结构分差</th><th>与 Gülich 等的次序</th></tr></thead>
+<tbody>
+<tr><td>N36A</td><td>野生型</td><td>0.067</td><td>同向。28 分钟后仍约 90%，野生型 18 分钟后约 30%</td></tr>
+<tr><td>N7,36A</td><td>野生型</td><td>0.190</td><td>同向</td></tr>
+<tr><td>N7,36A</td><td>N7A</td><td>0.067</td><td>同向。N7A 的衰减与野生型相近</td></tr>
+<tr><td>野生型</td><td>N34A</td><td>0.003</td><td>差值可以忽略。实验里 N34A 掉得更快，初始容量也低</td></tr>
+</tbody>
+</table>
+</div>
+<p>四对方向一致，单侧符号检验 <i>p</i> = 0.0625。比较数很少，且共享亲本，解释时应保留相关性限制。</p>
+<p>以 N7,36A 为骨架再换 Asp→Glu 或把 Gln31 换成 Ala，论文写明没有进一步提高稳定性。Asn 分量在 D39E 和 D21,45,46E 上不变，与“容量没有再提高”一致。D35E 降 0.024，因为 35 位是剩下的 Asn34 的后继。蛋白分继续下降的部分落在 Asp 项：D35E 为 0.077，D39E 为 0.151，三个位点一起换成 Glu 为 0.225（图 10，左）。Q31A 只动 Gln 项，降 0.004。<strong>这里需要特别当心：实验说“没有进一步提高”，而分数在继续下降，下降量全部来自 Asp 与 Gln 两项借用的五肽排序。</strong>这不是方法与实验一致的例子，而是借用假设产生了实验并不支持的信号。</p>
+
+<h2 id="resolution">单残基跨度只作历史参照</h2>
+<p>旧图以 (10 − 0.372) / 链长为参照，阈值是看过面板后选的。它不代表实测误差，不能拿 M1 均分跨度过滤另一分量。新版按特征分别计算，跨长度面板不再借用第一条链的长度。</p>
+<figure>
+<svg viewBox="0 0 680 280" role="img" aria-labelledby="fig10t fig10d">
+<title id="fig10t">蛋白 G 第二代的分量变化，以及三组配基面板的分数跨度</title>
+<desc id="fig10d">左图是相对 N7,36A 的分量变化，向下为分数下降。右图比较蛋白分跨度与一个残基走到刻度顶端所能造成的变化。</desc>
+<line x1="118" y1="64" x2="318" y2="64" stroke="#9aafb8"/>
+<text x="110" y="67" text-anchor="end" font-family="ui-sans-serif,sans-serif" font-size="10" fill="#526574">0</text>
+<line x1="118" y1="114.8" x2="318" y2="114.8" stroke="#e3ebef"/>
+<text x="110" y="117.8" text-anchor="end" font-family="ui-sans-serif,sans-serif" font-size="10" fill="#526574">-0.1</text>
+<line x1="118" y1="165.5" x2="318" y2="165.5" stroke="#e3ebef"/>
+<text x="110" y="168.5" text-anchor="end" font-family="ui-sans-serif,sans-serif" font-size="10" fill="#526574">-0.2</text>
+<rect x="127.0" y="64.0" width="9" height="12.4" fill="#126c72"/>
+<rect x="138.0" y="64.0" width="9" height="39.0" fill="#8a5a12"/>
+<rect x="149.0" y="64.0" width="9" height="0.6" fill="#5c6b73"/>
+<text x="143.0" y="224" text-anchor="middle" font-family="ui-sans-serif,sans-serif" font-size="10" fill="#132b3a">D35E</text>
+<rect x="177.0" y="64.0" width="9" height="0.6" fill="#126c72"/>
+<rect x="188.0" y="64.0" width="9" height="76.7" fill="#8a5a12"/>
+<rect x="199.0" y="64.0" width="9" height="0.6" fill="#5c6b73"/>
+<text x="193.0" y="224" text-anchor="middle" font-family="ui-sans-serif,sans-serif" font-size="10" fill="#132b3a">D39E</text>
+<rect x="227.0" y="64.0" width="9" height="0.6" fill="#126c72"/>
+<rect x="238.0" y="64.0" width="9" height="114.3" fill="#8a5a12"/>
+<rect x="249.0" y="64.0" width="9" height="0.6" fill="#5c6b73"/>
+<text x="243.0" y="224" text-anchor="middle" font-family="ui-sans-serif,sans-serif" font-size="10" fill="#132b3a">D21,45,46E</text>
+<rect x="277.0" y="64.0" width="9" height="0.6" fill="#126c72"/>
+<rect x="288.0" y="64.0" width="9" height="0.6" fill="#8a5a12"/>
+<rect x="299.0" y="64.0" width="9" height="2.1" fill="#5c6b73"/>
+<text x="293.0" y="224" text-anchor="middle" font-family="ui-sans-serif,sans-serif" font-size="10" fill="#132b3a">Q31A</text>
+<text x="16" y="134" font-family="ui-sans-serif,sans-serif" font-size="11" fill="#526574">分量变化</text>
+<text x="118" y="24" font-family="ui-sans-serif,sans-serif" font-size="12" fill="#0e4c56">相对 C2 N7,36A</text>
+<rect x="118" y="252" width="10" height="10" fill="#126c72"/>
+<text x="132" y="261" font-family="ui-sans-serif,sans-serif" font-size="11" fill="#526574">Asn</text>
+<rect x="176" y="252" width="10" height="10" fill="#8a5a12"/>
+<text x="190" y="261" font-family="ui-sans-serif,sans-serif" font-size="11" fill="#526574">Asp</text>
+<rect x="234" y="252" width="10" height="10" fill="#5c6b73"/>
+<text x="248" y="261" font-family="ui-sans-serif,sans-serif" font-size="11" fill="#526574">Gln</text>
+<line x1="430" y1="36" x2="430" y2="216" stroke="#9aafb8"/>
+<line x1="430" y1="216" x2="640" y2="216" stroke="#9aafb8"/>
+<line x1="430" y1="216.0" x2="640" y2="216.0" stroke="#e3ebef"/>
+<text x="424" y="219.0" text-anchor="end" font-family="ui-sans-serif,sans-serif" font-size="10" fill="#526574">0.0</text>
+<line x1="430" y1="141.0" x2="640" y2="141.0" stroke="#e3ebef"/>
+<text x="424" y="144.0" text-anchor="end" font-family="ui-sans-serif,sans-serif" font-size="10" fill="#526574">0.1</text>
+<line x1="430" y1="66.0" x2="640" y2="66.0" stroke="#e3ebef"/>
+<text x="424" y="69.0" text-anchor="end" font-family="ui-sans-serif,sans-serif" font-size="10" fill="#526574">0.2</text>
+<rect x="449.0" y="58.3" width="14" height="157.7" fill="#126c72"/>
+<rect x="465.0" y="133.9" width="14" height="82.0" fill="#c4a46a"/>
+<text x="465.0" y="232" text-anchor="middle" font-family="ui-sans-serif,sans-serif" font-size="11" fill="#132b3a">三螺旋</text>
+<rect x="519.0" y="171.7" width="14" height="44.3" fill="#126c72"/>
+<rect x="535.0" y="170.8" width="14" height="45.2" fill="#c4a46a"/>
+<text x="535.0" y="232" text-anchor="middle" font-family="ui-sans-serif,sans-serif" font-size="11" fill="#132b3a">TPR</text>
+<rect x="589.0" y="185.0" width="14" height="31.0" fill="#126c72"/>
+<rect x="605.0" y="165.1" width="14" height="50.9" fill="#c4a46a"/>
+<text x="605.0" y="232" text-anchor="middle" font-family="ui-sans-serif,sans-serif" font-size="11" fill="#132b3a">VHH</text>
+<text x="430" y="24" font-family="ui-sans-serif,sans-serif" font-size="12" fill="#0e4c56">蛋白分跨度与单残基上限</text>
+<rect x="430" y="252" width="10" height="10" fill="#126c72"/>
+<text x="444" y="261" font-family="ui-sans-serif,sans-serif" font-size="11" fill="#526574">跨度</text>
+<rect x="500" y="252" width="10" height="10" fill="#c4a46a"/>
+<text x="514" y="261" font-family="ui-sans-serif,sans-serif" font-size="11" fill="#526574">单残基上限</text>
+</svg>
+<figcaption><strong>图 10.</strong> 左侧为既有分量变化，右侧保留旧面板的跨度对照。复核时三螺旋样本长度不一，取消单一跨度阈值。</figcaption>
+</figure>
+<p>三螺旋合成配基 42 条<sup class="cite"><a href="#r46">46</a></sup>。Asn 分量与保留率的 ρ 为 +0.08，区间跨零。CH1 结合配基 16 条<sup class="cite"><a href="#r45">45</a></sup>，M1 均分与 Asn 分量的 ρ 分别为 +0.544 和 −0.760。按名义 pH 进行灵敏度分析时，四模块最高分与保留率的 ρ 为 +0.549，方向与预期相反。VHH 去除重复和冲突后有 27 条直接 DBC₁₀ 记录，同工况 Asn 分量无可用秩相关。</p>
+<h3>旧门槛下的指定比较</h3>
+<p>旧报告挑选了以下 13 对作阈值检查。这些对只是全部比较的一部分。</p>
+<div class="table-scroll">
+<table>
+<thead><tr><th>比较</th><th>对数</th><th>分数差范围</th><th>单残基上限</th><th>通过</th></tr></thead>
+<tbody>
+<tr><td>蛋白 L 九个结构域的 YHY 对 QAQ</td><td>9</td><td>0.0001 – 0.0196</td><td>0.130 – 0.138</td><td>0 / 9</td></tr>
+<tr><td>蛋白 G C2 的四对先后关系</td><td>4</td><td>0.003 – 0.190</td><td>0.172</td><td>1 / 4</td></tr>
+<tr><td colspan="4"><strong>合计</strong></td><td><strong>1 / 13</strong></td></tr>
+</tbody>
+</table>
+</div>
+<p>13 对中只有 1 对高于旧门槛。该结果不能换算成预测准确率。完整的 Protein L 域内比较包含 395 对容量不同的样本。</p>
+
+<h2 id="limits">已知缺陷与下一版要做的事</h2>
+<p>下面每一条都是本版没有解决的问题，按影响排序。前四条影响结论的强度，后四条影响可信度。</p>
+<div class="table-scroll">
+<table>
+<thead><tr><th>缺陷</th><th>现状</th><th>后果</th><th>下一版</th></tr></thead>
+<tbody>
+<tr><td>Gln 用假设倍数而不用实测</td><td>统一取 Asn 的 10 倍</td><td>M1 对 Gln 不提供独立信息；而 Robinson 2004 的 Gln 五肽实测表就在参考文献里<sup class="cite"><a href="#r2">2</a></sup></td><td>接入实测表，glutarimide 六元环的邻位依赖与 Asn 分开</td></tr>
+<tr><td>Asp 借用 Asn 的半衰期</td><td>相同邻居直接借用</td><td>蛋白 G 与蛋白 L 上分数的主要变化都由这一项产生，而它没有任何独立核对</td><td>改用 Asp 自己的 pH–速率数据<sup class="cite"><a href="#r11">11</a>,<a href="#r12">12</a></sup>，并在 Lu 异构化面板上单独验证</td></tr>
+<tr><td>化学先验仍取算术平均的最大值</td><td>另有 M1 速率和诊断，协调器仍用均分</td><td>与<a href="#mean">式 (5)</a>不一致；序数档没有速率，无法直接并入 Λ</td><td>并列报告各模块和覆盖率，保留各自证据等级</td></tr>
+<tr><td>结构项常数未标定</td><td>式 (3) 六个常数为操作化，式 (4) 截断了原模型</td><td>未标定项与已标定的五肽表权重相当</td><td>在 Delmar 的坐标特征上做敏感性分析与重标定，报告 bootstrap 区间</td></tr>
+<tr><td>M2 的主体依据未核一级文献</td><td>Noll 等的相对速率经转述引用，Piszkiewicz 等只核题录<sup class="cite"><a href="#r13">13</a>,<a href="#r10">10</a></sup></td><td>M2 近半数规则的一级来源未经本仓库验证</td><td>逐表复核后再保留这些规则，否则降级为“待核”</td></tr>
+<tr><td>M2/M3/M4 无位点级验证</td><td>本地无位点分辨数据；M3 在卵清蛋白上 AUC = 0.50</td><td>三个模块是机制清单，不是排序器</td><td>优先补高 pH 断裂的位点分辨碎片表</td></tr>
+<tr><td>突变重算混入折叠热力学</td><td>用 Chothia 埋藏能改动力学半衰期<sup class="cite"><a href="#r25">25</a></sup></td><td>隐含“保护正比于去折叠平衡”（EX2）且换算系数取 1，两条都未论证</td><td>写明假设并给出敏感性，或在强碱部分去折叠的条件下停用该项</td></tr>
+<tr><td>不做温度校正</td><td>除两个胱氨酸速率点外不随温度重标</td><td>五肽表在 37 °C，柱清洗常在室温，这是一个已知且可算的偏差</td><td>用已发表的脱酰胺活化能做 Arrhenius 校正，标注外推区间</td></tr>
+</tbody>
+</table>
+</div>
+
+<h2 id="conclusion">结论</h2>
+<p>把本文的证据按强度排开，可以读出四件事。</p>
+<p><strong>一、M1 有部分位点排序证据。</strong>Lu 全面板 AUC 为 0.792，有报告的抗体子集为 0.807。Delmar 为 0.846，NGOME 上相对基线的增益仍不确定。</p>
+<p><strong>二、均分与速率和给出不同次序。</strong>14 条配基的 91 对中有 34 对反序。均分仍是当前模块输出，速率和仅供诊断。</p>
+<p><strong>三、覆盖会影响合并分数。</strong>在 14 条配基上，组成对 M4、M2 的样本内拟合 R² 分别为 1.000 和 0.946。该数值不衡量预测功能的能力。</p>
+<p><strong>四、配基功能需要独立证据。</strong>Protein L 的同域结果高度集中于一个结构域。合成 CH1 面板的最高分与保留率方向相反。已知 Protein A 对照能回放部分方向，还无法证明从天然序列盲推成功。</p>
+<p>当前结果适用于审计化学覆盖和回顾性比较。整链耐碱保留率、跨家族准确率以及生成参数的有效性均未得到验证。</p>
+<div class="note">商品化配基中序列未公开的，不进入这套分数。规则与系数写在带摘要校验的声明里。本文的容量和保留率只用来核对方向，不回写半衰期、档或结构因子。本版新增的诊断与统计由 <code>datasets/alkaliprotein/audit_scale_diagnostics.py</code> 产出，结果写入 <code>outputs/alkaliprotein/scale-diagnostics/diagnostics.json</code>。</div>
+
+
+<h2 id="refs">参考文献</h2>
+<ol class="refs">
+<li id="r1">Robinson, N. E. &amp; Robinson, A. B. Molecular clocks. <em>Proc. Natl Acad. Sci. USA</em> <strong>98</strong>, 944–949 (2001). <a href="https://doi.org/10.1073/pnas.98.3.944">https://doi.org/10.1073/pnas.98.3.944</a></li>
+<li id="r2">Robinson, N. E. et al. Structure-dependent nonenzymatic deamidation of glutaminyl and asparaginyl pentapeptides. <em>J. Pept. Res.</em> <strong>63</strong>, 426–436 (2004). <a href="https://doi.org/10.1111/j.1399-3011.2004.00151.x">https://doi.org/10.1111/j.1399-3011.2004.00151.x</a></li>
+<li id="r3">Patel, K. &amp; Borchardt, R. T. Chemical pathways of peptide degradation. II. Kinetics of deamidation of an asparaginyl residue in a model hexapeptide. <em>Pharm. Res.</em> <strong>7</strong>, 703–711 (1990). <a href="https://doi.org/10.1023/A:1015807303766">https://doi.org/10.1023/A:1015807303766</a></li>
+<li id="r4">Geiger, T. &amp; Clarke, S. Deamidation, isomerization, and racemization at asparaginyl and aspartyl residues in peptides. <em>J. Biol. Chem.</em> <strong>262</strong>, 785–794 (1987). <a href="https://doi.org/10.1016/S0021-9258(19)75855-4">https://doi.org/10.1016/S0021-9258(19)75855-4</a></li>
+<li id="r5">Robinson, N. E. &amp; Robinson, A. B. Prediction of protein deamidation rates from primary and three-dimensional structure. <em>Proc. Natl Acad. Sci. USA</em> <strong>98</strong>, 4367–4372 (2001). <a href="https://doi.org/10.1073/pnas.071066498">https://doi.org/10.1073/pnas.071066498</a></li>
+<li id="r6">Sydow, J. F. et al. Structure-based prediction of asparagine and aspartate degradation sites in antibody variable regions. <em>PLoS ONE</em> <strong>9</strong>, e100736 (2014). <a href="https://doi.org/10.1371/journal.pone.0100736">https://doi.org/10.1371/journal.pone.0100736</a></li>
+<li id="r7">Tyler-Cross, R. &amp; Schirch, V. Effects of amino acid sequence, buffers, and ionic strength on the rate and mechanism of deamidation of asparagine residues in small peptides. <em>J. Biol. Chem.</em> <strong>266</strong>, 22549–22556 (1991). <a href="https://doi.org/10.1016/S0021-9258(18)54607-X">https://doi.org/10.1016/S0021-9258(18)54607-X</a></li>
+<li id="r8">Tarelli, E. &amp; Corran, P. H. Ammonia cleaves polypeptides at asparagine proline bonds. <em>J. Pept. Res.</em> <strong>62</strong>, 245–251 (2003). <a href="https://doi.org/10.1046/j.1399-3011.2003.00089.x">https://doi.org/10.1046/j.1399-3011.2003.00089.x</a></li>
+<li id="r9">Li, N. et al. Factors affecting cleavage at aspartic residues in model decapeptides. <em>J. Pharm. Biomed. Anal.</em> <strong>50</strong>, 73–78 (2009). <a href="https://doi.org/10.1016/j.jpba.2009.03.020">https://doi.org/10.1016/j.jpba.2009.03.020</a></li>
+<li id="r10">Piszkiewicz, D., Landon, M. &amp; Smith, E. L. Anomalous cleavage of aspartyl-proline peptide bonds during amino acid sequence determinations. <em>Biochem. Biophys. Res. Commun.</em> <strong>40</strong>, 1173–1178 (1970). <a href="https://doi.org/10.1016/0006-291X(70)90918-6">https://doi.org/10.1016/0006-291X(70)90918-6</a></li>
+<li id="r11">Oliyai, C. &amp; Borchardt, R. T. Chemical pathways of peptide degradation. IV. Pathways, kinetics, and mechanism of degradation of an aspartyl residue in a model hexapeptide. <em>Pharm. Res.</em> <strong>10</strong>, 95–102 (1993). <a href="https://doi.org/10.1023/A:1018981231468">https://doi.org/10.1023/A:1018981231468</a></li>
+<li id="r12">Oliyai, C. &amp; Borchardt, R. T. Chemical pathways of peptide degradation. VI. Effect of the primary sequence on the pathways of degradation of aspartyl residues in model hexapeptides. <em>Pharm. Res.</em> <strong>11</strong>, 751–758 (1994). <a href="https://doi.org/10.1023/A:1018944800691">https://doi.org/10.1023/A:1018944800691</a></li>
+<li id="r13">Noll, B. W., Jarboe, C. J. &amp; Hass, L. F. Kinetic studies on the alkali-catalyzed hydrolysis and epimerization of model alkyl and hydroxyalkyl di- and tripeptides. <em>Biochemistry</em> <strong>13</strong>, 5164–5169 (1974). <a href="https://doi.org/10.1021/bi00722a018">https://doi.org/10.1021/bi00722a018</a></li>
+<li id="r14">Vlasak, J. &amp; Ionescu, R. Fragmentation of monoclonal antibodies. <em>mAbs</em> <strong>3</strong>, 253–263 (2011). <a href="https://doi.org/10.4161/mabs.3.3.15608">https://doi.org/10.4161/mabs.3.3.15608</a></li>
+<li id="r15">Córdoba, A. J., Shyong, B.-J., Breen, D. &amp; Harris, R. J. Non-enzymatic hinge region fragmentation of antibodies in solution. <em>J. Chromatogr. B</em> <strong>818</strong>, 115–121 (2005). <a href="https://doi.org/10.1016/j.jchromb.2004.12.033">https://doi.org/10.1016/j.jchromb.2004.12.033</a></li>
+<li id="r16">Cohen, S. L., Price, C. &amp; Vlasak, J. β-Elimination and peptide bond hydrolysis: two distinct mechanisms of human IgG1 hinge fragmentation upon storage. <em>J. Am. Chem. Soc.</em> <strong>129</strong>, 6976–6977 (2007). <a href="https://doi.org/10.1021/ja0705994">https://doi.org/10.1021/ja0705994</a></li>
+<li id="r17">Volkin, D. B. &amp; Klibanov, A. M. Thermal destruction processes in proteins involving cystine residues. <em>J. Biol. Chem.</em> <strong>262</strong>, 2945–2950 (1987). <a href="https://doi.org/10.1016/S0021-9258(18)61451-6">https://doi.org/10.1016/S0021-9258(18)61451-6</a></li>
+<li id="r18">Florence, T. M. Degradation of protein disulphide bonds in dilute alkali. <em>Biochem. J.</em> <strong>189</strong>, 507–520 (1980). <a href="https://doi.org/10.1042/bj1890507">https://doi.org/10.1042/bj1890507</a></li>
+<li id="r19">Whitaker, J. R. &amp; Feeney, R. E. Chemical and physical modification of proteins by the hydroxide ion. <em>CRC Crit. Rev. Food Sci. Nutr.</em> <strong>19</strong>, 173–212 (1983). <a href="https://doi.org/10.1080/10408398309527375">https://doi.org/10.1080/10408398309527375</a></li>
+<li id="r20">Friedman, M. Chemistry, biochemistry, nutrition, and microbiology of lysinoalanine, lanthionine, and histidinoalanine in food and other proteins. <em>J. Agric. Food Chem.</em> <strong>47</strong>, 1295–1319 (1999). <a href="https://doi.org/10.1021/jf981000+">https://doi.org/10.1021/jf981000+</a></li>
+<li id="r21">Nashef, A. S. et al. Effects of alkali on proteins. Disulfides and their products. <em>J. Agric. Food Chem.</em> <strong>25</strong>, 245–251 (1977). <a href="https://doi.org/10.1021/jf60210a020">https://doi.org/10.1021/jf60210a020</a></li>
+<li id="r22">Grassi, L. &amp; Cabrele, C. Susceptibility of protein therapeutics to spontaneous chemical modifications by oxidation, cyclization, and elimination reactions. <em>Amino Acids</em> <strong>51</strong>, 1409–1431 (2019). <a href="https://doi.org/10.1007/s00726-019-02787-2">https://doi.org/10.1007/s00726-019-02787-2</a></li>
+<li id="r23">Li, S., Schöneich, C. &amp; Borchardt, R. T. Chemical instability of protein pharmaceuticals: mechanisms of oxidation and strategies for stabilization. <em>Biotechnol. Bioeng.</em> <strong>48</strong>, 490–500 (1995). <a href="https://doi.org/10.1002/bit.260480511">https://doi.org/10.1002/bit.260480511</a></li>
+<li id="r24">Torosantucci, R., Schöneich, C. &amp; Jiskoot, W. Oxidation of therapeutic proteins and peptides: structural and biological consequences. <em>Pharm. Res.</em> <strong>31</strong>, 541–553 (2014). <a href="https://doi.org/10.1007/s11095-013-1199-9">https://doi.org/10.1007/s11095-013-1199-9</a></li>
+<li id="r25">Chothia, C. Hydrophobic bonding and accessible surface area in proteins. <em>Nature</em> <strong>248</strong>, 338–339 (1974). <a href="https://doi.org/10.1038/248338a0">https://doi.org/10.1038/248338a0</a></li>
+<li id="r26">Patel, K. &amp; Borchardt, R. T. Chemical pathways of peptide degradation. III. Effect of primary sequence on the pathways of deamidation of asparaginyl residues in hexapeptides. <em>Pharm. Res.</em> <strong>7</strong>, 787–793 (1990). <a href="https://doi.org/10.1023/A:1015999012852">https://doi.org/10.1023/A:1015999012852</a></li>
+<li id="r27">Dauparas, J. et al. Robust deep learning-based protein sequence design using ProteinMPNN. <em>Science</em> <strong>378</strong>, 49–56 (2022). <a href="https://doi.org/10.1126/science.add2187">https://doi.org/10.1126/science.add2187</a></li>
+<li id="r28">Ertelt, M., Schlegel, P., Beining, M., Kaysser, L., Meiler, J. &amp; Schoeder, C. T. HyperMPNN — a general strategy to design thermostable proteins learned from hyperthermophiles. <em>bioRxiv</em> 2024.11.26.625397 (2024). <a href="https://doi.org/10.1101/2024.11.26.625397">https://doi.org/10.1101/2024.11.26.625397</a></li>
+<li id="r29">Lee, A. L., Seamann, A., Chung, G., Zhao, C., Maddamsetti, R. &amp; Khare, S. D. HaloMPNN: retraining ProteinMPNN on halophilic proteomes for salt-tolerant enzyme design. <em>bioRxiv</em> (2026). <a href="https://doi.org/10.64898/2026.08.02.742362">https://doi.org/10.64898/2026.08.02.742362</a></li>
+<li id="r30">Dillon, L., Maiwald, A. &amp; Crook, O. M. Decoding the physicochemical basis of taxonomy preferences in protein design models. <em>bioRxiv</em> 2025.10.21.683350 (2025). <a href="https://doi.org/10.1101/2025.10.21.683350">https://doi.org/10.1101/2025.10.21.683350</a></li>
+<li id="r31">Xiong, J., Gaur, I., Lukarska, M., Nisonoff, H., Oltrogge, L. M., Savage, D. F. &amp; Listgarten, J. ProteinGuide: on-the-fly property guidance for protein sequence generative models. <em>arXiv</em>:2505.04823 (2025). <a href="https://arxiv.org/abs/2505.04823">https://arxiv.org/abs/2505.04823</a></li>
+<li id="r32">Wang, C. et al. Fine-tuning discrete diffusion models via reward optimization with applications to DNA and protein design. <em>Proc. ICLR</em> (2025). <a href="https://proceedings.iclr.cc/paper_files/paper/2025/file/771e09dd204ea339da0d8114c48afd21-Paper-Conference.pdf">ICLR 论文集</a></li>
+<li id="r33">Plug-and-play guidance for discrete diffusion models via gradient-informed logit correction. <em>arXiv</em>:2606.06303 (2026). <a href="https://arxiv.org/abs/2606.06303">https://arxiv.org/abs/2606.06303</a></li>
+<li id="r34">Tang, S. et al. PepTune: de novo generation of therapeutic peptides with multi-objective-guided discrete diffusion. <em>Proc. ICML</em> <strong>267</strong> (2025). <a href="https://proceedings.mlr.press/v267/tang25n.html">https://proceedings.mlr.press/v267/tang25n.html</a></li>
+<li id="r35">Jia, L. &amp; Sun, Y. Protein asparagine deamidation prediction based on structures with machine learning methods. <em>PLoS ONE</em> <strong>12</strong>, e0181347 (2017). <a href="https://doi.org/10.1371/journal.pone.0181347">https://doi.org/10.1371/journal.pone.0181347</a></li>
+<li id="r36">Lorenzo, J. R., Alonso, L. G. &amp; Sánchez, I. E. Prediction of spontaneous protein deamidation from sequence-derived secondary structure and intrinsic disorder. <em>PLoS ONE</em> <strong>10</strong>, e0145186 (2015). <a href="https://doi.org/10.1371/journal.pone.0145186">https://doi.org/10.1371/journal.pone.0145186</a></li>
+<li id="r37">Ertelt, M. et al. Combining machine learning with structure-based protein design to predict and engineer post-translational modifications of proteins. <em>PLoS Comput. Biol.</em> <strong>20</strong>, e1011939 (2024). <a href="https://doi.org/10.1371/journal.pcbi.1011939">https://doi.org/10.1371/journal.pcbi.1011939</a></li>
+<li id="r38">Meda, R. S., Doshi, J., Iyer, E., Shastry, S. &amp; Mysore, V. P. Aiki-GeNano: multi-stage preference optimization for generative design of developable nanobodies. <em>bioRxiv</em> (2026). <a href="https://doi.org/10.64898/2026.04.28.721526">https://doi.org/10.64898/2026.04.28.721526</a></li>
+<li id="r39">Linhult, M. et al. Improving the tolerance of a protein A analogue to repeated alkaline exposures using a bypass mutagenesis approach. <em>Proteins</em> <strong>55</strong>, 407–416 (2004). <a href="https://doi.org/10.1002/prot.10616">https://doi.org/10.1002/prot.10616</a></li>
+<li id="r40">Kang, L. et al. AI-enabled alkaline-resistant evolution of protein to apply in mass production. <em>eLife</em> <strong>13</strong>, RP102788 (2025). <a href="https://doi.org/10.7554/eLife.102788">https://doi.org/10.7554/eLife.102788</a></li>
+<li id="r41">Gado, J. E. et al. Machine learning prediction of enzyme optimum pH. <em>Nat. Mach. Intell.</em> <strong>7</strong>, 662–672 (2025). <a href="https://doi.org/10.1038/s42256-025-01026-6">https://doi.org/10.1038/s42256-025-01026-6</a></li>
+<li id="r42">Gülich, S., Linhult, M., Ståhl, S. &amp; Hober, S. Engineering streptococcal protein G for increased alkaline stability. <em>Protein Eng.</em> <strong>15</strong>, 835–842 (2002). <a href="https://doi.org/10.1093/protein/15.10.835">https://doi.org/10.1093/protein/15.10.835</a></li>
+<li id="r43">Yoshida, S. et al. Rational design and engineering of protein A to obtain the controlled elution profile in monoclonal antibody purification. <em>Chem-Bio Informatics Journal</em> <strong>12</strong>, 1 (2012). <a href="https://www.jstage.jst.go.jp/article/cbij/12/0/12_0_1/_article">https://www.jstage.jst.go.jp/article/cbij/12/0/12_0_1/_article</a></li>
+<li id="r44">US 2024/0391984 A1. 表 2、4、6、8：蛋白 L 结构域在 0.1 M NaOH、100 个循环后的剩余结合容量。</li>
+<li id="r45">US 2025/0059258 A1. TPR 支架 CH1 结合配基，0.1 M NaOH、24 小时后的结合响应。</li>
+<li id="r46">US 2026/0200997 A1. 三螺旋合成配基，0.25 M NaOH、8 小时后的结合响应。</li>
+<li id="r47">Lu, X. et al. Deamidation and isomerization liability analysis of 131 clinical-stage antibodies. <em>mAbs</em> <strong>11</strong>, 45–57 (2019). <a href="https://doi.org/10.1080/19420862.2018.1548233">https://doi.org/10.1080/19420862.2018.1548233</a></li>
+<li id="r48">Delmar, J. A. et al. Machine learning enables accurate prediction of asparagine deamidation probability and rate. <em>Mol. Ther. Methods Clin. Dev.</em> <strong>15</strong>, 264–274 (2019). <a href="https://doi.org/10.1016/j.omtm.2019.09.008">https://doi.org/10.1016/j.omtm.2019.09.008</a></li>
+<li id="r49">Yamasaki, M., Takahashi, N. &amp; Hirose, M. Crystal structure of S-ovalbumin as a non-loop-inserted thermostabilized serpin form. <em>J. Biol. Chem.</em> <strong>278</strong>, 35524–35530 (2003). <a href="https://doi.org/10.1074/jbc.M305926200">https://doi.org/10.1074/jbc.M305926200</a></li>
+<li id="r50">Niu, B. et al. The accurate prediction of antibody deamidations by combining high-throughput automated peptide mapping and protein language model-based deep learning. <em>Antibodies</em> <strong>13</strong>, 74 (2024). <a href="https://doi.org/10.3390/antib13030074">https://doi.org/10.3390/antib13030074</a></li>
+</ol>
+</main>
+</div>
+<p class="footer">碱敏分方法说明 · 2026-12-11 修订 · 图 1–6、图 11 由式 (1)–(5) 与现行规则算出 · 图 7–10 用同一套规则画在已发表配基的序列和坐标上，容量数字来自文献 42、44–46 · 位点级 AUC、置信区间与置换检验来自文献 36、47、48、50 的公开数据，由 <code>audit_scale_diagnostics.py</code> 复算</p>
+</body>
+</html>

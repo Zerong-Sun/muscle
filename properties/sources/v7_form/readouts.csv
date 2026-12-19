@@ -1,0 +1,738 @@
+pmcid,material,arm,ph,temperature_c,duration_h,channel,endpoint,method,raw_value,value,unit,denominator,locator,linkage,quality
+PMC8811765,bsAb1,negative control,,,,chemical,HC1-E1-pyrE,tryptic LC-MS/MS,3.6,3.6,%,modified + unmodified peptide peaks,Table 3 row 3 / negative control,same_arm,reported
+PMC8811765,bsAb1,negative control,,,,chemical,HC2-Q1-pyrE,tryptic LC-MS/MS,98.1,98.1,%,modified + unmodified peptide peaks,Table 3 row 4 / negative control,same_arm,reported
+PMC8811765,bsAb1,negative control,,,,chemical,LC2-N25-deam,tryptic LC-MS/MS,0.4,0.4,%,modified + unmodified peptide peaks,Table 3 row 5 / negative control,same_arm,reported
+PMC8811765,bsAb1,negative control,,,,chemical,HC2-N52/N54/N59-deam,tryptic LC-MS/MS,0.3,0.3,%,modified + unmodified peptide peaks,Table 3 row 6 / negative control,same_arm,reported
+PMC8811765,bsAb1,negative control,,,,chemical,HC1-N84-deam,tryptic LC-MS/MS,0.3,0.3,%,modified + unmodified peptide peaks,Table 3 row 7 / negative control,same_arm,reported
+PMC8811765,bsAb1,negative control,,,,chemical,HC1’LC2-N165’152-deam,tryptic LC-MS/MS,2.0,2.0,%,modified + unmodified peptide peaks,Table 3 row 8 / negative control,same_arm,reported
+PMC8811765,bsAb1,negative control,,,,chemical,HC1’HC2-N390/395’N400/405-deam,tryptic LC-MS/MS,0.3,0.3,%,modified + unmodified peptide peaks,Table 3 row 9 / negative control,same_arm,reported
+PMC8811765,bsAb1,negative control,,,,chemical,HC1’HC2-N390/395’N400/405-suc,tryptic LC-MS/MS,1.8,1.8,%,modified + unmodified peptide peaks,Table 3 row 10 / negative control,same_arm,reported
+PMC8811765,bsAb1,negative control,,,,chemical,HC2-D106-iso,tryptic LC-MS/MS,3.2,3.2,%,modified + unmodified peptide peaks,Table 3 row 11 / negative control,same_arm,reported
+PMC8811765,bsAb1,negative control,,,,chemical,LC2-D50-iso,tryptic LC-MS/MS,0.2,0.2,%,modified + unmodified peptide peaks,Table 3 row 12 / negative control,same_arm,reported
+PMC8811765,bsAb1,negative control,,,,chemical,LC2-D50-suc,tryptic LC-MS/MS,1.6,1.6,%,modified + unmodified peptide peaks,Table 3 row 13 / negative control,same_arm,reported
+PMC8811765,bsAb1,negative control,,,,chemical,HC1-D405/407-iso,tryptic LC-MS/MS,0.9,0.9,%,modified + unmodified peptide peaks,Table 3 row 14 / negative control,same_arm,reported
+PMC8811765,bsAb1,negative control,,,,chemical,HC2-D415/417-iso,tryptic LC-MS/MS,0.9,0.9,%,modified + unmodified peptide peaks,Table 3 row 15 / negative control,same_arm,reported
+PMC8811765,bsAb1,negative control,,,,chemical,HC2-M124-ox,tryptic LC-MS/MS,2.2,2.2,%,modified + unmodified peptide peaks,Table 3 row 16 / negative control,same_arm,reported
+PMC8811765,bsAb1,negative control,,,,chemical,HC1’HC2-M258’M268-ox,tryptic LC-MS/MS,1.2,1.2,%,modified + unmodified peptide peaks,Table 3 row 17 / negative control,same_arm,reported
+PMC8811765,bsAb1,negative control,,,,chemical,HC1’HC2-M434’M444-ox,tryptic LC-MS/MS,0.7,0.7,%,modified + unmodified peptide peaks,Table 3 row 18 / negative control,same_arm,reported
+PMC8811765,bsAb1,negative control,,,,chemical,HC1-K65-gly,tryptic LC-MS/MS,0.7,0.7,%,modified + unmodified peptide peaks,Table 3 row 19 / negative control,same_arm,reported
+PMC8811765,bsAb1,negative control,,,,chemical,HC1-K98-gly,tryptic LC-MS/MS,2.0,2.0,%,modified + unmodified peptide peaks,Table 3 row 20 / negative control,same_arm,reported
+PMC8811765,bsAb1,negative control,,,,chemical,HC1-K252-gly,tryptic LC-MS/MS,0.2,0.2,%,modified + unmodified peptide peaks,Table 3 row 21 / negative control,same_arm,reported
+PMC8811765,bsAb1,negative control,,,,chemical,LC1-K107-gly,tryptic LC-MS/MS,0.2,0.2,%,modified + unmodified peptide peaks,Table 3 row 22 / negative control,same_arm,reported
+PMC8811765,bsAb1,negative control,,,,function,target_1_neutralization,cell-based potency,103,103.0,%,starting material = 100%,Table 4 row 2 col 2,same_arm,reported
+PMC8811765,bsAb1,negative control,,,,function,target_2_neutralization,cell-based potency,111,111.0,%,starting material = 100%,Table 4 row 2 col 3,same_arm,reported
+PMC8811765,bsAb1,negative control,,,,physical,HMW2,SEC-UV,0.0,0.0,%,integrated SEC area,Table S1 p2 / negative control / HMW2,same_arm,reported
+PMC8811765,bsAb1,negative control,,,,physical,HMW1,SEC-UV,1.3,1.3,%,integrated SEC area,Table S1 p2 / negative control / HMW1,same_arm,reported
+PMC8811765,bsAb1,negative control,,,,physical,Main Peak,SEC-UV,97.9,97.9,%,integrated SEC area,Table S1 p2 / negative control / Main Peak,same_arm,reported
+PMC8811765,bsAb1,negative control,,,,physical,LMW1,SEC-UV,0.6,0.6,%,integrated SEC area,Table S1 p2 / negative control / LMW1,same_arm,reported
+PMC8811765,bsAb1,negative control,,,,physical,LMW2,SEC-UV,0.1,0.1,%,integrated SEC area,Table S1 p2 / negative control / LMW2,same_arm,reported
+PMC8811765,bsAb1,thermal stress,,40,672,chemical,HC1-E1-pyrE,tryptic LC-MS/MS,5.0,5.0,%,modified + unmodified peptide peaks,Table 3 row 3 / thermal stress,same_arm,reported
+PMC8811765,bsAb1,thermal stress,,40,672,chemical,HC2-Q1-pyrE,tryptic LC-MS/MS,99.8,99.8,%,modified + unmodified peptide peaks,Table 3 row 4 / thermal stress,same_arm,reported
+PMC8811765,bsAb1,thermal stress,,40,672,chemical,LC2-N25-deam,tryptic LC-MS/MS,0.9,0.9,%,modified + unmodified peptide peaks,Table 3 row 5 / thermal stress,same_arm,reported
+PMC8811765,bsAb1,thermal stress,,40,672,chemical,HC2-N52/N54/N59-deam,tryptic LC-MS/MS,1.5,1.5,%,modified + unmodified peptide peaks,Table 3 row 6 / thermal stress,same_arm,reported
+PMC8811765,bsAb1,thermal stress,,40,672,chemical,HC1-N84-deam,tryptic LC-MS/MS,0.4,0.4,%,modified + unmodified peptide peaks,Table 3 row 7 / thermal stress,same_arm,reported
+PMC8811765,bsAb1,thermal stress,,40,672,chemical,HC1’LC2-N165’152-deam,tryptic LC-MS/MS,3.3,3.3,%,modified + unmodified peptide peaks,Table 3 row 8 / thermal stress,same_arm,reported
+PMC8811765,bsAb1,thermal stress,,40,672,chemical,HC1’HC2-N390/395’N400/405-deam,tryptic LC-MS/MS,0.6,0.6,%,modified + unmodified peptide peaks,Table 3 row 9 / thermal stress,same_arm,reported
+PMC8811765,bsAb1,thermal stress,,40,672,chemical,HC1’HC2-N390/395’N400/405-suc,tryptic LC-MS/MS,2.0,2.0,%,modified + unmodified peptide peaks,Table 3 row 10 / thermal stress,same_arm,reported
+PMC8811765,bsAb1,thermal stress,,40,672,chemical,HC2-D106-iso,tryptic LC-MS/MS,16.1,16.1,%,modified + unmodified peptide peaks,Table 3 row 11 / thermal stress,same_arm,reported
+PMC8811765,bsAb1,thermal stress,,40,672,chemical,LC2-D50-iso,tryptic LC-MS/MS,2.3,2.3,%,modified + unmodified peptide peaks,Table 3 row 12 / thermal stress,same_arm,reported
+PMC8811765,bsAb1,thermal stress,,40,672,chemical,LC2-D50-suc,tryptic LC-MS/MS,4.3,4.3,%,modified + unmodified peptide peaks,Table 3 row 13 / thermal stress,same_arm,reported
+PMC8811765,bsAb1,thermal stress,,40,672,chemical,HC1-D405/407-iso,tryptic LC-MS/MS,0.8,0.8,%,modified + unmodified peptide peaks,Table 3 row 14 / thermal stress,same_arm,reported
+PMC8811765,bsAb1,thermal stress,,40,672,chemical,HC2-D415/417-iso,tryptic LC-MS/MS,0.7,0.7,%,modified + unmodified peptide peaks,Table 3 row 15 / thermal stress,same_arm,reported
+PMC8811765,bsAb1,thermal stress,,40,672,chemical,HC2-M124-ox,tryptic LC-MS/MS,4.1,4.1,%,modified + unmodified peptide peaks,Table 3 row 16 / thermal stress,same_arm,reported
+PMC8811765,bsAb1,thermal stress,,40,672,chemical,HC1’HC2-M258’M268-ox,tryptic LC-MS/MS,1.3,1.3,%,modified + unmodified peptide peaks,Table 3 row 17 / thermal stress,same_arm,reported
+PMC8811765,bsAb1,thermal stress,,40,672,chemical,HC1’HC2-M434’M444-ox,tryptic LC-MS/MS,0.8,0.8,%,modified + unmodified peptide peaks,Table 3 row 18 / thermal stress,same_arm,reported
+PMC8811765,bsAb1,thermal stress,,40,672,chemical,HC1-K65-gly,tryptic LC-MS/MS,n.q.,,%,modified + unmodified peptide peaks,Table 3 row 19 / thermal stress,same_arm,not_quantified
+PMC8811765,bsAb1,thermal stress,,40,672,chemical,HC1-K98-gly,tryptic LC-MS/MS,n.q.,,%,modified + unmodified peptide peaks,Table 3 row 20 / thermal stress,same_arm,not_quantified
+PMC8811765,bsAb1,thermal stress,,40,672,chemical,HC1-K252-gly,tryptic LC-MS/MS,n.q.,,%,modified + unmodified peptide peaks,Table 3 row 21 / thermal stress,same_arm,not_quantified
+PMC8811765,bsAb1,thermal stress,,40,672,chemical,LC1-K107-gly,tryptic LC-MS/MS,n.q.,,%,modified + unmodified peptide peaks,Table 3 row 22 / thermal stress,same_arm,not_quantified
+PMC8811765,bsAb1,thermal stress,,40,672,function,target_1_neutralization,cell-based potency,90,90.0,%,starting material = 100%,Table 4 row 3 col 2,same_arm,reported
+PMC8811765,bsAb1,thermal stress,,40,672,function,target_2_neutralization,cell-based potency,76,76.0,%,starting material = 100%,Table 4 row 3 col 3,same_arm,reported
+PMC8811765,bsAb1,thermal stress,,40,672,physical,HMW2,SEC-UV,0.1,0.1,%,integrated SEC area,Table S1 p2 / thermal stress / HMW2,same_arm,reported
+PMC8811765,bsAb1,thermal stress,,40,672,physical,HMW1,SEC-UV,2.4,2.4,%,integrated SEC area,Table S1 p2 / thermal stress / HMW1,same_arm,reported
+PMC8811765,bsAb1,thermal stress,,40,672,physical,Main Peak,SEC-UV,95.1,95.1,%,integrated SEC area,Table S1 p2 / thermal stress / Main Peak,same_arm,reported
+PMC8811765,bsAb1,thermal stress,,40,672,physical,LMW1,SEC-UV,1.7,1.7,%,integrated SEC area,Table S1 p2 / thermal stress / LMW1,same_arm,reported
+PMC8811765,bsAb1,thermal stress,,40,672,physical,LMW2,SEC-UV,0.6,0.6,%,integrated SEC area,Table S1 p2 / thermal stress / LMW2,same_arm,reported
+PMC8811765,bsAb1,physiological stress,7.4,37,336,chemical,HC1-E1-pyrE,tryptic LC-MS/MS,4.4,4.4,%,modified + unmodified peptide peaks,Table 3 row 3 / physiological stress,same_arm,reported
+PMC8811765,bsAb1,physiological stress,7.4,37,336,chemical,HC2-Q1-pyrE,tryptic LC-MS/MS,99.9,99.9,%,modified + unmodified peptide peaks,Table 3 row 4 / physiological stress,same_arm,reported
+PMC8811765,bsAb1,physiological stress,7.4,37,336,chemical,LC2-N25-deam,tryptic LC-MS/MS,0.6,0.6,%,modified + unmodified peptide peaks,Table 3 row 5 / physiological stress,same_arm,reported
+PMC8811765,bsAb1,physiological stress,7.4,37,336,chemical,HC2-N52/N54/N59-deam,tryptic LC-MS/MS,0.4,0.4,%,modified + unmodified peptide peaks,Table 3 row 6 / physiological stress,same_arm,reported
+PMC8811765,bsAb1,physiological stress,7.4,37,336,chemical,HC1-N84-deam,tryptic LC-MS/MS,0.5,0.5,%,modified + unmodified peptide peaks,Table 3 row 7 / physiological stress,same_arm,reported
+PMC8811765,bsAb1,physiological stress,7.4,37,336,chemical,HC1’LC2-N165’152-deam,tryptic LC-MS/MS,2.6,2.6,%,modified + unmodified peptide peaks,Table 3 row 8 / physiological stress,same_arm,reported
+PMC8811765,bsAb1,physiological stress,7.4,37,336,chemical,HC1’HC2-N390/395’N400/405-deam,tryptic LC-MS/MS,0.7,0.7,%,modified + unmodified peptide peaks,Table 3 row 9 / physiological stress,same_arm,reported
+PMC8811765,bsAb1,physiological stress,7.4,37,336,chemical,HC1’HC2-N390/395’N400/405-suc,tryptic LC-MS/MS,2.0,2.0,%,modified + unmodified peptide peaks,Table 3 row 10 / physiological stress,same_arm,reported
+PMC8811765,bsAb1,physiological stress,7.4,37,336,chemical,HC2-D106-iso,tryptic LC-MS/MS,7.7,7.7,%,modified + unmodified peptide peaks,Table 3 row 11 / physiological stress,same_arm,reported
+PMC8811765,bsAb1,physiological stress,7.4,37,336,chemical,LC2-D50-iso,tryptic LC-MS/MS,0.4,0.4,%,modified + unmodified peptide peaks,Table 3 row 12 / physiological stress,same_arm,reported
+PMC8811765,bsAb1,physiological stress,7.4,37,336,chemical,LC2-D50-suc,tryptic LC-MS/MS,1.5,1.5,%,modified + unmodified peptide peaks,Table 3 row 13 / physiological stress,same_arm,reported
+PMC8811765,bsAb1,physiological stress,7.4,37,336,chemical,HC1-D405/407-iso,tryptic LC-MS/MS,0.9,0.9,%,modified + unmodified peptide peaks,Table 3 row 14 / physiological stress,same_arm,reported
+PMC8811765,bsAb1,physiological stress,7.4,37,336,chemical,HC2-D415/417-iso,tryptic LC-MS/MS,0.8,0.8,%,modified + unmodified peptide peaks,Table 3 row 15 / physiological stress,same_arm,reported
+PMC8811765,bsAb1,physiological stress,7.4,37,336,chemical,HC2-M124-ox,tryptic LC-MS/MS,2.9,2.9,%,modified + unmodified peptide peaks,Table 3 row 16 / physiological stress,same_arm,reported
+PMC8811765,bsAb1,physiological stress,7.4,37,336,chemical,HC1’HC2-M258’M268-ox,tryptic LC-MS/MS,1.2,1.2,%,modified + unmodified peptide peaks,Table 3 row 17 / physiological stress,same_arm,reported
+PMC8811765,bsAb1,physiological stress,7.4,37,336,chemical,HC1’HC2-M434’M444-ox,tryptic LC-MS/MS,0.7,0.7,%,modified + unmodified peptide peaks,Table 3 row 18 / physiological stress,same_arm,reported
+PMC8811765,bsAb1,physiological stress,7.4,37,336,chemical,HC1-K65-gly,tryptic LC-MS/MS,n.q.,,%,modified + unmodified peptide peaks,Table 3 row 19 / physiological stress,same_arm,not_quantified
+PMC8811765,bsAb1,physiological stress,7.4,37,336,chemical,HC1-K98-gly,tryptic LC-MS/MS,n.q.,,%,modified + unmodified peptide peaks,Table 3 row 20 / physiological stress,same_arm,not_quantified
+PMC8811765,bsAb1,physiological stress,7.4,37,336,chemical,HC1-K252-gly,tryptic LC-MS/MS,n.q.,,%,modified + unmodified peptide peaks,Table 3 row 21 / physiological stress,same_arm,not_quantified
+PMC8811765,bsAb1,physiological stress,7.4,37,336,chemical,LC1-K107-gly,tryptic LC-MS/MS,n.q.,,%,modified + unmodified peptide peaks,Table 3 row 22 / physiological stress,same_arm,not_quantified
+PMC8811765,bsAb1,physiological stress,7.4,37,336,function,target_1_neutralization,cell-based potency,97,97.0,%,starting material = 100%,Table 4 row 4 col 2,same_arm,reported
+PMC8811765,bsAb1,physiological stress,7.4,37,336,function,target_2_neutralization,cell-based potency,91,91.0,%,starting material = 100%,Table 4 row 4 col 3,same_arm,reported
+PMC8811765,bsAb1,physiological stress,7.4,37,336,physical,HMW2,SEC-UV,0.0,0.0,%,integrated SEC area,Table S1 p2 / physiological stress / HMW2,same_arm,reported
+PMC8811765,bsAb1,physiological stress,7.4,37,336,physical,HMW1,SEC-UV,1.4,1.4,%,integrated SEC area,Table S1 p2 / physiological stress / HMW1,same_arm,reported
+PMC8811765,bsAb1,physiological stress,7.4,37,336,physical,Main Peak,SEC-UV,97.3,97.3,%,integrated SEC area,Table S1 p2 / physiological stress / Main Peak,same_arm,reported
+PMC8811765,bsAb1,physiological stress,7.4,37,336,physical,LMW1,SEC-UV,0.9,0.9,%,integrated SEC area,Table S1 p2 / physiological stress / LMW1,same_arm,reported
+PMC8811765,bsAb1,physiological stress,7.4,37,336,physical,LMW2,SEC-UV,0.2,0.2,%,integrated SEC area,Table S1 p2 / physiological stress / LMW2,same_arm,reported
+PMC8811765,bsAb1,low pH stress,4.0,25,120,chemical,HC1-E1-pyrE,tryptic LC-MS/MS,4.4,4.4,%,modified + unmodified peptide peaks,Table 3 row 3 / low pH stress,same_arm,reported
+PMC8811765,bsAb1,low pH stress,4.0,25,120,chemical,HC2-Q1-pyrE,tryptic LC-MS/MS,99.3,99.3,%,modified + unmodified peptide peaks,Table 3 row 4 / low pH stress,same_arm,reported
+PMC8811765,bsAb1,low pH stress,4.0,25,120,chemical,LC2-N25-deam,tryptic LC-MS/MS,0.5,0.5,%,modified + unmodified peptide peaks,Table 3 row 5 / low pH stress,same_arm,reported
+PMC8811765,bsAb1,low pH stress,4.0,25,120,chemical,HC2-N52/N54/N59-deam,tryptic LC-MS/MS,0.5,0.5,%,modified + unmodified peptide peaks,Table 3 row 6 / low pH stress,same_arm,reported
+PMC8811765,bsAb1,low pH stress,4.0,25,120,chemical,HC1-N84-deam,tryptic LC-MS/MS,0.3,0.3,%,modified + unmodified peptide peaks,Table 3 row 7 / low pH stress,same_arm,reported
+PMC8811765,bsAb1,low pH stress,4.0,25,120,chemical,HC1’LC2-N165’152-deam,tryptic LC-MS/MS,2.6,2.6,%,modified + unmodified peptide peaks,Table 3 row 8 / low pH stress,same_arm,reported
+PMC8811765,bsAb1,low pH stress,4.0,25,120,chemical,HC1’HC2-N390/395’N400/405-deam,tryptic LC-MS/MS,0.3,0.3,%,modified + unmodified peptide peaks,Table 3 row 9 / low pH stress,same_arm,reported
+PMC8811765,bsAb1,low pH stress,4.0,25,120,chemical,HC1’HC2-N390/395’N400/405-suc,tryptic LC-MS/MS,1.8,1.8,%,modified + unmodified peptide peaks,Table 3 row 10 / low pH stress,same_arm,reported
+PMC8811765,bsAb1,low pH stress,4.0,25,120,chemical,HC2-D106-iso,tryptic LC-MS/MS,3.7,3.7,%,modified + unmodified peptide peaks,Table 3 row 11 / low pH stress,same_arm,reported
+PMC8811765,bsAb1,low pH stress,4.0,25,120,chemical,LC2-D50-iso,tryptic LC-MS/MS,0.3,0.3,%,modified + unmodified peptide peaks,Table 3 row 12 / low pH stress,same_arm,reported
+PMC8811765,bsAb1,low pH stress,4.0,25,120,chemical,LC2-D50-suc,tryptic LC-MS/MS,1.5,1.5,%,modified + unmodified peptide peaks,Table 3 row 13 / low pH stress,same_arm,reported
+PMC8811765,bsAb1,low pH stress,4.0,25,120,chemical,HC1-D405/407-iso,tryptic LC-MS/MS,0.8,0.8,%,modified + unmodified peptide peaks,Table 3 row 14 / low pH stress,same_arm,reported
+PMC8811765,bsAb1,low pH stress,4.0,25,120,chemical,HC2-D415/417-iso,tryptic LC-MS/MS,0.7,0.7,%,modified + unmodified peptide peaks,Table 3 row 15 / low pH stress,same_arm,reported
+PMC8811765,bsAb1,low pH stress,4.0,25,120,chemical,HC2-M124-ox,tryptic LC-MS/MS,2.8,2.8,%,modified + unmodified peptide peaks,Table 3 row 16 / low pH stress,same_arm,reported
+PMC8811765,bsAb1,low pH stress,4.0,25,120,chemical,HC1’HC2-M258’M268-ox,tryptic LC-MS/MS,1.2,1.2,%,modified + unmodified peptide peaks,Table 3 row 17 / low pH stress,same_arm,reported
+PMC8811765,bsAb1,low pH stress,4.0,25,120,chemical,HC1’HC2-M434’M444-ox,tryptic LC-MS/MS,0.7,0.7,%,modified + unmodified peptide peaks,Table 3 row 18 / low pH stress,same_arm,reported
+PMC8811765,bsAb1,low pH stress,4.0,25,120,chemical,HC1-K65-gly,tryptic LC-MS/MS,n.q.,,%,modified + unmodified peptide peaks,Table 3 row 19 / low pH stress,same_arm,not_quantified
+PMC8811765,bsAb1,low pH stress,4.0,25,120,chemical,HC1-K98-gly,tryptic LC-MS/MS,n.q.,,%,modified + unmodified peptide peaks,Table 3 row 20 / low pH stress,same_arm,not_quantified
+PMC8811765,bsAb1,low pH stress,4.0,25,120,chemical,HC1-K252-gly,tryptic LC-MS/MS,n.q.,,%,modified + unmodified peptide peaks,Table 3 row 21 / low pH stress,same_arm,not_quantified
+PMC8811765,bsAb1,low pH stress,4.0,25,120,chemical,LC1-K107-gly,tryptic LC-MS/MS,n.q.,,%,modified + unmodified peptide peaks,Table 3 row 22 / low pH stress,same_arm,not_quantified
+PMC8811765,bsAb1,low pH stress,4.0,25,120,function,target_1_neutralization,cell-based potency,106,106.0,%,starting material = 100%,Table 4 row 5 col 2,same_arm,reported
+PMC8811765,bsAb1,low pH stress,4.0,25,120,function,target_2_neutralization,cell-based potency,90,90.0,%,starting material = 100%,Table 4 row 5 col 3,same_arm,reported
+PMC8811765,bsAb1,low pH stress,4.0,25,120,physical,HMW2,SEC-UV,1.0,1.0,%,integrated SEC area,Table S1 p2 / low pH stress / HMW2,same_arm,reported
+PMC8811765,bsAb1,low pH stress,4.0,25,120,physical,HMW1,SEC-UV,0.7,0.7,%,integrated SEC area,Table S1 p2 / low pH stress / HMW1,same_arm,reported
+PMC8811765,bsAb1,low pH stress,4.0,25,120,physical,Main Peak,SEC-UV,97.0,97.0,%,integrated SEC area,Table S1 p2 / low pH stress / Main Peak,same_arm,reported
+PMC8811765,bsAb1,low pH stress,4.0,25,120,physical,LMW1,SEC-UV,1.0,1.0,%,integrated SEC area,Table S1 p2 / low pH stress / LMW1,same_arm,reported
+PMC8811765,bsAb1,low pH stress,4.0,25,120,physical,LMW2,SEC-UV,0.2,0.2,%,integrated SEC area,Table S1 p2 / low pH stress / LMW2,same_arm,reported
+PMC8811765,bsAb1,high pH + thermal stress,9.0,37,168,chemical,HC1-E1-pyrE,tryptic LC-MS/MS,5.7,5.7,%,modified + unmodified peptide peaks,Table 3 row 3 / high pH + thermal stress,same_arm,reported
+PMC8811765,bsAb1,high pH + thermal stress,9.0,37,168,chemical,HC2-Q1-pyrE,tryptic LC-MS/MS,98.6,98.6,%,modified + unmodified peptide peaks,Table 3 row 4 / high pH + thermal stress,same_arm,reported
+PMC8811765,bsAb1,high pH + thermal stress,9.0,37,168,chemical,LC2-N25-deam,tryptic LC-MS/MS,1.6,1.6,%,modified + unmodified peptide peaks,Table 3 row 5 / high pH + thermal stress,same_arm,reported
+PMC8811765,bsAb1,high pH + thermal stress,9.0,37,168,chemical,HC2-N52/N54/N59-deam,tryptic LC-MS/MS,0.6,0.6,%,modified + unmodified peptide peaks,Table 3 row 6 / high pH + thermal stress,same_arm,reported
+PMC8811765,bsAb1,high pH + thermal stress,9.0,37,168,chemical,HC1-N84-deam,tryptic LC-MS/MS,1.7,1.7,%,modified + unmodified peptide peaks,Table 3 row 7 / high pH + thermal stress,same_arm,reported
+PMC8811765,bsAb1,high pH + thermal stress,9.0,37,168,chemical,HC1’LC2-N165’152-deam,tryptic LC-MS/MS,4.5,4.5,%,modified + unmodified peptide peaks,Table 3 row 8 / high pH + thermal stress,same_arm,reported
+PMC8811765,bsAb1,high pH + thermal stress,9.0,37,168,chemical,HC1’HC2-N390/395’N400/405-deam,tryptic LC-MS/MS,10.2,10.2,%,modified + unmodified peptide peaks,Table 3 row 9 / high pH + thermal stress,same_arm,reported
+PMC8811765,bsAb1,high pH + thermal stress,9.0,37,168,chemical,HC1’HC2-N390/395’N400/405-suc,tryptic LC-MS/MS,2.9,2.9,%,modified + unmodified peptide peaks,Table 3 row 10 / high pH + thermal stress,same_arm,reported
+PMC8811765,bsAb1,high pH + thermal stress,9.0,37,168,chemical,HC2-D106-iso,tryptic LC-MS/MS,6.0,6.0,%,modified + unmodified peptide peaks,Table 3 row 11 / high pH + thermal stress,same_arm,reported
+PMC8811765,bsAb1,high pH + thermal stress,9.0,37,168,chemical,LC2-D50-iso,tryptic LC-MS/MS,0.3,0.3,%,modified + unmodified peptide peaks,Table 3 row 12 / high pH + thermal stress,same_arm,reported
+PMC8811765,bsAb1,high pH + thermal stress,9.0,37,168,chemical,LC2-D50-suc,tryptic LC-MS/MS,0.9,0.9,%,modified + unmodified peptide peaks,Table 3 row 13 / high pH + thermal stress,same_arm,reported
+PMC8811765,bsAb1,high pH + thermal stress,9.0,37,168,chemical,HC1-D405/407-iso,tryptic LC-MS/MS,3.8,3.8,%,modified + unmodified peptide peaks,Table 3 row 14 / high pH + thermal stress,same_arm,reported
+PMC8811765,bsAb1,high pH + thermal stress,9.0,37,168,chemical,HC2-D415/417-iso,tryptic LC-MS/MS,3.4,3.4,%,modified + unmodified peptide peaks,Table 3 row 15 / high pH + thermal stress,same_arm,reported
+PMC8811765,bsAb1,high pH + thermal stress,9.0,37,168,chemical,HC2-M124-ox,tryptic LC-MS/MS,5.4,5.4,%,modified + unmodified peptide peaks,Table 3 row 16 / high pH + thermal stress,same_arm,reported
+PMC8811765,bsAb1,high pH + thermal stress,9.0,37,168,chemical,HC1’HC2-M258’M268-ox,tryptic LC-MS/MS,1.2,1.2,%,modified + unmodified peptide peaks,Table 3 row 17 / high pH + thermal stress,same_arm,reported
+PMC8811765,bsAb1,high pH + thermal stress,9.0,37,168,chemical,HC1’HC2-M434’M444-ox,tryptic LC-MS/MS,0.7,0.7,%,modified + unmodified peptide peaks,Table 3 row 18 / high pH + thermal stress,same_arm,reported
+PMC8811765,bsAb1,high pH + thermal stress,9.0,37,168,chemical,HC1-K65-gly,tryptic LC-MS/MS,n.q.,,%,modified + unmodified peptide peaks,Table 3 row 19 / high pH + thermal stress,same_arm,not_quantified
+PMC8811765,bsAb1,high pH + thermal stress,9.0,37,168,chemical,HC1-K98-gly,tryptic LC-MS/MS,n.q.,,%,modified + unmodified peptide peaks,Table 3 row 20 / high pH + thermal stress,same_arm,not_quantified
+PMC8811765,bsAb1,high pH + thermal stress,9.0,37,168,chemical,HC1-K252-gly,tryptic LC-MS/MS,n.q.,,%,modified + unmodified peptide peaks,Table 3 row 21 / high pH + thermal stress,same_arm,not_quantified
+PMC8811765,bsAb1,high pH + thermal stress,9.0,37,168,chemical,LC1-K107-gly,tryptic LC-MS/MS,n.q.,,%,modified + unmodified peptide peaks,Table 3 row 22 / high pH + thermal stress,same_arm,not_quantified
+PMC8811765,bsAb1,high pH + thermal stress,9.0,37,168,function,target_1_neutralization,cell-based potency,101,101.0,%,starting material = 100%,Table 4 row 6 col 2,same_arm,reported
+PMC8811765,bsAb1,high pH + thermal stress,9.0,37,168,function,target_2_neutralization,cell-based potency,93,93.0,%,starting material = 100%,Table 4 row 6 col 3,same_arm,reported
+PMC8811765,bsAb1,high pH + thermal stress,9.0,37,168,physical,HMW2,SEC-UV,0.0,0.0,%,integrated SEC area,Table S1 p2 / high pH + thermal stress / HMW2,same_arm,reported
+PMC8811765,bsAb1,high pH + thermal stress,9.0,37,168,physical,HMW1,SEC-UV,1.8,1.8,%,integrated SEC area,Table S1 p2 / high pH + thermal stress / HMW1,same_arm,reported
+PMC8811765,bsAb1,high pH + thermal stress,9.0,37,168,physical,Main Peak,SEC-UV,96.5,96.5,%,integrated SEC area,Table S1 p2 / high pH + thermal stress / Main Peak,same_arm,reported
+PMC8811765,bsAb1,high pH + thermal stress,9.0,37,168,physical,LMW1,SEC-UV,1.2,1.2,%,integrated SEC area,Table S1 p2 / high pH + thermal stress / LMW1,same_arm,reported
+PMC8811765,bsAb1,high pH + thermal stress,9.0,37,168,physical,LMW2,SEC-UV,0.3,0.3,%,integrated SEC area,Table S1 p2 / high pH + thermal stress / LMW2,same_arm,reported
+PMC8811765,bsAb1,high pH stress,9.0,25,168,chemical,HC1-E1-pyrE,tryptic LC-MS/MS,4.2,4.2,%,modified + unmodified peptide peaks,Table 3 row 3 / high pH stress,same_arm,reported
+PMC8811765,bsAb1,high pH stress,9.0,25,168,chemical,HC2-Q1-pyrE,tryptic LC-MS/MS,98.3,98.3,%,modified + unmodified peptide peaks,Table 3 row 4 / high pH stress,same_arm,reported
+PMC8811765,bsAb1,high pH stress,9.0,25,168,chemical,LC2-N25-deam,tryptic LC-MS/MS,0.8,0.8,%,modified + unmodified peptide peaks,Table 3 row 5 / high pH stress,same_arm,reported
+PMC8811765,bsAb1,high pH stress,9.0,25,168,chemical,HC2-N52/N54/N59-deam,tryptic LC-MS/MS,0.4,0.4,%,modified + unmodified peptide peaks,Table 3 row 6 / high pH stress,same_arm,reported
+PMC8811765,bsAb1,high pH stress,9.0,25,168,chemical,HC1-N84-deam,tryptic LC-MS/MS,0.8,0.8,%,modified + unmodified peptide peaks,Table 3 row 7 / high pH stress,same_arm,reported
+PMC8811765,bsAb1,high pH stress,9.0,25,168,chemical,HC1’LC2-N165’152-deam,tryptic LC-MS/MS,3.2,3.2,%,modified + unmodified peptide peaks,Table 3 row 8 / high pH stress,same_arm,reported
+PMC8811765,bsAb1,high pH stress,9.0,25,168,chemical,HC1’HC2-N390/395’N400/405-deam,tryptic LC-MS/MS,3.6,3.6,%,modified + unmodified peptide peaks,Table 3 row 9 / high pH stress,same_arm,reported
+PMC8811765,bsAb1,high pH stress,9.0,25,168,chemical,HC1’HC2-N390/395’N400/405-suc,tryptic LC-MS/MS,2.1,2.1,%,modified + unmodified peptide peaks,Table 3 row 10 / high pH stress,same_arm,reported
+PMC8811765,bsAb1,high pH stress,9.0,25,168,chemical,HC2-D106-iso,tryptic LC-MS/MS,3.9,3.9,%,modified + unmodified peptide peaks,Table 3 row 11 / high pH stress,same_arm,reported
+PMC8811765,bsAb1,high pH stress,9.0,25,168,chemical,LC2-D50-iso,tryptic LC-MS/MS,0.2,0.2,%,modified + unmodified peptide peaks,Table 3 row 12 / high pH stress,same_arm,reported
+PMC8811765,bsAb1,high pH stress,9.0,25,168,chemical,LC2-D50-suc,tryptic LC-MS/MS,1.4,1.4,%,modified + unmodified peptide peaks,Table 3 row 13 / high pH stress,same_arm,reported
+PMC8811765,bsAb1,high pH stress,9.0,25,168,chemical,HC1-D405/407-iso,tryptic LC-MS/MS,1.8,1.8,%,modified + unmodified peptide peaks,Table 3 row 14 / high pH stress,same_arm,reported
+PMC8811765,bsAb1,high pH stress,9.0,25,168,chemical,HC2-D415/417-iso,tryptic LC-MS/MS,1.8,1.8,%,modified + unmodified peptide peaks,Table 3 row 15 / high pH stress,same_arm,reported
+PMC8811765,bsAb1,high pH stress,9.0,25,168,chemical,HC2-M124-ox,tryptic LC-MS/MS,4.9,4.9,%,modified + unmodified peptide peaks,Table 3 row 16 / high pH stress,same_arm,reported
+PMC8811765,bsAb1,high pH stress,9.0,25,168,chemical,HC1’HC2-M258’M268-ox,tryptic LC-MS/MS,1.1,1.1,%,modified + unmodified peptide peaks,Table 3 row 17 / high pH stress,same_arm,reported
+PMC8811765,bsAb1,high pH stress,9.0,25,168,chemical,HC1’HC2-M434’M444-ox,tryptic LC-MS/MS,0.6,0.6,%,modified + unmodified peptide peaks,Table 3 row 18 / high pH stress,same_arm,reported
+PMC8811765,bsAb1,high pH stress,9.0,25,168,chemical,HC1-K65-gly,tryptic LC-MS/MS,n.q.,,%,modified + unmodified peptide peaks,Table 3 row 19 / high pH stress,same_arm,not_quantified
+PMC8811765,bsAb1,high pH stress,9.0,25,168,chemical,HC1-K98-gly,tryptic LC-MS/MS,n.q.,,%,modified + unmodified peptide peaks,Table 3 row 20 / high pH stress,same_arm,not_quantified
+PMC8811765,bsAb1,high pH stress,9.0,25,168,chemical,HC1-K252-gly,tryptic LC-MS/MS,n.q.,,%,modified + unmodified peptide peaks,Table 3 row 21 / high pH stress,same_arm,not_quantified
+PMC8811765,bsAb1,high pH stress,9.0,25,168,chemical,LC1-K107-gly,tryptic LC-MS/MS,n.q.,,%,modified + unmodified peptide peaks,Table 3 row 22 / high pH stress,same_arm,not_quantified
+PMC8811765,bsAb1,high pH stress,9.0,25,168,function,target_1_neutralization,cell-based potency,99,99.0,%,starting material = 100%,Table 4 row 7 col 2,same_arm,reported
+PMC8811765,bsAb1,high pH stress,9.0,25,168,function,target_2_neutralization,cell-based potency,95,95.0,%,starting material = 100%,Table 4 row 7 col 3,same_arm,reported
+PMC8811765,bsAb1,high pH stress,9.0,25,168,physical,HMW2,SEC-UV,0.0,0.0,%,integrated SEC area,Table S1 p2 / high pH stress / HMW2,same_arm,reported
+PMC8811765,bsAb1,high pH stress,9.0,25,168,physical,HMW1,SEC-UV,1.5,1.5,%,integrated SEC area,Table S1 p2 / high pH stress / HMW1,same_arm,reported
+PMC8811765,bsAb1,high pH stress,9.0,25,168,physical,Main Peak,SEC-UV,97.6,97.6,%,integrated SEC area,Table S1 p2 / high pH stress / Main Peak,same_arm,reported
+PMC8811765,bsAb1,high pH stress,9.0,25,168,physical,LMW1,SEC-UV,0.7,0.7,%,integrated SEC area,Table S1 p2 / high pH stress / LMW1,same_arm,reported
+PMC8811765,bsAb1,high pH stress,9.0,25,168,physical,LMW2,SEC-UV,0.1,0.1,%,integrated SEC area,Table S1 p2 / high pH stress / LMW2,same_arm,reported
+PMC8811765,bsAb1,oxidative stress,,25,18,chemical,HC1-E1-pyrE,tryptic LC-MS/MS,3.8,3.8,%,modified + unmodified peptide peaks,Table 3 row 3 / oxidative stress,same_arm,reported
+PMC8811765,bsAb1,oxidative stress,,25,18,chemical,HC2-Q1-pyrE,tryptic LC-MS/MS,98.1,98.1,%,modified + unmodified peptide peaks,Table 3 row 4 / oxidative stress,same_arm,reported
+PMC8811765,bsAb1,oxidative stress,,25,18,chemical,LC2-N25-deam,tryptic LC-MS/MS,0.5,0.5,%,modified + unmodified peptide peaks,Table 3 row 5 / oxidative stress,same_arm,reported
+PMC8811765,bsAb1,oxidative stress,,25,18,chemical,HC2-N52/N54/N59-deam,tryptic LC-MS/MS,0.3,0.3,%,modified + unmodified peptide peaks,Table 3 row 6 / oxidative stress,same_arm,reported
+PMC8811765,bsAb1,oxidative stress,,25,18,chemical,HC1-N84-deam,tryptic LC-MS/MS,0.2,0.2,%,modified + unmodified peptide peaks,Table 3 row 7 / oxidative stress,same_arm,reported
+PMC8811765,bsAb1,oxidative stress,,25,18,chemical,HC1’LC2-N165’152-deam,tryptic LC-MS/MS,2.7,2.7,%,modified + unmodified peptide peaks,Table 3 row 8 / oxidative stress,same_arm,reported
+PMC8811765,bsAb1,oxidative stress,,25,18,chemical,HC1’HC2-N390/395’N400/405-deam,tryptic LC-MS/MS,0.3,0.3,%,modified + unmodified peptide peaks,Table 3 row 9 / oxidative stress,same_arm,reported
+PMC8811765,bsAb1,oxidative stress,,25,18,chemical,HC1’HC2-N390/395’N400/405-suc,tryptic LC-MS/MS,1.8,1.8,%,modified + unmodified peptide peaks,Table 3 row 10 / oxidative stress,same_arm,reported
+PMC8811765,bsAb1,oxidative stress,,25,18,chemical,HC2-D106-iso,tryptic LC-MS/MS,1.1,1.1,%,modified + unmodified peptide peaks,Table 3 row 11 / oxidative stress,same_arm,reported
+PMC8811765,bsAb1,oxidative stress,,25,18,chemical,LC2-D50-iso,tryptic LC-MS/MS,0.2,0.2,%,modified + unmodified peptide peaks,Table 3 row 12 / oxidative stress,same_arm,reported
+PMC8811765,bsAb1,oxidative stress,,25,18,chemical,LC2-D50-suc,tryptic LC-MS/MS,1.4,1.4,%,modified + unmodified peptide peaks,Table 3 row 13 / oxidative stress,same_arm,reported
+PMC8811765,bsAb1,oxidative stress,,25,18,chemical,HC1-D405/407-iso,tryptic LC-MS/MS,0.7,0.7,%,modified + unmodified peptide peaks,Table 3 row 14 / oxidative stress,same_arm,reported
+PMC8811765,bsAb1,oxidative stress,,25,18,chemical,HC2-D415/417-iso,tryptic LC-MS/MS,0.8,0.8,%,modified + unmodified peptide peaks,Table 3 row 15 / oxidative stress,same_arm,reported
+PMC8811765,bsAb1,oxidative stress,,25,18,chemical,HC2-M124-ox,tryptic LC-MS/MS,67.3,67.3,%,modified + unmodified peptide peaks,Table 3 row 16 / oxidative stress,same_arm,reported
+PMC8811765,bsAb1,oxidative stress,,25,18,chemical,HC1’HC2-M258’M268-ox,tryptic LC-MS/MS,22.6,22.6,%,modified + unmodified peptide peaks,Table 3 row 17 / oxidative stress,same_arm,reported
+PMC8811765,bsAb1,oxidative stress,,25,18,chemical,HC1’HC2-M434’M444-ox,tryptic LC-MS/MS,10.0,10.0,%,modified + unmodified peptide peaks,Table 3 row 18 / oxidative stress,same_arm,reported
+PMC8811765,bsAb1,oxidative stress,,25,18,chemical,HC1-K65-gly,tryptic LC-MS/MS,n.q.,,%,modified + unmodified peptide peaks,Table 3 row 19 / oxidative stress,same_arm,not_quantified
+PMC8811765,bsAb1,oxidative stress,,25,18,chemical,HC1-K98-gly,tryptic LC-MS/MS,n.q.,,%,modified + unmodified peptide peaks,Table 3 row 20 / oxidative stress,same_arm,not_quantified
+PMC8811765,bsAb1,oxidative stress,,25,18,chemical,HC1-K252-gly,tryptic LC-MS/MS,n.q.,,%,modified + unmodified peptide peaks,Table 3 row 21 / oxidative stress,same_arm,not_quantified
+PMC8811765,bsAb1,oxidative stress,,25,18,chemical,LC1-K107-gly,tryptic LC-MS/MS,n.q.,,%,modified + unmodified peptide peaks,Table 3 row 22 / oxidative stress,same_arm,not_quantified
+PMC8811765,bsAb1,oxidative stress,,25,18,function,target_1_neutralization,cell-based potency,95,95.0,%,starting material = 100%,Table 4 row 8 col 2,same_arm,reported
+PMC8811765,bsAb1,oxidative stress,,25,18,function,target_2_neutralization,cell-based potency,93,93.0,%,starting material = 100%,Table 4 row 8 col 3,same_arm,reported
+PMC8811765,bsAb1,oxidative stress,,25,18,physical,HMW2,SEC-UV,0.0,0.0,%,integrated SEC area,Table S1 p2 / oxidative stress / HMW2,same_arm,reported
+PMC8811765,bsAb1,oxidative stress,,25,18,physical,HMW1,SEC-UV,1.3,1.3,%,integrated SEC area,Table S1 p2 / oxidative stress / HMW1,same_arm,reported
+PMC8811765,bsAb1,oxidative stress,,25,18,physical,Main Peak,SEC-UV,98.0,98.0,%,integrated SEC area,Table S1 p2 / oxidative stress / Main Peak,same_arm,reported
+PMC8811765,bsAb1,oxidative stress,,25,18,physical,LMW1,SEC-UV,0.6,0.6,%,integrated SEC area,Table S1 p2 / oxidative stress / LMW1,same_arm,reported
+PMC8811765,bsAb1,oxidative stress,,25,18,physical,LMW2,SEC-UV,0.1,0.1,%,integrated SEC area,Table S1 p2 / oxidative stress / LMW2,same_arm,reported
+PMC8811765,bsAb1,glucose + thermal stress,,37,168,chemical,HC1-E1-pyrE,tryptic LC-MS/MS,4.0,4.0,%,modified + unmodified peptide peaks,Table 3 row 3 / glucose + thermal stress,same_arm,reported
+PMC8811765,bsAb1,glucose + thermal stress,,37,168,chemical,HC2-Q1-pyrE,tryptic LC-MS/MS,98.3,98.3,%,modified + unmodified peptide peaks,Table 3 row 4 / glucose + thermal stress,same_arm,reported
+PMC8811765,bsAb1,glucose + thermal stress,,37,168,chemical,LC2-N25-deam,tryptic LC-MS/MS,0.7,0.7,%,modified + unmodified peptide peaks,Table 3 row 5 / glucose + thermal stress,same_arm,reported
+PMC8811765,bsAb1,glucose + thermal stress,,37,168,chemical,HC2-N52/N54/N59-deam,tryptic LC-MS/MS,0.4,0.4,%,modified + unmodified peptide peaks,Table 3 row 6 / glucose + thermal stress,same_arm,reported
+PMC8811765,bsAb1,glucose + thermal stress,,37,168,chemical,HC1-N84-deam,tryptic LC-MS/MS,0.4,0.4,%,modified + unmodified peptide peaks,Table 3 row 7 / glucose + thermal stress,same_arm,reported
+PMC8811765,bsAb1,glucose + thermal stress,,37,168,chemical,HC1’LC2-N165’152-deam,tryptic LC-MS/MS,2.4,2.4,%,modified + unmodified peptide peaks,Table 3 row 8 / glucose + thermal stress,same_arm,reported
+PMC8811765,bsAb1,glucose + thermal stress,,37,168,chemical,HC1’HC2-N390/395’N400/405-deam,tryptic LC-MS/MS,0.5,0.5,%,modified + unmodified peptide peaks,Table 3 row 9 / glucose + thermal stress,same_arm,reported
+PMC8811765,bsAb1,glucose + thermal stress,,37,168,chemical,HC1’HC2-N390/395’N400/405-suc,tryptic LC-MS/MS,2.0,2.0,%,modified + unmodified peptide peaks,Table 3 row 10 / glucose + thermal stress,same_arm,reported
+PMC8811765,bsAb1,glucose + thermal stress,,37,168,chemical,HC2-D106-iso,tryptic LC-MS/MS,6.0,6.0,%,modified + unmodified peptide peaks,Table 3 row 11 / glucose + thermal stress,same_arm,reported
+PMC8811765,bsAb1,glucose + thermal stress,,37,168,chemical,LC2-D50-iso,tryptic LC-MS/MS,0.3,0.3,%,modified + unmodified peptide peaks,Table 3 row 12 / glucose + thermal stress,same_arm,reported
+PMC8811765,bsAb1,glucose + thermal stress,,37,168,chemical,LC2-D50-suc,tryptic LC-MS/MS,1.1,1.1,%,modified + unmodified peptide peaks,Table 3 row 13 / glucose + thermal stress,same_arm,reported
+PMC8811765,bsAb1,glucose + thermal stress,,37,168,chemical,HC1-D405/407-iso,tryptic LC-MS/MS,1.0,1.0,%,modified + unmodified peptide peaks,Table 3 row 14 / glucose + thermal stress,same_arm,reported
+PMC8811765,bsAb1,glucose + thermal stress,,37,168,chemical,HC2-D415/417-iso,tryptic LC-MS/MS,0.9,0.9,%,modified + unmodified peptide peaks,Table 3 row 15 / glucose + thermal stress,same_arm,reported
+PMC8811765,bsAb1,glucose + thermal stress,,37,168,chemical,HC2-M124-ox,tryptic LC-MS/MS,2.8,2.8,%,modified + unmodified peptide peaks,Table 3 row 16 / glucose + thermal stress,same_arm,reported
+PMC8811765,bsAb1,glucose + thermal stress,,37,168,chemical,HC1’HC2-M258’M268-ox,tryptic LC-MS/MS,1.3,1.3,%,modified + unmodified peptide peaks,Table 3 row 17 / glucose + thermal stress,same_arm,reported
+PMC8811765,bsAb1,glucose + thermal stress,,37,168,chemical,HC1’HC2-M434’M444-ox,tryptic LC-MS/MS,0.8,0.8,%,modified + unmodified peptide peaks,Table 3 row 18 / glucose + thermal stress,same_arm,reported
+PMC8811765,bsAb1,glucose + thermal stress,,37,168,chemical,HC1-K65-gly,tryptic LC-MS/MS,4.2,4.2,%,modified + unmodified peptide peaks,Table 3 row 19 / glucose + thermal stress,same_arm,reported
+PMC8811765,bsAb1,glucose + thermal stress,,37,168,chemical,HC1-K98-gly,tryptic LC-MS/MS,34.5,34.5,%,modified + unmodified peptide peaks,Table 3 row 20 / glucose + thermal stress,same_arm,reported
+PMC8811765,bsAb1,glucose + thermal stress,,37,168,chemical,HC1-K252-gly,tryptic LC-MS/MS,1.4,1.4,%,modified + unmodified peptide peaks,Table 3 row 21 / glucose + thermal stress,same_arm,reported
+PMC8811765,bsAb1,glucose + thermal stress,,37,168,chemical,LC1-K107-gly,tryptic LC-MS/MS,1.4,1.4,%,modified + unmodified peptide peaks,Table 3 row 22 / glucose + thermal stress,same_arm,reported
+PMC8811765,bsAb1,glucose + thermal stress,,37,168,function,target_1_neutralization,cell-based potency,94,94.0,%,starting material = 100%,Table 4 row 9 col 2,same_arm,reported
+PMC8811765,bsAb1,glucose + thermal stress,,37,168,function,target_2_neutralization,cell-based potency,100,100.0,%,starting material = 100%,Table 4 row 9 col 3,same_arm,reported
+PMC8811765,bsAb1,glucose + thermal stress,,37,168,physical,HMW2,SEC-UV,n.d.,,%,integrated SEC area,Table S1 p2 / glucose + thermal stress / HMW2,same_arm,not_detected
+PMC8811765,bsAb1,glucose + thermal stress,,37,168,physical,HMW1,SEC-UV,1.3,1.3,%,integrated SEC area,Table S1 p2 / glucose + thermal stress / HMW1,same_arm,reported
+PMC8811765,bsAb1,glucose + thermal stress,,37,168,physical,Main Peak,SEC-UV,97.8,97.8,%,integrated SEC area,Table S1 p2 / glucose + thermal stress / Main Peak,same_arm,reported
+PMC8811765,bsAb1,glucose + thermal stress,,37,168,physical,LMW1,SEC-UV,0.8,0.8,%,integrated SEC area,Table S1 p2 / glucose + thermal stress / LMW1,same_arm,reported
+PMC8811765,bsAb1,glucose + thermal stress,,37,168,physical,LMW2,SEC-UV,0.1,0.1,%,integrated SEC area,Table S1 p2 / glucose + thermal stress / LMW2,same_arm,reported
+PMC6380427,ctrl,IgG1 glycoform,,,,chemical,FA1,2-AB HILIC,6.3,6.3,%,relative glycan peak abundance,Table 1 row 3 col 2,same_glycoform,reported
+PMC6380427,ctrl,IgG1 glycoform,,,,chemical,A2G0,2-AB HILIC,1.0,1.0,%,relative glycan peak abundance,Table 1 row 3 col 3,same_glycoform,reported
+PMC6380427,ctrl,IgG1 glycoform,,,,chemical,FA2G0,2-AB HILIC,79.3,79.3,%,relative glycan peak abundance,Table 1 row 3 col 4,same_glycoform,reported
+PMC6380427,ctrl,IgG1 glycoform,,,,chemical,FA2G1a_column_5,2-AB HILIC,4.7,4.7,%,relative glycan peak abundance,Table 1 row 3 col 5,same_glycoform,reported
+PMC6380427,ctrl,IgG1 glycoform,,,,chemical,FA2G1a_column_6,2-AB HILIC,2.0,2.0,%,relative glycan peak abundance,Table 1 row 3 col 6,same_glycoform,reported
+PMC6380427,ctrl,IgG1 glycoform,,,,chemical,A2G2,2-AB HILIC,-,,%,relative glycan peak abundance,Table 1 row 3 col 7,same_glycoform,not_detected
+PMC6380427,ctrl,IgG1 glycoform,,,,chemical,FA2G2,2-AB HILIC,0.4,0.4,%,relative glycan peak abundance,Table 1 row 3 col 8,same_glycoform,reported
+PMC6380427,ctrl,IgG1 glycoform,,,,chemical,A2G2S2,2-AB HILIC,-,,%,relative glycan peak abundance,Table 1 row 3 col 9,same_glycoform,not_detected
+PMC6380427,ctrl,IgG1 glycoform,,,,chemical,FA2G2S2,2-AB HILIC,-,,%,relative glycan peak abundance,Table 1 row 3 col 10,same_glycoform,not_detected
+PMC6380427,ctrl,IgG1 glycoform,,,,chemical,M5,2-AB HILIC,3.9,3.9,%,relative glycan peak abundance,Table 1 row 3 col 11,same_glycoform,reported
+PMC6380427,ctrl,IgG1 glycoform,,,,chemical,M6,2-AB HILIC,-,,%,relative glycan peak abundance,Table 1 row 3 col 12,same_glycoform,not_detected
+PMC6380427,ctrl,IgG1 glycoform,,,,chemical,M7,2-AB HILIC,-,,%,relative glycan peak abundance,Table 1 row 3 col 13,same_glycoform,not_detected
+PMC6380427,ctrl,IgG1 glycoform,,,,chemical,M8,2-AB HILIC,-,,%,relative glycan peak abundance,Table 1 row 3 col 14,same_glycoform,not_detected
+PMC6380427,ctrl,IgG1 glycoform,,,,chemical,M9,2-AB HILIC,-,,%,relative glycan peak abundance,Table 1 row 3 col 15,same_glycoform,not_detected
+PMC6380427,ctrl,IgG1 glycoform,,,,chemical,other,2-AB HILIC,2.5,2.5,%,relative glycan peak abundance,Table 1 row 3 col 16,same_glycoform,reported
+PMC6380427,HM,IgG1 glycoform,,,,chemical,FA1,2-AB HILIC,-,,%,relative glycan peak abundance,Table 1 row 4 col 2,same_glycoform,not_detected
+PMC6380427,HM,IgG1 glycoform,,,,chemical,A2G0,2-AB HILIC,1.4,1.4,%,relative glycan peak abundance,Table 1 row 4 col 3,same_glycoform,reported
+PMC6380427,HM,IgG1 glycoform,,,,chemical,FA2G0,2-AB HILIC,1.2,1.2,%,relative glycan peak abundance,Table 1 row 4 col 4,same_glycoform,reported
+PMC6380427,HM,IgG1 glycoform,,,,chemical,FA2G1a_column_5,2-AB HILIC,-,,%,relative glycan peak abundance,Table 1 row 4 col 5,same_glycoform,not_detected
+PMC6380427,HM,IgG1 glycoform,,,,chemical,FA2G1a_column_6,2-AB HILIC,-,,%,relative glycan peak abundance,Table 1 row 4 col 6,same_glycoform,not_detected
+PMC6380427,HM,IgG1 glycoform,,,,chemical,A2G2,2-AB HILIC,-,,%,relative glycan peak abundance,Table 1 row 4 col 7,same_glycoform,not_detected
+PMC6380427,HM,IgG1 glycoform,,,,chemical,FA2G2,2-AB HILIC,-,,%,relative glycan peak abundance,Table 1 row 4 col 8,same_glycoform,not_detected
+PMC6380427,HM,IgG1 glycoform,,,,chemical,A2G2S2,2-AB HILIC,-,,%,relative glycan peak abundance,Table 1 row 4 col 9,same_glycoform,not_detected
+PMC6380427,HM,IgG1 glycoform,,,,chemical,FA2G2S2,2-AB HILIC,-,,%,relative glycan peak abundance,Table 1 row 4 col 10,same_glycoform,not_detected
+PMC6380427,HM,IgG1 glycoform,,,,chemical,M5,2-AB HILIC,9.9,9.9,%,relative glycan peak abundance,Table 1 row 4 col 11,same_glycoform,reported
+PMC6380427,HM,IgG1 glycoform,,,,chemical,M6,2-AB HILIC,12.4,12.4,%,relative glycan peak abundance,Table 1 row 4 col 12,same_glycoform,reported
+PMC6380427,HM,IgG1 glycoform,,,,chemical,M7,2-AB HILIC,21.4,21.4,%,relative glycan peak abundance,Table 1 row 4 col 13,same_glycoform,reported
+PMC6380427,HM,IgG1 glycoform,,,,chemical,M8,2-AB HILIC,28.0,28.0,%,relative glycan peak abundance,Table 1 row 4 col 14,same_glycoform,reported
+PMC6380427,HM,IgG1 glycoform,,,,chemical,M9,2-AB HILIC,21.7,21.7,%,relative glycan peak abundance,Table 1 row 4 col 15,same_glycoform,reported
+PMC6380427,HM,IgG1 glycoform,,,,chemical,other,2-AB HILIC,4.0,4.0,%,relative glycan peak abundance,Table 1 row 4 col 16,same_glycoform,reported
+PMC6380427,FA2G0,IgG1 glycoform,,,,chemical,FA1,2-AB HILIC,-,,%,relative glycan peak abundance,Table 1 row 5 col 2,same_glycoform,not_detected
+PMC6380427,FA2G0,IgG1 glycoform,,,,chemical,A2G0,2-AB HILIC,4.5,4.5,%,relative glycan peak abundance,Table 1 row 5 col 3,same_glycoform,reported
+PMC6380427,FA2G0,IgG1 glycoform,,,,chemical,FA2G0,2-AB HILIC,93.4,93.4,%,relative glycan peak abundance,Table 1 row 5 col 4,same_glycoform,reported
+PMC6380427,FA2G0,IgG1 glycoform,,,,chemical,FA2G1a_column_5,2-AB HILIC,1.2,1.2,%,relative glycan peak abundance,Table 1 row 5 col 5,same_glycoform,reported
+PMC6380427,FA2G0,IgG1 glycoform,,,,chemical,FA2G1a_column_6,2-AB HILIC,0.1,0.1,%,relative glycan peak abundance,Table 1 row 5 col 6,same_glycoform,reported
+PMC6380427,FA2G0,IgG1 glycoform,,,,chemical,A2G2,2-AB HILIC,-,,%,relative glycan peak abundance,Table 1 row 5 col 7,same_glycoform,not_detected
+PMC6380427,FA2G0,IgG1 glycoform,,,,chemical,FA2G2,2-AB HILIC,-,,%,relative glycan peak abundance,Table 1 row 5 col 8,same_glycoform,not_detected
+PMC6380427,FA2G0,IgG1 glycoform,,,,chemical,A2G2S2,2-AB HILIC,-,,%,relative glycan peak abundance,Table 1 row 5 col 9,same_glycoform,not_detected
+PMC6380427,FA2G0,IgG1 glycoform,,,,chemical,FA2G2S2,2-AB HILIC,-,,%,relative glycan peak abundance,Table 1 row 5 col 10,same_glycoform,not_detected
+PMC6380427,FA2G0,IgG1 glycoform,,,,chemical,M5,2-AB HILIC,-,,%,relative glycan peak abundance,Table 1 row 5 col 11,same_glycoform,not_detected
+PMC6380427,FA2G0,IgG1 glycoform,,,,chemical,M6,2-AB HILIC,-,,%,relative glycan peak abundance,Table 1 row 5 col 12,same_glycoform,not_detected
+PMC6380427,FA2G0,IgG1 glycoform,,,,chemical,M7,2-AB HILIC,-,,%,relative glycan peak abundance,Table 1 row 5 col 13,same_glycoform,not_detected
+PMC6380427,FA2G0,IgG1 glycoform,,,,chemical,M8,2-AB HILIC,-,,%,relative glycan peak abundance,Table 1 row 5 col 14,same_glycoform,not_detected
+PMC6380427,FA2G0,IgG1 glycoform,,,,chemical,M9,2-AB HILIC,-,,%,relative glycan peak abundance,Table 1 row 5 col 15,same_glycoform,not_detected
+PMC6380427,FA2G0,IgG1 glycoform,,,,chemical,other,2-AB HILIC,0.8,0.8,%,relative glycan peak abundance,Table 1 row 5 col 16,same_glycoform,reported
+PMC6380427,FA2G2,IgG1 glycoform,,,,chemical,FA1,2-AB HILIC,-,,%,relative glycan peak abundance,Table 1 row 6 col 2,same_glycoform,not_detected
+PMC6380427,FA2G2,IgG1 glycoform,,,,chemical,A2G0,2-AB HILIC,-,,%,relative glycan peak abundance,Table 1 row 6 col 3,same_glycoform,not_detected
+PMC6380427,FA2G2,IgG1 glycoform,,,,chemical,FA2G0,2-AB HILIC,0.8,0.8,%,relative glycan peak abundance,Table 1 row 6 col 4,same_glycoform,reported
+PMC6380427,FA2G2,IgG1 glycoform,,,,chemical,FA2G1a_column_5,2-AB HILIC,0.5,0.5,%,relative glycan peak abundance,Table 1 row 6 col 5,same_glycoform,reported
+PMC6380427,FA2G2,IgG1 glycoform,,,,chemical,FA2G1a_column_6,2-AB HILIC,0.7,0.7,%,relative glycan peak abundance,Table 1 row 6 col 6,same_glycoform,reported
+PMC6380427,FA2G2,IgG1 glycoform,,,,chemical,A2G2,2-AB HILIC,4.5,4.5,%,relative glycan peak abundance,Table 1 row 6 col 7,same_glycoform,reported
+PMC6380427,FA2G2,IgG1 glycoform,,,,chemical,FA2G2,2-AB HILIC,92.3,92.3,%,relative glycan peak abundance,Table 1 row 6 col 8,same_glycoform,reported
+PMC6380427,FA2G2,IgG1 glycoform,,,,chemical,A2G2S2,2-AB HILIC,-,,%,relative glycan peak abundance,Table 1 row 6 col 9,same_glycoform,not_detected
+PMC6380427,FA2G2,IgG1 glycoform,,,,chemical,FA2G2S2,2-AB HILIC,-,,%,relative glycan peak abundance,Table 1 row 6 col 10,same_glycoform,not_detected
+PMC6380427,FA2G2,IgG1 glycoform,,,,chemical,M5,2-AB HILIC,0.1,0.1,%,relative glycan peak abundance,Table 1 row 6 col 11,same_glycoform,reported
+PMC6380427,FA2G2,IgG1 glycoform,,,,chemical,M6,2-AB HILIC,-,,%,relative glycan peak abundance,Table 1 row 6 col 12,same_glycoform,not_detected
+PMC6380427,FA2G2,IgG1 glycoform,,,,chemical,M7,2-AB HILIC,-,,%,relative glycan peak abundance,Table 1 row 6 col 13,same_glycoform,not_detected
+PMC6380427,FA2G2,IgG1 glycoform,,,,chemical,M8,2-AB HILIC,-,,%,relative glycan peak abundance,Table 1 row 6 col 14,same_glycoform,not_detected
+PMC6380427,FA2G2,IgG1 glycoform,,,,chemical,M9,2-AB HILIC,-,,%,relative glycan peak abundance,Table 1 row 6 col 15,same_glycoform,not_detected
+PMC6380427,FA2G2,IgG1 glycoform,,,,chemical,other,2-AB HILIC,1.0,1.0,%,relative glycan peak abundance,Table 1 row 6 col 16,same_glycoform,reported
+PMC6380427,FA2G2S2,IgG1 glycoform,,,,chemical,FA1,2-AB HILIC,-,,%,relative glycan peak abundance,Table 1 row 7 col 2,same_glycoform,not_detected
+PMC6380427,FA2G2S2,IgG1 glycoform,,,,chemical,A2G0,2-AB HILIC,-,,%,relative glycan peak abundance,Table 1 row 7 col 3,same_glycoform,not_detected
+PMC6380427,FA2G2S2,IgG1 glycoform,,,,chemical,FA2G0,2-AB HILIC,0.2,0.2,%,relative glycan peak abundance,Table 1 row 7 col 4,same_glycoform,reported
+PMC6380427,FA2G2S2,IgG1 glycoform,,,,chemical,FA2G1a_column_5,2-AB HILIC,-,,%,relative glycan peak abundance,Table 1 row 7 col 5,same_glycoform,not_detected
+PMC6380427,FA2G2S2,IgG1 glycoform,,,,chemical,FA2G1a_column_6,2-AB HILIC,0.1,0.1,%,relative glycan peak abundance,Table 1 row 7 col 6,same_glycoform,reported
+PMC6380427,FA2G2S2,IgG1 glycoform,,,,chemical,A2G2,2-AB HILIC,-,,%,relative glycan peak abundance,Table 1 row 7 col 7,same_glycoform,not_detected
+PMC6380427,FA2G2S2,IgG1 glycoform,,,,chemical,FA2G2,2-AB HILIC,-,,%,relative glycan peak abundance,Table 1 row 7 col 8,same_glycoform,not_detected
+PMC6380427,FA2G2S2,IgG1 glycoform,,,,chemical,A2G2S2,2-AB HILIC,4.8,4.8,%,relative glycan peak abundance,Table 1 row 7 col 9,same_glycoform,reported
+PMC6380427,FA2G2S2,IgG1 glycoform,,,,chemical,FA2G2S2,2-AB HILIC,91.8,91.8,%,relative glycan peak abundance,Table 1 row 7 col 10,same_glycoform,reported
+PMC6380427,FA2G2S2,IgG1 glycoform,,,,chemical,M5,2-AB HILIC,-,,%,relative glycan peak abundance,Table 1 row 7 col 11,same_glycoform,not_detected
+PMC6380427,FA2G2S2,IgG1 glycoform,,,,chemical,M6,2-AB HILIC,-,,%,relative glycan peak abundance,Table 1 row 7 col 12,same_glycoform,not_detected
+PMC6380427,FA2G2S2,IgG1 glycoform,,,,chemical,M7,2-AB HILIC,-,,%,relative glycan peak abundance,Table 1 row 7 col 13,same_glycoform,not_detected
+PMC6380427,FA2G2S2,IgG1 glycoform,,,,chemical,M8,2-AB HILIC,-,,%,relative glycan peak abundance,Table 1 row 7 col 14,same_glycoform,not_detected
+PMC6380427,FA2G2S2,IgG1 glycoform,,,,chemical,M9,2-AB HILIC,-,,%,relative glycan peak abundance,Table 1 row 7 col 15,same_glycoform,not_detected
+PMC6380427,FA2G2S2,IgG1 glycoform,,,,chemical,other,2-AB HILIC,3.1,3.1,%,relative glycan peak abundance,Table 1 row 7 col 16,same_glycoform,reported
+PMC6380427,A2G0,IgG1 glycoform,,,,chemical,FA1,2-AB HILIC,0.2,0.2,%,relative glycan peak abundance,Table 1 row 8 col 2,same_glycoform,reported
+PMC6380427,A2G0,IgG1 glycoform,,,,chemical,A2G0,2-AB HILIC,94.0,94.0,%,relative glycan peak abundance,Table 1 row 8 col 3,same_glycoform,reported
+PMC6380427,A2G0,IgG1 glycoform,,,,chemical,FA2G0,2-AB HILIC,3.1,3.1,%,relative glycan peak abundance,Table 1 row 8 col 4,same_glycoform,reported
+PMC6380427,A2G0,IgG1 glycoform,,,,chemical,FA2G1a_column_5,2-AB HILIC,-,,%,relative glycan peak abundance,Table 1 row 8 col 5,same_glycoform,not_detected
+PMC6380427,A2G0,IgG1 glycoform,,,,chemical,FA2G1a_column_6,2-AB HILIC,-,,%,relative glycan peak abundance,Table 1 row 8 col 6,same_glycoform,not_detected
+PMC6380427,A2G0,IgG1 glycoform,,,,chemical,A2G2,2-AB HILIC,-,,%,relative glycan peak abundance,Table 1 row 8 col 7,same_glycoform,not_detected
+PMC6380427,A2G0,IgG1 glycoform,,,,chemical,FA2G2,2-AB HILIC,-,,%,relative glycan peak abundance,Table 1 row 8 col 8,same_glycoform,not_detected
+PMC6380427,A2G0,IgG1 glycoform,,,,chemical,A2G2S2,2-AB HILIC,0.3,0.3,%,relative glycan peak abundance,Table 1 row 8 col 9,same_glycoform,reported
+PMC6380427,A2G0,IgG1 glycoform,,,,chemical,FA2G2S2,2-AB HILIC,-,,%,relative glycan peak abundance,Table 1 row 8 col 10,same_glycoform,not_detected
+PMC6380427,A2G0,IgG1 glycoform,,,,chemical,M5,2-AB HILIC,0.1,0.1,%,relative glycan peak abundance,Table 1 row 8 col 11,same_glycoform,reported
+PMC6380427,A2G0,IgG1 glycoform,,,,chemical,M6,2-AB HILIC,-,,%,relative glycan peak abundance,Table 1 row 8 col 12,same_glycoform,not_detected
+PMC6380427,A2G0,IgG1 glycoform,,,,chemical,M7,2-AB HILIC,-,,%,relative glycan peak abundance,Table 1 row 8 col 13,same_glycoform,not_detected
+PMC6380427,A2G0,IgG1 glycoform,,,,chemical,M8,2-AB HILIC,-,,%,relative glycan peak abundance,Table 1 row 8 col 14,same_glycoform,not_detected
+PMC6380427,A2G0,IgG1 glycoform,,,,chemical,M9,2-AB HILIC,-,,%,relative glycan peak abundance,Table 1 row 8 col 15,same_glycoform,not_detected
+PMC6380427,A2G0,IgG1 glycoform,,,,chemical,other,2-AB HILIC,2.4,2.4,%,relative glycan peak abundance,Table 1 row 8 col 16,same_glycoform,reported
+PMC6380427,A2G2,IgG1 glycoform,,,,chemical,FA1,2-AB HILIC,-,,%,relative glycan peak abundance,Table 1 row 9 col 2,same_glycoform,not_detected
+PMC6380427,A2G2,IgG1 glycoform,,,,chemical,A2G0,2-AB HILIC,-,,%,relative glycan peak abundance,Table 1 row 9 col 3,same_glycoform,not_detected
+PMC6380427,A2G2,IgG1 glycoform,,,,chemical,FA2G0,2-AB HILIC,-,,%,relative glycan peak abundance,Table 1 row 9 col 4,same_glycoform,not_detected
+PMC6380427,A2G2,IgG1 glycoform,,,,chemical,FA2G1a_column_5,2-AB HILIC,-,,%,relative glycan peak abundance,Table 1 row 9 col 5,same_glycoform,not_detected
+PMC6380427,A2G2,IgG1 glycoform,,,,chemical,FA2G1a_column_6,2-AB HILIC,-,,%,relative glycan peak abundance,Table 1 row 9 col 6,same_glycoform,not_detected
+PMC6380427,A2G2,IgG1 glycoform,,,,chemical,A2G2,2-AB HILIC,91.9,91.9,%,relative glycan peak abundance,Table 1 row 9 col 7,same_glycoform,reported
+PMC6380427,A2G2,IgG1 glycoform,,,,chemical,FA2G2,2-AB HILIC,4.1,4.1,%,relative glycan peak abundance,Table 1 row 9 col 8,same_glycoform,reported
+PMC6380427,A2G2,IgG1 glycoform,,,,chemical,A2G2S2,2-AB HILIC,0.6,0.6,%,relative glycan peak abundance,Table 1 row 9 col 9,same_glycoform,reported
+PMC6380427,A2G2,IgG1 glycoform,,,,chemical,FA2G2S2,2-AB HILIC,-,,%,relative glycan peak abundance,Table 1 row 9 col 10,same_glycoform,not_detected
+PMC6380427,A2G2,IgG1 glycoform,,,,chemical,M5,2-AB HILIC,0.2,0.2,%,relative glycan peak abundance,Table 1 row 9 col 11,same_glycoform,reported
+PMC6380427,A2G2,IgG1 glycoform,,,,chemical,M6,2-AB HILIC,-,,%,relative glycan peak abundance,Table 1 row 9 col 12,same_glycoform,not_detected
+PMC6380427,A2G2,IgG1 glycoform,,,,chemical,M7,2-AB HILIC,-,,%,relative glycan peak abundance,Table 1 row 9 col 13,same_glycoform,not_detected
+PMC6380427,A2G2,IgG1 glycoform,,,,chemical,M8,2-AB HILIC,-,,%,relative glycan peak abundance,Table 1 row 9 col 14,same_glycoform,not_detected
+PMC6380427,A2G2,IgG1 glycoform,,,,chemical,M9,2-AB HILIC,-,,%,relative glycan peak abundance,Table 1 row 9 col 15,same_glycoform,not_detected
+PMC6380427,A2G2,IgG1 glycoform,,,,chemical,other,2-AB HILIC,3.3,3.3,%,relative glycan peak abundance,Table 1 row 9 col 16,same_glycoform,reported
+PMC6380427,A2G2S2,IgG1 glycoform,,,,chemical,FA1,2-AB HILIC,-,,%,relative glycan peak abundance,Table 1 row 10 col 2,same_glycoform,not_detected
+PMC6380427,A2G2S2,IgG1 glycoform,,,,chemical,A2G0,2-AB HILIC,-,,%,relative glycan peak abundance,Table 1 row 10 col 3,same_glycoform,not_detected
+PMC6380427,A2G2S2,IgG1 glycoform,,,,chemical,FA2G0,2-AB HILIC,-,,%,relative glycan peak abundance,Table 1 row 10 col 4,same_glycoform,not_detected
+PMC6380427,A2G2S2,IgG1 glycoform,,,,chemical,FA2G1a_column_5,2-AB HILIC,-,,%,relative glycan peak abundance,Table 1 row 10 col 5,same_glycoform,not_detected
+PMC6380427,A2G2S2,IgG1 glycoform,,,,chemical,FA2G1a_column_6,2-AB HILIC,-,,%,relative glycan peak abundance,Table 1 row 10 col 6,same_glycoform,not_detected
+PMC6380427,A2G2S2,IgG1 glycoform,,,,chemical,A2G2,2-AB HILIC,-,,%,relative glycan peak abundance,Table 1 row 10 col 7,same_glycoform,not_detected
+PMC6380427,A2G2S2,IgG1 glycoform,,,,chemical,FA2G2,2-AB HILIC,-,,%,relative glycan peak abundance,Table 1 row 10 col 8,same_glycoform,not_detected
+PMC6380427,A2G2S2,IgG1 glycoform,,,,chemical,A2G2S2,2-AB HILIC,91.7,91.7,%,relative glycan peak abundance,Table 1 row 10 col 9,same_glycoform,reported
+PMC6380427,A2G2S2,IgG1 glycoform,,,,chemical,FA2G2S2,2-AB HILIC,4.5,4.5,%,relative glycan peak abundance,Table 1 row 10 col 10,same_glycoform,reported
+PMC6380427,A2G2S2,IgG1 glycoform,,,,chemical,M5,2-AB HILIC,0.1,0.1,%,relative glycan peak abundance,Table 1 row 10 col 11,same_glycoform,reported
+PMC6380427,A2G2S2,IgG1 glycoform,,,,chemical,M6,2-AB HILIC,-,,%,relative glycan peak abundance,Table 1 row 10 col 12,same_glycoform,not_detected
+PMC6380427,A2G2S2,IgG1 glycoform,,,,chemical,M7,2-AB HILIC,-,,%,relative glycan peak abundance,Table 1 row 10 col 13,same_glycoform,not_detected
+PMC6380427,A2G2S2,IgG1 glycoform,,,,chemical,M8,2-AB HILIC,-,,%,relative glycan peak abundance,Table 1 row 10 col 14,same_glycoform,not_detected
+PMC6380427,A2G2S2,IgG1 glycoform,,,,chemical,M9,2-AB HILIC,-,,%,relative glycan peak abundance,Table 1 row 10 col 15,same_glycoform,not_detected
+PMC6380427,A2G2S2,IgG1 glycoform,,,,chemical,other,2-AB HILIC,3.7,3.7,%,relative glycan peak abundance,Table 1 row 10 col 16,same_glycoform,reported
+PMC6380427,ctrl,IgG1 glycoform,,,,function,EC50,ADCC reporter,30.1,30.1,ng/mL,not_ratio,Table 3 row 3 col 2,same_glycoform,reported
+PMC6380427,ctrl,IgG1 glycoform,,,,physical,Tm_CH2,DSC,65.8 ± 0.14,65.8,°C,not_ratio,Table 4 row 3 col 2,same_glycoform,reported
+PMC6380427,ctrl,IgG1 glycoform,,,,physical,Tm_Fab,DSC,70.6 ± 0.05,70.6,°C,not_ratio,Table 4 row 3 col 3,same_glycoform,reported
+PMC6380427,ctrl,IgG1 glycoform,,,,physical,Tm_CH3,DSC,79.8 ± 0.08,79.8,°C,not_ratio,Table 4 row 3 col 4,same_glycoform,reported
+PMC6380427,ctrl,IgG1 glycoform,,,,physical,Tagg,SLS,68.3 ± 0.3,68.3,°C,not_ratio,Table 4 row 3 col 5,same_glycoform,reported
+PMC6380427,ctrl,IgG1 glycoform,,,,physical,Tm_FS,fluorescence,63.7 ± 0.1,63.7,°C,not_ratio,Table 4 row 3 col 6,same_glycoform,reported
+PMC6380427,FA2G0,IgG1 glycoform,,,,function,EC50,ADCC reporter,28.2,28.2,ng/mL,not_ratio,Table 3 row 4 col 2,same_glycoform,reported
+PMC6380427,FA2G0,IgG1 glycoform,,,,physical,Tm_CH2,DSC,65.9 ± 0.10,65.9,°C,not_ratio,Table 4 row 4 col 2,same_glycoform,reported
+PMC6380427,FA2G0,IgG1 glycoform,,,,physical,Tm_Fab,DSC,70.6 ± 0.04,70.6,°C,not_ratio,Table 4 row 4 col 3,same_glycoform,reported
+PMC6380427,FA2G0,IgG1 glycoform,,,,physical,Tm_CH3,DSC,79.8 ± 0.08,79.8,°C,not_ratio,Table 4 row 4 col 4,same_glycoform,reported
+PMC6380427,FA2G0,IgG1 glycoform,,,,physical,Tagg,SLS,68.2 ± 0.4,68.2,°C,not_ratio,Table 4 row 4 col 5,same_glycoform,reported
+PMC6380427,FA2G0,IgG1 glycoform,,,,physical,Tm_FS,fluorescence,63.8 ± 0.1,63.8,°C,not_ratio,Table 4 row 4 col 6,same_glycoform,reported
+PMC6380427,FA2G2,IgG1 glycoform,,,,function,EC50,ADCC reporter,26.5,26.5,ng/mL,not_ratio,Table 3 row 5 col 2,same_glycoform,reported
+PMC6380427,FA2G2,IgG1 glycoform,,,,physical,Tm_CH2,DSC,65.6 ± 0.13,65.6,°C,not_ratio,Table 4 row 5 col 2,same_glycoform,reported
+PMC6380427,FA2G2,IgG1 glycoform,,,,physical,Tm_Fab,DSC,70.8 ± 0.04,70.8,°C,not_ratio,Table 4 row 5 col 3,same_glycoform,reported
+PMC6380427,FA2G2,IgG1 glycoform,,,,physical,Tm_CH3,DSC,79.8 ± 0.07,79.8,°C,not_ratio,Table 4 row 5 col 4,same_glycoform,reported
+PMC6380427,FA2G2,IgG1 glycoform,,,,physical,Tagg,SLS,68.4 ± 0.2,68.4,°C,not_ratio,Table 4 row 5 col 5,same_glycoform,reported
+PMC6380427,FA2G2,IgG1 glycoform,,,,physical,Tm_FS,fluorescence,63.6 ± 0.3,63.6,°C,not_ratio,Table 4 row 5 col 6,same_glycoform,reported
+PMC6380427,FA2G2S2,IgG1 glycoform,,,,function,EC50,ADCC reporter,28.8,28.8,ng/mL,not_ratio,Table 3 row 6 col 2,same_glycoform,reported
+PMC6380427,FA2G2S2,IgG1 glycoform,,,,physical,Tm_CH2,DSC,65.7 ± 0.18,65.7,°C,not_ratio,Table 4 row 6 col 2,same_glycoform,reported
+PMC6380427,FA2G2S2,IgG1 glycoform,,,,physical,Tm_Fab,DSC,70.5 ± 0.05,70.5,°C,not_ratio,Table 4 row 6 col 3,same_glycoform,reported
+PMC6380427,FA2G2S2,IgG1 glycoform,,,,physical,Tm_CH3,DSC,80.0 ± 0.08,80.0,°C,not_ratio,Table 4 row 6 col 4,same_glycoform,reported
+PMC6380427,FA2G2S2,IgG1 glycoform,,,,physical,Tagg,SLS,68.2 ± 0.3,68.2,°C,not_ratio,Table 4 row 6 col 5,same_glycoform,reported
+PMC6380427,FA2G2S2,IgG1 glycoform,,,,physical,Tm_FS,fluorescence,63.4 ± 0.1,63.4,°C,not_ratio,Table 4 row 6 col 6,same_glycoform,reported
+PMC6380427,A2G0,IgG1 glycoform,,,,function,EC50,ADCC reporter,12.6,12.6,ng/mL,not_ratio,Table 3 row 7 col 2,same_glycoform,reported
+PMC6380427,A2G0,IgG1 glycoform,,,,physical,Tm_CH2,DSC,65.0 ± 0.43,65.0,°C,not_ratio,Table 4 row 7 col 2,same_glycoform,reported
+PMC6380427,A2G0,IgG1 glycoform,,,,physical,Tm_Fab,DSC,70.6 ± 0.05,70.6,°C,not_ratio,Table 4 row 7 col 3,same_glycoform,reported
+PMC6380427,A2G0,IgG1 glycoform,,,,physical,Tm_CH3,DSC,80.1 ± 0.09,80.1,°C,not_ratio,Table 4 row 7 col 4,same_glycoform,reported
+PMC6380427,A2G0,IgG1 glycoform,,,,physical,Tagg,SLS,67.9 ± 0.1,67.9,°C,not_ratio,Table 4 row 7 col 5,same_glycoform,reported
+PMC6380427,A2G0,IgG1 glycoform,,,,physical,Tm_FS,fluorescence,62.6 ± 0.4,62.6,°C,not_ratio,Table 4 row 7 col 6,same_glycoform,reported
+PMC6380427,A2G2,IgG1 glycoform,,,,function,EC50,ADCC reporter,2.62,2.62,ng/mL,not_ratio,Table 3 row 8 col 2,same_glycoform,reported
+PMC6380427,A2G2,IgG1 glycoform,,,,physical,Tm_CH2,DSC,65.9 ± 0.17,65.9,°C,not_ratio,Table 4 row 8 col 2,same_glycoform,reported
+PMC6380427,A2G2,IgG1 glycoform,,,,physical,Tm_Fab,DSC,70.6 ± 0.06,70.6,°C,not_ratio,Table 4 row 8 col 3,same_glycoform,reported
+PMC6380427,A2G2,IgG1 glycoform,,,,physical,Tm_CH3,DSC,80.0 ± 0.07,80.0,°C,not_ratio,Table 4 row 8 col 4,same_glycoform,reported
+PMC6380427,A2G2,IgG1 glycoform,,,,physical,Tagg,SLS,68.4 ± 0.2,68.4,°C,not_ratio,Table 4 row 8 col 5,same_glycoform,reported
+PMC6380427,A2G2,IgG1 glycoform,,,,physical,Tm_FS,fluorescence,63.5 ± 0.4,63.5,°C,not_ratio,Table 4 row 8 col 6,same_glycoform,reported
+PMC6380427,A2G2S2,IgG1 glycoform,,,,function,EC50,ADCC reporter,4.34,4.34,ng/mL,not_ratio,Table 3 row 9 col 2,same_glycoform,reported
+PMC6380427,A2G2S2,IgG1 glycoform,,,,physical,Tm_CH2,DSC,66.0 ± 0.43,66.0,°C,not_ratio,Table 4 row 9 col 2,same_glycoform,reported
+PMC6380427,A2G2S2,IgG1 glycoform,,,,physical,Tm_Fab,DSC,70.4 ± 0.05,70.4,°C,not_ratio,Table 4 row 9 col 3,same_glycoform,reported
+PMC6380427,A2G2S2,IgG1 glycoform,,,,physical,Tm_CH3,DSC,80.2 ± 0.07,80.2,°C,not_ratio,Table 4 row 9 col 4,same_glycoform,reported
+PMC6380427,A2G2S2,IgG1 glycoform,,,,physical,Tagg,SLS,68.1 ± 0.4,68.1,°C,not_ratio,Table 4 row 9 col 5,same_glycoform,reported
+PMC6380427,A2G2S2,IgG1 glycoform,,,,physical,Tm_FS,fluorescence,63.2 ± 0.1,63.2,°C,not_ratio,Table 4 row 9 col 6,same_glycoform,reported
+PMC6380427,HM,IgG1 glycoform,,,,function,EC50,ADCC reporter,8.96,8.96,ng/mL,not_ratio,Table 3 row 10 col 2,same_glycoform,reported
+PMC6380427,HM,IgG1 glycoform,,,,physical,Tm_CH2,DSC,61.6 ± 0.05,61.6,°C,not_ratio,Table 4 row 10 col 2,same_glycoform,reported
+PMC6380427,HM,IgG1 glycoform,,,,physical,Tm_Fab,DSC,70.8 ± 0.02,70.8,°C,not_ratio,Table 4 row 10 col 3,same_glycoform,reported
+PMC6380427,HM,IgG1 glycoform,,,,physical,Tm_CH3,DSC,79.4 ± 0.07,79.4,°C,not_ratio,Table 4 row 10 col 4,same_glycoform,reported
+PMC6380427,HM,IgG1 glycoform,,,,physical,Tagg,SLS,68.3 ± 0.3,68.3,°C,not_ratio,Table 4 row 10 col 5,same_glycoform,reported
+PMC6380427,HM,IgG1 glycoform,,,,physical,Tm_FS,fluorescence,60.6 ± 0.3,60.6,°C,not_ratio,Table 4 row 10 col 6,same_glycoform,reported
+PMC6380427,GlcNAc-Fuc,IgG1 glycoform,,,,function,EC50,ADCC reporter,n.d,,ng/mL,not_ratio,Table 3 row 11 col 2,same_glycoform,not_determined
+PMC6380427,GlcNAc-Fuc,IgG1 glycoform,,,,physical,Tm_CH2,DSC,59.8 ± 0.07,59.8,°C,not_ratio,Table 4 row 11 col 2,same_glycoform,reported
+PMC6380427,GlcNAc-Fuc,IgG1 glycoform,,,,physical,Tm_Fab,DSC,70.8 ± 0.02,70.8,°C,not_ratio,Table 4 row 11 col 3,same_glycoform,reported
+PMC6380427,GlcNAc-Fuc,IgG1 glycoform,,,,physical,Tm_CH3,DSC,79.2 ± 0.09,79.2,°C,not_ratio,Table 4 row 11 col 4,same_glycoform,reported
+PMC6380427,GlcNAc-Fuc,IgG1 glycoform,,,,physical,Tagg,SLS,68.0 ± 0.2,68.0,°C,not_ratio,Table 4 row 11 col 5,same_glycoform,reported
+PMC6380427,GlcNAc-Fuc,IgG1 glycoform,,,,physical,Tm_FS,fluorescence,58.8 ± 0.2,58.8,°C,not_ratio,Table 4 row 11 col 6,same_glycoform,reported
+PMC6380427,GlcNAc,IgG1 glycoform,,,,function,EC50,ADCC reporter,n.d,,ng/mL,not_ratio,Table 3 row 12 col 2,same_glycoform,not_determined
+PMC6380427,GlcNAc,IgG1 glycoform,,,,physical,Tm_CH2,DSC,59.6 ± 0.07,59.6,°C,not_ratio,Table 4 row 12 col 2,same_glycoform,reported
+PMC6380427,GlcNAc,IgG1 glycoform,,,,physical,Tm_Fab,DSC,70.8 ± 0.02,70.8,°C,not_ratio,Table 4 row 12 col 3,same_glycoform,reported
+PMC6380427,GlcNAc,IgG1 glycoform,,,,physical,Tm_CH3,DSC,79.2 ± 0.09,79.2,°C,not_ratio,Table 4 row 12 col 4,same_glycoform,reported
+PMC6380427,GlcNAc,IgG1 glycoform,,,,physical,Tagg,SLS,67.8 ± 0.1,67.8,°C,not_ratio,Table 4 row 12 col 5,same_glycoform,reported
+PMC6380427,GlcNAc,IgG1 glycoform,,,,physical,Tm_FS,fluorescence,58.4 ± 0.4,58.4,°C,not_ratio,Table 4 row 12 col 6,same_glycoform,reported
+PMC10155210,A33 Fab,0.05 mg/mL,4,,,physical,Tm,intrinsic fluorescence,70.8 (0.1),70.8,°C,not_ratio,Table 1 row 3 col 2,same_concentration,reported
+PMC10155210,A33 Fab,0.05 mg/mL,4,65,,physical,kobs,SEC-HPLC fit,0.039 (0.001),0.039,1/min,not_ratio,Table 1 row 3 col 7,same_concentration,reported
+PMC10155210,A33 Fab,0.1 mg/mL,4,,,physical,Tm,intrinsic fluorescence,71 (0.1),71.0,°C,not_ratio,Table 1 row 4 col 2,same_concentration,reported
+PMC10155210,A33 Fab,0.1 mg/mL,4,65,,physical,kobs,SEC-HPLC fit,0.043 (0.001),0.043,1/min,not_ratio,Table 1 row 4 col 7,same_concentration,reported
+PMC10155210,A33 Fab,0.2 mg/mL,4,,,physical,Tm,intrinsic fluorescence,70.6 (0.1),70.6,°C,not_ratio,Table 1 row 5 col 2,same_concentration,reported
+PMC10155210,A33 Fab,0.2 mg/mL,4,65,,physical,kobs,SEC-HPLC fit,0.042 (0.001),0.042,1/min,not_ratio,Table 1 row 5 col 7,same_concentration,reported
+PMC10155210,A33 Fab,0.4 mg/mL,4,,,physical,Tm,intrinsic fluorescence,70.8 (0.1),70.8,°C,not_ratio,Table 1 row 6 col 2,same_concentration,reported
+PMC10155210,A33 Fab,0.4 mg/mL,4,65,,physical,kobs,SEC-HPLC fit,0.041 (0.001),0.041,1/min,not_ratio,Table 1 row 6 col 7,same_concentration,reported
+PMC10155210,A33 Fab,1 mg/mL,4,,,physical,Tm,intrinsic fluorescence,72.6 (0.3),72.6,°C,not_ratio,Table 1 row 7 col 2,same_concentration,reported
+PMC10155210,A33 Fab,1 mg/mL,4,65,,physical,kobs,SEC-HPLC fit,0.041 (0.001),0.041,1/min,not_ratio,Table 1 row 7 col 7,same_concentration,reported
+PMC10155210,A33 Fab,2 mg/mL,4,,,physical,Tm,intrinsic fluorescence,71.6 (0.1),71.6,°C,not_ratio,Table 1 row 8 col 2,same_concentration,reported
+PMC10155210,A33 Fab,2 mg/mL,4,65,,physical,kobs,SEC-HPLC fit,0.035 (0.001),0.035,1/min,not_ratio,Table 1 row 8 col 7,same_concentration,reported
+PMC10155210,A33 Fab,4 mg/mL,4,,,physical,Tm,intrinsic fluorescence,70.1 (0.3),70.1,°C,not_ratio,Table 1 row 9 col 2,same_concentration,reported
+PMC10155210,A33 Fab,4 mg/mL,4,65,,physical,kobs,SEC-HPLC fit,0.027 (0.001),0.027,1/min,not_ratio,Table 1 row 9 col 7,same_concentration,reported
+PMC10155210,A33 Fab,8 mg/mL,4,,,physical,Tm,intrinsic fluorescence,73.6 (0.1),73.6,°C,not_ratio,Table 1 row 10 col 2,same_concentration,reported
+PMC10155210,A33 Fab,8 mg/mL,4,65,,physical,kobs,SEC-HPLC fit,0.021 (0.001),0.021,1/min,not_ratio,Table 1 row 10 col 7,same_concentration,reported
+PMC10155210,A33 Fab,25 mg/mL,4,,,physical,Tm,intrinsic fluorescence,77.2 (0.1),77.2,°C,not_ratio,Table 1 row 11 col 2,same_concentration,reported
+PMC10155210,A33 Fab,25 mg/mL,4,65,,physical,kobs,SEC-HPLC fit,0.0060 (0.0005),0.006,1/min,not_ratio,Table 1 row 11 col 7,same_concentration,reported
+PMC10155210,A33 Fab,50 mg/mL,4,,,physical,Tm,intrinsic fluorescence,78.4 (0.05),78.4,°C,not_ratio,Table 1 row 12 col 2,same_concentration,reported
+PMC10155210,A33 Fab,50 mg/mL,4,65,,physical,kobs,SEC-HPLC fit,0.0018 (0.0001),0.0018,1/min,not_ratio,Table 1 row 12 col 7,same_concentration,reported
+PMC10155210,A33 Fab,100 mg/mL,4,,,physical,Tm,intrinsic fluorescence,79.9 (0.3),79.9,°C,not_ratio,Table 1 row 13 col 2,same_concentration,reported
+PMC10155210,A33 Fab,100 mg/mL,4,65,,physical,kobs,SEC-HPLC fit,0.0006 (0.0001),0.0006,1/min,not_ratio,Table 1 row 13 col 7,same_concentration,reported
+PMC11539065,A33 Fab C226S,no excipient 0 mg/mL pH 7,7,,,physical,Tm,intrinsic fluorescence,79.4,79.4,°C,not_ratio,Table 1 row 2 col 3,same_formulation,check_prior_source
+PMC11539065,A33 Fab C226S,no excipient 0 mg/mL pH 7,7,65,,physical,ln_v,initial aggregation rate fit,–0.51 (+0.3),-0.51,ln(%/day),not_ratio,Table 1 row 2 col 4,same_formulation,check_prior_source
+PMC11539065,A33 Fab C226S,no excipient 0 mg/mL pH 4.5,4.5,,,physical,Tm,intrinsic fluorescence,77.1 (1.0),77.1,°C,not_ratio,Table 1 row 2 col 5,same_formulation,reported
+PMC11539065,A33 Fab C226S,no excipient 0 mg/mL pH 4.5,4.5,65,,physical,ln_v,initial aggregation rate fit,3.9 (+0.1),3.9,ln(%/day),not_ratio,Table 1 row 2 col 6,same_formulation,reported
+PMC11539065,A33 Fab C226S,trehalose 50 mg/mL pH 7,7,,,physical,Tm,intrinsic fluorescence,80.4,80.4,°C,not_ratio,Table 1 row 3 col 3,same_formulation,check_prior_source
+PMC11539065,A33 Fab C226S,trehalose 100 mg/mL pH 4.5,4.5,65,,physical,ln_v,initial aggregation rate fit,3.0 (+0.3),3.0,ln(%/day),not_ratio,Table 1 row 4 col 6,same_formulation,reported
+PMC11539065,A33 Fab C226S,trehalose 200 mg/mL pH 4.5,4.5,65,,physical,ln_v,initial aggregation rate fit,2.5 (+0.1),2.5,ln(%/day),not_ratio,Table 1 row 5 col 6,same_formulation,reported
+PMC11539065,A33 Fab C226S,sucrose 50 mg/mL pH 7,7,,,physical,Tm,intrinsic fluorescence,80.2,80.2,°C,not_ratio,Table 1 row 6 col 3,same_formulation,check_prior_source
+PMC11539065,A33 Fab C226S,sucrose 100 mg/mL pH 4.5,4.5,65,,physical,ln_v,initial aggregation rate fit,3.4 (+0.2),3.4,ln(%/day),not_ratio,Table 1 row 7 col 6,same_formulation,reported
+PMC11539065,A33 Fab C226S,sucrose 200 mg/mL pH 4.5,4.5,65,,physical,ln_v,initial aggregation rate fit,2.6 (+0.2),2.6,ln(%/day),not_ratio,Table 1 row 8 col 6,same_formulation,reported
+PMC11539065,A33 Fab C226S,mannitol 40 mg/mL pH 7,7,,,physical,Tm,intrinsic fluorescence,80.1,80.1,°C,not_ratio,Table 1 row 9 col 3,same_formulation,check_prior_source
+PMC11539065,A33 Fab C226S,mannitol 40 mg/mL pH 7,7,65,,physical,ln_v,initial aggregation rate fit,–0.99 (+0.5),-0.99,ln(%/day),not_ratio,Table 1 row 9 col 4,same_formulation,check_prior_source
+PMC11539065,A33 Fab C226S,mannitol 40 mg/mL pH 4.5,4.5,65,,physical,ln_v,initial aggregation rate fit,4.2 (+0.1),4.2,ln(%/day),not_ratio,Table 1 row 9 col 6,same_formulation,reported
+PMC11539065,A33 Fab C226S,mannitol 100 mg/mL pH 4.5,4.5,65,,physical,ln_v,initial aggregation rate fit,4.0 (+0.1),4.0,ln(%/day),not_ratio,Table 1 row 10 col 6,same_formulation,reported
+PMC11539065,A33 Fab C226S,sorbitol 40 mg/mL pH 7,7,,,physical,Tm,intrinsic fluorescence,80.3,80.3,°C,not_ratio,Table 1 row 11 col 3,same_formulation,check_prior_source
+PMC11539065,A33 Fab C226S,sorbitol 40 mg/mL pH 7,7,65,,physical,ln_v,initial aggregation rate fit,–1.17 (+0.3),-1.17,ln(%/day),not_ratio,Table 1 row 11 col 4,same_formulation,check_prior_source
+PMC11539065,A33 Fab C226S,sorbitol 40 mg/mL pH 4.5,4.5,65,,physical,ln_v,initial aggregation rate fit,4.2 (+0.1),4.2,ln(%/day),not_ratio,Table 1 row 11 col 6,same_formulation,reported
+PMC11539065,A33 Fab C226S,sorbitol 100 mg/mL pH 4.5,4.5,65,,physical,ln_v,initial aggregation rate fit,3.6 (+0.1),3.6,ln(%/day),not_ratio,Table 1 row 12 col 6,same_formulation,reported
+PMC11539065,A33 Fab C226S,Tween 20 4 mg/mL pH 7,7,,,physical,Tm,intrinsic fluorescence,80.5,80.5,°C,not_ratio,Table 1 row 13 col 3,same_formulation,check_prior_source
+PMC11539065,A33 Fab C226S,Tween 20 4 mg/mL pH 4.5,4.5,65,,physical,ln_v,initial aggregation rate fit,3.4 (+0.2),3.4,ln(%/day),not_ratio,Table 1 row 13 col 6,same_formulation,reported
+PMC11539065,A33 Fab C226S,Tween 20 8 mg/mL pH 4.5,4.5,65,,physical,ln_v,initial aggregation rate fit,3.5 (+0.2),3.5,ln(%/day),not_ratio,Table 1 row 14 col 6,same_formulation,reported
+PMC11539065,A33 Fab C226S,Tween 80 4 mg/mL pH 7,7,,,physical,Tm,intrinsic fluorescence,80.1,80.1,°C,not_ratio,Table 1 row 15 col 3,same_formulation,check_prior_source
+PMC11539065,A33 Fab C226S,Tween 80 4 mg/mL pH 7,7,65,,physical,ln_v,initial aggregation rate fit,–0.86 (+0.05),-0.86,ln(%/day),not_ratio,Table 1 row 15 col 4,same_formulation,check_prior_source
+PMC11539065,A33 Fab C226S,arginine 20 mg/mL pH 7,7,,,physical,Tm,intrinsic fluorescence,67.5,67.5,°C,not_ratio,Table 1 row 16 col 3,same_formulation,check_prior_source
+PMC11539065,A33 Fab C226S,arginine 20 mg/mL pH 4.5,4.5,65,,physical,ln_v,initial aggregation rate fit,3.8 (+0.1),3.8,ln(%/day),not_ratio,Table 1 row 16 col 6,same_formulation,reported
+PMC11539065,A33 Fab C226S,arginine 50 mg/mL pH 4.5,4.5,65,,physical,ln_v,initial aggregation rate fit,5.8 (+0.1),5.8,ln(%/day),not_ratio,Table 1 row 17 col 6,same_formulation,reported
+PMC11539065,A33 Fab C226S,glycine 10 mg/mL pH 4.5,4.5,,,physical,Tm,intrinsic fluorescence,79.1 (0.1),79.1,°C,not_ratio,Table 1 row 18 col 5,same_formulation,reported
+PMC11539065,A33 Fab C226S,glycine 20 mg/mL pH 7,7,,,physical,Tm,intrinsic fluorescence,81.6,81.6,°C,not_ratio,Table 1 row 19 col 3,same_formulation,check_prior_source
+PMC11539065,A33 Fab C226S,glycine 20 mg/mL pH 7,7,65,,physical,ln_v,initial aggregation rate fit,–2.14 (+0.5),-2.14,ln(%/day),not_ratio,Table 1 row 19 col 4,same_formulation,check_prior_source
+PMC11539065,A33 Fab C226S,glycine 20 mg/mL pH 4.5,4.5,,,physical,Tm,intrinsic fluorescence,79.6 (0.4),79.6,°C,not_ratio,Table 1 row 19 col 5,same_formulation,reported
+PMC11539065,A33 Fab C226S,glycine 20 mg/mL pH 4.5,4.5,65,,physical,ln_v,initial aggregation rate fit,4.1 (+0.1),4.1,ln(%/day),not_ratio,Table 1 row 19 col 6,same_formulation,reported
+PMC11539065,A33 Fab C226S,glycine 30 mg/mL pH 4.5,4.5,,,physical,Tm,intrinsic fluorescence,82.2 (1.0),82.2,°C,not_ratio,Table 1 row 20 col 5,same_formulation,reported
+PMC11539065,A33 Fab C226S,glycine 40 mg/mL pH 4.5,4.5,,,physical,Tm,intrinsic fluorescence,82.2 (0.8),82.2,°C,not_ratio,Table 1 row 21 col 5,same_formulation,reported
+PMC11539065,A33 Fab C226S,glycine 50 mg/mL pH 4.5,4.5,,,physical,Tm,intrinsic fluorescence,83.2 (0.2),83.2,°C,not_ratio,Table 1 row 22 col 5,same_formulation,reported
+PMC11539065,A33 Fab C226S,glycine 50 mg/mL pH 4.5,4.5,65,,physical,ln_v,initial aggregation rate fit,2.2 (+0.2),2.2,ln(%/day),not_ratio,Table 1 row 22 col 6,same_formulation,reported
+PMC11539065,A33 Fab C226S,glycine 60 mg/mL pH 4.5,4.5,,,physical,Tm,intrinsic fluorescence,83.6 (0.6),83.6,°C,not_ratio,Table 1 row 23 col 5,same_formulation,reported
+PMC12446506,Secukinumab,5 mM L-Met+200 mM trehalose,,,,physical,Tm1,UNcle-IPF,71.2 ± 0.1,71.2,°C,not_ratio,Table 2 row 2 col 2,same_formulation,reported
+PMC12446506,Secukinumab,5 mM L-Met+200 mM trehalose,,,,physical,Tm2,UNcle-IPF,83.7 ± 0.2,83.7,°C,not_ratio,Table 2 row 2 col 3,same_formulation,reported
+PMC12446506,Secukinumab,5 mM L-Met+200 mM trehalose,,,,physical,Tonset,UNcle-IPF,66.3 ± 0.6,66.3,°C,not_ratio,Table 2 row 2 col 4,same_formulation,reported
+PMC12446506,Secukinumab,5 mM L-Met+200 mM trehalose,,,,physical,Tagg266,UNcle,78.9 ± 0.2,78.9,°C,not_ratio,Table 2 row 2 col 5,same_formulation,reported
+PMC12446506,Secukinumab,5 mM L-Met+200 mM trehalose,,,,physical,Tagg473,UNcle,79.4 ± 0.6,79.4,°C,not_ratio,Table 2 row 2 col 6,same_formulation,reported
+PMC12446506,Secukinumab,5 mM L-Met+200 mM trehalose,,,,physical,Z-Ave rh,DLS,8.61 ± 3.81,8.61,nm,not_ratio,Table 3 row 2 col 2,same_formulation,reported
+PMC12446506,Secukinumab,5 mM L-Met+200 mM trehalose,,,,physical,PDI,DLS,0.21 ± 0.02,0.21,dimensionless,not_ratio,Table 3 row 2 col 3,same_formulation,reported
+PMC12446506,Secukinumab,25 mM L-Met+ 200 mM trehalose,,,,physical,Tm1,UNcle-IPF,71.1 ± 0.2,71.1,°C,not_ratio,Table 2 row 3 col 2,same_formulation,reported
+PMC12446506,Secukinumab,25 mM L-Met+ 200 mM trehalose,,,,physical,Tm2,UNcle-IPF,84.2 ± 0.6,84.2,°C,not_ratio,Table 2 row 3 col 3,same_formulation,reported
+PMC12446506,Secukinumab,25 mM L-Met+ 200 mM trehalose,,,,physical,Tonset,UNcle-IPF,66.5 ± 0.3,66.5,°C,not_ratio,Table 2 row 3 col 4,same_formulation,reported
+PMC12446506,Secukinumab,25 mM L-Met+ 200 mM trehalose,,,,physical,Tagg266,UNcle,78.6 ± 0.3,78.6,°C,not_ratio,Table 2 row 3 col 5,same_formulation,reported
+PMC12446506,Secukinumab,25 mM L-Met+ 200 mM trehalose,,,,physical,Tagg473,UNcle,78.8 ± 0.3,78.8,°C,not_ratio,Table 2 row 3 col 6,same_formulation,reported
+PMC12446506,Secukinumab,25 mM L-Met+ 200 mM trehalose,,,,physical,Z-Ave rh,DLS,8.47 ± 4.10,8.47,nm,not_ratio,Table 3 row 3 col 2,same_formulation,reported
+PMC12446506,Secukinumab,25 mM L-Met+ 200 mM trehalose,,,,physical,PDI,DLS,0.21 ± 0.03,0.21,dimensionless,not_ratio,Table 3 row 3 col 3,same_formulation,reported
+PMC12446506,Omalizumab,Control,,,,physical,Tm1,UNcle-IPF,71.4 ± 0.4,71.4,°C,not_ratio,Table 4 row 3 col 2,same_formulation,reported
+PMC12446506,Omalizumab,Control,,,,physical,Tm2,UNcle-IPF,81.9 ± 0.3,81.9,°C,not_ratio,Table 4 row 4 col 2,same_formulation,reported
+PMC12446506,Omalizumab,Control,,,,physical,Tonset,UNcle-IPF,63.0 ± 0.3,63.0,°C,not_ratio,Table 4 row 5 col 2,same_formulation,reported
+PMC12446506,Omalizumab,Control,,,,physical,Tagg266,UNcle,80.4 ± 0.4,80.4,°C,not_ratio,Table 4 row 6 col 2,same_formulation,reported
+PMC12446506,Omalizumab,Control,,,,physical,Tagg473,UNcle,83.5 ± 0.9,83.5,°C,not_ratio,Table 4 row 7 col 2,same_formulation,reported
+PMC12446506,Omalizumab,Control +25 mM L-Met,,,,physical,Tm1,UNcle-IPF,71.5 ± 0.1,71.5,°C,not_ratio,Table 4 row 3 col 3,same_formulation,reported
+PMC12446506,Omalizumab,Control +25 mM L-Met,,,,physical,Tm2,UNcle-IPF,83.1 ± 0.1,83.1,°C,not_ratio,Table 4 row 4 col 3,same_formulation,reported
+PMC12446506,Omalizumab,Control +25 mM L-Met,,,,physical,Tonset,UNcle-IPF,64.0 ± 0.5,64.0,°C,not_ratio,Table 4 row 5 col 3,same_formulation,reported
+PMC12446506,Omalizumab,Control +25 mM L-Met,,,,physical,Tagg266,UNcle,78.2 ± 0.7,78.2,°C,not_ratio,Table 4 row 6 col 3,same_formulation,reported
+PMC12446506,Omalizumab,Control +25 mM L-Met,,,,physical,Tagg473,UNcle,75.4 ± 0.1,75.4,°C,not_ratio,Table 4 row 7 col 3,same_formulation,reported
+PMC12446506,Omalizumab,25 mM L-Met +200 mM trehalose,,,,physical,Tm1,UNcle-IPF,71.5 ± 0.4,71.5,°C,not_ratio,Table 4 row 3 col 4,same_formulation,reported
+PMC12446506,Omalizumab,25 mM L-Met +200 mM trehalose,,,,physical,Tm2,UNcle-IPF,85.1 ± 0.7,85.1,°C,not_ratio,Table 4 row 4 col 4,same_formulation,reported
+PMC12446506,Omalizumab,25 mM L-Met +200 mM trehalose,,,,physical,Tonset,UNcle-IPF,64.1 ± 0.4,64.1,°C,not_ratio,Table 4 row 5 col 4,same_formulation,reported
+PMC12446506,Omalizumab,25 mM L-Met +200 mM trehalose,,,,physical,Tagg266,UNcle,88.6 ± 0.6,88.6,°C,not_ratio,Table 4 row 6 col 4,same_formulation,reported
+PMC12446506,Omalizumab,25 mM L-Met +200 mM trehalose,,,,physical,Tagg473,UNcle,88.9 ± 0.9,88.9,°C,not_ratio,Table 4 row 7 col 4,same_formulation,reported
+PMC12446506,Cetuximab,Control,,,,physical,Tm1,UNcle-IPF,69.5 ± 0.6,69.5,°C,not_ratio,Table 4 row 3 col 5,same_formulation,reported
+PMC12446506,Cetuximab,Control,,,,physical,Tm2,UNcle-IPF,74.5 ± 0.1,74.5,°C,not_ratio,Table 4 row 4 col 5,same_formulation,reported
+PMC12446506,Cetuximab,Control,,,,physical,Tonset,UNcle-IPF,62.6 ± 0.3,62.6,°C,not_ratio,Table 4 row 5 col 5,same_formulation,reported
+PMC12446506,Cetuximab,Control,,,,physical,Tagg266,UNcle,70.5 ± 0.3,70.5,°C,not_ratio,Table 4 row 6 col 5,same_formulation,reported
+PMC12446506,Cetuximab,Control,,,,physical,Tagg473,UNcle,70.7 ± 0.2,70.7,°C,not_ratio,Table 4 row 7 col 5,same_formulation,reported
+PMC12446506,Cetuximab,Control +25 mM L-Met,,,,physical,Tm1,UNcle-IPF,69.0 ± 0.3,69.0,°C,not_ratio,Table 4 row 3 col 6,same_formulation,reported
+PMC12446506,Cetuximab,Control +25 mM L-Met,,,,physical,Tm2,UNcle-IPF,74.2 ± 0.3,74.2,°C,not_ratio,Table 4 row 4 col 6,same_formulation,reported
+PMC12446506,Cetuximab,Control +25 mM L-Met,,,,physical,Tonset,UNcle-IPF,63.4 ± 0.0,63.4,°C,not_ratio,Table 4 row 5 col 6,same_formulation,reported
+PMC12446506,Cetuximab,Control +25 mM L-Met,,,,physical,Tagg266,UNcle,71.4 ± 0.2,71.4,°C,not_ratio,Table 4 row 6 col 6,same_formulation,reported
+PMC12446506,Cetuximab,Control +25 mM L-Met,,,,physical,Tagg473,UNcle,71.4 ± 0.3,71.4,°C,not_ratio,Table 4 row 7 col 6,same_formulation,reported
+PMC12446506,Cetuximab,25 mM L-Met +200 mM trehalose,,,,physical,Tm1,UNcle-IPF,69.0 ± 0.2,69.0,°C,not_ratio,Table 4 row 3 col 7,same_formulation,reported
+PMC12446506,Cetuximab,25 mM L-Met +200 mM trehalose,,,,physical,Tm2,UNcle-IPF,/,,°C,not_ratio,Table 4 row 4 col 7,same_formulation,unreported
+PMC12446506,Cetuximab,25 mM L-Met +200 mM trehalose,,,,physical,Tonset,UNcle-IPF,60.9 ± 0.4,60.9,°C,not_ratio,Table 4 row 5 col 7,same_formulation,reported
+PMC12446506,Cetuximab,25 mM L-Met +200 mM trehalose,,,,physical,Tagg266,UNcle,69.2 ± 0.4,69.2,°C,not_ratio,Table 4 row 6 col 7,same_formulation,reported
+PMC12446506,Cetuximab,25 mM L-Met +200 mM trehalose,,,,physical,Tagg473,UNcle,73.2 ± 0.4,73.2,°C,not_ratio,Table 4 row 7 col 7,same_formulation,reported
+PMC12567146,Tislelizumab,Time 0 2,,,,physical,monomer,SEC,99.02,99.02,%,SEC distribution,Table 1 row 6 col 3,same_arm,reported
+PMC12567146,Tislelizumab,Time 0 2,,,,physical,aggregate,SEC,0.98,0.98,%,SEC distribution,Table 1 row 6 col 4,same_arm,reported
+PMC12567146,Tislelizumab,Time 0 2,,,,physical,fragment,SEC,0,0.0,%,SEC distribution,Table 1 row 6 col 5,same_arm,reported
+PMC12567146,Tislelizumab,Time 0 2,,,,physical,measured_pH,USP 791,6.37,6.37,pH,not_ratio,Table 1 row 6 col 6,same_arm,reported
+PMC12567146,Tislelizumab,Time 0 2,,,,physical,Tm1,nanoDSF,68.3,68.3,°C,not_ratio,Table 1 row 6 col 9 peak 1,same_arm,reported
+PMC12567146,Tislelizumab,Time 0 2,,,,physical,Tm2,nanoDSF,76.9,76.9,°C,not_ratio,Table 1 row 6 col 9 peak 2,same_arm,reported
+PMC12567146,Tislelizumab,Time 0 2,,,,physical,Tm3,nanoDSF,91.4,91.4,°C,not_ratio,Table 1 row 6 col 9 peak 3,same_arm,reported
+PMC12567146,Tislelizumab,1 Day 2,,,,physical,monomer,SEC,99.08,99.08,%,SEC distribution,Table 1 row 7 col 3,same_arm,reported
+PMC12567146,Tislelizumab,1 Day 2,,,,physical,aggregate,SEC,0.92,0.92,%,SEC distribution,Table 1 row 7 col 4,same_arm,reported
+PMC12567146,Tislelizumab,1 Day 2,,,,physical,fragment,SEC,0,0.0,%,SEC distribution,Table 1 row 7 col 5,same_arm,reported
+PMC12567146,Tislelizumab,1 Day 2,,,,physical,measured_pH,USP 791,6.37,6.37,pH,not_ratio,Table 1 row 7 col 6,same_arm,reported
+PMC12567146,Tislelizumab,7 Days 2,,,,physical,monomer,SEC,99.11,99.11,%,SEC distribution,Table 1 row 8 col 3,same_arm,reported
+PMC12567146,Tislelizumab,7 Days 2,,,,physical,aggregate,SEC,0.89,0.89,%,SEC distribution,Table 1 row 8 col 4,same_arm,reported
+PMC12567146,Tislelizumab,7 Days 2,,,,physical,fragment,SEC,0,0.0,%,SEC distribution,Table 1 row 8 col 5,same_arm,reported
+PMC12567146,Tislelizumab,7 Days 2,,,,physical,measured_pH,USP 791,6.37,6.37,pH,not_ratio,Table 1 row 8 col 6,same_arm,reported
+PMC12567146,Tislelizumab,14 Days 2,,,,physical,monomer,SEC,99.09,99.09,%,SEC distribution,Table 1 row 9 col 3,same_arm,reported
+PMC12567146,Tislelizumab,14 Days 2,,,,physical,aggregate,SEC,0.91,0.91,%,SEC distribution,Table 1 row 9 col 4,same_arm,reported
+PMC12567146,Tislelizumab,14 Days 2,,,,physical,fragment,SEC,0,0.0,%,SEC distribution,Table 1 row 9 col 5,same_arm,reported
+PMC12567146,Tislelizumab,14 Days 2,,,,physical,measured_pH,USP 791,6.37,6.37,pH,not_ratio,Table 1 row 9 col 6,same_arm,reported
+PMC12567146,Tislelizumab,21 Days 2,,,,physical,monomer,SEC,99.07,99.07,%,SEC distribution,Table 1 row 10 col 3,same_arm,reported
+PMC12567146,Tislelizumab,21 Days 2,,,,physical,aggregate,SEC,0.93,0.93,%,SEC distribution,Table 1 row 10 col 4,same_arm,reported
+PMC12567146,Tislelizumab,21 Days 2,,,,physical,fragment,SEC,0,0.0,%,SEC distribution,Table 1 row 10 col 5,same_arm,reported
+PMC12567146,Tislelizumab,21 Days 2,,,,physical,measured_pH,USP 791,6.37,6.37,pH,not_ratio,Table 1 row 10 col 6,same_arm,reported
+PMC12567146,Tislelizumab,28 Days 2,,,,physical,monomer,SEC,99.07,99.07,%,SEC distribution,Table 1 row 11 col 3,same_arm,reported
+PMC12567146,Tislelizumab,28 Days 2,,,,physical,aggregate,SEC,0.93,0.93,%,SEC distribution,Table 1 row 11 col 4,same_arm,reported
+PMC12567146,Tislelizumab,28 Days 2,,,,physical,fragment,SEC,0,0.0,%,SEC distribution,Table 1 row 11 col 5,same_arm,reported
+PMC12567146,Tislelizumab,28 Days 2,,,,physical,measured_pH,USP 791,6.37,6.37,pH,not_ratio,Table 1 row 11 col 6,same_arm,reported
+PMC12567146,Tislelizumab,31 Days 2,,,,physical,monomer,SEC,99.04,99.04,%,SEC distribution,Table 1 row 12 col 3,same_arm,reported
+PMC12567146,Tislelizumab,31 Days 2,,,,physical,aggregate,SEC,0.96,0.96,%,SEC distribution,Table 1 row 12 col 4,same_arm,reported
+PMC12567146,Tislelizumab,31 Days 2,,,,physical,fragment,SEC,0,0.0,%,SEC distribution,Table 1 row 12 col 5,same_arm,reported
+PMC12567146,Tislelizumab,31 Days 2,,,,physical,measured_pH,USP 791,6.37,6.37,pH,not_ratio,Table 1 row 12 col 6,same_arm,reported
+PMC12567146,Tislelizumab,31 Days 2,,,,physical,Tm1,nanoDSF,68.6,68.6,°C,not_ratio,Table 1 row 12 col 9 peak 1,same_arm,reported
+PMC12567146,Tislelizumab,31 Days 2,,,,physical,Tm2,nanoDSF,76.8,76.8,°C,not_ratio,Table 1 row 12 col 9 peak 2,same_arm,reported
+PMC12567146,Tislelizumab,31 Days 2,,,,physical,Tm3,nanoDSF,91.4,91.4,°C,not_ratio,Table 1 row 12 col 9 peak 3,same_arm,reported
+PMC12567146,Tislelizumab,1 Year 2,,,,physical,monomer,SEC,99.09,99.09,%,SEC distribution,Table 1 row 13 col 3,same_arm,reported
+PMC12567146,Tislelizumab,1 Year 2,,,,physical,aggregate,SEC,0.91,0.91,%,SEC distribution,Table 1 row 13 col 4,same_arm,reported
+PMC12567146,Tislelizumab,1 Year 2,,,,physical,fragment,SEC,0,0.0,%,SEC distribution,Table 1 row 13 col 5,same_arm,reported
+PMC12567146,Tislelizumab,1 Year 2,,,,physical,measured_pH,USP 791,6.27,6.27,pH,not_ratio,Table 1 row 13 col 6,same_arm,reported
+PMC12567146,Tislelizumab,RT 3,,,,physical,monomer,SEC,99.06,99.06,%,SEC distribution,Table 1 row 14 col 3,same_arm,reported
+PMC12567146,Tislelizumab,RT 3,,,,physical,aggregate,SEC,0.94,0.94,%,SEC distribution,Table 1 row 14 col 4,same_arm,reported
+PMC12567146,Tislelizumab,RT 3,,,,physical,fragment,SEC,0,0.0,%,SEC distribution,Table 1 row 14 col 5,same_arm,reported
+PMC12567146,Tislelizumab,RT 3,,,,physical,measured_pH,USP 791,6.55,6.55,pH,not_ratio,Table 1 row 14 col 6,same_arm,reported
+PMC12567146,Tislelizumab,RT 3,,,,physical,Tm1,nanoDSF,68.8,68.8,°C,not_ratio,Table 1 row 14 col 9 peak 1,same_arm,reported
+PMC12567146,Tislelizumab,RT 3,,,,physical,Tm2,nanoDSF,79.3,79.3,°C,not_ratio,Table 1 row 14 col 9 peak 2,same_arm,reported
+PMC12567146,Tislelizumab,RT 3,,,,physical,Tm3,nanoDSF,91.4,91.4,°C,not_ratio,Table 1 row 14 col 9 peak 3,same_arm,reported
+PMC12567146,Tislelizumab,RT 7 Days 3,,,,physical,monomer,SEC,99.04,99.04,%,SEC distribution,Table 1 row 15 col 3,same_arm,reported
+PMC12567146,Tislelizumab,RT 7 Days 3,,,,physical,aggregate,SEC,0.96,0.96,%,SEC distribution,Table 1 row 15 col 4,same_arm,reported
+PMC12567146,Tislelizumab,RT 7 Days 3,,,,physical,fragment,SEC,0,0.0,%,SEC distribution,Table 1 row 15 col 5,same_arm,reported
+PMC12567146,Tislelizumab,RT 7 Days 3,,,,physical,measured_pH,USP 791,6.57,6.57,pH,not_ratio,Table 1 row 15 col 6,same_arm,reported
+PMC12567146,Tislelizumab,RT 14 Days 3,,,,physical,monomer,SEC,99.07,99.07,%,SEC distribution,Table 1 row 16 col 3,same_arm,reported
+PMC12567146,Tislelizumab,RT 14 Days 3,,,,physical,aggregate,SEC,0.93,0.93,%,SEC distribution,Table 1 row 16 col 4,same_arm,reported
+PMC12567146,Tislelizumab,RT 14 Days 3,,,,physical,fragment,SEC,0,0.0,%,SEC distribution,Table 1 row 16 col 5,same_arm,reported
+PMC12567146,Tislelizumab,RT 14 Days 3,,,,physical,measured_pH,USP 791,6.59,6.59,pH,not_ratio,Table 1 row 16 col 6,same_arm,reported
+PMC12567146,Tislelizumab,40 °C 4,,40,24,physical,monomer,SEC,94.00,94.0,%,SEC distribution,Table 1 row 17 col 3,same_arm,reported
+PMC12567146,Tislelizumab,40 °C 4,,40,24,physical,aggregate,SEC,6.00,6.0,%,SEC distribution,Table 1 row 17 col 4,same_arm,reported
+PMC12567146,Tislelizumab,40 °C 4,,40,24,physical,fragment,SEC,0,0.0,%,SEC distribution,Table 1 row 17 col 5,same_arm,reported
+PMC12567146,Tislelizumab,40 °C 4,,40,24,physical,measured_pH,USP 791,6.45,6.45,pH,not_ratio,Table 1 row 17 col 6,same_arm,reported
+PMC12567146,Tislelizumab,40 °C 4,,40,24,physical,Tm1,nanoDSF,68.8,68.8,°C,not_ratio,Table 1 row 17 col 9 peak 1,same_arm,reported
+PMC12567146,Tislelizumab,40 °C 4,,40,24,physical,Tm2,nanoDSF,79.0,79.0,°C,not_ratio,Table 1 row 17 col 9 peak 2,same_arm,reported
+PMC12567146,Tislelizumab,40 °C 4,,40,24,physical,Tm3,nanoDSF,91.5,91.5,°C,not_ratio,Table 1 row 17 col 9 peak 3,same_arm,reported
+PMC12567146,Tislelizumab,50 °C 4,,50,24,physical,monomer,SEC,85.99,85.99,%,SEC distribution,Table 1 row 18 col 3,same_arm,reported
+PMC12567146,Tislelizumab,50 °C 4,,50,24,physical,aggregate,SEC,14.0,14.0,%,SEC distribution,Table 1 row 18 col 4,same_arm,reported
+PMC12567146,Tislelizumab,50 °C 4,,50,24,physical,fragment,SEC,0,0.0,%,SEC distribution,Table 1 row 18 col 5,same_arm,reported
+PMC12567146,Tislelizumab,50 °C 4,,50,24,physical,measured_pH,USP 791,6.55,6.55,pH,not_ratio,Table 1 row 18 col 6,same_arm,reported
+PMC12567146,Tislelizumab,Acidic Low 4,,,24,physical,monomer,SEC,97.48,97.48,%,SEC distribution,Table 1 row 19 col 3,same_arm,reported
+PMC12567146,Tislelizumab,Acidic Low 4,,,24,physical,aggregate,SEC,2.52,2.52,%,SEC distribution,Table 1 row 19 col 4,same_arm,reported
+PMC12567146,Tislelizumab,Acidic Low 4,,,24,physical,fragment,SEC,0,0.0,%,SEC distribution,Table 1 row 19 col 5,same_arm,reported
+PMC12567146,Tislelizumab,Acidic Low 4,,,24,physical,measured_pH,USP 791,6.04,6.04,pH,not_ratio,Table 1 row 19 col 6,same_arm,reported
+PMC12567146,Tislelizumab,Acidic High 4,,,24,physical,monomer,SEC,98.93,98.93,%,SEC distribution,Table 1 row 20 col 3,same_arm,reported
+PMC12567146,Tislelizumab,Acidic High 4,,,24,physical,aggregate,SEC,1.07,1.07,%,SEC distribution,Table 1 row 20 col 4,same_arm,reported
+PMC12567146,Tislelizumab,Acidic High 4,,,24,physical,fragment,SEC,0,0.0,%,SEC distribution,Table 1 row 20 col 5,same_arm,reported
+PMC12567146,Tislelizumab,Acidic High 4,,,24,physical,measured_pH,USP 791,4.98,4.98,pH,not_ratio,Table 1 row 20 col 6,same_arm,reported
+PMC12567146,Tislelizumab,Basic Low 4,,,24,physical,monomer,SEC,89.98,89.98,%,SEC distribution,Table 1 row 21 col 3,same_arm,reported
+PMC12567146,Tislelizumab,Basic Low 4,,,24,physical,aggregate,SEC,1.72,1.72,%,SEC distribution,Table 1 row 21 col 4,same_arm,reported
+PMC12567146,Tislelizumab,Basic Low 4,,,24,physical,fragment,SEC,8.3,8.3,%,SEC distribution,Table 1 row 21 col 5,same_arm,reported
+PMC12567146,Tislelizumab,Basic Low 4,,,24,physical,measured_pH,USP 791,7.72,7.72,pH,not_ratio,Table 1 row 21 col 6,same_arm,reported
+PMC12567146,Tislelizumab,Basic High 4,,,24,physical,monomer,SEC,ND,,%,SEC distribution,Table 1 row 22 col 3,same_arm,not_detected
+PMC12567146,Tislelizumab,Basic High 4,,,24,physical,aggregate,SEC,ND,,%,SEC distribution,Table 1 row 22 col 4,same_arm,not_detected
+PMC12567146,Tislelizumab,Basic High 4,,,24,physical,fragment,SEC,100,100.0,%,SEC distribution,Table 1 row 22 col 5,same_arm,reported
+PMC12567146,Tislelizumab,Basic High 4,,,24,physical,measured_pH,USP 791,8.70,8.7,pH,not_ratio,Table 1 row 22 col 6,same_arm,reported
+PMC12567146,Tislelizumab,Ox Low 4,,,24,physical,monomer,SEC,99.01,99.01,%,SEC distribution,Table 1 row 23 col 3,same_arm,reported
+PMC12567146,Tislelizumab,Ox Low 4,,,24,physical,aggregate,SEC,0.99,0.99,%,SEC distribution,Table 1 row 23 col 4,same_arm,reported
+PMC12567146,Tislelizumab,Ox Low 4,,,24,physical,fragment,SEC,0,0.0,%,SEC distribution,Table 1 row 23 col 5,same_arm,reported
+PMC12567146,Tislelizumab,Ox Low 4,,,24,physical,measured_pH,USP 791,6.37,6.37,pH,not_ratio,Table 1 row 23 col 6,same_arm,reported
+PMC12567146,Tislelizumab,Ox High 4,,,24,physical,monomer,SEC,99.10,99.1,%,SEC distribution,Table 1 row 24 col 3,same_arm,reported
+PMC12567146,Tislelizumab,Ox High 4,,,24,physical,aggregate,SEC,0.90,0.9,%,SEC distribution,Table 1 row 24 col 4,same_arm,reported
+PMC12567146,Tislelizumab,Ox High 4,,,24,physical,fragment,SEC,0,0.0,%,SEC distribution,Table 1 row 24 col 5,same_arm,reported
+PMC12567146,Tislelizumab,Ox High 4,,,24,physical,measured_pH,USP 791,6.24,6.24,pH,not_ratio,Table 1 row 24 col 6,same_arm,reported
+PMC12567146,Tislelizumab,UV 4,,,24,physical,monomer,SEC,98.86,98.86,%,SEC distribution,Table 1 row 25 col 3,same_arm,reported
+PMC12567146,Tislelizumab,UV 4,,,24,physical,aggregate,SEC,1.14,1.14,%,SEC distribution,Table 1 row 25 col 4,same_arm,reported
+PMC12567146,Tislelizumab,UV 4,,,24,physical,fragment,SEC,0,0.0,%,SEC distribution,Table 1 row 25 col 5,same_arm,reported
+PMC12567146,Tislelizumab,UV 4,,,24,physical,measured_pH,USP 791,6.27,6.27,pH,not_ratio,Table 1 row 25 col 6,same_arm,reported
+PMC4581217,beta-lactoglobulin,pH 5.5,5.5,,,physical,Tagg,DLS,65,65.0,°C,not_ratio,Table 1 row 2 col 2,same_formulation,buffer_changes_with_ph
+PMC4581217,beta-lactoglobulin,pH 5.5,5.5,,,physical,Z-average,DLS,6.94,6.94,nm,not_ratio,Table 1 row 2 col 4,same_formulation,buffer_changes_with_ph
+PMC4581217,beta-lactoglobulin,pH 5.5,5.5,,,physical,Tm,DSC,76.7,76.7,°C,not_ratio,Table 2 row 2 col 2,same_formulation,buffer_changes_with_ph
+PMC4581217,beta-lactoglobulin,pH 5.5,5.5,,,physical,Tm_alpha_loss,Raman,70.5,70.5,°C,not_ratio,Table 2 row 2 col 6,same_formulation,buffer_changes_with_ph
+PMC4581217,beta-lactoglobulin,pH 5.5,5.5,,,physical,Tm_beta_gain,Raman,72.1,72.1,°C,not_ratio,Table 2 row 2 col 7,same_formulation,buffer_changes_with_ph
+PMC4581217,beta-lactoglobulin,pH 7.0,7.0,,,physical,Tagg,DLS,56,56.0,°C,not_ratio,Table 1 row 3 col 2,same_formulation,buffer_changes_with_ph
+PMC4581217,beta-lactoglobulin,pH 7.0,7.0,,,physical,Z-average,DLS,6.87,6.87,nm,not_ratio,Table 1 row 3 col 4,same_formulation,buffer_changes_with_ph
+PMC4581217,beta-lactoglobulin,pH 7.0,7.0,,,physical,Tm,DSC,69.2,69.2,°C,not_ratio,Table 2 row 3 col 2,same_formulation,buffer_changes_with_ph
+PMC4581217,beta-lactoglobulin,pH 7.0,7.0,,,physical,Tm_alpha_loss,Raman,62.9,62.9,°C,not_ratio,Table 2 row 3 col 6,same_formulation,buffer_changes_with_ph
+PMC4581217,beta-lactoglobulin,pH 7.0,7.0,,,physical,Tm_beta_gain,Raman,66.0,66.0,°C,not_ratio,Table 2 row 3 col 7,same_formulation,buffer_changes_with_ph
+PMC4581217,beta-lactoglobulin,pH 8.5,8.5,,,physical,Tagg,DLS,52,52.0,°C,not_ratio,Table 1 row 4 col 2,same_formulation,buffer_changes_with_ph
+PMC4581217,beta-lactoglobulin,pH 8.5,8.5,,,physical,Z-average,DLS,3.63,3.63,nm,not_ratio,Table 1 row 4 col 4,same_formulation,buffer_changes_with_ph
+PMC4581217,beta-lactoglobulin,pH 8.5,8.5,,,physical,Tm,DSC,66.0,66.0,°C,not_ratio,Table 2 row 4 col 2,same_formulation,buffer_changes_with_ph
+PMC4581217,beta-lactoglobulin,pH 8.5,8.5,,,physical,Tm_alpha_loss,Raman,59.1,59.1,°C,not_ratio,Table 2 row 4 col 6,same_formulation,buffer_changes_with_ph
+PMC4581217,beta-lactoglobulin,pH 8.5,8.5,,,physical,Tm_beta_gain,Raman,62.0,62.0,°C,not_ratio,Table 2 row 4 col 7,same_formulation,buffer_changes_with_ph
+PMC4839713,BSA,60 °C,7,60,,physical,t_half_denaturation,kinetic parameter,19±1,19.0,min,not_ratio,Table 1 row 2 col 2,same_arm,reported
+PMC4839713,BSA,60 °C,7,60,,physical,non_aggregated_limit,kinetic parameter,0.51±0.01,0.51,fraction,unfolded protein,Table 1 row 2 col 3,same_arm,reported
+PMC4839713,BSA,65 °C,7,65,,physical,t_half_denaturation,kinetic parameter,13.6±0.6,13.6,min,not_ratio,Table 1 row 3 col 2,same_arm,reported
+PMC4839713,BSA,65 °C,7,65,,physical,non_aggregated_limit,kinetic parameter,0.35±0.01,0.35,fraction,unfolded protein,Table 1 row 3 col 3,same_arm,reported
+PMC4839713,BSA,70 °C,7,70,,physical,t_half_denaturation,kinetic parameter,1.6±0.1,1.6,min,not_ratio,Table 1 row 4 col 2,same_arm,reported
+PMC4839713,BSA,70 °C,7,70,,physical,non_aggregated_limit,kinetic parameter,0.05±0.01,0.05,fraction,unfolded protein,Table 1 row 4 col 3,same_arm,reported
+PMC4839713,BSA,80 °C,7,80,,physical,t_half_denaturation,kinetic parameter,1.5±0.1,1.5,min,not_ratio,Table 1 row 5 col 2,same_arm,reported
+PMC4839713,BSA,80 °C,7,80,,physical,non_aggregated_limit,kinetic parameter,0.06±0.01,0.06,fraction,unfolded protein,Table 1 row 5 col 3,same_arm,reported
+PMC5986994,HSA,0 h,7.4,,0,chemical,carbonyl,carbonyl assay,2.29 ± 0.19,2.29,nmol/mg HSA,HSA mass,Table 1 row 3 col 2,same_arm,reported
+PMC5986994,HSA,0 h,7.4,,0,physical,alpha_helix,CD,67.9 ± 2.3,67.9,%,secondary structure content,Table 1 row 3 col 3,same_arm,reported
+PMC5986994,HSA,0 h,7.4,,0,physical,Tm,DSC,59.63 ± 0.15,59.63,°C,not_ratio,Table 1 row 3 col 5,same_arm,reported
+PMC5986994,HSA,6 h,7.4,,6,chemical,carbonyl,carbonyl assay,3.31 ± 0.41*,3.31,nmol/mg HSA,HSA mass,Table 1 row 4 col 2,same_arm,reported
+PMC5986994,HSA,6 h,7.4,,6,physical,alpha_helix,CD,69.9 ± 1.9,69.9,%,secondary structure content,Table 1 row 4 col 3,same_arm,reported
+PMC5986994,HSA,6 h,7.4,,6,physical,Tm,DSC,59.53 ± 0.12,59.53,°C,not_ratio,Table 1 row 4 col 5,same_arm,reported
+PMC5986994,HSA,12 h,7.4,,12,chemical,carbonyl,carbonyl assay,4.00 ± 0.28**,4.0,nmol/mg HSA,HSA mass,Table 1 row 5 col 2,same_arm,reported
+PMC5986994,HSA,12 h,7.4,,12,physical,alpha_helix,CD,68.3 ± 2.6,68.3,%,secondary structure content,Table 1 row 5 col 3,same_arm,reported
+PMC5986994,HSA,12 h,7.4,,12,physical,Tm,DSC,59.50 ± 0.10,59.5,°C,not_ratio,Table 1 row 5 col 5,same_arm,reported
+PMC5986994,HSA,24 h,7.4,,24,chemical,carbonyl,carbonyl assay,4.84 ± 0.35**,4.84,nmol/mg HSA,HSA mass,Table 1 row 6 col 2,same_arm,reported
+PMC5986994,HSA,24 h,7.4,,24,physical,alpha_helix,CD,69.7 ± 2.4,69.7,%,secondary structure content,Table 1 row 6 col 3,same_arm,reported
+PMC5986994,HSA,24 h,7.4,,24,physical,Tm,DSC,58.86 ± 0.06**,58.86,°C,not_ratio,Table 1 row 6 col 5,same_arm,reported
+PMC5986994,HSA,48 h,7.4,,48,chemical,carbonyl,carbonyl assay,5.56 ± 0.21**,5.56,nmol/mg HSA,HSA mass,Table 1 row 7 col 2,same_arm,reported
+PMC5986994,HSA,48 h,7.4,,48,physical,alpha_helix,CD,68.5 ± 1.5,68.5,%,secondary structure content,Table 1 row 7 col 3,same_arm,reported
+PMC5986994,HSA,48 h,7.4,,48,physical,Tm,DSC,58.93 ± 0.15**,58.93,°C,not_ratio,Table 1 row 7 col 5,same_arm,reported
+PMC5986994,HSA,48 h (without ascorbic acid),7.4,,48,chemical,carbonyl,carbonyl assay,2.46 ± 0.27,2.46,nmol/mg HSA,HSA mass,Table 1 row 8 col 2,same_arm,reported
+PMC5986994,HSA,48 h (without ascorbic acid),7.4,,48,physical,alpha_helix,CD,66.2 ± 2.1,66.2,%,secondary structure content,Table 1 row 8 col 3,same_arm,reported
+PMC5986994,HSA,48 h (without ascorbic acid),7.4,,48,physical,Tm,DSC,59.73 ± 0.21,59.73,°C,not_ratio,Table 1 row 8 col 5,same_arm,reported
+PMC5986994,HSA,48 h (with DTPA),7.4,,48,chemical,carbonyl,carbonyl assay,2.32 ± 0.33,2.32,nmol/mg HSA,HSA mass,Table 1 row 9 col 2,same_arm,reported
+PMC5986994,HSA,48 h (with DTPA),7.4,,48,physical,alpha_helix,CD,67.7 ± 1.9,67.7,%,secondary structure content,Table 1 row 9 col 3,same_arm,reported
+PMC5986994,HSA,48 h (with DTPA),7.4,,48,physical,Tm,DSC,59.57 ± 0.23,59.57,°C,not_ratio,Table 1 row 9 col 5,same_arm,reported
+PMC6601562,Bevacizumab,Control (2-8°C),,,,physical,collision_cross_section,TWIMS,7640±85Ȧ2,7640.0,Å²,not_ratio,DOCX SI Table 1 row 2 col 2,same_arm,age_in_label
+PMC6601562,Bevacizumab,6 Month (2-8°C),,,,physical,collision_cross_section,TWIMS,7638±34Ȧ2,7638.0,Å²,not_ratio,DOCX SI Table 1 row 2 col 3,same_arm,age_in_label
+PMC6601562,Bevacizumab,1 Month (25°C),,25,,physical,collision_cross_section,TWIMS,7671±42Ȧ2,7671.0,Å²,not_ratio,DOCX SI Table 1 row 2 col 4,same_arm,age_in_label
+PMC6601562,Bevacizumab,3 Months (25°C),,25,,physical,collision_cross_section,TWIMS,7668±90Ȧ2,7668.0,Å²,not_ratio,DOCX SI Table 1 row 2 col 5,same_arm,age_in_label
+PMC6601562,Bevacizumab,6 Months (25°C),,25,,physical,collision_cross_section,TWIMS,7638±36Ȧ2,7638.0,Å²,not_ratio,DOCX SI Table 1 row 2 col 6,same_arm,age_in_label
+PMC6601562,Trastuzumab,Control (2-8°C),,,,physical,collision_cross_section,TWIMS,7620±107Ȧ2,7620.0,Å²,not_ratio,DOCX SI Table 1 row 3 col 2,same_arm,age_in_label
+PMC6601562,Trastuzumab,6 Month (2-8°C),,,,physical,collision_cross_section,TWIMS,7623±70Ȧ2,7623.0,Å²,not_ratio,DOCX SI Table 1 row 3 col 3,same_arm,age_in_label
+PMC6601562,Trastuzumab,1 Month (25°C),,25,,physical,collision_cross_section,TWIMS,7649±69Ȧ2,7649.0,Å²,not_ratio,DOCX SI Table 1 row 3 col 4,same_arm,age_in_label
+PMC6601562,Trastuzumab,3 Months (25°C),,25,,physical,collision_cross_section,TWIMS,7642±120Ȧ2,7642.0,Å²,not_ratio,DOCX SI Table 1 row 3 col 5,same_arm,age_in_label
+PMC6601562,Trastuzumab,6 Months (25°C),,25,,physical,collision_cross_section,TWIMS,7627±52Ȧ2,7627.0,Å²,not_ratio,DOCX SI Table 1 row 3 col 6,same_arm,age_in_label
+PMC6601562,NISTmAb,Control (2-8°C),,,,physical,collision_cross_section,TWIMS,7631±88Ȧ2,7631.0,Å²,not_ratio,DOCX SI Table 1 row 4 col 2,same_arm,age_in_label
+PMC6601562,NISTmAb,6 Month (2-8°C),,,,physical,collision_cross_section,TWIMS,7671±49Ȧ2,7671.0,Å²,not_ratio,DOCX SI Table 1 row 4 col 3,same_arm,age_in_label
+PMC6601562,NISTmAb,1 Month (25°C),,25,,physical,collision_cross_section,TWIMS,7687±55Ȧ2,7687.0,Å²,not_ratio,DOCX SI Table 1 row 4 col 4,same_arm,age_in_label
+PMC6601562,NISTmAb,3 Months (25°C),,25,,physical,collision_cross_section,TWIMS,7682±77Ȧ2,7682.0,Å²,not_ratio,DOCX SI Table 1 row 4 col 5,same_arm,age_in_label
+PMC6601562,NISTmAb,6 Months (25°C),,25,,physical,collision_cross_section,TWIMS,7660±45Ȧ2,7660.0,Å²,not_ratio,DOCX SI Table 1 row 4 col 6,same_arm,age_in_label
+PMC6601562,Rituximab,Control (2-8°C),,,,physical,collision_cross_section,TWIMS,7585±90Ȧ2,7585.0,Å²,not_ratio,DOCX SI Table 1 row 5 col 2,same_arm,age_in_label
+PMC6601562,Rituximab,6 Month (2-8°C),,,,physical,collision_cross_section,TWIMS,7584±49Ȧ2,7584.0,Å²,not_ratio,DOCX SI Table 1 row 5 col 3,same_arm,age_in_label
+PMC6601562,Rituximab,1 Month (25°C),,25,,physical,collision_cross_section,TWIMS,7604±27Ȧ2,7604.0,Å²,not_ratio,DOCX SI Table 1 row 5 col 4,same_arm,age_in_label
+PMC6601562,Rituximab,3 Months (25°C),,25,,physical,collision_cross_section,TWIMS,7594±113Ȧ2,7594.0,Å²,not_ratio,DOCX SI Table 1 row 5 col 5,same_arm,age_in_label
+PMC6601562,Rituximab,6 Months (25°C),,25,,physical,collision_cross_section,TWIMS,7569±67Ȧ2,7569.0,Å²,not_ratio,DOCX SI Table 1 row 5 col 6,same_arm,age_in_label
+PMC6601562,Rituximab (Expired),Control (2-8°C),,,,physical,collision_cross_section,TWIMS,7586±107Ȧ2,7586.0,Å²,not_ratio,DOCX SI Table 1 row 6 col 2,same_arm,age_in_label
+PMC6601562,Rituximab (Expired),6 Month (2-8°C),,,,physical,collision_cross_section,TWIMS,7581±47Ȧ2,7581.0,Å²,not_ratio,DOCX SI Table 1 row 6 col 3,same_arm,age_in_label
+PMC6601562,Rituximab (Expired),1 Month (25°C),,25,,physical,collision_cross_section,TWIMS,7587±34Ȧ2,7587.0,Å²,not_ratio,DOCX SI Table 1 row 6 col 4,same_arm,age_in_label
+PMC6601562,Rituximab (Expired),3 Months (25°C),,25,,physical,collision_cross_section,TWIMS,7601±100Ȧ2,7601.0,Å²,not_ratio,DOCX SI Table 1 row 6 col 5,same_arm,age_in_label
+PMC6601562,Rituximab (Expired),6 Months (25°C),,25,,physical,collision_cross_section,TWIMS,7573±40Ȧ2,7573.0,Å²,not_ratio,DOCX SI Table 1 row 6 col 6,same_arm,age_in_label
+PMC6975629,VHH(WT),VHH/mCherry study,,,,function,KD,ITC,68.97 ± 12.70,68.97,nM,not_ratio,Table 1 row 3 col 4,same_construct,reported
+PMC6975629,VHH(WT),VHH/mCherry study,,,,function,KD,SPR,162.97 ± 47.53,162.97,nM,not_ratio,Table 1 row 3 col 7,same_construct,reported
+PMC6975629,VHH(WT),VHH/mCherry study,,,,physical,Tm1,DSF,52.35 ± 0.04,52.35,°C,not_ratio,Table 1 row 3 col 8,same_construct,reported
+PMC6975629,VHH(WT),VHH/mCherry study,,,,physical,Tm2,DSF,70.2 ± 0.14,70.2,°C,not_ratio,Table 1 row 3 col 9,same_construct,reported
+PMC6975629,C24A,VHH/mCherry study,,,,function,KD,ITC,86.96 ± 9.81,86.96,nM,not_ratio,Table 1 row 4 col 4,same_construct,reported
+PMC6975629,C24A,VHH/mCherry study,,,,function,KD,SPR,193.12 ± 61.18,193.12,nM,not_ratio,Table 1 row 4 col 7,same_construct,reported
+PMC6975629,C24A,VHH/mCherry study,,,,physical,Tm1,DSF,47.25 ± 0.04,47.25,°C,not_ratio,Table 1 row 4 col 8,same_construct,reported
+PMC6975629,C24A,VHH/mCherry study,,,,physical,Tm2,DSF,ND,,°C,not_ratio,Table 1 row 4 col 9,same_construct,not_detected
+PMC6975629,C98A,VHH/mCherry study,,,,function,KD,ITC,121.80 ± 17.36,121.8,nM,not_ratio,Table 1 row 5 col 4,same_construct,reported
+PMC6975629,C98A,VHH/mCherry study,,,,function,KD,SPR,193.84 ± 31.38,193.84,nM,not_ratio,Table 1 row 5 col 7,same_construct,reported
+PMC6975629,C98A,VHH/mCherry study,,,,physical,Tm1,DSF,46.80 ± 0.10,46.8,°C,not_ratio,Table 1 row 5 col 8,same_construct,reported
+PMC6975629,C98A,VHH/mCherry study,,,,physical,Tm2,DSF,ND,,°C,not_ratio,Table 1 row 5 col 9,same_construct,not_detected
+PMC6975629,C24A/C98A,VHH/mCherry study,,,,function,KD,ITC,168.92 ± 31.66,168.92,nM,not_ratio,Table 1 row 6 col 4,same_construct,reported
+PMC6975629,C24A/C98A,VHH/mCherry study,,,,function,KD,SPR,211.15 ± 85.04,211.15,nM,not_ratio,Table 1 row 6 col 7,same_construct,reported
+PMC6975629,C24A/C98A,VHH/mCherry study,,,,physical,Tm1,DSF,47.02 ± 0.06,47.02,°C,not_ratio,Table 1 row 6 col 8,same_construct,reported
+PMC6975629,C24A/C98A,VHH/mCherry study,,,,physical,Tm2,DSF,ND,,°C,not_ratio,Table 1 row 6 col 9,same_construct,not_detected
+PMC7990158,dKiH-Fc-k01h01,Fc thermal scan,,,,physical,Tm1,thermal scan,72.53 ± 0.28,72.53,°C,not_ratio,Table 1 row 2 col 2,same_construct,reported
+PMC7990158,dKiH-Fc-k01h01,Fc thermal scan,,,,physical,Tm2,thermal scan,79.15 ± 0.11,79.15,°C,not_ratio,Table 1 row 2 col 3,same_construct,reported
+PMC7990158,dKiH-Fc-k03h03,Fc thermal scan,,,,physical,Tm1,thermal scan,72.83 ± 0.17,72.83,°C,not_ratio,Table 1 row 3 col 2,same_construct,reported
+PMC7990158,dKiH-Fc-k03h03,Fc thermal scan,,,,physical,Tm2,thermal scan,78.21 ± 0.29*,78.21,°C,not_ratio,Table 1 row 3 col 3,same_construct,reported
+PMC7990158,dKiH-Fc-k01h03,Fc thermal scan,,,,physical,Tm1,thermal scan,72.54 ± 0.15,72.54,°C,not_ratio,Table 1 row 4 col 2,same_construct,reported
+PMC7990158,dKiH-Fc-k01h03,Fc thermal scan,,,,physical,Tm2,thermal scan,78.70 ± 0.10**,78.7,°C,not_ratio,Table 1 row 4 col 3,same_construct,reported
+PMC7990158,dKiH-Fc-k03h01,Fc thermal scan,,,,physical,Tm1,thermal scan,72.48 ± 0.32,72.48,°C,not_ratio,Table 1 row 5 col 2,same_construct,reported
+PMC7990158,dKiH-Fc-k03h01,Fc thermal scan,,,,physical,Tm2,thermal scan,78.39 ± 0.15***,78.39,°C,not_ratio,Table 1 row 5 col 3,same_construct,reported
+PMC8409793,mAb1,antibody panel,,,,physical,Tm,thermal scan,70.9 ± 0.8,70.9,°C,not_ratio,DOCX Table S1 row 2 col 4,same_material_only,reported
+PMC8409793,mAb1,antibody panel,,4,,physical,storage_aggregation,ordinal,-,,ordinal,not_ratio,DOCX Table S1 row 2 col 5,same_material_only,qualitative
+PMC8409793,mAb2,antibody panel,,,,physical,Tm,thermal scan,76.0 ± 0.5,76.0,°C,not_ratio,DOCX Table S1 row 3 col 4,same_material_only,reported
+PMC8409793,mAb2,antibody panel,,4,,physical,storage_aggregation,ordinal,-,,ordinal,not_ratio,DOCX Table S1 row 3 col 5,same_material_only,qualitative
+PMC8409793,mAb3,antibody panel,,,,physical,Tm,thermal scan,66.8 ± 0.4,66.8,°C,not_ratio,DOCX Table S1 row 4 col 4,same_material_only,reported
+PMC8409793,mAb3,antibody panel,,4,,physical,storage_aggregation,ordinal,-,,ordinal,not_ratio,DOCX Table S1 row 4 col 5,same_material_only,qualitative
+PMC8409793,mAb4,antibody panel,,,,physical,Tm,thermal scan,65.4 ± 0.1,65.4,°C,not_ratio,DOCX Table S1 row 5 col 4,same_material_only,reported
+PMC8409793,mAb4,antibody panel,,4,,physical,storage_aggregation,ordinal,-,,ordinal,not_ratio,DOCX Table S1 row 5 col 5,same_material_only,qualitative
+PMC8409793,mAb5,antibody panel,,,,physical,Tm,thermal scan,60.4 ± 0.3,60.4,°C,not_ratio,DOCX Table S1 row 6 col 4,same_material_only,reported
+PMC8409793,mAb5,antibody panel,,4,,physical,storage_aggregation,ordinal,-,,ordinal,not_ratio,DOCX Table S1 row 6 col 5,same_material_only,qualitative
+PMC8409793,mAb6,antibody panel,,,,physical,Tm,thermal scan,68.8 ± 0.4,68.8,°C,not_ratio,DOCX Table S1 row 7 col 4,same_material_only,reported
+PMC8409793,mAb6,antibody panel,,4,,physical,storage_aggregation,ordinal,+,,ordinal,not_ratio,DOCX Table S1 row 7 col 5,same_material_only,qualitative
+PMC8409793,mAb7,antibody panel,,,,physical,Tm,thermal scan,65.7 ± 0.1,65.7,°C,not_ratio,DOCX Table S1 row 8 col 4,same_material_only,reported
+PMC8409793,mAb7,antibody panel,,4,,physical,storage_aggregation,ordinal,+,,ordinal,not_ratio,DOCX Table S1 row 8 col 5,same_material_only,qualitative
+PMC8409793,mAb8,antibody panel,,,,physical,Tm,thermal scan,70.6 ± 0.5,70.6,°C,not_ratio,DOCX Table S1 row 9 col 4,same_material_only,reported
+PMC8409793,mAb8,antibody panel,,4,,physical,storage_aggregation,ordinal,-,,ordinal,not_ratio,DOCX Table S1 row 9 col 5,same_material_only,qualitative
+PMC8409793,mAb9,antibody panel,,,,physical,Tm,thermal scan,82.7 ± 0.2,82.7,°C,not_ratio,DOCX Table S1 row 10 col 4,same_material_only,reported
+PMC8409793,mAb9,antibody panel,,4,,physical,storage_aggregation,ordinal,-,,ordinal,not_ratio,DOCX Table S1 row 10 col 5,same_material_only,qualitative
+PMC8409793,mAb10,antibody panel,,,,physical,Tm,thermal scan,66.3 ± 1.0,66.3,°C,not_ratio,DOCX Table S1 row 11 col 4,same_material_only,reported
+PMC8409793,mAb10,antibody panel,,4,,physical,storage_aggregation,ordinal,,,ordinal,not_ratio,DOCX Table S1 row 11 col 5,same_material_only,qualitative
+PMC8409793,mAb11,antibody panel,,,,physical,Tm,thermal scan,75.3 ± 0.2,75.3,°C,not_ratio,DOCX Table S1 row 12 col 4,same_material_only,reported
+PMC8409793,mAb11,antibody panel,,4,,physical,storage_aggregation,ordinal,-,,ordinal,not_ratio,DOCX Table S1 row 12 col 5,same_material_only,qualitative
+PMC8409793,mAb12,antibody panel,,,,physical,Tm,thermal scan,61.5 ± 0.7,61.5,°C,not_ratio,DOCX Table S1 row 13 col 4,same_material_only,reported
+PMC8409793,mAb12,antibody panel,,4,,physical,storage_aggregation,ordinal,-,,ordinal,not_ratio,DOCX Table S1 row 13 col 5,same_material_only,qualitative
+PMC8409793,mAb13,antibody panel,,,,physical,Tm,thermal scan,68.3 ± 0.4,68.3,°C,not_ratio,DOCX Table S1 row 14 col 4,same_material_only,reported
+PMC8409793,mAb13,antibody panel,,4,,physical,storage_aggregation,ordinal,-,,ordinal,not_ratio,DOCX Table S1 row 14 col 5,same_material_only,qualitative
+PMC8409793,mAb14,antibody panel,,,,physical,Tm,thermal scan,73.0 ± 0.7,73.0,°C,not_ratio,DOCX Table S1 row 15 col 4,same_material_only,reported
+PMC8409793,mAb14,antibody panel,,4,,physical,storage_aggregation,ordinal,-,,ordinal,not_ratio,DOCX Table S1 row 15 col 5,same_material_only,qualitative
+PMC8409793,mAb15,antibody panel,,,,physical,Tm,thermal scan,75.5 ± 0.3,75.5,°C,not_ratio,DOCX Table S1 row 16 col 4,same_material_only,reported
+PMC8409793,mAb15,antibody panel,,4,,physical,storage_aggregation,ordinal,-,,ordinal,not_ratio,DOCX Table S1 row 16 col 5,same_material_only,qualitative
+PMC8409793,mAb16,antibody panel,,,,physical,Tm,thermal scan,60.9 ± 0.4,60.9,°C,not_ratio,DOCX Table S1 row 17 col 4,same_material_only,reported
+PMC8409793,mAb16,antibody panel,,4,,physical,storage_aggregation,ordinal,-,,ordinal,not_ratio,DOCX Table S1 row 17 col 5,same_material_only,qualitative
+PMC8409793,mAb17,antibody panel,,,,physical,Tm,thermal scan,70.0 ± 0.8,70.0,°C,not_ratio,DOCX Table S1 row 18 col 4,same_material_only,reported
+PMC8409793,mAb17,antibody panel,,4,,physical,storage_aggregation,ordinal,-,,ordinal,not_ratio,DOCX Table S1 row 18 col 5,same_material_only,qualitative
+PMC8409793,mAb18,antibody panel,,,,physical,Tm,thermal scan,67.6 ± 0.7,67.6,°C,not_ratio,DOCX Table S1 row 19 col 4,same_material_only,reported
+PMC8409793,mAb18,antibody panel,,4,,physical,storage_aggregation,ordinal,-,,ordinal,not_ratio,DOCX Table S1 row 19 col 5,same_material_only,qualitative
+PMC8409793,mAb19,antibody panel,,,,physical,Tm,thermal scan,74.2 ± 0.6,74.2,°C,not_ratio,DOCX Table S1 row 20 col 4,same_material_only,reported
+PMC8409793,mAb19,antibody panel,,4,,physical,storage_aggregation,ordinal,-,,ordinal,not_ratio,DOCX Table S1 row 20 col 5,same_material_only,qualitative
+PMC8409793,mAb20,antibody panel,,,,physical,Tm,thermal scan,72.0 ± 0.9,72.0,°C,not_ratio,DOCX Table S1 row 21 col 4,same_material_only,reported
+PMC8409793,mAb20,antibody panel,,4,,physical,storage_aggregation,ordinal,-,,ordinal,not_ratio,DOCX Table S1 row 21 col 5,same_material_only,qualitative
+PMC8409793,mAb21,antibody panel,,,,physical,Tm,thermal scan,78.0 ± 0.7,78.0,°C,not_ratio,DOCX Table S1 row 22 col 4,same_material_only,reported
+PMC8409793,mAb21,antibody panel,,4,,physical,storage_aggregation,ordinal,-,,ordinal,not_ratio,DOCX Table S1 row 22 col 5,same_material_only,qualitative
+PMC8409793,mAb22,antibody panel,,,,physical,Tm,thermal scan,71.5 ± 0.4,71.5,°C,not_ratio,DOCX Table S1 row 23 col 4,same_material_only,reported
+PMC8409793,mAb22,antibody panel,,4,,physical,storage_aggregation,ordinal,-,,ordinal,not_ratio,DOCX Table S1 row 23 col 5,same_material_only,qualitative
+PMC8409793,mAb23,antibody panel,,,,physical,Tm,thermal scan,77.0 ± 0.5,77.0,°C,not_ratio,DOCX Table S1 row 24 col 4,same_material_only,reported
+PMC8409793,mAb23,antibody panel,,4,,physical,storage_aggregation,ordinal,-,,ordinal,not_ratio,DOCX Table S1 row 24 col 5,same_material_only,qualitative
+PMC8409793,mAb24,antibody panel,,,,physical,Tm,thermal scan,80.0 ± 0.6,80.0,°C,not_ratio,DOCX Table S1 row 25 col 4,same_material_only,reported
+PMC8409793,mAb24,antibody panel,,4,,physical,storage_aggregation,ordinal,-,,ordinal,not_ratio,DOCX Table S1 row 25 col 5,same_material_only,qualitative
+PMC8409793,mAb25,antibody panel,,,,physical,Tm,thermal scan,60.4 ± 1.0,60.4,°C,not_ratio,DOCX Table S1 row 26 col 4,same_material_only,reported
+PMC8409793,mAb25,antibody panel,,4,,physical,storage_aggregation,ordinal,-,,ordinal,not_ratio,DOCX Table S1 row 26 col 5,same_material_only,qualitative
+PMC8409793,mAb26,antibody panel,,,,physical,Tm,thermal scan,74.6 ± 1.1,74.6,°C,not_ratio,DOCX Table S1 row 27 col 4,same_material_only,reported
+PMC8409793,mAb26,antibody panel,,4,,physical,storage_aggregation,ordinal,-,,ordinal,not_ratio,DOCX Table S1 row 27 col 5,same_material_only,qualitative
+PMC8409793,Trastuzumab,antibody panel,,,,physical,Tm,thermal scan,81.0 ± 0.2,81.0,°C,not_ratio,DOCX Table S1 row 28 col 4,same_material_only,reported
+PMC8409793,Trastuzumab,antibody panel,,4,,physical,storage_aggregation,ordinal,-,,ordinal,not_ratio,DOCX Table S1 row 28 col 5,same_material_only,qualitative

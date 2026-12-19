@@ -1,0 +1,279 @@
+pmcid,panel,axis,material,reference,temperature_c,ph,half_raw,unit,half_min,quality,locator,source_sha256
+PMC7492553,PMC7492553_temperature_A,temperature,m3,1,20,7.5,139.63,min,139.63,reported,Table 2 r3 c2,b54fbe578ef20aba6c154d9e02f40eeee79a63fa52f5f3d86fe0da206a3893d3
+PMC7492553,PMC7492553_ph_A,ph,m3,1,50,6,18.59,min,18.59,reported,Table 2 r10 c2,b54fbe578ef20aba6c154d9e02f40eeee79a63fa52f5f3d86fe0da206a3893d3
+PMC7492553,PMC7492553_temperature_A,temperature,m3,1,30,7.5,89.81,min,89.81,reported,Table 2 r3 c3,b54fbe578ef20aba6c154d9e02f40eeee79a63fa52f5f3d86fe0da206a3893d3
+PMC7492553,PMC7492553_ph_A,ph,m3,1,50,7,27.35,min,27.35,reported,Table 2 r10 c3,b54fbe578ef20aba6c154d9e02f40eeee79a63fa52f5f3d86fe0da206a3893d3
+PMC7492553,PMC7492553_temperature_A,temperature,m3,1,40,7.5,67.46,min,67.46,reported,Table 2 r3 c4,b54fbe578ef20aba6c154d9e02f40eeee79a63fa52f5f3d86fe0da206a3893d3
+PMC7492553,PMC7492553_ph_A,ph,m3,1,50,8,29.42,min,29.42,reported,Table 2 r10 c4,b54fbe578ef20aba6c154d9e02f40eeee79a63fa52f5f3d86fe0da206a3893d3
+PMC7492553,PMC7492553_temperature_A,temperature,m3,1,50,7.5,32.56,min,32.56,reported,Table 2 r3 c5,b54fbe578ef20aba6c154d9e02f40eeee79a63fa52f5f3d86fe0da206a3893d3
+PMC7492553,PMC7492553_ph_A,ph,m3,1,50,9,22.75,min,22.75,reported,Table 2 r10 c5,b54fbe578ef20aba6c154d9e02f40eeee79a63fa52f5f3d86fe0da206a3893d3
+PMC7492553,PMC7492553_temperature_A,temperature,m3,1,60,7.5,18.32,min,18.32,reported,Table 2 r3 c6,b54fbe578ef20aba6c154d9e02f40eeee79a63fa52f5f3d86fe0da206a3893d3
+PMC7492553,PMC7492553_ph_A,ph,m3,1,50,10,15.43,min,15.43,reported,Table 2 r10 c6,b54fbe578ef20aba6c154d9e02f40eeee79a63fa52f5f3d86fe0da206a3893d3
+PMC7492553,PMC7492553_temperature_A,temperature,m4,0,20,7.5,272.60,min,272.6,reported,Table 2 r4 c2,b54fbe578ef20aba6c154d9e02f40eeee79a63fa52f5f3d86fe0da206a3893d3
+PMC7492553,PMC7492553_ph_A,ph,m4,0,50,6,44.42,min,44.42,reported,Table 2 r11 c2,b54fbe578ef20aba6c154d9e02f40eeee79a63fa52f5f3d86fe0da206a3893d3
+PMC7492553,PMC7492553_temperature_A,temperature,m4,0,30,7.5,174.20,min,174.2,reported,Table 2 r4 c3,b54fbe578ef20aba6c154d9e02f40eeee79a63fa52f5f3d86fe0da206a3893d3
+PMC7492553,PMC7492553_ph_A,ph,m4,0,50,7,52.40,min,52.4,reported,Table 2 r11 c3,b54fbe578ef20aba6c154d9e02f40eeee79a63fa52f5f3d86fe0da206a3893d3
+PMC7492553,PMC7492553_temperature_A,temperature,m4,0,40,7.5,129.26,min,129.26,reported,Table 2 r4 c4,b54fbe578ef20aba6c154d9e02f40eeee79a63fa52f5f3d86fe0da206a3893d3
+PMC7492553,PMC7492553_ph_A,ph,m4,0,50,8,61.27,min,61.27,reported,Table 2 r11 c4,b54fbe578ef20aba6c154d9e02f40eeee79a63fa52f5f3d86fe0da206a3893d3
+PMC7492553,PMC7492553_temperature_A,temperature,m4,0,50,7.5,64.25,min,64.25,reported,Table 2 r4 c5,b54fbe578ef20aba6c154d9e02f40eeee79a63fa52f5f3d86fe0da206a3893d3
+PMC7492553,PMC7492553_ph_A,ph,m4,0,50,9,42.10,min,42.1,reported,Table 2 r11 c5,b54fbe578ef20aba6c154d9e02f40eeee79a63fa52f5f3d86fe0da206a3893d3
+PMC7492553,PMC7492553_temperature_A,temperature,m4,0,60,7.5,38.36,min,38.36,reported,Table 2 r4 c6,b54fbe578ef20aba6c154d9e02f40eeee79a63fa52f5f3d86fe0da206a3893d3
+PMC7492553,PMC7492553_ph_A,ph,m4,0,50,10,26.85,min,26.85,reported,Table 2 r11 c6,b54fbe578ef20aba6c154d9e02f40eeee79a63fa52f5f3d86fe0da206a3893d3
+PMC7492553,PMC7492553_temperature_A,temperature,m5,0,20,7.5,183.47,min,183.47,reported,Table 2 r5 c2,b54fbe578ef20aba6c154d9e02f40eeee79a63fa52f5f3d86fe0da206a3893d3
+PMC7492553,PMC7492553_ph_A,ph,m5,0,50,6,24.16,min,24.16,reported,Table 2 r12 c2,b54fbe578ef20aba6c154d9e02f40eeee79a63fa52f5f3d86fe0da206a3893d3
+PMC7492553,PMC7492553_temperature_A,temperature,m5,0,30,7.5,128.81,min,128.81,reported,Table 2 r5 c3,b54fbe578ef20aba6c154d9e02f40eeee79a63fa52f5f3d86fe0da206a3893d3
+PMC7492553,PMC7492553_ph_A,ph,m5,0,50,7,38.25,min,38.25,reported,Table 2 r12 c3,b54fbe578ef20aba6c154d9e02f40eeee79a63fa52f5f3d86fe0da206a3893d3
+PMC7492553,PMC7492553_temperature_A,temperature,m5,0,40,7.5,92.15,min,92.15,reported,Table 2 r5 c4,b54fbe578ef20aba6c154d9e02f40eeee79a63fa52f5f3d86fe0da206a3893d3
+PMC7492553,PMC7492553_ph_A,ph,m5,0,50,8,42.60,min,42.6,reported,Table 2 r12 c4,b54fbe578ef20aba6c154d9e02f40eeee79a63fa52f5f3d86fe0da206a3893d3
+PMC7492553,PMC7492553_temperature_A,temperature,m5,0,50,7.5,43.51,min,43.51,reported,Table 2 r5 c5,b54fbe578ef20aba6c154d9e02f40eeee79a63fa52f5f3d86fe0da206a3893d3
+PMC7492553,PMC7492553_ph_A,ph,m5,0,50,9,30.67,min,30.67,reported,Table 2 r12 c5,b54fbe578ef20aba6c154d9e02f40eeee79a63fa52f5f3d86fe0da206a3893d3
+PMC7492553,PMC7492553_temperature_A,temperature,m5,0,60,7.5,25.91,min,25.91,reported,Table 2 r5 c6,b54fbe578ef20aba6c154d9e02f40eeee79a63fa52f5f3d86fe0da206a3893d3
+PMC7492553,PMC7492553_ph_A,ph,m5,0,50,10,19.20,min,19.2,reported,Table 2 r12 c6,b54fbe578ef20aba6c154d9e02f40eeee79a63fa52f5f3d86fe0da206a3893d3
+PMC7492553,PMC7492553_temperature_A,temperature,m6,0,20,7.5,392.54,min,392.54,reported,Table 2 r6 c2,b54fbe578ef20aba6c154d9e02f40eeee79a63fa52f5f3d86fe0da206a3893d3
+PMC7492553,PMC7492553_ph_A,ph,m6,0,50,6,46.91,min,46.91,reported,Table 2 r13 c2,b54fbe578ef20aba6c154d9e02f40eeee79a63fa52f5f3d86fe0da206a3893d3
+PMC7492553,PMC7492553_temperature_A,temperature,m6,0,30,7.5,232.15,min,232.15,reported,Table 2 r6 c3,b54fbe578ef20aba6c154d9e02f40eeee79a63fa52f5f3d86fe0da206a3893d3
+PMC7492553,PMC7492553_ph_A,ph,m6,0,50,7,67.48,min,67.48,reported,Table 2 r13 c3,b54fbe578ef20aba6c154d9e02f40eeee79a63fa52f5f3d86fe0da206a3893d3
+PMC7492553,PMC7492553_temperature_A,temperature,m6,0,40,7.5,149.25,min,149.25,reported,Table 2 r6 c4,b54fbe578ef20aba6c154d9e02f40eeee79a63fa52f5f3d86fe0da206a3893d3
+PMC7492553,PMC7492553_ph_A,ph,m6,0,50,8,69.51,min,69.51,reported,Table 2 r13 c4,b54fbe578ef20aba6c154d9e02f40eeee79a63fa52f5f3d86fe0da206a3893d3
+PMC7492553,PMC7492553_temperature_A,temperature,m6,0,50,7.5,73.12,min,73.12,reported,Table 2 r6 c5,b54fbe578ef20aba6c154d9e02f40eeee79a63fa52f5f3d86fe0da206a3893d3
+PMC7492553,PMC7492553_ph_A,ph,m6,0,50,9,59.40,min,59.4,reported,Table 2 r13 c5,b54fbe578ef20aba6c154d9e02f40eeee79a63fa52f5f3d86fe0da206a3893d3
+PMC7492553,PMC7492553_temperature_A,temperature,m6,0,60,7.5,48.62,min,48.62,reported,Table 2 r6 c6,b54fbe578ef20aba6c154d9e02f40eeee79a63fa52f5f3d86fe0da206a3893d3
+PMC7492553,PMC7492553_ph_A,ph,m6,0,50,10,46.75,min,46.75,reported,Table 2 r13 c6,b54fbe578ef20aba6c154d9e02f40eeee79a63fa52f5f3d86fe0da206a3893d3
+PMC7568399,PMC7568399_temperature_A,temperature,m2,1,55,7.5,11.6,min,11.6,reported,Table 1 r2 c5,fc0fdda85b51588d840a3dfb37b42cb8cba6b475eacd979264b697c7a3e4bc50
+PMC7568399,PMC7568399_temperature_A,temperature,m3,0,55,7.5,19,min,19.0,reported,Table 1 r3 c5,fc0fdda85b51588d840a3dfb37b42cb8cba6b475eacd979264b697c7a3e4bc50
+PMC7568399,PMC7568399_temperature_A,temperature,m4,0,55,7.5,150,min,150.0,reported,Table 1 r4 c5,fc0fdda85b51588d840a3dfb37b42cb8cba6b475eacd979264b697c7a3e4bc50
+PMC7568399,PMC7568399_temperature_A,temperature,m5,0,55,7.5,8.7,min,8.7,reported,Table 1 r5 c5,fc0fdda85b51588d840a3dfb37b42cb8cba6b475eacd979264b697c7a3e4bc50
+PMC7568399,PMC7568399_temperature_A,temperature,m6,0,55,7.5,5.45,min,5.45,reported,Table 1 r6 c5,fc0fdda85b51588d840a3dfb37b42cb8cba6b475eacd979264b697c7a3e4bc50
+PMC7568399,PMC7568399_temperature_A,temperature,m7,0,55,7.5,7.85,min,7.85,reported,Table 1 r7 c5,fc0fdda85b51588d840a3dfb37b42cb8cba6b475eacd979264b697c7a3e4bc50
+PMC7568399,PMC7568399_temperature_A,temperature,m8,0,55,7.5,17,min,17.0,reported,Table 1 r8 c5,fc0fdda85b51588d840a3dfb37b42cb8cba6b475eacd979264b697c7a3e4bc50
+PMC7568399,PMC7568399_temperature_A,temperature,m9,0,55,7.5,3,min,3.0,reported,Table 1 r9 c5,fc0fdda85b51588d840a3dfb37b42cb8cba6b475eacd979264b697c7a3e4bc50
+PMC7568399,PMC7568399_temperature_A,temperature,m10,0,55,7.5,8.1,min,8.1,reported,Table 1 r10 c5,fc0fdda85b51588d840a3dfb37b42cb8cba6b475eacd979264b697c7a3e4bc50
+PMC7568399,PMC7568399_temperature_A,temperature,m11,0,55,7.5,16,min,16.0,reported,Table 1 r11 c5,fc0fdda85b51588d840a3dfb37b42cb8cba6b475eacd979264b697c7a3e4bc50
+PMC7568399,PMC7568399_temperature_A,temperature,m12,0,55,7.5,13,min,13.0,reported,Table 1 r12 c5,fc0fdda85b51588d840a3dfb37b42cb8cba6b475eacd979264b697c7a3e4bc50
+PMC7568399,PMC7568399_temperature_A,temperature,m13,0,55,7.5,10.4,min,10.4,reported,Table 1 r13 c5,fc0fdda85b51588d840a3dfb37b42cb8cba6b475eacd979264b697c7a3e4bc50
+PMC7568399,PMC7568399_temperature_A,temperature,m14,0,55,7.5,12,min,12.0,reported,Table 1 r14 c5,fc0fdda85b51588d840a3dfb37b42cb8cba6b475eacd979264b697c7a3e4bc50
+PMC7568399,PMC7568399_temperature_A,temperature,m15,0,55,7.5,20.7,min,20.7,reported,Table 1 r15 c5,fc0fdda85b51588d840a3dfb37b42cb8cba6b475eacd979264b697c7a3e4bc50
+PMC7568399,PMC7568399_temperature_A,temperature,m16,0,55,7.5,11.3,min,11.3,reported,Table 1 r16 c5,fc0fdda85b51588d840a3dfb37b42cb8cba6b475eacd979264b697c7a3e4bc50
+PMC7568399,PMC7568399_temperature_A,temperature,m17,0,55,7.5,14,min,14.0,reported,Table 1 r17 c5,fc0fdda85b51588d840a3dfb37b42cb8cba6b475eacd979264b697c7a3e4bc50
+PMC7568399,PMC7568399_temperature_A,temperature,m18,0,55,7.5,23,min,23.0,reported,Table 1 r18 c5,fc0fdda85b51588d840a3dfb37b42cb8cba6b475eacd979264b697c7a3e4bc50
+PMC7568399,PMC7568399_temperature_A,temperature,m19,0,55,7.5,12,min,12.0,reported,Table 1 r19 c5,fc0fdda85b51588d840a3dfb37b42cb8cba6b475eacd979264b697c7a3e4bc50
+PMC7568399,PMC7568399_temperature_A,temperature,m20,0,55,7.5,13.7,min,13.7,reported,Table 1 r20 c5,fc0fdda85b51588d840a3dfb37b42cb8cba6b475eacd979264b697c7a3e4bc50
+PMC7568399,PMC7568399_temperature_A,temperature,m21,0,55,7.5,10.9,min,10.9,reported,Table 1 r21 c5,fc0fdda85b51588d840a3dfb37b42cb8cba6b475eacd979264b697c7a3e4bc50
+PMC7568399,PMC7568399_temperature_A,temperature,m22,0,55,7.5,3.8,min,3.8,reported,Table 1 r22 c5,fc0fdda85b51588d840a3dfb37b42cb8cba6b475eacd979264b697c7a3e4bc50
+PMC7568399,PMC7568399_temperature_A,temperature,m23,0,55,7.5,6,min,6.0,reported,Table 1 r23 c5,fc0fdda85b51588d840a3dfb37b42cb8cba6b475eacd979264b697c7a3e4bc50
+PMC7568399,PMC7568399_temperature_A,temperature,m2,1,57,7.5,2,min,2.0,reported,Table 2 r2 c3,fc0fdda85b51588d840a3dfb37b42cb8cba6b475eacd979264b697c7a3e4bc50
+PMC7568399,PMC7568399_temperature_A,temperature,m4,0,57,7.5,40,min,40.0,reported,Table 2 r3 c3,fc0fdda85b51588d840a3dfb37b42cb8cba6b475eacd979264b697c7a3e4bc50
+PMC7568399,PMC7568399_temperature_A,temperature,m34,0,57,7.5,142,min,142.0,reported,Table 2 r4 c3,fc0fdda85b51588d840a3dfb37b42cb8cba6b475eacd979264b697c7a3e4bc50
+PMC7568399,PMC7568399_temperature_A,temperature,m35,0,57,7.5,71,min,71.0,reported,Table 2 r5 c3,fc0fdda85b51588d840a3dfb37b42cb8cba6b475eacd979264b697c7a3e4bc50
+PMC7568399,PMC7568399_temperature_A,temperature,m36,0,57,7.5,101,min,101.0,reported,Table 2 r6 c3,fc0fdda85b51588d840a3dfb37b42cb8cba6b475eacd979264b697c7a3e4bc50
+PMC7568399,PMC7568399_temperature_A,temperature,m37,0,57,7.5,210,min,210.0,reported,Table 2 r7 c3,fc0fdda85b51588d840a3dfb37b42cb8cba6b475eacd979264b697c7a3e4bc50
+PMC7568399,PMC7568399_temperature_A,temperature,m38,0,57,7.5,599,min,599.0,reported,Table 2 r8 c3,fc0fdda85b51588d840a3dfb37b42cb8cba6b475eacd979264b697c7a3e4bc50
+PMC7568399,PMC7568399_temperature_A,temperature,m39,0,57,7.5,482,min,482.0,reported,Table 2 r9 c3,fc0fdda85b51588d840a3dfb37b42cb8cba6b475eacd979264b697c7a3e4bc50
+PMC7568399,PMC7568399_temperature_A,temperature,m40,0,57,7.5,859,min,859.0,reported,Table 2 r10 c3,fc0fdda85b51588d840a3dfb37b42cb8cba6b475eacd979264b697c7a3e4bc50
+PMC7568399,PMC7568399_temperature_A,temperature,m41,0,57,7.5,1258,min,1258.0,reported,Table 2 r11 c3,fc0fdda85b51588d840a3dfb37b42cb8cba6b475eacd979264b697c7a3e4bc50
+PMC7568399,PMC7568399_temperature_A,temperature,m42,0,57,7.5,2498,min,2498.0,reported,Table 2 r12 c3,fc0fdda85b51588d840a3dfb37b42cb8cba6b475eacd979264b697c7a3e4bc50
+PMC7568399,PMC7568399_temperature_A,temperature,m43,0,57,7.5,3371,min,3371.0,reported,Table 2 r13 c3,fc0fdda85b51588d840a3dfb37b42cb8cba6b475eacd979264b697c7a3e4bc50
+PMC9852402,PMC9852402_temperature_A,temperature,m2,1,60,7,10.2 ± 0.1,min,10.2,reported,Table 1 r2 c3,690ff0c26b7ac164305de65423d51899c39172753413e3bc1f691bfff0ad3ef2
+PMC9852402,PMC9852402_temperature_A,temperature,m2,1,65,7,6.8 ± 0.1,min,6.8,reported,Table 1 r2 c4,690ff0c26b7ac164305de65423d51899c39172753413e3bc1f691bfff0ad3ef2
+PMC9852402,PMC9852402_temperature_A,temperature,m3,0,60,7,55.4 ± 2.2,min,55.4,beyond_window,Table 1 r3 c3,690ff0c26b7ac164305de65423d51899c39172753413e3bc1f691bfff0ad3ef2
+PMC9852402,PMC9852402_temperature_A,temperature,m3,0,65,7,14.0 ± 0.2,min,14.0,reported,Table 1 r3 c4,690ff0c26b7ac164305de65423d51899c39172753413e3bc1f691bfff0ad3ef2
+PMC9852402,PMC9852402_temperature_A,temperature,m4,0,60,7,17.4 ± 0.3,min,17.4,reported,Table 1 r4 c3,690ff0c26b7ac164305de65423d51899c39172753413e3bc1f691bfff0ad3ef2
+PMC9852402,PMC9852402_temperature_A,temperature,m4,0,65,7,9.0 ± 0.1,min,9.0,reported,Table 1 r4 c4,690ff0c26b7ac164305de65423d51899c39172753413e3bc1f691bfff0ad3ef2
+PMC9852402,PMC9852402_temperature_A,temperature,m5,0,60,7,29.6 ± 0.1,min,29.6,reported,Table 1 r5 c3,690ff0c26b7ac164305de65423d51899c39172753413e3bc1f691bfff0ad3ef2
+PMC9852402,PMC9852402_temperature_A,temperature,m5,0,65,7,9.9 ± 0.4,min,9.9,reported,Table 1 r5 c4,690ff0c26b7ac164305de65423d51899c39172753413e3bc1f691bfff0ad3ef2
+PMC5478988,PMC5478988_temperature_A,temperature,m3,1,40,9,4.1,min,4.1,reported,Table 1 r3 c2,c6cdfd087521425bdb636e0104d60126a05afbdf9db7b181dc39a0d87c033362
+PMC5478988,PMC5478988_temperature_A,temperature,m3,1,50,9,1.8,min,1.8,reported,Table 1 r3 c3,c6cdfd087521425bdb636e0104d60126a05afbdf9db7b181dc39a0d87c033362
+PMC5478988,PMC5478988_temperature_A,temperature,m4,0,40,9,6.5,min,6.5,other_parent,Table 1 r4 c2,c6cdfd087521425bdb636e0104d60126a05afbdf9db7b181dc39a0d87c033362
+PMC5478988,PMC5478988_temperature_A,temperature,m4,0,50,9,4.2,min,4.2,other_parent,Table 1 r4 c3,c6cdfd087521425bdb636e0104d60126a05afbdf9db7b181dc39a0d87c033362
+PMC5478988,PMC5478988_temperature_A,temperature,m5,0,40,9,5.0,min,5.0,reported,Table 1 r5 c2,c6cdfd087521425bdb636e0104d60126a05afbdf9db7b181dc39a0d87c033362
+PMC5478988,PMC5478988_temperature_A,temperature,m5,0,50,9,2.4,min,2.4,reported,Table 1 r5 c3,c6cdfd087521425bdb636e0104d60126a05afbdf9db7b181dc39a0d87c033362
+PMC5478988,PMC5478988_temperature_A,temperature,m6,0,40,9,5.2,min,5.2,reported,Table 1 r6 c2,c6cdfd087521425bdb636e0104d60126a05afbdf9db7b181dc39a0d87c033362
+PMC5478988,PMC5478988_temperature_A,temperature,m6,0,50,9,2.6,min,2.6,reported,Table 1 r6 c3,c6cdfd087521425bdb636e0104d60126a05afbdf9db7b181dc39a0d87c033362
+PMC5478988,PMC5478988_temperature_A,temperature,m7,0,40,9,4.8,min,4.8,reported,Table 1 r7 c2,c6cdfd087521425bdb636e0104d60126a05afbdf9db7b181dc39a0d87c033362
+PMC5478988,PMC5478988_temperature_A,temperature,m7,0,50,9,2.3,min,2.3,reported,Table 1 r7 c3,c6cdfd087521425bdb636e0104d60126a05afbdf9db7b181dc39a0d87c033362
+PMC5478988,PMC5478988_temperature_A,temperature,m8,0,40,9,4.2,min,4.2,reported,Table 1 r8 c2,c6cdfd087521425bdb636e0104d60126a05afbdf9db7b181dc39a0d87c033362
+PMC5478988,PMC5478988_temperature_A,temperature,m8,0,50,9,2.0,min,2.0,reported,Table 1 r8 c3,c6cdfd087521425bdb636e0104d60126a05afbdf9db7b181dc39a0d87c033362
+PMC5478988,PMC5478988_temperature_A,temperature,m9,0,40,9,4.3,min,4.3,reported,Table 1 r9 c2,c6cdfd087521425bdb636e0104d60126a05afbdf9db7b181dc39a0d87c033362
+PMC5478988,PMC5478988_temperature_A,temperature,m9,0,50,9,2.0,min,2.0,reported,Table 1 r9 c3,c6cdfd087521425bdb636e0104d60126a05afbdf9db7b181dc39a0d87c033362
+PMC5478988,PMC5478988_temperature_A,temperature,m10,0,40,9,4.6,min,4.6,reported,Table 1 r10 c2,c6cdfd087521425bdb636e0104d60126a05afbdf9db7b181dc39a0d87c033362
+PMC5478988,PMC5478988_temperature_A,temperature,m10,0,50,9,2.2,min,2.2,reported,Table 1 r10 c3,c6cdfd087521425bdb636e0104d60126a05afbdf9db7b181dc39a0d87c033362
+PMC5478988,PMC5478988_temperature_A,temperature,m11,0,40,9,5.3,min,5.3,reported,Table 1 r11 c2,c6cdfd087521425bdb636e0104d60126a05afbdf9db7b181dc39a0d87c033362
+PMC5478988,PMC5478988_temperature_A,temperature,m11,0,50,9,3.0,min,3.0,reported,Table 1 r11 c3,c6cdfd087521425bdb636e0104d60126a05afbdf9db7b181dc39a0d87c033362
+PMC5478988,PMC5478988_temperature_A,temperature,m12,0,40,9,5.7,min,5.7,reported,Table 1 r12 c2,c6cdfd087521425bdb636e0104d60126a05afbdf9db7b181dc39a0d87c033362
+PMC5478988,PMC5478988_temperature_A,temperature,m12,0,50,9,3.3,min,3.3,reported,Table 1 r12 c3,c6cdfd087521425bdb636e0104d60126a05afbdf9db7b181dc39a0d87c033362
+PMC12967774,PMC12967774_temperature_A,temperature,m1,1,50,,36.5,min,36.5,reported,Table 3 r2 c3 p1,11267fc566eb7fe47416fcf8696c71fdc4adc1a0aec753ec71539895c26e50f0
+PMC12967774,PMC12967774_temperature_A,temperature,m2,0,50,,90.2,min,90.2,reported,Table 3 r2 c3 p2,11267fc566eb7fe47416fcf8696c71fdc4adc1a0aec753ec71539895c26e50f0
+PMC12967774,PMC12967774_temperature_A,temperature,m3,0,50,,79.7,min,79.7,reported,Table 3 r2 c3 p3,11267fc566eb7fe47416fcf8696c71fdc4adc1a0aec753ec71539895c26e50f0
+PMC12967774,PMC12967774_temperature_A,temperature,m4,0,50,,210.7,min,210.7,reported,Table 3 r2 c3 p4,11267fc566eb7fe47416fcf8696c71fdc4adc1a0aec753ec71539895c26e50f0
+PMC12967774,PMC12967774_temperature_A,temperature,m5,0,50,,187.2,min,187.2,reported,Table 3 r2 c3 p5,11267fc566eb7fe47416fcf8696c71fdc4adc1a0aec753ec71539895c26e50f0
+PMC12967774,PMC12967774_temperature_A,temperature,m1,1,60,,2.1,min,2.1,reported,Table 3 r2 c4 p1,11267fc566eb7fe47416fcf8696c71fdc4adc1a0aec753ec71539895c26e50f0
+PMC12967774,PMC12967774_temperature_A,temperature,m2,0,60,,3.8,min,3.8,reported,Table 3 r2 c4 p2,11267fc566eb7fe47416fcf8696c71fdc4adc1a0aec753ec71539895c26e50f0
+PMC12967774,PMC12967774_temperature_A,temperature,m3,0,60,,2.9,min,2.9,reported,Table 3 r2 c4 p3,11267fc566eb7fe47416fcf8696c71fdc4adc1a0aec753ec71539895c26e50f0
+PMC12967774,PMC12967774_temperature_A,temperature,m4,0,60,,4.8,min,4.8,reported,Table 3 r2 c4 p4,11267fc566eb7fe47416fcf8696c71fdc4adc1a0aec753ec71539895c26e50f0
+PMC12967774,PMC12967774_temperature_A,temperature,m5,0,60,,4.1,min,4.1,reported,Table 3 r2 c4 p5,11267fc566eb7fe47416fcf8696c71fdc4adc1a0aec753ec71539895c26e50f0
+PMC11618197,PMC11618197_temperature_A,temperature,m2,1,50,6,30.0 ± 0.5a,day,43200.0,reported,Table 2 r3 c2,4bbb157befc2b4810673b48a21c0111ced7875b425cbc94809f1c82e2dbf777b
+PMC11618197,PMC11618197_temperature_A,temperature,m3,0,50,6,31.8 ± 0.5a,day,45792.0,reported,Table 2 r3 c3,4bbb157befc2b4810673b48a21c0111ced7875b425cbc94809f1c82e2dbf777b
+PMC11618197,PMC11618197_temperature_A,temperature,m4,0,50,6,58.6 ± 1.0a,day,84384.0,reported,Table 2 r3 c4,4bbb157befc2b4810673b48a21c0111ced7875b425cbc94809f1c82e2dbf777b
+PMC11618197,PMC11618197_temperature_A,temperature,m5,0,50,6,45.2 ± 1.4a,day,65088.0,reported,Table 2 r3 c5,4bbb157befc2b4810673b48a21c0111ced7875b425cbc94809f1c82e2dbf777b
+PMC11618197,PMC11618197_temperature_A,temperature,m2,1,60,6,14.7 ± 1.2a,day,21168.0,reported,Table 2 r4 c2,4bbb157befc2b4810673b48a21c0111ced7875b425cbc94809f1c82e2dbf777b
+PMC11618197,PMC11618197_temperature_A,temperature,m3,0,60,6,22.8 ± 1.1a,day,32832.0,reported,Table 2 r4 c3,4bbb157befc2b4810673b48a21c0111ced7875b425cbc94809f1c82e2dbf777b
+PMC11618197,PMC11618197_temperature_A,temperature,m4,0,60,6,26.6 ± 0.5a,day,38304.0,reported,Table 2 r4 c4,4bbb157befc2b4810673b48a21c0111ced7875b425cbc94809f1c82e2dbf777b
+PMC11618197,PMC11618197_temperature_A,temperature,m5,0,60,6,22.1 ± 0.4a,day,31824.0,reported,Table 2 r4 c5,4bbb157befc2b4810673b48a21c0111ced7875b425cbc94809f1c82e2dbf777b
+PMC11618197,PMC11618197_temperature_A,temperature,m2,1,70,6,8.4 ± 0.3b,h,504.0,reported,Table 2 r5 c2,4bbb157befc2b4810673b48a21c0111ced7875b425cbc94809f1c82e2dbf777b
+PMC11618197,PMC11618197_temperature_A,temperature,m3,0,70,6,8.3 ± 0.5b,h,498.0,reported,Table 2 r5 c3,4bbb157befc2b4810673b48a21c0111ced7875b425cbc94809f1c82e2dbf777b
+PMC11618197,PMC11618197_temperature_A,temperature,m4,0,70,6,10.7 ± 0.2b,h,642.0,reported,Table 2 r5 c4,4bbb157befc2b4810673b48a21c0111ced7875b425cbc94809f1c82e2dbf777b
+PMC11618197,PMC11618197_temperature_A,temperature,m5,0,70,6,14.3 ± 0.8b,h,858.0,reported,Table 2 r5 c5,4bbb157befc2b4810673b48a21c0111ced7875b425cbc94809f1c82e2dbf777b
+PMC11618197,PMC11618197_temperature_A,temperature,m2,1,80,6,4.4 ± 0.7c,min,4.4,reported,Table 2 r6 c2,4bbb157befc2b4810673b48a21c0111ced7875b425cbc94809f1c82e2dbf777b
+PMC11618197,PMC11618197_temperature_A,temperature,m3,0,80,6,24.9 ± 2.4c,min,24.9,reported,Table 2 r6 c3,4bbb157befc2b4810673b48a21c0111ced7875b425cbc94809f1c82e2dbf777b
+PMC11618197,PMC11618197_temperature_A,temperature,m4,0,80,6,11.7 ± 1.2c,min,11.7,reported,Table 2 r6 c4,4bbb157befc2b4810673b48a21c0111ced7875b425cbc94809f1c82e2dbf777b
+PMC11618197,PMC11618197_temperature_A,temperature,m5,0,80,6,66.3 ± 2.9c,min,66.3,reported,Table 2 r6 c5,4bbb157befc2b4810673b48a21c0111ced7875b425cbc94809f1c82e2dbf777b
+PMC11618197,PMC11618197_temperature_A,temperature,m2,1,85,6,2.4 ± 0.1c,min,2.4,reported,Table 2 r7 c2,4bbb157befc2b4810673b48a21c0111ced7875b425cbc94809f1c82e2dbf777b
+PMC11618197,PMC11618197_temperature_A,temperature,m3,0,85,6,15.6 ± 0.0c,min,15.6,reported,Table 2 r7 c3,4bbb157befc2b4810673b48a21c0111ced7875b425cbc94809f1c82e2dbf777b
+PMC11618197,PMC11618197_temperature_A,temperature,m4,0,85,6,9.9 ± 1.0c,min,9.9,reported,Table 2 r7 c4,4bbb157befc2b4810673b48a21c0111ced7875b425cbc94809f1c82e2dbf777b
+PMC11618197,PMC11618197_temperature_A,temperature,m5,0,85,6,46.4 ± 1.5c,min,46.4,reported,Table 2 r7 c5,4bbb157befc2b4810673b48a21c0111ced7875b425cbc94809f1c82e2dbf777b
+PMC11618197,PMC11618197_temperature_A,temperature,m2,1,90,6,0.7 ± 0.0c,min,0.7,reported,Table 2 r8 c2,4bbb157befc2b4810673b48a21c0111ced7875b425cbc94809f1c82e2dbf777b
+PMC11618197,PMC11618197_temperature_A,temperature,m3,0,90,6,5.5 ± 0.1c,min,5.5,reported,Table 2 r8 c3,4bbb157befc2b4810673b48a21c0111ced7875b425cbc94809f1c82e2dbf777b
+PMC11618197,PMC11618197_temperature_A,temperature,m4,0,90,6,2.3 ± 0.2c,min,2.3,reported,Table 2 r8 c4,4bbb157befc2b4810673b48a21c0111ced7875b425cbc94809f1c82e2dbf777b
+PMC11618197,PMC11618197_temperature_A,temperature,m5,0,90,6,14.5 ± 2.1c,min,14.5,reported,Table 2 r8 c5,4bbb157befc2b4810673b48a21c0111ced7875b425cbc94809f1c82e2dbf777b
+PMC4347658,PMC4347658_temperature_A,temperature,m3,1,50,4.85,-,h,,not_reported,Table 1 r3 c4,46fc587e8471a286cf1300e67895948b6c48fe1b56aa1cc539d7d5b2f541d913
+PMC4347658,PMC4347658_temperature_A,temperature,m3,1,60,4.85,-,h,,not_reported,Table 1 r3 c5,46fc587e8471a286cf1300e67895948b6c48fe1b56aa1cc539d7d5b2f541d913
+PMC4347658,PMC4347658_temperature_A,temperature,m3,1,65,4.85,-,h,,not_reported,Table 1 r3 c6,46fc587e8471a286cf1300e67895948b6c48fe1b56aa1cc539d7d5b2f541d913
+PMC4347658,PMC4347658_temperature_A,temperature,m3,1,70,4.85,3 (0.4),h,180.0,reported,Table 1 r3 c7,46fc587e8471a286cf1300e67895948b6c48fe1b56aa1cc539d7d5b2f541d913
+PMC4347658,PMC4347658_temperature_A,temperature,m4,0,50,4.85,-,h,,not_reported,Table 1 r4 c4,46fc587e8471a286cf1300e67895948b6c48fe1b56aa1cc539d7d5b2f541d913
+PMC4347658,PMC4347658_temperature_A,temperature,m4,0,60,4.85,-,h,,not_reported,Table 1 r4 c5,46fc587e8471a286cf1300e67895948b6c48fe1b56aa1cc539d7d5b2f541d913
+PMC4347658,PMC4347658_temperature_A,temperature,m4,0,65,4.85,-,h,,not_reported,Table 1 r4 c6,46fc587e8471a286cf1300e67895948b6c48fe1b56aa1cc539d7d5b2f541d913
+PMC4347658,PMC4347658_temperature_A,temperature,m4,0,70,4.85,3.7 (0.5),h,222.0,reported,Table 1 r4 c7,46fc587e8471a286cf1300e67895948b6c48fe1b56aa1cc539d7d5b2f541d913
+PMC4347658,PMC4347658_temperature_A,temperature,m5,0,50,4.85,-,h,,not_reported,Table 1 r5 c4,46fc587e8471a286cf1300e67895948b6c48fe1b56aa1cc539d7d5b2f541d913
+PMC4347658,PMC4347658_temperature_A,temperature,m5,0,60,4.85,-,h,,not_reported,Table 1 r5 c5,46fc587e8471a286cf1300e67895948b6c48fe1b56aa1cc539d7d5b2f541d913
+PMC4347658,PMC4347658_temperature_A,temperature,m5,0,65,4.85,-,h,,not_reported,Table 1 r5 c6,46fc587e8471a286cf1300e67895948b6c48fe1b56aa1cc539d7d5b2f541d913
+PMC4347658,PMC4347658_temperature_A,temperature,m5,0,70,4.85,-,h,,not_reported,Table 1 r5 c7,46fc587e8471a286cf1300e67895948b6c48fe1b56aa1cc539d7d5b2f541d913
+PMC4347658,PMC4347658_temperature_B,temperature,m6,1,50,4.85,>5 days,day,,lower_bound,Table 1 r6 c4,46fc587e8471a286cf1300e67895948b6c48fe1b56aa1cc539d7d5b2f541d913
+PMC4347658,PMC4347658_temperature_B,temperature,m6,1,60,4.85,70.6 (3.5),h,4236.0,reported,Table 1 r6 c5,46fc587e8471a286cf1300e67895948b6c48fe1b56aa1cc539d7d5b2f541d913
+PMC4347658,PMC4347658_temperature_B,temperature,m6,1,65,4.85,4.0 (0.2),h,240.0,reported,Table 1 r6 c6,46fc587e8471a286cf1300e67895948b6c48fe1b56aa1cc539d7d5b2f541d913
+PMC4347658,PMC4347658_temperature_B,temperature,m6,1,70,4.85,3.3 (0.1),h,198.0,reported,Table 1 r6 c7,46fc587e8471a286cf1300e67895948b6c48fe1b56aa1cc539d7d5b2f541d913
+PMC4347658,PMC4347658_temperature_B,temperature,m7,0,50,4.85,>5 days,day,,lower_bound,Table 1 r7 c4,46fc587e8471a286cf1300e67895948b6c48fe1b56aa1cc539d7d5b2f541d913
+PMC4347658,PMC4347658_temperature_B,temperature,m7,0,60,4.85,176 (16),h,10560.0,reported,Table 1 r7 c5,46fc587e8471a286cf1300e67895948b6c48fe1b56aa1cc539d7d5b2f541d913
+PMC4347658,PMC4347658_temperature_B,temperature,m7,0,65,4.85,3.3 (0.3),h,198.0,reported,Table 1 r7 c6,46fc587e8471a286cf1300e67895948b6c48fe1b56aa1cc539d7d5b2f541d913
+PMC4347658,PMC4347658_temperature_B,temperature,m7,0,70,4.85,3.5 (0.4),h,210.0,reported,Table 1 r7 c7,46fc587e8471a286cf1300e67895948b6c48fe1b56aa1cc539d7d5b2f541d913
+PMC4347658,PMC4347658_temperature_C,temperature,m8,1,50,4.85,>5 days,day,,lower_bound,Table 1 r8 c4,46fc587e8471a286cf1300e67895948b6c48fe1b56aa1cc539d7d5b2f541d913
+PMC4347658,PMC4347658_temperature_C,temperature,m8,1,60,4.85,74 (2.5),h,4440.0,reported,Table 1 r8 c5,46fc587e8471a286cf1300e67895948b6c48fe1b56aa1cc539d7d5b2f541d913
+PMC4347658,PMC4347658_temperature_C,temperature,m8,1,65,4.85,5.8 (0.6),h,348.0,reported,Table 1 r8 c6,46fc587e8471a286cf1300e67895948b6c48fe1b56aa1cc539d7d5b2f541d913
+PMC4347658,PMC4347658_temperature_C,temperature,m8,1,70,4.85,6.2 (0.4),h,372.0,reported,Table 1 r8 c7,46fc587e8471a286cf1300e67895948b6c48fe1b56aa1cc539d7d5b2f541d913
+PMC4347658,PMC4347658_temperature_C,temperature,m9,0,50,4.85,>5 days,day,,lower_bound,Table 1 r9 c4,46fc587e8471a286cf1300e67895948b6c48fe1b56aa1cc539d7d5b2f541d913
+PMC4347658,PMC4347658_temperature_C,temperature,m9,0,60,4.85,161 (5),h,9660.0,reported,Table 1 r9 c5,46fc587e8471a286cf1300e67895948b6c48fe1b56aa1cc539d7d5b2f541d913
+PMC4347658,PMC4347658_temperature_C,temperature,m9,0,65,4.85,6.2 (0.7),h,372.0,reported,Table 1 r9 c6,46fc587e8471a286cf1300e67895948b6c48fe1b56aa1cc539d7d5b2f541d913
+PMC4347658,PMC4347658_temperature_C,temperature,m9,0,70,4.85,6.4 (0.3),h,384.0,reported,Table 1 r9 c7,46fc587e8471a286cf1300e67895948b6c48fe1b56aa1cc539d7d5b2f541d913
+PMC8745443,PMC8745443_temperature_A,temperature,m2,1,60,,24.8,min,24.8,reported,Table 1 r2 c6 field1,7d9ca8373291516eb752cac355ce3af558989d3d11942eca1b275ac312f40850
+PMC8745443,PMC8745443_temperature_A,temperature,m2,1,65,,8.7,min,8.7,text_conflict,Table 1 r2 c6 field2,7d9ca8373291516eb752cac355ce3af558989d3d11942eca1b275ac312f40850
+PMC8745443,PMC8745443_temperature_A,temperature,m2,1,70,,5.3,min,5.3,reported,Table 1 r2 c6 field3,7d9ca8373291516eb752cac355ce3af558989d3d11942eca1b275ac312f40850
+PMC8745443,PMC8745443_temperature_A,temperature,m3,0,60,,37.5,min,37.5,reported,Table 1 r3 c6 field1,7d9ca8373291516eb752cac355ce3af558989d3d11942eca1b275ac312f40850
+PMC8745443,PMC8745443_temperature_A,temperature,m3,0,65,,13.7,min,13.7,reported,Table 1 r3 c6 field2,7d9ca8373291516eb752cac355ce3af558989d3d11942eca1b275ac312f40850
+PMC8745443,PMC8745443_temperature_A,temperature,m3,0,70,,8.1,min,8.1,reported,Table 1 r3 c6 field3,7d9ca8373291516eb752cac355ce3af558989d3d11942eca1b275ac312f40850
+PMC8745443,PMC8745443_temperature_A,temperature,m4,0,60,,122.2,min,122.2,reported,Table 1 r4 c6 field1,7d9ca8373291516eb752cac355ce3af558989d3d11942eca1b275ac312f40850
+PMC8745443,PMC8745443_temperature_A,temperature,m4,0,65,,44.2,min,44.2,reported,Table 1 r4 c6 field2,7d9ca8373291516eb752cac355ce3af558989d3d11942eca1b275ac312f40850
+PMC8745443,PMC8745443_temperature_A,temperature,m4,0,70,,25.3,min,25.3,reported,Table 1 r4 c6 field3,7d9ca8373291516eb752cac355ce3af558989d3d11942eca1b275ac312f40850
+PMC8745443,PMC8745443_temperature_A,temperature,m5,0,60,,93.1,min,93.1,reported,Table 1 r5 c6 field1,7d9ca8373291516eb752cac355ce3af558989d3d11942eca1b275ac312f40850
+PMC8745443,PMC8745443_temperature_A,temperature,m5,0,65,,31.6,min,31.6,reported,Table 1 r5 c6 field2,7d9ca8373291516eb752cac355ce3af558989d3d11942eca1b275ac312f40850
+PMC8745443,PMC8745443_temperature_A,temperature,m5,0,70,,19.2,min,19.2,reported,Table 1 r5 c6 field3,7d9ca8373291516eb752cac355ce3af558989d3d11942eca1b275ac312f40850
+PMC11380507,PMC11380507_temperature_A,temperature,m2,1,55,,30.09 ± 0.19,min,30.09,reported,Table 2 r2 c6,a4d0696718aa4fc5ce152ac0f87fbd4cc1f49acccfe349601d38815ddcc08eab
+PMC11380507,PMC11380507_temperature_A,temperature,m2,1,80,,14.81 ± 0.37,min,14.81,reported,Table 2 r2 c7,a4d0696718aa4fc5ce152ac0f87fbd4cc1f49acccfe349601d38815ddcc08eab
+PMC11380507,PMC11380507_temperature_A,temperature,m3,0,55,,60.45 ± 0.63,min,60.45,reported,Table 2 r3 c6,a4d0696718aa4fc5ce152ac0f87fbd4cc1f49acccfe349601d38815ddcc08eab
+PMC11380507,PMC11380507_temperature_A,temperature,m3,0,80,,23.35 ± 0.57,min,23.35,reported,Table 2 r3 c7,a4d0696718aa4fc5ce152ac0f87fbd4cc1f49acccfe349601d38815ddcc08eab
+PMC11380507,PMC11380507_temperature_A,temperature,m4,0,55,,47.34 ± 0.38,min,47.34,reported,Table 2 r4 c6,a4d0696718aa4fc5ce152ac0f87fbd4cc1f49acccfe349601d38815ddcc08eab
+PMC11380507,PMC11380507_temperature_A,temperature,m4,0,80,,17.86 ± 0.51,min,17.86,reported,Table 2 r4 c7,a4d0696718aa4fc5ce152ac0f87fbd4cc1f49acccfe349601d38815ddcc08eab
+PMC11380507,PMC11380507_temperature_A,temperature,m5,0,55,,50.09 ± 0.52,min,50.09,endpoint_conflict,Table 2 r5 c6,a4d0696718aa4fc5ce152ac0f87fbd4cc1f49acccfe349601d38815ddcc08eab
+PMC11380507,PMC11380507_temperature_A,temperature,m5,0,80,,18.90 ± 0.43,min,18.9,endpoint_conflict,Table 2 r5 c7,a4d0696718aa4fc5ce152ac0f87fbd4cc1f49acccfe349601d38815ddcc08eab
+PMC7045587,PMC7045587_temperature_A,temperature,m3,1,80,,150 min (48.8%),min,150.0,sampled_near_half,Table 3 r3 c3,c0971fef98f6a46fb5aba9d1bc9aad08975b473bea2fc08f7f0c5888103384d9
+PMC7045587,PMC7045587_temperature_A,temperature,m3,1,90,,35 min (52.9%),min,35.0,sampled_near_half,Table 3 r3 c4,c0971fef98f6a46fb5aba9d1bc9aad08975b473bea2fc08f7f0c5888103384d9
+PMC7045587,PMC7045587_temperature_A,temperature,m4,0,80,,230 min (53.2%),min,230.0,sampled_near_half,Table 3 r4 c2,c0971fef98f6a46fb5aba9d1bc9aad08975b473bea2fc08f7f0c5888103384d9
+PMC7045587,PMC7045587_temperature_A,temperature,m4,0,90,,55 min (51.3%),min,55.0,sampled_near_half,Table 3 r4 c3,c0971fef98f6a46fb5aba9d1bc9aad08975b473bea2fc08f7f0c5888103384d9
+PMC7045587,PMC7045587_temperature_A,temperature,m5,0,80,,110 min (52.2%),min,110.0,sampled_near_half,Table 3 r5 c2,c0971fef98f6a46fb5aba9d1bc9aad08975b473bea2fc08f7f0c5888103384d9
+PMC7045587,PMC7045587_temperature_A,temperature,m5,0,90,,20 min (46.2%),min,20.0,sampled_near_half,Table 3 r5 c3,c0971fef98f6a46fb5aba9d1bc9aad08975b473bea2fc08f7f0c5888103384d9
+PMC7045587,PMC7045587_temperature_A,temperature,m6,0,80,,130 min (48.5%),min,130.0,sampled_near_half,Table 3 r6 c2,c0971fef98f6a46fb5aba9d1bc9aad08975b473bea2fc08f7f0c5888103384d9
+PMC7045587,PMC7045587_temperature_A,temperature,m6,0,90,,25 min (47.5%),min,25.0,sampled_near_half,Table 3 r6 c3,c0971fef98f6a46fb5aba9d1bc9aad08975b473bea2fc08f7f0c5888103384d9
+PMC7045587,PMC7045587_temperature_A,temperature,m7,0,80,,190 min (51.7%),min,190.0,sampled_near_half,Table 3 r7 c2,c0971fef98f6a46fb5aba9d1bc9aad08975b473bea2fc08f7f0c5888103384d9
+PMC7045587,PMC7045587_temperature_A,temperature,m7,0,90,,45 min (49.2%),min,45.0,sampled_near_half,Table 3 r7 c3,c0971fef98f6a46fb5aba9d1bc9aad08975b473bea2fc08f7f0c5888103384d9
+PMC7045587,PMC7045587_temperature_A,temperature,m8,0,80,,260 min (47.5%),min,260.0,sampled_near_half,Table 3 r8 c2,c0971fef98f6a46fb5aba9d1bc9aad08975b473bea2fc08f7f0c5888103384d9
+PMC7045587,PMC7045587_temperature_A,temperature,m8,0,90,,65 min (52.4%),min,65.0,sampled_near_half,Table 3 r8 c3,c0971fef98f6a46fb5aba9d1bc9aad08975b473bea2fc08f7f0c5888103384d9
+PMC7045587,PMC7045587_temperature_A,temperature,m9,0,80,,320 min (47.8%),min,320.0,sampled_near_half,Table 3 r9 c2,c0971fef98f6a46fb5aba9d1bc9aad08975b473bea2fc08f7f0c5888103384d9
+PMC7045587,PMC7045587_temperature_A,temperature,m9,0,90,,85 min (48.3%),min,85.0,sampled_near_half,Table 3 r9 c3,c0971fef98f6a46fb5aba9d1bc9aad08975b473bea2fc08f7f0c5888103384d9
+PMC7045587,PMC7045587_temperature_B,temperature,m3,1,80,,130 min (52.6%),min,130.0,sampled_near_half,Table 3 r10 c3,c0971fef98f6a46fb5aba9d1bc9aad08975b473bea2fc08f7f0c5888103384d9
+PMC7045587,PMC7045587_temperature_B,temperature,m3,1,90,,28 min (49.8%),min,28.0,sampled_near_half,Table 3 r10 c4,c0971fef98f6a46fb5aba9d1bc9aad08975b473bea2fc08f7f0c5888103384d9
+PMC7045587,PMC7045587_temperature_B,temperature,m4,0,80,,210 min (53.6%),min,210.0,sampled_near_half,Table 3 r11 c2,c0971fef98f6a46fb5aba9d1bc9aad08975b473bea2fc08f7f0c5888103384d9
+PMC7045587,PMC7045587_temperature_B,temperature,m4,0,90,,45 min (52.3%),min,45.0,sampled_near_half,Table 3 r11 c3,c0971fef98f6a46fb5aba9d1bc9aad08975b473bea2fc08f7f0c5888103384d9
+PMC7045587,PMC7045587_temperature_B,temperature,m5,0,80,,100 min (52.6%),min,100.0,sampled_near_half,Table 3 r12 c2,c0971fef98f6a46fb5aba9d1bc9aad08975b473bea2fc08f7f0c5888103384d9
+PMC7045587,PMC7045587_temperature_B,temperature,m5,0,90,,15 min (54.2%),min,15.0,sampled_near_half,Table 3 r12 c3,c0971fef98f6a46fb5aba9d1bc9aad08975b473bea2fc08f7f0c5888103384d9
+PMC7045587,PMC7045587_temperature_B,temperature,m6,0,80,,110 min (53.6%),min,110.0,sampled_near_half,Table 3 r13 c2,c0971fef98f6a46fb5aba9d1bc9aad08975b473bea2fc08f7f0c5888103384d9
+PMC7045587,PMC7045587_temperature_B,temperature,m6,0,90,,20 min (48.6%),min,20.0,sampled_near_half,Table 3 r13 c3,c0971fef98f6a46fb5aba9d1bc9aad08975b473bea2fc08f7f0c5888103384d9
+PMC7045587,PMC7045587_temperature_B,temperature,m7,0,80,,160 min (47.1%),min,160.0,sampled_near_half,Table 3 r14 c2,c0971fef98f6a46fb5aba9d1bc9aad08975b473bea2fc08f7f0c5888103384d9
+PMC7045587,PMC7045587_temperature_B,temperature,m7,0,90,,35 min (53.5%),min,35.0,sampled_near_half,Table 3 r14 c3,c0971fef98f6a46fb5aba9d1bc9aad08975b473bea2fc08f7f0c5888103384d9
+PMC7045587,PMC7045587_temperature_B,temperature,m8,0,80,,230 min (51.7%),min,230.0,sampled_near_half,Table 3 r15 c2,c0971fef98f6a46fb5aba9d1bc9aad08975b473bea2fc08f7f0c5888103384d9
+PMC7045587,PMC7045587_temperature_B,temperature,m8,0,90,,50 min (49.5%),min,50.0,sampled_near_half,Table 3 r15 c3,c0971fef98f6a46fb5aba9d1bc9aad08975b473bea2fc08f7f0c5888103384d9
+PMC7045587,PMC7045587_temperature_B,temperature,m9,0,80,,270 min (53.0%),min,270.0,sampled_near_half,Table 3 r16 c2,c0971fef98f6a46fb5aba9d1bc9aad08975b473bea2fc08f7f0c5888103384d9
+PMC7045587,PMC7045587_temperature_B,temperature,m9,0,90,,65 min (48.3%),min,65.0,sampled_near_half,Table 3 r16 c3,c0971fef98f6a46fb5aba9d1bc9aad08975b473bea2fc08f7f0c5888103384d9
+PMC2914677,PMC2914677_ph_A,ph,m4,0,50,4,0.587,min,0.587,distinct_parents,Table 5 r4 c3,5f28f700eff5567de1724a2c745510cca94706b4673d37edded8d22a9c810d50
+PMC2914677,PMC2914677_ph_A,ph,m4,0,50,6.5,6.92,min,6.92,distinct_parents,Table 5 r4 c5,5f28f700eff5567de1724a2c745510cca94706b4673d37edded8d22a9c810d50
+PMC2914677,PMC2914677_ph_A,ph,m4,0,50,8,10.5,min,10.5,distinct_parents,Table 5 r4 c7,5f28f700eff5567de1724a2c745510cca94706b4673d37edded8d22a9c810d50
+PMC2914677,PMC2914677_ph_A,ph,m5,0,50,4,33.9,min,33.9,distinct_parents,Table 5 r5 c3,5f28f700eff5567de1724a2c745510cca94706b4673d37edded8d22a9c810d50
+PMC2914677,PMC2914677_ph_A,ph,m5,0,50,6.5,70.3,min,70.3,distinct_parents,Table 5 r5 c5,5f28f700eff5567de1724a2c745510cca94706b4673d37edded8d22a9c810d50
+PMC2914677,PMC2914677_ph_A,ph,m5,0,50,8,23.3,min,23.3,distinct_parents,Table 5 r5 c7,5f28f700eff5567de1724a2c745510cca94706b4673d37edded8d22a9c810d50
+PMC2914677,PMC2914677_ph_A,ph,m6,0,50,4,433,min,433.0,distinct_parents,Table 5 r6 c3,5f28f700eff5567de1724a2c745510cca94706b4673d37edded8d22a9c810d50
+PMC2914677,PMC2914677_ph_A,ph,m6,0,50,6.5,5760,min,5760.0,distinct_parents,Table 5 r6 c5,5f28f700eff5567de1724a2c745510cca94706b4673d37edded8d22a9c810d50
+PMC2914677,PMC2914677_ph_A,ph,m6,0,50,8,1800,min,1800.0,distinct_parents,Table 5 r6 c7,5f28f700eff5567de1724a2c745510cca94706b4673d37edded8d22a9c810d50
+PMC7435748,PMC7435748_temperature_A,temperature,m3,0,60,,900,min,900.0,external_reference,Table 1 r3 c2,c0181eb3419df64716749775e7bf17a541fa1944cff7634fd60d27fd1c4d9721
+PMC7435748,PMC7435748_temperature_A,temperature,m3,0,70,,135,min,135.0,external_reference,Table 1 r3 c3,c0181eb3419df64716749775e7bf17a541fa1944cff7634fd60d27fd1c4d9721
+PMC7435748,PMC7435748_temperature_A,temperature,m3,0,80,,33,min,33.0,external_reference,Table 1 r3 c4,c0181eb3419df64716749775e7bf17a541fa1944cff7634fd60d27fd1c4d9721
+PMC7435748,PMC7435748_temperature_A,temperature,m4,0,60,,360,min,360.0,external_reference,Table 1 r4 c2,c0181eb3419df64716749775e7bf17a541fa1944cff7634fd60d27fd1c4d9721
+PMC7435748,PMC7435748_temperature_A,temperature,m4,0,70,,75,min,75.0,external_reference,Table 1 r4 c3,c0181eb3419df64716749775e7bf17a541fa1944cff7634fd60d27fd1c4d9721
+PMC7435748,PMC7435748_temperature_A,temperature,m4,0,80,,10,min,10.0,external_reference,Table 1 r4 c4,c0181eb3419df64716749775e7bf17a541fa1944cff7634fd60d27fd1c4d9721
+PMC7435748,PMC7435748_temperature_A,temperature,m5,0,60,,1680,min,1680.0,external_reference,Table 1 r5 c2,c0181eb3419df64716749775e7bf17a541fa1944cff7634fd60d27fd1c4d9721
+PMC7435748,PMC7435748_temperature_A,temperature,m5,0,70,,165,min,165.0,external_reference,Table 1 r5 c3,c0181eb3419df64716749775e7bf17a541fa1944cff7634fd60d27fd1c4d9721
+PMC7435748,PMC7435748_temperature_A,temperature,m5,0,80,,47,min,47.0,external_reference,Table 1 r5 c4,c0181eb3419df64716749775e7bf17a541fa1944cff7634fd60d27fd1c4d9721
+PMC7435748,PMC7435748_temperature_A,temperature,m6,0,60,,540,min,540.0,external_reference,Table 1 r6 c2,c0181eb3419df64716749775e7bf17a541fa1944cff7634fd60d27fd1c4d9721
+PMC7435748,PMC7435748_temperature_A,temperature,m6,0,70,,115,min,115.0,external_reference,Table 1 r6 c3,c0181eb3419df64716749775e7bf17a541fa1944cff7634fd60d27fd1c4d9721
+PMC7435748,PMC7435748_temperature_A,temperature,m6,0,80,,17,min,17.0,external_reference,Table 1 r6 c4,c0181eb3419df64716749775e7bf17a541fa1944cff7634fd60d27fd1c4d9721
+PMC7435748,PMC7435748_temperature_A,temperature,m7,0,60,,600,min,600.0,external_reference,Table 1 r7 c2,c0181eb3419df64716749775e7bf17a541fa1944cff7634fd60d27fd1c4d9721
+PMC7435748,PMC7435748_temperature_A,temperature,m7,0,70,,120,min,120.0,external_reference,Table 1 r7 c3,c0181eb3419df64716749775e7bf17a541fa1944cff7634fd60d27fd1c4d9721
+PMC7435748,PMC7435748_temperature_A,temperature,m7,0,80,,30,min,30.0,external_reference,Table 1 r7 c4,c0181eb3419df64716749775e7bf17a541fa1944cff7634fd60d27fd1c4d9721
+PMC7866670,PMC7866670_temperature_A,temperature,m2,1,40,,106.04 ± 10.75,min,106.04,immobilization,Table 1 r2 c2,3a9552dbaa073a1fc014c5b99359a57393da08fddeb1be49928ba4d6ab7702c2
+PMC7866670,PMC7866670_temperature_A,temperature,m3,0,40,,113.23 ± 11.82***,min,113.23,immobilization,Table 1 r2 c3,3a9552dbaa073a1fc014c5b99359a57393da08fddeb1be49928ba4d6ab7702c2
+PMC7866670,PMC7866670_temperature_A,temperature,m2,1,45,,20.44 ± 1.98,min,20.44,immobilization,Table 1 r3 c2,3a9552dbaa073a1fc014c5b99359a57393da08fddeb1be49928ba4d6ab7702c2
+PMC7866670,PMC7866670_temperature_A,temperature,m3,0,45,,31.08 ± 2.06*,min,31.08,immobilization,Table 1 r3 c3,3a9552dbaa073a1fc014c5b99359a57393da08fddeb1be49928ba4d6ab7702c2
+PMC7866670,PMC7866670_temperature_A,temperature,m2,1,50,,17.28 ± 0.46,min,17.28,immobilization,Table 1 r4 c2,3a9552dbaa073a1fc014c5b99359a57393da08fddeb1be49928ba4d6ab7702c2
+PMC7866670,PMC7866670_temperature_A,temperature,m3,0,50,,28.06 ± 1.25**,min,28.06,immobilization,Table 1 r4 c3,3a9552dbaa073a1fc014c5b99359a57393da08fddeb1be49928ba4d6ab7702c2
+PMC8867573,PMC8867573_temperature_A,temperature,m2,1,80,7.5,1.5 ± 0.2,h,90.0,reported,Table 1 r2 c2,77fb0761dc9e6b4f039d692f974aef7fac79df3531cb9e28b0de10b94359ba0d
+PMC8867573,PMC8867573_temperature_A,temperature,m2,1,70,7.5,3.5 ± 0.3,h,210.0,reported,Table 1 r2 c3,77fb0761dc9e6b4f039d692f974aef7fac79df3531cb9e28b0de10b94359ba0d
+PMC8867573,PMC8867573_temperature_A,temperature,m2,1,60,7.5,,h,,not_reported,Table 1 r2 c4,77fb0761dc9e6b4f039d692f974aef7fac79df3531cb9e28b0de10b94359ba0d
+PMC8867573,PMC8867573_temperature_A,temperature,m3,0,80,7.5,,h,,not_reported,Table 1 r3 c2,77fb0761dc9e6b4f039d692f974aef7fac79df3531cb9e28b0de10b94359ba0d
+PMC8867573,PMC8867573_temperature_A,temperature,m3,0,70,7.5,0.6 ± 0.1,h,36.0,reported,Table 1 r3 c3,77fb0761dc9e6b4f039d692f974aef7fac79df3531cb9e28b0de10b94359ba0d
+PMC8867573,PMC8867573_temperature_A,temperature,m3,0,60,7.5,4.7 ± 0.6,h,282.0,reported,Table 1 r3 c4,77fb0761dc9e6b4f039d692f974aef7fac79df3531cb9e28b0de10b94359ba0d
+PMC8867573,PMC8867573_temperature_A,temperature,m4,0,80,7.5,2.7 ± 0.4,h,162.0,reported,Table 1 r4 c2,77fb0761dc9e6b4f039d692f974aef7fac79df3531cb9e28b0de10b94359ba0d
+PMC8867573,PMC8867573_temperature_A,temperature,m4,0,70,7.5,5.4 ± 0.4,h,324.0,reported,Table 1 r4 c3,77fb0761dc9e6b4f039d692f974aef7fac79df3531cb9e28b0de10b94359ba0d
+PMC8867573,PMC8867573_temperature_A,temperature,m4,0,60,7.5,,h,,not_reported,Table 1 r4 c4,77fb0761dc9e6b4f039d692f974aef7fac79df3531cb9e28b0de10b94359ba0d
+PMC8867573,PMC8867573_temperature_A,temperature,m5,0,80,7.5,,h,,not_reported,Table 1 r5 c2,77fb0761dc9e6b4f039d692f974aef7fac79df3531cb9e28b0de10b94359ba0d
+PMC8867573,PMC8867573_temperature_A,temperature,m5,0,70,7.5,0.3 ± 0.01,h,18.0,assay_context,Table 1 r5 c3,77fb0761dc9e6b4f039d692f974aef7fac79df3531cb9e28b0de10b94359ba0d
+PMC8867573,PMC8867573_temperature_A,temperature,m5,0,60,7.5,2.1 ± 0.2,h,126.0,assay_context,Table 1 r5 c4,77fb0761dc9e6b4f039d692f974aef7fac79df3531cb9e28b0de10b94359ba0d
+PMC10992289,PMC10992289_temperature_A,temperature,m3,1,60,6,4.8 ± 0.2,h,288.0,reported,Table 2 r3 c3,bde50556f9d57755c3c294e39a92ba86d6bb5cca4976e71f8bd3f5659c0b14bc
+PMC10992289,PMC10992289_temperature_A,temperature,m3,1,65,,2.5 ± 0.1,h,150.0,reported,Table 2 r3 c5,bde50556f9d57755c3c294e39a92ba86d6bb5cca4976e71f8bd3f5659c0b14bc
+PMC10992289,PMC10992289_temperature_A,temperature,m4,0,60,6,5.9 ± 0.5,h,354.0,reported,Table 2 r4 c3,bde50556f9d57755c3c294e39a92ba86d6bb5cca4976e71f8bd3f5659c0b14bc
+PMC10992289,PMC10992289_temperature_A,temperature,m4,0,65,,4.1 ± 0.2,h,246.0,reported,Table 2 r4 c5,bde50556f9d57755c3c294e39a92ba86d6bb5cca4976e71f8bd3f5659c0b14bc
+PMC10992289,PMC10992289_temperature_A,temperature,m5,0,60,6,6.0 ± 0.1,h,360.0,reported,Table 2 r5 c3,bde50556f9d57755c3c294e39a92ba86d6bb5cca4976e71f8bd3f5659c0b14bc
+PMC10992289,PMC10992289_temperature_A,temperature,m5,0,65,,4.1 ± 0.1,h,246.0,reported,Table 2 r5 c5,bde50556f9d57755c3c294e39a92ba86d6bb5cca4976e71f8bd3f5659c0b14bc
+PMC10992289,PMC10992289_temperature_A,temperature,m6,0,60,6,9.9 ± 0.2,h,594.0,reported,Table 2 r6 c3,bde50556f9d57755c3c294e39a92ba86d6bb5cca4976e71f8bd3f5659c0b14bc
+PMC10992289,PMC10992289_temperature_A,temperature,m6,0,65,,6.7 ± 0.4,h,402.0,reported,Table 2 r6 c5,bde50556f9d57755c3c294e39a92ba86d6bb5cca4976e71f8bd3f5659c0b14bc
+PMC10992289,PMC10992289_temperature_A,temperature,m7,0,60,6,13.2 ± 0.1,h,792.0,reported,Table 2 r7 c3,bde50556f9d57755c3c294e39a92ba86d6bb5cca4976e71f8bd3f5659c0b14bc
+PMC10992289,PMC10992289_temperature_A,temperature,m7,0,65,,9.2 ± 0.2,h,552.0,reported,Table 2 r7 c5,bde50556f9d57755c3c294e39a92ba86d6bb5cca4976e71f8bd3f5659c0b14bc
+PMC10992289,PMC10992289_temperature_A,temperature,m8,0,60,6,17.5 ± 0.1,h,1050.0,reported,Table 2 r8 c3,bde50556f9d57755c3c294e39a92ba86d6bb5cca4976e71f8bd3f5659c0b14bc
+PMC10992289,PMC10992289_temperature_A,temperature,m8,0,65,,10.3 ± 0.3,h,618.0,reported,Table 2 r8 c5,bde50556f9d57755c3c294e39a92ba86d6bb5cca4976e71f8bd3f5659c0b14bc
+PMC10992289,PMC10992289_ph_A,ph,m3,1,,4.5,5.4 ± 0.3,h,324.0,reported,Table 3 r3 c3,bde50556f9d57755c3c294e39a92ba86d6bb5cca4976e71f8bd3f5659c0b14bc
+PMC10992289,PMC10992289_ph_A,ph,m3,1,,5.0,6.1 ± 0.5,h,366.0,reported,Table 3 r3 c5,bde50556f9d57755c3c294e39a92ba86d6bb5cca4976e71f8bd3f5659c0b14bc
+PMC10992289,PMC10992289_ph_A,ph,m4,0,,4.5,7.0 ± 0.4,h,420.0,reported,Table 3 r4 c3,bde50556f9d57755c3c294e39a92ba86d6bb5cca4976e71f8bd3f5659c0b14bc
+PMC10992289,PMC10992289_ph_A,ph,m4,0,,5.0,8.5 ± 1.4,h,510.0,reported,Table 3 r4 c5,bde50556f9d57755c3c294e39a92ba86d6bb5cca4976e71f8bd3f5659c0b14bc
+PMC10992289,PMC10992289_ph_A,ph,m5,0,,4.5,7.1 ± 0.6,h,426.0,reported,Table 3 r5 c3,bde50556f9d57755c3c294e39a92ba86d6bb5cca4976e71f8bd3f5659c0b14bc
+PMC10992289,PMC10992289_ph_A,ph,m5,0,,5.0,8.4 ± 0.3,h,504.0,reported,Table 3 r5 c5,bde50556f9d57755c3c294e39a92ba86d6bb5cca4976e71f8bd3f5659c0b14bc
+PMC10992289,PMC10992289_ph_A,ph,m6,0,,4.5,9.4 ± 0.3,h,564.0,reported,Table 3 r6 c3,bde50556f9d57755c3c294e39a92ba86d6bb5cca4976e71f8bd3f5659c0b14bc
+PMC10992289,PMC10992289_ph_A,ph,m6,0,,5.0,10.8 ± 0.2,h,648.0,reported,Table 3 r6 c5,bde50556f9d57755c3c294e39a92ba86d6bb5cca4976e71f8bd3f5659c0b14bc
+PMC10992289,PMC10992289_ph_A,ph,m7,0,,4.5,11.1 ± 0.4,h,666.0,reported,Table 3 r7 c3,bde50556f9d57755c3c294e39a92ba86d6bb5cca4976e71f8bd3f5659c0b14bc
+PMC10992289,PMC10992289_ph_A,ph,m7,0,,5.0,13.6 ± 1.0,h,816.0,reported,Table 3 r7 c5,bde50556f9d57755c3c294e39a92ba86d6bb5cca4976e71f8bd3f5659c0b14bc
+PMC10992289,PMC10992289_ph_A,ph,m8,0,,4.5,13.9 ± 1.2,h,834.0,reported,Table 3 r8 c3,bde50556f9d57755c3c294e39a92ba86d6bb5cca4976e71f8bd3f5659c0b14bc
+PMC10992289,PMC10992289_ph_A,ph,m8,0,,5.0,17.3 ± 1.2,h,1038.0,reported,Table 3 r8 c5,bde50556f9d57755c3c294e39a92ba86d6bb5cca4976e71f8bd3f5659c0b14bc

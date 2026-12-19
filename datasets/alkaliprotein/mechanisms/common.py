@@ -143,7 +143,8 @@ def _finite(value, label):
 
 def normalize_exposure(exposure=None):
     """Return pH, temperature, alkali and oxidant with missing values kept as None."""
-    exposure = exposure or {}
+    if exposure is None:
+        exposure = {}
     if not isinstance(exposure, dict):
         raise ValueError("Exposure must be an object")
     unknown = exposure.keys() - {"ph", "temperature_c", "alkali", "oxidant_present"}

@@ -1,0 +1,134 @@
+pmcid,doi,material,temperature_c,exposure_ph,exposure_min,substrate,endpoint,unit,denominator,relation,raw,value,locator,status,note
+PMC10956057,10.1016/j.heliyon.2024.e28064,rAmyT5-E,80,6,,,half_life,min,time to half activity,=,18,18.0,Results Fig. 3B,reported,两种宿主制备物。糖基化状态不是可比位点修饰分数。
+PMC10956057,10.1016/j.heliyon.2024.e28064,rAmyT5-P,80,6,,,half_life,min,time to half activity,=,9,9.0,Results Fig. 3B,reported,两种宿主制备物。糖基化状态不是可比位点修饰分数。
+PMC5180356,10.1038/srep39634,WT,,,,,relative_activity,%,WT activity,=,100 ± 1.836,100.0,Table 2 r2 c2,baseline,以表中 WT=100 为参照。非热处理后读数。
+PMC5180356,10.1038/srep39634,WT,,7.4,,,tm_dsc,degC,transition midpoint,=,65.99,65.99,Table 2 r2 c3,baseline,同材料量热读数。
+PMC5180356,10.1038/srep39634,C65A,,,,,relative_activity,%,WT activity,=,87.85 ± 1.17,87.85,Table 2 r3 c2,baseline,以表中 WT=100 为参照。非热处理后读数。
+PMC5180356,10.1038/srep39634,C65A,,7.4,,,tm_dsc,degC,transition midpoint,=,65.1,65.1,Table 2 r3 c3,baseline,同材料量热读数。
+PMC5180356,10.1038/srep39634,C90A,,,,,relative_activity,%,WT activity,=,78.96 ± 5.322,78.96,Table 2 r4 c2,baseline,以表中 WT=100 为参照。非热处理后读数。
+PMC5180356,10.1038/srep39634,C90A,,7.4,,,tm_dsc,degC,transition midpoint,=,63.5,63.5,Table 2 r4 c3,baseline,同材料量热读数。
+PMC5180356,10.1038/srep39634,C231A,,,,,relative_activity,%,WT activity,=,74.46 ± 3.02,74.46,Table 2 r5 c2,baseline,以表中 WT=100 为参照。非热处理后读数。
+PMC5180356,10.1038/srep39634,C231A,,7.4,,,tm_dsc,degC,transition midpoint,=,64.5,64.5,Table 2 r5 c3,baseline,同材料量热读数。
+PMC5180356,10.1038/srep39634,C273A,,,,,relative_activity,%,WT activity,=,106.91 ± 3.4,106.91,Table 2 r6 c2,baseline,以表中 WT=100 为参照。非热处理后读数。
+PMC5180356,10.1038/srep39634,C273A,,7.4,,,tm_dsc,degC,transition midpoint,=,67.1,67.1,Table 2 r6 c3,baseline,同材料量热读数。
+PMC5180356,10.1038/srep39634,C65A C90A,,,,,relative_activity,%,WT activity,=,73.63 ± 1.73,73.63,Table 2 r7 c2,baseline,以表中 WT=100 为参照。非热处理后读数。
+PMC5180356,10.1038/srep39634,C65A C90A,,7.4,,,tm_dsc,degC,transition midpoint,=,60.7,60.7,Table 2 r7 c3,baseline,同材料量热读数。
+PMC5180356,10.1038/srep39634,C65A C231A,,,,,relative_activity,%,WT activity,=,72.94 ± 1.86,72.94,Table 2 r8 c2,baseline,以表中 WT=100 为参照。非热处理后读数。
+PMC5180356,10.1038/srep39634,C65A C231A,,7.4,,,tm_dsc,degC,transition midpoint,=,63.8,63.8,Table 2 r8 c3,baseline,同材料量热读数。
+PMC5180356,10.1038/srep39634,C65A C273A,,,,,relative_activity,%,WT activity,=,109.71 ± 0.53,109.71,Table 2 r9 c2,baseline,以表中 WT=100 为参照。非热处理后读数。
+PMC5180356,10.1038/srep39634,C65A C273A,,7.4,,,tm_dsc,degC,transition midpoint,=,65.4,65.4,Table 2 r9 c3,baseline,同材料量热读数。
+PMC5180356,10.1038/srep39634,C90A C231A,,,,,relative_activity,%,WT activity,=,61.46 ± 3.87,61.46,Table 2 r10 c2,baseline,以表中 WT=100 为参照。非热处理后读数。
+PMC5180356,10.1038/srep39634,C90A C231A,,7.4,,,tm_dsc,degC,transition midpoint,=,61.4,61.4,Table 2 r10 c3,baseline,同材料量热读数。
+PMC5180356,10.1038/srep39634,C90A C273A,,,,,relative_activity,%,WT activity,=,62.93 ± 2.62,62.93,Table 2 r11 c2,baseline,以表中 WT=100 为参照。非热处理后读数。
+PMC5180356,10.1038/srep39634,C90A C273A,,7.4,,,tm_dsc,degC,transition midpoint,=,63.5,63.5,Table 2 r11 c3,baseline,同材料量热读数。
+PMC5180356,10.1038/srep39634,C231A C273A,,,,,relative_activity,%,WT activity,=,70.92 ± 1.04,70.92,Table 2 r12 c2,baseline,以表中 WT=100 为参照。非热处理后读数。
+PMC5180356,10.1038/srep39634,C231A C273A,,7.4,,,tm_dsc,degC,transition midpoint,=,64.4,64.4,Table 2 r12 c3,baseline,同材料量热读数。
+PMC5180356,10.1038/srep39634,C65A C90A C231A C273A,,,,,relative_activity,%,WT activity,=,19.24 ± 1.78,19.24,Table 2 r13 c2,baseline,以表中 WT=100 为参照。非热处理后读数。
+PMC5180356,10.1038/srep39634,C65A C90A C231A C273A,,7.4,,,tm_dsc,degC,transition midpoint,=,55,55.0,Table 2 r13 c3,baseline,同材料量热读数。
+PMC5376179,10.1038/srep05850,ASKA,65,,,,half_life,h,time to half activity,=,48,48.0,Table 2 r2 c4,reported,同表比活并非热处理后残活。
+PMC5376179,10.1038/srep05850,ASKA,,,,,specific_activity,U/mg,mg protein,=,34,34.0,Table 2 r2 c5,baseline,同材料比活。
+PMC5376179,10.1038/srep05850,F113V,65,,,,half_life,h,time to half activity,=,51,51.0,Table 2 r3 c4,reported,同表比活并非热处理后残活。
+PMC5376179,10.1038/srep05850,F113V,,,,,specific_activity,U/mg,mg protein,=,33,33.0,Table 2 r3 c5,baseline,同材料比活。
+PMC5376179,10.1038/srep05850,A161D,65,,,,half_life,h,time to half activity,=,53,53.0,Table 2 r4 c4,reported,同表比活并非热处理后残活。
+PMC5376179,10.1038/srep05850,A161D,,,,,specific_activity,U/mg,mg protein,=,76,76.0,Table 2 r4 c5,baseline,同材料比活。
+PMC5376179,10.1038/srep05850,Y187F,65,,,,half_life,h,time to half activity,=,43,43.0,Table 2 r5 c4,reported,同表比活并非热处理后残活。
+PMC5376179,10.1038/srep05850,Y187F,,,,,specific_activity,U/mg,mg protein,=,30,30.0,Table 2 r5 c5,baseline,同材料比活。
+PMC5376179,10.1038/srep05850,L189I,65,,,,half_life,h,time to half activity,=,36,36.0,Table 2 r6 c4,reported,同表比活并非热处理后残活。
+PMC5376179,10.1038/srep05850,L189I,,,,,specific_activity,U/mg,mg protein,=,27,27.0,Table 2 r6 c5,baseline,同材料比活。
+PMC5968413,10.1371/journal.pone.0197862,mgCel6A,65,4,1440,CMC,residual_activity,%,non-incubated enzyme at same pH,=,0,0.0,Results Fig. 5C,reported,未调回复测pH，失活与检测环境的贡献不可分。
+PMC5968413,10.1371/journal.pone.0197862,mgCel6A,65,5,1440,CMC,residual_activity,%,non-incubated enzyme at same pH,=,50,50.0,Results Fig. 5C,reported,未调回复测pH，失活与检测环境的贡献不可分。
+PMC5968413,10.1371/journal.pone.0197862,mgCel6A,65,6,1440,CMC,residual_activity,%,non-incubated enzyme at same pH,=,90,90.0,Results Fig. 5C,reported,未调回复测pH，失活与检测环境的贡献不可分。
+PMC5968413,10.1371/journal.pone.0197862,mgCel6A,70,6,,,half_life,h,time to half activity,<,2,2.0,Results Fig. 5D,bound,原文只给小于2小时。
+PMC7045587,10.1186/s13068-020-1668-4,CTendo45,,,,CMC-Na,specific_activity,IU/mg,mg protein,=,1.21 ± 0.08,1.21,Table 2 r2,baseline,表中为比活均值及标准差，非热处理后活性。
+PMC7045587,10.1186/s13068-020-1668-4,L47T,,,,CMC-Na,specific_activity,IU/mg,mg protein,=,1.36 ± 0.06,1.36,Table 2 r3,baseline,表中为比活均值及标准差，非热处理后活性。
+PMC7045587,10.1186/s13068-020-1668-4,Q56T,,,,CMC-Na,specific_activity,IU/mg,mg protein,=,1.28 ± 0.10,1.28,Table 2 r4,baseline,表中为比活均值及标准差，非热处理后活性。
+PMC7045587,10.1186/s13068-020-1668-4,G63T,,,,CMC-Na,specific_activity,IU/mg,mg protein,=,0.91 ± 0.08,0.91,Table 2 r5,baseline,表中为比活均值及标准差，非热处理后活性。
+PMC7045587,10.1186/s13068-020-1668-4,R67S,,,,CMC-Na,specific_activity,IU/mg,mg protein,=,1.58 ± 0.12,1.58,Table 2 r6,baseline,表中为比活均值及标准差，非热处理后活性。
+PMC7045587,10.1186/s13068-020-1668-4,T90A,,,,CMC-Na,specific_activity,IU/mg,mg protein,=,2.24 ± 0.18,2.24,Table 2 r7,baseline,表中为比活均值及标准差，非热处理后活性。
+PMC7045587,10.1186/s13068-020-1668-4,F143T,,,,CMC-Na,specific_activity,IU/mg,mg protein,=,0.20 ± 0.04,0.2,Table 2 r8,baseline,表中为比活均值及标准差，非热处理后活性。
+PMC7045587,10.1186/s13068-020-1668-4,F143S,,,,CMC-Na,specific_activity,IU/mg,mg protein,=,0.16 ± 0.02,0.16,Table 2 r9,baseline,表中为比活均值及标准差，非热处理后活性。
+PMC7045587,10.1186/s13068-020-1668-4,W169S,,,,CMC-Na,specific_activity,IU/mg,mg protein,=,0.07 ± 0.01,0.07,Table 2 r10,baseline,表中为比活均值及标准差，非热处理后活性。
+PMC7045587,10.1186/s13068-020-1668-4,R67S/T90A,,,,CMC-Na,specific_activity,IU/mg,mg protein,=,2.73 ± 0.15,2.73,Table 2 r11,baseline,表中为比活均值及标准差，非热处理后活性。
+PMC7045587,10.1186/s13068-020-1668-4,CTendo45,,,,β-d-glucan,specific_activity,IU/mg,mg protein,=,2.07 ± 0.14,2.07,Table 2 r12,baseline,表中为比活均值及标准差，非热处理后活性。
+PMC7045587,10.1186/s13068-020-1668-4,L47T,,,,β-d-glucan,specific_activity,IU/mg,mg protein,=,2.17 ± 0.08,2.17,Table 2 r13,baseline,表中为比活均值及标准差，非热处理后活性。
+PMC7045587,10.1186/s13068-020-1668-4,Q56T,,,,β-d-glucan,specific_activity,IU/mg,mg protein,=,2.09 ± 0.15,2.09,Table 2 r14,baseline,表中为比活均值及标准差，非热处理后活性。
+PMC7045587,10.1186/s13068-020-1668-4,G63T,,,,β-d-glucan,specific_activity,IU/mg,mg protein,=,1.71 ± 0.11,1.71,Table 2 r15,baseline,表中为比活均值及标准差，非热处理后活性。
+PMC7045587,10.1186/s13068-020-1668-4,R67S,,,,β-d-glucan,specific_activity,IU/mg,mg protein,=,2.62 ± 0.13,2.62,Table 2 r16,baseline,表中为比活均值及标准差，非热处理后活性。
+PMC7045587,10.1186/s13068-020-1668-4,T90A,,,,β-d-glucan,specific_activity,IU/mg,mg protein,=,3.39 ± 0.21,3.39,Table 2 r17,baseline,表中为比活均值及标准差，非热处理后活性。
+PMC7045587,10.1186/s13068-020-1668-4,F143T,,,,β-d-glucan,specific_activity,IU/mg,mg protein,=,0.98 ± 0.04,0.98,Table 2 r18,baseline,表中为比活均值及标准差，非热处理后活性。
+PMC7045587,10.1186/s13068-020-1668-4,F143S,,,,β-d-glucan,specific_activity,IU/mg,mg protein,=,0.87 ± 0.04,0.87,Table 2 r19,baseline,表中为比活均值及标准差，非热处理后活性。
+PMC7045587,10.1186/s13068-020-1668-4,W169S,,,,β-d-glucan,specific_activity,IU/mg,mg protein,=,0.25 ± 0.06,0.25,Table 2 r20,baseline,表中为比活均值及标准差，非热处理后活性。
+PMC7045587,10.1186/s13068-020-1668-4,R67S/T90A,,,,β-d-glucan,specific_activity,IU/mg,mg protein,=,4.01 ± 0.28,4.01,Table 2 r21,baseline,表中为比活均值及标准差，非热处理后活性。
+PMC7045587,10.1186/s13068-020-1668-4,CTendo45,80,,,CMC-Na,half_life,min,time to half activity,=,150,150.0,"Table 3 r3, 80 C",approximate,在接近50%残活的取样时间报告，不视作精确拟合。
+PMC7045587,10.1186/s13068-020-1668-4,CTendo45,80,,150,CMC-Na,residual_activity,%,untreated enzyme,=,48.8,48.8,"Table 3 r3, 80 C",outcome_selected_time,时长由接近半失活决定，不能用于前瞻时长模型。
+PMC7045587,10.1186/s13068-020-1668-4,CTendo45,90,,,CMC-Na,half_life,min,time to half activity,=,35,35.0,"Table 3 r3, 90 C",approximate,在接近50%残活的取样时间报告，不视作精确拟合。
+PMC7045587,10.1186/s13068-020-1668-4,CTendo45,90,,35,CMC-Na,residual_activity,%,untreated enzyme,=,52.9,52.9,"Table 3 r3, 90 C",outcome_selected_time,时长由接近半失活决定，不能用于前瞻时长模型。
+PMC7045587,10.1186/s13068-020-1668-4,L47T,80,,,CMC-Na,half_life,min,time to half activity,=,230,230.0,"Table 3 r4, 80 C",approximate,在接近50%残活的取样时间报告，不视作精确拟合。
+PMC7045587,10.1186/s13068-020-1668-4,L47T,80,,230,CMC-Na,residual_activity,%,untreated enzyme,=,53.2,53.2,"Table 3 r4, 80 C",outcome_selected_time,时长由接近半失活决定，不能用于前瞻时长模型。
+PMC7045587,10.1186/s13068-020-1668-4,L47T,90,,,CMC-Na,half_life,min,time to half activity,=,55,55.0,"Table 3 r4, 90 C",approximate,在接近50%残活的取样时间报告，不视作精确拟合。
+PMC7045587,10.1186/s13068-020-1668-4,L47T,90,,55,CMC-Na,residual_activity,%,untreated enzyme,=,51.3,51.3,"Table 3 r4, 90 C",outcome_selected_time,时长由接近半失活决定，不能用于前瞻时长模型。
+PMC7045587,10.1186/s13068-020-1668-4,Q56T,80,,,CMC-Na,half_life,min,time to half activity,=,110,110.0,"Table 3 r5, 80 C",approximate,在接近50%残活的取样时间报告，不视作精确拟合。
+PMC7045587,10.1186/s13068-020-1668-4,Q56T,80,,110,CMC-Na,residual_activity,%,untreated enzyme,=,52.2,52.2,"Table 3 r5, 80 C",outcome_selected_time,时长由接近半失活决定，不能用于前瞻时长模型。
+PMC7045587,10.1186/s13068-020-1668-4,Q56T,90,,,CMC-Na,half_life,min,time to half activity,=,20,20.0,"Table 3 r5, 90 C",approximate,在接近50%残活的取样时间报告，不视作精确拟合。
+PMC7045587,10.1186/s13068-020-1668-4,Q56T,90,,20,CMC-Na,residual_activity,%,untreated enzyme,=,46.2,46.2,"Table 3 r5, 90 C",outcome_selected_time,时长由接近半失活决定，不能用于前瞻时长模型。
+PMC7045587,10.1186/s13068-020-1668-4,G63T,80,,,CMC-Na,half_life,min,time to half activity,=,130,130.0,"Table 3 r6, 80 C",approximate,在接近50%残活的取样时间报告，不视作精确拟合。
+PMC7045587,10.1186/s13068-020-1668-4,G63T,80,,130,CMC-Na,residual_activity,%,untreated enzyme,=,48.5,48.5,"Table 3 r6, 80 C",outcome_selected_time,时长由接近半失活决定，不能用于前瞻时长模型。
+PMC7045587,10.1186/s13068-020-1668-4,G63T,90,,,CMC-Na,half_life,min,time to half activity,=,25,25.0,"Table 3 r6, 90 C",approximate,在接近50%残活的取样时间报告，不视作精确拟合。
+PMC7045587,10.1186/s13068-020-1668-4,G63T,90,,25,CMC-Na,residual_activity,%,untreated enzyme,=,47.5,47.5,"Table 3 r6, 90 C",outcome_selected_time,时长由接近半失活决定，不能用于前瞻时长模型。
+PMC7045587,10.1186/s13068-020-1668-4,R67S,80,,,CMC-Na,half_life,min,time to half activity,=,190,190.0,"Table 3 r7, 80 C",approximate,在接近50%残活的取样时间报告，不视作精确拟合。
+PMC7045587,10.1186/s13068-020-1668-4,R67S,80,,190,CMC-Na,residual_activity,%,untreated enzyme,=,51.7,51.7,"Table 3 r7, 80 C",outcome_selected_time,时长由接近半失活决定，不能用于前瞻时长模型。
+PMC7045587,10.1186/s13068-020-1668-4,R67S,90,,,CMC-Na,half_life,min,time to half activity,=,45,45.0,"Table 3 r7, 90 C",approximate,在接近50%残活的取样时间报告，不视作精确拟合。
+PMC7045587,10.1186/s13068-020-1668-4,R67S,90,,45,CMC-Na,residual_activity,%,untreated enzyme,=,49.2,49.2,"Table 3 r7, 90 C",outcome_selected_time,时长由接近半失活决定，不能用于前瞻时长模型。
+PMC7045587,10.1186/s13068-020-1668-4,T90A,80,,,CMC-Na,half_life,min,time to half activity,=,260,260.0,"Table 3 r8, 80 C",approximate,在接近50%残活的取样时间报告，不视作精确拟合。
+PMC7045587,10.1186/s13068-020-1668-4,T90A,80,,260,CMC-Na,residual_activity,%,untreated enzyme,=,47.5,47.5,"Table 3 r8, 80 C",outcome_selected_time,时长由接近半失活决定，不能用于前瞻时长模型。
+PMC7045587,10.1186/s13068-020-1668-4,T90A,90,,,CMC-Na,half_life,min,time to half activity,=,65,65.0,"Table 3 r8, 90 C",approximate,在接近50%残活的取样时间报告，不视作精确拟合。
+PMC7045587,10.1186/s13068-020-1668-4,T90A,90,,65,CMC-Na,residual_activity,%,untreated enzyme,=,52.4,52.4,"Table 3 r8, 90 C",outcome_selected_time,时长由接近半失活决定，不能用于前瞻时长模型。
+PMC7045587,10.1186/s13068-020-1668-4,R67S/T90A,80,,,CMC-Na,half_life,min,time to half activity,=,320,320.0,"Table 3 r9, 80 C",approximate,在接近50%残活的取样时间报告，不视作精确拟合。
+PMC7045587,10.1186/s13068-020-1668-4,R67S/T90A,80,,320,CMC-Na,residual_activity,%,untreated enzyme,=,47.8,47.8,"Table 3 r9, 80 C",outcome_selected_time,时长由接近半失活决定，不能用于前瞻时长模型。
+PMC7045587,10.1186/s13068-020-1668-4,R67S/T90A,90,,,CMC-Na,half_life,min,time to half activity,=,85,85.0,"Table 3 r9, 90 C",approximate,在接近50%残活的取样时间报告，不视作精确拟合。
+PMC7045587,10.1186/s13068-020-1668-4,R67S/T90A,90,,85,CMC-Na,residual_activity,%,untreated enzyme,=,48.3,48.3,"Table 3 r9, 90 C",outcome_selected_time,时长由接近半失活决定，不能用于前瞻时长模型。
+PMC7045587,10.1186/s13068-020-1668-4,CTendo45,80,,,β-d-glucan,half_life,min,time to half activity,=,130,130.0,"Table 3 r10, 80 C",approximate,在接近50%残活的取样时间报告，不视作精确拟合。
+PMC7045587,10.1186/s13068-020-1668-4,CTendo45,80,,130,β-d-glucan,residual_activity,%,untreated enzyme,=,52.6,52.6,"Table 3 r10, 80 C",outcome_selected_time,时长由接近半失活决定，不能用于前瞻时长模型。
+PMC7045587,10.1186/s13068-020-1668-4,CTendo45,90,,,β-d-glucan,half_life,min,time to half activity,=,28,28.0,"Table 3 r10, 90 C",approximate,在接近50%残活的取样时间报告，不视作精确拟合。
+PMC7045587,10.1186/s13068-020-1668-4,CTendo45,90,,28,β-d-glucan,residual_activity,%,untreated enzyme,=,49.8,49.8,"Table 3 r10, 90 C",outcome_selected_time,时长由接近半失活决定，不能用于前瞻时长模型。
+PMC7045587,10.1186/s13068-020-1668-4,L47T,80,,,β-d-glucan,half_life,min,time to half activity,=,210,210.0,"Table 3 r11, 80 C",approximate,在接近50%残活的取样时间报告，不视作精确拟合。
+PMC7045587,10.1186/s13068-020-1668-4,L47T,80,,210,β-d-glucan,residual_activity,%,untreated enzyme,=,53.6,53.6,"Table 3 r11, 80 C",outcome_selected_time,时长由接近半失活决定，不能用于前瞻时长模型。
+PMC7045587,10.1186/s13068-020-1668-4,L47T,90,,,β-d-glucan,half_life,min,time to half activity,=,45,45.0,"Table 3 r11, 90 C",approximate,在接近50%残活的取样时间报告，不视作精确拟合。
+PMC7045587,10.1186/s13068-020-1668-4,L47T,90,,45,β-d-glucan,residual_activity,%,untreated enzyme,=,52.3,52.3,"Table 3 r11, 90 C",outcome_selected_time,时长由接近半失活决定，不能用于前瞻时长模型。
+PMC7045587,10.1186/s13068-020-1668-4,Q56T,80,,,β-d-glucan,half_life,min,time to half activity,=,100,100.0,"Table 3 r12, 80 C",approximate,在接近50%残活的取样时间报告，不视作精确拟合。
+PMC7045587,10.1186/s13068-020-1668-4,Q56T,80,,100,β-d-glucan,residual_activity,%,untreated enzyme,=,52.6,52.6,"Table 3 r12, 80 C",outcome_selected_time,时长由接近半失活决定，不能用于前瞻时长模型。
+PMC7045587,10.1186/s13068-020-1668-4,Q56T,90,,,β-d-glucan,half_life,min,time to half activity,=,15,15.0,"Table 3 r12, 90 C",approximate,在接近50%残活的取样时间报告，不视作精确拟合。
+PMC7045587,10.1186/s13068-020-1668-4,Q56T,90,,15,β-d-glucan,residual_activity,%,untreated enzyme,=,54.2,54.2,"Table 3 r12, 90 C",outcome_selected_time,时长由接近半失活决定，不能用于前瞻时长模型。
+PMC7045587,10.1186/s13068-020-1668-4,G63T,80,,,β-d-glucan,half_life,min,time to half activity,=,110,110.0,"Table 3 r13, 80 C",approximate,在接近50%残活的取样时间报告，不视作精确拟合。
+PMC7045587,10.1186/s13068-020-1668-4,G63T,80,,110,β-d-glucan,residual_activity,%,untreated enzyme,=,53.6,53.6,"Table 3 r13, 80 C",outcome_selected_time,时长由接近半失活决定，不能用于前瞻时长模型。
+PMC7045587,10.1186/s13068-020-1668-4,G63T,90,,,β-d-glucan,half_life,min,time to half activity,=,20,20.0,"Table 3 r13, 90 C",approximate,在接近50%残活的取样时间报告，不视作精确拟合。
+PMC7045587,10.1186/s13068-020-1668-4,G63T,90,,20,β-d-glucan,residual_activity,%,untreated enzyme,=,48.6,48.6,"Table 3 r13, 90 C",outcome_selected_time,时长由接近半失活决定，不能用于前瞻时长模型。
+PMC7045587,10.1186/s13068-020-1668-4,R67S,80,,,β-d-glucan,half_life,min,time to half activity,=,160,160.0,"Table 3 r14, 80 C",approximate,在接近50%残活的取样时间报告，不视作精确拟合。
+PMC7045587,10.1186/s13068-020-1668-4,R67S,80,,160,β-d-glucan,residual_activity,%,untreated enzyme,=,47.1,47.1,"Table 3 r14, 80 C",outcome_selected_time,时长由接近半失活决定，不能用于前瞻时长模型。
+PMC7045587,10.1186/s13068-020-1668-4,R67S,90,,,β-d-glucan,half_life,min,time to half activity,=,35,35.0,"Table 3 r14, 90 C",approximate,在接近50%残活的取样时间报告，不视作精确拟合。
+PMC7045587,10.1186/s13068-020-1668-4,R67S,90,,35,β-d-glucan,residual_activity,%,untreated enzyme,=,53.5,53.5,"Table 3 r14, 90 C",outcome_selected_time,时长由接近半失活决定，不能用于前瞻时长模型。
+PMC7045587,10.1186/s13068-020-1668-4,T90A,80,,,β-d-glucan,half_life,min,time to half activity,=,230,230.0,"Table 3 r15, 80 C",approximate,在接近50%残活的取样时间报告，不视作精确拟合。
+PMC7045587,10.1186/s13068-020-1668-4,T90A,80,,230,β-d-glucan,residual_activity,%,untreated enzyme,=,51.7,51.7,"Table 3 r15, 80 C",outcome_selected_time,时长由接近半失活决定，不能用于前瞻时长模型。
+PMC7045587,10.1186/s13068-020-1668-4,T90A,90,,,β-d-glucan,half_life,min,time to half activity,=,50,50.0,"Table 3 r15, 90 C",approximate,在接近50%残活的取样时间报告，不视作精确拟合。
+PMC7045587,10.1186/s13068-020-1668-4,T90A,90,,50,β-d-glucan,residual_activity,%,untreated enzyme,=,49.5,49.5,"Table 3 r15, 90 C",outcome_selected_time,时长由接近半失活决定，不能用于前瞻时长模型。
+PMC7045587,10.1186/s13068-020-1668-4,R67S/T90A,80,,,β-d-glucan,half_life,min,time to half activity,=,270,270.0,"Table 3 r16, 80 C",approximate,在接近50%残活的取样时间报告，不视作精确拟合。
+PMC7045587,10.1186/s13068-020-1668-4,R67S/T90A,80,,270,β-d-glucan,residual_activity,%,untreated enzyme,=,53.0,53.0,"Table 3 r16, 80 C",outcome_selected_time,时长由接近半失活决定，不能用于前瞻时长模型。
+PMC7045587,10.1186/s13068-020-1668-4,R67S/T90A,90,,,β-d-glucan,half_life,min,time to half activity,=,65,65.0,"Table 3 r16, 90 C",approximate,在接近50%残活的取样时间报告，不视作精确拟合。
+PMC7045587,10.1186/s13068-020-1668-4,R67S/T90A,90,,65,β-d-glucan,residual_activity,%,untreated enzyme,=,48.3,48.3,"Table 3 r16, 90 C",outcome_selected_time,时长由接近半失活决定，不能用于前瞻时长模型。
+PMC7056624,10.1016/j.btre.2020.e00443,Free,60,,,,half_life,min,time to half activity,=,67.60,67.6,Table 1 r4 c4,hold_conflict,由失活速率推算。图7正文自由酶60°C半小时残活已不足50%，与表中半衰期不符，整表暂隔离。
+PMC7056624,10.1016/j.btre.2020.e00443,Free,70,,,,half_life,min,time to half activity,=,59.99,59.99,Table 1 r4 c5,hold_conflict,由失活速率推算。图7正文自由酶60°C半小时残活已不足50%，与表中半衰期不符，整表暂隔离。
+PMC7056624,10.1016/j.btre.2020.e00443,Immobilized,60,,,,half_life,min,time to half activity,=,1472.98,1472.98,Table 1 r7 c4,hold_conflict,由失活速率推算。图7正文自由酶60°C半小时残活已不足50%，与表中半衰期不符，整表暂隔离。
+PMC7056624,10.1016/j.btre.2020.e00443,Immobilized,70,,,,half_life,min,time to half activity,=,795.34,795.34,Table 1 r7 c5,hold_conflict,由失活速率推算。图7正文自由酶60°C半小时残活已不足50%，与表中半衰期不符，整表暂隔离。
+PMC11039872,10.3389/fmicb.2024.1385329,Mtxylan2,60,,,,half_life,min,time to half activity,=,13.1,13.1,Results Fig. 9,ph_unresolved,图注同时列出pH 6和6.5，逐材料指派待核。
+PMC11039872,10.3389/fmicb.2024.1385329,28N,60,,,,half_life,min,time to half activity,=,15,15.0,Results Fig. 9,ph_unresolved,图注同时列出pH 6和6.5，逐材料指派待核。
+PMC11039872,10.3389/fmicb.2024.1385329,28C,60,,,,half_life,min,time to half activity,=,15,15.0,Results Fig. 9,ph_unresolved,图注同时列出pH 6和6.5，逐材料指派待核。
+PMC11039872,10.3389/fmicb.2024.1385329,28NC,60,,,,half_life,min,time to half activity,=,27.7,27.7,Results Fig. 9,ph_unresolved,图注同时列出pH 6和6.5，逐材料指派待核。
+PMC3561394,10.1371/journal.pone.0052459,rMxyl,80,,,,half_life,h,time to half activity,=,2.0,2.0,Results Fig. 3C,reported,不把最适pH当作处理pH。
+PMC3561394,10.1371/journal.pone.0052459,rMxyl,90,,,,half_life,min,time to half activity,=,15,15.0,Results Fig. 3C,reported,不把最适pH当作处理pH。
+PMC7193231,10.3389/fmicb.2020.00545,XynDZ5,70,,,,half_life,h,time to half activity,>,4,4.0,Results Fig. 4,bound,原文只报告大于4小时。
+PMC7866670,10.1186/s12934-021-01530-5,"Free β-1,3-xylanase",40,,,,half_life,min,time to half activity,=,106.04 ± 10.75,106.04,Table 1 r2 c2,extrapolated,单位依据结果段。观测至25 min，较长半衰期属于外推。
+PMC7866670,10.1186/s12934-021-01530-5,"Immobilized β-1,3-xylanase",40,,,,half_life,min,time to half activity,=,113.23 ± 11.82***,113.23,Table 1 r2 c3,extrapolated,单位依据结果段。观测至25 min，较长半衰期属于外推。
+PMC7866670,10.1186/s12934-021-01530-5,"Free β-1,3-xylanase",45,,,,half_life,min,time to half activity,=,20.44 ± 1.98,20.44,Table 1 r3 c2,reported,单位依据结果段。观测至25 min，较长半衰期属于外推。
+PMC7866670,10.1186/s12934-021-01530-5,"Immobilized β-1,3-xylanase",45,,,,half_life,min,time to half activity,=,31.08 ± 2.06*,31.08,Table 1 r3 c3,extrapolated,单位依据结果段。观测至25 min，较长半衰期属于外推。
+PMC7866670,10.1186/s12934-021-01530-5,"Free β-1,3-xylanase",50,,,,half_life,min,time to half activity,=,17.28 ± 0.46,17.28,Table 1 r4 c2,reported,单位依据结果段。观测至25 min，较长半衰期属于外推。
+PMC7866670,10.1186/s12934-021-01530-5,"Immobilized β-1,3-xylanase",50,,,,half_life,min,time to half activity,=,28.06 ± 1.25**,28.06,Table 1 r4 c3,extrapolated,单位依据结果段。观测至25 min，较长半衰期属于外推。

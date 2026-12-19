@@ -1,0 +1,101 @@
+pmcid,material,run,temperature_c,light,tween80,silicone_oil,monomer_loss_pct,zav_nm,pdi,ph,buffer,duration_h,protein_mg_ml,agitation_rpm,quality,denominator,locator
+PMC12505263,A33 Fab,1,4,No Light,0,0,18.6,8.2,0.12,7.5,200 mM phosphate,72,10,600,single_summary_per_run,SEC-HPLC reference control,Table S1 p2 run 1
+PMC12505263,A33 Fab,2,4,No Light,0,1,28.2,160.7,0.31,7.5,200 mM phosphate,72,10,600,single_summary_per_run,SEC-HPLC reference control,Table S1 p2 run 2
+PMC12505263,A33 Fab,3,4,No Light,1,0,18.8,10.5,0.31,7.5,200 mM phosphate,72,10,600,single_summary_per_run,SEC-HPLC reference control,Table S1 p2 run 3
+PMC12505263,A33 Fab,4,4,No Light,1,1,18.2,17.7,0.40,7.5,200 mM phosphate,72,10,600,single_summary_per_run,SEC-HPLC reference control,Table S1 p2 run 4
+PMC12505263,A33 Fab,5,4,BLUE,0,0,17.3,7.6,0.13,7.5,200 mM phosphate,72,10,600,single_summary_per_run,SEC-HPLC reference control,Table S1 p2 run 5
+PMC12505263,A33 Fab,6,4,BLUE,0,1,25.8,379.4,1.00,7.5,200 mM phosphate,72,10,600,single_summary_per_run,SEC-HPLC reference control,Table S1 p2 run 6
+PMC12505263,A33 Fab,7,4,BLUE,1,0,18.8,10.8,0.27,7.5,200 mM phosphate,72,10,600,single_summary_per_run,SEC-HPLC reference control,Table S1 p2 run 7
+PMC12505263,A33 Fab,8,4,BLUE,1,1,22.9,11.7,0.44,7.5,200 mM phosphate,72,10,600,single_summary_per_run,SEC-HPLC reference control,Table S1 p2 run 8
+PMC12505263,A33 Fab,9,4,GREEN,0,0,20.7,7.7,0.04,7.5,200 mM phosphate,72,10,600,single_summary_per_run,SEC-HPLC reference control,Table S1 p2 run 9
+PMC12505263,A33 Fab,10,4,GREEN,0,1,27.3,134.4,0.27,7.5,200 mM phosphate,72,10,600,single_summary_per_run,SEC-HPLC reference control,Table S1 p2 run 10
+PMC12505263,A33 Fab,11,4,GREEN,1,0,23.1,7.4,0.13,7.5,200 mM phosphate,72,10,600,single_summary_per_run,SEC-HPLC reference control,Table S1 p2 run 11
+PMC12505263,A33 Fab,12,4,GREEN,1,1,22.8,11.2,0.33,7.5,200 mM phosphate,72,10,600,single_summary_per_run,SEC-HPLC reference control,Table S1 p2 run 12
+PMC12505263,A33 Fab,13,4,AMBER,0,0,11.5,8.5,0.26,7.5,200 mM phosphate,72,10,600,single_summary_per_run,SEC-HPLC reference control,Table S1 p2 run 13
+PMC12505263,A33 Fab,14,4,AMBER,0,1,20.5,31.0,1.00,7.5,200 mM phosphate,72,10,600,single_summary_per_run,SEC-HPLC reference control,Table S1 p2 run 14
+PMC12505263,A33 Fab,15,4,AMBER,1,0,11.1,11.9,0.44,7.5,200 mM phosphate,72,10,600,single_summary_per_run,SEC-HPLC reference control,Table S1 p2 run 15
+PMC12505263,A33 Fab,16,4,AMBER,1,1,16.5,43.1,0.36,7.5,200 mM phosphate,72,10,600,single_summary_per_run,SEC-HPLC reference control,Table S1 p2 run 16
+PMC12505263,A33 Fab,17,4,RED,0,0,13.3,8.0,0.21,7.5,200 mM phosphate,72,10,600,single_summary_per_run,SEC-HPLC reference control,Table S1 p2 run 17
+PMC12505263,A33 Fab,18,4,RED,0,1,27.3,120.0,0.33,7.5,200 mM phosphate,72,10,600,single_summary_per_run,SEC-HPLC reference control,Table S1 p2 run 18
+PMC12505263,A33 Fab,19,4,RED,1,0,24.0,7.5,0.13,7.5,200 mM phosphate,72,10,600,single_summary_per_run,SEC-HPLC reference control,Table S1 p2 run 19
+PMC12505263,A33 Fab,20,4,RED,1,1,20.1,21.2,0.72,7.5,200 mM phosphate,72,10,600,single_summary_per_run,SEC-HPLC reference control,Table S1 p2 run 20
+PMC12505263,A33 Fab,21,10,No Light,0,0,26.0,7.4,0.21,7.5,200 mM phosphate,72,10,600,single_summary_per_run,SEC-HPLC reference control,Table S1 p2 run 21
+PMC12505263,A33 Fab,22,10,No Light,0,1,27.2,392.8,1.00,7.5,200 mM phosphate,72,10,600,single_summary_per_run,SEC-HPLC reference control,Table S1 p2 run 22
+PMC12505263,A33 Fab,23,10,No Light,1,0,23.4,8.8,0.27,7.5,200 mM phosphate,72,10,600,single_summary_per_run,SEC-HPLC reference control,Table S1 p2 run 23
+PMC12505263,A33 Fab,24,10,No Light,1,1,21.8,12.3,0.44,7.5,200 mM phosphate,72,10,600,single_summary_per_run,SEC-HPLC reference control,Table S1 p2 run 24
+PMC12505263,A33 Fab,25,10,BLUE,0,0,27.8,7.5,0.13,7.5,200 mM phosphate,72,10,600,single_summary_per_run,SEC-HPLC reference control,Table S1 p2 run 25
+PMC12505263,A33 Fab,26,10,BLUE,0,1,32.8,555.1,0.98,7.5,200 mM phosphate,72,10,600,single_summary_per_run,SEC-HPLC reference control,Table S1 p2 run 26
+PMC12505263,A33 Fab,27,10,BLUE,1,0,28.4,10.7,0.34,7.5,200 mM phosphate,72,10,600,single_summary_per_run,SEC-HPLC reference control,Table S1 p2 run 27
+PMC12505263,A33 Fab,28,10,BLUE,1,1,27.3,10.9,0.36,7.5,200 mM phosphate,72,10,600,single_summary_per_run,SEC-HPLC reference control,Table S1 p2 run 28
+PMC12505263,A33 Fab,29,10,GREEN,0,0,16.6,7.1,0.05,7.5,200 mM phosphate,72,10,600,single_summary_per_run,SEC-HPLC reference control,Table S1 p2 run 29
+PMC12505263,A33 Fab,30,10,GREEN,0,1,26.6,186.9,0.41,7.5,200 mM phosphate,72,10,600,single_summary_per_run,SEC-HPLC reference control,Table S1 p2 run 30
+PMC12505263,A33 Fab,31,10,GREEN,1,0,18.7,7.5,0.20,7.5,200 mM phosphate,72,10,600,single_summary_per_run,SEC-HPLC reference control,Table S1 p2 run 31
+PMC12505263,A33 Fab,32,10,GREEN,1,1,16.5,8.2,0.27,7.5,200 mM phosphate,72,10,600,single_summary_per_run,SEC-HPLC reference control,Table S1 p2 run 32
+PMC12505263,A33 Fab,33,10,AMBER,0,0,12.7,7.8,0.24,7.5,200 mM phosphate,72,10,600,single_summary_per_run,SEC-HPLC reference control,Table S1 p2 run 33
+PMC12505263,A33 Fab,34,10,AMBER,0,1,15.4,65.9,1.00,7.5,200 mM phosphate,72,10,600,single_summary_per_run,SEC-HPLC reference control,Table S1 p2 run 34
+PMC12505263,A33 Fab,35,10,AMBER,1,0,9.1,18.3,0.50,7.5,200 mM phosphate,72,10,600,single_summary_per_run,SEC-HPLC reference control,Table S1 p2 run 35
+PMC12505263,A33 Fab,36,10,AMBER,1,1,10.3,26.5,0.58,7.5,200 mM phosphate,72,10,600,single_summary_per_run,SEC-HPLC reference control,Table S1 p2 run 36
+PMC12505263,A33 Fab,37,10,RED,0,0,16.6,7.1,0.01,7.5,200 mM phosphate,72,10,600,single_summary_per_run,SEC-HPLC reference control,Table S1 p2 run 37
+PMC12505263,A33 Fab,38,10,RED,0,1,25.2,131.6,0.62,7.5,200 mM phosphate,72,10,600,single_summary_per_run,SEC-HPLC reference control,Table S1 p2 run 38
+PMC12505263,A33 Fab,39,10,RED,1,0,18.6,7.3,0.16,7.5,200 mM phosphate,72,10,600,single_summary_per_run,SEC-HPLC reference control,Table S1 p2 run 39
+PMC12505263,A33 Fab,40,10,RED,1,1,20.6,8.1,0.25,7.5,200 mM phosphate,72,10,600,single_summary_per_run,SEC-HPLC reference control,Table S1 p2 run 40
+PMC12505263,A33 Fab,41,21,No Light,0,0,28.4,5.9,0.16,7.5,200 mM phosphate,72,10,600,single_summary_per_run,SEC-HPLC reference control,Table S1 p2 run 41
+PMC12505263,A33 Fab,42,21,No Light,0,1,31.1,736.8,0.64,7.5,200 mM phosphate,72,10,600,single_summary_per_run,SEC-HPLC reference control,Table S1 p2 run 42
+PMC12505263,A33 Fab,43,21,No Light,1,0,24.5,9.6,0.25,7.5,200 mM phosphate,72,10,600,single_summary_per_run,SEC-HPLC reference control,Table S1 p2 run 43
+PMC12505263,A33 Fab,44,21,No Light,1,1,20.0,30.0,0.40,7.5,200 mM phosphate,72,10,600,single_summary_per_run,SEC-HPLC reference control,Table S1 p2 run 44
+PMC12505263,A33 Fab,45,21,BLUE,0,0,21.8,12.4,0.71,7.5,200 mM phosphate,72,10,600,single_summary_per_run,SEC-HPLC reference control,Table S1 p2 run 45
+PMC12505263,A33 Fab,46,21,BLUE,0,1,31.4,1268.7,1.00,7.5,200 mM phosphate,72,10,600,single_summary_per_run,SEC-HPLC reference control,Table S1 p2 run 46
+PMC12505263,A33 Fab,47,21,BLUE,1,0,23.3,13.2,0.39,7.5,200 mM phosphate,72,10,600,single_summary_per_run,SEC-HPLC reference control,Table S1 p2 run 47
+PMC12505263,A33 Fab,48,21,BLUE,1,1,22.3,10.8,0.48,7.5,200 mM phosphate,72,10,600,single_summary_per_run,SEC-HPLC reference control,Table S1 p2 run 48
+PMC12505263,A33 Fab,49,21,GREEN,0,0,17.5,5.5,0.03,7.5,200 mM phosphate,72,10,600,single_summary_per_run,SEC-HPLC reference control,Table S1 p2 run 49
+PMC12505263,A33 Fab,50,21,GREEN,0,1,24.2,207.8,0.57,7.5,200 mM phosphate,72,10,600,single_summary_per_run,SEC-HPLC reference control,Table S1 p2 run 50
+PMC12505263,A33 Fab,51,21,GREEN,1,0,14.4,8.2,0.21,7.5,200 mM phosphate,72,10,600,single_summary_per_run,SEC-HPLC reference control,Table S1 p2 run 51
+PMC12505263,A33 Fab,52,21,GREEN,1,1,15.4,21.4,0.80,7.5,200 mM phosphate,72,10,600,single_summary_per_run,SEC-HPLC reference control,Table S1 p2 run 52
+PMC12505263,A33 Fab,53,21,AMBER,0,0,11.6,5.9,0.22,7.5,200 mM phosphate,72,10,600,single_summary_per_run,SEC-HPLC reference control,Table S1 p2 run 53
+PMC12505263,A33 Fab,54,21,AMBER,0,1,17.9,91.8,1.00,7.5,200 mM phosphate,72,10,600,single_summary_per_run,SEC-HPLC reference control,Table S1 p2 run 54
+PMC12505263,A33 Fab,55,21,AMBER,1,0,9.3,26.4,0.26,7.5,200 mM phosphate,72,10,600,single_summary_per_run,SEC-HPLC reference control,Table S1 p2 run 55
+PMC12505263,A33 Fab,56,21,AMBER,1,1,10.5,54.4,0.85,7.5,200 mM phosphate,72,10,600,single_summary_per_run,SEC-HPLC reference control,Table S1 p2 run 56
+PMC12505263,A33 Fab,57,21,RED,0,0,17.1,5.4,0.04,7.5,200 mM phosphate,72,10,600,single_summary_per_run,SEC-HPLC reference control,Table S1 p3 run 57
+PMC12505263,A33 Fab,58,21,RED,0,1,24.2,212.1,0.95,7.5,200 mM phosphate,72,10,600,single_summary_per_run,SEC-HPLC reference control,Table S1 p3 run 58
+PMC12505263,A33 Fab,59,21,RED,1,0,15.8,9.0,0.20,7.5,200 mM phosphate,72,10,600,single_summary_per_run,SEC-HPLC reference control,Table S1 p3 run 59
+PMC12505263,A33 Fab,60,21,RED,1,1,15.1,9.1,0.40,7.5,200 mM phosphate,72,10,600,single_summary_per_run,SEC-HPLC reference control,Table S1 p3 run 60
+PMC12505263,A33 Fab,61,30,No Light,0,0,19.5,26.1,0.74,7.5,200 mM phosphate,72,10,600,single_summary_per_run,SEC-HPLC reference control,Table S1 p3 run 61
+PMC12505263,A33 Fab,62,30,No Light,0,1,31.7,935.2,0.60,7.5,200 mM phosphate,72,10,600,single_summary_per_run,SEC-HPLC reference control,Table S1 p3 run 62
+PMC12505263,A33 Fab,63,30,No Light,1,0,15.1,8.3,0.21,7.5,200 mM phosphate,72,10,600,single_summary_per_run,SEC-HPLC reference control,Table S1 p3 run 63
+PMC12505263,A33 Fab,64,30,No Light,1,1,22.3,76.3,0.67,7.5,200 mM phosphate,72,10,600,single_summary_per_run,SEC-HPLC reference control,Table S1 p3 run 64
+PMC12505263,A33 Fab,65,30,BLUE,0,0,23.3,25.5,0.26,7.5,200 mM phosphate,72,10,600,single_summary_per_run,SEC-HPLC reference control,Table S1 p3 run 65
+PMC12505263,A33 Fab,66,30,BLUE,0,1,26.9,519.4,1.00,7.5,200 mM phosphate,72,10,600,single_summary_per_run,SEC-HPLC reference control,Table S1 p3 run 66
+PMC12505263,A33 Fab,67,30,BLUE,1,0,21.0,8.7,0.24,7.5,200 mM phosphate,72,10,600,single_summary_per_run,SEC-HPLC reference control,Table S1 p3 run 67
+PMC12505263,A33 Fab,68,30,BLUE,1,1,26.1,7.6,0.23,7.5,200 mM phosphate,72,10,600,single_summary_per_run,SEC-HPLC reference control,Table S1 p3 run 68
+PMC12505263,A33 Fab,69,30,GREEN,0,0,28.2,6.3,0.05,7.5,200 mM phosphate,72,10,600,single_summary_per_run,SEC-HPLC reference control,Table S1 p3 run 69
+PMC12505263,A33 Fab,70,30,GREEN,0,1,32.7,2864.0,0.35,7.5,200 mM phosphate,72,10,600,single_summary_per_run,SEC-HPLC reference control,Table S1 p3 run 70
+PMC12505263,A33 Fab,71,30,GREEN,1,0,25.4,8.1,0.30,7.5,200 mM phosphate,72,10,600,single_summary_per_run,SEC-HPLC reference control,Table S1 p3 run 71
+PMC12505263,A33 Fab,72,30,GREEN,1,1,31.3,211.2,0.70,7.5,200 mM phosphate,72,10,600,single_summary_per_run,SEC-HPLC reference control,Table S1 p3 run 72
+PMC12505263,A33 Fab,73,30,AMBER,0,0,13.9,9.1,0.36,7.5,200 mM phosphate,72,10,600,single_summary_per_run,SEC-HPLC reference control,Table S1 p3 run 73
+PMC12505263,A33 Fab,74,30,AMBER,0,1,18.6,146.7,1.00,7.5,200 mM phosphate,72,10,600,single_summary_per_run,SEC-HPLC reference control,Table S1 p3 run 74
+PMC12505263,A33 Fab,75,30,AMBER,1,0,9.9,19.7,0.49,7.5,200 mM phosphate,72,10,600,single_summary_per_run,SEC-HPLC reference control,Table S1 p3 run 75
+PMC12505263,A33 Fab,76,30,AMBER,1,1,16.0,22.4,0.68,7.5,200 mM phosphate,72,10,600,single_summary_per_run,SEC-HPLC reference control,Table S1 p3 run 76
+PMC12505263,A33 Fab,77,30,RED,0,0,32.8,6.3,0.05,7.5,200 mM phosphate,72,10,600,single_summary_per_run,SEC-HPLC reference control,Table S1 p3 run 77
+PMC12505263,A33 Fab,78,30,RED,0,1,39.3,728.3,0.57,7.5,200 mM phosphate,72,10,600,single_summary_per_run,SEC-HPLC reference control,Table S1 p3 run 78
+PMC12505263,A33 Fab,79,30,RED,1,0,28.3,6.9,0.15,7.5,200 mM phosphate,72,10,600,single_summary_per_run,SEC-HPLC reference control,Table S1 p3 run 79
+PMC12505263,A33 Fab,80,30,RED,1,1,34.9,12.9,0.43,7.5,200 mM phosphate,72,10,600,single_summary_per_run,SEC-HPLC reference control,Table S1 p3 run 80
+PMC12505263,A33 Fab,81,45,No Light,0,0,17.2,6.5,0.08,7.5,200 mM phosphate,72,10,600,single_summary_per_run,SEC-HPLC reference control,Table S1 p3 run 81
+PMC12505263,A33 Fab,82,45,No Light,0,1,26.9,2466.7,0.28,7.5,200 mM phosphate,72,10,600,single_summary_per_run,SEC-HPLC reference control,Table S1 p3 run 82
+PMC12505263,A33 Fab,83,45,No Light,1,0,20.7,7.9,0.22,7.5,200 mM phosphate,72,10,600,single_summary_per_run,SEC-HPLC reference control,Table S1 p3 run 83
+PMC12505263,A33 Fab,84,45,No Light,1,1,16.9,111.8,0.58,7.5,200 mM phosphate,72,10,600,single_summary_per_run,SEC-HPLC reference control,Table S1 p3 run 84
+PMC12505263,A33 Fab,85,45,BLUE,0,0,30.5,6.5,0.10,7.5,200 mM phosphate,72,10,600,single_summary_per_run,SEC-HPLC reference control,Table S1 p3 run 85
+PMC12505263,A33 Fab,86,45,BLUE,0,1,38.6,1769.9,0.32,7.5,200 mM phosphate,72,10,600,single_summary_per_run,SEC-HPLC reference control,Table S1 p3 run 86
+PMC12505263,A33 Fab,87,45,BLUE,1,0,22.4,8.1,0.28,7.5,200 mM phosphate,72,10,600,single_summary_per_run,SEC-HPLC reference control,Table S1 p3 run 87
+PMC12505263,A33 Fab,88,45,BLUE,1,1,27.2,92.9,0.33,7.5,200 mM phosphate,72,10,600,single_summary_per_run,SEC-HPLC reference control,Table S1 p3 run 88
+PMC12505263,A33 Fab,89,45,GREEN,0,0,22.1,6.4,0.09,7.5,200 mM phosphate,72,10,600,single_summary_per_run,SEC-HPLC reference control,Table S1 p3 run 89
+PMC12505263,A33 Fab,90,45,GREEN,0,1,27.3,1450.2,0.51,7.5,200 mM phosphate,72,10,600,single_summary_per_run,SEC-HPLC reference control,Table S1 p3 run 90
+PMC12505263,A33 Fab,91,45,GREEN,1,0,15.7,6.3,0.14,7.5,200 mM phosphate,72,10,600,single_summary_per_run,SEC-HPLC reference control,Table S1 p3 run 91
+PMC12505263,A33 Fab,92,45,GREEN,1,1,18.6,69.8,0.35,7.5,200 mM phosphate,72,10,600,single_summary_per_run,SEC-HPLC reference control,Table S1 p3 run 92
+PMC12505263,A33 Fab,93,45,AMBER,0,0,43.7,7.8,0.26,7.5,200 mM phosphate,72,10,600,single_summary_per_run,SEC-HPLC reference control,Table S1 p3 run 93
+PMC12505263,A33 Fab,94,45,AMBER,0,1,62.1,811.3,0.53,7.5,200 mM phosphate,72,10,600,single_summary_per_run,SEC-HPLC reference control,Table S1 p3 run 94
+PMC12505263,A33 Fab,95,45,AMBER,1,0,34.7,10.3,0.33,7.5,200 mM phosphate,72,10,600,single_summary_per_run,SEC-HPLC reference control,Table S1 p3 run 95
+PMC12505263,A33 Fab,96,45,AMBER,1,1,39.6,340.2,0.48,7.5,200 mM phosphate,72,10,600,single_summary_per_run,SEC-HPLC reference control,Table S1 p3 run 96
+PMC12505263,A33 Fab,97,45,RED,0,0,20.8,13.2,0.18,7.5,200 mM phosphate,72,10,600,single_summary_per_run,SEC-HPLC reference control,Table S1 p3 run 97
+PMC12505263,A33 Fab,98,45,RED,0,1,35.6,809.3,0.41,7.5,200 mM phosphate,72,10,600,single_summary_per_run,SEC-HPLC reference control,Table S1 p3 run 98
+PMC12505263,A33 Fab,99,45,RED,1,0,18.4,6.4,0.20,7.5,200 mM phosphate,72,10,600,single_summary_per_run,SEC-HPLC reference control,Table S1 p3 run 99
+PMC12505263,A33 Fab,100,45,RED,1,1,36.1,280.3,0.56,7.5,200 mM phosphate,72,10,600,single_summary_per_run,SEC-HPLC reference control,Table S1 p3 run 100

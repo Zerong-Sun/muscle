@@ -1,5 +1,6 @@
 """The alkali lability score stays inside (0, 10) for every residue and bond."""
 
+import math
 from importlib import import_module
 from pathlib import Path
 
@@ -86,6 +87,31 @@ def test_protein_score_is_the_normalized_residue_sum(score):
         score.protein_lability(adjusted, field="structure_score")["protein_score"]
         > (score.protein_lability(adjusted)["protein_score"])
     )
+
+
+def test_rate_sum_ignores_inert_padding_while_the_mean_does_not(score):
+    short = score.score_chain("GSNGASGI")
+    padded = score.score_chain("GSNGASGI" + "A" * 120)
+    short_rate = score.protein_rate_sum(short)
+    padded_rate = score.protein_rate_sum(padded)
+    assert short_rate["rate_sum_per_day"] == pytest.approx(padded_rate["rate_sum_per_day"])
+    assert short_rate["expected_events"] == pytest.approx(padded_rate["expected_events"])
+    assert padded_rate["coverage"] < short_rate["coverage"]
+    assert score.protein_lability(padded)["protein_score"] < score.protein_lability(short)[
+        "protein_score"
+    ]
+
+
+def test_rate_sum_counts_only_residues_a_rule_reaches(score):
+    scored = score.score_chain("GSNGASGI")
+    rate = score.protein_rate_sum(scored)
+    assert rate["covered_units"] == 1
+    assert rate["rate_sum_per_day"] == pytest.approx(math.log(2) / 0.96)
+    assert rate["expected_events"] == pytest.approx(1 - 0.5 ** (1 / 0.96))
+    faster = score.protein_rate_sum(scored, contact_days=10.0)
+    assert faster["expected_events"] > rate["expected_events"]
+    with pytest.raises(ValueError):
+        score.protein_rate_sum(scored, contact_days=0)
 
 
 def test_bfactor_rounding_cannot_print_zero_or_ten(score):

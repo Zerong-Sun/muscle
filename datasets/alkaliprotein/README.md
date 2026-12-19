@@ -26,6 +26,12 @@ A 层才是正式拟合候选。催化最适 pH 和宿主生长 pH 属于辅助�
 
 ## 代码入口与依赖
 
+[纯计算八阶段方案](../../prd/alkali/dry_program_protocol_2026-12-13.md) · [结果与证据边界](../../prd/alkali/dry_study_2026-12-14.md) · [生成历史基准和隔离索引](build_dry_program.py) · [生成离线研究报告](render_dry_study.py)
+
+[聚合比较计划](../../prd/alkali/aggregation_protocol_2026-12-13.md) · [四项加权与历史模型复核](../../prd/alkali/aggregation_review_2026-12-13.md) · [本地评估库构建](build_aggregation_review.py) · [公开数据摘要](../../evaluations/2026-12-13/README.md)
+
+见 [2026-12-13 四模块与配基复核](../../prd/alkali/alkali_evidence_review_2026-12-13.md) 和 [汇总脚本](audit_alkali_evidence.py)。协调器按有证据的不同单元计算覆盖率，只有有覆盖的模块参与最高分比较。读取 `chemical_prior` 时请核对 `attribution`。无有效证据时 `score`、`module` 均为 `null`，并列时 `module` 为 `null` 且 `max_modules` 列出并列项。单模块均分可能含占位值，零覆盖不代表稳定。
+
 | 从哪里开始 | 负责什么 |
 | --- | --- |
 | [评分入口](alkali_risk_score.py) · [pH 扫描入口](ph_tolerance_profile.py) | 单点和一批 pH 工况共用端点规则，输出物理完整性、化学完整性、功能保留及证据范围。 |

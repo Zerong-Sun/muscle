@@ -1,0 +1,9 @@
+pmcid,doi,material,temperature_c,half_life_min,tm_c,tm_method,half_ph,tm_ph,half_raw,half_unit,locator,status,note
+PMC4632791,10.3390/ijms161025080,AcCel12B,60,5400.0,76.5,DSC,4.5,4.5,90,h,Results Fig. 4 and Fig. S1 p1,approximate,半衰期和量热使用不同浓度乙酸盐。每行共享同一量热值。
+PMC4632791,10.3390/ijms161025080,AcCel12B,65,3300.0,76.5,DSC,4.5,4.5,55,h,Results Fig. 4 and Fig. S1 p1,approximate,半衰期和量热使用不同浓度乙酸盐。每行共享同一量热值。
+PMC4632791,10.3390/ijms161025080,AcCel12B,70,120.0,76.5,DSC,4.5,4.5,2,h,Results Fig. 4 and Fig. S1 p1,approximate,半衰期和量热使用不同浓度乙酸盐。每行共享同一量热值。
+PMC4632791,10.3390/ijms161025080,AcCel12B,75,12.0,76.5,DSC,4.5,4.5,12,min,Results Fig. 4 and Fig. S1 p1,reported,半衰期和量热使用不同浓度乙酸盐。每行共享同一量热值。
+PMC4632791,10.3390/ijms161025080,AcCel12B,,,63.5,DSC,,7,,,Results Fig. S1 p1,tm_only,磷酸盐缓冲，另一个pH，不能与酸性条件下半衰期合并。
+PMC9617004,10.1186/s13568-022-01473-z,BcelFp,85,3600.0,96,DSC,6,6,60,h,Results Fig. 4D-E,reported,单材料失活曲线。每行共享同一量热值。
+PMC9617004,10.1186/s13568-022-01473-z,BcelFp,90,1500.0,96,DSC,6,6,25,h,Results Fig. 4D-E,reported,单材料失活曲线。每行共享同一量热值。
+PMC9617004,10.1186/s13568-022-01473-z,BcelFp,95,600.0,96,DSC,6,6,10,h,Results Fig. 4D-E,reported,单材料失活曲线。每行共享同一量热值。

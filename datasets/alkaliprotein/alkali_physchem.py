@@ -604,6 +604,9 @@ def physchem_table_rows(calculation):
                 "observation_text": module["name"],
             }
         prior = report["chemical_prior"]
+        attribution = prior.get("attribution", "unspecified")
+        origin = prior["module"] or ", ".join(prior.get("max_modules", []))
+        label = f"{attribution} {origin}".strip()
         yield {
             "section": "physchem_mechanism_module",
             "mechanism_or_axis": "mechanism.chemical_prior",
@@ -611,7 +614,7 @@ def physchem_table_rows(calculation):
             "native_value": prior["score"],
             "native_unit": "alkali lability score 0-10, higher is less stable",
             "status": prior["status"],
-            "observation_text": f"{prior['combination']} ({prior['module']})",
+            "observation_text": f"{prior['combination']} ({label})",
         }
     for row in calculation["kinetics"]["matched"]:
         signal_estimate = row.get("status") == "conditioned_parent_signal_estimate"

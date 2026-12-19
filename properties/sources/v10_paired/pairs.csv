@@ -1,0 +1,150 @@
+pmcid,panel,axis,material,reference,temperature_c,ph,half_min,reference_min,ratio,log_ratio,quality,locator,legacy
+PMC7492553,PMC7492553_temperature_A,temperature,m4,m3,20,7.5,272.6,139.63,1.9523025137864358,0.669009452308329,reported,Table 2 r4 c2 | Table 2 r3 c2,v9
+PMC7492553,PMC7492553_temperature_A,temperature,m5,m3,20,7.5,183.47,139.63,1.313972641982382,0.27305509943652495,reported,Table 2 r5 c2 | Table 2 r3 c2,v9
+PMC7492553,PMC7492553_temperature_A,temperature,m6,m3,20,7.5,392.54,139.63,2.8112869727136003,1.0336423759038296,reported,Table 2 r6 c2 | Table 2 r3 c2,v9
+PMC7492553,PMC7492553_ph_A,ph,m4,m3,50,6,44.42,18.59,2.3894566971490048,0.8710660167329287,reported,Table 2 r11 c2 | Table 2 r10 c2,none
+PMC7492553,PMC7492553_ph_A,ph,m5,m3,50,6,24.16,18.59,1.2996234534696074,0.2620745713332616,reported,Table 2 r12 c2 | Table 2 r10 c2,none
+PMC7492553,PMC7492553_ph_A,ph,m6,m3,50,6,46.91,18.59,2.523399677245831,0.925607070607014,reported,Table 2 r13 c2 | Table 2 r10 c2,none
+PMC7492553,PMC7492553_temperature_A,temperature,m4,m3,30,7.5,174.2,89.81,1.939650373009687,0.662507736735544,reported,Table 2 r4 c3 | Table 2 r3 c3,v9
+PMC7492553,PMC7492553_temperature_A,temperature,m5,m3,30,7.5,128.81,89.81,1.4342500835096315,0.3606421227251382,reported,Table 2 r5 c3 | Table 2 r3 c3,v9
+PMC7492553,PMC7492553_temperature_A,temperature,m6,m3,30,7.5,232.15,89.81,2.5849014586348957,0.9496873867830723,reported,Table 2 r6 c3 | Table 2 r3 c3,v9
+PMC7492553,PMC7492553_ph_A,ph,m4,m3,50,7,52.4,27.35,1.915904936014625,0.6501900624590061,reported,Table 2 r11 c3 | Table 2 r10 c3,none
+PMC7492553,PMC7492553_ph_A,ph,m5,m3,50,7,38.25,27.35,1.3985374771480803,0.33542703140455454,reported,Table 2 r12 c3 | Table 2 r10 c3,none
+PMC7492553,PMC7492553_ph_A,ph,m6,m3,50,7,67.48,27.35,2.4672760511883,0.9031147288097774,reported,Table 2 r13 c3 | Table 2 r10 c3,none
+PMC7492553,PMC7492553_temperature_A,temperature,m4,m3,40,7.5,129.26,67.46,1.9160984286984881,0.6502910502012452,reported,Table 2 r4 c4 | Table 2 r3 c4,v9
+PMC7492553,PMC7492553_temperature_A,temperature,m5,m3,40,7.5,92.15,67.46,1.365994663504299,0.3118828544823282,reported,Table 2 r5 c4 | Table 2 r3 c4,v9
+PMC7492553,PMC7492553_temperature_A,temperature,m6,m3,40,7.5,149.25,67.46,2.2124221761043583,0.7940879226392074,reported,Table 2 r6 c4 | Table 2 r3 c4,v9
+PMC7492553,PMC7492553_ph_A,ph,m4,m3,50,8,61.27,29.42,2.082596872875595,0.7336156115642718,reported,Table 2 r11 c4 | Table 2 r10 c4,none
+PMC7492553,PMC7492553_ph_A,ph,m5,m3,50,8,42.6,29.42,1.4479945615227736,0.3701795381020333,reported,Table 2 r12 c4 | Table 2 r10 c4,none
+PMC7492553,PMC7492553_ph_A,ph,m6,m3,50,8,69.51,29.42,2.3626784500339904,0.859795911939103,reported,Table 2 r13 c4 | Table 2 r10 c4,none
+PMC7492553,PMC7492553_temperature_A,temperature,m4,m3,50,7.5,64.25,32.56,1.9732800982800982,0.6796971826409896,reported,Table 2 r4 c5 | Table 2 r3 c5,v9
+PMC7492553,PMC7492553_temperature_A,temperature,m5,m3,50,7.5,43.51,32.56,1.3363022113022112,0.28990625559824906,reported,Table 2 r5 c5 | Table 2 r3 c5,v9
+PMC7492553,PMC7492553_temperature_A,temperature,m6,m3,50,7.5,73.12,32.56,2.2457002457002457,0.809017386011555,reported,Table 2 r6 c5 | Table 2 r3 c5,v9
+PMC7492553,PMC7492553_ph_A,ph,m4,m3,50,9,42.1,22.75,1.8505494505494506,0.6154825952913764,reported,Table 2 r11 c5 | Table 2 r10 c5,none
+PMC7492553,PMC7492553_ph_A,ph,m5,m3,50,9,30.67,22.75,1.3481318681318681,0.2987198327292008,reported,Table 2 r12 c5 | Table 2 r10 c5,none
+PMC7492553,PMC7492553_ph_A,ph,m6,m3,50,9,59.4,22.75,2.610989010989011,0.9597290809716399,reported,Table 2 r13 c5 | Table 2 r10 c5,none
+PMC7492553,PMC7492553_temperature_A,temperature,m4,m3,60,7.5,38.36,18.32,2.093886462882096,0.7390218907692533,reported,Table 2 r4 c6 | Table 2 r3 c6,v9
+PMC7492553,PMC7492553_temperature_A,temperature,m5,m3,60,7.5,25.91,18.32,1.414301310043668,0.3466356353280344,reported,Table 2 r5 c6 | Table 2 r3 c6,v9
+PMC7492553,PMC7492553_temperature_A,temperature,m6,m3,60,7.5,48.62,18.32,2.653930131004367,0.976041609641993,reported,Table 2 r6 c6 | Table 2 r3 c6,v9
+PMC7492553,PMC7492553_ph_A,ph,m4,m3,50,10,26.85,15.43,1.7401166558651977,0.5539521545798043,reported,Table 2 r11 c6 | Table 2 r10 c6,none
+PMC7492553,PMC7492553_ph_A,ph,m5,m3,50,10,19.2,15.43,1.2443292287751133,0.2185966126586663,reported,Table 2 r12 c6 | Table 2 r10 c6,none
+PMC7492553,PMC7492553_ph_A,ph,m6,m3,50,10,46.75,15.43,3.029812054439404,1.1085005893596265,reported,Table 2 r13 c6 | Table 2 r10 c6,none
+PMC7568399,PMC7568399_temperature_A,temperature,m3,m2,55,7.5,19.0,11.6,1.6379310344827587,0.4934338810541215,one_condition,Table 1 r3 c5 | Table 1 r2 c5,none
+PMC7568399,PMC7568399_temperature_A,temperature,m4,m2,55,7.5,150.0,11.6,12.931034482758621,2.559630195983937,reported,Table 1 r4 c5 | Table 1 r2 c5,v9
+PMC7568399,PMC7568399_temperature_A,temperature,m5,m2,55,7.5,8.7,11.6,0.75,-0.2876820724517809,one_condition,Table 1 r5 c5 | Table 1 r2 c5,none
+PMC7568399,PMC7568399_temperature_A,temperature,m6,m2,55,7.5,5.45,11.6,0.4698275862068966,-0.7553894894371662,one_condition,Table 1 r6 c5 | Table 1 r2 c5,none
+PMC7568399,PMC7568399_temperature_A,temperature,m7,m2,55,7.5,7.85,11.6,0.6767241379310345,-0.3904915663180019,one_condition,Table 1 r7 c5 | Table 1 r2 c5,none
+PMC7568399,PMC7568399_temperature_A,temperature,m8,m2,55,7.5,17.0,11.6,1.4655172413793105,0.38220824594389724,one_condition,Table 1 r8 c5 | Table 1 r2 c5,none
+PMC7568399,PMC7568399_temperature_A,temperature,m9,m2,55,7.5,3.0,11.6,0.25862068965517243,-1.3523928094442093,one_condition,Table 1 r9 c5 | Table 1 r2 c5,none
+PMC7568399,PMC7568399_temperature_A,temperature,m10,m2,55,7.5,8.1,11.6,0.6982758620689655,-0.35914103643392586,one_condition,Table 1 r10 c5 | Table 1 r2 c5,none
+PMC7568399,PMC7568399_temperature_A,temperature,m11,m2,55,7.5,16.0,11.6,1.3793103448275863,0.32158362412746233,one_condition,Table 1 r11 c5 | Table 1 r2 c5,none
+PMC7568399,PMC7568399_temperature_A,temperature,m12,m2,55,7.5,13.0,11.6,1.120689655172414,0.1139442593492179,one_condition,Table 1 r12 c5 | Table 1 r2 c5,none
+PMC7568399,PMC7568399_temperature_A,temperature,m13,m2,55,7.5,10.4,11.6,0.896551724137931,-0.10919929196499197,one_condition,Table 1 r13 c5 | Table 1 r2 c5,none
+PMC7568399,PMC7568399_temperature_A,temperature,m14,m2,55,7.5,12.0,11.6,1.0344827586206897,0.033901551675681416,one_condition,Table 1 r14 c5 | Table 1 r2 c5,none
+PMC7568399,PMC7568399_temperature_A,temperature,m15,m2,55,7.5,20.7,11.6,1.7844827586206897,0.5791286021590044,one_condition,Table 1 r15 c5 | Table 1 r2 c5,none
+PMC7568399,PMC7568399_temperature_A,temperature,m16,m2,55,7.5,11.3,11.6,0.9741379310344829,-0.02620237239402396,one_condition,Table 1 r16 c5 | Table 1 r2 c5,none
+PMC7568399,PMC7568399_temperature_A,temperature,m17,m2,55,7.5,14.0,11.6,1.206896551724138,0.18805223150293962,one_condition,Table 1 r17 c5 | Table 1 r2 c5,none
+PMC7568399,PMC7568399_temperature_A,temperature,m18,m2,55,7.5,23.0,11.6,1.9827586206896552,0.6844891178168307,one_condition,Table 1 r18 c5 | Table 1 r2 c5,none
+PMC7568399,PMC7568399_temperature_A,temperature,m19,m2,55,7.5,12.0,11.6,1.0344827586206897,0.033901551675681416,one_condition,Table 1 r19 c5 | Table 1 r2 c5,none
+PMC7568399,PMC7568399_temperature_A,temperature,m20,m2,55,7.5,13.7,11.6,1.1810344827586208,0.16639073472176033,one_condition,Table 1 r20 c5 | Table 1 r2 c5,none
+PMC7568399,PMC7568399_temperature_A,temperature,m21,m2,55,7.5,10.9,11.6,0.9396551724137931,-0.062242308877220896,one_condition,Table 1 r21 c5 | Table 1 r2 c5,none
+PMC7568399,PMC7568399_temperature_A,temperature,m22,m2,55,7.5,3.8,11.6,0.3275862068965517,-1.1160040313799788,one_condition,Table 1 r22 c5 | Table 1 r2 c5,none
+PMC7568399,PMC7568399_temperature_A,temperature,m23,m2,55,7.5,6.0,11.6,0.5172413793103449,-0.6592456288842639,one_condition,Table 1 r23 c5 | Table 1 r2 c5,none
+PMC7568399,PMC7568399_temperature_A,temperature,m4,m2,57,7.5,40.0,2.0,20.0,2.995732273553991,reported,Table 2 r3 c3 | Table 2 r2 c3,v9
+PMC7568399,PMC7568399_temperature_A,temperature,m34,m2,57,7.5,142.0,2.0,71.0,4.2626798770413155,one_condition,Table 2 r4 c3 | Table 2 r2 c3,none
+PMC7568399,PMC7568399_temperature_A,temperature,m35,m2,57,7.5,71.0,2.0,35.5,3.56953269648137,one_condition,Table 2 r5 c3 | Table 2 r2 c3,none
+PMC7568399,PMC7568399_temperature_A,temperature,m36,m2,57,7.5,101.0,2.0,50.5,3.9219733362813143,one_condition,Table 2 r6 c3 | Table 2 r2 c3,none
+PMC7568399,PMC7568399_temperature_A,temperature,m37,m2,57,7.5,210.0,2.0,105.0,4.653960350157523,one_condition,Table 2 r7 c3 | Table 2 r2 c3,v9
+PMC7568399,PMC7568399_temperature_A,temperature,m38,m2,57,7.5,599.0,2.0,299.5,5.702114417555504,one_condition,Table 2 r8 c3 | Table 2 r2 c3,none
+PMC7568399,PMC7568399_temperature_A,temperature,m39,m2,57,7.5,482.0,2.0,241.0,5.484796933490655,one_condition,Table 2 r9 c3 | Table 2 r2 c3,none
+PMC7568399,PMC7568399_temperature_A,temperature,m40,m2,57,7.5,859.0,2.0,429.5,6.06262174142431,one_condition,Table 2 r10 c3 | Table 2 r2 c3,none
+PMC7568399,PMC7568399_temperature_A,temperature,m41,m2,57,7.5,1258.0,2.0,629.0,6.444131256700441,one_condition,Table 2 r11 c3 | Table 2 r2 c3,v9
+PMC7568399,PMC7568399_temperature_A,temperature,m42,m2,57,7.5,2498.0,2.0,1249.0,7.130098510125578,one_condition,Table 2 r12 c3 | Table 2 r2 c3,v9
+PMC7568399,PMC7568399_temperature_A,temperature,m43,m2,57,7.5,3371.0,2.0,1685.5,7.4298175346741155,one_condition,Table 2 r13 c3 | Table 2 r2 c3,v9
+PMC9852402,PMC9852402_temperature_A,temperature,m4,m2,60,7,17.4,10.2,1.7058823529411764,0.5340824859302579,reported,Table 1 r4 c3 | Table 1 r2 c3,none
+PMC9852402,PMC9852402_temperature_A,temperature,m5,m2,60,7,29.6,10.2,2.901960784313726,1.0653866410397894,reported,Table 1 r5 c3 | Table 1 r2 c3,none
+PMC9852402,PMC9852402_temperature_A,temperature,m3,m2,65,7,14.0,6.8,2.058823529411765,0.7221347174331977,one_condition,Table 1 r3 c4 | Table 1 r2 c4,none
+PMC9852402,PMC9852402_temperature_A,temperature,m4,m2,65,7,9.0,6.8,1.3235294117647058,0.28030196515415834,reported,Table 1 r4 c4 | Table 1 r2 c4,none
+PMC9852402,PMC9852402_temperature_A,temperature,m5,m2,65,7,9.9,6.8,1.4558823529411766,0.37561214495848333,reported,Table 1 r5 c4 | Table 1 r2 c4,none
+PMC5478988,PMC5478988_temperature_A,temperature,m5,m3,40,9,5.0,4.1,1.2195121951219514,0.19845093872383843,reported,Table 1 r5 c2 | Table 1 r3 c2,none
+PMC5478988,PMC5478988_temperature_A,temperature,m6,m3,40,9,5.2,4.1,1.2682926829268295,0.23767165187711975,reported,Table 1 r6 c2 | Table 1 r3 c2,none
+PMC5478988,PMC5478988_temperature_A,temperature,m7,m3,40,9,4.8,4.1,1.1707317073170733,0.15762894420358325,reported,Table 1 r7 c2 | Table 1 r3 c2,none
+PMC5478988,PMC5478988_temperature_A,temperature,m8,m3,40,9,4.2,4.1,1.024390243902439,0.024097551579060524,reported,Table 1 r8 c2 | Table 1 r3 c2,none
+PMC5478988,PMC5478988_temperature_A,temperature,m9,m3,40,9,4.3,4.1,1.048780487804878,0.047628048989254664,reported,Table 1 r9 c2 | Table 1 r3 c2,none
+PMC5478988,PMC5478988_temperature_A,temperature,m10,m3,40,9,4.6,4.1,1.1219512195121952,0.11506932978478729,reported,Table 1 r10 c2 | Table 1 r3 c2,none
+PMC5478988,PMC5478988_temperature_A,temperature,m11,m3,40,9,5.3,4.1,1.2926829268292683,0.25671984684781407,reported,Table 1 r11 c2 | Table 1 r3 c2,none
+PMC5478988,PMC5478988_temperature_A,temperature,m12,m3,40,9,5.7,4.1,1.3902439024390245,0.3294792011302424,reported,Table 1 r12 c2 | Table 1 r3 c2,none
+PMC5478988,PMC5478988_temperature_A,temperature,m5,m3,50,9,2.4,1.8,1.3333333333333333,0.28768207245178085,reported,Table 1 r5 c3 | Table 1 r3 c3,none
+PMC5478988,PMC5478988_temperature_A,temperature,m6,m3,50,9,2.6,1.8,1.4444444444444444,0.36772478012531734,reported,Table 1 r6 c3 | Table 1 r3 c3,none
+PMC5478988,PMC5478988_temperature_A,temperature,m7,m3,50,9,2.3,1.8,1.2777777777777777,0.2451224580329849,reported,Table 1 r7 c3 | Table 1 r3 c3,none
+PMC5478988,PMC5478988_temperature_A,temperature,m8,m3,50,9,2.0,1.8,1.1111111111111112,0.10536051565782635,reported,Table 1 r8 c3 | Table 1 r3 c3,none
+PMC5478988,PMC5478988_temperature_A,temperature,m9,m3,50,9,2.0,1.8,1.1111111111111112,0.10536051565782635,reported,Table 1 r9 c3 | Table 1 r3 c3,none
+PMC5478988,PMC5478988_temperature_A,temperature,m10,m3,50,9,2.2,1.8,1.2222222222222223,0.20067069546215124,reported,Table 1 r10 c3 | Table 1 r3 c3,none
+PMC5478988,PMC5478988_temperature_A,temperature,m11,m3,50,9,3.0,1.8,1.6666666666666665,0.5108256237659906,reported,Table 1 r11 c3 | Table 1 r3 c3,none
+PMC5478988,PMC5478988_temperature_A,temperature,m12,m3,50,9,3.3,1.8,1.8333333333333333,0.6061358035703155,reported,Table 1 r12 c3 | Table 1 r3 c3,none
+PMC12967774,PMC12967774_temperature_A,temperature,m2,m1,50,,90.2,36.5,2.471232876712329,0.9047171664801322,reported,Table 3 r2 c3 p2 | Table 3 r2 c3 p1,none
+PMC12967774,PMC12967774_temperature_A,temperature,m3,m1,50,,79.7,36.5,2.1835616438356165,0.7809573252077235,reported,Table 3 r2 c3 p3 | Table 3 r2 c3 p1,none
+PMC12967774,PMC12967774_temperature_A,temperature,m4,m1,50,,210.7,36.5,5.772602739726027,1.7531230602216974,reported,Table 3 r2 c3 p4 | Table 3 r2 c3 p1,none
+PMC12967774,PMC12967774_temperature_A,temperature,m5,m1,50,,187.2,36.5,5.128767123287671,1.6348653034550458,reported,Table 3 r2 c3 p5 | Table 3 r2 c3 p1,none
+PMC12967774,PMC12967774_temperature_A,temperature,m2,m1,60,,3.8,2.1,1.8095238095238093,0.5930637220029626,reported,Table 3 r2 c4 p2 | Table 3 r2 c4 p1,none
+PMC12967774,PMC12967774_temperature_A,temperature,m3,m1,60,,2.9,2.1,1.380952380952381,0.322773392263051,reported,Table 3 r2 c4 p3 | Table 3 r2 c4 p1,none
+PMC12967774,PMC12967774_temperature_A,temperature,m4,m1,60,,4.8,2.1,2.2857142857142856,0.8266785731844679,reported,Table 3 r2 c4 p4 | Table 3 r2 c4 p1,none
+PMC12967774,PMC12967774_temperature_A,temperature,m5,m1,60,,4.1,2.1,1.952380952380952,0.6690496289808847,reported,Table 3 r2 c4 p5 | Table 3 r2 c4 p1,none
+PMC11618197,PMC11618197_temperature_A,temperature,m3,m2,50,6,45792.0,43200.0,1.06,0.058268908123975824,reported,Table 2 r3 c3 | Table 2 r3 c2,v7
+PMC11618197,PMC11618197_temperature_A,temperature,m4,m2,50,6,84384.0,43200.0,1.9533333333333334,0.6695373149208116,reported,Table 2 r3 c4 | Table 2 r3 c2,v7
+PMC11618197,PMC11618197_temperature_A,temperature,m5,m2,50,6,65088.0,43200.0,1.5066666666666666,0.4098997051760301,reported,Table 2 r3 c5 | Table 2 r3 c2,v7
+PMC11618197,PMC11618197_temperature_A,temperature,m3,m2,60,6,32832.0,21168.0,1.5510204081632653,0.4389130421757044,reported,Table 2 r4 c3 | Table 2 r4 c2,v7
+PMC11618197,PMC11618197_temperature_A,temperature,m4,m2,60,6,38304.0,21168.0,1.8095238095238095,0.5930637220029628,reported,Table 2 r4 c4 | Table 2 r4 c2,v7
+PMC11618197,PMC11618197_temperature_A,temperature,m5,m2,60,6,31824.0,21168.0,1.5034013605442176,0.40773011473901644,reported,Table 2 r4 c5 | Table 2 r4 c2,v7
+PMC11618197,PMC11618197_temperature_A,temperature,m3,m2,70,6,498.0,504.0,0.9880952380952381,-0.01197619104671565,reported,Table 2 r5 c3 | Table 2 r5 c2,v7
+PMC11618197,PMC11618197_temperature_A,temperature,m4,m2,70,6,642.0,504.0,1.2738095238095237,0.2420120356185925,reported,Table 2 r5 c4 | Table 2 r5 c2,v7
+PMC11618197,PMC11618197_temperature_A,temperature,m5,m2,70,6,858.0,504.0,1.7023809523809523,0.5320278314165936,reported,Table 2 r5 c5 | Table 2 r5 c2,v7
+PMC11618197,PMC11618197_temperature_A,temperature,m3,m2,80,6,24.9,4.4,5.659090909090908,1.7332632625464464,reported,Table 2 r6 c3 | Table 2 r6 c2,v7
+PMC11618197,PMC11618197_temperature_A,temperature,m4,m2,80,6,11.7,4.4,2.6590909090909087,0.9779843008794948,reported,Table 2 r6 c4 | Table 2 r6 c2,v7
+PMC11618197,PMC11618197_temperature_A,temperature,m5,m2,80,6,66.3,4.4,15.068181818181817,2.7125853562676014,reported,Table 2 r6 c5 | Table 2 r6 c2,v7
+PMC11618197,PMC11618197_temperature_A,temperature,m3,m2,85,6,15.6,2.4,6.5,1.8718021769015913,reported,Table 2 r7 c3 | Table 2 r7 c2,v7
+PMC11618197,PMC11618197_temperature_A,temperature,m4,m2,85,6,9.9,2.4,4.125,1.4170660197866443,reported,Table 2 r7 c4 | Table 2 r7 c2,v7
+PMC11618197,PMC11618197_temperature_A,temperature,m5,m2,85,6,46.4,2.4,19.333333333333332,2.9618307218783095,reported,Table 2 r7 c5 | Table 2 r7 c2,v7
+PMC11618197,PMC11618197_temperature_A,temperature,m3,m2,90,6,5.5,0.7,7.857142857142858,2.0614230361771577,reported,Table 2 r8 c3 | Table 2 r8 c2,v7
+PMC11618197,PMC11618197_temperature_A,temperature,m4,m2,90,6,2.3,0.7,3.2857142857142856,1.1895840668738364,reported,Table 2 r8 c4 | Table 2 r8 c2,v7
+PMC11618197,PMC11618197_temperature_A,temperature,m5,m2,90,6,14.5,0.7,20.714285714285715,3.030823593365261,reported,Table 2 r8 c5 | Table 2 r8 c2,v7
+PMC4347658,PMC4347658_temperature_A,temperature,m4,m3,70,4.85,222.0,180.0,1.2333333333333334,0.2097205309820691,one_condition,Table 1 r4 c7 | Table 1 r3 c7,v7
+PMC4347658,PMC4347658_temperature_B,temperature,m7,m6,60,4.85,10560.0,4236.0,2.492917847025496,0.9134538505389554,reported,Table 1 r7 c5 | Table 1 r6 c5,v7
+PMC4347658,PMC4347658_temperature_B,temperature,m7,m6,65,4.85,198.0,240.0,0.825,-0.19237189264745613,reported,Table 1 r7 c6 | Table 1 r6 c6,v7
+PMC4347658,PMC4347658_temperature_B,temperature,m7,m6,70,4.85,210.0,198.0,1.0606060606060606,0.058840500022933395,reported,Table 1 r7 c7 | Table 1 r6 c7,v7
+PMC4347658,PMC4347658_temperature_C,temperature,m9,m8,60,4.85,9660.0,4440.0,2.175675675675676,0.7773392717802934,reported,Table 1 r9 c5 | Table 1 r8 c5,v7
+PMC4347658,PMC4347658_temperature_C,temperature,m9,m8,65,4.85,372.0,348.0,1.0689655172413792,0.06669137449867214,reported,Table 1 r9 c6 | Table 1 r8 c6,v7
+PMC4347658,PMC4347658_temperature_C,temperature,m9,m8,70,4.85,384.0,372.0,1.032258064516129,0.03174869831458027,reported,Table 1 r9 c7 | Table 1 r8 c7,v7
+PMC8745443,PMC8745443_temperature_A,temperature,m3,m2,60,,37.5,24.8,1.5120967741935483,0.41349727980542855,reported,Table 1 r3 c6 field1 | Table 1 r2 c6 field1,none
+PMC8745443,PMC8745443_temperature_A,temperature,m4,m2,60,,122.2,24.8,4.92741935483871,1.5948153935665585,reported,Table 1 r4 c6 field1 | Table 1 r2 c6 field1,none
+PMC8745443,PMC8745443_temperature_A,temperature,m5,m2,60,,93.1,24.8,3.7540322580645156,1.3228305311120847,reported,Table 1 r5 c6 field1 | Table 1 r2 c6 field1,none
+PMC8745443,PMC8745443_temperature_A,temperature,m3,m2,70,,8.1,5.3,1.5283018867924527,0.42415724112031683,reported,Table 1 r3 c6 field3 | Table 1 r2 c6 field3,none
+PMC8745443,PMC8745443_temperature_A,temperature,m4,m2,70,,25.3,5.3,4.773584905660377,1.5630975751753984,reported,Table 1 r4 c6 field3 | Table 1 r2 c6 field3,none
+PMC8745443,PMC8745443_temperature_A,temperature,m5,m2,70,,19.2,5.3,3.6226415094339623,1.2872034584756598,reported,Table 1 r5 c6 field3 | Table 1 r2 c6 field3,none
+PMC11380507,PMC11380507_temperature_A,temperature,m3,m2,55,,60.45,30.09,2.008973080757727,0.6976236864188479,reported,Table 2 r3 c6 | Table 2 r2 c6,v8
+PMC11380507,PMC11380507_temperature_A,temperature,m4,m2,55,,47.34,30.09,1.5732801595214359,0.45316271344388415,reported,Table 2 r4 c6 | Table 2 r2 c6,v8
+PMC11380507,PMC11380507_temperature_A,temperature,m3,m2,80,,23.35,14.81,1.5766374071573261,0.4552943558351989,reported,Table 2 r3 c7 | Table 2 r2 c7,v8
+PMC11380507,PMC11380507_temperature_A,temperature,m4,m2,80,,17.86,14.81,1.2059419311276165,0.18726094716864558,reported,Table 2 r4 c7 | Table 2 r2 c7,v8
+PMC8867573,PMC8867573_temperature_A,temperature,m4,m2,80,7.5,162.0,90.0,1.8,0.5877866649021191,reported,Table 1 r4 c2 | Table 1 r2 c2,none
+PMC8867573,PMC8867573_temperature_A,temperature,m3,m2,70,7.5,36.0,210.0,0.17142857142857143,-1.7635885922613588,one_condition,Table 1 r3 c3 | Table 1 r2 c3,none
+PMC8867573,PMC8867573_temperature_A,temperature,m4,m2,70,7.5,324.0,210.0,1.542857142857143,0.43363598507486073,reported,Table 1 r4 c3 | Table 1 r2 c3,none
+PMC10992289,PMC10992289_temperature_A,temperature,m4,m3,60,6,354.0,288.0,1.2291666666666667,0.20633643299782858,reported,Table 2 r4 c3 | Table 2 r3 c3,none
+PMC10992289,PMC10992289_temperature_A,temperature,m5,m3,60,6,360.0,288.0,1.25,0.22314355131420976,reported,Table 2 r5 c3 | Table 2 r3 c3,none
+PMC10992289,PMC10992289_temperature_A,temperature,m6,m3,60,6,594.0,288.0,2.0625,0.723918839226699,reported,Table 2 r6 c3 | Table 2 r3 c3,none
+PMC10992289,PMC10992289_temperature_A,temperature,m7,m3,60,6,792.0,288.0,2.75,1.0116009116784799,reported,Table 2 r7 c3 | Table 2 r3 c3,none
+PMC10992289,PMC10992289_temperature_A,temperature,m8,m3,60,6,1050.0,288.0,3.6458333333333335,1.293584963015623,reported,Table 2 r8 c3 | Table 2 r3 c3,none
+PMC10992289,PMC10992289_temperature_A,temperature,m4,m3,65,,246.0,150.0,1.64,0.494696241836107,reported,Table 2 r4 c5 | Table 2 r3 c5,none
+PMC10992289,PMC10992289_temperature_A,temperature,m5,m3,65,,246.0,150.0,1.64,0.494696241836107,reported,Table 2 r5 c5 | Table 2 r3 c5,none
+PMC10992289,PMC10992289_temperature_A,temperature,m6,m3,65,,402.0,150.0,2.68,0.9858167945227654,reported,Table 2 r6 c5 | Table 2 r3 c5,none
+PMC10992289,PMC10992289_temperature_A,temperature,m7,m3,65,,552.0,150.0,3.68,1.3029127521808397,reported,Table 2 r7 c5 | Table 2 r3 c5,none
+PMC10992289,PMC10992289_temperature_A,temperature,m8,m3,65,,618.0,150.0,4.12,1.415853163361435,reported,Table 2 r8 c5 | Table 2 r3 c5,none
+PMC10992289,PMC10992289_ph_A,ph,m4,m3,,4.5,420.0,324.0,1.2962962962962963,0.2595111954850846,temperature_unknown,Table 3 r4 c3 | Table 3 r3 c3,none
+PMC10992289,PMC10992289_ph_A,ph,m5,m3,,4.5,426.0,324.0,1.3148148148148149,0.2736958304770411,temperature_unknown,Table 3 r5 c3 | Table 3 r3 c3,none
+PMC10992289,PMC10992289_ph_A,ph,m6,m3,,4.5,564.0,324.0,1.7407407407407407,0.5543107357057295,temperature_unknown,Table 3 r6 c3 | Table 3 r3 c3,none
+PMC10992289,PMC10992289_ph_A,ph,m7,m3,,4.5,666.0,324.0,2.0555555555555554,0.7205461547480596,temperature_unknown,Table 3 r7 c3 | Table 3 r3 c3,none
+PMC10992289,PMC10992289_ph_A,ph,m8,m3,,4.5,834.0,324.0,2.574074074074074,0.9454898865664173,temperature_unknown,Table 3 r8 c3 | Table 3 r3 c3,none
+PMC10992289,PMC10992289_ph_A,ph,m4,m3,,5.0,510.0,366.0,1.3934426229508197,0.3317773923170052,temperature_unknown,Table 3 r4 c5 | Table 3 r3 c5,none
+PMC10992289,PMC10992289_ph_A,ph,m5,m3,,5.0,504.0,366.0,1.3770491803278688,0.31994293467000234,temperature_unknown,Table 3 r5 c5 | Table 3 r3 c5,none
+PMC10992289,PMC10992289_ph_A,ph,m6,m3,,5.0,648.0,366.0,1.7704918032786885,0.5712573629509085,temperature_unknown,Table 3 r6 c5 | Table 3 r3 c5,none
+PMC10992289,PMC10992289_ph_A,ph,m7,m3,,5.0,816.0,366.0,2.2295081967213113,0.8017810215627407,temperature_unknown,Table 3 r7 c5 | Table 3 r3 c5,none
+PMC10992289,PMC10992289_ph_A,ph,m8,m3,,5.0,1038.0,366.0,2.8360655737704916,1.0424177303244677,temperature_unknown,Table 3 r8 c5 | Table 3 r3 c5,none

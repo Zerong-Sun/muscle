@@ -1,0 +1,19 @@
+pmcid,decision,locator,evidence_zh,gap_zh
+PMC10215015,extracted,Table 1 / Fig 4A / sample stress methods,原图可辨识同一材料的三种缓冲条件和三个时点。表一给起始和第5天色谱与修饰读数。,图读和表值分开。活性以未处理样品为100%。方法写室温而表一写25 °C。不能与SPR等同。
+PMC10525203,extracted,Table 2 / Fig 6A–B / potency assay,表二按A至F列出六个分离组的修饰。图6B六个柱顶有效价数字但横轴是B至G。,两处标签不一致不得按次序拼接。图6A为散点且没有逐点的时间或温度。
+PMC10761137,extracted,DOCX S1 and S6 / Fig 2,五组均有质量百分比及热转变峰数据。两组不再显示部分转变峰。,没有同步结合或失活时间。峰未见以空值保存。
+PMC11601135,incompatible,Fig 5A–B and Fig 6A–C,图五为粒度。图六是三组细胞荧光图像。正文讨论结合信号变化。,没有同一配方以相同分母报告的多个后续时间点效价。荧光强度未当作相对结合百分比。
+PMC11684140,extracted,Table IV / notes a and b,四组材料分别给出显微光谱和电荷色谱的整体脱酰胺估计。,两种方法的稀释和缓冲条件不同。保留星号说明。均非结合值。
+PMC13509498,extracted,Table 3,九个肽段和四个产品的糖化百分比有三次测量的均值与标准差。,部分肽段含多个归属可能。无对应细胞效价时序。
+PMC5098448,incompatible,Figs 9 and 12–17,功能与糖型图列Newton等批次。图16肽图标为Schrödinger批次。,图中批次与分离组无法视为相同。无匹配的储存时间序列。
+PMC5384710,extracted,Table 2 and footnote / Fig 9,六个样品列出了各亚基氧化层级的相对丰度及合计。,未检出不补零。不同储存位置不是重复的测量时间。没有结合读数。
+PMC5397608,extracted,Tables 2 and 3 / Fig 7,两种材料分别有初始及第180天平均单体面积比例。,表二结合数据不是逐时点测量。表三斜率为同一数据派生量。单体比例不充当结合功能。
+PMC6459999,incompatible,Figs 4–6 and low-pH stability section,低pH稳定性使用高分子组分。图五为流式结合，图六为不同受体的浓度响应。,无依据把受体结合浓度序列解释为低pH处理时间序列。
+PMC6512943,incompatible,DOCX S1–S2 / Fig 7,两个补表各有七个组分。第一表均为否。第二表两个前峰为是且标有干扰。,分类所指是活性是否受影响。没有可对应的时点和效价百分比。
+PMC7153825,extracted,Table 1 / Fig 9 and peptide mapping results,两档温度各有五种样品在三个月时的脱酰胺数据。,图九为代表性剂量响应。未逐处理给出功能终点。分离组与原混合物分开。
+PMC7156388,incompatible,Supplemental DOCX second table / Figs 1–2,补表按位点列单个照射终点的降解比例和结构属性。,无同材料的细胞结合时序。位点数不能当样品数。
+PMC7299211,extracted,Table 1 / Fig 7,六种处理给出电荷组分。低pH下有第1和第7天读数。,冷藏对照不充作每条时间序列的零时。电荷主峰不能代表功能。
+PMC7467420,extracted,Table 1 final MS row / note c,同一处理下两种材料各有质谱氧化比例和误差。,核磁参照峰不充作独立样本。末组含18.7.4异常字符串。仅取MS行。
+PMC8070435,extracted,Table 1 / Fig 1 / Figs 4 and 7,四种样品各有整体的SEC聚集物、单体和碎片比例。,分离峰不能配给整体组。无时序结合效价。
+PMC8541347,extracted,Table 1 / Figs 3–5,两种冻干制剂和三种包装有起始及不同温度下的多时点残留水分。,部分包装初值完全相同。未重复展开零时。水分仅为制剂协变量。
+PMC9709354,graph,Table 1 / Fig 5A–B / Figs 6 and 7,原图五给出四档温度下的脱酰胺和碎片测量。45 °C止于第15天，其余到第30天。,部分点和误差棒重叠。需额外数字化。不采用图七的模型外推。缺功能时序。

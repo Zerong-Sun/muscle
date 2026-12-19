@@ -1,0 +1,44 @@
+pmcid,decision,locator,evidence_zh,gap_zh
+PMC10011347,external_graph,Fig 1–2,SB11 有结合活性随时间变化的图。,按月记录的横坐标不能强制转成小时，图估读单列。
+PMC10302395,external_other,Table 6,体外细胞效价只有第六周的定量结果。,没有同材料早期功能值。
+PMC10676327,external_other,Table 3 + Fig 1,表中给出基线与末期，图示还有储存趋势。,末期涉及温度转换，不能用作同温三点主对照。
+PMC10895173,external_other,Tables 1–4,有色谱和颗粒浓度等物性信息。,未找到满足起始和两次结合检测要求的主表。
+PMC11380507,external_heat,Table 2 + body p29,两个失活温度分别匹配同一组量热值。,一行正文把热转变值写成残活测温指标，两温度下均隔离。
+PMC11652563,external_other,Fig 5,采用补体介导的细胞效价评估。,不能等同抗原结合比例。
+PMC11665688,external_other,Fig 2 + results,多组在同一温度有失活时间。,部分时间按约数报告，文中热转变描述和活性降低相连，需要再核。
+PMC11685841,external_heat,Table 1,同一对材料有三种热转变检测和同温半衰期。,只取表中首个方法，另两种不增加比较数。
+PMC11858969,external_other,Tables 1–2,室温与冷藏组有第零、七、十四天的单体与粒径。,未测到同组结合功能列。
+PMC12112969,external_heat,Table 1 + Fig 4c and body p13,原文报告两种材料失活时间，原单位小时。,其他行只有热转变数据，不补算半衰期。
+PMC12394329,external_other,Tables 2–3 + Fig 8,列出不同储存情景的效价与浓度。,需确认每个编号是否是相同储存序列及测量分母。
+PMC13002929,external_other,Table 6,多种容器和批次提供第六周的相对效价。,不能用容器差异替代时间差异。
+PMC2914677,external_other,Table 5,不同物种酶有温度和失活读数。,非同一材料来源和参照对照。
+PMC3503730,external_other,Table 2 + Tm methods,多个材料有同温半衰期。,文中 Tm 按活性损失一半定义，与结构热转变不同。
+PMC3541985,external_other,Fig 2 and Tables 1–2,固定化与游离组比较失活动力学。,没有找到符合要求的配对热转变主表。
+PMC3639893,external_other,Table 1,正文有材料热转变，表内比较不同来源。,混有文献转引，未找到同源直接参照组。
+PMC3972992,external_other,Fig 6,给出不同干燥配方的抗体亲和性。,不同配方不能视作同一材料连续储存。
+PMC4103834,external_other,Table 1,同一温度有三行半衰期与最适温度。,最适温度不能替代结构热转变温度。
+PMC4618444,external_other,Results and Tables 1–3,有热失活和活性相关描述。,未定位同源参照及其热转变成对定量表。
+PMC4794585,external_other,Tables 1–3,多配方的设计范围和零时测量。,缺按同条件三次结合功能的完整数值表。
+PMC4802596,external_other,Tables 2 and 4,葡萄糖等添加条件变化时有温度与时间数据。,同材料改配方与本轮不同材料同协议问题不同。
+PMC4839689,external_heat,Table 3 + body p17 + Fig 1b,正文可精确匹配三组非参照时间。,另两组只有降低方向与柱高，单独核图后估读。
+PMC5036031,external_other,Table 1 and thermostability results,汇总失活速率与最适温度，正文报告部分温差和倍数。,由速率反推时间或由图估读不用于直接值主比较。
+PMC5286519,external_heat,Table 2 + Fig S7,同温五个非参照比较，含一条热转变下降记录。,所测子集已先按残余活性挑选。
+PMC6348458,external_other,Table 6,相同批次和袋材有第零、十五、三十一天的细胞效价。,非结合比例且间隔非精确倍数。
+PMC6416487,external_other,Table 1,比较有钙与无钙条件的转变温度。,比较跨配方，且有转引记录。
+PMC6544699,external_other,Table 8,给出各批次和浓度的效价，多个时点标为未测。,没有同温且有两次非零时间读数的完整组。
+PMC6824449,external_graph,Fig 2,SB5 多批次有同温储存结合图。,批次标签交叠，估读有额外不确定性。
+PMC6824460,external_graph,Fig 9,SB3 结合测量随时间变化，有多个检测日期。,储存与材料分开，估读只用于敏感性。
+PMC6874671,external_other,AncCAR thermostability results,祖先蛋白与其他材料有半衰期区间描述。,非直接报告的同源配对精确值。
+PMC6940790,external_other,Table 1 and Fig 1,有同温下半衰期与不同温度的活性曲线。,固定时点残活不能充当结构热转变。
+PMC7132411,external_time,Table 3 + body p29–30,竞争结合酶联测定有第零、七、十四天同温结果。,只有一种材料，冷藏和室温分开，室温没有等距三点。
+PMC7821111,external_heat,Table 1 + note b,表列统一温度半衰期和表观热转变温度。,固定时长活性测温列另有含义，未使用。
+PMC7905620,external_other,Table 1 and Results,涉及样本处理温度与药物作用。,非相同材料纯化制剂的结合时间对照。
+PMC8091735,external_heat,Table 1 + Fig 3 and body p15,同温失活时间与正文提供的量热温差可对上。,未取到表格内两个绝对温度，仅在温差分组核算。
+PMC8392543,external_other,Table 3,可提取固定时间残活与失活半衰期。,相邻的温度范围代表最适温度。
+PMC8461973,external_heat,Table 2 + supplement p9,有明确失活温度及热转变方法。,两行标作无法测量，其他报告体系不入分析。
+PMC8745736,external_other,Fig 4,有热转变及失活速率，涉及不同溶剂条件。,同条件下两个直接半衰期未核定。
+PMC8834124,external_other,Fig 1–2,同一种材料有量热与热稳定性描述。,没有同源参照和另一材料的比较。
+PMC9312517,external_other,Tables 1–2,固定化与游离组比较热力学参数。,不属于同制备条件的热转变与失活配对。
+PMC9433506,external_other,Table 2 + Fig 6,有温度偏移后的补体介导细胞效价。,并非等温的结合功能时间序列。
+PMC9490058,external_heat,Fig 2 and Fig 4B + body p27 and p31,原文列出三项热转变和同温半衰期。,未报告全部材料的精确半衰期，按共同子集核对。
+PMC9986629,external_heat,Table 1 + half-life methods,同一失活温度与量热方法，含一条温度下降记录。,同表固定时点百分比不用于推算半衰期。

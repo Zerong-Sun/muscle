@@ -1,0 +1,23 @@
+pmid,source_rows,comparisons,decision,primary_pmid,doi,url,uniprotkb,pdb_id,cluster_id,variant_count,ph_count,dtm_present,contrast_rank,locator,review
+10636860,4,1,out_of_scope,,,,,,,,,,,,
+1420185,15,30,development_only,1420185,10.1021/bi00159a009,https://pubmed.ncbi.nlm.nih.gov/1420185/,P00720,1l63,P00720,5,3,15,8,Abstract,明确 pH 2.0 的 38.8°C 是野生型变性温度。pH 3.0 也报告 53.6°C 作为自由能评价温度
+15321717,4,1,development_only,15321717,10.1016/j.jmb.2004.06.079,https://pubmed.ncbi.nlm.nih.gov/15321717/,P80040,1guy,P80040,2,2,4,1,Abstract,核对 Glu165 两项替换和 pH 7.5。摘要的另一条件为 pH 4.4。库中 pH 6.0 待核
+15515183,55,550,development_only,15515183,10.1002/prot.20283,https://pubmed.ncbi.nlm.nih.gov/15515183/,P0CG48,1ubq,P0CG48,11,5,55,40,Abstract,摘要为泛素。库以多聚泛素前体坐标标注。需核对实验构建体后方可按结构解读
+16288913,8,6,development_only,16288913,10.1016/j.jmb.2005.09.091,https://pubmed.ncbi.nlm.nih.gov/16288913/,P05798,1rgg,P05798,4,2,8,3,Abstract,摘要支持测过 pH 8.5。pH 7.0 的热转变温度待核
+1737020,9,9,hold_reference,1737020,10.1021/bi00121a009,https://pubmed.ncbi.nlm.nih.gov/1737020/,P00720,1l63,P00720,3,3,0,4,Abstract,明确 pH 2.5 的 46.2°C 为野生型变性温度。其他条件按同组来源交叉核查
+1747370,4,1,development_only,1747370,10.1021/bi00113a006,https://pubmed.ncbi.nlm.nih.gov/1747370/,P00720,1l63,P00720,2,2,4,1,Abstract,摘要支持两种替换及圆二色谱。核对 pH 10.4 的缓冲液
+1911773,10,10,development_only,1911773,10.1021/bi00105a002,https://pubmed.ncbi.nlm.nih.gov/1911773/,P00720,1l63,P00720,5,2,10,4,Abstract,证实存在 pH 依赖。pH 6.7 缓冲液仍标注 HCl 需回查
+1942034,10,10,development_only,1942034,10.1016/0022-2836(91)80181-s,https://pubmed.ncbi.nlm.nih.gov/1942034/,P00720,1l63,P00720,5,2,10,4,Abstract,摘要支持 pH 2.8 与 5.3 的比较
+1993203,21,63,hold_reference,1993203,10.1021/bi00221a022,https://pubmed.ncbi.nlm.nih.gov/1993203/,P00720,1l63,P00720,7,3,0,12,Abstract,摘要支持可逆量热和自由能差。未核实逐变体热转变温度。三档读数与同组参考温度重合
+2511328,4,1,development_only,2511328,10.1016/0022-2836(89)90299-4,https://pubmed.ncbi.nlm.nih.gov/2511328/,P00720,1l63,P00720,2,2,4,1,Abstract,摘要支持这两项替换。需核对 pH 2.0 和 6.5 的缓冲液
+25416551,10,10,out_of_scope,,,,,,,,,,,,
+31932621,9,9,use_s2_only,30742023,10.1038/s41598-020-57572-z,https://pubmed.ncbi.nlm.nih.gov/31932621/,Q16595,1ekg,Q16595,3,3,3,4,Original Table S2 p17 and Fig S6 p12 vs correction Table 1,更正稿和原文合并为一个来源。仅使用同一补充表的三档 pH 和九项读数
+3477797,4,1,development_only,3477797,10.1073/pnas.84.19.6663,https://pubmed.ncbi.nlm.nih.gov/3477797/,P00720,1l63,P00720,2,2,4,1,Abstract,摘要支持两项替换。一个变体和另一篇同 pH 但盐浓度不同
+7766619,15,19,development_only,7766619,10.1021/bi00021a022,https://pubmed.ncbi.nlm.nih.gov/7766619/,P00044,1chh,P62898,5,4,15,7,Abstract,摘要为位置 52。原库记录 58。含前体编号偏移需复核
+7783215,8,6,development_only,7783215,10.1006/jmbi.1995.0323,https://pubmed.ncbi.nlm.nih.gov/7783215/,P01006,3ssi,P01006,4,2,8,3,Title and abstract,文献位置 103。库为 134。需核对成熟链编号
+7783217,16,28,development_only,7783217,10.1006/jmbi.1995.0325,https://pubmed.ncbi.nlm.nih.gov/7783217/,P01006,3ssi,P01006,8,2,16,7,Title and abstract,文献位置 73。库为 104。需核对成熟链编号
+7981212,14,21,development_only,7981212,10.1021/bi00252a018,https://pubmed.ncbi.nlm.nih.gov/7981212/,P01006,3ssi,P01006,2,7,14,6,Abstract,涉及亚基间二硫键。两个条件的可比性受蛋白浓度影响。应核查近邻 pH 的测量和插值
+8518730,12,15,development_only,8518730,10.1002/pro.5560020408,https://pubmed.ncbi.nlm.nih.gov/8518730/,P00644,1stn,P00644,6,2,12,5,Abstract,可逆量热。论文改变过蛋白浓度。现有字段无法验证该项是否一致
+8889173,16,19,hold_insertion,8889173,10.1016/S0006-3495(96)79397-9,https://pubmed.ncbi.nlm.nih.gov/8889173/,P00720,1l63,P00720,3,7,9,7,Abstract,两项插入被编码为替换。存在类野生型参比和三态展开。暂时隔离整组
+9070448,27,108,development_only,9070448,10.1002/pro.5560060315,https://pubmed.ncbi.nlm.nih.gov/9070448/,P00044,1chh,P62898,3,9,27,16,Abstract,摘要位置 73。库为 79。需核对成熟链编号
+9671520,25,41,development_only,9671520,10.1021/bi972994k,https://pubmed.ncbi.nlm.nih.gov/9671520/,P39476,1bnz,P61991,3,11,0,12,Abstract,摘要支持可逆两态展开。位置 23 和 31 在库中为 24 和 32。缺少温差字段

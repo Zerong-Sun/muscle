@@ -1,0 +1,10 @@
+pmcid,material,ph,hours,estimate_pct,low_pct,high_pct,buffer,pixel_x,pixel_y,quality,denominator,locator
+PMC10215015,mAb-a,5,0,92,90,94,NaAc,60,82,digitized,untreated mAb-a,Fig 4A pH5 0h
+PMC10215015,mAb-a,5,48,56,54,58,NaAc,149,193,digitized,untreated mAb-a,Fig 4A pH5 48h
+PMC10215015,mAb-a,5,120,54,52,56,NaAc,282,199,digitized,untreated mAb-a,Fig 4A pH5 120h
+PMC10215015,mAb-a,6,0,95,93,97,Histidine-HCl,60,72,digitized,untreated mAb-a,Fig 4A pH6 0h
+PMC10215015,mAb-a,6,48,81,79,83,Histidine-HCl,149,116,digitized,untreated mAb-a,Fig 4A pH6 48h
+PMC10215015,mAb-a,6,120,79,77,81,Histidine-HCl,282,122,digitized,untreated mAb-a,Fig 4A pH6 120h
+PMC10215015,mAb-a,7,0,100,98,102,Tris-HCl,60,57,digitized,untreated mAb-a,Fig 4A pH7 0h
+PMC10215015,mAb-a,7,48,100,98,102,Tris-HCl,149,57,digitized,untreated mAb-a,Fig 4A pH7 48h
+PMC10215015,mAb-a,7,120,100,98,102,Tris-HCl,282,57,digitized,untreated mAb-a,Fig 4A pH7 120h

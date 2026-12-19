@@ -1,0 +1,13 @@
+task,baseline,model,wins,folds,mean_gain,low,high
+thermal,no_change,tm_linear,7,9,0.532864,-0.814393,1.604307
+thermal,no_change,tm_median,7,9,0.64639,-0.576823,1.713714
+thermal,mean,tm_linear,6,9,0.370229,-0.471861,1.121099
+thermal,mean,tm_median,6,9,0.483755,-0.29541,1.208914
+thermal,median,tm_linear,7,9,0.487689,-0.400728,1.21037
+thermal,median,tm_median,7,9,0.601215,-0.177425,1.286153
+thermal_family,no_change,tm_linear,7,9,0.800623,-0.352134,1.856607
+thermal_family,no_change,tm_median,7,9,0.618109,-0.454182,1.569533
+thermal_family,mean,tm_linear,7,9,0.6459,-0.190801,1.353526
+thermal_family,mean,tm_median,7,9,0.463386,-0.306502,1.102542
+thermal_family,median,tm_linear,7,9,0.685146,-0.221253,1.484765
+thermal_family,median,tm_median,6,9,0.502632,-0.34333,1.231667

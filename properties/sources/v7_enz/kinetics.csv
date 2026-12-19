@@ -1,0 +1,25 @@
+pmcid,doi,material,substrate,temperature_c,reaction_ph,assay_min,enzyme_nm,km_g_l,kcat_per_s,km_raw,kcat_raw,locator,status,note
+PMC7151638,10.1186/s13068-020-01709-9,CkXyn10C,Birchwood xylan,40,7,5,50,,,ND,ND,Table 3 r3 pH 7,below_assay,均值及标准误。酶浓度依表头和单行例外。反应动力学不作为失活标签。
+PMC7151638,10.1186/s13068-020-01709-9,CkXyn10C,Birchwood xylan,40,5.5,5,50,,,N/A,N/A,Table 3 r3 pH 5.5,not_assayed,均值及标准误。酶浓度依表头和单行例外。反应动力学不作为失活标签。
+PMC7151638,10.1186/s13068-020-01709-9,CkXyn10C,Birchwood xylan,65,7,5,50,6.2,80.0,6.2 ± 0.8,80 ± 4.8,Table 3 r4 pH 7,reported,均值及标准误。酶浓度依表头和单行例外。反应动力学不作为失活标签。
+PMC7151638,10.1186/s13068-020-01709-9,CkXyn10C,Birchwood xylan,65,5.5,5,50,5.9,173.0,5.9 ± 1.1,173 ± 14.4,Table 3 r4 pH 5.5,reported,均值及标准误。酶浓度依表头和单行例外。反应动力学不作为失活标签。
+PMC7151638,10.1186/s13068-020-01709-9,CkXyn10C,Beechwood xylan,40,7,5,50,14.6,110.0,14.6 ± 4.8,110 ± 22.1,Table 3 r5 pH 7,reported,均值及标准误。酶浓度依表头和单行例外。反应动力学不作为失活标签。
+PMC7151638,10.1186/s13068-020-01709-9,CkXyn10C,Beechwood xylan,40,5.5,5,50,,,N/A,N/A,Table 3 r5 pH 5.5,not_assayed,均值及标准误。酶浓度依表头和单行例外。反应动力学不作为失活标签。
+PMC7151638,10.1186/s13068-020-01709-9,CkXyn10C,Beechwood xylan,65,7,5,50,5.1,173.0,5.1 ± 0.7,173 ± 10.7,Table 3 r6 pH 7,reported,均值及标准误。酶浓度依表头和单行例外。反应动力学不作为失活标签。
+PMC7151638,10.1186/s13068-020-01709-9,CkXyn10C,Beechwood xylan,65,5.5,5,50,2.6,387.0,2.6 ± 0.3,387 ± 13.6,Table 3 r6 pH 5.5,reported,均值及标准误。酶浓度依表头和单行例外。反应动力学不作为失活标签。
+PMC7151638,10.1186/s13068-020-01709-9,CkXyn10C,Wheat arabinoxylan,65,7,5,50,56.3,1940.0,56.3 ± 21.7,1940 ± 627,Table 3 r7 pH 7,reported,均值及标准误。酶浓度依表头和单行例外。反应动力学不作为失活标签。
+PMC7151638,10.1186/s13068-020-01709-9,CkXyn10C,Wheat arabinoxylan,65,5.5,5,50,10.0,960.0,10.0 ± 1.4,960 ± 74.2,Table 3 r7 pH 5.5,reported,均值及标准误。酶浓度依表头和单行例外。反应动力学不作为失活标签。
+PMC7151638,10.1186/s13068-020-01709-9,CBM22-CBM22-CkXyn10C,Birchwood xylan,40,7,5,500,20.4,34.0,20.4 ± 2.9,34 ± 3.2,Table 4 r3 pH 7,reported,均值及标准误。酶浓度依表头和单行例外。反应动力学不作为失活标签。
+PMC7151638,10.1186/s13068-020-01709-9,CBM22-CBM22-CkXyn10C,Birchwood xylan,40,5.5,5,500,,,N/A,N/A,Table 4 r3 pH 5.5,not_assayed,均值及标准误。酶浓度依表头和单行例外。反应动力学不作为失活标签。
+PMC7151638,10.1186/s13068-020-01709-9,CBM22-CBM22-CkXyn10C,Birchwood xylan,65,7,5,500,9.6,81.0,9.6 ± 0.5,81 ± 2.4,Table 4 r4 pH 7,reported,均值及标准误。酶浓度依表头和单行例外。反应动力学不作为失活标签。
+PMC7151638,10.1186/s13068-020-01709-9,CBM22-CBM22-CkXyn10C,Birchwood xylan,65,5.5,5,500,,,N/A,N/A,Table 4 r4 pH 5.5,not_assayed,均值及标准误。酶浓度依表头和单行例外。反应动力学不作为失活标签。
+PMC7151638,10.1186/s13068-020-01709-9,CBM22-CBM22-CkXyn10C,Birchwood xylan,80,7,5,500,6.6,80.0,6.6 ± 0.4,80 ± 2,Table 4 r5 pH 7,reported,均值及标准误。酶浓度依表头和单行例外。反应动力学不作为失活标签。
+PMC7151638,10.1186/s13068-020-01709-9,CBM22-CBM22-CkXyn10C,Birchwood xylan,80,5.5,5,500,10.2,366.0,10.2 ± 1,366 ± 24,Table 4 r5 pH 5.5,reported,均值及标准误。酶浓度依表头和单行例外。反应动力学不作为失活标签。
+PMC7151638,10.1186/s13068-020-01709-9,CBM22-CBM22-CkXyn10C,Beechwood xylan,40,7,5,500,11.5,23.0,11.5 ± 1.5,23 ± 1.7,Table 4 r6 pH 7,reported,均值及标准误。酶浓度依表头和单行例外。反应动力学不作为失活标签。
+PMC7151638,10.1186/s13068-020-01709-9,CBM22-CBM22-CkXyn10C,Beechwood xylan,40,5.5,5,500,,,N/A,N/A,Table 4 r6 pH 5.5,not_assayed,均值及标准误。酶浓度依表头和单行例外。反应动力学不作为失活标签。
+PMC7151638,10.1186/s13068-020-01709-9,CBM22-CBM22-CkXyn10C,Beechwood xylan,65,7,5,500,9.6,77.0,9.6 ± 0.6,77 ± 2.7,Table 4 r7 pH 7,reported,均值及标准误。酶浓度依表头和单行例外。反应动力学不作为失活标签。
+PMC7151638,10.1186/s13068-020-01709-9,CBM22-CBM22-CkXyn10C,Beechwood xylan,65,5.5,5,500,,,N/A,N/A,Table 4 r7 pH 5.5,not_assayed,均值及标准误。酶浓度依表头和单行例外。反应动力学不作为失活标签。
+PMC7151638,10.1186/s13068-020-01709-9,CBM22-CBM22-CkXyn10C,Beechwood xylan,80,7,5,500,10.5,110.0,10.5 ± 0.7,110 ± 4.2,Table 4 r8 pH 7,reported,均值及标准误。酶浓度依表头和单行例外。反应动力学不作为失活标签。
+PMC7151638,10.1186/s13068-020-01709-9,CBM22-CBM22-CkXyn10C,Beechwood xylan,80,5.5,5,500,8.4,321.0,8.4 ± 1.4,321 ± 17,Table 4 r8 pH 5.5,reported,均值及标准误。酶浓度依表头和单行例外。反应动力学不作为失活标签。
+PMC7151638,10.1186/s13068-020-01709-9,CBM22-CBM22-CkXyn10C,Wheat arabinoxylan,80,7,5,50,8.4,633.0,8.4 ± 1.2,633 ± 4.5,Table 4 r9 pH 7,reported,均值及标准误。酶浓度依表头和单行例外。反应动力学不作为失活标签。
+PMC7151638,10.1186/s13068-020-01709-9,CBM22-CBM22-CkXyn10C,Wheat arabinoxylan,80,5.5,5,50,13.2,1953.0,13.2 ± 2,1953 ± 18,Table 4 r9 pH 5.5,reported,均值及标准误。酶浓度依表头和单行例外。反应动力学不作为失活标签。

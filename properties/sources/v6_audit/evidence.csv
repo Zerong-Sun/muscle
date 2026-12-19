@@ -1,0 +1,21 @@
+pmid,locator,decision,evidence_zh
+1420185,Abstract,development_only,明确 pH 2.0 的 38.8°C 是野生型变性温度。pH 3.0 也报告 53.6°C 作为自由能评价温度
+15321717,Abstract,development_only,核对 Glu165 两项替换和 pH 7.5。摘要的另一条件为 pH 4.4。库中 pH 6.0 待核
+15515183,Abstract,development_only,摘要为泛素。库以多聚泛素前体坐标标注。需核对实验构建体后方可按结构解读
+16288913,Abstract,development_only,摘要支持测过 pH 8.5。pH 7.0 的热转变温度待核
+1737020,Abstract,hold_reference,明确 pH 2.5 的 46.2°C 为野生型变性温度。其他条件按同组来源交叉核查
+1747370,Abstract,development_only,摘要支持两种替换及圆二色谱。核对 pH 10.4 的缓冲液
+1911773,Abstract,development_only,证实存在 pH 依赖。pH 6.7 缓冲液仍标注 HCl 需回查
+1942034,Abstract,development_only,摘要支持 pH 2.8 与 5.3 的比较
+1993203,Abstract,hold_reference,摘要支持可逆量热和自由能差。未核实逐变体热转变温度。三档读数与同组参考温度重合
+2511328,Abstract,development_only,摘要支持这两项替换。需核对 pH 2.0 和 6.5 的缓冲液
+31932621,Original Table S2 p17 and Fig S6 p12 vs correction Table 1,use_s2_only,更正稿和原文合并为一个来源。仅使用同一补充表的三档 pH 和九项读数
+3477797,Abstract,development_only,摘要支持两项替换。一个变体和另一篇同 pH 但盐浓度不同
+7766619,Abstract,development_only,摘要为位置 52。原库记录 58。含前体编号偏移需复核
+7783215,Title and abstract,development_only,文献位置 103。库为 134。需核对成熟链编号
+7783217,Title and abstract,development_only,文献位置 73。库为 104。需核对成熟链编号
+7981212,Abstract,development_only,涉及亚基间二硫键。两个条件的可比性受蛋白浓度影响。应核查近邻 pH 的测量和插值
+8518730,Abstract,development_only,可逆量热。论文改变过蛋白浓度。现有字段无法验证该项是否一致
+8889173,Abstract,hold_insertion,两项插入被编码为替换。存在类野生型参比和三态展开。暂时隔离整组
+9070448,Abstract,development_only,摘要位置 73。库为 79。需核对成熟链编号
+9671520,Abstract,development_only,摘要支持可逆两态展开。位置 23 和 31 在库中为 24 和 32。缺少温差字段

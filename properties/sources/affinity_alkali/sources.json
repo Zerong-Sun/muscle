@@ -1,0 +1,22 @@
+[
+  {
+    "id": "P16",
+    "title": "Affinity ligand libraries of three-helix bundle proteins and uses thereof",
+    "source_file": "WO2022081779A1.pdf",
+    "pages": 53,
+    "sha256": "324733ba652ba797da9b00b7455adaa7e59a3988da4282a2ee7622b36e867bb2",
+    "url": "https://patents.google.com/patent/WO2022081779A1/en",
+    "reviewed": "2026-12-18",
+    "reference_only": true
+  },
+  {
+    "id": "L01",
+    "title": "Remarkable alkaline stability of an engineered protein A as immunoglobulin affinity ligand: C domain having only one amino acid substitution",
+    "source_file": "pro0022-1230.pdf",
+    "pages": 9,
+    "sha256": "2e6f04de02b5ea58571cd44c79f276a631c9ef2284ad068e5309fbe303973467",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3776335/",
+    "reviewed": "2026-12-18",
+    "reference_only": true
+  }
+]

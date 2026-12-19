@@ -1,0 +1,48 @@
+pmcid,panel,material,reference,temperature_c,tm_method,tm_raw,tm_c,reported_delta_c,half_raw,half_unit,half_min,status,locator
+PMC5286519,5286519_60,row2,1,60,intrinsic fluorescence,70.4 (0.3),70.4,,22.9,min,22.9,primary,Table 2 r2 c4/5
+PMC5286519,5286519_60,row3,0,60,intrinsic fluorescence,69.9 (0.4),69.9,,25.2,min,25.2,primary,Table 2 r3 c4/5
+PMC5286519,5286519_60,row4,0,60,intrinsic fluorescence,72.3 (0.2),72.3,,56.8,min,56.8,primary,Table 2 r4 c4/5
+PMC5286519,5286519_60,row5,0,60,intrinsic fluorescence,74.0 (0.2),74.0,,43.9,min,43.9,primary,Table 2 r5 c4/5
+PMC5286519,5286519_60,row6,0,60,intrinsic fluorescence,74.9 (0.2),74.9,,36.1,min,36.1,primary,Table 2 r6 c4/5
+PMC5286519,5286519_60,row7,0,60,intrinsic fluorescence,75.0 (0.1),75.0,,63.0,min,63.0,primary,Table 2 r7 c4/5
+PMC7821111,7821111_80,row2,1,80,DSF,73.8±0.1,73.8,,17.8±1.5,min,17.8,primary,Table 1 r2 c4/2
+PMC7821111,7821111_80,row3,0,80,DSF,77.9±0.1,77.9,,285±36,min,285.0,primary,Table 1 r3 c4/2
+PMC7821111,7821111_80,row4,0,80,DSF,94.0±0.1,94.0,,1980±52,min,1980.0,primary,Table 1 r4 c4/2
+PMC7821111,7821111_80,row5,0,80,DSF,92.0±0.2,92.0,,1260±73,min,1260.0,primary,Table 1 r5 c4/2
+PMC8461973,8461973_60,row2,1,60,DSF,60.5 ± 0.0,60.5,,0.9 ± 0.1,min,0.9,primary,Table 2 r2 c3/4
+PMC8461973,8461973_60,row3,0,60,DSF,62.5 ± 1.0,62.5,,nm,min,,unmeasured,Table 2 r3 c3/4
+PMC8461973,8461973_60,row4,0,60,DSF,63.4 ± 0.2,63.4,,nm,min,,unmeasured,Table 2 r4 c3/4
+PMC8461973,8461973_60,row5,0,60,DSF,69.4 ± 0.2,69.4,,14 ± 1,min,14.0,primary,Table 2 r5 c3/4
+PMC8461973,8461973_60,row6,0,60,DSF,62.7 ± 0.2,62.7,,3.0 ± 0.3,min,3.0,primary,Table 2 r6 c3/4
+PMC9986629,9986629_70,row2,1,70,DSC,75.7,75.7,,8.3,min,8.3,primary,Table 1 r2 c8/7
+PMC9986629,9986629_70,row3,0,70,DSC,76.1,76.1,,13.2,min,13.2,primary,Table 1 r3 c8/7
+PMC9986629,9986629_70,row4,0,70,DSC,76.4,76.4,,18.7,min,18.7,primary,Table 1 r4 c8/7
+PMC9986629,9986629_70,row5,0,70,DSC,76.4,76.4,,18.9,min,18.9,primary,Table 1 r5 c8/7
+PMC9986629,9986629_70,row6,0,70,DSC,74.7,74.7,,11.3,min,11.3,primary,Table 1 r6 c8/7
+PMC9986629,9986629_70,row7,0,70,DSC,76.5,76.5,,11.6,min,11.6,primary,Table 1 r7 c8/7
+PMC9986629,9986629_70,row8,0,70,DSC,77.7,77.7,,73.4,min,73.4,primary,Table 1 r8 c8/7
+PMC11380507,11380507_55,row2,1,55,DSC,48.36 ± 0.53,48.36,,30.09 ± 0.19,min,30.09,primary,Table 2 r2 c9/6
+PMC11380507,11380507_55,row3,0,55,DSC,53.18 ± 0.62,53.18,,60.45 ± 0.63,min,60.45,primary,Table 2 r3 c9/6
+PMC11380507,11380507_55,row4,0,55,DSC,49.93 ± 0.32,49.93,,47.34 ± 0.38,min,47.34,primary,Table 2 r4 c9/6
+PMC11380507,11380507_55,row5,0,55,DSC,50.79 ± 0.57,50.79,,50.09 ± 0.52,min,50.09,endpoint_label_conflict,Table 2 r5 c9/6
+PMC11380507,11380507_80,row2,1,80,DSC,48.36 ± 0.53,48.36,,14.81 ± 0.37,min,14.81,primary,Table 2 r2 c9/7
+PMC11380507,11380507_80,row3,0,80,DSC,53.18 ± 0.62,53.18,,23.35 ± 0.57,min,23.35,primary,Table 2 r3 c9/7
+PMC11380507,11380507_80,row4,0,80,DSC,49.93 ± 0.32,49.93,,17.86 ± 0.51,min,17.86,primary,Table 2 r4 c9/7
+PMC11380507,11380507_80,row5,0,80,DSC,50.79 ± 0.57,50.79,,18.90 ± 0.43,min,18.9,endpoint_label_conflict,Table 2 r5 c9/7
+PMC11685841,11685841_58,row2,1,58,DSF,59.53 ± 0.33,59.53,,1.60 ± 0.01,min,1.6,primary,Table 1 r2/r7 c2
+PMC11685841,11685841_58,row3,0,58,DSF,69.72 ± 0.15,69.72,,1049.45 ± 38.33,min,1049.45,primary,Table 1 r2/r7 c3
+PMC4839689,4839689_60,row2,1,60,DSC,50.8,50.8,,59,min,59.0,primary,Table 3 r2 c2 + body p17 (Fig 1)
+PMC4839689,4839689_60,row3,0,60,DSC,48.7,48.7,,,min,,direction_only,Table 3 r3 c2 + body p17 (Fig 1)
+PMC4839689,4839689_60,row4,0,60,DSC,52.2,52.2,,81.4,min,81.4,primary,Table 3 r4 c2 + body p17 (Fig 1)
+PMC4839689,4839689_60,row5,0,60,DSC,46.9,46.9,,,min,,direction_only,Table 3 r5 c2 + body p17 (Fig 1)
+PMC4839689,4839689_60,row6,0,60,DSC,53.1,53.1,,81.2,min,81.2,primary,Table 3 r6 c2 + body p17 (Fig 1)
+PMC4839689,4839689_60,row7,0,60,DSC,54.9,54.9,,87.5,min,87.5,primary,Table 3 r7 c2 + body p17 (Fig 1)
+PMC12112969,12112969_50,row2,1,50,nanoDSF,47.0,47.0,,5.5,h,330.0,primary,Table 1 r2 c2 + body p13 (Fig 4c)
+PMC12112969,12112969_50,row13,0,50,nanoDSF,52.0,52.0,,38.4,h,2304.0,primary,Table 1 r13 c2 + body p13 (Fig 4c)
+PMC9490058,9490058_50,row2,1,50,thermal shift,50.05,50.05,,8,min,8.0,primary,"body p27/p31 (Figs 2/4B), ordinal 1"
+PMC9490058,9490058_50,row3,0,50,thermal shift,50.40,50.4,,9.73,min,9.73,primary,"body p27/p31 (Figs 2/4B), ordinal 2"
+PMC9490058,9490058_50,row4,0,50,thermal shift,51.31,51.31,,15.58,min,15.58,primary,"body p27/p31 (Figs 2/4B), ordinal 3"
+PMC8091735,8091735_60,row2,1,60,DSC,0,,0.0,33.47 ± 2.02,min,33.47,delta_only,Table 1 r2 c3 + body p15 (Fig 3)
+PMC8091735,8091735_60,row3,0,60,DSC,1.8 ± 0.1,,1.8,61.86 ± 3.94,min,61.86,delta_only,Table 1 r3 c3 + body p15 (Fig 3)
+PMC8091735,8091735_60,row4,0,60,DSC,1.3 ± 0.1,,1.3,47.09 ± 3.49,min,47.09,delta_only,Table 1 r4 c3 + body p15 (Fig 3)
+PMC8091735,8091735_60,row5,0,60,DSC,1.6 ± 0.1,,1.6,49.33 ± 0.14,min,49.33,delta_only,Table 1 r5 c3 + body p15 (Fig 3)

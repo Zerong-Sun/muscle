@@ -1,0 +1,43 @@
+pmcid,decision,locator,evidence_zh,gap_zh
+PMC10155210,extracted,Table 1 + supplementary p2,A33 Fab 11 个浓度同时报告热转变温度和 65 °C 单体损失速率。,浓度点不是独立材料。需与其他 A33 Fab 研究按共享材料分组。
+PMC10519368,candidate,Table 1 / Figs 5–7,按离子交换馏分测定酪氨酸硫酸化并比较结合及热稳定性。,后两项以图呈现。需核对馏分及各结合试验的分母。
+PMC10561141,candidate,Figs 1–2 and 6–8 / supplement p2,NISTmAb 和片段的电荷及自相互作用随缓冲条件变化。,完整抗体和片段不可互换。尚缺各图数值对应表。
+PMC10710995,candidate,Tables 1–4 / Fig 6,11 个抗体的质谱和 10 个抗体的浊度及粒子分析，比较运输样品。,先核对各方法的材料交集及批次。没有同列结合功能。
+PMC11017192,context,Tables 1 and 4–5,溶菌酶配糖体系的量热读数受温度、含水量与糖种类影响。,旧验证分区已有鸡蛋清溶菌酶亲本，此处仅登记协议。
+PMC11343937,candidate,Figs 2–7,纯度与相对单体浓度分别用于追踪自聚集及其可逆性。,图中各阶段的参考样本和条件需要逐一对应。
+PMC11539065,extracted,Table 1 / supplementary PDF Table S2,A33 Fab 表中两种 pH 和多种辅料配方有热转变和部分初始聚集速率。,两种 pH 对应不同缓冲体系。表注引用既有数据。模拟仅是子集。
+PMC12009342,excluded,Abstract / Table 1,研究对象不属于本轮普通制剂时序复核范围。,未另行提取测量或构建体。
+PMC12191903,context,Tables 1–2 / Figs 1–5,卵清蛋白和溶菌酶的变性温度随扫描速率和浓度改变，酸碱对照见图 2。,溶菌酶与旧验证亲本可能重叠，混合体系不作单蛋白标签。
+PMC12406249,candidate,Table 1 / supplement p6,同一 Fab 系列的热转变和初始聚集动力学并列报告。,改变构建体，不能视为多亲本或独立配方复验。
+PMC12407640,extracted,Tables 2–3 / DOCX Tables S2–S3,15 种共享模块的分子有四个缓冲条件的热转变和扩散读数，另有两种极端 pH 处理后 SEC。,共同 Fc 与重复模块限制独立性。热扫描和处理复测须分表。
+PMC12446506,extracted,Tables 2–4,三种抗体制剂有熔解、聚集起始等温度，主抗体另有粒径数据。,各自对照处方不同。表 4 中一格斜线未作零值。
+PMC12505263,extracted,Supporting PDF Table S1 pp2–3 / Full Factorial Screen,同一 A33 Fab 的 100 个条件组合给出单体损失、粒径和分散系数。,各组合没有逐次重复值。正文质谱峰面积不能当作修饰率。
+PMC12510943,candidate,Figs 6–10 / Table 1,多种抗体构型接受热稳定、散射和色谱分析。,正文表为方法比较，图中材料标签尚需逐一交叉确认。
+PMC12567146,extracted,Table 1 / Supplement S1 XLSX DLS,Tislelizumab 体积排阻色谱记录跨时间和多类应激条件，附表含散射和质谱。,pH 为测量值。质谱修饰峰面积与比例不可互换，未强配。
+PMC13736479,candidate,Figs 2–3 and 5–7,硅化方式和机械或热应力对应粒子、聚集与油滴信号。,仅图形对照，粒子计数不能当作单体损失。
+PMC3697194,context,Table 2,作者按 pH 报告高浓度溶菌酶的红外热变性温度。,正文表是图像。溶菌酶亲本与旧分区的重合需先排除。
+PMC4162492,candidate,Figs 2–7 / Table 1,多株抗体比较 pH 与辅料变化下的热转变及单体损失。,表中是条件，读数在图中。不同图的制剂及时长须先配齐。
+PMC4218712,context,Table 1 / Fig 4 / supplementary Fig S1,红外成像比较热变化，表格给出红外谱带归属。,谱带强度变化不能视为同协议的 Tm 或活性。
+PMC4581217,extracted,Tables 1–2,β 乳球蛋白在三个 pH 下有聚集起始、量热及拉曼转变读数。,pH 与缓冲组分同时变化，两条拉曼转变定义与量热温度不同。
+PMC4839713,extracted,Table 1,牛血清白蛋白在四个温度下有变性半时间与未进入大聚集体的比例。,拟合参数不等于独立实测时点，不能与 Tm 合并。
+PMC5413809,candidate,Table 1 / Figs 5–9,中间品按纯化阶段记录巯基、聚集和片段，另有储存追踪。,各阶段使用不同巯基测定法。批次和参考时间需重建。
+PMC5986994,extracted,Table 1 / binding results,人血清白蛋白的氧化时程有羰基量、螺旋含量及量热转变，另设两种过程对照。,结合试验未按所有时点一一报告，未将定性结论写成数值。
+PMC6319760,context,Tables 1–2 / Fig 2,单域抗体 Tm 文献集与模拟统计并列。,原始测量协议与模拟条件尚未对齐，需回溯数据来源。
+PMC6380427,extracted,Tables 1 and 3–4,同一 IgG1 的糖型分布、体外报告测定与按结构域区分的热转变有共同样品名称。,糖型是材料属性。读数没有按环境处理前后配对。
+PMC6601562,extracted,DOCX SI Table 1 / main Table 1,抗体准备物在冷藏及室温储存后的质量谱碰撞截面积。,有同一种抗体的不同有效期样品，不能计作独立骨架。
+PMC6648363,excluded,Abstract / Table 1,研究对象不在本轮制剂体外物性复核范围。,仅登记来源。
+PMC6958397,candidate,Table 1 / Figs 3–4,两种抗体和荧光标记技术对应标记丰度与发光特征。,标记丰度不是抗体结合活性，需按标记化学单独对照。
+PMC6975629,extracted,Table 1 / supplement p4,同一 VHH 系列有热转变与两种方法测得的亲和常数。,样品不同。两种亲和测定不能合并，第二个热峰有未检出值。
+PMC7504125,candidate,Figs 1 and 3–5,β 乳球蛋白与阿拉伯胶混合体系在不同 pH 有浊度、粒径及黏度。,仅图形结果，混合物不能归为某条序列的物性。
+PMC7563771,context,Figs 2 and 5–11 / Table 1,溶菌酶加热和长时动态光散射结果描述凝胶化过程。,拟合参数与热历史有关，旧验证亲本重叠风险。
+PMC7962454,context,Figs 1 and 3–9,变性剂和还原条件下的溶菌酶活性与光学信号随时间改变。,时间网格需回查且有亲本重叠风险，未提取。
+PMC7990158,extracted,Table 1,四个 Fc 构建体的热扫描给出两个转变温度。,同一体系内两个峰的差不是相对参考蛋白的 ΔTm。
+PMC8224624,candidate,Figs 3–5 / supplement PDF,两种抗体分别有亚可见粒子、色谱和电泳分析。,不同基质对应不同背景，需分组读图。
+PMC8409793,extracted,DOCX Table S1 / Fig 5,补充表提供 27 个抗体标签的热转变温度及冷藏聚集等级。,加号为有序分类，非百分比。冷藏时长无逐项信息。
+PMC8523659,candidate,Table 1 / Fig S1,抗人血清白蛋白的 VHH 研究并列热转变与结合亲和常数。,正文对 Z18 描述与表 1 数据不同，需查拟合定义后再入库。
+PMC8811765,extracted,Tables 1 and 3–4 / supplementary PDF Table S1 p2,同一 bsAb1 的八个应激及对照组同时具备 LC–MS 修饰、SEC 主峰和双功能测定。,两种功能各以起始原料为分母。不能用透析阴性对照代替分母。
+PMC8946743,context,Tables 1–3,溶菌酶在两种酸碱条件下的模拟重复给出二级结构比例。,模拟时间点不能充作实测，且存在旧验证亲本重叠风险。
+PMC9291693,candidate,Table 2 / Figs 6–7,抗体在三套制剂环境下报告纳米粒子自相互作用信号。,表 2 缺可直接读取的数值网格，信号不是聚集百分比。
+PMC9572940,candidate,Figs 8–12 / Table 2,辅料鉴定与阿达木单抗热处理、振荡和光照后的色谱数据并列。,辅料降解与蛋白位点修饰不同，需按图确认样品和分母。
+PMC9609503,context,Figs 2–4 / supplement PDF,鸡蛋清溶菌酶酸碱条件比较同时涉及拉曼和模拟。,模拟未直接对应结合功能，旧验证分区有相同亲本。
+PMC9741699,context,Figs 2–6 / supplementary Tables 1–2,研究以分子模拟和界面解离表征为主。,缺少与跨 pH 处理后功能读数配套的时间轴。

@@ -1,0 +1,19 @@
+pmcid,series,material,temperature_c,time_min,residual_pct,relation,quality,locator,source_quote,denominator,note_zh
+PMC7063977,PMC7063977|Lipr27RCL K64N|60,Lipr27RCL K64N,60,60,49.23,=,reported,"Fig 4B, JATS body p17",49.23%,Fig 4B zero-time relative activity,按材料的最适酸碱条件测定。
+PMC7063977,PMC7063977|Lipr27RCL K64N|60,Lipr27RCL K64N,60,90,29.84,=,reported,"Fig 4B, JATS body p17",29.84%,Fig 4B zero-time relative activity,按材料的最适酸碱条件测定。
+PMC7063977,PMC7063977|Lipr27RCL K68T|60,Lipr27RCL K68T,60,75,51.44,=,reported,"Fig 4B, JATS body p17",51.44%,Fig 4B zero-time relative activity,按材料的最适酸碱条件测定。
+PMC7063977,PMC7063977|Lipr27RCL K68T|60,Lipr27RCL K68T,60,90,41.47,=,reported,"Fig 4B, JATS body p17",41.47%,Fig 4B zero-time relative activity,按材料的最适酸碱条件测定。
+PMC7063977,PMC7063977|Lipr27RCL WT|60,Lipr27RCL WT,60,25,53.28,=,figure_conflict,"Fig 4B, JATS body p17",53.28%,Fig 4B zero-time relative activity,早期与图上位置不符，暂不成对。
+PMC7063977,PMC7063977|Lipr27RCL WT|60,Lipr27RCL WT,60,90,5.34,=,reported,"Fig 4B, JATS body p17",5.34%,Fig 4B zero-time relative activity,早期与图上位置不符，暂不成对。
+PMC7063977,PMC7063977|Lipr27RCL D66T|60,Lipr27RCL D66T,60,20,48.90,=,figure_conflict,"Fig 4B, JATS body p17",48.90%,Fig 4B zero-time relative activity,早期与图上位置不符，暂不成对。
+PMC7063977,PMC7063977|Lipr27RCL D66T|60,Lipr27RCL D66T,60,90,4.44,=,reported,"Fig 4B, JATS body p17",4.44%,Fig 4B zero-time relative activity,早期与图上位置不符，暂不成对。
+PMC8520190,PMC8520190|TlGa15B-GA1|75,TlGa15B-GA1,75,10,60.6,=,reported,"Fig 1d, JATS body p14",60.6%,relative enzymatic activity,图中无零时实测点。
+PMC8520190,PMC8520190|TlGa15B-GA1|75,TlGa15B-GA1,75,30,24.6,=,reported,"Fig 1d, JATS body p14",24.6%,relative enzymatic activity,图中无零时实测点。
+PMC9583313,PMC9583313|CmBAM free|4,CmBAM free,4,10080,95.2,=,reported,"Fig 6A, JATS body p28",95.2%,initial activity,按第7、10、14、30天换算。正文另有两周表述，30天单列。固定化组与图6A多个时点不符。
+PMC9583313,PMC9583313|CmBAM free|4,CmBAM free,4,14400,92.2,=,reported,"Fig 6A, JATS body p28",92.2%,initial activity,按第7、10、14、30天换算。正文另有两周表述，30天单列。固定化组与图6A多个时点不符。
+PMC9583313,PMC9583313|CmBAM free|4,CmBAM free,4,20160,89.9,=,reported,"Fig 6A, JATS body p28",89.9%,initial activity,按第7、10、14、30天换算。正文另有两周表述，30天单列。固定化组与图6A多个时点不符。
+PMC9583313,PMC9583313|CmBAM free|4,CmBAM free,4,43200,71.6,=,duration_review,"Fig 6A, JATS body p28",71.6%,initial activity,按第7、10、14、30天换算。正文另有两周表述，30天单列。固定化组与图6A多个时点不符。
+PMC9583313,PMC9583313|CmBAM immobilized|4,CmBAM immobilized,4,10080,93.4,=,figure_conflict,"Fig 6A, JATS body p28",93.4%,initial activity,按第7、10、14、30天换算。正文另有两周表述，30天单列。固定化组与图6A多个时点不符。
+PMC9583313,PMC9583313|CmBAM immobilized|4,CmBAM immobilized,4,14400,87.1,=,figure_conflict,"Fig 6A, JATS body p28",87.1%,initial activity,按第7、10、14、30天换算。正文另有两周表述，30天单列。固定化组与图6A多个时点不符。
+PMC9583313,PMC9583313|CmBAM immobilized|4,CmBAM immobilized,4,20160,86.7,=,figure_conflict,"Fig 6A, JATS body p28",86.7%,initial activity,按第7、10、14、30天换算。正文另有两周表述，30天单列。固定化组与图6A多个时点不符。
+PMC9583313,PMC9583313|CmBAM immobilized|4,CmBAM immobilized,4,43200,82.1,=,figure_conflict,"Fig 6A, JATS body p28",82.1%,initial activity,按第7、10、14、30天换算。正文另有两周表述，30天单列。固定化组与图6A多个时点不符。

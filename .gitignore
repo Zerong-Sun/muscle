@@ -18,3 +18,11 @@ htmlcov/
 terraform.tfvars
 p0/private/
 *.agekey
+
+# Local exports and tool installations
+/output/
+/.playwright-cli/
+/.agents/skills/hf-cli/
+/.claude/skills/hf-cli
+# Frozen manifest contains workstation paths
+/properties/sources/v8_enz/graphics.csv

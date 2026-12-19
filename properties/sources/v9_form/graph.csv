@@ -1,0 +1,137 @@
+pmcid,material,condition,metric,unit,value,quality,x_px,y_px,y1_px,value1,y2_px,value2,allowance_px,allowance_value,locator
+PMC9408933,TLL,70C 90min,residual_activity,%,64.2405063,digitized,123,113,11,75,248,50,2,0.2109705,Fig 3 x123 y113
+PMC9408933,TLL,scan,Tm,degC,97.0588235,digitized,134,97,16,105,220,85,2,0.1960784,Fig 4 x134 y97
+PMC9408933,bar 2,70C 90min,residual_activity,%,68.6708861,digitized,180,71,11,75,248,50,2,0.2109705,Fig 3 x180 y71
+PMC9408933,bar 2,scan,Tm,degC,97.8431373,digitized,192,89,16,105,220,85,2,0.1960784,Fig 4 x192 y89
+PMC9408933,bar 3,70C 90min,residual_activity,%,67.4050633,digitized,238,83,11,75,248,50,2,0.2109705,Fig 3 x238 y83
+PMC9408933,bar 3,scan,Tm,degC,96.7647059,digitized,250,100,16,105,220,85,2,0.1960784,Fig 4 x250 y100
+PMC9408933,bar 4,70C 90min,residual_activity,%,65.0843882,digitized,295,105,11,75,248,50,2,0.2109705,Fig 3 x295 y105
+PMC9408933,bar 4,scan,Tm,degC,97.3529412,digitized,308,94,16,105,220,85,2,0.1960784,Fig 4 x308 y94
+PMC9408933,bar 5,70C 90min,residual_activity,%,63.6075949,digitized,353,119,11,75,248,50,2,0.2109705,Fig 3 x353 y119
+PMC9408933,bar 5,scan,Tm,degC,99.8039216,digitized,366,69,16,105,220,85,2,0.1960784,Fig 4 x366 y69
+PMC9408933,bar 6,70C 90min,residual_activity,%,69.9367089,digitized,410,59,11,75,248,50,2,0.2109705,Fig 3 x410 y59
+PMC9408933,bar 6,scan,Tm,degC,97.1568627,digitized,424,96,16,105,220,85,2,0.1960784,Fig 4 x424 y96
+PMC9408933,bar 7,70C 90min,residual_activity,%,56.5400844,digitized,467,186,11,75,248,50,2,0.2109705,Fig 3 x467 y186
+PMC9408933,bar 7,scan,Tm,degC,96.1764706,digitized,481,106,16,105,220,85,2,0.1960784,Fig 4 x481 y106
+PMC9408933,bar 8,70C 90min,residual_activity,%,62.8691983,digitized,525,126,11,75,248,50,2,0.2109705,Fig 3 x525 y126
+PMC9408933,bar 8,scan,Tm,degC,95.5882353,digitized,539,112,16,105,220,85,2,0.1960784,Fig 4 x539 y112
+PMC9408933,bar 9,70C 90min,residual_activity,%,69.092827,digitized,582,67,11,75,248,50,2,0.2109705,Fig 3 x582 y67
+PMC9408933,bar 9,scan,Tm,degC,98.1372549,digitized,597,86,16,105,220,85,2,0.1960784,Fig 4 x597 y86
+PMC9408933,bar 10,70C 90min,residual_activity,%,61.7088608,digitized,640,137,11,75,248,50,2,0.2109705,Fig 3 x640 y137
+PMC9408933,bar 10,scan,Tm,degC,95.8823529,digitized,655,109,16,105,220,85,2,0.1960784,Fig 4 x655 y109
+PMC9408933,bar 11,70C 90min,residual_activity,%,71.7299578,digitized,697,42,11,75,248,50,2,0.2109705,Fig 3 x697 y42
+PMC9408933,bar 11,scan,Tm,degC,95.1960784,digitized,713,116,16,105,220,85,2,0.1960784,Fig 4 x713 y116
+PMC10561141,NISTmAb,pH6 IS~5mM,B22,1e-4 mol mL/g^2,0.8794702,overlap,86,101,33,1.6,184,0,4,0.0423841,Fig 6a x86 y101
+PMC10561141,NISTmAb,pH6 IS~5mM,kD,mL/g,18.0722892,overlap,86,105,14,40,180,0,4,0.9638554,Fig 6a x86 y105
+PMC10561141,NISTmAb,pH6 IS~10mM,B22,1e-4 mol mL/g^2,0.784106,digitized,115,110,33,1.6,184,0,2,0.0211921,Fig 6a x115 y110
+PMC10561141,NISTmAb,pH6 IS~10mM,kD,mL/g,5.7831325,digitized,115,156,14,40,180,0,2,0.4819277,Fig 6a x115 y156
+PMC10561141,NISTmAb,pH6 IS~30mM,B22,1e-4 mol mL/g^2,0.1271523,digitized,161,172,33,1.6,184,0,2,0.0211921,Fig 6a x161 y172
+PMC10561141,NISTmAb,pH6 IS~30mM,kD,mL/g,-0.9638554,digitized,161,184,14,40,180,0,2,0.4819277,Fig 6a x161 y184
+PMC10561141,NISTmAb,pH6 IS~50mM,B22,1e-4 mol mL/g^2,-0.0211921,overlap,182,186,33,1.6,184,0,4,0.0423841,Fig 6a x182 y186
+PMC10561141,NISTmAb,pH6 IS~50mM,kD,mL/g,0.4819277,overlap,182,178,14,40,180,0,4,0.9638554,Fig 6a x182 y178
+PMC10561141,NISTmAb,pH6 IS~100mM,B22,1e-4 mol mL/g^2,-0.0423841,digitized,211,188,33,1.6,184,0,2,0.0211921,Fig 6a x211 y188
+PMC10561141,NISTmAb,pH6 IS~100mM,kD,mL/g,-4.0963855,digitized,211,197,14,40,180,0,2,0.4819277,Fig 6a x211 y197
+PMC10561141,NISTmAb,pH6 IS~300mM,B22,1e-4 mol mL/g^2,-0.0317881,digitized,257,187,33,1.6,184,0,2,0.0211921,Fig 6a x257 y187
+PMC10561141,NISTmAb,pH6 IS~300mM,kD,mL/g,-6.0240964,digitized,257,205,14,40,180,0,2,0.4819277,Fig 6a x257 y205
+PMC10561141,NISTmAb,pH3 IS~5mM,B22,1e-4 mol mL/g^2,8.4285714,digitized,416,61,11,12,179,0,2,0.1428571,Fig 6b x416 y61
+PMC10561141,NISTmAb,pH3 IS~5mM,kD,mL/g,164.2857143,digitized,416,110,11,400,179,0,2,4.7619048,Fig 6b x416 y110
+PMC10561141,NISTmAb,pH3 IS~10mM,B22,1e-4 mol mL/g^2,3.7142857,digitized,445,127,11,12,179,0,2,0.1428571,Fig 6b x445 y127
+PMC10561141,NISTmAb,pH3 IS~10mM,kD,mL/g,83.3333333,digitized,445,144,11,400,179,0,2,4.7619048,Fig 6b x445 y144
+PMC10561141,NISTmAb,pH3 IS~30mM,B22,1e-4 mol mL/g^2,1.5714286,overlap,491,157,11,12,179,0,4,0.2857143,Fig 6b x491 y157
+PMC10561141,NISTmAb,pH3 IS~30mM,kD,mL/g,38.0952381,overlap,491,163,11,400,179,0,4,9.5238095,Fig 6b x491 y163
+PMC10561141,NISTmAb,pH3 IS~50mM,B22,1e-4 mol mL/g^2,1.1428571,overlap,512,163,11,12,179,0,4,0.2857143,Fig 6b x512 y163
+PMC10561141,NISTmAb,pH3 IS~50mM,kD,mL/g,19.047619,overlap,512,171,11,400,179,0,4,9.5238095,Fig 6b x512 y171
+PMC10561141,NISTmAb,pH3 IS~100mM,B22,1e-4 mol mL/g^2,0.2142857,overlap,541,176,11,12,179,0,4,0.2857143,Fig 6b x541 y176
+PMC10561141,NISTmAb,pH3 IS~100mM,kD,mL/g,19.047619,overlap,541,171,11,400,179,0,4,9.5238095,Fig 6b x541 y171
+PMC10561141,NISTmAb,pH3 IS~300mM,B22,1e-4 mol mL/g^2,-0.2857143,overlap,587,183,11,12,179,0,4,0.2857143,Fig 6b x587 y183
+PMC10561141,NISTmAb,pH3 IS~300mM,kD,mL/g,-9.5238095,overlap,587,183,11,400,179,0,4,9.5238095,Fig 6b x587 y183
+PMC12510943,Ab1,nanoDSF,Ti1,degC,79,reported,,,,,,,,,Fig 6A label
+PMC12510943,Ab1-scFv1,nanoDSF,Ti1,degC,66,reported,,,,,,,,,Fig 6A label
+PMC12510943,Ab1-scFv1,nanoDSF,Ti2,degC,79,reported,,,,,,,,,Fig 6A label
+PMC12510943,scFv1,nanoDSF,Ti1,degC,67,text_conflict,,,,,,,,,Fig 6A label
+PMC12510943,bi-scFv2-scFv1,nanoDSF,Ti1,degC,67,reported,,,,,,,,,Fig 6B label
+PMC12510943,scFv3,nanoDSF,Ti1,degC,72,reported,,,,,,,,,Fig 6B label
+PMC12510943,scFv3,nanoDSF,Ti2,degC,84,reported,,,,,,,,,Fig 6B label
+PMC12510943,scFv4,nanoDSF,Ti1,degC,71,reported,,,,,,,,,Fig 6B label
+PMC12510943,scFv4,nanoDSF,Ti2,degC,84,reported,,,,,,,,,Fig 6B label
+PMC12510943,Ab1-scFv1,mass photometry,peak1_mass,kDa,214,reported,,,,,,,,,Fig 7 label
+PMC12510943,Ab1-scFv1,mass photometry,peak1_count,events,6834,reported,,,,,,,,,Fig 7 label
+PMC12510943,Ab1-scFv1,mass photometry,peak1_fraction,%,98,reported,,,,,,,,,Fig 7 label
+PMC12510943,Ab1-scFv1,mass photometry,peak2_mass,kDa,429,reported,,,,,,,,,Fig 7 label
+PMC12510943,Ab1-scFv1,mass photometry,peak2_count,events,172,reported,,,,,,,,,Fig 7 label
+PMC12510943,Ab1-scFv1,mass photometry,peak2_fraction,%,2,reported,,,,,,,,,Fig 7 label
+PMC12510943,Ab1,mass photometry,peak1_mass,kDa,156,reported,,,,,,,,,Fig 7 label
+PMC12510943,Ab1,mass photometry,peak1_count,events,9572,reported,,,,,,,,,Fig 7 label
+PMC12510943,Ab1,mass photometry,peak1_fraction,%,100,reported,,,,,,,,,Fig 7 label
+PMC13736479,Gammagard,high headspace Alba day0,SEC_monomer_area,%,87.7637131,digitized,211,1365,1307,100,1781,0,3,0.6329114,Fig 6E x211 y1365
+PMC13736479,Gammagard,high headspace Alba day3,SEC_monomer_area,%,92.6160338,digitized,280,1342,1307,100,1781,0,3,0.6329114,Fig 6E x280 y1342
+PMC13736479,Gammagard,high headspace Alba day6,SEC_monomer_area,%,92.8270042,digitized,348,1341,1307,100,1781,0,3,0.6329114,Fig 6E x348 y1341
+PMC13736479,Gammagard,high headspace Alba day9,SEC_monomer_area,%,93.0379747,digitized,417,1340,1307,100,1781,0,3,0.6329114,Fig 6E x417 y1340
+PMC13736479,Gammagard,high headspace Stdr day0,SEC_monomer_area,%,87.7637131,digitized,486,1365,1307,100,1781,0,3,0.6329114,Fig 6E x486 y1365
+PMC13736479,Gammagard,high headspace Stdr day3,SEC_monomer_area,%,92.4050633,digitized,555,1343,1307,100,1781,0,3,0.6329114,Fig 6E x555 y1343
+PMC13736479,Gammagard,high headspace Stdr day6,SEC_monomer_area,%,92.8270042,digitized,624,1341,1307,100,1781,0,3,0.6329114,Fig 6E x624 y1341
+PMC13736479,Gammagard,high headspace Stdr day9,SEC_monomer_area,%,93.0379747,digitized,693,1340,1307,100,1781,0,3,0.6329114,Fig 6E x693 y1340
+PMC13736479,Gammagard,low headspace Alba day0,SEC_monomer_area,%,86.4118896,digitized,1027,1376,1312,100,1783,0,3,0.6369427,Fig 6F x1027 y1376
+PMC13736479,Gammagard,low headspace Alba day3,SEC_monomer_area,%,88.7473461,digitized,1104,1365,1312,100,1783,0,3,0.6369427,Fig 6F x1104 y1365
+PMC13736479,Gammagard,low headspace Alba day6,SEC_monomer_area,%,89.1719745,digitized,1181,1363,1312,100,1783,0,3,0.6369427,Fig 6F x1181 y1363
+PMC13736479,Gammagard,low headspace Alba day9,SEC_monomer_area,%,89.596603,digitized,1258,1361,1312,100,1783,0,3,0.6369427,Fig 6F x1258 y1361
+PMC13736479,Gammagard,low headspace Stdr day0,SEC_monomer_area,%,87.0488323,digitized,1335,1373,1312,100,1783,0,3,0.6369427,Fig 6F x1335 y1373
+PMC13736479,Gammagard,low headspace Stdr day3,SEC_monomer_area,%,88.9596603,digitized,1412,1364,1312,100,1783,0,3,0.6369427,Fig 6F x1412 y1364
+PMC13736479,Gammagard,low headspace Stdr day6,SEC_monomer_area,%,89.1719745,digitized,1489,1363,1312,100,1783,0,3,0.6369427,Fig 6F x1489 y1363
+PMC13736479,Gammagard,low headspace Stdr day9,SEC_monomer_area,%,89.3842887,digitized,1566,1362,1312,100,1783,0,3,0.6369427,Fig 6F x1566 y1362
+PMC9572940,adalimumab,50C control wk1,SEC_fragment,%,4.7761194,digitized,237,202,49,20,250,0,2,0.199005,Fig 10B x237 y202
+PMC9572940,adalimumab,50C control wk1,SEC_monomer_recovery,%,94.8235294,digitized,136,491,448,110,618,50,2,0.7058824,Fig 10C x136 y491
+PMC9572940,adalimumab,50C control wk2,SEC_fragment,%,7.5621891,digitized,355,174,49,20,250,0,2,0.199005,Fig 10B x355 y174
+PMC9572940,adalimumab,50C control wk2,SEC_monomer_recovery,%,91.2941176,digitized,281,501,448,110,618,50,2,0.7058824,Fig 10C x281 y501
+PMC9572940,adalimumab,50C control wk3,SEC_fragment,%,11.4427861,digitized,473,135,49,20,250,0,2,0.199005,Fig 10B x473 y135
+PMC9572940,adalimumab,50C control wk3,SEC_monomer_recovery,%,86.3529412,digitized,426,515,448,110,618,50,2,0.7058824,Fig 10C x426 y515
+PMC9572940,adalimumab,50C control wk4,SEC_fragment,%,14.3283582,digitized,591,106,49,20,250,0,2,0.199005,Fig 10B x591 y106
+PMC9572940,adalimumab,50C control wk4,SEC_monomer_recovery,%,61.2941176,digitized,571,586,448,110,618,50,2,0.7058824,Fig 10C x571 y586
+PMC9572940,adalimumab,50C HPB wk1,SEC_fragment,%,4.5771144,digitized,258,204,49,20,250,0,2,0.199005,Fig 10B x258 y204
+PMC9572940,adalimumab,50C HPB wk1,SEC_monomer_recovery,%,95.8823529,digitized,157,488,448,110,618,50,2,0.7058824,Fig 10C x157 y488
+PMC9572940,adalimumab,50C HPB wk2,SEC_fragment,%,7.4626866,digitized,376,175,49,20,250,0,2,0.199005,Fig 10B x376 y175
+PMC9572940,adalimumab,50C HPB wk2,SEC_monomer_recovery,%,92.3529412,digitized,302,498,448,110,618,50,2,0.7058824,Fig 10C x302 y498
+PMC9572940,adalimumab,50C HPB wk3,SEC_fragment,%,11.641791,digitized,494,133,49,20,250,0,2,0.199005,Fig 10B x494 y133
+PMC9572940,adalimumab,50C HPB wk3,SEC_monomer_recovery,%,86.3529412,digitized,447,515,448,110,618,50,2,0.7058824,Fig 10C x447 y515
+PMC9572940,adalimumab,50C HPB wk4,SEC_fragment,%,14.5273632,digitized,612,104,49,20,250,0,2,0.199005,Fig 10B x612 y104
+PMC9572940,adalimumab,50C HPB wk4,SEC_monomer_recovery,%,64.1176471,digitized,592,578,448,110,618,50,2,0.7058824,Fig 10C x592 y578
+PMC9572940,adalimumab,50C PS80 N2021 wk1,SEC_fragment,%,4.4776119,digitized,279,205,49,20,250,0,2,0.199005,Fig 10B x279 y205
+PMC9572940,adalimumab,50C PS80 N2021 wk1,SEC_monomer_recovery,%,95.8823529,digitized,178,488,448,110,618,50,2,0.7058824,Fig 10C x178 y488
+PMC9572940,adalimumab,50C PS80 N2021 wk2,SEC_fragment,%,7.6616915,digitized,397,173,49,20,250,0,2,0.199005,Fig 10B x397 y173
+PMC9572940,adalimumab,50C PS80 N2021 wk2,SEC_monomer_recovery,%,91.2941176,digitized,323,501,448,110,618,50,2,0.7058824,Fig 10C x323 y501
+PMC9572940,adalimumab,50C PS80 N2021 wk3,SEC_fragment,%,12.1393035,digitized,515,128,49,20,250,0,2,0.199005,Fig 10B x515 y128
+PMC9572940,adalimumab,50C PS80 N2021 wk3,SEC_monomer_recovery,%,84.9411765,digitized,468,519,448,110,618,50,2,0.7058824,Fig 10C x468 y519
+PMC9572940,adalimumab,50C PS80 N2021 wk4,SEC_fragment,%,16.0199005,digitized,633,89,49,20,250,0,2,0.199005,Fig 10B x633 y89
+PMC9572940,adalimumab,50C PS80 N2021 wk4,SEC_monomer_recovery,%,62.3529412,digitized,613,583,448,110,618,50,2,0.7058824,Fig 10C x613 y583
+PMC9572940,adalimumab,50C PS80 2021 + HPB wk1,SEC_fragment,%,4.3781095,digitized,300,206,49,20,250,0,2,0.199005,Fig 10B x300 y206
+PMC9572940,adalimumab,50C PS80 2021 + HPB wk1,SEC_monomer_recovery,%,97.2941176,digitized,199,484,448,110,618,50,2,0.7058824,Fig 10C x199 y484
+PMC9572940,adalimumab,50C PS80 2021 + HPB wk2,SEC_fragment,%,7.3631841,digitized,418,176,49,20,250,0,2,0.199005,Fig 10B x418 y176
+PMC9572940,adalimumab,50C PS80 2021 + HPB wk2,SEC_monomer_recovery,%,93.7647059,digitized,344,494,448,110,618,50,2,0.7058824,Fig 10C x344 y494
+PMC9572940,adalimumab,50C PS80 2021 + HPB wk3,SEC_fragment,%,11.3432836,digitized,536,136,49,20,250,0,2,0.199005,Fig 10B x536 y136
+PMC9572940,adalimumab,50C PS80 2021 + HPB wk3,SEC_monomer_recovery,%,87.4117647,digitized,489,512,448,110,618,50,2,0.7058824,Fig 10C x489 y512
+PMC9572940,adalimumab,50C PS80 2021 + HPB wk4,SEC_fragment,%,14.5273632,digitized,654,104,49,20,250,0,2,0.199005,Fig 10B x654 y104
+PMC9572940,adalimumab,50C PS80 2021 + HPB wk4,SEC_monomer_recovery,%,64.8235294,digitized,634,576,448,110,618,50,2,0.7058824,Fig 10C x634 y576
+PMC7504125,BLG 0.025%,pH1.6,zeta_potential,mV,3.877551,digitized,289,111,15,30,309,-50,2,0.5442177,Fig 3a x289 y111
+PMC7504125,BLG 0.025%,pH2,zeta_potential,mV,6.8707483,digitized,308,100,15,30,309,-50,2,0.5442177,Fig 3a x308 y100
+PMC7504125,BLG 0.025%,pH3,zeta_potential,mV,13.4013605,digitized,356,76,15,30,309,-50,2,0.5442177,Fig 3a x356 y76
+PMC7504125,BLG 0.025%,pH4,zeta_potential,mV,16.6666667,digitized,403,64,15,30,309,-50,2,0.5442177,Fig 3a x403 y64
+PMC7504125,BLG 0.025%,pH5,zeta_potential,mV,2.5170068,digitized,451,116,15,30,309,-50,2,0.5442177,Fig 3a x451 y116
+PMC7504125,BLG 0.025%,pH6,zeta_potential,mV,-16.5306122,digitized,499,186,15,30,309,-50,2,0.5442177,Fig 3a x499 y186
+PMC7504125,BLG 0.025%,pH7,zeta_potential,mV,-29.047619,overlap,546,232,15,30,309,-50,4,1.0884354,Fig 3a x546 y232
+PMC7504125,BLG 0.025%,pH8,zeta_potential,mV,-36.9387755,overlap,594,261,15,30,309,-50,4,1.0884354,Fig 3a x594 y261
+PMC7504125,GA 0.025%,pH1.6,zeta_potential,mV,0.3401361,overlap,289,124,15,30,309,-50,4,1.0884354,Fig 3a x289 y124
+PMC7504125,GA 0.025%,pH2,zeta_potential,mV,0.3401361,overlap,308,124,15,30,309,-50,4,1.0884354,Fig 3a x308 y124
+PMC7504125,GA 0.025%,pH3,zeta_potential,mV,-1.292517,digitized,356,130,15,30,309,-50,2,0.5442177,Fig 3a x356 y130
+PMC7504125,GA 0.025%,pH4,zeta_potential,mV,1.9727891,digitized,403,118,15,30,309,-50,2,0.5442177,Fig 3a x403 y118
+PMC7504125,GA 0.025%,pH5,zeta_potential,mV,-5.9183673,digitized,451,147,15,30,309,-50,2,0.5442177,Fig 3a x451 y147
+PMC7504125,GA 0.025%,pH6,zeta_potential,mV,-21.4285714,digitized,499,204,15,30,309,-50,2,0.5442177,Fig 3a x499 y204
+PMC7504125,GA 0.025%,pH7,zeta_potential,mV,-28.2312925,overlap,546,229,15,30,309,-50,4,1.0884354,Fig 3a x546 y229
+PMC7504125,GA 0.025%,pH8,zeta_potential,mV,-32.585034,overlap,594,245,15,30,309,-50,4,1.0884354,Fig 3a x594 y245
+PMC7504125,BLG-GA 0.05% 2:1,pH1.6,zeta_potential,mV,-1.5646259,overlap,289,131,15,30,309,-50,4,1.0884354,Fig 3a x289 y131
+PMC7504125,BLG-GA 0.05% 2:1,pH2,zeta_potential,mV,-1.0204082,overlap,308,129,15,30,309,-50,4,1.0884354,Fig 3a x308 y129
+PMC7504125,BLG-GA 0.05% 2:1,pH3,zeta_potential,mV,-4.0136054,digitized,356,140,15,30,309,-50,2,0.5442177,Fig 3a x356 y140
+PMC7504125,BLG-GA 0.05% 2:1,pH4,zeta_potential,mV,-15.4421769,digitized,403,182,15,30,309,-50,2,0.5442177,Fig 3a x403 y182
+PMC7504125,BLG-GA 0.05% 2:1,pH5,zeta_potential,mV,-23.3333333,digitized,451,211,15,30,309,-50,2,0.5442177,Fig 3a x451 y211
+PMC7504125,BLG-GA 0.05% 2:1,pH6,zeta_potential,mV,-27.6870748,digitized,499,227,15,30,309,-50,2,0.5442177,Fig 3a x499 y227
+PMC7504125,BLG-GA 0.05% 2:1,pH7,zeta_potential,mV,-29.8639456,overlap,546,235,15,30,309,-50,4,1.0884354,Fig 3a x546 y235
+PMC7504125,BLG-GA 0.05% 2:1,pH8,zeta_potential,mV,-35.3061224,overlap,594,255,15,30,309,-50,4,1.0884354,Fig 3a x594 y255

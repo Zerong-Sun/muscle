@@ -216,6 +216,40 @@ def protein_lability(scored, *, field="sequence_score"):
     }
 
 
+def protein_rate_sum(scored, *, contact_days=1.0):
+    """Add the first-order rates of the residues a published rule reaches.
+
+    Parallel reactions add rates, so this is the aggregation the chemistry asks
+    for: `rate_sum_per_day` is how often any scored residue reacts, and
+    `expected_events` is how many of them have reacted after `contact_days`.
+    Residues on the placeholder half-life carry no published rate and are
+    counted in `coverage` instead of being averaged in as if they were stable.
+    Unlike `protein_lability`, neither number moves when inert residues are
+    appended to the chain.
+    """
+    if not math.isfinite(contact_days) or contact_days <= 0:
+        raise ValueError("Contact time must be a positive number of days")
+    rows = scored["residues"]
+    if not rows:
+        raise ValueError("Rate sum requires at least one residue")
+    covered = []
+    for row in rows:
+        if row["half_life_days"] == UNSPECIFIED_DAYS:
+            continue
+        days = row["half_life_days"] * row["structure_factor"] * row["retardation_factor"]
+        if days <= 0:
+            raise ValueError("Effective half-life must stay positive")
+        covered.append(days)
+    return {
+        "residue_count": len(rows),
+        "covered_units": len(covered),
+        "coverage": len(covered) / len(rows),
+        "rate_sum_per_day": math.fsum(math.log(2) / days for days in covered),
+        "contact_days": contact_days,
+        "expected_events": math.fsum(1 - 0.5 ** (contact_days / days) for days in covered),
+    }
+
+
 def _angle_degrees(origin, left, right):
     first = tuple(left[axis] - origin[axis] for axis in range(3))
     second = tuple(right[axis] - origin[axis] for axis in range(3))

@@ -1,0 +1,38 @@
+pmcid,material,arm,role,quality,sec_monomer_raw_pct,sec_relation,sec_monomer_pct,binding_raw_pct,binding_pct,locator,stratum
+PMC3984323,mAb2,T1 RM/-80 °C,reference,reported,98.9,=,98.9,100 (± 2),100.0,"Table 1 col 2, % Monomer / % Target Binding",reference
+PMC3984323,mAb2,T1 1M/25 °C,treated,reported,98.7,=,98.7,101 (± 2),101.0,"Table 1 col 3, % Monomer / % Target Binding",treated
+PMC3984323,mAb2,T1 1M/40 °C,treated,reported,98.1,=,98.1,89 (± 2),89.0,"Table 1 col 4, % Monomer / % Target Binding",treated
+PMC3984323,mAb2,T1 1M/25 °Cwith Met,treated,reported,99.0,=,99.0,101 (± 2),101.0,"Table 1 col 5, % Monomer / % Target Binding",treated
+PMC3984323,mAb2,T1 1M/40 °Cwith Met,treated,reported,98.8,=,98.8,91 (± 2),91.0,"Table 1 col 6, % Monomer / % Target Binding",treated
+PMC3984323,mAb2,T2 RM/-80 °C,reference,reported,98.9,=,98.9,100 (± 2),100.0,"Table 2 col 2, % Monomer / % Target Binding",reference
+PMC3984323,mAb2,T2 3d/25 °C/ pH8,treated,temperature_conflict,98.7,=,98.7,90 (± 2),90.0,"Table 2 col 3, % Monomer / % Target Binding",review
+PMC3984323,mAb2,T2 7d/25 °C/ pH8,treated,temperature_conflict,98.7,=,98.7,80 (± 1),80.0,"Table 2 col 4, % Monomer / % Target Binding",review
+PMC3984323,mAb2,T2 3d/25 °C/ pH9,treated,temperature_conflict,98.3,=,98.3,89 (± 2),89.0,"Table 2 col 5, % Monomer / % Target Binding",review
+PMC3984323,mAb2,T2 7d/25 °C/ pH9,treated,temperature_conflict,98.0,=,98.0,74 (± 1),74.0,"Table 2 col 6, % Monomer / % Target Binding",review
+PMC3984323,mAb2,T2 CEC Mainpeak,fraction,reported,> 99.9,>,99.9,106 (± 4),106.0,"Table 2 col 7, % Monomer / % Target Binding",fraction
+PMC3984323,mAb2,T2 CEC Prepeak2,fraction,reported,> 99.8,>,99.8,69 (± 2),69.0,"Table 2 col 8, % Monomer / % Target Binding",fraction
+PMC3984323,mAb2,T3 RM/-80 °C,reference,reported,98.9,=,98.9,100 (± 3),100.0,"Table 3 col 2, % Monomer / % Target Binding",reference
+PMC3984323,mAb2,T3 24h/25 °C/ w/o H2O2,vehicle_control,reported,99.6,=,99.6,95 (± 3),95.0,"Table 3 col 3, % Monomer / % Target Binding",vehicle_control
+PMC3984323,mAb2,T3 24h/25 °C/0.05% H2O2,treated,reported,99.5,=,99.5,74 (± 3),74.0,"Table 3 col 4, % Monomer / % Target Binding",treated
+PMC3984323,mAb2,T3 24h/25 °C/ 0.2%H2O2,treated,reported,99.5,=,99.5,56 (± 3),56.0,"Table 3 col 5, % Monomer / % Target Binding",treated
+PMC3984323,mAb2,T4 RM/-80 °C,reference,reported,98.9,=,98.9,100 (± 4),100.0,"Table 4 col 2, % Monomer / % Target Binding",reference
+PMC3984323,mAb2,T4 24h/25 °C/ w/o H2O2,vehicle_control,reported,98.9,=,98.9,88 (± 4),88.0,"Table 4 col 3, % Monomer / % Target Binding",vehicle_control
+PMC3984323,mAb2,T4 24h/25 °C/0.003% H2O2,treated,reported,98.9,=,98.9,88 (± 4),88.0,"Table 4 col 4, % Monomer / % Target Binding",treated
+PMC3984323,mAb2,T4 24h/25 °C/0.009% H2O2,treated,reported,98.9,=,98.9,87 (± 4),87.0,"Table 4 col 5, % Monomer / % Target Binding",treated
+PMC3984323,mAb2,T4 24h/25 °C/0.015% H2O2,treated,reported,98.9,=,98.9,86 (± 4),86.0,"Table 4 col 6, % Monomer / % Target Binding",treated
+PMC3984323,mAb2,T4 24h/25 °C/0.02% H2O2,treated,reported,98.9,=,98.9,80 (± 4),80.0,"Table 4 col 7, % Monomer / % Target Binding",treated
+PMC3984323,mAb2,T5 RM/-80 °C,reference,reported,98.9,=,98.9,100 (± 2),100.0,"Table 5 col 2, % Monomer / % Target Binding",reference
+PMC3984323,mAb2,T5 CECMainPeak,fraction,reported,99.7,=,99.7,119 (± 4),119.0,"Table 5 col 7, % Monomer / % Target Binding",fraction
+PMC3984323,mAb2,T5 CECPrepeak1,fraction,reported,99.6,=,99.6,89 (± 3),89.0,"Table 5 col 8, % Monomer / % Target Binding",fraction
+PMC3260267,HER2,RM/80°C,reference,reference_temperature_unclear,99.8,=,99.8,100 (±2),100.0,"Table 2 col 2, % Monomer / % Target Binding",review
+PMC3260267,HER2,1 M/25°C,treated,reported,99.6,=,99.6,93 (±2),93.0,"Table 2 col 3, % Monomer / % Target Binding",treated
+PMC3260267,HER2,2 M/25°C,treated,reported,99.4,=,99.4,89 (±2),89.0,"Table 2 col 4, % Monomer / % Target Binding",treated
+PMC3260267,HER2,7 d/40°C,treated,reported,99.4,=,99.4,90 (±2),90.0,"Table 2 col 5, % Monomer / % Target Binding",treated
+PMC3260267,HER2,1 M/40°C,treated,reported,99.0,=,99.0,79 (±2),79.0,"Table 2 col 6, % Monomer / % Target Binding",treated
+PMC3260267,HER2,2 M/40°C,treated,reported,98.2,=,98.2,59 (±3),59.0,"Table 2 col 7, % Monomer / % Target Binding",treated
+PMC3260267,Mab1,RM/80°C,reference,reference_temperature_unclear,98.7,=,98.7,100 (±2),100.0,"Table 3 col 2, % Monomer / % Target Binding",review
+PMC3260267,Mab1,1 M/25°C,treated,reported,98.5,=,98.5,90 (±2),90.0,"Table 3 col 3, % Monomer / % Target Binding",treated
+PMC3260267,Mab1,2 M/25°C,treated,reported,98.4,=,98.4,83 (±1),83.0,"Table 3 col 4, % Monomer / % Target Binding",treated
+PMC3260267,Mab1,7 d/40°C,treated,reported,98.6,=,98.6,85 (±2),85.0,"Table 3 col 5, % Monomer / % Target Binding",treated
+PMC3260267,Mab1,1 M/40°C,treated,reported,98.1,=,98.1,53 (±2),53.0,"Table 3 col 6, % Monomer / % Target Binding",treated
+PMC3260267,Mab1,2 M/40°C,treated,reported,92.7,=,92.7,22 (±1),22.0,"Table 3 col 7, % Monomer / % Target Binding",treated

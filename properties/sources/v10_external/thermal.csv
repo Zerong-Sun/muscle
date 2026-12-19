@@ -1,0 +1,32 @@
+pmcid,panel,material,reference,temperature_c,tm_method,tm_raw,tm_c,alternate_trp_c,half_raw,half_min,status,locator
+PMC5855647,5855647_55,T1r2,1,55,DSC,60.7,60.7,,75.3,75.3,primary,Table 1 r2 c2/c3
+PMC5855647,5855647_55,T1r3,0,55,DSC,61.9,61.9,,407.7,407.7,beyond_window,Table 1 r3 c2/c3
+PMC5855647,5855647_55,T1r4,0,55,DSC,61.7,61.7,,315.1,315.1,beyond_window,Table 1 r4 c2/c3
+PMC5855647,5855647_55,T1r5,0,55,DSC,61.6,61.6,,239.0,239.0,beyond_window,Table 1 r5 c2/c3
+PMC5855647,5855647_55,T1r6,0,55,DSC,60.1,60.1,,57.3,57.3,primary,Table 1 r6 c2/c3
+PMC5855647,5855647_55,T1r7,0,55,DSC,60.9,60.9,,110.0,110.0,primary,Table 1 r7 c2/c3
+PMC5855647,5855647_55,T1r8,0,55,DSC,62.0,62.0,,216.6,216.6,beyond_window,Table 1 r8 c2/c3
+PMC5855647,5855647_55,T1r9,0,55,DSC,65.1,65.1,,462.1,462.1,beyond_window,Table 1 r9 c2/c3
+PMC6995580,6995580_40,T1r2,1,40,bis-ANS,46.1 a/40.1 b,46.1,40.1,35.7,35.7,primary,Table 1 r2 c2/c3
+PMC6995580,6995580_40,T1r3,0,40,bis-ANS,43.6 a/36.9 b,43.6,36.9,27.4,27.4,primary,Table 1 r3 c2/c3
+PMC6995580,6995580_40,T1r4,0,40,bis-ANS,47.8 a/43.4 b,47.8,43.4,169.1,169.1,primary,Table 1 r4 c2/c3
+PMC10165151,10165151_65,row2,1,65,DSC,76.23,76.23,,2.78,166.8,primary,Table 2 r2 c2 + body p31
+PMC10165151,10165151_65,row10,0,65,DSC,76.45 →,76.45,,4.64,278.4,primary,Table 2 r10 c2 + body p31
+PMC10165151,10165151_65,row11,0,65,DSC,78.56 ↑,78.56,,3.26,195.6,primary,Table 2 r11 c2 + body p31
+PMC10165151,10165151_65,row12,0,65,DSC,79.62 ↑,79.62,,5.53,331.8,primary,Table 2 r12 c2 + body p31
+PMC10165151,10165151_65,row13,0,65,DSC,82.45 ↑,82.45,,28.41,1704.6,beyond_window,Table 2 r13 c2 + body p31
+PMC7811066,7811066_70,row2,1,70,DSF,66.7±0.9(0.0),66.7,,128±8(0),128.0,primary,mmc1.docx S3 r2 c2/c3
+PMC7811066,7811066_70,row3,0,70,DSF,73.7±1.1(+7.0),73.7,,330±11(+202),330.0,beyond_window,mmc1.docx S3 r3 c2/c3
+PMC7811066,7811066_70,row4,0,70,DSF,68.6±0.7(+1.9),68.6,,171±8(+43),171.0,primary,mmc1.docx S3 r4 c2/c3
+PMC7811066,7811066_70,row5,0,70,DSF,73.2±0.5(+6.5),73.2,,243±11(+115),243.0,beyond_window,mmc1.docx S3 r5 c2/c3
+PMC7811066,7811066_70,row6,0,70,DSF,70.8±1.3(+4.1),70.8,,197±13(+69),197.0,primary,mmc1.docx S3 r6 c2/c3
+PMC7811066,7811066_70,row7,0,70,DSF,68.5±0.8(+1.8),68.5,,175±14(+47),175.0,primary,mmc1.docx S3 r7 c2/c3
+PMC7811066,7811066_70,row8,0,70,DSF,69.9±0.7(+3.2),69.9,,181±10(+53),181.0,primary,mmc1.docx S3 r8 c2/c3
+PMC7811066,7811066_70,row9,0,70,DSF,73.4±0.5（+6.7）,73.4,,425±19(+297),425.0,beyond_window,mmc1.docx S3 r9 c2/c3
+PMC7811066,7811066_70,row10,0,70,DSF,73.6±0.7（+6.9）,73.6,,398±21(+270),398.0,beyond_window,mmc1.docx S3 r10 c2/c3
+PMC4720410,4720410_60,row2,1,60,CD,56.00±0.48,56.0,,41±15,41.0,curve_conflict,DOC Table S1 r2 c2/c4 + Fig 2B
+PMC4720410,4720410_60,row3,0,60,CD,62.50±0.46,62.5,,105.3±5,105.3,beyond_window,DOC Table S1 r3 c2/c4 + Fig 2B
+PMC4720410,4720410_60,row4,0,60,CD,63.20±0.48,63.2,,152.2±2,152.2,beyond_window,DOC Table S1 r4 c2/c4 + Fig 2B
+PMC4720410,4720410_60,row5,0,60,CD,64.60±0.65,64.6,,244.6±2,244.6,beyond_window,DOC Table S1 r5 c2/c4 + Fig 2B
+PMC4720410,4720410_60,row6,0,60,CD,47.80±0.88,47.8,,5.6±2,5.6,curve_conflict,DOC Table S1 r6 c2/c4 + Fig 2B
+PMC4720410,4720410_60,row7,0,60,CD,60.80±0.93,60.8,,36.5±6,36.5,curve_conflict,DOC Table S1 r7 c2/c4 + Fig 2B

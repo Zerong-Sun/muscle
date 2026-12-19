@@ -1,0 +1,3 @@
+pmcid,filename,url,local_file,status,size,sha256,scope
+PMC3318136,1-s2.0-S0006349512002883-mmc1.pdf,https://ars.els-cdn.com/content/image/1-s2.0-S0006349512002883-mmc1.pdf,outputs/properties/v6/special/hewl/1-s2.0-S0006349512002883-mmc1.pdf,verified,564827,bb4afa4f0e1149c763253f3ad5e3b390d3585976d379bffaf2f1e9058207b8a4,quarantine
+PMC6370780,41598_2019_39429_MOESM1_ESM.pdf,https://pmc-oa-opendata.s3.amazonaws.com/PMC6370780.1/41598_2019_39429_MOESM1_ESM.pdf,outputs/properties/v6/special/audit/41598_2019_39429_MOESM1_ESM.pdf,verified,3534810,9db9ee14815143903a2d1ee8afe12e88db4e783be202f5e4b8d324b76436af16,legacy_audit

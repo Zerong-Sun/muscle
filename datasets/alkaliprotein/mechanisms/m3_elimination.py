@@ -127,6 +127,9 @@ def score_sequence(
                 extra["modification"] = modifications[position]
             if hours is not None:
                 extra["half_life_hours"] = hours
+                extra["half_life_kind"] = (
+                    "upper_bound" if "rate_lower_bound_per_h" in rule else "point"
+                )
             if "couples_with" in rule:
                 extra["couples_with"] = rule["couples_with"]
             entry = site(

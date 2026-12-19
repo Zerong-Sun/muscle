@@ -1,0 +1,69 @@
+pmcid,material,arm,temperature_c,ph,week,hour,sec_monomer_pct,uncertainty_pp,quality,x_px,y_px,y100_px,ybottom_px,bottom_pct,tolerance_px,locator
+PMC4162492,mAb1,Glu5.5,40,5.5,1,168,98.83,0.163,overlap,156,52,9,376,90,6,Fig 4 gr4.jpg
+PMC4162492,mAb1,Glu5.5,40,5.5,2,336,98.47,0.109,digitized,244,65,9,376,90,4,Fig 4 gr4.jpg
+PMC4162492,mAb1,Glu5.5,40,5.5,3,504,96.62,0.109,digitized,331,133,9,376,90,4,Fig 4 gr4.jpg
+PMC4162492,mAb1,Glu5.5,40,5.5,4,672,95.72,0.109,digitized,419,166,9,376,90,4,Fig 4 gr4.jpg
+PMC4162492,mAb1,Glu5.5,40,5.5,5,840,95.15,0.109,digitized,506,187,9,376,90,4,Fig 4 gr4.jpg
+PMC4162492,mAb1,Glu5.5,40,5.5,6,1008,94.71,0.109,digitized,594,203,9,376,90,4,Fig 4 gr4.jpg
+PMC4162492,mAb1,Glu7,40,7,1,168,98.83,0.163,overlap,156,52,9,376,90,6,Fig 4 gr4.jpg
+PMC4162492,mAb1,Glu7,40,7,2,336,98.23,0.109,digitized,244,74,9,376,90,4,Fig 4 gr4.jpg
+PMC4162492,mAb1,Glu7,40,7,3,504,96.27,0.109,digitized,331,146,9,376,90,4,Fig 4 gr4.jpg
+PMC4162492,mAb1,Glu7,40,7,4,672,95.01,0.109,digitized,419,192,9,376,90,4,Fig 4 gr4.jpg
+PMC4162492,mAb1,Glu7,40,7,5,840,94.28,0.109,digitized,506,219,9,376,90,4,Fig 4 gr4.jpg
+PMC4162492,mAb1,Glu7,40,7,6,1008,93.43,0.109,digitized,594,250,9,376,90,4,Fig 4 gr4.jpg
+PMC4162492,mAb3,Glu5.5,40,5.5,1,168,84.6,0.78,digitized,134,88,9,368,30,4,Fig 5 gr5.jpg
+PMC4162492,mAb3,Glu5.5,40,5.5,2,336,77.58,0.78,digitized,200,124,9,368,30,4,Fig 5 gr5.jpg
+PMC4162492,mAb3,Glu5.5,40,5.5,3,504,70.95,0.78,digitized,267,158,9,368,30,4,Fig 5 gr5.jpg
+PMC4162492,mAb3,Glu5.5,40,5.5,4,672,67.44,0.78,digitized,334,176,9,368,30,4,Fig 5 gr5.jpg
+PMC4162492,mAb3,Glu5.5,40,5.5,5,840,60.03,0.78,digitized,400,214,9,368,30,4,Fig 5 gr5.jpg
+PMC4162492,mAb3,Glu5.5,40,5.5,6,1008,55.93,0.78,digitized,467,235,9,368,30,4,Fig 5 gr5.jpg
+PMC4162492,mAb3,Glu5.5,40,5.5,7,1176,54.57,0.78,digitized,533,242,9,368,30,4,Fig 5 gr5.jpg
+PMC4162492,mAb3,Glu5.5,40,5.5,8,1344,51.84,0.78,digitized,599,256,9,368,30,4,Fig 5 gr5.jpg
+PMC4162492,mAb3,HCl5.5,40,5.5,1,168,71.73,0.78,digitized,134,154,9,368,30,4,Fig 5 gr5.jpg
+PMC4162492,mAb3,HCl5.5,40,5.5,2,336,62.95,0.78,digitized,200,199,9,368,30,4,Fig 5 gr5.jpg
+PMC4162492,mAb3,HCl5.5,40,5.5,3,504,55.93,0.78,digitized,267,235,9,368,30,4,Fig 5 gr5.jpg
+PMC4162492,mAb3,HCl5.5,40,5.5,4,672,52.42,0.78,digitized,334,253,9,368,30,4,Fig 5 gr5.jpg
+PMC4162492,mAb3,HCl5.5,40,5.5,5,840,48.33,0.78,digitized,400,274,9,368,30,4,Fig 5 gr5.jpg
+PMC4162492,mAb3,HCl5.5,40,5.5,6,1008,44.43,0.78,digitized,467,294,9,368,30,4,Fig 5 gr5.jpg
+PMC4162492,mAb3,HCl5.5,40,5.5,7,1176,41.5,0.78,digitized,533,309,9,368,30,4,Fig 5 gr5.jpg
+PMC4162492,mAb3,HCl5.5,40,5.5,8,1344,38.77,0.78,digitized,599,323,9,368,30,4,Fig 5 gr5.jpg
+PMC4162492,mAb4,Glu5.5,40,5.5,3,504,98.47,0.163,overlap,137,65,9,376,90,6,Fig 6 gr6.jpg
+PMC4162492,mAb4,Glu5.5,40,5.5,4,672,96.02,0.109,digitized,205,155,9,376,90,4,Fig 6 gr6.jpg
+PMC4162492,mAb4,Glu5.5,40,5.5,5,840,96.19,0.163,overlap,273,149,9,376,90,6,Fig 6 gr6.jpg
+PMC4162492,mAb4,Glu5.5,40,5.5,6,1008,95.15,0.163,overlap,341,187,9,376,90,6,Fig 6 gr6.jpg
+PMC4162492,mAb4,Glu5.5,40,5.5,7,1176,94.88,0.163,overlap,409,197,9,376,90,6,Fig 6 gr6.jpg
+PMC4162492,mAb4,Glu5.5,40,5.5,8,1344,94.36,0.163,overlap,477,216,9,376,90,6,Fig 6 gr6.jpg
+PMC4162492,mAb4,Glu5.5,40,5.5,9,1512,93.87,0.109,digitized,545,234,9,376,90,4,Fig 6 gr6.jpg
+PMC4162492,mAb4,Glu5.5,40,5.5,10,1680,93.51,0.163,overlap,613,247,9,376,90,6,Fig 6 gr6.jpg
+PMC4162492,mAb4,HCl5.5,40,5.5,3,504,98.5,0.163,overlap,137,64,9,376,90,6,Fig 6 gr6.jpg
+PMC4162492,mAb4,HCl5.5,40,5.5,4,672,96.62,0.109,digitized,205,133,9,376,90,4,Fig 6 gr6.jpg
+PMC4162492,mAb4,HCl5.5,40,5.5,5,840,96.27,0.163,overlap,273,146,9,376,90,6,Fig 6 gr6.jpg
+PMC4162492,mAb4,HCl5.5,40,5.5,6,1008,95.26,0.163,overlap,341,183,9,376,90,6,Fig 6 gr6.jpg
+PMC4162492,mAb4,HCl5.5,40,5.5,7,1176,94.96,0.163,overlap,409,194,9,376,90,6,Fig 6 gr6.jpg
+PMC4162492,mAb4,HCl5.5,40,5.5,8,1344,94.5,0.163,overlap,477,211,9,376,90,6,Fig 6 gr6.jpg
+PMC4162492,mAb4,HCl5.5,40,5.5,9,1512,94.06,0.109,digitized,545,227,9,376,90,4,Fig 6 gr6.jpg
+PMC4162492,mAb4,HCl5.5,40,5.5,10,1680,93.68,0.163,overlap,613,241,9,376,90,6,Fig 6 gr6.jpg
+PMC8224624,mAb1,His,40,6.0,0,0.5,96.24,0.342,digitized,74,106,84,142.5,90,2,Fig 4 A middle panel
+PMC8224624,mAb1,His,40,6.0,1,168,97.18,0.342,digitized,92,100.5,84,142.5,90,2,Fig 4 A middle panel
+PMC8224624,mAb1,His,40,6.0,2,336,97.09,0.342,digitized,111,101,84,142.5,90,2,Fig 4 A middle panel
+PMC8224624,mAb1,AS,37,7.4,0,0.5,97.61,0.342,digitized,139,98,84,142.5,90,2,Fig 4 A middle panel
+PMC8224624,mAb1,AS,37,7.4,1,168,98.38,0.342,digitized,158,93.5,84,142.5,90,2,Fig 4 A middle panel
+PMC8224624,mAb1,AS,37,7.4,2,336,98.29,0.342,digitized,177,94,84,142.5,90,2,Fig 4 A middle panel
+PMC8224624,mAb1,BSF,37,7.4,0,0.5,96.15,0.342,digitized,206,106.5,84,142.5,90,2,Fig 4 A middle panel
+PMC8224624,mAb1,BSF,37,7.4,1,168,96.92,0.342,digitized,224,102,84,142.5,90,2,Fig 4 A middle panel
+PMC8224624,mAb1,BSF,37,7.4,2,336,96.92,0.342,digitized,243,102,84,142.5,90,2,Fig 4 A middle panel
+PMC8224624,mAb1,HSF,37,7.4,0,0.5,97.01,0.342,digitized,272,101.5,84,142.5,90,2,Fig 4 A middle panel
+PMC8224624,mAb1,HSF,37,7.4,1,168,97.44,0.342,digitized,291,99,84,142.5,90,2,Fig 4 A middle panel
+PMC8224624,mAb1,HSF,37,7.4,2,336,97.61,0.342,digitized,310,98,84,142.5,90,2,Fig 4 A middle panel
+PMC8224624,mAb2,His,40,6.0,0,0.5,95.81,0.342,digitized,454,108.5,84,142.5,90,2,Fig 4 B middle panel
+PMC8224624,mAb2,His,40,6.0,1,168,96.92,0.342,digitized,474,102,84,142.5,90,2,Fig 4 B middle panel
+PMC8224624,mAb2,His,40,6.0,2,336,97.01,0.342,digitized,493,101.5,84,142.5,90,2,Fig 4 B middle panel
+PMC8224624,mAb2,AS,37,7.4,0,0.5,97.61,0.342,digitized,521,98,84,142.5,90,2,Fig 4 B middle panel
+PMC8224624,mAb2,AS,37,7.4,1,168,97.44,0.342,digitized,539,99,84,142.5,90,2,Fig 4 B middle panel
+PMC8224624,mAb2,AS,37,7.4,2,336,97.18,0.342,digitized,557,100.5,84,142.5,90,2,Fig 4 B middle panel
+PMC8224624,mAb2,BSF,37,7.4,0,0.5,95.73,0.342,digitized,587,109,84,142.5,90,2,Fig 4 B middle panel
+PMC8224624,mAb2,BSF,37,7.4,1,168,96.75,0.342,digitized,605,103,84,142.5,90,2,Fig 4 B middle panel
+PMC8224624,mAb2,BSF,37,7.4,2,336,96.92,0.342,digitized,623,102,84,142.5,90,2,Fig 4 B middle panel
+PMC8224624,mAb2,HSF,37,7.4,0,0.5,96.92,0.342,digitized,652,102,84,142.5,90,2,Fig 4 B middle panel
+PMC8224624,mAb2,HSF,37,7.4,1,168,97.01,0.342,digitized,671,101.5,84,142.5,90,2,Fig 4 B middle panel
+PMC8224624,mAb2,HSF,37,7.4,2,336,97.35,0.342,digitized,690,99.5,84,142.5,90,2,Fig 4 B middle panel

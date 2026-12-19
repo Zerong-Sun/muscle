@@ -1,0 +1,305 @@
+pmcid,material,arm,endpoint,value,unit,raw,reported_error,quality,locator
+PMC10710995,Trastuzumab,Control,relative_absorbance_550nm,0,relative,0 (± 0),0,reported,Table 2 r3 c2
+PMC10710995,Trastuzumab,Heat,relative_absorbance_550nm,0,relative,0 (± 0),0,reported,Table 2 r3 c3
+PMC10710995,Trastuzumab,Pneumatic,relative_absorbance_550nm,0,relative,0 (± 0),0,reported,Table 2 r3 c4
+PMC10710995,Trastuzumab,Control,relative_absorbance_410nm,0,relative,0 (± 0),0,reported,Table 2 r3 c5
+PMC10710995,Trastuzumab,Heat,relative_absorbance_410nm,0,relative,0 (± 0),0,reported,Table 2 r3 c6
+PMC10710995,Trastuzumab,Pneumatic,relative_absorbance_410nm,0.02,relative,0.02 (± 0.03),0.03,reported,Table 2 r3 c7
+PMC10710995,Trastuzumab,Control,relative_absorbance_340nm,0,relative,0 (± 0),0,reported,Table 2 r3 c8
+PMC10710995,Trastuzumab,Heat,relative_absorbance_340nm,0,relative,0 (± 0),0,reported,Table 2 r3 c9
+PMC10710995,Trastuzumab,Pneumatic,relative_absorbance_340nm,0.05,relative,0.05 (± 0.07),0.07,reported,Table 2 r3 c10
+PMC10710995,Atezolizumab,Control,relative_absorbance_550nm,0.01,relative,0.01 (± 0.02),0.02,reported,Table 2 r4 c2
+PMC10710995,Atezolizumab,Heat,relative_absorbance_550nm,0.07,relative,0.07 (± 0.1),0.1,reported,Table 2 r4 c3
+PMC10710995,Atezolizumab,Pneumatic,relative_absorbance_550nm,0,relative,0 (± 0),0,reported,Table 2 r4 c4
+PMC10710995,Atezolizumab,Control,relative_absorbance_410nm,0,relative,0 (± 0),0,reported,Table 2 r4 c5
+PMC10710995,Atezolizumab,Heat,relative_absorbance_410nm,0,relative,0 (± 0),0,reported,Table 2 r4 c6
+PMC10710995,Atezolizumab,Pneumatic,relative_absorbance_410nm,0,relative,0 (± 0),0,reported,Table 2 r4 c7
+PMC10710995,Atezolizumab,Control,relative_absorbance_340nm,0.08,relative,0.08 (± 0.11),0.11,reported,Table 2 r4 c8
+PMC10710995,Atezolizumab,Heat,relative_absorbance_340nm,0,relative,0 (± 0),0,reported,Table 2 r4 c9
+PMC10710995,Atezolizumab,Pneumatic,relative_absorbance_340nm,0,relative,0 (± 0),0,reported,Table 2 r4 c10
+PMC10710995,Avelumab,Control,relative_absorbance_550nm,0,relative,0 (± 0),0,reported,Table 2 r5 c2
+PMC10710995,Avelumab,Heat,relative_absorbance_550nm,0,relative,0 (± 0),0,reported,Table 2 r5 c3
+PMC10710995,Avelumab,Pneumatic,relative_absorbance_550nm,0,relative,0 (± 0),0,reported,Table 2 r5 c4
+PMC10710995,Avelumab,Control,relative_absorbance_410nm,0,relative,0 (± 0),0,reported,Table 2 r5 c5
+PMC10710995,Avelumab,Heat,relative_absorbance_410nm,0.16,relative,0.16 (± 0.23),0.23,reported,Table 2 r5 c6
+PMC10710995,Avelumab,Pneumatic,relative_absorbance_410nm,0,relative,0 (± 0),0,reported,Table 2 r5 c7
+PMC10710995,Avelumab,Control,relative_absorbance_340nm,0,relative,0 (± 0),0,reported,Table 2 r5 c8
+PMC10710995,Avelumab,Heat,relative_absorbance_340nm,0,relative,0 (± 0),0,reported,Table 2 r5 c9
+PMC10710995,Avelumab,Pneumatic,relative_absorbance_340nm,0.01,relative,0.01 (± 0.01),0.01,reported,Table 2 r5 c10
+PMC10710995,Bevacizumab,Control,relative_absorbance_550nm,0.01,relative,0.01 (± 0.01),0.01,reported,Table 2 r6 c2
+PMC10710995,Bevacizumab,Heat,relative_absorbance_550nm,0,relative,0 (± 0),0,reported,Table 2 r6 c3
+PMC10710995,Bevacizumab,Pneumatic,relative_absorbance_550nm,0.01,relative,0.01 (± 0.01),0.01,reported,Table 2 r6 c4
+PMC10710995,Bevacizumab,Control,relative_absorbance_410nm,0.01,relative,0.01 (± 0.01),0.01,reported,Table 2 r6 c5
+PMC10710995,Bevacizumab,Heat,relative_absorbance_410nm,0,relative,0 (± 0),0,reported,Table 2 r6 c6
+PMC10710995,Bevacizumab,Pneumatic,relative_absorbance_410nm,0.02,relative,0.02 (± 0.01),0.01,reported,Table 2 r6 c7
+PMC10710995,Bevacizumab,Control,relative_absorbance_340nm,0.02,relative,0.02 (± 0.03),0.03,reported,Table 2 r6 c8
+PMC10710995,Bevacizumab,Heat,relative_absorbance_340nm,0,relative,0 (± 0),0,reported,Table 2 r6 c9
+PMC10710995,Bevacizumab,Pneumatic,relative_absorbance_340nm,0.05,relative,0.05 (± 0.04),0.04,reported,Table 2 r6 c10
+PMC10710995,Cetuximab,Control,relative_absorbance_550nm,0,relative,0 (± 0),0,reported,Table 2 r7 c2
+PMC10710995,Cetuximab,Heat,relative_absorbance_550nm,0,relative,0 (± 0),0,reported,Table 2 r7 c3
+PMC10710995,Cetuximab,Pneumatic,relative_absorbance_550nm,0.28,relative,0.28 (± 0.39),0.39,reported,Table 2 r7 c4
+PMC10710995,Cetuximab,Control,relative_absorbance_410nm,0,relative,0 (± 0),0,reported,Table 2 r7 c5
+PMC10710995,Cetuximab,Heat,relative_absorbance_410nm,0,relative,0 (± 0),0,reported,Table 2 r7 c6
+PMC10710995,Cetuximab,Pneumatic,relative_absorbance_410nm,0.03,relative,0.03 (± 0.05),0.05,reported,Table 2 r7 c7
+PMC10710995,Cetuximab,Control,relative_absorbance_340nm,0,relative,0 (± 0),0,reported,Table 2 r7 c8
+PMC10710995,Cetuximab,Heat,relative_absorbance_340nm,0,relative,0 (± 0),0,reported,Table 2 r7 c9
+PMC10710995,Cetuximab,Pneumatic,relative_absorbance_340nm,0.46,relative,0.46 (± 0.65),0.65,reported,Table 2 r7 c10
+PMC10710995,Durvalumab,Control,relative_absorbance_550nm,0,relative,0 (± 0),0,reported,Table 2 r8 c2
+PMC10710995,Durvalumab,Heat,relative_absorbance_550nm,0,relative,0 (± 0),0,reported,Table 2 r8 c3
+PMC10710995,Durvalumab,Pneumatic,relative_absorbance_550nm,0,relative,0 (± 0),0,reported,Table 2 r8 c4
+PMC10710995,Durvalumab,Control,relative_absorbance_410nm,0,relative,0 (± 0),0,reported,Table 2 r8 c5
+PMC10710995,Durvalumab,Heat,relative_absorbance_410nm,0,relative,0 (± 0),0,reported,Table 2 r8 c6
+PMC10710995,Durvalumab,Pneumatic,relative_absorbance_410nm,0,relative,0 (± 0),0,reported,Table 2 r8 c7
+PMC10710995,Durvalumab,Control,relative_absorbance_340nm,0.06,relative,0.06 (± 0.08),0.08,reported,Table 2 r8 c8
+PMC10710995,Durvalumab,Heat,relative_absorbance_340nm,0,relative,0 (± 0),0,reported,Table 2 r8 c9
+PMC10710995,Durvalumab,Pneumatic,relative_absorbance_340nm,0,relative,0 (± 0),0,reported,Table 2 r8 c10
+PMC10710995,Nivolumab,Control,relative_absorbance_550nm,0,relative,0 (± 0),0,reported,Table 2 r9 c2
+PMC10710995,Nivolumab,Heat,relative_absorbance_550nm,0,relative,0 (± 0),0,reported,Table 2 r9 c3
+PMC10710995,Nivolumab,Pneumatic,relative_absorbance_550nm,0,relative,0 (± 0),0,reported,Table 2 r9 c4
+PMC10710995,Nivolumab,Control,relative_absorbance_410nm,0,relative,0 (± 0),0,reported,Table 2 r9 c5
+PMC10710995,Nivolumab,Heat,relative_absorbance_410nm,0,relative,0 (± 0),0,reported,Table 2 r9 c6
+PMC10710995,Nivolumab,Pneumatic,relative_absorbance_410nm,0,relative,0 (± 0),0,reported,Table 2 r9 c7
+PMC10710995,Nivolumab,Control,relative_absorbance_340nm,0,relative,0 (± 0),0,reported,Table 2 r9 c8
+PMC10710995,Nivolumab,Heat,relative_absorbance_340nm,0,relative,0 (± 0),0,reported,Table 2 r9 c9
+PMC10710995,Nivolumab,Pneumatic,relative_absorbance_340nm,0,relative,0 (± 0),0,reported,Table 2 r9 c10
+PMC10710995,Panitumumab,Control,relative_absorbance_550nm,0.01,relative,0.01 (± 0.02),0.02,reported,Table 2 r10 c2
+PMC10710995,Panitumumab,Heat,relative_absorbance_550nm,0,relative,0 (± 0),0,reported,Table 2 r10 c3
+PMC10710995,Panitumumab,Pneumatic,relative_absorbance_550nm,0.01,relative,0.01 (± 0.01),0.01,reported,Table 2 r10 c4
+PMC10710995,Panitumumab,Control,relative_absorbance_410nm,0,relative,0 (± 0),0,reported,Table 2 r10 c5
+PMC10710995,Panitumumab,Heat,relative_absorbance_410nm,0,relative,0 (± 0),0,reported,Table 2 r10 c6
+PMC10710995,Panitumumab,Pneumatic,relative_absorbance_410nm,0.01,relative,0.01 (± 0.01),0.01,reported,Table 2 r10 c7
+PMC10710995,Panitumumab,Control,relative_absorbance_340nm,0.05,relative,0.05 (± 0.06),0.06,reported,Table 2 r10 c8
+PMC10710995,Panitumumab,Heat,relative_absorbance_340nm,0,relative,0 (± 0),0,reported,Table 2 r10 c9
+PMC10710995,Panitumumab,Pneumatic,relative_absorbance_340nm,0.01,relative,0.01 (± 0.01),0.01,reported,Table 2 r10 c10
+PMC10710995,Pembrolizumab,Control,relative_absorbance_550nm,0.01,relative,0.01 (± 0.01),0.01,reported,Table 2 r11 c2
+PMC10710995,Pembrolizumab,Heat,relative_absorbance_550nm,0,relative,0 (± 0),0,reported,Table 2 r11 c3
+PMC10710995,Pembrolizumab,Pneumatic,relative_absorbance_550nm,0.01,relative,0.01 (± 0.01),0.01,reported,Table 2 r11 c4
+PMC10710995,Pembrolizumab,Control,relative_absorbance_410nm,0.01,relative,0.01 (± 0.01),0.01,reported,Table 2 r11 c5
+PMC10710995,Pembrolizumab,Heat,relative_absorbance_410nm,0.76,relative,0.76 (± 1.07),1.07,reported,Table 2 r11 c6
+PMC10710995,Pembrolizumab,Pneumatic,relative_absorbance_410nm,0.01,relative,0.01 (± 0.02),0.02,reported,Table 2 r11 c7
+PMC10710995,Pembrolizumab,Control,relative_absorbance_340nm,0.01,relative,0.01 (± 0.01),0.01,reported,Table 2 r11 c8
+PMC10710995,Pembrolizumab,Heat,relative_absorbance_340nm,0,relative,0 (± 0),0,reported,Table 2 r11 c9
+PMC10710995,Pembrolizumab,Pneumatic,relative_absorbance_340nm,0.02,relative,0.02 (± 0.02),0.02,reported,Table 2 r11 c10
+PMC10710995,Pertuzumab,Control,relative_absorbance_550nm,0,relative,0 (± 0),0,reported,Table 2 r12 c2
+PMC10710995,Pertuzumab,Heat,relative_absorbance_550nm,0.05,relative,0.05 (± 0.08),0.08,reported,Table 2 r12 c3
+PMC10710995,Pertuzumab,Pneumatic,relative_absorbance_550nm,0,relative,0 (± 0),0,reported,Table 2 r12 c4
+PMC10710995,Pertuzumab,Control,relative_absorbance_410nm,0,relative,0 (± 0),0,reported,Table 2 r12 c5
+PMC10710995,Pertuzumab,Heat,relative_absorbance_410nm,0.07,relative,0.07 (± 0.1),0.1,reported,Table 2 r12 c6
+PMC10710995,Pertuzumab,Pneumatic,relative_absorbance_410nm,0,relative,0 (± 0),0,reported,Table 2 r12 c7
+PMC10710995,Pertuzumab,Control,relative_absorbance_340nm,0.03,relative,0.03 (± 0.04),0.04,reported,Table 2 r12 c8
+PMC10710995,Pertuzumab,Heat,relative_absorbance_340nm,0.12,relative,0.12 (± 0.17),0.17,reported,Table 2 r12 c9
+PMC10710995,Pertuzumab,Pneumatic,relative_absorbance_340nm,0,relative,0 (± 0),0,reported,Table 2 r12 c10
+PMC10710995,Atezolizumab,Control,particles_ge_10um,2680,count,2680,141,reported,Table 3 r7-8 c2
+PMC10710995,Atezolizumab,Heat,particles_ge_10um,27963,count,"27,963",528,reported,Table 3 r7-8 c3
+PMC10710995,Atezolizumab,Pneumatic,particles_ge_10um,634,count,634,52,reported,Table 3 r7-8 c4
+PMC10710995,Atezolizumab,Control,particles_ge_25um,58,count,58,25,reported,Table 3 r7-8 c5
+PMC10710995,Atezolizumab,Heat,particles_ge_25um,223,count,223,40,reported,Table 3 r7-8 c6
+PMC10710995,Atezolizumab,Pneumatic,particles_ge_25um,45,count,45,40,reported,Table 3 r7-8 c7
+PMC10710995,Avelumab,Control,particles_ge_10um,1814,count,1814,103,reported,Table 3 r13-14 c2
+PMC10710995,Avelumab,Heat,particles_ge_10um,,count,NA,,not_available,Table 3 r13-14 c3
+PMC10710995,Avelumab,Pneumatic,particles_ge_10um,526,count,526,27,reported,Table 3 r13-14 c4
+PMC10710995,Avelumab,Control,particles_ge_25um,21,count,21,20,reported,Table 3 r13-14 c5
+PMC10710995,Avelumab,Heat,particles_ge_25um,,count,NA,,not_available,Table 3 r13-14 c6
+PMC10710995,Avelumab,Pneumatic,particles_ge_25um,8,count,8,6,reported,Table 3 r13-14 c7
+PMC10710995,Bevacizumab,Control,particles_ge_10um,2493,count,2493,88,reported,Table 3 r19-20 c2
+PMC10710995,Bevacizumab,Heat,particles_ge_10um,2206,count,2206,64,reported,Table 3 r19-20 c3
+PMC10710995,Bevacizumab,Pneumatic,particles_ge_10um,844,count,844,64,reported,Table 3 r19-20 c4
+PMC10710995,Bevacizumab,Control,particles_ge_25um,26,count,26,13,reported,Table 3 r19-20 c5
+PMC10710995,Bevacizumab,Heat,particles_ge_25um,38,count,38,9,reported,Table 3 r19-20 c6
+PMC10710995,Bevacizumab,Pneumatic,particles_ge_25um,63,count,63,53,reported,Table 3 r19-20 c7
+PMC10710995,Cetuximab,Control,particles_ge_10um,2165,count,2165,198,reported,Table 3 r25-26 c2
+PMC10710995,Cetuximab,Heat,particles_ge_10um,1859,count,1859,131,reported,Table 3 r25-26 c3
+PMC10710995,Cetuximab,Pneumatic,particles_ge_10um,4563,count,4563,121,reported,Table 3 r25-26 c4
+PMC10710995,Cetuximab,Control,particles_ge_25um,43,count,43,2,reported,Table 3 r25-26 c5
+PMC10710995,Cetuximab,Heat,particles_ge_25um,41,count,41,12,reported,Table 3 r25-26 c6
+PMC10710995,Cetuximab,Pneumatic,particles_ge_25um,64,count,64,8,reported,Table 3 r25-26 c7
+PMC10710995,Durvalumab,Control,particles_ge_10um,688,count,688,73,reported,Table 3 r31-32 c2
+PMC10710995,Durvalumab,Heat,particles_ge_10um,2888,count,2888,1083,reported,Table 3 r31-32 c3
+PMC10710995,Durvalumab,Pneumatic,particles_ge_10um,1923,count,1923,676,reported,Table 3 r31-32 c4
+PMC10710995,Durvalumab,Control,particles_ge_25um,4,count,4,5,reported,Table 3 r31-32 c5
+PMC10710995,Durvalumab,Heat,particles_ge_25um,93,count,93,91,reported,Table 3 r31-32 c6
+PMC10710995,Durvalumab,Pneumatic,particles_ge_25um,11,count,11,13,reported,Table 3 r31-32 c7
+PMC10710995,Nivolumab,Control,particles_ge_10um,4393,count,4393,137,reported,Table 3 r37-38 c2
+PMC10710995,Nivolumab,Heat,particles_ge_10um,4080,count,4080,281,reported,Table 3 r37-38 c3
+PMC10710995,Nivolumab,Pneumatic,particles_ge_10um,1760,count,1760,121,reported,Table 3 r37-38 c4
+PMC10710995,Nivolumab,Control,particles_ge_25um,23,count,23,18,reported,Table 3 r37-38 c5
+PMC10710995,Nivolumab,Heat,particles_ge_25um,156,count,156,41,reported,Table 3 r37-38 c6
+PMC10710995,Nivolumab,Pneumatic,particles_ge_25um,15,count,15,9,reported,Table 3 r37-38 c7
+PMC10710995,Panitumumab,Control,particles_ge_10um,4131,count,4131,258,reported,Table 3 r43-44 c2
+PMC10710995,Panitumumab,Heat,particles_ge_10um,4960,count,4960,177,reported,Table 3 r43-44 c3
+PMC10710995,Panitumumab,Pneumatic,particles_ge_10um,2858,count,2858,256,reported,Table 3 r43-44 c4
+PMC10710995,Panitumumab,Control,particles_ge_25um,163,count,163,37,reported,Table 3 r43-44 c5
+PMC10710995,Panitumumab,Heat,particles_ge_25um,481,count,481,56,reported,Table 3 r43-44 c6
+PMC10710995,Panitumumab,Pneumatic,particles_ge_25um,253,count,253,125,reported,Table 3 r43-44 c7
+PMC10710995,Pembrolizumab,Control,particles_ge_10um,1888,count,1888,2303,reported,Table 3 r49-50 c2
+PMC10710995,Pembrolizumab,Heat,particles_ge_10um,11411,count,"11,411",4470,reported,Table 3 r49-50 c3
+PMC10710995,Pembrolizumab,Pneumatic,particles_ge_10um,658,count,658,163,reported,Table 3 r49-50 c4
+PMC10710995,Pembrolizumab,Control,particles_ge_25um,39,count,39,48,reported,Table 3 r49-50 c5
+PMC10710995,Pembrolizumab,Heat,particles_ge_25um,228,count,228,133,reported,Table 3 r49-50 c6
+PMC10710995,Pembrolizumab,Pneumatic,particles_ge_25um,20,count,20,11,reported,Table 3 r49-50 c7
+PMC10710995,Pertuzumab,Control,particles_ge_10um,975,count,975,45,reported,Table 3 r55-56 c2
+PMC10710995,Pertuzumab,Heat,particles_ge_10um,15633,count,"15,633",6576,reported,Table 3 r55-56 c3
+PMC10710995,Pertuzumab,Pneumatic,particles_ge_10um,1586,count,1586,164,reported,Table 3 r55-56 c4
+PMC10710995,Pertuzumab,Control,particles_ge_25um,74,count,74,14,reported,Table 3 r55-56 c5
+PMC10710995,Pertuzumab,Heat,particles_ge_25um,565,count,565,157,reported,Table 3 r55-56 c6
+PMC10710995,Pertuzumab,Pneumatic,particles_ge_25um,61,count,61,47,reported,Table 3 r55-56 c7
+PMC10710995,Trastuzumab,Control,particles_ge_10um,1190,count,1190,124,reported,Table 3 r61-62 c2
+PMC10710995,Trastuzumab,Heat,particles_ge_10um,12965,count,"12,965",2974,reported,Table 3 r61-62 c3
+PMC10710995,Trastuzumab,Pneumatic,particles_ge_10um,739,count,739,149,reported,Table 3 r61-62 c4
+PMC10710995,Trastuzumab,Control,particles_ge_25um,13,count,13,6,reported,Table 3 r61-62 c5
+PMC10710995,Trastuzumab,Heat,particles_ge_25um,414,count,414,94,reported,Table 3 r61-62 c6
+PMC10710995,Trastuzumab,Pneumatic,particles_ge_25um,32,count,32,21,reported,Table 3 r61-62 c7
+PMC12406249,221TGA,BCM,Tm,66.8,°C,66.8,0.13,reported,Table 1 r3 c2-3
+PMC12406249,221TGA,65 °C,aggregation_k,0.0349,min^-1,0.0349,0.0005,reported,Table 1 r3 c8-9
+PMC12406249,221TGA,65 °C,initial_rate,0.0344,min^-1,0.0344,,reported,Table 1 r3 c11
+PMC12406249,222TGA,BCM,Tm,67.6,°C,67.6,0.11,reported,Table 1 r4 c2-3
+PMC12406249,222TGA,65 °C,aggregation_k,0.038,min^-1,0.038,0.001,reported,Table 1 r4 c8-9
+PMC12406249,222TGA,65 °C,initial_rate,0.0376,min^-1,0.0376,,reported,Table 1 r4 c11
+PMC12406249,223TGA,BCM,Tm,70.2,°C,70.2,0.15,reported,Table 1 r5 c2-3
+PMC12406249,223TGA,65 °C,aggregation_k,0.039,min^-1,0.039,0.001,reported,Table 1 r5 c8-9
+PMC12406249,223TGA,65 °C,initial_rate,0.0378,min^-1,0.0378,,reported,Table 1 r5 c11
+PMC12406249,224TGA,BCM,Tm,70.5,°C,70.5,0.09,reported,Table 1 r6 c2-3
+PMC12406249,224TGA,65 °C,aggregation_k,0.040,min^-1,0.040,0.001,reported,Table 1 r6 c8-9
+PMC12406249,224TGA,65 °C,initial_rate,0.0389,min^-1,0.0389,,reported,Table 1 r6 c11
+PMC12406249,225TGA,BCM,Tm,69.7,°C,69.7,0.09,reported,Table 1 r7 c2-3
+PMC12406249,225TGA,65 °C,aggregation_k,0.0399,min^-1,0.0399,0.0014,reported,Table 1 r7 c8-9
+PMC12406249,225TGA,65 °C,initial_rate,0.0377,min^-1,0.0377,,reported,Table 1 r7 c11
+PMC12406249,226TGA,BCM,Tm,69.5,°C,69.5,0.1,reported,Table 1 r8 c2-3
+PMC12406249,226TGA,65 °C,aggregation_k,0.0384,min^-1,0.0384,0.0016,reported,Table 1 r8 c8-9
+PMC12406249,226TGA,65 °C,initial_rate,0.0366,min^-1,0.0366,,reported,Table 1 r8 c11
+PMC12406249,227TGA,BCM,Tm,69.6,°C,69.6,0.08,reported,Table 1 r9 c2-3
+PMC12406249,227TGA,65 °C,aggregation_k,0.0347,min^-1,0.0347,0.0007,reported,Table 1 r9 c8-9
+PMC12406249,227TGA,65 °C,initial_rate,0.0338,min^-1,0.0338,,reported,Table 1 r9 c11
+PMC12406249,228TGA,BCM,Tm,70.0,°C,70.0,0.16,reported,Table 1 r10 c2-3
+PMC12406249,228TGA,65 °C,aggregation_k,0.0363,min^-1,0.0363,0.0006,reported,Table 1 r10 c8-9
+PMC12406249,228TGA,65 °C,initial_rate,0.0356,min^-1,0.0356,,reported,Table 1 r10 c11
+PMC12406249,WT,BCM,Tm,69.0,°C,69.0,0.24,reported,Table 1 r11 c2-3
+PMC12406249,WT,65 °C,aggregation_k,0.0406,min^-1,0.0406,0.0007,reported,Table 1 r11 c8-9
+PMC12406249,WT,65 °C,initial_rate,0.0396,min^-1,0.0396,,reported,Table 1 r11 c11
+PMC10519368,mAb-X,2sY,relative_sulfation_Trypsin,16.6,%,16.6,,reported,Table 1 r2 c3
+PMC10519368,mAb-X,1sY,relative_sulfation_Trypsin,8.9,%,8.9,,reported,Table 1 r2 c4
+PMC10519368,mAb-X,0sY,relative_sulfation_Trypsin,,%,ND,,ND,Table 1 r2 c5
+PMC10519368,mAb-X,2sY,relative_sulfation_Chymotrypsin,29.8,%,29.8,,reported,Table 1 r3 c3
+PMC10519368,mAb-X,1sY,relative_sulfation_Chymotrypsin,19.8,%,19.8,,reported,Table 1 r3 c4
+PMC10519368,mAb-X,0sY,relative_sulfation_Chymotrypsin,,%,ND,,ND,Table 1 r3 c5
+PMC10519368,mAb-X,2sY,relative_sulfation_AspN,28.6,%,28.6,,reported,Table 1 r4 c3
+PMC10519368,mAb-X,1sY,relative_sulfation_AspN,16.4,%,16.4,,reported,Table 1 r4 c4
+PMC10519368,mAb-X,0sY,relative_sulfation_AspN,,%,ND,,ND,Table 1 r4 c5
+PMC8523659,Z18,scan,Tm,58.6,°C,58.6 ± 0.1,0.1,reported,Table 1 r2 c2
+PMC8523659,Z18,SPR,KD,3.34e-7,M,3.34 × 10–7,,conflict,Table 1 r2 c5
+PMC8523659,Z18-V2L,scan,Tm,57.8,°C,57.8 ± 0.4,0.4,reported,Table 1 r3 c2
+PMC8523659,Z18-V2L,SPR,KD,3.66e-7,M,3.66 × 10–7,,reported,Table 1 r3 c5
+PMC8523659,Z18-G32D,scan,Tm,57.8,°C,57.8 ± 0.4,0.4,reported,Table 1 r4 c2
+PMC8523659,Z18-G32D,SPR,KD,1.72e-7,M,1.72 × 10–7,,reported,Table 1 r4 c5
+PMC8523659,Z18-R50L,scan,Tm,60.9,°C,60.9 ± 0.4,0.4,reported,Table 1 r5 c2
+PMC8523659,Z18-R50L,SPR,KD,4.12e-7,M,4.12 × 10–7,,reported,Table 1 r5 c5
+PMC8523659,Z18-I56V,scan,Tm,55.1,°C,55.1 ± 0.4,0.4,reported,Table 1 r6 c2
+PMC8523659,Z18-I56V,SPR,KD,2.96e-7,M,2.96 × 10–7,,reported,Table 1 r6 c5
+PMC8523659,Z18-T61L,scan,Tm,55.5,°C,55.5 ± 0.7,0.7,reported,Table 1 r7 c2
+PMC8523659,Z18-T61L,SPR,KD,8.63e-9,M,8.63 × 10–9,,reported,Table 1 r7 c5
+PMC8523659,Z18-G78A,scan,Tm,66.8,°C,66.8 ± 0.3,0.3,reported,Table 1 r8 c2
+PMC8523659,Z18-G78A,SPR,KD,7.11e-6,M,7.11 × 10–6,,reported,Table 1 r8 c5
+PMC8523659,Z18-N85S,scan,Tm,56.2,°C,56.2 ± 0.9,0.9,reported,Table 1 r9 c2
+PMC8523659,Z18-N85S,SPR,KD,3.44e-7,M,3.44 × 10–7,,reported,Table 1 r9 c5
+PMC8523659,Z18-Y114F,scan,Tm,57.8,°C,57.8 ± 0.8,0.8,reported,Table 1 r10 c2
+PMC8523659,Z18-Y114F,SPR,KD,1.29e-8,M,1.29 × 10–8,,reported,Table 1 r10 c5
+PMC8523659,Z18-S133R,scan,Tm,59.2,°C,59.2 ± 0.6,0.6,reported,Table 1 r11 c2
+PMC8523659,Z18-S133R,SPR,KD,6.72e-8,M,6.72 × 10–8,,reported,Table 1 r11 c5
+PMC8523659,Z18-R50L/G78A/S133R,scan,Tm,70.9,°C,70.9 ± 0.1,0.1,reported,Table 1 r12 c2
+PMC8523659,Z18-R50L/G78A/S133R,SPR,KD,4.47e-7,M,4.47 × 10–7,,reported,Table 1 r12 c5
+PMC8523659,Z18-G32D/R50L/G78A/S133R,scan,Tm,70.6,°C,70.6 ± 0.2,0.2,reported,Table 1 r13 c2
+PMC8523659,Z18-G32D/R50L/G78A/S133R,SPR,KD,7.97e-7,M,7.97 × 10–7,,reported,Table 1 r13 c5
+PMC8523659,Z26,scan,Tm,64.8,°C,64.8 ± 0.4,0.4,reported,Table 1 r14 c2
+PMC8523659,Z26,SPR,KD,5.40e-10,M,5.40 × 10–10,,reported,Table 1 r14 c5
+PMC4162492,mAb1,both formulations,time_zero_monomer,99.0,%,99.0,,reported,Fig 4 caption
+PMC4162492,mAb3,both formulations,time_zero_monomer,99.1,%,99.1,,reported,Fig 5 caption
+PMC4162492,mAb4,both formulations,time_zero_monomer,98.9,%,98.9,,reported,Fig 6 caption
+PMC5064455,ubiquitin,0Fru,pressure_midpoint,5.27,kbar,5.27,,reported_fit,Fig 4 caption
+PMC5064455,ubiquitin,1Fru,pressure_midpoint,5.01,kbar,5.01,,reported_fit,Fig 4 caption
+PMC5064455,ubiquitin,2Fru,pressure_midpoint,5.15,kbar,5.15,,reported_fit,Fig 4 caption
+PMC5064455,ubiquitin,3Fru,pressure_midpoint,5.03,kbar,5.03,,reported_fit,Fig 4 caption
+PMC5064455,ubiquitin,4Fru,pressure_midpoint,4.97,kbar,4.97,,reported_fit,Fig 4 caption
+PMC5064455,ubiquitin,5Fru,pressure_midpoint,4.85,kbar,4.85,,reported_fit,Fig 4 caption
+PMC5302320,β-Lg,no salt,DD_400MPa,80.1,%,80.1% ± 0.77%,0.77,definition_review,"Fig 1 results, body p[8]"
+PMC5302320,β-Lg,1 M CaCl2,DD_400MPa,93.4,%,93.4% ± 0.89%,0.89,definition_review,"Fig 1 results, body p[8]"
+PMC10764553,LQBG8,75 °C,half_life,45,min,45,,reported,"Fig 3C results, body p[25]"
+PMC10894483,wt–TLL,50 °C 12 h,residual_activity,44,% of initial,44,,reported,"Fig 4b results, body p[22]"
+PMC10894483,M11,50 °C 12 h,residual_activity,65,% of initial,65,,reported,"Fig 4b results, body p[22]"
+PMC10894483,M11,DSF,delta_tm,10.53,°C,10.53,,reported,"Fig 4a results, body p[20]"
+PMC10894483,M21,50 °C 12 h,residual_activity,54,% of initial,54,,reported,"Fig 4b results, body p[22]"
+PMC10894483,M21,DSF,delta_tm,6.01,°C,6.01,,reported,"Fig 4a results, body p[20]"
+PMC10894483,M01,50 °C 12 h,residual_activity,30,% of initial,30,,reported,"Fig 4b results, body p[22]"
+PMC10894483,M01,DSF,delta_tm,-2.88,°C,-2.88,,reported,"Fig 4a results, body p[20]"
+PMC10894483,M10,50 °C 12 h,residual_activity,27,% of initial,27,,reported,"Fig 4b results, body p[22]"
+PMC10894483,M10,DSF,delta_tm,-2.98,°C,-2.98,,reported,"Fig 4a results, body p[20]"
+PMC10894483,M12,50 °C 12 h,residual_activity,20,% of initial,20,,reported,"Fig 4b results, body p[22]"
+PMC10894483,M12,DSF,delta_tm,-3.37,°C,-3.37,,reported,"Fig 4a results, body p[20]"
+PMC9291693,Mab 1,C6N30,PS-SINS shift,19.9,pwl shift,19.9,,image_table,Table 2 body r1 C6N30
+PMC9291693,Mab 1,H6N30,PS-SINS shift,16.3,pwl shift,16.3,,image_table,Table 2 body r1 H6N30
+PMC9291693,Mab 1,PBS,PS-SINS shift,19.7,pwl shift,19.7,,image_table,Table 2 body r1 PBS
+PMC9291693,Mab 1a,C6N30,PS-SINS shift,28.4,pwl shift,28.4,,image_table,Table 2 body r2 C6N30
+PMC9291693,Mab 1a,H6N30,PS-SINS shift,20.5,pwl shift,20.5,,image_table,Table 2 body r2 H6N30
+PMC9291693,Mab 1a,PBS,PS-SINS shift,26.6,pwl shift,26.6,,image_table,Table 2 body r2 PBS
+PMC9291693,Mab 1b,C6N30,PS-SINS shift,3,pwl shift,3,,image_table,Table 2 body r3 C6N30
+PMC9291693,Mab 1b,H6N30,PS-SINS shift,23.8,pwl shift,23.8,,image_table,Table 2 body r3 H6N30
+PMC9291693,Mab 1b,PBS,PS-SINS shift,0.5,pwl shift,0.5,,image_table,Table 2 body r3 PBS
+PMC9291693,Mab 1c,C6N30,PS-SINS shift,13.5,pwl shift,13.5,,image_table,Table 2 body r4 C6N30
+PMC9291693,Mab 1c,H6N30,PS-SINS shift,18.8,pwl shift,18.8,,image_table,Table 2 body r4 H6N30
+PMC9291693,Mab 1c,PBS,PS-SINS shift,3.4,pwl shift,3.4,,image_table,Table 2 body r4 PBS
+PMC9291693,Mab 2,C6N30,PS-SINS shift,26,pwl shift,26,,image_table,Table 2 body r5 C6N30
+PMC9291693,Mab 2,H6N30,PS-SINS shift,12.9,pwl shift,12.9,,image_table,Table 2 body r5 H6N30
+PMC9291693,Mab 2,PBS,PS-SINS shift,10.5,pwl shift,10.5,,image_table,Table 2 body r5 PBS
+PMC9291693,Mab 2a,C6N30,PS-SINS shift,24,pwl shift,24,,image_table,Table 2 body r6 C6N30
+PMC9291693,Mab 2a,H6N30,PS-SINS shift,11.0,pwl shift,11.0,,image_table,Table 2 body r6 H6N30
+PMC9291693,Mab 2a,PBS,PS-SINS shift,6.4,pwl shift,6.4,,image_table,Table 2 body r6 PBS
+PMC9291693,Mab 2b,C6N30,PS-SINS shift,17,pwl shift,17,,image_table,Table 2 body r7 C6N30
+PMC9291693,Mab 2b,H6N30,PS-SINS shift,7.5,pwl shift,7.5,,image_table,Table 2 body r7 H6N30
+PMC9291693,Mab 2b,PBS,PS-SINS shift,5,pwl shift,5,,image_table,Table 2 body r7 PBS
+PMC9291693,Mab 2c,C6N30,PS-SINS shift,0,pwl shift,0,,image_table,Table 2 body r8 C6N30
+PMC9291693,Mab 2c,H6N30,PS-SINS shift,0.1,pwl shift,0.1,,image_table,Table 2 body r8 H6N30
+PMC9291693,Mab 2c,PBS,PS-SINS shift,5,pwl shift,5,,image_table,Table 2 body r8 PBS
+PMC9291693,Mab 2d,C6N30,PS-SINS shift,24,pwl shift,24,,image_table,Table 2 body r9 C6N30
+PMC9291693,Mab 2d,H6N30,PS-SINS shift,12.1,pwl shift,12.1,,image_table,Table 2 body r9 H6N30
+PMC9291693,Mab 2d,PBS,PS-SINS shift,9,pwl shift,9,,image_table,Table 2 body r9 PBS
+PMC9291693,Mab 3,C6N30,PS-SINS shift,1.4,pwl shift,1.4,,image_table,Table 2 body r10 C6N30
+PMC9291693,Mab 3,H6N30,PS-SINS shift,0.8,pwl shift,0.8,,image_table,Table 2 body r10 H6N30
+PMC9291693,Mab 3,PBS,PS-SINS shift,0.5,pwl shift,0.5,,image_table,Table 2 body r10 PBS
+PMC9291693,Mab 4,C6N30,PS-SINS shift,0.8,pwl shift,0.8,,image_table,Table 2 body r11 C6N30
+PMC9291693,Mab 4,H6N30,PS-SINS shift,5.5,pwl shift,5.5,,image_table,Table 2 body r11 H6N30
+PMC9291693,Mab 4,PBS,PS-SINS shift,0.4,pwl shift,0.4,,image_table,Table 2 body r11 PBS
+PMC9291693,Mab 5,C6N30,PS-SINS shift,1.1,pwl shift,1.1,,image_table,Table 2 body r12 C6N30
+PMC9291693,Mab 5,H6N30,PS-SINS shift,2,pwl shift,2,,image_table,Table 2 body r12 H6N30
+PMC9291693,Mab 5,PBS,PS-SINS shift,0.6,pwl shift,0.6,,image_table,Table 2 body r12 PBS
+PMC9291693,Mab 6,C6N30,PS-SINS shift,0.7,pwl shift,0.7,,image_table,Table 2 body r13 C6N30
+PMC9291693,Mab 6,H6N30,PS-SINS shift,-3.6,pwl shift,-3.6,,image_table,Table 2 body r13 H6N30
+PMC9291693,Mab 6,PBS,PS-SINS shift,0.5,pwl shift,0.5,,image_table,Table 2 body r13 PBS
+PMC9291693,Mab 7,C6N30,PS-SINS shift,0.7,pwl shift,0.7,,image_table,Table 2 body r14 C6N30
+PMC9291693,Mab 7,H6N30,PS-SINS shift,-2.7,pwl shift,-2.7,,image_table,Table 2 body r14 H6N30
+PMC9291693,Mab 7,PBS,PS-SINS shift,0.6,pwl shift,0.6,,image_table,Table 2 body r14 PBS
+PMC9291693,Mab 8,C6N30,PS-SINS shift,1.3,pwl shift,1.3,,image_table,Table 2 body r15 C6N30
+PMC9291693,Mab 8,H6N30,PS-SINS shift,0.3,pwl shift,0.3,,image_table,Table 2 body r15 H6N30
+PMC9291693,Mab 8,PBS,PS-SINS shift,0.8,pwl shift,0.8,,image_table,Table 2 body r15 PBS
+PMC9291693,Mab 9,C6N30,PS-SINS shift,0.5,pwl shift,0.5,,image_table,Table 2 body r16 C6N30
+PMC9291693,Mab 9,H6N30,PS-SINS shift,-3.5,pwl shift,-3.5,,image_table,Table 2 body r16 H6N30
+PMC9291693,Mab 9,PBS,PS-SINS shift,0.5,pwl shift,0.5,,image_table,Table 2 body r16 PBS
+PMC9291693,Mab 13,C6N30,PS-SINS shift,14.3,pwl shift,14.3,,image_table,Table 2 body r17 C6N30
+PMC9291693,Mab 13,H6N30,PS-SINS shift,13.5,pwl shift,13.5,,image_table,Table 2 body r17 H6N30
+PMC9291693,Mab 13,PBS,PS-SINS shift,6.2,pwl shift,6.2,,image_table,Table 2 body r17 PBS
+PMC9291693,Mab 14,C6N30,PS-SINS shift,12,pwl shift,12,,image_table,Table 2 body r18 C6N30
+PMC9291693,Mab 14,H6N30,PS-SINS shift,12.2,pwl shift,12.2,,image_table,Table 2 body r18 H6N30
+PMC9291693,Mab 14,PBS,PS-SINS shift,5.6,pwl shift,5.6,,image_table,Table 2 body r18 PBS
+PMC9291693,Mab 15,C6N30,PS-SINS shift,14.4,pwl shift,14.4,,image_table,Table 2 body r19 C6N30
+PMC9291693,Mab 15,H6N30,PS-SINS shift,9.8,pwl shift,9.8,,image_table,Table 2 body r19 H6N30
+PMC9291693,Mab 15,PBS,PS-SINS shift,6.3,pwl shift,6.3,,image_table,Table 2 body r19 PBS
+PMC9291693,Mab 16,C6N30,PS-SINS shift,16.4,pwl shift,16.4,,image_table,Table 2 body r20 C6N30
+PMC9291693,Mab 16,H6N30,PS-SINS shift,11.3,pwl shift,11.3,,image_table,Table 2 body r20 H6N30
+PMC9291693,Mab 16,PBS,PS-SINS shift,6.9,pwl shift,6.9,,image_table,Table 2 body r20 PBS
+PMC9291693,Mab 10,C6N30,PS-SINS shift,22.8,pwl shift,22.8,,image_table,Table 2 body r21 C6N30
+PMC9291693,Mab 10,H6N30,PS-SINS shift,19,pwl shift,19,,image_table,Table 2 body r21 H6N30
+PMC9291693,Mab 10,PBS,PS-SINS shift,23.4,pwl shift,23.4,,image_table,Table 2 body r21 PBS
+PMC9291693,Mab 11,C6N30,PS-SINS shift,20.4,pwl shift,20.4,,image_table,Table 2 body r22 C6N30
+PMC9291693,Mab 11,H6N30,PS-SINS shift,13.7,pwl shift,13.7,,image_table,Table 2 body r22 H6N30
+PMC9291693,Mab 11,PBS,PS-SINS shift,22.4,pwl shift,22.4,,image_table,Table 2 body r22 PBS
+PMC9291693,Mab 12,C6N30,PS-SINS shift,23.2,pwl shift,23.2,,image_table,Table 2 body r23 C6N30
+PMC9291693,Mab 12,H6N30,PS-SINS shift,19.4,pwl shift,19.4,,image_table,Table 2 body r23 H6N30
+PMC9291693,Mab 12,PBS,PS-SINS shift,23.7,pwl shift,23.7,,image_table,Table 2 body r23 PBS

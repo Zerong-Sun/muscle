@@ -1,0 +1,490 @@
+pmcid,material,arm,channel,endpoint,unit,raw,value,relation,locator,denominator_or_note,quality
+PMC11353826,WPI/κ-CG,"0.8% κ-CG, 0.1 MPa",experimental,T21,ms,2.57 ± 0.53 a,2.57,=,Table 1 r3 T21,"LF-NMR relaxation or peak fraction; 30 min per table footnote, n=3",reported
+PMC11353826,WPI/κ-CG,"0.8% κ-CG, 0.1 MPa",experimental,T22,ms,35.38 ± 2.83 a,35.38,=,Table 1 r3 T22,"LF-NMR relaxation or peak fraction; 30 min per table footnote, n=3",reported
+PMC11353826,WPI/κ-CG,"0.8% κ-CG, 0.1 MPa",experimental,T23,ms,238.73 ± 34.61 a,238.73,=,Table 1 r3 T23,"LF-NMR relaxation or peak fraction; 30 min per table footnote, n=3",reported
+PMC11353826,WPI/κ-CG,"0.8% κ-CG, 0.1 MPa",experimental,T24,ms,/,,,Table 1 r3 T24,"LF-NMR relaxation or peak fraction; 30 min per table footnote, n=3",not_reported
+PMC11353826,WPI/κ-CG,"0.8% κ-CG, 0.1 MPa",experimental,P21,%,1.83 ± 0.06 b,1.83,=,Table 1 r3 P21,"LF-NMR relaxation or peak fraction; 30 min per table footnote, n=3",reported
+PMC11353826,WPI/κ-CG,"0.8% κ-CG, 0.1 MPa",experimental,P22,%,3.33 ± 0.25 b,3.33,=,Table 1 r3 P22,"LF-NMR relaxation or peak fraction; 30 min per table footnote, n=3",reported
+PMC11353826,WPI/κ-CG,"0.8% κ-CG, 0.1 MPa",experimental,P23,%,90.67 ± 0.31 a,90.67,=,Table 1 r3 P23,"LF-NMR relaxation or peak fraction; 30 min per table footnote, n=3",reported
+PMC11353826,WPI/κ-CG,"0.8% κ-CG, 0.1 MPa",experimental,P24,%,/,,,Table 1 r3 P24,"LF-NMR relaxation or peak fraction; 30 min per table footnote, n=3",not_reported
+PMC11353826,WPI/κ-CG,"1.0% κ-CG, 0.1 MPa",experimental,T21,ms,2.21 ± 0.17 a,2.21,=,Table 1 r4 T21,"LF-NMR relaxation or peak fraction; 30 min per table footnote, n=3",reported
+PMC11353826,WPI/κ-CG,"1.0% κ-CG, 0.1 MPa",experimental,T22,ms,37.65 ± 2.97 a,37.65,=,Table 1 r4 T22,"LF-NMR relaxation or peak fraction; 30 min per table footnote, n=3",reported
+PMC11353826,WPI/κ-CG,"1.0% κ-CG, 0.1 MPa",experimental,T23,ms,231.01 ± 10.00 a,231.01,=,Table 1 r4 T23,"LF-NMR relaxation or peak fraction; 30 min per table footnote, n=3",reported
+PMC11353826,WPI/κ-CG,"1.0% κ-CG, 0.1 MPa",experimental,T24,ms,/,,,Table 1 r4 T24,"LF-NMR relaxation or peak fraction; 30 min per table footnote, n=3",not_reported
+PMC11353826,WPI/κ-CG,"1.0% κ-CG, 0.1 MPa",experimental,P21,%,1.87 ± 0.06 ab,1.87,=,Table 1 r4 P21,"LF-NMR relaxation or peak fraction; 30 min per table footnote, n=3",reported
+PMC11353826,WPI/κ-CG,"1.0% κ-CG, 0.1 MPa",experimental,P22,%,3.57 ± 0.21 b,3.57,=,Table 1 r4 P22,"LF-NMR relaxation or peak fraction; 30 min per table footnote, n=3",reported
+PMC11353826,WPI/κ-CG,"1.0% κ-CG, 0.1 MPa",experimental,P23,%,90.53 ± 0.32 a,90.53,=,Table 1 r4 P23,"LF-NMR relaxation or peak fraction; 30 min per table footnote, n=3",reported
+PMC11353826,WPI/κ-CG,"1.0% κ-CG, 0.1 MPa",experimental,P24,%,/,,,Table 1 r4 P24,"LF-NMR relaxation or peak fraction; 30 min per table footnote, n=3",not_reported
+PMC11353826,WPI/κ-CG,"1.2% κ-CG, 0.1 MPa",experimental,T21,ms,2.11 ± 0.25 a,2.11,=,Table 1 r5 T21,"LF-NMR relaxation or peak fraction; 30 min per table footnote, n=3",reported
+PMC11353826,WPI/κ-CG,"1.2% κ-CG, 0.1 MPa",experimental,T22,ms,37.65 ± 3.56 a,37.65,=,Table 1 r5 T22,"LF-NMR relaxation or peak fraction; 30 min per table footnote, n=3",reported
+PMC11353826,WPI/κ-CG,"1.2% κ-CG, 0.1 MPa",experimental,T23,ms,231.01 ± 2.34 a,231.01,=,Table 1 r5 T23,"LF-NMR relaxation or peak fraction; 30 min per table footnote, n=3",reported
+PMC11353826,WPI/κ-CG,"1.2% κ-CG, 0.1 MPa",experimental,T24,ms,/,,,Table 1 r5 T24,"LF-NMR relaxation or peak fraction; 30 min per table footnote, n=3",not_reported
+PMC11353826,WPI/κ-CG,"1.2% κ-CG, 0.1 MPa",experimental,P21,%,2.17 ± 0.25 a,2.17,=,Table 1 r5 P21,"LF-NMR relaxation or peak fraction; 30 min per table footnote, n=3",reported
+PMC11353826,WPI/κ-CG,"1.2% κ-CG, 0.1 MPa",experimental,P22,%,3.67 ± 0.21 a,3.67,=,Table 1 r5 P22,"LF-NMR relaxation or peak fraction; 30 min per table footnote, n=3",reported
+PMC11353826,WPI/κ-CG,"1.2% κ-CG, 0.1 MPa",experimental,P23,%,90.47 ± 0.25 b,90.47,=,Table 1 r5 P23,"LF-NMR relaxation or peak fraction; 30 min per table footnote, n=3",reported
+PMC11353826,WPI/κ-CG,"1.2% κ-CG, 0.1 MPa",experimental,P24,%,/,,,Table 1 r5 P24,"LF-NMR relaxation or peak fraction; 30 min per table footnote, n=3",not_reported
+PMC11353826,WPI/κ-CG,"0.8% κ-CG, 400 MPa",experimental,T21,ms,3.69 ± 0.30 a,3.69,=,Table 1 r6 T21,"LF-NMR relaxation or peak fraction; 30 min per table footnote, n=3",reported
+PMC11353826,WPI/κ-CG,"0.8% κ-CG, 400 MPa",experimental,T22,ms,24.77 ± 0.90 a,24.77,=,Table 1 r6 T22,"LF-NMR relaxation or peak fraction; 30 min per table footnote, n=3",reported
+PMC11353826,WPI/κ-CG,"0.8% κ-CG, 400 MPa",experimental,T23,ms,174.75 ± 1.56 a,174.75,=,Table 1 r6 T23,"LF-NMR relaxation or peak fraction; 30 min per table footnote, n=3",reported
+PMC11353826,WPI/κ-CG,"0.8% κ-CG, 400 MPa",experimental,T24,ms,/,,,Table 1 r6 T24,"LF-NMR relaxation or peak fraction; 30 min per table footnote, n=3",not_reported
+PMC11353826,WPI/κ-CG,"0.8% κ-CG, 400 MPa",experimental,P21,%,1.77 ± 0.15 a,1.77,=,Table 1 r6 P21,"LF-NMR relaxation or peak fraction; 30 min per table footnote, n=3",reported
+PMC11353826,WPI/κ-CG,"0.8% κ-CG, 400 MPa",experimental,P22,%,2.4 ± 0.01 a,2.4,=,Table 1 r6 P22,"LF-NMR relaxation or peak fraction; 30 min per table footnote, n=3",reported
+PMC11353826,WPI/κ-CG,"0.8% κ-CG, 400 MPa",experimental,P23,%,93.4 ± 0.75 a,93.4,=,Table 1 r6 P23,"LF-NMR relaxation or peak fraction; 30 min per table footnote, n=3",reported
+PMC11353826,WPI/κ-CG,"0.8% κ-CG, 400 MPa",experimental,P24,%,0.00 c,0.0,=,Table 1 r6 P24,"LF-NMR relaxation or peak fraction; 30 min per table footnote, n=3",reported
+PMC11353826,WPI/κ-CG,"0.8% κ-CG, 500 MPa",experimental,T21,ms,3.25 ± 0.71 a,3.25,=,Table 1 r7 T21,"LF-NMR relaxation or peak fraction; 30 min per table footnote, n=3",reported
+PMC11353826,WPI/κ-CG,"0.8% κ-CG, 500 MPa",experimental,T22,ms,21.54 ± 0.20 b,21.54,=,Table 1 r7 T22,"LF-NMR relaxation or peak fraction; 30 min per table footnote, n=3",reported
+PMC11353826,WPI/κ-CG,"0.8% κ-CG, 500 MPa",experimental,T23,ms,174.75 ± 11.00 a,174.75,=,Table 1 r7 T23,"LF-NMR relaxation or peak fraction; 30 min per table footnote, n=3",reported
+PMC11353826,WPI/κ-CG,"0.8% κ-CG, 500 MPa",experimental,T24,ms,1355.93 ± 96.59 a,1355.93,=,Table 1 r7 T24,"LF-NMR relaxation or peak fraction; 30 min per table footnote, n=3",reported
+PMC11353826,WPI/κ-CG,"0.8% κ-CG, 500 MPa",experimental,P21,%,1.60 ± 0.10 a,1.6,=,Table 1 r7 P21,"LF-NMR relaxation or peak fraction; 30 min per table footnote, n=3",reported
+PMC11353826,WPI/κ-CG,"0.8% κ-CG, 500 MPa",experimental,P22,%,1.97 ± 0.15 b,1.97,=,Table 1 r7 P22,"LF-NMR relaxation or peak fraction; 30 min per table footnote, n=3",reported
+PMC11353826,WPI/κ-CG,"0.8% κ-CG, 500 MPa",experimental,P23,%,94.07 ± 0.45 a,94.07,=,Table 1 r7 P23,"LF-NMR relaxation or peak fraction; 30 min per table footnote, n=3",reported
+PMC11353826,WPI/κ-CG,"0.8% κ-CG, 500 MPa",experimental,P24,%,0.27 ± 0.06 b,0.27,=,Table 1 r7 P24,"LF-NMR relaxation or peak fraction; 30 min per table footnote, n=3",reported
+PMC11353826,WPI/κ-CG,"0.8% κ-CG, 600 MPa",experimental,T21,ms,3.05 ± 0.24 a,3.05,=,Table 1 r8 T21,"LF-NMR relaxation or peak fraction; 30 min per table footnote, n=3",reported
+PMC11353826,WPI/κ-CG,"0.8% κ-CG, 600 MPa",experimental,T22,ms,19.67 ± 1.62 b,19.67,=,Table 1 r8 T22,"LF-NMR relaxation or peak fraction; 30 min per table footnote, n=3",reported
+PMC11353826,WPI/κ-CG,"0.8% κ-CG, 600 MPa",experimental,T23,ms,151.99 ± 0.67 b,151.99,=,Table 1 r8 T23,"LF-NMR relaxation or peak fraction; 30 min per table footnote, n=3",reported
+PMC11353826,WPI/κ-CG,"0.8% κ-CG, 600 MPa",experimental,T24,ms,1072.27 ± 58.45 b,1072.27,=,Table 1 r8 T24,"LF-NMR relaxation or peak fraction; 30 min per table footnote, n=3",reported
+PMC11353826,WPI/κ-CG,"0.8% κ-CG, 600 MPa",experimental,P21,%,1.50 ± 0.20 a,1.5,=,Table 1 r8 P21,"LF-NMR relaxation or peak fraction; 30 min per table footnote, n=3",reported
+PMC11353826,WPI/κ-CG,"0.8% κ-CG, 600 MPa",experimental,P22,%,1.57 ± 0.32 b,1.57,=,Table 1 r8 P22,"LF-NMR relaxation or peak fraction; 30 min per table footnote, n=3",reported
+PMC11353826,WPI/κ-CG,"0.8% κ-CG, 600 MPa",experimental,P23,%,93.4 ± 0.10 a,93.4,=,Table 1 r8 P23,"LF-NMR relaxation or peak fraction; 30 min per table footnote, n=3",reported
+PMC11353826,WPI/κ-CG,"0.8% κ-CG, 600 MPa",experimental,P24,%,1.03 ± 0.15 a,1.03,=,Table 1 r8 P24,"LF-NMR relaxation or peak fraction; 30 min per table footnote, n=3",reported
+PMC11353826,WPI/κ-CG,"1.0% κ-CG, 400 MPa",experimental,T21,ms,2.73 ± 0.75 a,2.73,=,Table 1 r9 T21,"LF-NMR relaxation or peak fraction; 30 min per table footnote, n=3",reported
+PMC11353826,WPI/κ-CG,"1.0% κ-CG, 400 MPa",experimental,T22,ms,24.77 ± 0.90 a,24.77,=,Table 1 r9 T22,"LF-NMR relaxation or peak fraction; 30 min per table footnote, n=3",reported
+PMC11353826,WPI/κ-CG,"1.0% κ-CG, 400 MPa",experimental,T23,ms,174.75 ± 5.64 a,174.75,=,Table 1 r9 T23,"LF-NMR relaxation or peak fraction; 30 min per table footnote, n=3",reported
+PMC11353826,WPI/κ-CG,"1.0% κ-CG, 400 MPa",experimental,T24,ms,/,,,Table 1 r9 T24,"LF-NMR relaxation or peak fraction; 30 min per table footnote, n=3",not_reported
+PMC11353826,WPI/κ-CG,"1.0% κ-CG, 400 MPa",experimental,P21,%,1.60 ± 0.17 a,1.6,=,Table 1 r9 P21,"LF-NMR relaxation or peak fraction; 30 min per table footnote, n=3",reported
+PMC11353826,WPI/κ-CG,"1.0% κ-CG, 400 MPa",experimental,P22,%,1.87 ± 0.12 a,1.87,=,Table 1 r9 P22,"LF-NMR relaxation or peak fraction; 30 min per table footnote, n=3",reported
+PMC11353826,WPI/κ-CG,"1.0% κ-CG, 400 MPa",experimental,P23,%,94.33 ± 0.91 a,94.33,=,Table 1 r9 P23,"LF-NMR relaxation or peak fraction; 30 min per table footnote, n=3",reported
+PMC11353826,WPI/κ-CG,"1.0% κ-CG, 400 MPa",experimental,P24,%,0.00 c,0.0,=,Table 1 r9 P24,"LF-NMR relaxation or peak fraction; 30 min per table footnote, n=3",reported
+PMC11353826,WPI/κ-CG,"1.0% κ-CG, 500 MPa",experimental,T21,ms,2.33 ± 0.32 a,2.33,=,Table 1 r10 T21,"LF-NMR relaxation or peak fraction; 30 min per table footnote, n=3",reported
+PMC11353826,WPI/κ-CG,"1.0% κ-CG, 500 MPa",experimental,T22,ms,18.74 ± 0.35 b,18.74,=,Table 1 r10 T22,"LF-NMR relaxation or peak fraction; 30 min per table footnote, n=3",reported
+PMC11353826,WPI/κ-CG,"1.0% κ-CG, 500 MPa",experimental,T23,ms,151.99 ± 2.46 b,151.99,=,Table 1 r10 T23,"LF-NMR relaxation or peak fraction; 30 min per table footnote, n=3",reported
+PMC11353826,WPI/κ-CG,"1.0% κ-CG, 500 MPa",experimental,T24,ms,1072.27 ± 56.46 b,1072.27,=,Table 1 r10 T24,"LF-NMR relaxation or peak fraction; 30 min per table footnote, n=3",reported
+PMC11353826,WPI/κ-CG,"1.0% κ-CG, 500 MPa",experimental,P21,%,1.60 ± 0.10 a,1.6,=,Table 1 r10 P21,"LF-NMR relaxation or peak fraction; 30 min per table footnote, n=3",reported
+PMC11353826,WPI/κ-CG,"1.0% κ-CG, 500 MPa",experimental,P22,%,1.73 ± 0.06 a,1.73,=,Table 1 r10 P22,"LF-NMR relaxation or peak fraction; 30 min per table footnote, n=3",reported
+PMC11353826,WPI/κ-CG,"1.0% κ-CG, 500 MPa",experimental,P23,%,93.33 ± 0.40 a,93.33,=,Table 1 r10 P23,"LF-NMR relaxation or peak fraction; 30 min per table footnote, n=3",reported
+PMC11353826,WPI/κ-CG,"1.0% κ-CG, 500 MPa",experimental,P24,%,0.80 ± 0.00 b,0.8,=,Table 1 r10 P24,"LF-NMR relaxation or peak fraction; 30 min per table footnote, n=3",reported
+PMC11353826,WPI/κ-CG,"1.0% κ-CG, 600 MPa",experimental,T21,ms,2.53 ± 0.74 a,2.53,=,Table 1 r11 T21,"LF-NMR relaxation or peak fraction; 30 min per table footnote, n=3",reported
+PMC11353826,WPI/κ-CG,"1.0% κ-CG, 600 MPa",experimental,T22,ms,17.52 ± 1.73 b,17.52,=,Table 1 r11 T22,"LF-NMR relaxation or peak fraction; 30 min per table footnote, n=3",reported
+PMC11353826,WPI/κ-CG,"1.0% κ-CG, 600 MPa",experimental,T23,ms,151.99 ± 2.35 b,151.99,=,Table 1 r11 T23,"LF-NMR relaxation or peak fraction; 30 min per table footnote, n=3",reported
+PMC11353826,WPI/κ-CG,"1.0% κ-CG, 600 MPa",experimental,T24,ms,1232.85 ± 89.45 a,1232.85,=,Table 1 r11 T24,"LF-NMR relaxation or peak fraction; 30 min per table footnote, n=3",reported
+PMC11353826,WPI/κ-CG,"1.0% κ-CG, 600 MPa",experimental,P21,%,1.20 ± 0.57 a,1.2,=,Table 1 r11 P21,"LF-NMR relaxation or peak fraction; 30 min per table footnote, n=3",reported
+PMC11353826,WPI/κ-CG,"1.0% κ-CG, 600 MPa",experimental,P22,%,1.57 ± 0.07 b,1.57,=,Table 1 r11 P22,"LF-NMR relaxation or peak fraction; 30 min per table footnote, n=3",reported
+PMC11353826,WPI/κ-CG,"1.0% κ-CG, 600 MPa",experimental,P23,%,93.45 ± 0.35 a,93.45,=,Table 1 r11 P23,"LF-NMR relaxation or peak fraction; 30 min per table footnote, n=3",reported
+PMC11353826,WPI/κ-CG,"1.0% κ-CG, 600 MPa",experimental,P24,%,1.43 ± 0.06 a,1.43,=,Table 1 r11 P24,"LF-NMR relaxation or peak fraction; 30 min per table footnote, n=3",reported
+PMC11353826,WPI/κ-CG,"1.2% κ-CG, 400 MPa",experimental,T21,ms,2.83 ± 0.62 a,2.83,=,Table 1 r12 T21,"LF-NMR relaxation or peak fraction; 30 min per table footnote, n=3",reported
+PMC11353826,WPI/κ-CG,"1.2% κ-CG, 400 MPa",experimental,T22,ms,21.54 ± 0.65 a,21.54,=,Table 1 r12 T22,"LF-NMR relaxation or peak fraction; 30 min per table footnote, n=3",reported
+PMC11353826,WPI/κ-CG,"1.2% κ-CG, 400 MPa",experimental,T23,ms,174.75 ± 1.65 a,174.75,=,Table 1 r12 T23,"LF-NMR relaxation or peak fraction; 30 min per table footnote, n=3",reported
+PMC11353826,WPI/κ-CG,"1.2% κ-CG, 400 MPa",experimental,T24,ms,1629.75 ± 62.32 a,1629.75,=,Table 1 r12 T24,"LF-NMR relaxation or peak fraction; 30 min per table footnote, n=3",reported
+PMC11353826,WPI/κ-CG,"1.2% κ-CG, 400 MPa",experimental,P21,%,1.87 ± 0.12 a,1.87,=,Table 1 r12 P21,"LF-NMR relaxation or peak fraction; 30 min per table footnote, n=3",reported
+PMC11353826,WPI/κ-CG,"1.2% κ-CG, 400 MPa",experimental,P22,%,1.87 ± 0.15 a,1.87,=,Table 1 r12 P22,"LF-NMR relaxation or peak fraction; 30 min per table footnote, n=3",reported
+PMC11353826,WPI/κ-CG,"1.2% κ-CG, 400 MPa",experimental,P23,%,93.70 ± 0.20 a,93.7,=,Table 1 r12 P23,"LF-NMR relaxation or peak fraction; 30 min per table footnote, n=3",reported
+PMC11353826,WPI/κ-CG,"1.2% κ-CG, 400 MPa",experimental,P24,%,0.27 ± 0.06 c,0.27,=,Table 1 r12 P24,"LF-NMR relaxation or peak fraction; 30 min per table footnote, n=3",reported
+PMC11353826,WPI/κ-CG,"1.2% κ-CG, 500 MPa",experimental,T21,ms,2.16 ± 0.58 a,2.16,=,Table 1 r13 T21,"LF-NMR relaxation or peak fraction; 30 min per table footnote, n=3",reported
+PMC11353826,WPI/κ-CG,"1.2% κ-CG, 500 MPa",experimental,T22,ms,17.92 ± 1.41 b,17.92,=,Table 1 r13 T22,"LF-NMR relaxation or peak fraction; 30 min per table footnote, n=3",reported
+PMC11353826,WPI/κ-CG,"1.2% κ-CG, 500 MPa",experimental,T23,ms,151.99 ± 5.13 b,151.99,=,Table 1 r13 T23,"LF-NMR relaxation or peak fraction; 30 min per table footnote, n=3",reported
+PMC11353826,WPI/κ-CG,"1.2% κ-CG, 500 MPa",experimental,T24,ms,1072.27 ± 98.65 c,1072.27,=,Table 1 r13 T24,"LF-NMR relaxation or peak fraction; 30 min per table footnote, n=3",reported
+PMC11353826,WPI/κ-CG,"1.2% κ-CG, 500 MPa",experimental,P21,%,1.57 ± 0.06 b,1.57,=,Table 1 r13 P21,"LF-NMR relaxation or peak fraction; 30 min per table footnote, n=3",reported
+PMC11353826,WPI/κ-CG,"1.2% κ-CG, 500 MPa",experimental,P22,%,1.67 ± 0.06 b,1.67,=,Table 1 r13 P22,"LF-NMR relaxation or peak fraction; 30 min per table footnote, n=3",reported
+PMC11353826,WPI/κ-CG,"1.2% κ-CG, 500 MPa",experimental,P23,%,93.97 ± 0.29 a,93.97,=,Table 1 r13 P23,"LF-NMR relaxation or peak fraction; 30 min per table footnote, n=3",reported
+PMC11353826,WPI/κ-CG,"1.2% κ-CG, 500 MPa",experimental,P24,%,1.03 ± 0.06 b,1.03,=,Table 1 r13 P24,"LF-NMR relaxation or peak fraction; 30 min per table footnote, n=3",reported
+PMC11353826,WPI/κ-CG,"1.2% κ-CG, 600 MPa",experimental,T21,ms,2.14 ± 0.47 a,2.14,=,Table 1 r14 T21,"LF-NMR relaxation or peak fraction; 30 min per table footnote, n=3",reported
+PMC11353826,WPI/κ-CG,"1.2% κ-CG, 600 MPa",experimental,T22,ms,17.11 ± 1.41 b,17.11,=,Table 1 r14 T22,"LF-NMR relaxation or peak fraction; 30 min per table footnote, n=3",reported
+PMC11353826,WPI/κ-CG,"1.2% κ-CG, 600 MPa",experimental,T23,ms,151.99 ± 2.24 b,151.99,=,Table 1 r14 T23,"LF-NMR relaxation or peak fraction; 30 min per table footnote, n=3",reported
+PMC11353826,WPI/κ-CG,"1.2% κ-CG, 600 MPa",experimental,T24,ms,1232.85 ± 20.20 b,1232.85,=,Table 1 r14 T24,"LF-NMR relaxation or peak fraction; 30 min per table footnote, n=3",reported
+PMC11353826,WPI/κ-CG,"1.2% κ-CG, 600 MPa",experimental,P21,%,1.27 ± 0.06 c,1.27,=,Table 1 r14 P21,"LF-NMR relaxation or peak fraction; 30 min per table footnote, n=3",reported
+PMC11353826,WPI/κ-CG,"1.2% κ-CG, 600 MPa",experimental,P22,%,1.43 ± 0.06 c,1.43,=,Table 1 r14 P22,"LF-NMR relaxation or peak fraction; 30 min per table footnote, n=3",reported
+PMC11353826,WPI/κ-CG,"1.2% κ-CG, 600 MPa",experimental,P23,%,93.73 ± 0.64 a,93.73,=,Table 1 r14 P23,"LF-NMR relaxation or peak fraction; 30 min per table footnote, n=3",reported
+PMC11353826,WPI/κ-CG,"1.2% κ-CG, 600 MPa",experimental,P24,%,1.43 ± 0.06 a,1.43,=,Table 1 r14 P24,"LF-NMR relaxation or peak fraction; 30 min per table footnote, n=3",reported
+PMC11353826,WPI/κ-CG,"0.8% κ-CG, 0.1 MPa",experimental,BSA,%,10.42 ± 0.25 c,10.42,=,Table 2 r3 BSA,"SDS-PAGE component fraction; 30 min per table footnote, n=3",reported
+PMC11353826,WPI/κ-CG,"0.8% κ-CG, 0.1 MPa",experimental,IgG,%,8.72 ± 0.07 a,8.72,=,Table 2 r3 IgG,"SDS-PAGE component fraction; 30 min per table footnote, n=3",reported
+PMC11353826,WPI/κ-CG,"0.8% κ-CG, 0.1 MPa",experimental,Casein,%,15.13 ± 0.14 a,15.13,=,Table 2 r3 Casein,"SDS-PAGE component fraction; 30 min per table footnote, n=3",reported
+PMC11353826,WPI/κ-CG,"0.8% κ-CG, 0.1 MPa",experimental,β-Lg,%,50.98 ± 0.24 a,50.98,=,Table 2 r3 β-Lg,"SDS-PAGE component fraction; 30 min per table footnote, n=3",reported
+PMC11353826,WPI/κ-CG,"0.8% κ-CG, 0.1 MPa",experimental,α-La,%,14.74 ± 0.30 d,14.74,=,Table 2 r3 α-La,"SDS-PAGE component fraction; 30 min per table footnote, n=3",reported
+PMC11353826,WPI/κ-CG,"0.8% κ-CG, 400 MPa",experimental,BSA,%,12.43 ± 0.33 ab,12.43,=,Table 2 r4 BSA,"SDS-PAGE component fraction; 30 min per table footnote, n=3",reported
+PMC11353826,WPI/κ-CG,"0.8% κ-CG, 400 MPa",experimental,IgG,%,7.20 ± 0.56 b,7.2,=,Table 2 r4 IgG,"SDS-PAGE component fraction; 30 min per table footnote, n=3",reported
+PMC11353826,WPI/κ-CG,"0.8% κ-CG, 400 MPa",experimental,Casein,%,13.36 ± 0.37 b,13.36,=,Table 2 r4 Casein,"SDS-PAGE component fraction; 30 min per table footnote, n=3",reported
+PMC11353826,WPI/κ-CG,"0.8% κ-CG, 400 MPa",experimental,β-Lg,%,43.84 ± 0.32 b,43.84,=,Table 2 r4 β-Lg,"SDS-PAGE component fraction; 30 min per table footnote, n=3",reported
+PMC11353826,WPI/κ-CG,"0.8% κ-CG, 400 MPa",experimental,α-La,%,23.39 ± 0.58 c,23.39,=,Table 2 r4 α-La,"SDS-PAGE component fraction; 30 min per table footnote, n=3",reported
+PMC11353826,WPI/κ-CG,"0.8% κ-CG, 500 MPa",experimental,BSA,%,12.79 ± 0.39 a,12.79,=,Table 2 r5 BSA,"SDS-PAGE component fraction; 30 min per table footnote, n=3",reported
+PMC11353826,WPI/κ-CG,"0.8% κ-CG, 500 MPa",experimental,IgG,%,5.89 ± 0.33 c,5.89,=,Table 2 r5 IgG,"SDS-PAGE component fraction; 30 min per table footnote, n=3",reported
+PMC11353826,WPI/κ-CG,"0.8% κ-CG, 500 MPa",experimental,Casein,%,11.58 ± 0.35 c,11.58,=,Table 2 r5 Casein,"SDS-PAGE component fraction; 30 min per table footnote, n=3",reported
+PMC11353826,WPI/κ-CG,"0.8% κ-CG, 500 MPa",experimental,β-Lg,%,43.46 ± 0.43 b,43.46,=,Table 2 r5 β-Lg,"SDS-PAGE component fraction; 30 min per table footnote, n=3",reported
+PMC11353826,WPI/κ-CG,"0.8% κ-CG, 500 MPa",experimental,α-La,%,26.40 ± 0.42 b,26.4,=,Table 2 r5 α-La,"SDS-PAGE component fraction; 30 min per table footnote, n=3",reported
+PMC11353826,WPI/κ-CG,"0.8% κ-CG, 600 MPa",experimental,BSA,%,11.94 ± 0.06 b,11.94,=,Table 2 r6 BSA,"SDS-PAGE component fraction; 30 min per table footnote, n=3",reported
+PMC11353826,WPI/κ-CG,"0.8% κ-CG, 600 MPa",experimental,IgG,%,4.00 ± 0.39 d,4.0,=,Table 2 r6 IgG,"SDS-PAGE component fraction; 30 min per table footnote, n=3",reported
+PMC11353826,WPI/κ-CG,"0.8% κ-CG, 600 MPa",experimental,Casein,%,10.02 ± 0.28 d,10.02,=,Table 2 r6 Casein,"SDS-PAGE component fraction; 30 min per table footnote, n=3",reported
+PMC11353826,WPI/κ-CG,"0.8% κ-CG, 600 MPa",experimental,β-Lg,%,43.64 ± 0.27 b,43.64,=,Table 2 r6 β-Lg,"SDS-PAGE component fraction; 30 min per table footnote, n=3",reported
+PMC11353826,WPI/κ-CG,"0.8% κ-CG, 600 MPa",experimental,α-La,%,30.41 ± 0.42 a,30.41,=,Table 2 r6 α-La,"SDS-PAGE component fraction; 30 min per table footnote, n=3",reported
+PMC11353826,WPI/κ-CG,"1.0% κ-CG, 0.1 MPa",experimental,BSA,%,7.27 ± 0.11 c,7.27,=,Table 2 r7 BSA,"SDS-PAGE component fraction; 30 min per table footnote, n=3",reported
+PMC11353826,WPI/κ-CG,"1.0% κ-CG, 0.1 MPa",experimental,IgG,%,7.51 ± 0.06 a,7.51,=,Table 2 r7 IgG,"SDS-PAGE component fraction; 30 min per table footnote, n=3",reported
+PMC11353826,WPI/κ-CG,"1.0% κ-CG, 0.1 MPa",experimental,Casein,%,14.41 ± 0.13 a,14.41,=,Table 2 r7 Casein,"SDS-PAGE component fraction; 30 min per table footnote, n=3",reported
+PMC11353826,WPI/κ-CG,"1.0% κ-CG, 0.1 MPa",experimental,β-Lg,%,51.66 ± 0.32 a,51.66,=,Table 2 r7 β-Lg,"SDS-PAGE component fraction; 30 min per table footnote, n=3",reported
+PMC11353826,WPI/κ-CG,"1.0% κ-CG, 0.1 MPa",experimental,α-La,%,19.16 ± 0.12 d,19.16,=,Table 2 r7 α-La,"SDS-PAGE component fraction; 30 min per table footnote, n=3",reported
+PMC11353826,WPI/κ-CG,"1.0% κ-CG, 400 MPa",experimental,BSA,%,10.04 ± 0.04 b,10.04,=,Table 2 r8 BSA,"SDS-PAGE component fraction; 30 min per table footnote, n=3",reported
+PMC11353826,WPI/κ-CG,"1.0% κ-CG, 400 MPa",experimental,IgG,%,6.48 ± 0.21 b,6.48,=,Table 2 r8 IgG,"SDS-PAGE component fraction; 30 min per table footnote, n=3",reported
+PMC11353826,WPI/κ-CG,"1.0% κ-CG, 400 MPa",experimental,Casein,%,11.03 ± 0.25 b,11.03,=,Table 2 r8 Casein,"SDS-PAGE component fraction; 30 min per table footnote, n=3",reported
+PMC11353826,WPI/κ-CG,"1.0% κ-CG, 400 MPa",experimental,β-Lg,%,45.97 ± 0.22 bc,45.97,=,Table 2 r8 β-Lg,"SDS-PAGE component fraction; 30 min per table footnote, n=3",reported
+PMC11353826,WPI/κ-CG,"1.0% κ-CG, 400 MPa",experimental,α-La,%,26.48 ± 0.26 c,26.48,=,Table 2 r8 α-La,"SDS-PAGE component fraction; 30 min per table footnote, n=3",reported
+PMC11353826,WPI/κ-CG,"1.0% κ-CG, 500 MPa",experimental,BSA,%,9.78 ± 0.26 b,9.78,=,Table 2 r9 BSA,"SDS-PAGE component fraction; 30 min per table footnote, n=3",reported
+PMC11353826,WPI/κ-CG,"1.0% κ-CG, 500 MPa",experimental,IgG,%,4.81 ± 0.18 c,4.81,=,Table 2 r9 IgG,"SDS-PAGE component fraction; 30 min per table footnote, n=3",reported
+PMC11353826,WPI/κ-CG,"1.0% κ-CG, 500 MPa",experimental,Casein,%,9.47 ± 0.23 c,9.47,=,Table 2 r9 Casein,"SDS-PAGE component fraction; 30 min per table footnote, n=3",reported
+PMC11353826,WPI/κ-CG,"1.0% κ-CG, 500 MPa",experimental,β-Lg,%,45.50 ± 0.35 c,45.5,=,Table 2 r9 β-Lg,"SDS-PAGE component fraction; 30 min per table footnote, n=3",reported
+PMC11353826,WPI/κ-CG,"1.0% κ-CG, 500 MPa",experimental,α-La,%,30.45 ± 0.32 b,30.45,=,Table 2 r9 α-La,"SDS-PAGE component fraction; 30 min per table footnote, n=3",reported
+PMC11353826,WPI/κ-CG,"1.0% κ-CG, 600 MPa",experimental,BSA,%,10.41 ± 0.14 a,10.41,=,Table 2 r10 BSA,"SDS-PAGE component fraction; 30 min per table footnote, n=3",reported
+PMC11353826,WPI/κ-CG,"1.0% κ-CG, 600 MPa",experimental,IgG,%,3.38 ± 0.36 d,3.38,=,Table 2 r10 IgG,"SDS-PAGE component fraction; 30 min per table footnote, n=3",reported
+PMC11353826,WPI/κ-CG,"1.0% κ-CG, 600 MPa",experimental,Casein,%,8.87 ± 0.09 d,8.87,=,Table 2 r10 Casein,"SDS-PAGE component fraction; 30 min per table footnote, n=3",reported
+PMC11353826,WPI/κ-CG,"1.0% κ-CG, 600 MPa",experimental,β-Lg,%,46.15 ± 0.02 b,46.15,=,Table 2 r10 β-Lg,"SDS-PAGE component fraction; 30 min per table footnote, n=3",reported
+PMC11353826,WPI/κ-CG,"1.0% κ-CG, 600 MPa",experimental,α-La,%,31.19 ± 0.42 a,31.19,=,Table 2 r10 α-La,"SDS-PAGE component fraction; 30 min per table footnote, n=3",reported
+PMC11353826,WPI/κ-CG,"1.2% κ-CG, 0.1 MPa",experimental,BSA,%,7.84 ± 0.35 c,7.84,=,Table 2 r11 BSA,"SDS-PAGE component fraction; 30 min per table footnote, n=3",reported
+PMC11353826,WPI/κ-CG,"1.2% κ-CG, 0.1 MPa",experimental,IgG,%,6.28 ± 0.29 b,6.28,=,Table 2 r11 IgG,"SDS-PAGE component fraction; 30 min per table footnote, n=3",reported
+PMC11353826,WPI/κ-CG,"1.2% κ-CG, 0.1 MPa",experimental,Casein,%,8.42 ± 0.38 c,8.42,=,Table 2 r11 Casein,"SDS-PAGE component fraction; 30 min per table footnote, n=3",reported
+PMC11353826,WPI/κ-CG,"1.2% κ-CG, 0.1 MPa",experimental,β-Lg,%,51.43 ± 0.58 a,51.43,=,Table 2 r11 β-Lg,"SDS-PAGE component fraction; 30 min per table footnote, n=3",reported
+PMC11353826,WPI/κ-CG,"1.2% κ-CG, 0.1 MPa",experimental,α-La,%,26.03 ± 0.45 c,26.03,=,Table 2 r11 α-La,"SDS-PAGE component fraction; 30 min per table footnote, n=3",reported
+PMC11353826,WPI/κ-CG,"1.2% κ-CG, 400 MPa",experimental,BSA,%,11.18 ± 0.24 b,11.18,=,Table 2 r12 BSA,"SDS-PAGE component fraction; 30 min per table footnote, n=3",reported
+PMC11353826,WPI/κ-CG,"1.2% κ-CG, 400 MPa",experimental,IgG,%,7.62 ± 0.15 a,7.62,=,Table 2 r12 IgG,"SDS-PAGE component fraction; 30 min per table footnote, n=3",reported
+PMC11353826,WPI/κ-CG,"1.2% κ-CG, 400 MPa",experimental,Casein,%,9.92 ± 0.57 a,9.92,=,Table 2 r12 Casein,"SDS-PAGE component fraction; 30 min per table footnote, n=3",reported
+PMC11353826,WPI/κ-CG,"1.2% κ-CG, 400 MPa",experimental,β-Lg,%,43.57 ± 0.31 b,43.57,=,Table 2 r12 β-Lg,"SDS-PAGE component fraction; 30 min per table footnote, n=3",reported
+PMC11353826,WPI/κ-CG,"1.2% κ-CG, 400 MPa",experimental,α-La,%,27.71 ± 0.54 b,27.71,=,Table 2 r12 α-La,"SDS-PAGE component fraction; 30 min per table footnote, n=3",reported
+PMC11353826,WPI/κ-CG,"1.2% κ-CG, 500 MPa",experimental,BSA,%,11.73 ± 0.20 a,11.73,=,Table 2 r13 BSA,"SDS-PAGE component fraction; 30 min per table footnote, n=3",reported
+PMC11353826,WPI/κ-CG,"1.2% κ-CG, 500 MPa",experimental,IgG,%,6.35 ± 0.12 b,6.35,=,Table 2 r13 IgG,"SDS-PAGE component fraction; 30 min per table footnote, n=3",reported
+PMC11353826,WPI/κ-CG,"1.2% κ-CG, 500 MPa",experimental,Casein,%,8.97 ± 0.31 bc,8.97,=,Table 2 r13 Casein,"SDS-PAGE component fraction; 30 min per table footnote, n=3",reported
+PMC11353826,WPI/κ-CG,"1.2% κ-CG, 500 MPa",experimental,β-Lg,%,42.74 ± 0.52 b,42.74,=,Table 2 r13 β-Lg,"SDS-PAGE component fraction; 30 min per table footnote, n=3",reported
+PMC11353826,WPI/κ-CG,"1.2% κ-CG, 500 MPa",experimental,α-La,%,30.21 ± 0.52 a,30.21,=,Table 2 r13 α-La,"SDS-PAGE component fraction; 30 min per table footnote, n=3",reported
+PMC11353826,WPI/κ-CG,"1.2% κ-CG, 600 MPa",experimental,BSA,%,11.46 ± 0.21 ab,11.46,=,Table 2 r14 BSA,"SDS-PAGE component fraction; 30 min per table footnote, n=3",reported
+PMC11353826,WPI/κ-CG,"1.2% κ-CG, 600 MPa",experimental,IgG,%,4.86 ± 0.29 c,4.86,=,Table 2 r14 IgG,"SDS-PAGE component fraction; 30 min per table footnote, n=3",reported
+PMC11353826,WPI/κ-CG,"1.2% κ-CG, 600 MPa",experimental,Casein,%,9.53 ± 0.51 ab,9.53,=,Table 2 r14 Casein,"SDS-PAGE component fraction; 30 min per table footnote, n=3",reported
+PMC11353826,WPI/κ-CG,"1.2% κ-CG, 600 MPa",experimental,β-Lg,%,43.41 ± 0.35 b,43.41,=,Table 2 r14 β-Lg,"SDS-PAGE component fraction; 30 min per table footnote, n=3",reported
+PMC11353826,WPI/κ-CG,"1.2% κ-CG, 600 MPa",experimental,α-La,%,30.75 ± 0.37 a,30.75,=,Table 2 r14 α-La,"SDS-PAGE component fraction; 30 min per table footnote, n=3",reported
+PMC8916044,WPI,"0.1 MPa, 0 min",experimental,α-coil,%,19.1,19.1,=,Table 4 r2 c4,FTIR fractions. Preserve source alpha-coil label.,reported
+PMC8916044,WPI,"0.1 MPa, 0 min",experimental,β-sheet,%,29.6,29.6,=,Table 4 r2 c5,FTIR fractions. Preserve source alpha-coil label.,reported
+PMC8916044,WPI,"0.1 MPa, 0 min",experimental,β-turn,%,21.1,21.1,=,Table 4 r2 c6,FTIR fractions. Preserve source alpha-coil label.,reported
+PMC8916044,WPI,"0.1 MPa, 0 min",experimental,Random-coil,%,30.3,30.3,=,Table 4 r2 c7,FTIR fractions. Preserve source alpha-coil label.,reported
+PMC8916044,WPI,"200 MPa, 30 min",experimental,α-coil,%,18.5,18.5,=,Table 4 r3 c4,FTIR fractions. Preserve source alpha-coil label.,reported
+PMC8916044,WPI,"200 MPa, 30 min",experimental,β-sheet,%,29.0,29.0,=,Table 4 r3 c5,FTIR fractions. Preserve source alpha-coil label.,reported
+PMC8916044,WPI,"200 MPa, 30 min",experimental,β-turn,%,21.6,21.6,=,Table 4 r3 c6,FTIR fractions. Preserve source alpha-coil label.,reported
+PMC8916044,WPI,"200 MPa, 30 min",experimental,Random-coil,%,30.9,30.9,=,Table 4 r3 c7,FTIR fractions. Preserve source alpha-coil label.,reported
+PMC8916044,WPI,"400 MPa, 30 min",experimental,α-coil,%,19.6,19.6,=,Table 4 r4 c4,FTIR fractions. Preserve source alpha-coil label.,reported
+PMC8916044,WPI,"400 MPa, 30 min",experimental,β-sheet,%,27.3,27.3,=,Table 4 r4 c5,FTIR fractions. Preserve source alpha-coil label.,reported
+PMC8916044,WPI,"400 MPa, 30 min",experimental,β-turn,%,21.8,21.8,=,Table 4 r4 c6,FTIR fractions. Preserve source alpha-coil label.,reported
+PMC8916044,WPI,"400 MPa, 30 min",experimental,Random-coil,%,31.4,31.4,=,Table 4 r4 c7,FTIR fractions. Preserve source alpha-coil label.,reported
+PMC8916044,WPI,"600 MPa, 10 min",experimental,α-coil,%,18.0,18.0,=,Table 4 r5 c4,FTIR fractions. Preserve source alpha-coil label.,reported
+PMC8916044,WPI,"600 MPa, 10 min",experimental,β-sheet,%,28.1,28.1,=,Table 4 r5 c5,FTIR fractions. Preserve source alpha-coil label.,reported
+PMC8916044,WPI,"600 MPa, 10 min",experimental,β-turn,%,22.1,22.1,=,Table 4 r5 c6,FTIR fractions. Preserve source alpha-coil label.,reported
+PMC8916044,WPI,"600 MPa, 10 min",experimental,Random-coil,%,31.9,31.9,=,Table 4 r5 c7,FTIR fractions. Preserve source alpha-coil label.,reported
+PMC8916044,WPI,"600 MPa, 20 min",experimental,α-coil,%,17.8,17.8,=,Table 4 r6 c4,FTIR fractions. Preserve source alpha-coil label.,reported
+PMC8916044,WPI,"600 MPa, 20 min",experimental,β-sheet,%,27.9,27.9,=,Table 4 r6 c5,FTIR fractions. Preserve source alpha-coil label.,reported
+PMC8916044,WPI,"600 MPa, 20 min",experimental,β-turn,%,22.2,22.2,=,Table 4 r6 c6,FTIR fractions. Preserve source alpha-coil label.,reported
+PMC8916044,WPI,"600 MPa, 20 min",experimental,Random-coil,%,32.1,32.1,=,Table 4 r6 c7,FTIR fractions. Preserve source alpha-coil label.,reported
+PMC8916044,WPI,"600 MPa, 30 min",experimental,α-coil,%,17.1,17.1,=,Table 4 r7 c4,FTIR fractions. Preserve source alpha-coil label.,reported
+PMC8916044,WPI,"600 MPa, 30 min",experimental,β-sheet,%,28.1,28.1,=,Table 4 r7 c5,FTIR fractions. Preserve source alpha-coil label.,reported
+PMC8916044,WPI,"600 MPa, 30 min",experimental,β-turn,%,22.2,22.2,=,Table 4 r7 c6,FTIR fractions. Preserve source alpha-coil label.,reported
+PMC8916044,WPI,"600 MPa, 30 min",experimental,Random-coil,%,32.2,32.2,=,Table 4 r7 c7,FTIR fractions. Preserve source alpha-coil label.,reported
+PMC8916044,WPI/κ-CG,"0.1 MPa, 0 min",experimental,α-coil,%,11.6,11.6,=,Table 4 r8 c4,FTIR fractions. Preserve source alpha-coil label.,reported
+PMC8916044,WPI/κ-CG,"0.1 MPa, 0 min",experimental,β-sheet,%,34.7,34.7,=,Table 4 r8 c5,FTIR fractions. Preserve source alpha-coil label.,reported
+PMC8916044,WPI/κ-CG,"0.1 MPa, 0 min",experimental,β-turn,%,21.9,21.9,=,Table 4 r8 c6,FTIR fractions. Preserve source alpha-coil label.,reported
+PMC8916044,WPI/κ-CG,"0.1 MPa, 0 min",experimental,Random-coil,%,31.8,31.8,=,Table 4 r8 c7,FTIR fractions. Preserve source alpha-coil label.,reported
+PMC8916044,WPI/κ-CG,"200 MPa, 30 min",experimental,α-coil,%,11.7,11.7,=,Table 4 r9 c4,FTIR fractions. Preserve source alpha-coil label.,reported
+PMC8916044,WPI/κ-CG,"200 MPa, 30 min",experimental,β-sheet,%,34.6,34.6,=,Table 4 r9 c5,FTIR fractions. Preserve source alpha-coil label.,reported
+PMC8916044,WPI/κ-CG,"200 MPa, 30 min",experimental,β-turn,%,21.9,21.9,=,Table 4 r9 c6,FTIR fractions. Preserve source alpha-coil label.,reported
+PMC8916044,WPI/κ-CG,"200 MPa, 30 min",experimental,Random-coil,%,31.9,31.9,=,Table 4 r9 c7,FTIR fractions. Preserve source alpha-coil label.,reported
+PMC8916044,WPI/κ-CG,"400 MPa, 30 min",experimental,α-coil,%,10.7,10.7,=,Table 4 r10 c4,FTIR fractions. Preserve source alpha-coil label.,reported
+PMC8916044,WPI/κ-CG,"400 MPa, 30 min",experimental,β-sheet,%,34.7,34.7,=,Table 4 r10 c5,FTIR fractions. Preserve source alpha-coil label.,reported
+PMC8916044,WPI/κ-CG,"400 MPa, 30 min",experimental,β-turn,%,22.3,22.3,=,Table 4 r10 c6,FTIR fractions. Preserve source alpha-coil label.,reported
+PMC8916044,WPI/κ-CG,"400 MPa, 30 min",experimental,Random-coil,%,32.4,32.4,=,Table 4 r10 c7,FTIR fractions. Preserve source alpha-coil label.,reported
+PMC8916044,WPI/κ-CG,"600 MPa, 10 min",experimental,α-coil,%,11.5,11.5,=,Table 4 r11 c4,FTIR fractions. Preserve source alpha-coil label.,reported
+PMC8916044,WPI/κ-CG,"600 MPa, 10 min",experimental,β-sheet,%,34.3,34.3,=,Table 4 r11 c5,FTIR fractions. Preserve source alpha-coil label.,reported
+PMC8916044,WPI/κ-CG,"600 MPa, 10 min",experimental,β-turn,%,22.1,22.1,=,Table 4 r11 c6,FTIR fractions. Preserve source alpha-coil label.,reported
+PMC8916044,WPI/κ-CG,"600 MPa, 10 min",experimental,Random-coil,%,32.1,32.1,=,Table 4 r11 c7,FTIR fractions. Preserve source alpha-coil label.,reported
+PMC8916044,WPI/κ-CG,"600 MPa, 20 min",experimental,α-coil,%,10.3,10.3,=,Table 4 r12 c4,FTIR fractions. Preserve source alpha-coil label.,reported
+PMC8916044,WPI/κ-CG,"600 MPa, 20 min",experimental,β-sheet,%,34.9,34.9,=,Table 4 r12 c5,FTIR fractions. Preserve source alpha-coil label.,reported
+PMC8916044,WPI/κ-CG,"600 MPa, 20 min",experimental,β-turn,%,22.3,22.3,=,Table 4 r12 c6,FTIR fractions. Preserve source alpha-coil label.,reported
+PMC8916044,WPI/κ-CG,"600 MPa, 20 min",experimental,Random-coil,%,32.6,32.6,=,Table 4 r12 c7,FTIR fractions. Preserve source alpha-coil label.,reported
+PMC8916044,WPI/κ-CG,"600 MPa, 30 min",experimental,α-coil,%,10.7,10.7,=,Table 4 r13 c4,FTIR fractions. Preserve source alpha-coil label.,reported
+PMC8916044,WPI/κ-CG,"600 MPa, 30 min",experimental,β-sheet,%,34.7,34.7,=,Table 4 r13 c5,FTIR fractions. Preserve source alpha-coil label.,reported
+PMC8916044,WPI/κ-CG,"600 MPa, 30 min",experimental,β-turn,%,22.3,22.3,=,Table 4 r13 c6,FTIR fractions. Preserve source alpha-coil label.,reported
+PMC8916044,WPI/κ-CG,"600 MPa, 30 min",experimental,Random-coil,%,32.4,32.4,=,Table 4 r13 c7,FTIR fractions. Preserve source alpha-coil label.,reported
+PMC8916044,"WPI 12%, κ-CG 1%",—,experimental,K',source scale,17.95288 ± 1.60542,17.95288,=,Table 3 r3 c4,"Power-law fit; — denotes untreated. Table 1 ends at 0.75%, Table 3 reports 0.7%.",reported
+PMC8916044,"WPI 12%, κ-CG 1%",—,experimental,n',1,0.32318 ± 0.02539,0.32318,=,Table 3 r3 c5,"Power-law fit; — denotes untreated. Table 1 ends at 0.75%, Table 3 reports 0.7%.",reported
+PMC8916044,"WPI 12%, κ-CG 1%",—,experimental,R2,1,0.87605,0.87605,=,Table 3 r3 c6,"Power-law fit; — denotes untreated. Table 1 ends at 0.75%, Table 3 reports 0.7%.",reported
+PMC8916044,"WPI 12%, κ-CG 1%",200 MPa−30 min,experimental,K',source scale,59.67279 ± 2.26976,59.67279,=,Table 3 r4 c4,"Power-law fit; — denotes untreated. Table 1 ends at 0.75%, Table 3 reports 0.7%.",reported
+PMC8916044,"WPI 12%, κ-CG 1%",200 MPa−30 min,experimental,n',1,0.11821 ± 0.01331,0.11821,=,Table 3 r4 c5,"Power-law fit; — denotes untreated. Table 1 ends at 0.75%, Table 3 reports 0.7%.",reported
+PMC8916044,"WPI 12%, κ-CG 1%",200 MPa−30 min,experimental,R2,1,0.75812,0.75812,=,Table 3 r4 c6,"Power-law fit; — denotes untreated. Table 1 ends at 0.75%, Table 3 reports 0.7%.",reported
+PMC8916044,"WPI 12%, κ-CG 1%",400 MPa−30 min,experimental,K',source scale,993.69014 ± 12.08667,993.69014,=,Table 3 r5 c4,"Power-law fit; — denotes untreated. Table 1 ends at 0.75%, Table 3 reports 0.7%.",reported
+PMC8916044,"WPI 12%, κ-CG 1%",400 MPa−30 min,experimental,n',1,0.11641 ± 0.00427,0.11641,=,Table 3 r5 c5,"Power-law fit; — denotes untreated. Table 1 ends at 0.75%, Table 3 reports 0.7%.",reported
+PMC8916044,"WPI 12%, κ-CG 1%",400 MPa−30 min,experimental,R2,1,0.96466,0.96466,=,Table 3 r5 c6,"Power-law fit; — denotes untreated. Table 1 ends at 0.75%, Table 3 reports 0.7%.",reported
+PMC8916044,"WPI 12%, κ-CG 1%",600 MPa−10 min,experimental,K',source scale,2109.82495 ± 19.75605,2109.82495,=,Table 3 r6 c4,"Power-law fit; — denotes untreated. Table 1 ends at 0.75%, Table 3 reports 0.7%.",reported
+PMC8916044,"WPI 12%, κ-CG 1%",600 MPa−10 min,experimental,n',1,0.11257 ± 0.0033,0.11257,=,Table 3 r6 c5,"Power-law fit; — denotes untreated. Table 1 ends at 0.75%, Table 3 reports 0.7%.",reported
+PMC8916044,"WPI 12%, κ-CG 1%",600 MPa−10 min,experimental,R2,1,0.97716,0.97716,=,Table 3 r6 c6,"Power-law fit; — denotes untreated. Table 1 ends at 0.75%, Table 3 reports 0.7%.",reported
+PMC8916044,"WPI 12%, κ-CG 1%",600 MPa−20 min,experimental,K',source scale,3710.52839 ± 30.47441,3710.52839,=,Table 3 r7 c4,"Power-law fit; — denotes untreated. Table 1 ends at 0.75%, Table 3 reports 0.7%.",reported
+PMC8916044,"WPI 12%, κ-CG 1%",600 MPa−20 min,experimental,n',1,0.08493 ± 0.00302,0.08493,=,Table 3 r7 c5,"Power-law fit; — denotes untreated. Table 1 ends at 0.75%, Table 3 reports 0.7%.",reported
+PMC8916044,"WPI 12%, κ-CG 1%",600 MPa−20 min,experimental,R2,1,0.96614,0.96614,=,Table 3 r7 c6,"Power-law fit; — denotes untreated. Table 1 ends at 0.75%, Table 3 reports 0.7%.",reported
+PMC8916044,"WPI 12%, κ-CG 1%",600 MPa−30 min,experimental,K',source scale,5364.19299 ± 65.84353,5364.19299,=,Table 3 r8 c4,"Power-law fit; — denotes untreated. Table 1 ends at 0.75%, Table 3 reports 0.7%.",reported
+PMC8916044,"WPI 12%, κ-CG 1%",600 MPa−30 min,experimental,n',1,0.10253 ± 0.00439,0.10253,=,Table 3 r8 c5,"Power-law fit; — denotes untreated. Table 1 ends at 0.75%, Table 3 reports 0.7%.",reported
+PMC8916044,"WPI 12%, κ-CG 1%",600 MPa−30 min,experimental,R2,1,0.95248,0.95248,=,Table 3 r8 c6,"Power-law fit; — denotes untreated. Table 1 ends at 0.75%, Table 3 reports 0.7%.",reported
+PMC8916044,"WPI 8%, κ-CG 1%",600 MPa−30 min,experimental,K',source scale,42.16605 ± 2.42844,42.16605,=,Table 3 r9 c4,"Power-law fit; — denotes untreated. Table 1 ends at 0.75%, Table 3 reports 0.7%.",reported
+PMC8916044,"WPI 8%, κ-CG 1%",600 MPa−30 min,experimental,n',1,0.25085 ± 0.01731,0.25085,=,Table 3 r9 c5,"Power-law fit; — denotes untreated. Table 1 ends at 0.75%, Table 3 reports 0.7%.",reported
+PMC8916044,"WPI 8%, κ-CG 1%",600 MPa−30 min,experimental,R2,1,0.89503,0.89503,=,Table 3 r9 c6,"Power-law fit; — denotes untreated. Table 1 ends at 0.75%, Table 3 reports 0.7%.",reported
+PMC8916044,"WPI 10%, κ-CG 1%",600 MPa−30 min,experimental,K',source scale,834.01794 ± 8.61492,834.01794,=,Table 3 r10 c4,"Power-law fit; — denotes untreated. Table 1 ends at 0.75%, Table 3 reports 0.7%.",reported
+PMC8916044,"WPI 10%, κ-CG 1%",600 MPa−30 min,experimental,n',1,0.13879 ± 0.00351,0.13879,=,Table 3 r10 c5,"Power-law fit; — denotes untreated. Table 1 ends at 0.75%, Table 3 reports 0.7%.",reported
+PMC8916044,"WPI 10%, κ-CG 1%",600 MPa−30 min,experimental,R2,1,0.98347,0.98347,=,Table 3 r10 c6,"Power-law fit; — denotes untreated. Table 1 ends at 0.75%, Table 3 reports 0.7%.",reported
+PMC8916044,"WPI 14%, κ-CG 1%",600 MPa−30 min,experimental,K',source scale,5795.58181 ± 109.61936,5795.58181,=,Table 3 r11 c4,"Power-law fit; — denotes untreated. Table 1 ends at 0.75%, Table 3 reports 0.7%.",reported
+PMC8916044,"WPI 14%, κ-CG 1%",600 MPa−30 min,experimental,n',1,0.08898 ± 0.00691,0.08898,=,Table 3 r11 c5,"Power-law fit; — denotes untreated. Table 1 ends at 0.75%, Table 3 reports 0.7%.",reported
+PMC8916044,"WPI 14%, κ-CG 1%",600 MPa−30 min,experimental,R2,1,0.85814,0.85814,=,Table 3 r11 c6,"Power-law fit; — denotes untreated. Table 1 ends at 0.75%, Table 3 reports 0.7%.",reported
+PMC8916044,"WPI 16%, κ-CG 1%",600 MPa−30 min,experimental,K',source scale,11001.57157 ± 63.66716,11001.57157,=,Table 3 r12 c4,"Power-law fit; — denotes untreated. Table 1 ends at 0.75%, Table 3 reports 0.7%.",reported
+PMC8916044,"WPI 16%, κ-CG 1%",600 MPa−30 min,experimental,n',1,0.0879 ± 0.00212,0.0879,=,Table 3 r12 c5,"Power-law fit; — denotes untreated. Table 1 ends at 0.75%, Table 3 reports 0.7%.",reported
+PMC8916044,"WPI 16%, κ-CG 1%",600 MPa−30 min,experimental,R2,1,0.98427,0.98427,=,Table 3 r12 c6,"Power-law fit; — denotes untreated. Table 1 ends at 0.75%, Table 3 reports 0.7%.",reported
+PMC8916044,"WPI 12%, κ-CG 0.4%",600 MPa−30 min,experimental,K',source scale,18.81607 ± 1.27015,18.81607,=,Table 3 r13 c4,"Power-law fit; — denotes untreated. Table 1 ends at 0.75%, Table 3 reports 0.7%.",reported
+PMC8916044,"WPI 12%, κ-CG 0.4%",600 MPa−30 min,experimental,n',1,0.12802 ± 0.0233,0.12802,=,Table 3 r13 c5,"Power-law fit; — denotes untreated. Table 1 ends at 0.75%, Table 3 reports 0.7%.",reported
+PMC8916044,"WPI 12%, κ-CG 0.4%",600 MPa−30 min,experimental,R2,1,0.56204,0.56204,=,Table 3 r13 c6,"Power-law fit; — denotes untreated. Table 1 ends at 0.75%, Table 3 reports 0.7%.",reported
+PMC8916044,"WPI 12%, κ-CG 0.5%",600 MPa−30 min,experimental,K',source scale,4.9251 ± 1.55024,4.9251,=,Table 3 r14 c4,"Power-law fit; — denotes untreated. Table 1 ends at 0.75%, Table 3 reports 0.7%.",reported
+PMC8916044,"WPI 12%, κ-CG 0.5%",600 MPa−30 min,experimental,n',1,0.81397 ± 0.0759,0.81397,=,Table 3 r14 c5,"Power-law fit; — denotes untreated. Table 1 ends at 0.75%, Table 3 reports 0.7%.",reported
+PMC8916044,"WPI 12%, κ-CG 0.5%",600 MPa−30 min,experimental,R2,1,0.88812,0.88812,=,Table 3 r14 c6,"Power-law fit; — denotes untreated. Table 1 ends at 0.75%, Table 3 reports 0.7%.",reported
+PMC8916044,"WPI 12%, κ-CG 0.6%",600 MPa−30 min,experimental,K',source scale,47.86639 ± 3.908,47.86639,=,Table 3 r15 c4,"Power-law fit; — denotes untreated. Table 1 ends at 0.75%, Table 3 reports 0.7%.",reported
+PMC8916044,"WPI 12%, κ-CG 0.6%",600 MPa−30 min,experimental,n',1,0.31371 ± 0.02334,0.31371,=,Table 3 r15 c5,"Power-law fit; — denotes untreated. Table 1 ends at 0.75%, Table 3 reports 0.7%.",reported
+PMC8916044,"WPI 12%, κ-CG 0.6%",600 MPa−30 min,experimental,R2,1,0.88784,0.88784,=,Table 3 r15 c6,"Power-law fit; — denotes untreated. Table 1 ends at 0.75%, Table 3 reports 0.7%.",reported
+PMC8916044,"WPI 12%, κ-CG 0.7%",600 MPa−30 min,experimental,K',source scale,337.98244 ± 7.21355,337.98244,=,Table 3 r16 c4,"Power-law fit; — denotes untreated. Table 1 ends at 0.75%, Table 3 reports 0.7%.",formulation_conflict
+PMC8916044,"WPI 12%, κ-CG 0.7%",600 MPa−30 min,experimental,n',1,0.15368 ± 0.00712,0.15368,=,Table 3 r16 c5,"Power-law fit; — denotes untreated. Table 1 ends at 0.75%, Table 3 reports 0.7%.",formulation_conflict
+PMC8916044,"WPI 12%, κ-CG 0.7%",600 MPa−30 min,experimental,R2,1,0.94709,0.94709,=,Table 3 r16 c6,"Power-law fit; — denotes untreated. Table 1 ends at 0.75%, Table 3 reports 0.7%.",formulation_conflict
+PMC5302329,WPI hydrolysate,native,experimental,CZE_peak_1,%,0.9100,0.91,=,Table 2 r3 c2,"Area relative to entire electropherogram, not a peptide identity.",reported
+PMC5302329,WPI hydrolysate,"550 MPa, 20 °C",experimental,CZE_peak_1,%,0.7336,0.7336,=,Table 2 r3 c3,"Area relative to entire electropherogram, not a peptide identity.",reported
+PMC5302329,WPI hydrolysate,native,experimental,CZE_peak_2,%,0.2508,0.2508,=,Table 2 r4 c2,"Area relative to entire electropherogram, not a peptide identity.",reported
+PMC5302329,WPI hydrolysate,"550 MPa, 20 °C",experimental,CZE_peak_2,%,0.2149,0.2149,=,Table 2 r4 c3,"Area relative to entire electropherogram, not a peptide identity.",reported
+PMC5302329,WPI hydrolysate,native,experimental,CZE_peak_3,%,0.8530,0.853,=,Table 2 r5 c2,"Area relative to entire electropherogram, not a peptide identity.",reported
+PMC5302329,WPI hydrolysate,"550 MPa, 20 °C",experimental,CZE_peak_3,%,0.6995,0.6995,=,Table 2 r5 c3,"Area relative to entire electropherogram, not a peptide identity.",reported
+PMC5302329,WPI hydrolysate,native,experimental,CZE_peak_4,%,0.0215,0.0215,=,Table 2 r6 c2,"Area relative to entire electropherogram, not a peptide identity.",reported
+PMC5302329,WPI hydrolysate,"550 MPa, 20 °C",experimental,CZE_peak_4,%,0.1164,0.1164,=,Table 2 r6 c3,"Area relative to entire electropherogram, not a peptide identity.",reported
+PMC5302329,WPI hydrolysate,native,experimental,CZE_peak_5,%,2.2934,2.2934,=,Table 2 r7 c2,"Area relative to entire electropherogram, not a peptide identity.",reported
+PMC5302329,WPI hydrolysate,"550 MPa, 20 °C",experimental,CZE_peak_5,%,1.8091,1.8091,=,Table 2 r7 c3,"Area relative to entire electropherogram, not a peptide identity.",reported
+PMC5302329,WPI hydrolysate,native,experimental,CZE_peak_6,%,0.7993,0.7993,=,Table 2 r8 c2,"Area relative to entire electropherogram, not a peptide identity.",reported
+PMC5302329,WPI hydrolysate,"550 MPa, 20 °C",experimental,CZE_peak_6,%,0.2026,0.2026,=,Table 2 r8 c3,"Area relative to entire electropherogram, not a peptide identity.",reported
+PMC5302329,WPI hydrolysate,native,experimental,CZE_peak_7,%,0.3922,0.3922,=,Table 2 r9 c2,"Area relative to entire electropherogram, not a peptide identity.",reported
+PMC5302329,WPI hydrolysate,"550 MPa, 20 °C",experimental,CZE_peak_7,%,1.1154,1.1154,=,Table 2 r9 c3,"Area relative to entire electropherogram, not a peptide identity.",reported
+PMC5302329,WPI hydrolysate,native,experimental,CZE_peak_8,%,2.6619,2.6619,=,Table 2 r10 c2,"Area relative to entire electropherogram, not a peptide identity.",reported
+PMC5302329,WPI hydrolysate,"550 MPa, 20 °C",experimental,CZE_peak_8,%,1.5572,1.5572,=,Table 2 r10 c3,"Area relative to entire electropherogram, not a peptide identity.",reported
+PMC5302329,WPI hydrolysate,native,experimental,CZE_peak_9,%,2.7604,2.7604,=,Table 2 r11 c2,"Area relative to entire electropherogram, not a peptide identity.",reported
+PMC5302329,WPI hydrolysate,"550 MPa, 20 °C",experimental,CZE_peak_9,%,2.4542,2.4542,=,Table 2 r11 c3,"Area relative to entire electropherogram, not a peptide identity.",reported
+PMC5302329,WPI hydrolysate,native,experimental,CZE_peak_10,%,2.4608,2.4608,=,Table 2 r12 c2,"Area relative to entire electropherogram, not a peptide identity.",reported
+PMC5302329,WPI hydrolysate,"550 MPa, 20 °C",experimental,CZE_peak_10,%,2.9801,2.9801,=,Table 2 r12 c3,"Area relative to entire electropherogram, not a peptide identity.",reported
+PMC5302329,WPI hydrolysate,native,experimental,CZE_peak_11,%,1.4659,1.4659,=,Table 2 r13 c2,"Area relative to entire electropherogram, not a peptide identity.",reported
+PMC5302329,WPI hydrolysate,"550 MPa, 20 °C",experimental,CZE_peak_11,%,1.4913,1.4913,=,Table 2 r13 c3,"Area relative to entire electropherogram, not a peptide identity.",reported
+PMC5302329,WPI hydrolysate,native,experimental,CZE_peak_12,%,2.7565,2.7565,=,Table 2 r14 c2,"Area relative to entire electropherogram, not a peptide identity.",reported
+PMC5302329,WPI hydrolysate,"550 MPa, 20 °C",experimental,CZE_peak_12,%,2.4610,2.461,=,Table 2 r14 c3,"Area relative to entire electropherogram, not a peptide identity.",reported
+PMC5302329,WPI hydrolysate,native,experimental,CZE_peak_13,%,4.5988,4.5988,=,Table 2 r15 c2,"Area relative to entire electropherogram, not a peptide identity.",reported
+PMC5302329,WPI hydrolysate,"550 MPa, 20 °C",experimental,CZE_peak_13,%,4.8079,4.8079,=,Table 2 r15 c3,"Area relative to entire electropherogram, not a peptide identity.",reported
+PMC5302329,WPI hydrolysate,native,experimental,CZE_peak_14,%,0,0.0,=,Table 2 r16 c2,"Area relative to entire electropherogram, not a peptide identity.",reported
+PMC5302329,WPI hydrolysate,"550 MPa, 20 °C",experimental,CZE_peak_14,%,2.0727,2.0727,=,Table 2 r16 c3,"Area relative to entire electropherogram, not a peptide identity.",reported
+PMC5302329,WPI hydrolysate,native,experimental,CZE_peak_15,%,3.7926,3.7926,=,Table 2 r17 c2,"Area relative to entire electropherogram, not a peptide identity.",reported
+PMC5302329,WPI hydrolysate,"550 MPa, 20 °C",experimental,CZE_peak_15,%,4.1746,4.1746,=,Table 2 r17 c3,"Area relative to entire electropherogram, not a peptide identity.",reported
+PMC5302329,WPI hydrolysate,native,experimental,CZE_peak_16,%,4.2629,4.2629,=,Table 2 r18 c2,"Area relative to entire electropherogram, not a peptide identity.",reported
+PMC5302329,WPI hydrolysate,"550 MPa, 20 °C",experimental,CZE_peak_16,%,4.2212,4.2212,=,Table 2 r18 c3,"Area relative to entire electropherogram, not a peptide identity.",reported
+PMC5302329,WPI hydrolysate,native,experimental,CZE_peak_17,%,0.9752,0.9752,=,Table 2 r19 c2,"Area relative to entire electropherogram, not a peptide identity.",reported
+PMC5302329,WPI hydrolysate,"550 MPa, 20 °C",experimental,CZE_peak_17,%,0,0.0,=,Table 2 r19 c3,"Area relative to entire electropherogram, not a peptide identity.",reported
+PMC5302329,WPI hydrolysate,native,experimental,CZE_peak_18,%,3.3845,3.3845,=,Table 2 r20 c2,"Area relative to entire electropherogram, not a peptide identity.",reported
+PMC5302329,WPI hydrolysate,"550 MPa, 20 °C",experimental,CZE_peak_18,%,6.1931,6.1931,=,Table 2 r20 c3,"Area relative to entire electropherogram, not a peptide identity.",reported
+PMC5302329,WPI hydrolysate,native,experimental,CZE_peak_19,%,3.7332,3.7332,=,Table 2 r21 c2,"Area relative to entire electropherogram, not a peptide identity.",reported
+PMC5302329,WPI hydrolysate,"550 MPa, 20 °C",experimental,CZE_peak_19,%,2.5659,2.5659,=,Table 2 r21 c3,"Area relative to entire electropherogram, not a peptide identity.",reported
+PMC5302329,WPI hydrolysate,native,experimental,CZE_peak_20,%,1.3635,1.3635,=,Table 2 r22 c2,"Area relative to entire electropherogram, not a peptide identity.",reported
+PMC5302329,WPI hydrolysate,"550 MPa, 20 °C",experimental,CZE_peak_20,%,1.0267,1.0267,=,Table 2 r22 c3,"Area relative to entire electropherogram, not a peptide identity.",reported
+PMC5302329,WPI hydrolysate,native,experimental,CZE_peak_21,%,2.5261,2.5261,=,Table 2 r23 c2,"Area relative to entire electropherogram, not a peptide identity.",reported
+PMC5302329,WPI hydrolysate,"550 MPa, 20 °C",experimental,CZE_peak_21,%,4.2416,4.2416,=,Table 2 r23 c3,"Area relative to entire electropherogram, not a peptide identity.",reported
+PMC5302329,WPI hydrolysate,native,experimental,CZE_peak_22,%,2.6743,2.6743,=,Table 2 r24 c2,"Area relative to entire electropherogram, not a peptide identity.",reported
+PMC5302329,WPI hydrolysate,"550 MPa, 20 °C",experimental,CZE_peak_22,%,3.5632,3.5632,=,Table 2 r24 c3,"Area relative to entire electropherogram, not a peptide identity.",reported
+PMC5302329,WPI hydrolysate,native,experimental,CZE_peak_23,%,5.0190,5.019,=,Table 2 r25 c2,"Area relative to entire electropherogram, not a peptide identity.",reported
+PMC5302329,WPI hydrolysate,"550 MPa, 20 °C",experimental,CZE_peak_23,%,5.4883,5.4883,=,Table 2 r25 c3,"Area relative to entire electropherogram, not a peptide identity.",reported
+PMC5302329,WPI hydrolysate,native,experimental,CZE_peak_24,%,0,0.0,=,Table 2 r26 c2,"Area relative to entire electropherogram, not a peptide identity.",reported
+PMC5302329,WPI hydrolysate,"550 MPa, 20 °C",experimental,CZE_peak_24,%,4.2459,4.2459,=,Table 2 r26 c3,"Area relative to entire electropherogram, not a peptide identity.",reported
+PMC5302329,WPI hydrolysate,native,experimental,CZE_peak_25,%,1.5836,1.5836,=,Table 2 r27 c2,"Area relative to entire electropherogram, not a peptide identity.",reported
+PMC5302329,WPI hydrolysate,"550 MPa, 20 °C",experimental,CZE_peak_25,%,1.5758,1.5758,=,Table 2 r27 c3,"Area relative to entire electropherogram, not a peptide identity.",reported
+PMC5302329,WPI hydrolysate,native,experimental,CZE_peak_26,%,3.2332,3.2332,=,Table 2 r28 c2,"Area relative to entire electropherogram, not a peptide identity.",reported
+PMC5302329,WPI hydrolysate,"550 MPa, 20 °C",experimental,CZE_peak_26,%,2.1505,2.1505,=,Table 2 r28 c3,"Area relative to entire electropherogram, not a peptide identity.",reported
+PMC5302329,WPI hydrolysate,native,experimental,CZE_peak_27,%,1.4856,1.4856,=,Table 2 r29 c2,"Area relative to entire electropherogram, not a peptide identity.",reported
+PMC5302329,WPI hydrolysate,"550 MPa, 20 °C",experimental,CZE_peak_27,%,1.1582,1.1582,=,Table 2 r29 c3,"Area relative to entire electropherogram, not a peptide identity.",reported
+PMC5302329,WPI hydrolysate,native,experimental,CZE_peak_28,%,1.2950,1.295,=,Table 2 r30 c2,"Area relative to entire electropherogram, not a peptide identity.",reported
+PMC5302329,WPI hydrolysate,"550 MPa, 20 °C",experimental,CZE_peak_28,%,1.4485,1.4485,=,Table 2 r30 c3,"Area relative to entire electropherogram, not a peptide identity.",reported
+PMC5302329,WPI hydrolysate,native,experimental,CZE_peak_29,%,5.9445,5.9445,=,Table 2 r31 c2,"Area relative to entire electropherogram, not a peptide identity.",reported
+PMC5302329,WPI hydrolysate,"550 MPa, 20 °C",experimental,CZE_peak_29,%,3.699,3.699,=,Table 2 r31 c3,"Area relative to entire electropherogram, not a peptide identity.",reported
+PMC5302329,WPI hydrolysate,native,experimental,CZE_peak_30,%,6.8146,6.8146,=,Table 2 r32 c2,"Area relative to entire electropherogram, not a peptide identity.",reported
+PMC5302329,WPI hydrolysate,"550 MPa, 20 °C",experimental,CZE_peak_30,%,6.0910,6.091,=,Table 2 r32 c3,"Area relative to entire electropherogram, not a peptide identity.",reported
+PMC5302329,WPI hydrolysate,native,experimental,CZE_peak_31,%,2.8035,2.8035,=,Table 2 r33 c2,"Area relative to entire electropherogram, not a peptide identity.",reported
+PMC5302329,WPI hydrolysate,"550 MPa, 20 °C",experimental,CZE_peak_31,%,4.1246,4.1246,=,Table 2 r33 c3,"Area relative to entire electropherogram, not a peptide identity.",reported
+PMC5302329,WPI hydrolysate,native,experimental,CZE_peak_32,%,6.0780,6.078,=,Table 2 r34 c2,"Area relative to entire electropherogram, not a peptide identity.",reported
+PMC5302329,WPI hydrolysate,"550 MPa, 20 °C",experimental,CZE_peak_32,%,3.8966,3.8966,=,Table 2 r34 c3,"Area relative to entire electropherogram, not a peptide identity.",reported
+PMC5302329,WPI hydrolysate,native,experimental,CZE_peak_33,%,6.3993,6.3993,=,Table 2 r35 c2,"Area relative to entire electropherogram, not a peptide identity.",reported
+PMC5302329,WPI hydrolysate,"550 MPa, 20 °C",experimental,CZE_peak_33,%,5.0982,5.0982,=,Table 2 r35 c3,"Area relative to entire electropherogram, not a peptide identity.",reported
+PMC5302329,WPI hydrolysate,native,experimental,CZE_peak_34,%,4.7252,4.7252,=,Table 2 r36 c2,"Area relative to entire electropherogram, not a peptide identity.",reported
+PMC5302329,WPI hydrolysate,"550 MPa, 20 °C",experimental,CZE_peak_34,%,3.6685,3.6685,=,Table 2 r36 c3,"Area relative to entire electropherogram, not a peptide identity.",reported
+PMC5302329,WPI hydrolysate,native,experimental,CZE_peak_35,%,5.3344,5.3344,=,Table 2 r37 c2,"Area relative to entire electropherogram, not a peptide identity.",reported
+PMC5302329,WPI hydrolysate,"550 MPa, 20 °C",experimental,CZE_peak_35,%,2.7964,2.7964,=,Table 2 r37 c3,"Area relative to entire electropherogram, not a peptide identity.",reported
+PMC8899502,CALB,assay at respective optimum,experimental,modification,%,,,,Table 1 r2 c2,Native CALB 100% for relative activity. Missing native modification not set to zero.,not_reported
+PMC8899502,CALB,assay at respective optimum,experimental,optimal_activity,U/g,263.84,263.84,=,Table 1 r2 c3,Native CALB 100% for relative activity. Missing native modification not set to zero.,reported
+PMC8899502,CALB,assay at respective optimum,experimental,relative_activity,%,100,100.0,=,Table 1 r2 c4,Native CALB 100% for relative activity. Missing native modification not set to zero.,reported
+PMC8899502,[BetaineC4][Cl]-CALB,assay at respective optimum,experimental,modification,%,42.24 ± 1.34,42.24,=,Table 1 r3 c2,Native CALB 100% for relative activity. Missing native modification not set to zero.,reported
+PMC8899502,[BetaineC4][Cl]-CALB,assay at respective optimum,experimental,optimal_activity,U/g,485.76 ± 6.54,485.76,=,Table 1 r3 c3,Native CALB 100% for relative activity. Missing native modification not set to zero.,reported
+PMC8899502,[BetaineC4][Cl]-CALB,assay at respective optimum,experimental,relative_activity,%,184.11,184.11,=,Table 1 r3 c4,Native CALB 100% for relative activity. Missing native modification not set to zero.,reported
+PMC8899502,[BetaineC8][Cl]-CALB,assay at respective optimum,experimental,modification,%,41.39 ± 1.13,41.39,=,Table 1 r4 c2,Native CALB 100% for relative activity. Missing native modification not set to zero.,reported
+PMC8899502,[BetaineC8][Cl]-CALB,assay at respective optimum,experimental,optimal_activity,U/g,540.13 ± 5.45,540.13,=,Table 1 r4 c3,Native CALB 100% for relative activity. Missing native modification not set to zero.,reported
+PMC8899502,[BetaineC8][Cl]-CALB,assay at respective optimum,experimental,relative_activity,%,204.71,204.71,=,Table 1 r4 c4,Native CALB 100% for relative activity. Missing native modification not set to zero.,reported
+PMC8899502,[BetaineC12][Cl]-CALB,assay at respective optimum,experimental,modification,%,40.92 ± 1.27,40.92,=,Table 1 r5 c2,Native CALB 100% for relative activity. Missing native modification not set to zero.,reported
+PMC8899502,[BetaineC12][Cl]-CALB,assay at respective optimum,experimental,optimal_activity,U/g,580.67 ± 7.23,580.67,=,Table 1 r5 c3,Native CALB 100% for relative activity. Missing native modification not set to zero.,reported
+PMC8899502,[BetaineC12][Cl]-CALB,assay at respective optimum,experimental,relative_activity,%,220.08,220.08,=,Table 1 r5 c4,Native CALB 100% for relative activity. Missing native modification not set to zero.,reported
+PMC8899502,[BetaineC16][Cl]-CALB,assay at respective optimum,experimental,modification,%,40.81 ± 1.14,40.81,=,Table 1 r6 c2,Native CALB 100% for relative activity. Missing native modification not set to zero.,reported
+PMC8899502,[BetaineC16][Cl]-CALB,assay at respective optimum,experimental,optimal_activity,U/g,724.56 ± 6.52,724.56,=,Table 1 r6 c3,Native CALB 100% for relative activity. Missing native modification not set to zero.,reported
+PMC8899502,[BetaineC16][Cl]-CALB,assay at respective optimum,experimental,relative_activity,%,274.62,274.62,=,Table 1 r6 c4,Native CALB 100% for relative activity. Missing native modification not set to zero.,reported
+PMC8899502,[BetaineC16][BF4]-CALB,assay at respective optimum,experimental,modification,%,39.74 ± 1.08,39.74,=,Table 1 r7 c2,Native CALB 100% for relative activity. Missing native modification not set to zero.,reported
+PMC8899502,[BetaineC16][BF4]-CALB,assay at respective optimum,experimental,optimal_activity,U/g,603.65 ± 5.96,603.65,=,Table 1 r7 c3,Native CALB 100% for relative activity. Missing native modification not set to zero.,reported
+PMC8899502,[BetaineC16][BF4]-CALB,assay at respective optimum,experimental,relative_activity,%,228.79,228.79,=,Table 1 r7 c4,Native CALB 100% for relative activity. Missing native modification not set to zero.,reported
+PMC8899502,[BetaineC16][H2PO4]-CALB,assay at respective optimum,experimental,modification,%,42.56 ± 1.22,42.56,=,Table 1 r8 c2,Native CALB 100% for relative activity. Missing native modification not set to zero.,reported
+PMC8899502,[BetaineC16][H2PO4]-CALB,assay at respective optimum,experimental,optimal_activity,U/g,806.74 ± 6.64,806.74,=,Table 1 r8 c3,Native CALB 100% for relative activity. Missing native modification not set to zero.,reported
+PMC8899502,[BetaineC16][H2PO4]-CALB,assay at respective optimum,experimental,relative_activity,%,305.76,305.76,=,Table 1 r8 c4,Native CALB 100% for relative activity. Missing native modification not set to zero.,reported
+PMC8899502,SarcosineN16-CALB,assay at respective optimum,experimental,modification,%,40.87 ± 1.19,40.87,=,Table 1 r9 c2,Native CALB 100% for relative activity. Missing native modification not set to zero.,reported
+PMC8899502,SarcosineN16-CALB,assay at respective optimum,experimental,optimal_activity,U/g,270.42 ± 6.87,270.42,=,Table 1 r9 c3,Native CALB 100% for relative activity. Missing native modification not set to zero.,reported
+PMC8899502,SarcosineN16-CALB,assay at respective optimum,experimental,relative_activity,%,102.49,102.49,=,Table 1 r9 c4,Native CALB 100% for relative activity. Missing native modification not set to zero.,reported
+PMC8899502,CALB,300 K,simulation,Rg,nm,1.82,1.82,=,Table 4 r2 c2,Different temperature protocol from Table 1.,reported
+PMC8899502,[BetaineC4][Cl]-CALB,300 K,simulation,Rg,nm,1.83,1.83,=,Table 4 r2 c3,Different temperature protocol from Table 1.,reported
+PMC8899502,[BetaineC16][Cl]-CALB,300 K,simulation,Rg,nm,1.84,1.84,=,Table 4 r2 c4,Different temperature protocol from Table 1.,reported
+PMC8899502,CALB,328 K,simulation,Rg,nm,1.85,1.85,=,Table 4 r3 c2,Different temperature protocol from Table 1.,reported
+PMC8899502,[BetaineC4][Cl]-CALB,328 K,simulation,Rg,nm,1.85,1.85,=,Table 4 r3 c3,Different temperature protocol from Table 1.,reported
+PMC8899502,[BetaineC16][Cl]-CALB,328 K,simulation,Rg,nm,1.86,1.86,=,Table 4 r3 c4,Different temperature protocol from Table 1.,reported
+PMC8899502,CALB,333 K,simulation,Rg,nm,1.92,1.92,=,Table 4 r4 c2,Different temperature protocol from Table 1.,reported
+PMC8899502,[BetaineC4][Cl]-CALB,333 K,simulation,Rg,nm,1.88,1.88,=,Table 4 r4 c3,Different temperature protocol from Table 1.,reported
+PMC8899502,[BetaineC16][Cl]-CALB,333 K,simulation,Rg,nm,1.89,1.89,=,Table 4 r4 c4,Different temperature protocol from Table 1.,reported
+PMC13763107,Wild-type,free thiol assay,experimental,free_thiol,mol/mol,0.023 ± 0.005,0.023,=,Table 2 r2 c2,Per molecule. Material-level only. Mut2D is the last entry of Table 1.,reported
+PMC13763107,A46C-N68C,free thiol assay,experimental,free_thiol,mol/mol,0.016 ±0.003,0.016,=,Table 2 r3 c2,Per molecule. Material-level only. Mut2D is the last entry of Table 1.,reported
+PMC13763107,S84C-A92C,free thiol assay,experimental,free_thiol,mol/mol,0.039 ±0.008,0.039,=,Table 2 r4 c2,Per molecule. Material-level only. Mut2D is the last entry of Table 1.,reported
+PMC13763107,A249C-Q259C,free thiol assay,experimental,free_thiol,mol/mol,0.028 ± 0.007,0.028,=,Table 2 r5 c2,Per molecule. Material-level only. Mut2D is the last entry of Table 1.,reported
+PMC13763107,L263C-G271C,free thiol assay,experimental,free_thiol,mol/mol,0.027 ± 0.009,0.027,=,Table 2 r6 c2,Per molecule. Material-level only. Mut2D is the last entry of Table 1.,reported
+PMC13763107,Mut2D,free thiol assay,experimental,free_thiol,mol/mol,0.033± 0.006,0.033,=,Table 2 r7 c2,Per molecule. Material-level only. Mut2D is the last entry of Table 1.,reported
+PMC10706272,TLL,"80 °C, pH 9, 90 min",experimental,residual_activity,%,41 ± 2,41.0,=,Table 1 r2 c2,Single endpoint. Not an inactivation half-life.,reported
+PMC10706272,TLL,DSC,experimental,Tm,°C,93.2 ± 0.4,93.2,=,Table 1 r3 c2,Thermal scan; same material as activity.,reported
+PMC10706272,K24S,"80 °C, pH 9, 90 min",experimental,residual_activity,%,60.9 ± 0.5,60.9,=,Table 1 r2 c3,Single endpoint. Not an inactivation half-life.,reported
+PMC10706272,K24S,DSC,experimental,Tm,°C,91.8 ± 0.1,91.8,=,Table 1 r3 c3,Thermal scan; same material as activity.,reported
+PMC10706272,D27N,"80 °C, pH 9, 90 min",experimental,residual_activity,%,46 ± 1,46.0,=,Table 1 r2 c4,Single endpoint. Not an inactivation half-life.,reported
+PMC10706272,D27N,DSC,experimental,Tm,°C,91.4 ± 0.3,91.4,=,Table 1 r3 c4,Thermal scan; same material as activity.,reported
+PMC10706272,D27R,"80 °C, pH 9, 90 min",experimental,residual_activity,%,52 ± 2,52.0,=,Table 1 r2 c5,Single endpoint. Not an inactivation half-life.,reported
+PMC10706272,D27R,DSC,experimental,Tm,°C,94.2 ± 0.2,94.2,=,Table 1 r3 c5,Thermal scan; same material as activity.,reported
+PMC10706272,P29S,"80 °C, pH 9, 90 min",experimental,residual_activity,%,54 ± 3,54.0,=,Table 1 r2 c6,Single endpoint. Not an inactivation half-life.,reported
+PMC10706272,P29S,DSC,experimental,Tm,°C,95.5 ± 0.2,95.5,=,Table 1 r3 c6,Thermal scan; same material as activity.,reported
+PMC10706272,A30P,"80 °C, pH 9, 90 min",experimental,residual_activity,%,65 ± 3,65.0,=,Table 1 r2 c7,Single endpoint. Not an inactivation half-life.,reported
+PMC10706272,A30P,DSC,experimental,Tm,°C,98.3 ± 0.4,98.3,=,Table 1 r3 c7,Thermal scan; same material as activity.,reported
+PMC8745443,CDBFV,60 °C,experimental,half_life,min,24.8,24.8,=,Table 1 r2 c6 60 °C,"Thermal inactivation time, not optimum temperature.",reported
+PMC8745443,CDBFV,65 °C,experimental,half_life,min,8.7,8.7,=,Table 1 r2 c6 65 °C,"Thermal inactivation time, not optimum temperature.",reported
+PMC8745443,CDBFV,70 °C,experimental,half_life,min,5.3,5.3,=,Table 1 r2 c6 70 °C,"Thermal inactivation time, not optimum temperature.",reported
+PMC8745443,C2-CDBFV,60 °C,experimental,half_life,min,37.5,37.5,=,Table 1 r3 c6 60 °C,"Thermal inactivation time, not optimum temperature.",reported
+PMC8745443,C2-CDBFV,65 °C,experimental,half_life,min,13.7,13.7,=,Table 1 r3 c6 65 °C,"Thermal inactivation time, not optimum temperature.",reported
+PMC8745443,C2-CDBFV,70 °C,experimental,half_life,min,8.1,8.1,=,Table 1 r3 c6 70 °C,"Thermal inactivation time, not optimum temperature.",reported
+PMC8745443,CDBFV-C2,60 °C,experimental,half_life,min,122.2,122.2,=,Table 1 r4 c6 60 °C,"Thermal inactivation time, not optimum temperature.",reported
+PMC8745443,CDBFV-C2,65 °C,experimental,half_life,min,44.2,44.2,=,Table 1 r4 c6 65 °C,"Thermal inactivation time, not optimum temperature.",reported
+PMC8745443,CDBFV-C2,70 °C,experimental,half_life,min,25.3,25.3,=,Table 1 r4 c6 70 °C,"Thermal inactivation time, not optimum temperature.",reported
+PMC8745443,C2-CDBFV-C2,60 °C,experimental,half_life,min,93.1,93.1,=,Table 1 r5 c6 60 °C,"Thermal inactivation time, not optimum temperature.",reported
+PMC8745443,C2-CDBFV-C2,65 °C,experimental,half_life,min,31.6,31.6,=,Table 1 r5 c6 65 °C,"Thermal inactivation time, not optimum temperature.",reported
+PMC8745443,C2-CDBFV-C2,70 °C,experimental,half_life,min,19.2,19.2,=,Table 1 r5 c6 70 °C,"Thermal inactivation time, not optimum temperature.",reported
+PMC6334952,Xyn2,60 °C,experimental,half_life,min,4.4,4.4,=,Table 2 r4 c2,pH range in Table 2 uses a separate retention threshold.,reported
+PMC6334952,XM1,60 °C,experimental,half_life,min,10.7,10.7,=,Table 2 r4 c3,pH range in Table 2 uses a separate retention threshold.,reported
+PMC6334952,XM2,60 °C,experimental,half_life,min,7.5,7.5,=,Table 2 r4 c4,pH range in Table 2 uses a separate retention threshold.,reported
+PMC11727178,WT,50 °C,experimental,half_life,min,45,45.0,=,Table 2 r2 c2,Observed inactivation time. Table 1 computational scores excluded.,reported
+PMC11727178,D39M,50 °C,experimental,half_life,min,46.21,46.21,=,Table 2 r3 c2,Observed inactivation time. Table 1 computational scores excluded.,reported
+PMC11727178,D44L,50 °C,experimental,half_life,min,33.65,33.65,=,Table 2 r4 c2,Observed inactivation time. Table 1 computational scores excluded.,reported
+PMC11727178,Q119L,50 °C,experimental,half_life,min,23.5,23.5,=,Table 2 r5 c2,Observed inactivation time. Table 1 computational scores excluded.,reported
+PMC11727178,N120M,50 °C,experimental,half_life,min,53.73,53.73,=,Table 2 r6 c2,Observed inactivation time. Table 1 computational scores excluded.,reported
+PMC11727178,E230I,50 °C,experimental,half_life,min,115.52,115.52,=,Table 2 r7 c2,Observed inactivation time. Table 1 computational scores excluded.,reported
+PMC11727178,N264M,50 °C,experimental,half_life,min,78.77,78.77,=,Table 2 r8 c2,Observed inactivation time. Table 1 computational scores excluded.,reported
+PMC11727178,N120M/E230I,50 °C,experimental,half_life,min,173.29,173.29,=,Table 2 r9 c2,Observed inactivation time. Table 1 computational scores excluded.,reported
+PMC11727178,E230I/N264M,50 °C,experimental,half_life,min,182.41,182.41,=,Table 2 r10 c2,Observed inactivation time. Table 1 computational scores excluded.,reported
+PMC11727178,N120M/E230I/N264M,50 °C,experimental,half_life,min,462,462.0,=,Table 2 r11 c2,Observed inactivation time. Table 1 computational scores excluded.,reported
+PMC4133394,WT,300 K,simulation,mean_RMSD,nm,0.1628,0.1628,=,Table 3 r2 c2,Simulation only. No experimental label.,reported
+PMC4133394,6B,300 K,simulation,mean_RMSD,nm,0.1624,0.1624,=,Table 3 r2 c3,Simulation only. No experimental label.,reported
+PMC4133394,WT,400 K,simulation,mean_RMSD,nm,0.3506,0.3506,=,Table 3 r3 c2,Simulation only. No experimental label.,reported
+PMC4133394,6B,400 K,simulation,mean_RMSD,nm,0.2643,0.2643,=,Table 3 r3 c3,Simulation only. No experimental label.,reported
+PMC4133394,WT,500 K,simulation,mean_RMSD,nm,1.3711,1.3711,=,Table 3 r4 c2,Simulation only. No experimental label.,reported
+PMC4133394,6B,500 K,simulation,mean_RMSD,nm,1.0144,1.0144,=,Table 3 r4 c3,Simulation only. No experimental label.,reported
+PMC10670289,Lip-IM,"4 °C, C6",experimental,Km,mM,4.41 ± 0.06,4.41,=,Table 2 r2 Km,"Substrate-specific kinetics, not retained activity. Ratio column omitted due to unit ambiguity.",reported
+PMC10670289,Lip-IM,"4 °C, C6",experimental,kcat,s^-1,1.94 ± 0.05,1.94,=,Table 2 r2 kcat,"Substrate-specific kinetics, not retained activity. Ratio column omitted due to unit ambiguity.",reported
+PMC10670289,Lip-IM,"4 °C, C8",experimental,Km,mM,4.62 ± 0.09,4.62,=,Table 2 r3 Km,"Substrate-specific kinetics, not retained activity. Ratio column omitted due to unit ambiguity.",reported
+PMC10670289,Lip-IM,"4 °C, C8",experimental,kcat,s^-1,1.93 ± 0.07,1.93,=,Table 2 r3 kcat,"Substrate-specific kinetics, not retained activity. Ratio column omitted due to unit ambiguity.",reported
+PMC10670289,Lip-IM,"4 °C, C10",experimental,Km,mM,5.19 ± 0.04,5.19,=,Table 2 r4 Km,"Substrate-specific kinetics, not retained activity. Ratio column omitted due to unit ambiguity.",reported
+PMC10670289,Lip-IM,"4 °C, C10",experimental,kcat,s^-1,1.71 ± 0.06,1.71,=,Table 2 r4 kcat,"Substrate-specific kinetics, not retained activity. Ratio column omitted due to unit ambiguity.",reported
+PMC10670289,Lip-IM,"4 °C, C12",experimental,Km,mM,5.32 ± 0.08,5.32,=,Table 2 r5 Km,"Substrate-specific kinetics, not retained activity. Ratio column omitted due to unit ambiguity.",reported
+PMC10670289,Lip-IM,"4 °C, C12",experimental,kcat,s^-1,2.26 ± 0.06,2.26,=,Table 2 r5 kcat,"Substrate-specific kinetics, not retained activity. Ratio column omitted due to unit ambiguity.",reported
+PMC10670289,Lip-IM,"4 °C, C14",experimental,Km,mM,5.63 ± 0.07,5.63,=,Table 2 r6 Km,"Substrate-specific kinetics, not retained activity. Ratio column omitted due to unit ambiguity.",reported
+PMC10670289,Lip-IM,"4 °C, C14",experimental,kcat,s^-1,1.61 ± 0.04,1.61,=,Table 2 r6 kcat,"Substrate-specific kinetics, not retained activity. Ratio column omitted due to unit ambiguity.",reported
+PMC10670289,Lip-IM,"4 °C, C16",experimental,Km,mM,7.62 ± 0.06,7.62,=,Table 2 r7 Km,"Substrate-specific kinetics, not retained activity. Ratio column omitted due to unit ambiguity.",reported
+PMC10670289,Lip-IM,"4 °C, C16",experimental,kcat,s^-1,0.79 ± 0.01,0.79,=,Table 2 r7 kcat,"Substrate-specific kinetics, not retained activity. Ratio column omitted due to unit ambiguity.",reported
+PMC10670289,Lip-IM,"4 °C, C18",experimental,Km,mM,7.21 ± 0.05,7.21,=,Table 2 r8 Km,"Substrate-specific kinetics, not retained activity. Ratio column omitted due to unit ambiguity.",reported
+PMC10670289,Lip-IM,"4 °C, C18",experimental,kcat,s^-1,0.94 ± 0.02,0.94,=,Table 2 r8 kcat,"Substrate-specific kinetics, not retained activity. Ratio column omitted due to unit ambiguity.",reported
+PMC10670289,Lip-IM,"20 °C, C6",experimental,Km,mM,4.16 ± 0.06,4.16,=,Table 2 r9 Km,"Substrate-specific kinetics, not retained activity. Ratio column omitted due to unit ambiguity.",reported
+PMC10670289,Lip-IM,"20 °C, C6",experimental,kcat,s^-1,1.99 ± 0.05,1.99,=,Table 2 r9 kcat,"Substrate-specific kinetics, not retained activity. Ratio column omitted due to unit ambiguity.",reported
+PMC10670289,Lip-IM,"20 °C, C8",experimental,Km,mM,4.43 ± 0.09,4.43,=,Table 2 r10 Km,"Substrate-specific kinetics, not retained activity. Ratio column omitted due to unit ambiguity.",reported
+PMC10670289,Lip-IM,"20 °C, C8",experimental,kcat,s^-1,2.04 ± 0.07,2.04,=,Table 2 r10 kcat,"Substrate-specific kinetics, not retained activity. Ratio column omitted due to unit ambiguity.",reported
+PMC10670289,Lip-IM,"20 °C, C10",experimental,Km,mM,5.04 ± 0.04,5.04,=,Table 2 r11 Km,"Substrate-specific kinetics, not retained activity. Ratio column omitted due to unit ambiguity.",reported
+PMC10670289,Lip-IM,"20 °C, C10",experimental,kcat,s^-1,1.80 ± 0.06,1.8,=,Table 2 r11 kcat,"Substrate-specific kinetics, not retained activity. Ratio column omitted due to unit ambiguity.",reported
+PMC10670289,Lip-IM,"20 °C, C12",experimental,Km,mM,5.77 ± 0.08,5.77,=,Table 2 r12 Km,"Substrate-specific kinetics, not retained activity. Ratio column omitted due to unit ambiguity.",reported
+PMC10670289,Lip-IM,"20 °C, C12",experimental,kcat,s^-1,1.96 ± 0.06,1.96,=,Table 2 r12 kcat,"Substrate-specific kinetics, not retained activity. Ratio column omitted due to unit ambiguity.",reported
+PMC10670289,Lip-IM,"20 °C, C14",experimental,Km,mM,5.40 ± 0.07,5.4,=,Table 2 r13 Km,"Substrate-specific kinetics, not retained activity. Ratio column omitted due to unit ambiguity.",reported
+PMC10670289,Lip-IM,"20 °C, C14",experimental,kcat,s^-1,1.74 ± 0.05,1.74,=,Table 2 r13 kcat,"Substrate-specific kinetics, not retained activity. Ratio column omitted due to unit ambiguity.",reported
+PMC10670289,Lip-IM,"20 °C, C16",experimental,Km,mM,8.74 ± 0.08,8.74,=,Table 2 r14 Km,"Substrate-specific kinetics, not retained activity. Ratio column omitted due to unit ambiguity.",reported
+PMC10670289,Lip-IM,"20 °C, C16",experimental,kcat,s^-1,0.64 ± 0.01,0.64,=,Table 2 r14 kcat,"Substrate-specific kinetics, not retained activity. Ratio column omitted due to unit ambiguity.",reported
+PMC10670289,Lip-IM,"20 °C, C18",experimental,Km,mM,6.95 ± 0.07,6.95,=,Table 2 r15 Km,"Substrate-specific kinetics, not retained activity. Ratio column omitted due to unit ambiguity.",reported
+PMC10670289,Lip-IM,"20 °C, C18",experimental,kcat,s^-1,1.13 ± 0.02,1.13,=,Table 2 r15 kcat,"Substrate-specific kinetics, not retained activity. Ratio column omitted due to unit ambiguity.",reported
+PMC10670289,Lip-IM,"30 °C, C6",experimental,Km,mM,3.92 ± 0.06,3.92,=,Table 2 r16 Km,"Substrate-specific kinetics, not retained activity. Ratio column omitted due to unit ambiguity.",reported
+PMC10670289,Lip-IM,"30 °C, C6",experimental,kcat,s^-1,2.13 ± 0.05,2.13,=,Table 2 r16 kcat,"Substrate-specific kinetics, not retained activity. Ratio column omitted due to unit ambiguity.",reported
+PMC10670289,Lip-IM,"30 °C, C8",experimental,Km,mM,4.21 ± 0.09,4.21,=,Table 2 r17 Km,"Substrate-specific kinetics, not retained activity. Ratio column omitted due to unit ambiguity.",reported
+PMC10670289,Lip-IM,"30 °C, C8",experimental,kcat,s^-1,2.16 ± 0.07,2.16,=,Table 2 r17 kcat,"Substrate-specific kinetics, not retained activity. Ratio column omitted due to unit ambiguity.",reported
+PMC10670289,Lip-IM,"30 °C, C10",experimental,Km,mM,5.23 ± 0.04,5.23,=,Table 2 r18 Km,"Substrate-specific kinetics, not retained activity. Ratio column omitted due to unit ambiguity.",reported
+PMC10670289,Lip-IM,"30 °C, C10",experimental,kcat,s^-1,1.69 ± 0.06,1.69,=,Table 2 r18 kcat,"Substrate-specific kinetics, not retained activity. Ratio column omitted due to unit ambiguity.",reported
+PMC10670289,Lip-IM,"30 °C, C12",experimental,Km,mM,5.96 ± 0.08,5.96,=,Table 2 r19 Km,"Substrate-specific kinetics, not retained activity. Ratio column omitted due to unit ambiguity.",reported
+PMC10670289,Lip-IM,"30 °C, C12",experimental,kcat,s^-1,1.87 ± 0.06,1.87,=,Table 2 r19 kcat,"Substrate-specific kinetics, not retained activity. Ratio column omitted due to unit ambiguity.",reported
+PMC10670289,Lip-IM,"30 °C, C14",experimental,Km,mM,5.12 ± 0.09,5.12,=,Table 2 r20 Km,"Substrate-specific kinetics, not retained activity. Ratio column omitted due to unit ambiguity.",reported
+PMC10670289,Lip-IM,"30 °C, C14",experimental,kcat,s^-1,1.96 ± 0.05,1.96,=,Table 2 r20 kcat,"Substrate-specific kinetics, not retained activity. Ratio column omitted due to unit ambiguity.",reported
+PMC10670289,Lip-IM,"30 °C, C16",experimental,Km,mM,9.26 ± 0.09,9.26,=,Table 2 r21 Km,"Substrate-specific kinetics, not retained activity. Ratio column omitted due to unit ambiguity.",reported
+PMC10670289,Lip-IM,"30 °C, C16",experimental,kcat,s^-1,0.61 ± 0.01,0.61,=,Table 2 r21 kcat,"Substrate-specific kinetics, not retained activity. Ratio column omitted due to unit ambiguity.",reported
+PMC10670289,Lip-IM,"30 °C, C18",experimental,Km,mM,6.26 ± 0.07,6.26,=,Table 2 r22 Km,"Substrate-specific kinetics, not retained activity. Ratio column omitted due to unit ambiguity.",reported
+PMC10670289,Lip-IM,"30 °C, C18",experimental,kcat,s^-1,1.19 ± 0.04,1.19,=,Table 2 r22 kcat,"Substrate-specific kinetics, not retained activity. Ratio column omitted due to unit ambiguity.",reported
+PMC10670289,Lip-IM,"40 °C, C6",experimental,Km,mM,4.27 ± 0.06,4.27,=,Table 2 r23 Km,"Substrate-specific kinetics, not retained activity. Ratio column omitted due to unit ambiguity.",reported
+PMC10670289,Lip-IM,"40 °C, C6",experimental,kcat,s^-1,2.03 ± 0.04,2.03,=,Table 2 r23 kcat,"Substrate-specific kinetics, not retained activity. Ratio column omitted due to unit ambiguity.",reported
+PMC10670289,Lip-IM,"40 °C, C8",experimental,Km,mM,3.98 ± 0.05,3.98,=,Table 2 r24 Km,"Substrate-specific kinetics, not retained activity. Ratio column omitted due to unit ambiguity.",reported
+PMC10670289,Lip-IM,"40 °C, C8",experimental,kcat,s^-1,2.23 ± 0.06,2.23,=,Table 2 r24 kcat,"Substrate-specific kinetics, not retained activity. Ratio column omitted due to unit ambiguity.",reported
+PMC10670289,Lip-IM,"40 °C, C10",experimental,Km,mM,5.43 ± 0.04,5.43,=,Table 2 r25 Km,"Substrate-specific kinetics, not retained activity. Ratio column omitted due to unit ambiguity.",reported
+PMC10670289,Lip-IM,"40 °C, C10",experimental,kcat,s^-1,1.64 ± 0.01,1.64,=,Table 2 r25 kcat,"Substrate-specific kinetics, not retained activity. Ratio column omitted due to unit ambiguity.",reported
+PMC10670289,Lip-IM,"40 °C, C12",experimental,Km,mM,6.78 ± 0.08,6.78,=,Table 2 r26 Km,"Substrate-specific kinetics, not retained activity. Ratio column omitted due to unit ambiguity.",reported
+PMC10670289,Lip-IM,"40 °C, C12",experimental,kcat,s^-1,1.71 ± 0.02,1.71,=,Table 2 r26 kcat,"Substrate-specific kinetics, not retained activity. Ratio column omitted due to unit ambiguity.",reported
+PMC10670289,Lip-IM,"40 °C, C14",experimental,Km,mM,5.59 ± 0.05,5.59,=,Table 2 r27 Km,"Substrate-specific kinetics, not retained activity. Ratio column omitted due to unit ambiguity.",reported
+PMC10670289,Lip-IM,"40 °C, C14",experimental,kcat,s^-1,1.56 ± 0.03,1.56,=,Table 2 r27 kcat,"Substrate-specific kinetics, not retained activity. Ratio column omitted due to unit ambiguity.",reported
+PMC10670289,Lip-IM,"40 °C, C16",experimental,Km,mM,11.07 ± 0.09,11.07,=,Table 2 r28 Km,"Substrate-specific kinetics, not retained activity. Ratio column omitted due to unit ambiguity.",reported
+PMC10670289,Lip-IM,"40 °C, C16",experimental,kcat,s^-1,0.56 ± 0.01,0.56,=,Table 2 r28 kcat,"Substrate-specific kinetics, not retained activity. Ratio column omitted due to unit ambiguity.",reported
+PMC10670289,Lip-IM,"40 °C, C18",experimental,Km,mM,7.14 ± 0.07,7.14,=,Table 2 r29 Km,"Substrate-specific kinetics, not retained activity. Ratio column omitted due to unit ambiguity.",reported
+PMC10670289,Lip-IM,"40 °C, C18",experimental,kcat,s^-1,1.00 ± 0.04,1.0,=,Table 2 r29 kcat,"Substrate-specific kinetics, not retained activity. Ratio column omitted due to unit ambiguity.",reported
+PMC4388643,nLcc4,"ABTS, °C/pH 70/2.5",experimental,specific_activity,U/mg,2996,2996.0,=,Table 3 r2 c3,Each substrate at its stated optimum. Glycosylation status is categorical.,reported
+PMC4388643,dLcc4,"ABTS, °C/pH 70/2.5",experimental,specific_activity,U/mg,2342,2342.0,=,Table 3 r3 c3,Each substrate at its stated optimum. Glycosylation status is categorical.,reported
+PMC4388643,nLcc4,"2,6-DMP, °C/pH 60/3.5",experimental,specific_activity,U/mg,119,119.0,=,Table 3 r4 c3,Each substrate at its stated optimum. Glycosylation status is categorical.,reported
+PMC4388643,dLcc4,"2,6-DMP, °C/pH 60/3.5",experimental,specific_activity,U/mg,114,114.0,=,Table 3 r5 c3,Each substrate at its stated optimum. Glycosylation status is categorical.,reported
+PMC7563424,Xyl88,"0 M NaCl, β-1,3-Xylan",experimental,Km,mg/mL,5.75 ± 0.96,5.75,=,Table 2 r2 Km,"Substrate-specific kinetics, not retained activity.",reported
+PMC7563424,Xyl88,"0 M NaCl, β-1,3-Xylan",experimental,kcat,s^-1,517.54 ± 41.54,517.54,=,Table 2 r2 kcat,"Substrate-specific kinetics, not retained activity.",reported
+PMC7563424,Xyl88,"0 M NaCl, Glycol β-1,3-Xylan",experimental,Km,mg/mL,4.83 ± 0.64,4.83,=,Table 2 r3 Km,"Substrate-specific kinetics, not retained activity.",reported
+PMC7563424,Xyl88,"0 M NaCl, Glycol β-1,3-Xylan",experimental,kcat,s^-1,1501.61 ± 88.41,1501.61,=,Table 2 r3 kcat,"Substrate-specific kinetics, not retained activity.",reported
+PMC7563424,Xyl88,"1.5 M NaCl, β-1,3-Xylan",experimental,Km,mg/mL,5.58 ± 0.88,5.58,=,Table 2 r4 Km,"Substrate-specific kinetics, not retained activity.",reported
+PMC7563424,Xyl88,"1.5 M NaCl, β-1,3-Xylan",experimental,kcat,s^-1,436.68 ± 54.81,436.68,=,Table 2 r4 kcat,"Substrate-specific kinetics, not retained activity.",reported
+PMC7563424,Xyl88,"1.5 M NaCl, Glycol β-1,3-Xylan",experimental,Km,mg/mL,4.59 ± 0.91,4.59,=,Table 2 r5 Km,"Substrate-specific kinetics, not retained activity.",reported
+PMC7563424,Xyl88,"1.5 M NaCl, Glycol β-1,3-Xylan",experimental,kcat,s^-1,1441.95 ± 130.99,1441.95,=,Table 2 r5 kcat,"Substrate-specific kinetics, not retained activity.",reported
+PMC7532254,Lac2,40 °C,experimental,half_life,h,22.02,22.02,=,Table 2 r2 half_life item 1,"ABTS, original results only. Other studies in the same table excluded.",reported
+PMC7532254,Lac2,40 °C,experimental,K,h^-1,0.032,0.032,=,Table 2 r2 K item 1,"ABTS, original results only. Other studies in the same table excluded.",reported
+PMC7532254,Lac2,50 °C,experimental,half_life,h,16.85,16.85,=,Table 2 r2 half_life item 2,"ABTS, original results only. Other studies in the same table excluded.",reported
+PMC7532254,Lac2,50 °C,experimental,K,h^-1,0.041,0.041,=,Table 2 r2 K item 2,"ABTS, original results only. Other studies in the same table excluded.",reported
+PMC7532254,Lac2,60 °C,experimental,half_life,h,7.79,7.79,=,Table 2 r2 half_life item 3,"ABTS, original results only. Other studies in the same table excluded.",reported
+PMC7532254,Lac2,60 °C,experimental,K,h^-1,0.089,0.089,=,Table 2 r2 K item 3,"ABTS, original results only. Other studies in the same table excluded.",reported
+PMC7532254,Lac2,70 °C,experimental,half_life,h,1.67,1.67,=,Table 2 r2 half_life item 4,"ABTS, original results only. Other studies in the same table excluded.",reported
+PMC7532254,Lac2,70 °C,experimental,K,h^-1,0.414,0.414,=,Table 2 r2 K item 4,"ABTS, original results only. Other studies in the same table excluded.",reported
+PMC12559484,V171S,"Control, 65 °C, 30 min",experimental,relative_activity,%,100,100.0,=,Table 2 r2 c3,Table control=100%; solvents 25% v/v; dispersion absent from numeric cells.,reported
+PMC12559484,V171S,"Methanol, 65 °C, 30 min",experimental,relative_activity,%,71.9,71.9,=,Table 2 r3 c3,Table control=100%; solvents 25% v/v; dispersion absent from numeric cells.,reported
+PMC12559484,V171S,"Ethanol, 65 °C, 30 min",experimental,relative_activity,%,94.7,94.7,=,Table 2 r4 c3,Table control=100%; solvents 25% v/v; dispersion absent from numeric cells.,reported
+PMC12559484,V171S,"Acetone, 65 °C, 30 min",experimental,relative_activity,%,95.7,95.7,=,Table 2 r5 c3,Table control=100%; solvents 25% v/v; dispersion absent from numeric cells.,reported
+PMC12559484,V171S,"1-Propanol, 65 °C, 30 min",experimental,relative_activity,%,91.9,91.9,=,Table 2 r6 c3,Table control=100%; solvents 25% v/v; dispersion absent from numeric cells.,reported
+PMC12559484,V171S,"Butanol, 65 °C, 30 min",experimental,relative_activity,%,72.6,72.6,=,Table 2 r7 c3,Table control=100%; solvents 25% v/v; dispersion absent from numeric cells.,reported
+PMC12559484,V171S,"Propyl acetate, 65 °C, 30 min",experimental,relative_activity,%,28.4,28.4,=,Table 2 r8 c3,Table control=100%; solvents 25% v/v; dispersion absent from numeric cells.,reported
+PMC12559484,V171S,"Benzene, 65 °C, 30 min",experimental,relative_activity,%,64.8,64.8,=,Table 2 r9 c3,Table control=100%; solvents 25% v/v; dispersion absent from numeric cells.,reported
+PMC12559484,V171S,"Heptanol, 65 °C, 30 min",experimental,relative_activity,%,106.8,106.8,=,Table 2 r10 c3,Table control=100%; solvents 25% v/v; dispersion absent from numeric cells.,reported
+PMC12559484,V171S,"Octanol, 65 °C, 30 min",experimental,relative_activity,%,86.1,86.1,=,Table 2 r11 c3,Table control=100%; solvents 25% v/v; dispersion absent from numeric cells.,reported
+PMC12559484,V171S,"Hexane, 65 °C, 30 min",experimental,relative_activity,%,83.3,83.3,=,Table 2 r12 c3,Table control=100%; solvents 25% v/v; dispersion absent from numeric cells.,reported
+PMC12559484,V171S,"Heptane, 65 °C, 30 min",experimental,relative_activity,%,71.4,71.4,=,Table 2 r13 c3,Table control=100%; solvents 25% v/v; dispersion absent from numeric cells.,reported
+PMC12559484,V171S,"Isooctane, 65 °C, 30 min",experimental,relative_activity,%,74.1,74.1,=,Table 2 r14 c3,Table control=100%; solvents 25% v/v; dispersion absent from numeric cells.,reported
+PMC12559484,V171S,"Dodecane, 65 °C, 30 min",experimental,relative_activity,%,93.6,93.6,=,Table 2 r15 c3,Table control=100%; solvents 25% v/v; dispersion absent from numeric cells.,reported
+PMC12559484,V171S,"Hexadecane, 65 °C, 30 min",experimental,relative_activity,%,82.3,82.3,=,Table 2 r16 c3,Table control=100%; solvents 25% v/v; dispersion absent from numeric cells.,reported

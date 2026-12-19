@@ -1,0 +1,8 @@
+study,family,material,analyte,load_g_l,yield_pct,hcp_ppm,aggregate_pct,sec_monomer_pct,dna_ppm,leak_ppm,leak_ng_ml_lt,pool_cv,process_yield_pct,locator,url
+A_single,A,MabSelect SuRe LX,mAb,43,100,1230,0.4,,3.8,9,,1.3,,Cytiva p2 Table 1,https://cdn.cytivalifesciences.com/api/public/content/digi-26884-pdf#page=2
+A_single,A,MabSelect PrismA,mAb,63,97,1107,0.8,,4,19,,1.4,,Cytiva p2 Table 1,https://cdn.cytivalifesciences.com/api/public/content/digi-26884-pdf#page=2
+L_Fab,L,Capto L,Fab,15,97.3,13,3.30,,,,5.7,,86.8,GE p2 Fig 3 and Table 1 / 4 min / ECP,https://eu-assets.contentstack.com/v3/assets/blt0a48a1f3edca9eb0/blt33def08419712c7a/658c30881a5f23040a14dd21/BPI_A_121007AR24_O_182751a.pdf#page=2
+Dong_A,A,MabSelect SuRe LX,bsAb A,30,86.7,5375,,79.8,,,,,49.6,Dong et al Table 5 / 3 columns,https://pmc.ncbi.nlm.nih.gov/articles/PMC11973047/
+Dong_A,L,MabSelect VL,bsAb A,30,67.1,4628,,92.0,,,,,50.5,Dong et al Table 5 / 2 columns,https://pmc.ncbi.nlm.nih.gov/articles/PMC11973047/
+Dong_B,A,MabSelect SuRe LX,bsAb B,40,89.1,4157,,88.2,,,,,48.3,Dong et al Table 5 / 3 columns,https://pmc.ncbi.nlm.nih.gov/articles/PMC11973047/
+Dong_B,L,MabSelect VL,bsAb B,40,60.1,938,,95.2,,,,,49.2,Dong et al Table 5 / 2 columns,https://pmc.ncbi.nlm.nih.gov/articles/PMC11973047/

@@ -1,0 +1,112 @@
+pmcid,panel,material,reference,temperature_c,tm_method,tm_raw,tm_c,half_raw,half_unit,half_min,status,locator,note_zh
+PMC3299623,3299623_60,row2,1,60,DSF,75.9,75.9,5.4,h,324.0,primary,Table 4 r2 c2/3,原单位为小时。正文第 66 段观测至 6 小时。
+PMC3299623,3299623_60,row3,0,60,DSF,72.9,72.9,2.6,h,156.0,primary,Table 4 r3 c2/3,原单位为小时。正文第 66 段观测至 6 小时。
+PMC3299623,3299623_60,row4,0,60,DSF,76.4,76.4,6.4,h,384.0,duration_extrapolated,Table 4 r4 c2/3,原单位为小时。正文第 66 段观测至 6 小时。
+PMC3299623,3299623_60,row5,0,60,DSF,75.1,75.1,3.9,h,234.0,primary,Table 4 r5 c2/3,原单位为小时。正文第 66 段观测至 6 小时。
+PMC3299623,3299623_60,row6,0,60,DSF,72.7,72.7,2.7,h,162.0,primary,Table 4 r6 c2/3,原单位为小时。正文第 66 段观测至 6 小时。
+PMC3299623,3299623_60,row7,0,60,DSF,75.4,75.4,6.4,h,384.0,duration_extrapolated,Table 4 r7 c2/3,原单位为小时。正文第 66 段观测至 6 小时。
+PMC3299623,3299623_60,row8,0,60,DSF,74.3,74.3,3.9,h,234.0,primary,Table 4 r8 c2/3,原单位为小时。正文第 66 段观测至 6 小时。
+PMC3299623,3299623_60,row9,0,60,DSF,73.1,73.1,3.2,h,192.0,primary,Table 4 r9 c2/3,原单位为小时。正文第 66 段观测至 6 小时。
+PMC3299623,3299623_60,row10,0,60,DSF,75.1,75.1,3.6,h,216.0,primary,Table 4 r10 c2/3,原单位为小时。正文第 66 段观测至 6 小时。
+PMC3299623,3299623_60,row11,0,60,DSF,74.9,74.9,5.0,h,300.0,primary,Table 4 r11 c2/3,原单位为小时。正文第 66 段观测至 6 小时。
+PMC5651918,5651918_55,row4,1,55,DSC,69.0,69.0,4.0,min,4.0,primary,Table 1 r4 c6/4,Tm 在 pH 4.5、半衰期在 pH 4.0 测量。各材料的安排一致。
+PMC5651918,5651918_55,row5,0,55,DSC,74.6,74.6,10.5,min,10.5,primary,Table 1 r5 c6/4,Tm 在 pH 4.5、半衰期在 pH 4.0 测量。各材料的安排一致。
+PMC5651918,5651918_55,row6,0,55,DSC,68.0,68.0,4.2,min,4.2,primary,Table 1 r6 c6/4,Tm 在 pH 4.5、半衰期在 pH 4.0 测量。各材料的安排一致。
+PMC5651918,5651918_55,row7,0,55,DSC,70.7,70.7,3.8,min,3.8,primary,Table 1 r7 c6/4,Tm 在 pH 4.5、半衰期在 pH 4.0 测量。各材料的安排一致。
+PMC5651918,5651918_55,row8,0,55,DSC,68.2,68.2,5.3,min,5.3,primary,Table 1 r8 c6/4,Tm 在 pH 4.5、半衰期在 pH 4.0 测量。各材料的安排一致。
+PMC3466181,3466181_78,row3,1,78,DSC,79.0,79.0,4.9 (1.0) a,min,4.9,primary,Table 3 r3 c4/3,括号内为倍数。补图 S7 至 40 分钟。
+PMC3466181,3466181_78,row4,0,78,DSC,80.5,80.5,14.5 (3.0),min,14.5,primary,Table 3 r4 c4/3,括号内为倍数。补图 S7 至 40 分钟。
+PMC3466181,3466181_78,row5,0,78,DSC,80.5,80.5,15.4 (3.1),min,15.4,primary,Table 3 r5 c4/3,括号内为倍数。补图 S7 至 40 分钟。
+PMC3466181,3466181_78,row6,0,78,DSC,80.7,80.7,21.8 (4.4),min,21.8,primary,Table 3 r6 c4/3,括号内为倍数。补图 S7 至 40 分钟。
+PMC3466181,3466181_78,row7,0,78,DSC,81.8,81.8,43.0 (8.8),min,43.0,duration_extrapolated,Table 3 r7 c4/3,括号内为倍数。补图 S7 至 40 分钟。
+PMC3466181,3466181_78,row8,0,78,DSC,82.8,82.8,58.1 (11.9),min,58.1,duration_extrapolated,Table 3 r8 c4/3,括号内为倍数。补图 S7 至 40 分钟。
+PMC5033358,5033358_45,row3,1,45,CD,53.5,53.5,16.7,min,16.7,primary,Table 1 r3 c7/5,见脚注 b 和 d。整构建体读数。
+PMC5033358,5033358_45,row4,0,45,CD,70.2,70.2,40.3,min,40.3,primary,Table 1 r4 c7/5,见脚注 b 和 d。整构建体读数。
+PMC5033358,5033358_45,row5,0,45,CD,73.1,73.1,51.4,min,51.4,primary,Table 1 r5 c7/5,见脚注 b 和 d。整构建体读数。
+PMC6479498,6479498_40,row2,1,40,DSF,41.4 ± 0.2,41.4,6.9 ± 0.6,min,6.9,primary,Table 1 r2 c4/3,与 PMC8081293 共享亲本。末两行和正文第 8 段不符。
+PMC6479498,6479498_40,row3,0,40,DSF,43.5 ± 0.1,43.5,20.6 ± 0.7,min,20.6,primary,Table 1 r3 c4/3,与 PMC8081293 共享亲本。末两行和正文第 8 段不符。
+PMC6479498,6479498_40,row4,0,40,DSF,46.4 ± 0.1,46.4,26.1 ± 0.6,min,26.1,primary,Table 1 r4 c4/3,与 PMC8081293 共享亲本。末两行和正文第 8 段不符。
+PMC6479498,6479498_40,row5,0,40,DSF,42.9 ± 0.1,42.9,17.4 ± 0.6,min,17.4,text_conflict,Table 1 r5 c4/3,与 PMC8081293 共享亲本。末两行和正文第 8 段不符。
+PMC6479498,6479498_40,row6,0,40,DSF,42.3 ± 0.1,42.3,13.3 ± 0.6,min,13.3,text_conflict,Table 1 r6 c4/3,与 PMC8081293 共享亲本。末两行和正文第 8 段不符。
+PMC8081293,8081293_40,row2,1,40,DSF,41.3 ± 0.2,41.3,6.9 ± 0.6,min,6.9,primary,Table 1 r2 c4/3,与 PMC6479498 共享亲本。个别误差项与正文或补表有异，不按误差加权。
+PMC8081293,8081293_40,row3,0,40,DSF,42.6 ± 0.2,42.6,15.0 ± 0.5,min,15.0,primary,Table 1 r3 c4/3,与 PMC6479498 共享亲本。个别误差项与正文或补表有异，不按误差加权。
+PMC8081293,8081293_40,row4,0,40,DSF,47.6 ± 0.1,47.6,29.2 ± 0.2,min,29.2,primary,Table 1 r4 c4/3,与 PMC6479498 共享亲本。个别误差项与正文或补表有异，不按误差加权。
+PMC8081293,8081293_40,row5,0,40,DSF,42.4 ± 0.2,42.4,11.8 ± 0.6,min,11.8,primary,Table 1 r5 c4/3,与 PMC6479498 共享亲本。个别误差项与正文或补表有异，不按误差加权。
+PMC8339078,8339078_60,row2,1,60,DSC,62,62.0,5.32 ± 0.83,min,5.32,primary,Table 2 r2 c4/3,表题写最适温度，按列名和正文第 19 段识别为 Tm。
+PMC8339078,8339078_60,row3,0,60,DSC,65.1,65.1,34.57 ± 0.92,min,34.57,primary,Table 2 r3 c4/3,表题写最适温度，按列名和正文第 19 段识别为 Tm。
+PMC8339078,8339078_60,row4,0,60,DSC,64.8,64.8,36.79 ± 1.01,min,36.79,primary,Table 2 r4 c4/3,表题写最适温度，按列名和正文第 19 段识别为 Tm。
+PMC8339078,8339078_60,row5,0,60,DSC,60.4,60.4,7.2 ± 0.63,min,7.2,primary,Table 2 r5 c4/3,表题写最适温度，按列名和正文第 19 段识别为 Tm。
+PMC8339078,8339078_60,row6,0,60,DSC,69.3,69.3,51.84 ± 0.9,min,51.84,primary,Table 2 r6 c4/3,表题写最适温度，按列名和正文第 19 段识别为 Tm。
+PMC8339078,8339078_60,row7,0,60,DSC,63.1,63.1,34.62 ± 1.06,min,34.62,primary,Table 2 r7 c4/3,表题写最适温度，按列名和正文第 19 段识别为 Tm。
+PMC8339078,8339078_60,row8,0,60,DSC,65.5,65.5,44.88 ± 0.86,min,44.88,primary,Table 2 r8 c4/3,表题写最适温度，按列名和正文第 19 段识别为 Tm。
+PMC8339078,8339078_60,row9,0,60,DSC,69.5,69.5,55.31 ± 0.88,min,55.31,primary,Table 2 r9 c4/3,表题写最适温度，按列名和正文第 19 段识别为 Tm。
+PMC9399683,9399683_45,row2,1,45,DSF,50.6 ± 0.1,50.6,11.2,min,11.2,primary,Table 2 r2 c5/6,采样间隔 20 分钟，参照半衰期短于首个间隔。
+PMC9399683,9399683_45,row3,0,45,DSF,52.7 ± 0.2,52.7,25.4,min,25.4,primary,Table 2 r3 c5/6,采样间隔 20 分钟，参照半衰期短于首个间隔。
+PMC9399683,9399683_45,row4,0,45,DSF,51.8 ± 0.1,51.8,21.5,min,21.5,primary,Table 2 r4 c5/6,采样间隔 20 分钟，参照半衰期短于首个间隔。
+PMC9399683,9399683_45,row5,0,45,DSF,54.2 ± 0.3,54.2,100.0,min,100.0,primary,Table 2 r5 c5/6,采样间隔 20 分钟，参照半衰期短于首个间隔。
+PMC13261307,13261307_60,row3,1,60,Thermofluor_signal_unclear,58.3 ± 0.6,58.3,18.7,min,18.7,primary,Table 1 r3 c9/10,第 41 段同时写有染料和内源荧光。第 43 段给出的观测上限为 120 分钟。
+PMC13261307,13261307_60,row4,0,60,Thermofluor_signal_unclear,59.0 ± 0.0,59.0,30.1,min,30.1,primary,Table 1 r4 c9/10,第 41 段同时写有染料和内源荧光。第 43 段给出的观测上限为 120 分钟。
+PMC13261307,13261307_60,row5,0,60,Thermofluor_signal_unclear,61.7 ± 0.5,61.7,478.2,min,478.2,duration_extrapolated,Table 1 r5 c9/10,第 41 段同时写有染料和内源荧光。第 43 段给出的观测上限为 120 分钟。
+PMC13261307,13261307_60,row6,0,60,Thermofluor_signal_unclear,58.0 ± 0.0,58.0,37.1,min,37.1,primary,Table 1 r6 c9/10,第 41 段同时写有染料和内源荧光。第 43 段给出的观测上限为 120 分钟。
+PMC13261307,13261307_60,row7,0,60,Thermofluor_signal_unclear,62.0 ± 0.0,62.0,194.1,min,194.1,duration_extrapolated,Table 1 r7 c9/10,第 41 段同时写有染料和内源荧光。第 43 段给出的观测上限为 120 分钟。
+PMC6148764,6148764_50,row2,1,50,unresolved,48.17,48.17,2.3 ± 0.1,min,2.3,method_conflict,Table 1 r2 c4/3,正文第 14 段与第 38–39 段的 CD 和 DSC 说明不一致。
+PMC6148764,6148764_50,row3,0,50,unresolved,48.61,48.61,9.2 ± 0.4,min,9.2,method_conflict,Table 1 r3 c4/3,正文第 14 段与第 38–39 段的 CD 和 DSC 说明不一致。
+PMC6148764,6148764_50,row4,0,50,unresolved,49.42,49.42,9.3 ± 0.5,min,9.3,method_conflict,Table 1 r4 c4/3,正文第 14 段与第 38–39 段的 CD 和 DSC 说明不一致。
+PMC6148764,6148764_50,row5,0,50,unresolved,49.59,49.59,10.2 ± 0.4,min,10.2,method_conflict,Table 1 r5 c4/3,正文第 14 段与第 38–39 段的 CD 和 DSC 说明不一致。
+PMC6148764,6148764_50,row6,0,50,unresolved,50.28,50.28,11.0 ± 0.5,min,11.0,method_conflict,Table 1 r6 c4/3,正文第 14 段与第 38–39 段的 CD 和 DSC 说明不一致。
+PMC6148764,6148764_50,row7,0,50,unresolved,50.62,50.62,15.2 ± 0.9,min,15.2,method_conflict,Table 1 r7 c4/3,正文第 14 段与第 38–39 段的 CD 和 DSC 说明不一致。
+PMC7492553,7492553_20,row3,1,20,DSF,60,60.0,139.63,min,139.63,primary,body p31 + Table 2 r3 c2,仅用温度系列。同一材料的 Tm 在各温度复用。
+PMC7492553,7492553_20,row4,0,20,DSF,66.0,66.0,272.60,min,272.6,primary,body p31 + Table 2 r4 c2,仅用温度系列。同一材料的 Tm 在各温度复用。
+PMC7492553,7492553_20,row5,0,20,DSF,62.5,62.5,183.47,min,183.47,primary,body p31 + Table 2 r5 c2,仅用温度系列。同一材料的 Tm 在各温度复用。
+PMC7492553,7492553_20,row6,0,20,DSF,68,68.0,392.54,min,392.54,primary,body p31 + Table 2 r6 c2,仅用温度系列。同一材料的 Tm 在各温度复用。
+PMC7492553,7492553_30,row3,1,30,DSF,60,60.0,89.81,min,89.81,primary,body p31 + Table 2 r3 c3,仅用温度系列。同一材料的 Tm 在各温度复用。
+PMC7492553,7492553_30,row4,0,30,DSF,66.0,66.0,174.20,min,174.2,primary,body p31 + Table 2 r4 c3,仅用温度系列。同一材料的 Tm 在各温度复用。
+PMC7492553,7492553_30,row5,0,30,DSF,62.5,62.5,128.81,min,128.81,primary,body p31 + Table 2 r5 c3,仅用温度系列。同一材料的 Tm 在各温度复用。
+PMC7492553,7492553_30,row6,0,30,DSF,68,68.0,232.15,min,232.15,primary,body p31 + Table 2 r6 c3,仅用温度系列。同一材料的 Tm 在各温度复用。
+PMC7492553,7492553_40,row3,1,40,DSF,60,60.0,67.46,min,67.46,primary,body p31 + Table 2 r3 c4,仅用温度系列。同一材料的 Tm 在各温度复用。
+PMC7492553,7492553_40,row4,0,40,DSF,66.0,66.0,129.26,min,129.26,primary,body p31 + Table 2 r4 c4,仅用温度系列。同一材料的 Tm 在各温度复用。
+PMC7492553,7492553_40,row5,0,40,DSF,62.5,62.5,92.15,min,92.15,primary,body p31 + Table 2 r5 c4,仅用温度系列。同一材料的 Tm 在各温度复用。
+PMC7492553,7492553_40,row6,0,40,DSF,68,68.0,149.25,min,149.25,primary,body p31 + Table 2 r6 c4,仅用温度系列。同一材料的 Tm 在各温度复用。
+PMC7492553,7492553_50,row3,1,50,DSF,60,60.0,32.56,min,32.56,primary,body p31 + Table 2 r3 c5,仅用温度系列。同一材料的 Tm 在各温度复用。
+PMC7492553,7492553_50,row4,0,50,DSF,66.0,66.0,64.25,min,64.25,primary,body p31 + Table 2 r4 c5,仅用温度系列。同一材料的 Tm 在各温度复用。
+PMC7492553,7492553_50,row5,0,50,DSF,62.5,62.5,43.51,min,43.51,primary,body p31 + Table 2 r5 c5,仅用温度系列。同一材料的 Tm 在各温度复用。
+PMC7492553,7492553_50,row6,0,50,DSF,68,68.0,73.12,min,73.12,primary,body p31 + Table 2 r6 c5,仅用温度系列。同一材料的 Tm 在各温度复用。
+PMC7492553,7492553_60,row3,1,60,DSF,60,60.0,18.32,min,18.32,primary,body p31 + Table 2 r3 c6,仅用温度系列。同一材料的 Tm 在各温度复用。
+PMC7492553,7492553_60,row4,0,60,DSF,66.0,66.0,38.36,min,38.36,primary,body p31 + Table 2 r4 c6,仅用温度系列。同一材料的 Tm 在各温度复用。
+PMC7492553,7492553_60,row5,0,60,DSF,62.5,62.5,25.91,min,25.91,primary,body p31 + Table 2 r5 c6,仅用温度系列。同一材料的 Tm 在各温度复用。
+PMC7492553,7492553_60,row6,0,60,DSF,68,68.0,48.62,min,48.62,primary,body p31 + Table 2 r6 c6,仅用温度系列。同一材料的 Tm 在各温度复用。
+PMC4906821,4906821_65,row3,1,65,DSC,50.55,50.55,25,min,25.0,assay_context,body p31 + Table 1 r3 c2,各材料采用各自最适 pH，见正文第 54 段。
+PMC4906821,4906821_65,row4,0,65,DSC,54.19,54.19,77,min,77.0,assay_context,body p31 + Table 1 r4 c2,各材料采用各自最适 pH，见正文第 54 段。
+PMC4906821,4906821_65,row5,0,65,DSC,51.14,51.14,41,min,41.0,assay_context,body p31 + Table 1 r5 c2,各材料采用各自最适 pH，见正文第 54 段。
+PMC4906821,4906821_65,row6,0,65,DSC,52.02,52.02,39,min,39.0,assay_context,body p31 + Table 1 r6 c2,各材料采用各自最适 pH，见正文第 54 段。
+PMC4906821,4906821_65,row7,0,65,DSC,56.49,56.49,60,min,60.0,assay_context,body p31 + Table 1 r7 c2,各材料采用各自最适 pH，见正文第 54 段。
+PMC4906821,4906821_70,row3,1,70,DSC,50.55,50.55,3,min,3.0,assay_context,body p31 + Table 1 r3 c3,各材料采用各自最适 pH，见正文第 54 段。
+PMC4906821,4906821_70,row4,0,70,DSC,54.19,54.19,56,min,56.0,assay_context,body p31 + Table 1 r4 c3,各材料采用各自最适 pH，见正文第 54 段。
+PMC4906821,4906821_70,row5,0,70,DSC,51.14,51.14,3,min,3.0,assay_context,body p31 + Table 1 r5 c3,各材料采用各自最适 pH，见正文第 54 段。
+PMC4906821,4906821_70,row6,0,70,DSC,52.02,52.02,4,min,4.0,assay_context,body p31 + Table 1 r6 c3,各材料采用各自最适 pH，见正文第 54 段。
+PMC4906821,4906821_70,row7,0,70,DSC,56.49,56.49,15,min,15.0,assay_context,body p31 + Table 1 r7 c3,各材料采用各自最适 pH，见正文第 54 段。
+PMC4906821,4906821_75,row3,1,75,DSC,50.55,50.55,1,min,1.0,assay_context,body p31 + Table 1 r3 c4,各材料采用各自最适 pH，见正文第 54 段。
+PMC4906821,4906821_75,row4,0,75,DSC,54.19,54.19,37,min,37.0,assay_context,body p31 + Table 1 r4 c4,各材料采用各自最适 pH，见正文第 54 段。
+PMC4906821,4906821_75,row5,0,75,DSC,51.14,51.14,4.5,min,4.5,assay_context,body p31 + Table 1 r5 c4,各材料采用各自最适 pH，见正文第 54 段。
+PMC4906821,4906821_75,row6,0,75,DSC,52.02,52.02,3.5,min,3.5,assay_context,body p31 + Table 1 r6 c4,各材料采用各自最适 pH，见正文第 54 段。
+PMC4906821,4906821_75,row7,0,75,DSC,56.49,56.49,30,min,30.0,assay_context,body p31 + Table 1 r7 c4,各材料采用各自最适 pH，见正文第 54 段。
+PMC4906821,4906821_80,row3,1,80,DSC,50.55,50.55,0.5,min,0.5,assay_context,body p31 + Table 1 r3 c5,各材料采用各自最适 pH，见正文第 54 段。
+PMC4906821,4906821_80,row4,0,80,DSC,54.19,54.19,31,min,31.0,assay_context,body p31 + Table 1 r4 c5,各材料采用各自最适 pH，见正文第 54 段。
+PMC4906821,4906821_80,row5,0,80,DSC,51.14,51.14,7,min,7.0,assay_context,body p31 + Table 1 r5 c5,各材料采用各自最适 pH，见正文第 54 段。
+PMC4906821,4906821_80,row6,0,80,DSC,52.02,52.02,25,min,25.0,assay_context,body p31 + Table 1 r6 c5,各材料采用各自最适 pH，见正文第 54 段。
+PMC4906821,4906821_80,row7,0,80,DSC,56.49,56.49,22,min,22.0,assay_context,body p31 + Table 1 r7 c5,各材料采用各自最适 pH，见正文第 54 段。
+PMC7568399,7568399_55,row2,1,55,nanoDSF,59.6 ± 0.40,59.6,11.6,min,11.6,primary,Table 1 r2 c5 + Table 3 r2 c4,两表按材料对应。与 57 °C 组共享两项 Tm。
+PMC7568399,7568399_55,row3,0,55,nanoDSF,62.12 ± 0.02,62.12,150,min,150.0,primary,Table 1 r4 c5 + Table 3 r3 c4,两表按材料对应。与 57 °C 组共享两项 Tm。
+PMC7568399,7568399_57,row2,1,57,nanoDSF,59.6 ± 0.40,59.6,2,min,2.0,primary,Table 2 r2 c3 + Table 3 r2 c4,以论文的 M0 为参照。仅保留两表同编号。
+PMC7568399,7568399_57,row3,0,57,nanoDSF,62.12 ± 0.02,62.12,40,min,40.0,primary,Table 2 r3 c3 + Table 3 r3 c4,以论文的 M0 为参照。仅保留两表同编号。
+PMC7568399,7568399_57,row4,0,57,nanoDSF,63.93 ± 0.30,63.93,210,min,210.0,primary,Table 2 r7 c3 + Table 3 r4 c4,以论文的 M0 为参照。仅保留两表同编号。
+PMC7568399,7568399_57,row5,0,57,nanoDSF,64.94 ± 0.20,64.94,1258,min,1258.0,primary,Table 2 r11 c3 + Table 3 r5 c4,以论文的 M0 为参照。仅保留两表同编号。
+PMC7568399,7568399_57,row6,0,57,nanoDSF,64.35 ± 0.31,64.35,2498,min,2498.0,primary,Table 2 r12 c3 + Table 3 r6 c4,以论文的 M0 为参照。仅保留两表同编号。
+PMC7568399,7568399_57,row7,0,57,nanoDSF,64.24 ± 0.23,64.24,3371,min,3371.0,primary,Table 2 r13 c3 + Table 3 r7 c4,以论文的 M0 为参照。仅保留两表同编号。
+PMC6627800,6627800_45,row2,1,45,DSC,57.2,57.2,1.90,h,114.0,assay_context,Table 2 r2 c6 + body p9,残活复测条件可能随材料变化。见正文第 9、23–24 段。
+PMC6627800,6627800_45,row3,0,45,DSC,54.3,54.3,0.37,h,22.2,assay_context,Table 2 r3 c6 + body p9,残活复测条件可能随材料变化。见正文第 9、23–24 段。
+PMC6627800,6627800_45,row4,0,45,DSC,58.9,58.9,4.15,h,249.0,assay_context,Table 2 r4 c6 + body p9,残活复测条件可能随材料变化。见正文第 9、23–24 段。
+PMC6627800,6627800_45,row5,0,45,DSC,57.6,57.6,3.06,h,183.6,text_conflict,Table 2 r5 c6 + body p9,正文第 10 段与表中 Tm 不符。
+PMC6627800,6627800_45,row6,0,45,DSC,55.6,55.6,0.75,h,45.0,assay_context,Table 2 r6 c6 + body p9,残活复测条件可能随材料变化。见正文第 9、23–24 段。
+PMC6627800,6627800_45,row7,0,45,DSC,55.4,55.4,0.56,h,33.6,assay_context,Table 2 r7 c6 + body p9,残活复测条件可能随材料变化。见正文第 9、23–24 段。
+PMC6627800,6627800_45,row8,0,45,DSC,55.4,55.4,0.41,h,24.6,assay_context,Table 2 r8 c6 + body p9,残活复测条件可能随材料变化。见正文第 9、23–24 段。
