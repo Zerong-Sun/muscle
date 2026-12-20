@@ -1,5 +1,7 @@
 # Muscle Properties · 数据库与训练指南
 
+[蛋白质评分方法与复算 · 2026-12-21](../evaluations/retention/README.md) · 按实测差距复核已有排序，含方法与指标字典、跨库示例及 SQLite 和 DuckDB 查询库。
+
 [最新复验报告](../evaluations/2026-12-19/v10/README.md) · [历次进展](../evaluations/README.md) · [文献更新手册](../properties/sources/v6_literature/README.md)
 
 [项目首页](../README.md) · [输入样例](examples/synthetic.jsonl) · [训练代码](train.py) · [模型回测](../evaluations/2026-12-16/training.md) · [数据库卡](dataset_card.md)

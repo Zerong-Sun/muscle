@@ -1,0 +1,29 @@
+{
+  "version": "2026-12-21",
+  "benchmark": "2026-12-20",
+  "mode": "retrospective aggregate evaluation",
+  "tables_per_database": 20,
+  "rows_per_database": 906,
+  "tests": {
+    "test_score.py": 13,
+    "benchmark/test_rescore.py": 13,
+    "historical_group_rows": 270,
+    "matched_aggregate_statistics_xylanase": 42,
+    "external_check_max_abs_diff": 1.1102230246251565e-16
+  },
+  "navigation": {
+    "widths": [
+      1400,
+      960,
+      768,
+      390,
+      320
+    ],
+    "controls": 65,
+    "old_fragments": 5,
+    "errors": []
+  },
+  "local_references_checked_including_entries": 199,
+  "external_urls_checked": 13,
+  "data_files": "archive/inventory.csv"
+}

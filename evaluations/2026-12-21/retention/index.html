@@ -1,0 +1,336 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>蛋白质评分方法与复用指南 · 2026.12.21</title><style>
+:root{--bg:#F5F6F9;--ink:#242633;--dim:#565E72;--line:#BDC1CD;--accent:#A6473B;--title:"Songti SC","STSong","Noto Serif CJK SC",serif}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.75 "PingFang SC","Noto Sans CJK SC",sans-serif;overflow-wrap:anywhere}
+aside{position:fixed;top:0;bottom:0;left:0;width:248px;background:var(--bg);border-right:1px solid var(--line);padding:82px 24px;overflow-y:auto;z-index:2}
+a{color:var(--accent);text-underline-offset:4px;text-decoration-thickness:1px}
+nav a{display:block;padding:12px 0;border-bottom:1px solid var(--line);font-size:16px;color:var(--ink);text-decoration:none}
+nav a:hover,nav a[aria-current]{color:var(--accent)}
+i{font-style:normal;font:14px ui-monospace,monospace;color:var(--accent);margin-right:13px}
+main{padding:56px 44px 100px;margin-left:248px}
+article{margin:auto;max-width:890px}
+body.hide aside{display:none}body.hide main{margin-left:0}
+button{border:1px solid var(--line);font:inherit;font-size:14px;color:var(--ink);background:var(--bg);border-radius:4px;padding:6px 12px;cursor:pointer}
+button:hover,button[aria-pressed=true]{color:var(--bg);background:var(--ink)}
+#menu{position:fixed;top:16px;left:20px;z-index:3}
+h1,summary{font-family:var(--title);font-weight:600;line-height:1.4}
+h1{font-size:48px;margin:14px 0 20px}
+summary{font-size:26px;cursor:pointer;padding:23px 0;list-style:none}
+summary::-webkit-details-marker{display:none}summary:after{content:'＋';float:right;font:22px/1.6 sans-serif;color:var(--dim)}
+details[open] summary:after{content:'−'}
+details{border-top:1px solid var(--line);scroll-margin:60px}
+details[open]{padding-bottom:30px}
+p,li{max-width:42em;margin:0 0 1.3em}ol,ul{padding-left:1.45em}
+small,figcaption,.note{font-size:14px;color:var(--dim);line-height:1.75}
+small{display:block;letter-spacing:.06em}
+header{padding-bottom:14px}
+.toolbar{margin-top:24px;display:flex;gap:8px}
+.scroll{overflow-x:auto;margin:5px 0 24px}
+table{border-collapse:collapse;text-align:left;font-size:16px;line-height:1.65;width:100%;min-width:620px;font-variant-numeric:tabular-nums}
+td,th{vertical-align:top;text-align:left;padding:10px;border-bottom:1px solid var(--line)}
+th{border-top:1px solid var(--line);color:var(--dim);font-weight:500}
+td:first-child,th:first-child{padding-left:0;min-width:105px}
+tr:hover{background:rgba(189,193,205,.14)}
+code{font:14px/1.8 ui-monospace,monospace}
+pre{background:rgba(189,193,205,.16);border-left:2px solid var(--dim);padding:14px 18px;overflow-x:auto}
+figure{margin:16px 0 34px;padding:18px 0 20px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.chart{display:grid;grid-template-columns:8em 1fr 5em 6em;gap:10px;align-items:center;padding:6px 0;font-variant-numeric:tabular-nums}
+.chart span:nth-last-child(-n+2){text-align:right}
+.track{height:12px;background:rgba(189,193,205,.36)}
+.track b{height:100%;display:block;background:var(--dim)}
+.chart:first-of-type .track b{background:var(--dim)}
+figcaption{margin-top:16px}.buttons{display:flex;gap:10px;margin:14px 0}
+#summary{font-weight:500}
+@media(max-width:980px){main{margin:0;padding:72px 24px}#menu{top:8px;left:14px}body.hide:before{content:"";display:block;position:fixed;top:0;left:0;right:0;height:54px;background:var(--bg);border-bottom:1px solid var(--line);z-index:1}aside{box-shadow:8px 0 18px #2426331c}}
+@media(max-width:600px){main{padding:68px 16px}body{font-size:16px}h1{font-size:32px}summary{font-size:22px}table{font-size:15px}.chart{grid-template-columns:6.2em 1fr 4.5em 3.5em;gap:6px;font-size:14px}.note{font-size:13px}.buttons button{padding:6px 9px}}
+@media print{@page{size:A4;margin:18mm}aside,#menu,button,header p:nth-last-child(-n+2){display:none}body{font-size:11pt}main{padding:0;margin:0}h1{font-size:24pt}summary{font-size:16pt;break-after:avoid}summary:after{display:none}table{font-size:9pt;min-width:0}code,small,figcaption{font-size:9pt}tr,figure,pre{break-inside:avoid}.scroll{overflow:visible}pre{white-space:pre-wrap}}
+</style></head><body id="top"><button id="menu" aria-controls="toc">目录</button><aside id="toc"><small>方法与复算　/　2026.12</small><nav><a href="#top">使用说明</a><a href="#评分方法"><i>01</i>评分方法</a><a href="#各项分数"><i>02</i>各项分数</a><a href="#结果与结论"><i>03</i>结果与结论</a><a href="#迁移到其他数据库"><i>04</i>迁移到其他数据库</a><a href="#原件与复算"><i>05</i>原件与复算</a></nav><div class="toolbar"><button id="expand">全部展开</button><button id="fold">全部收起</button></div></aside><main><article><header><small>耐碱评价　 /　 方法说明与跨库检验</small><h1>蛋白质评分方法与复用指南</h1>
+<p>2026 年 12 月 21 日版。新版用<strong>实测差距加权一致率</strong>评价已有排序，同时报告每次选择的平均损失（含排对，预测并列计半损失）。可以把同一套评价程序用于其他蛋白质和数据库，前提是已有可比较的实测值与预测分。历史数据支持保留四项等权和冻结联合校准两种方法，尚不足以认定一套参数普遍更好。</p>
+<p><a href="#%E8%AF%84%E5%88%86%E6%96%B9%E6%B3%95">评分方法</a> · <a href="#%E5%90%84%E9%A1%B9%E5%88%86%E6%95%B0">各项分数</a> · <a href="#%E7%BB%93%E6%9E%9C%E4%B8%8E%E7%BB%93%E8%AE%BA">结果与结论</a> · <a href="#%E8%BF%81%E7%A7%BB%E5%88%B0%E5%85%B6%E4%BB%96%E6%95%B0%E6%8D%AE%E5%BA%93">迁移到其他数据库</a> · <a href="#%E5%8E%9F%E4%BB%B6%E4%B8%8E%E5%A4%8D%E7%AE%97">原件与复算</a></p>
+<p><a href="README.md">文字版</a> · <a href="benchmark/index.html">历史统计图表</a> · <a href="database.md">数据库指南</a> · <a href="archive/evaluation.sqlite">SQLite</a> · <a href="archive/evaluation.duckdb">DuckDB</a></p>
+</header><details open id="评分方法"><summary><i>01</i>评分方法</summary>
+<p>先看分数回答哪个问题。历史风险分描述化学路径，排序分给出已有方法的判断，统计评价分才回答这些判断与实测有多一致。<strong>74.97% 是一批比较的加权一致率，不能解释为某条蛋白的保留率或成功概率。</strong></p>
+<div class="scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>评分层次</th>
+<th>原始分数或方法</th>
+<th>含义</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>路径风险</td>
+<td>M1 脱酰胺与异构化，M2 肽键断裂与水解，M3 β-消除与消旋，M4 交联与氧化</td>
+<td>各 0–10 分，分高表示该路径风险较高。历史化学概览取有证据支持的最高分，无支持留空</td>
+</tr>
+<tr>
+<td>证据范围</td>
+<td>C1–C4，各 0–1</td>
+<td>分别记录各模块规则覆盖的单元比例。零覆盖表示缺少判断依据</td>
+</tr>
+<tr>
+<td>简单计数 <code>simple_count</code></td>
+<td>历史参考链计数</td>
+<td>作为对照，计数相同经常出现并列</td>
+</tr>
+<tr>
+<td>四项等权 <code>equal</code></td>
+<td>四个已有风险分各占四分之一</td>
+<td>低风险排前。四项都要有值，缺测不能填零</td>
+</tr>
+<tr>
+<td>联合校准加覆盖率 <code>rank_coverage</code></td>
+<td>四项风险、简单计数和四项规则覆盖率，共九项</td>
+<td>研究内比较按留出划分重估。与外部复核的冻结参数分开解读</td>
+</tr>
+<tr>
+<td>冻结联合校准 <code>fixed</code></td>
+<td>在两个参考研究中确定后固定</td>
+<td>七个外部来源均未参与这一步拟合，按已有预测方向复核</td>
+</tr>
+<tr>
+<td>跨研究互换 <code>transfer</code></td>
+<td>用一项研究的历史校准评价另一项</td>
+<td>两次整研究留出，单列结果。不能与七来源成绩相加</td>
+</tr>
+</tbody>
+</table></div>
+<p><a href="tables/methods.csv">方法字典 methods.csv</a> 收录原始量表和历史方法。<a href="benchmark/evidence/sums.csv">汇总计数 sums.csv</a> 保留当时的排对、并列和排反判定。新版更新了统计评价，未改动历史方法的参数或原始实测值。</p>
+</details><details open id="各项分数"><summary><i>02</i>各项分数</summary>
+<p>同一研究、同一测量指标、同一工况与单位内，两条记录构成一次比较。先排除实测相同的记录对。实测差距取绝对值 g。方向正确记 1，预测并列记 0.5，排反记 0。半分对应在必须二选一时随机选择的期望。</p>
+<p><strong>相差 1 个和 30 个百分点，排错的代价差多少？</strong> <a href="example/demo.csv">演示表</a>第一组的三个实测值为 90、89、60。若只把前两项排反，普通一致率为 2/3，差距加权后为 (29 + 30) / (1 + 29 + 30) = 98.33%，平均损失为 1/3 个百分点。它降低了小差距对评估的影响，原始读数的误差仍然存在。</p>
+<p>令排对、预测并列、排反次数分别为 C、T、W，总次数 N = C + T + W。三类的实测差距之和分别为 G_C、G_T、G_W，总和为 G。比率在表内按 0–1 保存。没有分母时留空。</p>
+<div class="scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>指标</th>
+<th>怎样计算</th>
+<th>如何解读</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>普通一致率</td>
+<td>(C + 0.5T) / N</td>
+<td>每次比较计等额分数，保留旧口径</td>
+</tr>
+<tr>
+<td><strong>差距加权一致率</strong></td>
+<td>(G_C + 0.5G_T) / G</td>
+<td>主指标。实测差距越大，排错扣分越多</td>
+</tr>
+<tr>
+<td>平均选择损失</td>
+<td>(G_W + 0.5G_T) / N</td>
+<td>越低越好。保留率用百分点，其他终点用原差值单位</td>
+</tr>
+<tr>
+<td>排反率、预测并列率</td>
+<td>W / N、T / N</td>
+<td>分开看明确错误和未分高低</td>
+</tr>
+<tr>
+<td>明确选择率</td>
+<td>(C + W) / N</td>
+<td>检查低排反率是否来自大量预测并列</td>
+</tr>
+<tr>
+<td>明确选择时的排反率、损失</td>
+<td>W / (C + W)、G_W / (C + W)</td>
+<td>只看有方向的比较，不能代替全样本结果</td>
+</tr>
+<tr>
+<td>比较覆盖率、差距覆盖率</td>
+<td>筛选后 N、G 分别除以筛选前 N、G</td>
+<td>说明界值筛选留下多少证据，与模块覆盖率分开</td>
+</tr>
+</tbody>
+</table></div>
+<p><a href="tables/metrics.csv">指标字典 metrics.csv</a> 共列出 16 项。通用工具直接给出以上 10 项。历史复核另有 5 点和 10 点截顶、三项重复配对减权和超额损失，适用单位与重复登记要求见<a href="benchmark/README.md">历史口径</a>。这些诊断不能相加成一个新总分。</p>
+<p><strong>汇总前先确定研究问题。</strong> 主结果在每个来源内计算再平均，回答换一份资料时的表现。合并结果先将所有来源的计数与差距相加再算，回答在这批比较上的表现。两者都保留。历史耐碱结果跨不同读数作描述性对照，应用时优先看同一终点。</p>
+</details><details open id="结果与结论"><summary><i>03</i>结果与结论</summary>
+<p>2026 年 12 月 20 日快照有 <a href="benchmark/evidence/archive_sources.csv">7 个外部来源、22 个工况、255 条观测</a>，形成 2,837 次实测不等的比较。下表除最后一列外都对来源等权。损失以保留率百分点计，其他列为百分比。<a href="benchmark/data/overview.csv">完整结果 overview.csv</a></p><figure aria-label="不同汇总方式下三种方法的加权一致率与选择损失">
+<strong>同样的比较，怎样汇总会改变结论？</strong>
+<div class="buttons"><button data-mode="source_mean" aria-pressed="true">每个来源等权</button><button data-mode="all_pairs" aria-pressed="false">全部比较合并</button></div>
+<div class="chart note"><span>历史方法</span><span>0 至 100%</span><span>加权分</span><span>损失</span></div>
+<div id="bars"></div><div id="summary" aria-live="polite"></div>
+<figcaption>图 1　条长为实测差距加权一致率，右列为平均损失，单位为百分点。两种视图包含同样的 2,837 次比较。数据取自 <a href="benchmark/data/overview.csv">overview.csv</a>。</figcaption></figure>
+<div class="scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>历史方法</th>
+<th style="text-align:right">普通一致率</th>
+<th style="text-align:right">加权一致率</th>
+<th style="text-align:right">平均损失</th>
+<th style="text-align:right">预测并列率</th>
+<th style="text-align:right">全部合并加权</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>四项等权</td>
+<td style="text-align:right">61.70%</td>
+<td style="text-align:right">71.66%</td>
+<td style="text-align:right">2.46</td>
+<td style="text-align:right">4.04%</td>
+<td style="text-align:right"><strong>72.98%</strong></td>
+</tr>
+<tr>
+<td>简单计数</td>
+<td style="text-align:right">63.30%</td>
+<td style="text-align:right">70.53%</td>
+<td style="text-align:right">2.93</td>
+<td style="text-align:right">53.23%</td>
+<td style="text-align:right">67.71%</td>
+</tr>
+<tr>
+<td>冻结联合校准</td>
+<td style="text-align:right">66.13%</td>
+<td style="text-align:right"><strong>74.97%</strong></td>
+<td style="text-align:right"><strong>2.34</strong></td>
+<td style="text-align:right">4.04%</td>
+<td style="text-align:right">71.74%</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>为什么保留两套方法？</strong> 冻结联合校准比四项等权高 3.31 个百分点，但只在 7 个来源中的 3 个领先。最小来源仅 20 对，两法相差 23.61 个百分点，对来源等权均值的贡献约为 3.37 个百分点。去掉这一份，其余六份平均差约为 −0.07 个百分点。按来源成对重抽得到的探索性 95% 区间为 −1.84 至 +10.66 个百分点。<a href="benchmark/data/sources.csv">逐来源</a> · <a href="benchmark/data/leave_one.csv">逐一省略</a> · <a href="benchmark/data/intervals.csv">区间</a></p>
+<p><strong>差距很小时怎么判断？</strong> 去掉差距不超过 1 个百分点的配对，仍保留 89.25% 的比较和 99.13% 的实测差距，冻结方法从 74.97% 变为 75.26%。若允许每条读数各偏移最多 ±0.25 个百分点，原先 0.12 个百分点的平均损失优势在最不利组合下已可反转。这个偏移只是假设，现有资料缺少批次和同条件独立重复，无法估计真实测量误差。<a href="benchmark/data/margins.csv">十档界值</a> · <a href="benchmark/data/reading_error.csv">读数敏感性</a></p>
+<p><strong>不同配基的加权一致率。</strong> 下表按测量终点分列，分别比较三种方法。</p>
+<div class="scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>对象与指标</th>
+<th>证据</th>
+<th style="text-align:right">四项等权</th>
+<th style="text-align:right">简单计数</th>
+<th style="text-align:right">联合校准</th>
+<th>解释</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Protein A 柱载量</td>
+<td>5 份，1,264 对</td>
+<td style="text-align:right">70.76%</td>
+<td style="text-align:right">70.72%</td>
+<td style="text-align:right">冻结 76.25%</td>
+<td>来源等权下有优势</td>
+</tr>
+<tr>
+<td>Protein A 表面等离子体共振读数</td>
+<td>1 份，1,461 对</td>
+<td style="text-align:right">66.98%</td>
+<td style="text-align:right">68.92%</td>
+<td style="text-align:right">冻结 66.12%</td>
+<td>未见同步提高</td>
+</tr>
+<tr>
+<td>Protein L 核心组</td>
+<td>1 份，112 对</td>
+<td style="text-align:right">80.80%</td>
+<td style="text-align:right">71.20%</td>
+<td style="text-align:right">冻结 77.39%</td>
+<td>单一来源，四项等权较高</td>
+</tr>
+<tr>
+<td>CH1 整研究留出</td>
+<td>1 份，118 对</td>
+<td style="text-align:right">34.04%</td>
+<td style="text-align:right">90.38%</td>
+<td style="text-align:right">互换 26.30%</td>
+<td>用另一项研究的校准，迁移表现弱</td>
+</tr>
+<tr>
+<td>Protein G</td>
+<td>缺少同材料配对</td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">—</td>
+<td>暂无可核验分数</td>
+</tr>
+</tbody>
+</table></div>
+<p>分项取自 <a href="benchmark/data/overview.csv">overview.csv</a> 和 <a href="benchmark/data/transfer.csv">transfer.csv</a>。CH1 的简单计数表现最高，但有 21.19% 的比较预测并列，且只来自一项研究。CH1 与触珠蛋白（Hp）两次互换共 938 对，Hp 互换加权一致率为 21.79%。两项都另列，不计入外部 2,837 对。对缺少实测的新蛋白，当前流程无法给出一致率。</p>
+</details><details open id="迁移到其他数据库"><summary><i>04</i>迁移到其他数据库</summary>
+<p><strong>可以复用的是评价规则和程序。</strong> 在木聚糖酶三篇研究的已有预测中，17 项观测对应 7 种方法、119 条预测。45 对中排除 1 对实测相同，剩余 44 对。四种能区分样品的方法在本例的来源等权加权一致率均为 95.77%，三个常量对照均为 50%。损失单位是半衰期比值的自然对数，不能与保留率百分点合并。该例检验了程序迁移，未验证耐碱参数可外推。<a href="example/README.md">原表筛选与来源</a> · <a href="tables/xylanase_summary.csv">跨库汇总</a></p>
+<ol>
+<li>先定义独立来源和可比较的工况，核对材料、时点、分母、测量方法与单位。保留未参与模型拟合的既有预测，按来源或材料检查数据泄漏。没有独立留出时标为回顾性结果。</li>
+<li>以<a href="example/demo.csv">八列示例</a>为模板。每行一个对象的一种预测。研究记录和方法必须一一对齐，实测结果不可随方法改变。重测及别名要在上游先核对，缺测和上下界不能当作点值。</li>
+<li>先报告零界值结果和两种汇总，再按事先约定的实测分辨率做敏感性分析。分工况、分终点评价，禁止从一组界值里挑最高分报告。重复引用同一研究须归并来源。</li>
+</ol>
+<div class="scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>输入列</th>
+<th>键与数值要求</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>source</code>、<code>panel</code></td>
+<td>研究标识和可比工况标识。同一来源内只有同一工况的对象可比较</td>
+</tr>
+<tr>
+<td><code>endpoint</code>、<code>unit</code></td>
+<td>测量指标和单位。不同组合各自输出</td>
+</tr>
+<tr>
+<td><code>item</code>、<code>method</code></td>
+<td>组内匿名对象编号和已有方法名称。两者的组合在组内必须唯一</td>
+</tr>
+<tr>
+<td><code>observed</code>、<code>predicted</code></td>
+<td>有限数值。默认预测与实测方向一致，反向方法用 <code>--lower 方法名</code> 标记</td>
+</tr>
+</tbody>
+</table></div>
+<p>在本目录用 Python 3.10 或更新版本运行。CSV 和 SQLite 只用标准库，DuckDB 需另有 <code>duckdb</code>，本次验收版本为 1.5.5。每次指定新输出目录。首行可直接执行，后两行用于自备八列数据表的本地数据库。</p>
+<pre><code class="language-sh">python3 -B score.py example/demo.csv run-demo --baseline reference
+python3 -B score.py local.sqlite run-sqlite --table scores
+python3 -B score.py local.duckdb run-duckdb --table scores
+</code></pre>
+<p><a href="score.py">score.py</a> 只读输入，输出 <code>summary.csv</code>、<code>sources.csv</code>。指定基准且有对照时另写 <code>intervals.csv</code>。用 <code>--margin</code> 严格保留实测差距大于界值的比较。用 <code>--tolerance</code> 将预测差距不超过界值的比较视为并列。两者默认 0。非零界值只适用于单一终点和单位。同一次运行中，所有方法共用一个预测并列界值。量表不同请保持 0，或事先统一精度后再设置。反向标记按方法名在所有终点生效，方向不同请分开运行。</p>
+<p>区间按来源配对重抽，普通和加权分差为方法减基准，单位为百分点，损失差为基准减方法，正值均表示改善。2–7 个有效来源按排列次数精确枚举，更多来源用固定种子 20261221 重抽 10,000 次。少于两个有效来源不报区间。来源之间若不独立，区间仅供探索。筛选后没有可比对的来源单列，汇总显示有效与原始来源数，覆盖率按全部比较合并计算。</p>
+</details><details open id="原件与复算"><summary><i>05</i>原件与复算</summary>
+<ul>
+<li><a href="benchmark/criteria.md">统计判据 criteria.md</a>、<a href="benchmark/README.md">历史分析说明 README.md</a>、<a href="benchmark/review.pdf">历史报告 review.pdf</a> 和 <a href="benchmark/evidence/provenance.csv">provenance.csv</a> 保留上一轮原貌。历史说明中的解压步骤可略过。当前目录直接使用，历史数值从匿名汇总复算。</li>
+<li><a href="database.md">数据库说明 database.md</a>、<a href="archive/inventory.csv">表与字段 inventory.csv</a> 和 <a href="build_db.py">建库程序 build_db.py</a> 对应两种数据库。每库 20 表、906 行，含指标字典、统计结果与来源，行数不代表实验数。训练表和模型权重沿用原版。</li>
+<li><a href="example/README.md">跨库示例说明</a>、<a href="example/extract.py">提取程序 extract.py</a> 和 <a href="tables/xylanase_sources.csv">分来源统计</a> 记录三篇研究及项目预测快照。资料许可沿用各自来源。这里只分发汇总结果、演示表和复算代码。</li>
+<li><a href="SHA256SUMS">版本清单 SHA256SUMS</a> 可核对目录。下列命令分别检验本版、历史汇总、历史边界条件和两个查询库。最后一条需 DuckDB。</li>
+</ul>
+<pre><code class="language-sh">python3 -B test_score.py
+python3 -B benchmark/rescore.py
+python3 -B benchmark/test_rescore.py
+python3 -B build_db.py --verify archive
+</code></pre>
+</details></article></main><script>const views={"source_mean": [{"name": "四项等权", "rate": 71.66, "loss": 2.46}, {"name": "简单计数", "rate": 70.53, "loss": 2.93}, {"name": "冻结联合校准", "rate": 74.97, "loss": 2.34}], "all_pairs": [{"name": "四项等权", "rate": 72.98, "loss": 2.7}, {"name": "简单计数", "rate": 67.71, "loss": 3.23}, {"name": "冻结联合校准", "rate": 71.74, "loss": 2.83}]};
+
+const one=s=>document.querySelector(s),many=s=>Array.from(document.querySelectorAll(s));
+const mobile=matchMedia('(max-width:980px)'), list=many('details');
+function menu(show){document.body.classList.toggle('hide',!show);one('#menu').setAttribute('aria-expanded',String(show));one('#menu').textContent=show?'收起目录':'打开目录'}
+menu(!mobile.matches);mobile.onchange=()=>menu(!mobile.matches);
+one('#menu').onclick=()=>menu(document.body.classList.contains('hide'));
+document.onkeydown=e=>{if(e.key==='Escape')menu(false)};
+one('#expand').onclick=()=>list.forEach(d=>d.open=true);
+one('#fold').onclick=()=>list.forEach(d=>d.open=false);
+function jump(hash){
+ let t=document.getElementById(decodeURIComponent(hash.substring(1)));
+ if(!t)return;
+ if(t.tagName==='DETAILS')t.open=true;
+ many('nav a').forEach(a=>{if(a.hash===hash)a.setAttribute('aria-current','location');else a.removeAttribute('aria-current')});
+ if(mobile.matches)menu(false);
+ t.scrollIntoView();
+}
+many('a[href^="#"]').forEach(a=>a.onclick=()=>jump(a.hash));
+window.onhashchange=()=>jump(location.hash);
+function paint(mode){
+ many('[data-mode]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.mode===mode)));
+ one('#bars').innerHTML=views[mode].map(r=>'<div class="chart"><span>'+r.name+'</span><div class="track"><b style="width:'+r.rate+'%"></b></div><span>'+r.rate.toFixed(2)+'%</span><span>'+r.loss.toFixed(2)+'</span></div>').join('');
+ one('#summary').textContent=mode==='source_mean'?'每份资料权重相同，冻结联合校准高出 3.31 个百分点。':'合并所有差距后，四项等权高出 1.24 个百分点。';
+}
+many('[data-mode]').forEach(b=>b.onclick=()=>paint(b.dataset.mode));paint('source_mean');
+if(location.hash)jump(location.hash);
+let stored;window.onbeforeprint=()=>{stored=list.map(d=>d.open);list.forEach(d=>d.open=true)};
+window.onafterprint=()=>list.forEach((d,i)=>d.open=stored[i]);
+</script></body></html>

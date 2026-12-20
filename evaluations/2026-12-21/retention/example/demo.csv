@@ -1,0 +1,11 @@
+source,panel,endpoint,unit,item,method,observed,predicted
+study1,p1,readout,pp,a,reference,90,4
+study1,p1,readout,pp,b,reference,89,4
+study1,p1,readout,pp,c,reference,60,4
+study1,p1,readout,pp,a,review,90,2
+study1,p1,readout,pp,b,review,89,3
+study1,p1,readout,pp,c,review,60,1
+study2,p2,readout,pp,a,reference,40,1
+study2,p2,readout,pp,b,reference,50,2
+study2,p2,readout,pp,a,review,40,9
+study2,p2,readout,pp,b,review,50,9

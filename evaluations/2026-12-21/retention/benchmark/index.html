@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:,"><title>耐碱评分重评｜降低小差距对排名的影响</title>
+<style>
+:root{--bg:#F5F6F9;--fg:#242633;--sub:#565E72;--line:#BDC1CD;--red:#A6473B;--title:"Songti SC","STSong","Noto Serif CJK SC",serif;--side:254px;scroll-padding-top:30px}
+*{box-sizing:border-box}body{background:var(--bg);color:var(--fg);font:17px/1.75 "PingFang SC","Noto Sans CJK SC",sans-serif;margin:0;font-variant-numeric:tabular-nums}
+h1,h2,h3{font:600 26px/1.4 var(--title);margin:0;text-wrap:balance}h1{font-size:48px;margin:25px 0}h3{font-size:21px;margin:1.25em 0 .5em}
+p{max-width:42em;margin:0 0 1em}a{color:var(--red);text-underline-offset:4px;text-decoration-thickness:.6px;overflow-wrap:anywhere}a:hover{text-decoration:none}
+button{border:1px solid var(--line);border-radius:5px;background:white;color:var(--fg);font:inherit;font-size:14px;padding:6px 12px;cursor:pointer}button:hover{color:var(--red);border-color:var(--red)}button[aria-pressed=true]{background:var(--fg);color:white}
+a:focus-visible,summary:focus-visible,button:focus-visible{outline:2px solid var(--red);outline-offset:3px}
+aside{position:fixed;inset:0 auto 0 0;width:var(--side);padding:36px 20px;border-right:1px solid var(--line);overflow:auto;background:var(--bg);z-index:10}
+nav{margin:30px 0;border-bottom:1px solid var(--line);padding-bottom:20px}
+nav a{display:block;text-decoration:none;color:var(--sub);padding:11px 8px;font-size:15px;border-left:2px solid transparent}
+nav a[aria-current]{border-color:var(--red);background:white;color:var(--fg);font-weight:600}
+#menu{position:fixed;left:calc(var(--side) - 56px);top:30px;z-index:11}.hide aside{display:none}.hide #menu{left:12px}.hide main{margin:0}
+main{margin-left:var(--side);padding:50px 5vw 100px}.wrap{max-width:912px;margin:auto}
+small,.note,figcaption,.links,.tag,aside small{font-size:14px;line-height:1.65;color:var(--sub)}.tag{display:flex;justify-content:space-between;gap:9px;flex-wrap:wrap}.tag b,summary span,.red{color:var(--red)}
+.links,.buttons{display:flex;gap:10px 16px;flex-wrap:wrap}.links{margin:18px 0 25px}.buttons{gap:6px}
+details{border-top:1px solid var(--line);margin-top:32px;padding-bottom:16px}
+summary{display:flex;align-items:center;gap:14px;list-style:none;cursor:pointer;padding:22px 0}summary::-webkit-details-marker{display:none}summary:after{content:'+';margin-left:auto;font:18px Arial}details[open]>summary:after{content:'−'}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);margin:24px 0;border-block:1px solid var(--line);padding:16px 0;gap:14px}
+.stats b{font-size:32px;display:block;line-height:1.3}.stats small{display:block;padding-top:3px}
+figure{margin:20px 0 24px;border:1px solid var(--line);padding:22px 24px;background:white;border-radius:9px;break-inside:avoid}
+figure h3{margin:0 0 14px;font-size:20px}figcaption{margin-top:16px}
+.row{display:grid;grid-template-columns:158px 1fr 80px;gap:10px;align-items:center;margin:12px 0;font-size:15px}
+.track{background:var(--bg);height:12px;position:relative}.row .track:before{content:"";position:absolute;top:-6px;bottom:-6px;left:50%;border-left:1px dashed var(--line)}
+.track i{display:block;height:100%;background:var(--sub);position:absolute}.emph i{background:var(--red)}.row b{text-align:right;font-size:15px}
+#cause .row{grid-template-columns:140px 1fr 96px}
+.call{border-left:3px solid var(--red);padding:1px 0 1px 16px;margin:16px 0 20px;max-width:43em}
+.scroll{overflow:auto;margin:12px 0}table{border-collapse:collapse;width:100%;min-width:530px;white-space:nowrap;text-align:right;font-size:15px}
+td,th{padding:8px;border-bottom:1px solid var(--line)}td:first-child,th:first-child{text-align:left}th{color:var(--sub);font-weight:500}
+tr.accent td{background:white;font-weight:600}#sources p{margin:10px 0}ol{padding-left:20px;max-width:42em}li{margin-bottom:14px}#sources li{font-size:15px;overflow-wrap:anywhere}
+@media screen and (max-width:870px){
+:root{scroll-padding-top:58px}body{font-size:16px}aside{top:47px;box-shadow:3px 4px 16px #24263314}
+#menu,.hide #menu{position:sticky;top:0;left:0;width:100%;border:0;border-bottom:1px solid var(--line);border-radius:0;background:var(--bg);text-align:left;padding:11px 18px}
+main{margin:0;padding:20px 18px 60px}h1{font-size:32px;margin:15px 0}h2{font-size:22px}h3,figure h3{font-size:19px}.stats b{font-size:22px}.stats{gap:6px}.stats small{font-size:13px}
+figure{padding:13px}.row,#cause .row{grid-template-columns:100px 1fr 72px;gap:5px}.row,.row b,#cause .row b{font-size:13px}summary{gap:8px}button{padding:5px 8px}.scroll:before{display:block;content:"表格可横向滑动";font-size:13px;color:var(--sub)}}
+@media screen and (max-width:350px){.stats b{font-size:19px}.row,#cause .row{grid-template-columns:90px 1fr 66px}figure{padding:9px}}
+@page{size:A4;margin:15mm 16mm}
+@media print{*{print-color-adjust:exact;-webkit-print-color-adjust:exact}body{font-size:11pt;background:white}
+aside,#menu,summary:after,.buttons,.web{display:none!important}main{margin:0;padding:0}.wrap{width:100%}
+h1{font-size:24pt;margin:14px 0 18px}h2{font-size:16pt}h3,figure h3{font-size:13pt;margin:13px 0 7px}
+details{break-before:page;padding:0;border:0;margin:0}summary{padding:0 0 12px;border-bottom:1px solid var(--line);margin-bottom:15px}
+a{text-decoration:none}.links,small,.tag,figcaption,.note{font-size:9pt}.links{margin:10px 0}.stats{margin:12px 0;padding:9px 0}.stats b{font-size:19pt}
+figure{margin:12px 0;padding:11px 16px}figure h3{margin:0 0 8px}.row,.row b,#sources li{font-size:10pt;line-height:1.6}.row{margin:9px 0}figcaption{margin-top:10px}
+.scroll{overflow:visible}table{font-size:9.5pt}th,td{padding:5px 6px}p{margin-bottom:9px;max-width:none}.call{margin:9px 0}li{margin-bottom:8px}}
+@media print{#transfer td,#transfer th{padding:4px 6px}#transfer .row{margin:5px 0}#transfer h3{margin:9px 0 5px}#transfer figure{margin:10px 0}#transfer figure h3{margin-top:0}#transfer .note{margin-bottom:7px}}
+pre{font:14px/1.7 Menlo,monospace;white-space:pre-wrap;overflow-wrap:anywhere;background:white;padding:15px 18px;border:1px solid var(--line)}.row{grid-template-columns:150px 1fr 85px} .no{font-size:14px;color:var(--sub)}
+@media screen and (max-width:650px){.row{grid-template-columns:98px 1fr 65px}.links{gap:6px}h1{line-height:1.3}}
+@media print{figure{padding:10px 16px}.row{margin:6px 0}figure h3{margin-bottom:4px}pre{font-size:9pt}#sources li{font-size:9pt;margin-bottom:5px}#sources p{margin:6px 0}#sources h3{margin:10px 0 5px}}
+
+.badge{color:var(--red);font-weight:600}
+h1{letter-spacing:-.018em}
+#chart{max-width:100%}
+#chart .row{grid-template-columns:94px 1fr 80px}
+.tick{margin:5px 0 0 104px;padding-right:89px;font-size:12px;color:var(--sub);display:flex;justify-content:space-between}
+.tint{background:var(--bg)}.track{border-radius:2px}
+.delta{display:grid;grid-template-columns:140px 1fr 72px;gap:9px;align-items:center;font-size:14px;margin:12px 0}
+.delta b{text-align:right}.scale{position:relative;height:26px;background:var(--bg)}
+.scale:after{content:'';position:absolute;top:-3px;bottom:-3px;left:25%;width:1px;background:var(--fg)}
+.segment{position:absolute;top:11px;height:4px;background:var(--sub)}
+.dot{position:absolute;top:7px;width:12px;height:12px;border:2px solid white;transform:translateX(-50%);border-radius:50%;background:var(--red)}
+.scale .segment:before,.scale .segment:after{content:'';position:absolute;width:2px;top:-3px;height:10px;background:var(--sub)}.scale .segment:after{right:0}
+.axis{position:relative;height:18px;font-size:13px;color:var(--sub)}.axis span{position:absolute;transform:translateX(-50%)}
+.delta small{font-size:13px}
+.fighead{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.pair h3{margin:12px 0 5px}
+.meter{border-bottom:2px solid var(--line);padding:3px 0}
+.meter b{font-size:24px}
+.key{font-size:14px;font-weight:600;letter-spacing:.03em}
+ol{max-width:none}
+#files .links{gap:6px 16px}
+#files table{font-size:14px}
+#files li{margin-bottom:7px;overflow-wrap:anywhere;font-size:15px}
+#files .links a{overflow-wrap:anywhere}
+@media screen and (max-width:720px){
+ .pair{grid-template-columns:1fr;gap:4px} h1 span{display:block}.stats small{line-height:1.52}
+ .delta{grid-template-columns:74px 1fr 46px;gap:6px;font-size:12px}
+ .delta b,.axis,.delta small{font-size:11px}.axis span:first-child{transform:none}.axis span:last-child{transform:translateX(-100%)}
+ #chart .row{grid-template-columns:64px 1fr 59px}
+ .tick{margin-left:69px;padding-right:64px}
+ .stats b{font-size:clamp(17px,5vw,22px)}
+ #files .links{margin:12px 0}
+}
+@media print{
+ h1{font-size:24pt;line-height:1.28}
+ h2{font-size:16pt}
+ h3,figure h3{font-size:12.5pt;margin:12px 0 4px}
+ figure h3{margin-top:0}
+ .meter b{font-size:16pt}
+ .pair{gap:16px}.pair h3{margin:8px 0 4px}
+ td,th{padding:4px 6px}table,#files table{font-size:9.2pt}
+ #files li{font-size:9.2pt;margin:3px 0}
+ #files .links{margin:7px 0}
+ .delta{margin:6px 0;font-size:10pt}.delta small,.tick,.axis,.key{font-size:9pt}
+ #chart .row{margin:7px 0;font-size:10pt}
+ .scroll{margin:6px 0}
+ .links a{color:var(--red)}
+ #files p{margin-bottom:6px}
+}
+
+.flexplot{display:grid;grid-template-columns:1fr 1fr;gap:15px 26px}
+.flexplot .row{grid-template-columns:74px 1fr 59px;gap:8px;font-size:14px}.row b{font-size:14px}
+.flexplot h3{font-size:18px}.flexplot .track:before{display:none}
+#thresholds{margin-bottom:14px}.value{font-weight:600}
+#flexCaption{min-height:3em}.cutstats{display:flex;gap:16px;justify-content:space-between;align-items:baseline;flex-wrap:wrap;color:var(--sub);font-size:14px}.cutstats b{color:var(--fg);font-size:19px}
+.margins #dyn td,.margins #dyn th{padding:5px}
+@media(max-width:900px){.flexplot{grid-template-columns:1fr}}
+@media(max-width:650px){h1 span{display:block}.stats small{font-size:13px}.cutstats{gap:6px}.cutstats b{font-size:16px}.stats{gap:8px}#flexCaption{min-height:0}}
+@media print{.flexplot{grid-template-columns:1fr 1fr}.flexplot h3{font-size:12pt}.flexplot .row,.row b,.cutstats{font-size:9pt}#flexCaption{min-height:0} #methods li{font-size:10pt;margin-bottom:4px}#methods .links{margin:6px 0;gap:3px 12px}.webonly{display:none}}
+</style></head><body><button id="menu" aria-controls="sidebar">目录</button>
+<aside id="sidebar"><b>AlkaliProtein</b><br><small>统计重评　/　2026.12.20</small><nav><a href="#decision">00　重评分数</a><a href="#margin">01　小差距与覆盖率</a><a href="#reliability">02　稳定性与读数误差</a><a href="#transfer">03　跨研究与分歧</a><a href="#methods">04　统计口径与复算</a></nav>
+<div class="buttons"><button id="openAll">全部展开</button><button id="closeAll">全部折叠</button></div>
+<div class="links"><a href="review.pdf">阅读 PDF ↗</a><a href="data/overview.csv">下载评分表 ↓</a><a href="README.md">复算说明 ↗</a></div></aside>
+<main><div class="wrap"><article id="decision"><div class="tag"><b>耐碱评分研究　/　七份外部资料</b><span>2026 年 12 月 20 日　·　统计重评</span></div>
+<h1>小差距少计分，<span>大误判看损失</span></h1><p class=""><b>固定参数的差距加权一致率为 74.97%，按来源平均领先，仍不宜替换四项等权。</b> 每份资料等权时，固定参数比四项等权平均少损失 0.12 个百分点。直接合并 2,837 次比较后，它反而多损失 0.12 个百分点。</p><div class="links"><a href="#margin">01　小差距与覆盖率</a><a href="#reliability">02　稳定性与读数误差</a><a href="#transfer">03　跨研究与分歧</a><a href="#methods">04　统计口径与复算</a></div><div class="stats"><div><b>255 条</b><small>观测，22 个工况</small></div><div><b>2,837 次</b><small>实测值不等的比较</small></div><div><b class="red">3 / 7</b><small>固定参数优于四项等权的来源</small></div></div><h3>同一批历史记录，换一种计分方式</h3><div class="scroll" tabindex="0"><table><thead><tr><th scope="col">方法</th><th scope="col">原一致率</th><th scope="col">差距加权</th><th scope="col">平均损失¹</th><th scope="col">排反率</th><th scope="col">并列率</th></tr></thead><tbody><tr><td>四项等权</td><td>61.70%</td><td>71.66%</td><td>2.46</td><td>36.28%</td><td>4.04%</td></tr><tr><td>简单计数</td><td>63.30%</td><td>70.53%</td><td>2.93</td><td>10.08%</td><td>53.23%</td></tr><tr><td>固定参数</td><td>66.13%</td><td>74.97%</td><td>2.34</td><td>31.85%</td><td>4.04%</td></tr></tbody></table></div><p class="note">¹ 损失单位为实测保留率的百分点，越低越好。按每个来源内部计算，再对七个来源取平均。排反率和预测并列率的分母均为该来源全部合格比较。<a href="data/overview.csv">完整结果</a></p><figure><div class="flexplot"><div><h3>每份来源等权</h3><div class="row "><span>四项等权</span><div class="track"><i style="width:71.65571969999999%"></i></div><b>71.66%</b></div><div class="row "><span>简单计数</span><div class="track"><i style="width:70.5345545%"></i></div><b>70.53%</b></div><div class="row emph"><span>固定参数</span><div class="track"><i style="width:74.967421%"></i></div><b>74.97%</b></div></div><div><h3>合并全部比较</h3><div class="row "><span>四项等权</span><div class="track"><i style="width:72.9839934%"></i></div><b>72.98%</b></div><div class="row "><span>简单计数</span><div class="track"><i style="width:67.709686%"></i></div><b>67.71%</b></div><div class="row emph"><span>固定参数</span><div class="track"><i style="width:71.7411287%"></i></div><b>71.74%</b></div></div></div><figcaption>差距加权一致率，条长均按 0 至 100% 显示。左图每份来源占七分之一，右图每次比较按实测差距计权，资料规模和读数跨度都会影响结果。</figcaption></figure><p class="call">四项等权仍表示原来四个模块各占相同权重。本次改变的是历史判分方式，三种方法的预测方向均保持不变。66.13% 与 74.97% 回答不同的问题，二者之差不能当作训练带来的精度提升。</p><p class="note">回放已核对七份外部资料和两项整研究留出，三种方法共 27 组排对、并列和排反次数均与归档一致。<a href="evidence/replay_check.csv">查看核对记录</a></p></article><details open id="margin"><summary><span>01</span><h2>降低小差距的影响，要舍弃多少比较？</h2></summary><p class="">实测差距不超过 2 个百分点的比较有 619 次。按来源等权，这批小差距比较对总分的权重从 29.74% 降到 7.50%。按全部 2,837 次比较合并，其权重从 21.82% 降到 2.89%。主结果保留了全部比较。</p><figure class="margins"><h3 id="cutTitle"></h3><div class="buttons" id="thresholds" role="group" aria-label="排除差距不超过所选百分点的比较"><button>0 点</button><button>0.5 点</button><button>1 点</button><button>1.5 点</button><button>2 点</button><button>2.5 点</button><button>3 点</button><button>4 点</button><button>5 点</button><button>10 点</button></div><div aria-live="polite"><div id="cutStats" class="cutstats"></div><div class="scroll"><table id="dyn"><thead><tr><th>方法</th><th>原计分法</th><th>差距加权</th><th>平均损失</th><th>排反率</th><th>并列率</th></tr></thead><tbody></tbody></table></div><figcaption id="flexCaption"></figcaption></div></figure><h3>排除小差距后，固定参数的一致率和平均损失同时上升</h3><div class="scroll" tabindex="0"><table><thead><tr><th scope="col">排除差距 ≤</th><th scope="col">比较次数</th><th scope="col">次数覆盖</th><th scope="col">原计分法</th><th scope="col">差距加权</th><th scope="col">平均损失</th></tr></thead><tbody><tr><td>0 点</td><td>2,837</td><td>100.00%</td><td>66.13%</td><td>74.97%</td><td>2.34</td></tr><tr><td>1 点</td><td>2,532</td><td>89.25%</td><td>68.10%</td><td>75.26%</td><td>2.49</td></tr><tr><td>2 点</td><td>2,218</td><td>78.18%</td><td>70.96%</td><td>76.56%</td><td>2.64</td></tr><tr><td>3 点</td><td>1,974</td><td>69.58%</td><td>71.87%</td><td>77.19%</td><td>2.78</td></tr><tr><td>5 点</td><td>1,588</td><td>55.97%</td><td>76.33%</td><td>80.07%</td><td>2.92</td></tr><tr><td>10 点</td><td>911</td><td>32.11%</td><td>79.76%</td><td>81.47%</td><td>3.64</td></tr></tbody></table></div><p class="note">“点”指实测保留率的百分点。损失按保留比较计算，10 点档仅剩六个来源。阈值是事后敏感性分析，不能当成实验误差。<a href="data/margins.csv">十档全表</a></p><p class="">以 5 点档为例，固定参数的差距加权分达到 80.07%，但只保留 55.97% 的比较。保留范围内选错一次可能损失更多，平均损失从 2.34 增至 2.92 个百分点。不能据此认定误差已减少。</p><p class="call">如果担心个别大差距影响过强，可查看权重上限检验。把每次计权差距最多记为 5 点，固定参数与四项等权为 70.01% 和 65.38%。上限设为 10 点时分别为 71.94% 和 67.55%。</p></details><details open id="reliability"><summary><span>02</span><h2>固定参数的领先对来源和读数误差有多敏感？</h2></summary><p class="">固定参数比四项等权平均高 3.31 个百分点。去掉只有 20 次比较的 WO2024126837A1，其余六个来源平均差为 −0.07 个百分点。该来源在完整比较中保留。</p><div class="scroll" tabindex="0"><table><thead><tr><th scope="col">来源</th><th scope="col">比较次数</th><th scope="col">四项等权</th><th scope="col">固定参数</th><th scope="col">得分差¹</th><th scope="col">少损失¹</th></tr></thead><tbody><tr><td>CN121717882A</td><td>96</td><td>95.07%</td><td>98.60%</td><td>+3.53</td><td>+0.14</td></tr><tr><td>EP3455242B1</td><td>1,461</td><td>66.98%</td><td>66.12%</td><td>−0.85</td><td>−0.06</td></tr><tr><td>EP4471051A1</td><td>630</td><td>73.37%</td><td>73.26%</td><td>−0.11</td><td>−0.02</td></tr><tr><td>US20180105560A1</td><td>112</td><td>62.60%</td><td>67.15%</td><td>+4.55</td><td>+0.13</td></tr><tr><td>US20250154208A1</td><td>406</td><td>79.37%</td><td>75.23%</td><td>−4.13</td><td>−0.69</td></tr><tr><td>US20250196025A1</td><td>112</td><td>80.80%</td><td>77.39%</td><td>−3.41</td><td>−0.37</td></tr><tr><td>WO2024126837A1</td><td>20</td><td>43.40%</td><td>67.01%</td><td>+23.61</td><td>+1.70</td></tr></tbody></table></div><p class="note">¹ 单位为百分点，正数有利于固定参数。按登记配对重复出现次数的倒数降权后，四项等权和固定参数的分数分别为 72.41% 和 74.45%。<a href="data/sources.csv">逐来源结果</a>　<a href="data/leave_one.csv">逐个省略</a></p><h3>换一组资料，优势可能消失</h3><p class="">对七份资料配对重抽，固定参数相对四项等权的加权分差中间 95% 范围为 −1.84 至 +10.66 个百分点。平均少损失 0.12 点的对应范围为 −0.32 至 +0.71 点。样本来源少且可能相关，范围用于探索。<a href="data/intervals.csv">区间表</a></p><h3>如果单条读数有偏差，平均损失的差别还站得住吗？</h3><div class="scroll" tabindex="0"><table><thead><tr><th scope="col">假设每条保留率最多偏移</th><th scope="col">少损失的下界</th><th scope="col">少损失的上界</th></tr></thead><tbody><tr><td>±0.1 点</td><td>+0.072</td><td>+0.169</td></tr><tr><td>±0.25 点</td><td>-0.001</td><td>+0.241</td></tr><tr><td>±0.5 点</td><td>-0.122</td><td>+0.362</td></tr><tr><td>±1 点</td><td>-0.364</td><td>+0.605</td></tr></tbody></table></div><p class="note">固定原比较集合与方法输出，同一条观测在所有配对里同步移动。这里给出允许范围内最有利、最不利的结果，不赋予偏差任何概率。<a href="data/reading_error.csv">误差情景</a></p><p class="call">若每条读数最多偏移 ±0.25 点，最不利组合已能使优势略微反转。255 条观测均未注明批次，无法确认实际偏差是否达到这个水平。</p></details><details open id="transfer"><summary><span>03</span><h2>哪些错误仍需关注？</h2></summary><h3>三项外部任务中，固定参数的差距加权分均低于四项等权</h3><div class="scroll" tabindex="0"><table><thead><tr><th scope="col">外部任务</th><th scope="col">比较次数</th><th scope="col">四项等权</th><th scope="col">简单计数</th><th scope="col">固定参数</th></tr></thead><tbody><tr><td>Protein A 柱载量</td><td>1,264</td><td>75.73%</td><td>66.81%</td><td>74.42%</td></tr><tr><td>Protein A 结合响应</td><td>1,461</td><td>66.98%</td><td>68.92%</td><td>66.12%</td></tr><tr><td>Protein L 核心域</td><td>112</td><td>80.80%</td><td>71.20%</td><td>77.39%</td></tr></tbody></table></div><p class="note">各个任务内部合并所有比较，按实测差距计权。两类结合响应各只有一个来源，L 仅有核心域资料。<a href="data/overview.csv">逐项复算</a></p><p class="">例如 Protein A 柱载量，固定参数的普通一致率为 66.65%，四项等权为 66.57%。把大差距判错的后果计入后，四项等权领先。按来源平均时，小来源与大来源权重相同，可能得出不同结论。</p><h3>三种方法一致时，历史平均损失较低</h3><div class="scroll" tabindex="0"><table><thead><tr><th scope="col">固定参数的比较范围</th><th scope="col">次数</th><th scope="col">覆盖率</th><th scope="col">普通一致率</th><th scope="col">平均损失</th></tr></thead><tbody><tr><td>三法均明确给出相同方向</td><td>1,364</td><td>48.08%</td><td>78.52%</td><td>1.70</td></tr><tr><td>有分歧或并列</td><td>1,473</td><td>51.92%</td><td>53.12%</td><td>3.87</td></tr><tr><td>全部</td><td>2,837</td><td>100.00%</td><td>65.33%</td><td>2.83</td></tr></tbody></table></div><p class="note">合并全部比较的事后分组。三法一致的记录来自六份资料，仍有 293 次判反。其余 1,473 次未被纳入该组，分组结果不能代表新增数据的准确率。<a href="data/agreement.csv">分歧表</a></p><h3>参考资料整项互换时，大差距仍会判反</h3><div class="scroll" tabindex="0"><table><thead><tr><th scope="col">完全留出的研究</th><th scope="col">比较次数</th><th scope="col">四项等权</th><th scope="col">简单计数</th><th scope="col">另一研究校准</th></tr></thead><tbody><tr><td>CH1 捕获配基</td><td>118</td><td>34.04%</td><td>90.38%</td><td>26.30%</td></tr><tr><td>触珠蛋白捕获配基</td><td>820</td><td>84.61%</td><td>55.73%</td><td>21.79%</td></tr></tbody></table></div><p class="note">表中为差距加权分。这里仅用另一项研究做校准，与七来源的固定参数分开。两项共 938 次比较。<a href="data/transfer.csv">整项留出</a></p><p class="call">两项跨研究校准的普通一致率为 40.68% 和 30.61%，降权小差距后分别为 26.30% 和 21.79%。跨研究失败不能完全归因于差距过小。Protein G 缺少相应历史配对，未生成分数。</p></details><details open id="methods"><summary><span>04</span><h2>怎样复算，哪些数字可以比较？</h2></summary><h3>先固定预测，再按实测损失判分</h3><p class="">每个工况内，实测保留率相差的绝对值记为 g，单位为百分点。排对、并列和排反分别得 1、0.5 和 0 分。普通一致率对每次比较等权。差距加权一致率等于各次得分与 g 的乘积之和除以 g 的总和。</p><p class="">平均选择损失等于排反的实测差之和加上并列实测差的一半，再除以比较次数。并列半损失假设随机选一方。分母包含排对的比较，损失越低越好。简单计数在一个来源全部并列，不能将低排反率当成整体可靠。</p><p class="">每个来源内，平均损失等于平均实测差乘以一减加权一致率。先按来源核算再取平均，不能直接对平均后的百分数套用该等式。原来 313 条观测形成 3,775 次比较，其中 938 次属于另列的参考研究。</p><h3>将来源不稳定与测量偏差分开</h3><p class="">同一来源内的比较会共享观测。以来源为单位同时抽取三种方法，枚举 7⁷ ＝ 823,543 种有放回的有序组合，取 2.5% 和 97.5% 的经验分位数。七个来源可能相关，区间不表示仪器的测量误差。</p><p class="note"><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5965657/">来源整组重抽方法</a>　<a href="https://nvlpubs.nist.gov/nistpubs/TechnicalNotes/NIST.TN.2106.pdf#page=30">NIST 配对差值及重复测量</a></p><p class="">读数偏差情景固定原比较集合。每条读数可在给定范围内分别移动，若一条读数参与多个比较，必须在所有比较中同步变化。区间端点是最坏与最好组合，不是实测置信区间。计算推导见复算说明。</p><h3>原件、结果和验收记录</h3><div class="links"><a href="data/overview.csv">主结果</a><a href="data/margins.csv">十档比较</a><a href="data/sources.csv">七来源</a><a href="data/transfer.csv">整项留出</a><a href="data/intervals.csv">来源区间</a><a href="data/leave_one.csv">逐来源省略</a><a href="data/reading_error.csv">读数偏差</a><a href="data/agreement.csv">一致与分歧</a></div><div class="links"><a href="evidence/sums.csv">计分汇总</a><a href="evidence/agreement.csv">分歧计数</a><a href="evidence/replay_check.csv">回放核对</a><a href="evidence/loss_sensitivity.csv">偏差基数</a><a href="evidence/archive_sources.csv">上轮分数</a><a href="evidence/archive_coverage.csv">原分母</a><a href="evidence/archive_margins.csv">原覆盖表</a></div><div class="links"><a href="README.md">复算说明</a><a href="criteria.md">判据</a><a href="rescore.py">统计程序</a><a href="test_rescore.py">边界测试</a><a href="checks.json">校验记录</a></div><p class="note">本次仅重评匿名历史数据，未改变方法参数或原始实测值。缺少同批次对照与重复测量时，实际等效与证据不足仍需分开。</p></details></div></main><script>const all=s=>Array.from(document.querySelectorAll(s)),el=s=>document.querySelector(s);let selected=0;
+const views=[{"t": "0", "n": "2,837", "k": "7", "kept": "100.00%", "weight": "100.00%", "rows": [["四项等权", "61.70%", "71.66%", "2.46", "36.28%", "4.04%"], ["简单计数", "63.30%", "70.53%", "2.93", "10.08%", "53.23%"], ["固定参数", "66.13%", "74.97%", "2.34", "31.85%", "4.04%"]], "caption": "同一批来源不排除小差距时，固定参数的原一致率为 66.13%。排除后分数变化可能来自保留样本的难度变化。", "title": "保留全部实测不等的比较"}, {"t": "0.5", "n": "2,778", "k": "7", "kept": "97.92%", "weight": "99.95%", "rows": [["四项等权", "63.34%", "71.82%", "2.49", "34.66%", "4.00%"], ["简单计数", "64.75%", "70.63%", "2.97", "9.48%", "51.55%"], ["固定参数", "66.89%", "75.00%", "2.37", "31.11%", "4.00%"]], "caption": "同一批来源不排除小差距时，固定参数的原一致率为 66.13%。排除后分数变化可能来自保留样本的难度变化。", "title": "只保留差距大于 0.5 个百分点的比较"}, {"t": "1", "n": "2,532", "k": "7", "kept": "89.25%", "weight": "99.13%", "rows": [["四项等权", "63.89%", "71.90%", "2.64", "34.07%", "4.08%"], ["简单计数", "65.50%", "70.81%", "3.11", "9.41%", "50.19%"], ["固定参数", "68.10%", "75.26%", "2.49", "29.86%", "4.08%"]], "caption": "同一批来源不排除小差距时，固定参数的原一致率为 66.13%。排除后分数变化可能来自保留样本的难度变化。", "title": "只保留差距大于 1 个百分点的比较"}, {"t": "1.5", "n": "2,472", "k": "7", "kept": "87.13%", "weight": "98.87%", "rows": [["四项等权", "66.45%", "72.54%", "2.66", "31.50%", "4.10%"], ["简单计数", "66.72%", "71.27%", "3.14", "9.33%", "47.92%"], ["固定参数", "69.58%", "75.82%", "2.51", "28.37%", "4.10%"]], "caption": "同一批来源不排除小差距时，固定参数的原一致率为 66.13%。排除后分数变化可能来自保留样本的难度变化。", "title": "只保留差距大于 1.5 个百分点的比较"}, {"t": "2", "n": "2,218", "k": "7", "kept": "78.18%", "weight": "97.11%", "rows": [["四项等权", "66.48%", "72.68%", "2.85", "31.40%", "4.24%"], ["简单计数", "67.98%", "72.07%", "3.31", "9.23%", "45.58%"], ["固定参数", "70.96%", "76.56%", "2.64", "26.93%", "4.24%"]], "caption": "同一批来源不排除小差距时，固定参数的原一致率为 66.13%。排除后分数变化可能来自保留样本的难度变化。", "title": "只保留差距大于 2 个百分点的比较"}, {"t": "2.5", "n": "2,181", "k": "7", "kept": "76.88%", "weight": "96.82%", "rows": [["四项等权", "66.45%", "72.70%", "2.89", "31.44%", "4.22%"], ["简单计数", "68.62%", "72.44%", "3.33", "9.15%", "44.46%"], ["固定参数", "71.11%", "76.70%", "2.68", "26.78%", "4.22%"]], "caption": "同一批来源不排除小差距时，固定参数的原一致率为 66.13%。排除后分数变化可能来自保留样本的难度变化。", "title": "只保留差距大于 2.5 个百分点的比较"}, {"t": "3", "n": "1,974", "k": "7", "kept": "69.58%", "weight": "94.66%", "rows": [["四项等权", "66.40%", "72.85%", "3.05", "31.35%", "4.49%"], ["简单计数", "69.11%", "72.76%", "3.48", "9.20%", "43.38%"], ["固定参数", "71.87%", "77.19%", "2.78", "25.88%", "4.49%"]], "caption": "同一批来源不排除小差距时，固定参数的原一致率为 66.13%。排除后分数变化可能来自保留样本的难度变化。", "title": "只保留差距大于 3 个百分点的比较"}, {"t": "4", "n": "1,774", "k": "7", "kept": "62.53%", "weight": "91.95%", "rows": [["四项等权", "70.40%", "74.96%", "3.11", "27.20%", "4.82%"], ["简单计数", "71.64%", "74.33%", "3.60", "8.99%", "38.73%"], ["固定参数", "75.16%", "79.15%", "2.83", "22.43%", "4.82%"]], "caption": "同一批来源不排除小差距时，固定参数的原一致率为 66.13%。排除后分数变化可能来自保留样本的难度变化。", "title": "只保留差距大于 4 个百分点的比较"}, {"t": "5", "n": "1,588", "k": "7", "kept": "55.97%", "weight": "88.76%", "rows": [["四项等权", "71.61%", "75.76%", "3.20", "25.96%", "4.87%"], ["简单计数", "72.59%", "74.96%", "3.74", "9.19%", "36.44%"], ["固定参数", "76.33%", "80.07%", "2.92", "21.24%", "4.87%"]], "caption": "同一批来源不排除小差距时，固定参数的原一致率为 66.13%。最初发生名次互换的 30 组均无法再重复比较。", "title": "只保留差距大于 5 个百分点的比较"}, {"t": "10", "n": "911", "k": "6", "kept": "32.11%", "weight": "70.47%", "rows": [["四项等权", "76.59%", "79.42%", "3.71", "19.69%", "7.44%"], ["简单计数", "70.50%", "72.46%", "5.23", "10.32%", "38.36%"], ["固定参数", "79.76%", "81.47%", "3.64", "16.52%", "7.44%"]], "caption": "同一批来源不排除小差距时，固定参数的原一致率为 68.07%。该档有一个来源无剩余比较。只能与同六来源的原结果比较。", "title": "只保留差距大于 10 个百分点的比较"}];
+function view(i){
+ selected=i;const r=views[i];el('#cutTitle').textContent=r.title;
+ el('#cutStats').innerHTML='<span><b>'+r.n+'</b> 次，'+r.k+' 个来源</span><span>次数覆盖 <b>'+r.kept+'</b></span><span>差距总量覆盖 <b>'+r.weight+'</b></span>';
+ el('#dyn tbody').innerHTML=r.rows.map((row,j)=>'<tr class="'+(j===2?'accent':'')+'">'+row.map(c=>'<td>'+c+'</td>').join('')+'</tr>').join('');
+ el('#flexCaption').textContent=r.caption;all('#thresholds button').forEach((b,j)=>b.setAttribute('aria-pressed',String(i===j)))
+}
+all('#thresholds button').forEach((b,j)=>b.onclick=()=>view(j));view(4);
+const narrow=matchMedia('(max-width:870px)');
+function menu(v){document.body.classList.toggle('hide',!v);const b=el('#menu'); b.setAttribute('aria-expanded',String(v));b.setAttribute('aria-label',v?'收起目录':'打开目录');b.textContent=narrow.matches?(v?'×　收起目录':'☰　章节目录'):(v?'‹':'☰')}
+menu(!narrow.matches);narrow.onchange=()=>menu(!narrow.matches);el('#menu').onclick=()=>menu(document.body.classList.contains('hide'));
+document.onkeydown=e=>{if(e.key==='Escape')menu(false)};
+const expand=flag=>{all('details').forEach(d=>d.open=flag);if(narrow.matches)menu(false)};
+el('#openAll').onclick=()=>expand(true);el('#closeAll').onclick=()=>expand(false);
+function jump(){let sec=document.getElementById(location.hash.slice(1));if(!sec)return;if(sec.tagName==='DETAILS')sec.open=true;if(narrow.matches)menu(false);sec.scrollIntoView()}
+all('a[href^="#"]').forEach(a=>a.onclick=e=>{e.preventDefault();if(location.hash!==a.hash)history.pushState(null,'',a.hash);jump()});window.onhashchange=jump;
+function mark(){let d=all('article,details').filter(d=>d.getBoundingClientRect().top<95).pop()||el('article');all('nav a').forEach(a=>a.hash==='#'+d.id?a.setAttribute('aria-current','location'):a.removeAttribute('aria-current'))}
+window.onscroll=mark;requestAnimationFrame(()=>{jump();mark()});
+let closed,prev;
+window.onbeforeprint=()=>{closed=all('details:not([open])');all('details').forEach(d=>d.open=true);prev=selected;view(4)};window.onafterprint=()=>{closed.forEach(d=>d.open=false);view(prev)};
+</script></body></html>
