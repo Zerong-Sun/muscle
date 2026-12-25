@@ -1,5 +1,7 @@
 # Muscle · 多环境蛋白质理化性质研究
 
+[耐碱评分接入 ProteinMPNN](datasets/alkaliprotein/mpnn_bias/README.md) · [1XNB 示例矩阵](datasets/alkaliprotein/mpnn_bias/example/bias_by_res.jsonl) · [九篇论文逐篇验证](evaluations/2026-12-25/alkali_weighting/README.md)
+
 [蛋白质评分方法与复算 · 2026-12-21](evaluations/retention/README.md) · 按实测差距复核已有排序，含方法与指标字典、跨库示例及 SQLite 和 DuckDB 查询库。
 
 [最新进展 v0.10 · 跨研究与跨温度复验](evaluations/2026-12-19/v10/README.md) · [检索 288 篇论文及附件](evaluations/2026-12-19/v10/library.html) · [同条件比较结果](evaluations/2026-12-19/v10/scores.csv)

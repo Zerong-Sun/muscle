@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "model": "temperature",
+  "alphabet": "ACDEFGHIKLMNPQRSTVWYX",
+  "esm_weight": 0.304829953919761,
+  "exposure_celsius": 37.0,
+  "ph": 10.0,
+  "hours": 1.0,
+  "temperature_extrapolation": false,
+  "sampling_temp": 0.1,
+  "strength": 0.5,
+  "weights_sha256": "7a11de9a973864f924a54c18bee460185efdbedc2f362afc4cd030bb12c48519",
+  "input_sha256": "da2c4369776574bf8d9e742aa8e7f2369f20acc99833654f0a7a3b0c9b6df159",
+  "device": "cpu",
+  "chains": [
+    {
+      "name": "1XNB",
+      "chain": "A",
+      "length": 185,
+      "sequence_sha256": "e929272d5eb2149a9890b8f9017dd288e13c0800390bf332fd952e8c0be104bd",
+      "scored": 185
+    }
+  ],
+  "files": {
+    "bias_by_res.jsonl": "0b55807de2c06c3b8fe1873190ed8b19af2bf64f11d5bc5832be121caf6e62aa",
+    "contrasts.csv": "aa301d0d9222bed44dbaff37a082fcd3db780092f8d37fa5be06824647de359a",
+    "current.json": "213320de989675a9e8886b686745a1ee46cbabe6c2da791602abe8e356f97c56",
+    "fixed_positions.jsonl": "f8921ef801871e93888834cdcf20dc8ff4074503d7a5c177e7b4ec31c31616aa",
+    "parsed.jsonl": "1565ad1ddc161fcdaeb7efa17e457a235a42fa7c2d486d08e2bd580fb958f58e"
+  }
+}

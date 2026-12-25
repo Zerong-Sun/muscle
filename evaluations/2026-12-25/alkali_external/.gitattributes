@@ -1,0 +1,2 @@
+# Small fixture needed by the offline replay, stored with the evaluation.
+external_vectors.npz -filter -diff -merge -text
