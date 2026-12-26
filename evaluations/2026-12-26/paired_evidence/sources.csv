@@ -1,0 +1,15 @@
+source,doi,url,inventory,group,locator,decision,overlap_or_limit,confirmation_status
+BPN,10.1093/protein/1.4.319,https://patents.google.com/patent/US5700676/en,old5,S8,US5700676 Fig 33,baseline,研究编号沿用论文。读数来自专利图。按一组计,seen
+Sendai,10.1046/j.1432-1033.2002.03153.x,https://pubmed.ncbi.nlm.nih.gov/12230570/,old5,S8,Fig 1 and 3,baseline,与 BPN 同属 S8。链接为摘要。原始定位沿用旧表,seen
+GlcDH,10.1128/AEM.71.6.3285-3293.2005,https://pmc.ncbi.nlm.nih.gov/articles/PMC1151818/,old5,SDR,Fig 1A,baseline,相同材料在多个 pH 下反复使用,seen
+Xyn11,10.1186/s12896-016-0310-9,https://pmc.ncbi.nlm.nih.gov/articles/PMC5101721/,old5,xylanase,Fig 2B-D,baseline,与 XynA 同为 GH11。图 2C 是反应活性。热处理仅一个温度,seen
+XynR,10.1038/s41598-024-57819-z,https://pmc.ncbi.nlm.nih.gov/articles/PMC10987496/,old5,xylanase,Fig 2 and 4A-E,baseline_extended,GH10 与 GH11 保守合组。图 2 的 pH 11 已入旧表。图 4 右图和拟合均不另计,seen
+XynA,10.3390/foods12040879,https://pmc.ncbi.nlm.nih.gov/articles/PMC9957083/,external4,xylanase,Supplement p2 Fig S1 and Fig 3a and Table 1,baseline_no_heat,原对照与三个变体的热处理 pH 不同。与 Mtx 有多名同名作者,seen
+PCL,10.1016/j.ejbt.2019.04.002,https://doi.org/10.1016/j.ejbt.2019.04.002,external4,PCL,Fig 3B-D,baseline,同一对分三时长。受测末端未核实,seen
+BSP165,10.1371/journal.pone.0014608,https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0014608,external4,GH5,Fig 4C,baseline_exploratory,分母和受测末端待核实。历史区间每侧 2 个百分点,seen
+BacPelA,10.3390/ijms24010538,https://pmc.ncbi.nlm.nih.gov/articles/PMC9820310/,external4,PL1,Fig 4,baseline,CN115948371A 第 0094 段重复实验。多个配对共用读数,seen
+Mtx,10.3389/fmicb.2024.1385329,https://pmc.ncbi.nlm.nih.gov/articles/PMC11039872/,v27_v29,xylanase,Fig 8B and 8D,supplement,非原单点任务。图 5 不重复计。低 pH 正文与图冲突。与 XynA 作者重叠,seen
+BaxA,10.3389/fbioe.2019.00350,https://pmc.ncbi.nlm.nih.gov/articles/PMC6883096/,v28_v29,xylanase,Fig 3B and 3D,descriptive,热暴露 pH 未核。按各自最适条件复测。与 BglTM 有同名作者待核,seen
+BglTM,10.1371/journal.pone.0154036,https://pmc.ncbi.nlm.nih.gov/articles/PMC4839689/,v8_v27,glucanase,Fig 1c and 2b,descriptive,热处理分母和 pH 待核。图示 85 °C 超出方法上限故未录入。与 BaxA 有同名作者待核,seen
+BsFDH,10.1002/cbic.70426,https://pmc.ncbi.nlm.nih.gov/articles/PMC13261307/,v27,unresolved,Fig 2B and 3B,excluded,热处理方法以 WT 为参照。未核实是否为各自处理前,seen
+BsCotA,10.1007/s00253-024-13291-3,https://pmc.ncbi.nlm.nih.gov/articles/PMC11377520/,v40,unresolved,Fig 3B and 4B,excluded,冰上对照和特定 pH 的参照不同,seen

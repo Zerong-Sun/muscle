@@ -1,0 +1,20 @@
+{
+  "time_utc": "2026-12-26T11:53:16.381842+00:00",
+  "sha256": {
+    "anonymous.json": "20800ac749454e014649c269a906f7ca54e855e668fba0981d7fe9f2db2d79b7",
+    "protocol.json": "97bc273b5ccb7377cc05827b18f4f8b5598faa1b148ea295987314e5c2dfffb9",
+    "worker.py": "8a6e0fbb382147b016817f0f7d6aaa93c29c272925229729c7085d5cc5294bca",
+    "execute.py": "afd5686183f3b963c9428c47943e82efe911822e66ecbd0b291a30383850c014",
+    "archive.py": "c37e3d0d8fffcf43608a76fac8d1c4a59c9fe99bb11f9077de697f0d84720b3e",
+    "path_audit.csv": "4094ed2fc7d91fd765a9a964c9cc7539854a99a7b5cf4676437772ffff5d272b",
+    "../phase3/slots.csv": "1d19eb0f27aba92867ef13c94ece3b1d3e6da2f3dafbca9da231ccb43ef27c0e",
+    "../phase3/rules.json": "974e37f381e65dae53fdfa8b872c6fbcdf514f128a9225819fbecdc63153952d",
+    "../phase2/protocol.json": "b17b1d752fb71af45d176faf60566f33a67457886faccfa7c82eacfcf5b1df9d",
+    "../alkali_dynamic/probabilities.csv": "6bc23d533faf324c0632c72eafc2a32fe9adc1625b4ce8e09986d704ff9334b6",
+    "../alkali_sampling/traces.json.gz": "ed17902eaf1c9ccdbc12d9cfddeb354561a9c6ad813638c42578740deac09033",
+    "../alkali_dynamic/dynamic.json.gz": "ba373b98562b15f703dde74a008169ba47c59d46f0705b3cc05a1a028f420294",
+    "../phase3/replay.py": "f9042b7854e8762941cffdd5d5cf8ac5e720445e76e5072782f753f690fc863e",
+    "../alkali_sampling/measurements.csv": "eaf71586205c2c2e60644fa76badad3b9cb2e9a4d2832c7eb1581c4a8db36158",
+    "../phase2/lock.json": "f88a2dffa3fa0e1dc01afc232c142521472c31d4b56092bbeb39d3ff36aaac12"
+  }
+}

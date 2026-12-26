@@ -1,0 +1,17 @@
+pair,series,block,T_control,T_n,T_max_0,T_max_2,T_max_3,T_max_5,pH_control,pH_n,pH_max_0,pH_max_2,pH_max_3,pH_max_5
+Bgl3A-AB,one,G03,optimum,6,3,2,2,2,fixed,5,5,5,5,5
+Bgl3A-AC,one,G03,optimum,6,3,2,2,1,fixed,5,5,5,5,5
+Bgl3A-BC,one,G03,optimum,6,3,2,1,1,fixed,5,5,4,4,2
+EstSIT-AB,one,G04,unknown,6,6,3,3,2,fixed,3,3,1,1,0
+EstSP-AB,one,G06,unknown,8,4,2,2,2,none,0,0,0,0,0
+EstSP-AC,one,G06,unknown,8,4,3,3,2,none,0,0,0,0,0
+EstSP-BC,one,G06,unknown,8,4,3,1,1,none,0,0,0,0,0
+GtCel5-AB,one,G03,unknown,2,2,2,2,0,fixed,12,12,9,8,4
+PulA-AB,one,G05,unknown,10,2,2,2,1,room,7,7,4,3,2
+TaBglI-AB,Ec,G02,fixed,3,3,3,2,2,fixed,4,4,4,4,4
+TaBglI-AB,Km,G02,fixed,5,5,4,4,4,fixed,4,4,2,2,1
+TfXyl-AB,one,G08,unknown,6,6,5,5,5,none,0,0,0,0,0
+TrBGL-AB,one,G01,fixed,6,6,3,3,3,none,0,0,0,0,0
+TrBGL-AC,one,G01,fixed,6,6,3,3,2,none,0,0,0,0,0
+TrBGL-BC,one,G01,fixed,6,6,0,0,0,fixed,7,7,6,5,5
+XynCD-AB,one,G07,optimum,6,3,3,3,1,none,0,0,0,0,0

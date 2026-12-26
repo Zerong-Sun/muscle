@@ -1,0 +1,10 @@
+study,pmcid,doi,parent,team,block,thermal_control,ph_control,scope,limitation
+TrBGL,PMC4720395,10.1371/journal.pone.0147301,Trichoderma reesei β-glucosidase,Shinshu University,G01,fixed,fixed,Fig 3B+D,残活百分比的分母未逐一写明。3B 只录两组横坐标一致的图标。pH 横坐标为估读
+TaBglI,PMC12321500,10.2183/pjab.101.011,Thermoascus aurantiacus β-glucosidase,Ishikawa Prefectural University,G02,fixed,fixed,Fig 2e+f,Ec 和 Km 两个表达背景分开。图注仅称过夜。未将过夜换算为小时。两轴分母待核
+Bgl3A,PMC4955127,10.1186/s13068-016-0560-8,Talaromyces leycettanus Bgl3A,CAAS Feed Research Institute,G03,optimum,fixed,Fig 2d+5a+c+d,温度图跨面板且变体处理仅称最适 pH。5c 和 5d 未明示表达背景。5a 使用同一表达背景
+GtCel5,PMC5863444,10.1186/s13068-018-1080-5,Gloeophyllum trabeum GtCel5,CAAS Feed Research Institute,G03,unknown,fixed,Fig 3c+d,热处理 pH 未核实。各自最适条件复测。与 Bgl3A 有三位同名作者
+EstSIT,PMC11676285,10.3390/molecules29245839,Microbacterium EstSIT01,Shanghai Institute of Technology,G04,unknown,fixed,Fig 3b+d,热处理分母为初始活性。未把反应缓冲液当成热暴露条件。pH 8 有两组点仅录左段
+PulA,PMC9763405,10.1038/s41598-022-26410-9,Bacillus naganoensis PulA,Tianjin University of Science and Technology,G05,unknown,room,Fig 3C,室温未给数值。正文同时提到未处理和最高活性。分母待核
+EstSP,PMC6645578,10.1021/acsomega.7b01435,Sphingomonas glacialis EstSP1,Daegu University,G06,unknown,none,Fig 3,按各自初始活性归一。复测缓冲液已知但图3暴露pH未明确。只取上排三个分图
+XynCD,PMC5442702,10.1186/s13068-017-0824-y,XynCDBFV,Yunnan Normal University,G07,optimum,none,Fig 5a-c,相同表达背景。仅报告按最适 pH 暴露。初值图上为100
+TfXyl,PMC9459120,10.3389/fbioe.2022.939550,Thermobifida fusca TfXyl10A,Qilu University of Technology,G08,unknown,none,Fig 2E,方法所述 pH 9 可能是复测条件。补图描述单一 pH 多时点。不同长度材料只作补充

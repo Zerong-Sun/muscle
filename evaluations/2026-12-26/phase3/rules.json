@@ -1,0 +1,41 @@
+{
+  "version": "3.0.0",
+  "date": "2026-12-26",
+  "status": "historical_replay_only",
+  "prospective": false,
+  "source_ids": [
+    "BPN",
+    "GlcDH",
+    "XynR",
+    "BacPelA",
+    "BSP165"
+  ],
+  "scopes": [
+    "panel",
+    "open"
+  ],
+  "original_static_dynamic": "most frequent archived output per arm, ties by first occurrence in recorded order",
+  "joint": "reuse original output list, average midranks of original frequency and archived static direction sum on distinct IDs, equal weight, lower rank wins; tie by original frequency then first occurrence",
+  "joint_is_new_run": false,
+  "selection_is_historical_fact": false,
+  "numerical_tolerance": 1e-06,
+  "direction_precision_decimals": 10,
+  "sensitivity": "omit one entire seed block in turn, fixed rule and ordering, no functional labels",
+  "report": "per task only for one-slot replay, require full matched historical coverage, no prospective effect, no imputation",
+  "formal_budget_evidenced": false,
+  "allow_release": false,
+  "sha256": {
+    "phase2/lock.json": "f88a2dffa3fa0e1dc01afc232c142521472c31d4b56092bbeb39d3ff36aaac12",
+    "phase2/protocol.json": "b17b1d752fb71af45d176faf60566f33a67457886faccfa7c82eacfcf5b1df9d",
+    "phase2/registration.csv": "162079efbfdc9d32945558ac18a8639b1ce3040b51fba1c423cd7fdcc8be101d",
+    "alkali_dynamic/dynamic.json.gz": "ba373b98562b15f703dde74a008169ba47c59d46f0705b3cc05a1a028f420294",
+    "alkali_dynamic/samples.csv": "1c1901f7d015c2b4ade6b4c6e217d1d82471a6442e79eccee17f58e691f2e162",
+    "alkali_dynamic/draws.csv": "ebc6edcee705edb7d92c8a6077e18903cfecd5912664b63174bce280d27077a0",
+    "alkali_dynamic/compare.py": "94ef837f76f55c5659f48e3bb063a6b857de3ab24e8178054bbbca7b7b4810ad",
+    "alkali_dynamic/README.md": "2fd138564f2030a52dea9b69bb9db557d1134139cb1c4d9698236c3f336ed1fe",
+    "alkali_sampling/measurements.csv": "eaf71586205c2c2e60644fa76badad3b9cb2e9a4d2832c7eb1581c4a8db36158",
+    "alkali_sampling/traces.json.gz": "ed17902eaf1c9ccdbc12d9cfddeb354561a9c6ad813638c42578740deac09033",
+    "alkali_sampling/draws.csv": "ca01460e3ac5fda95f15f4cce7b5c7bba8acf3f50004c1be99e9200b8960f7f0",
+    "alkali_sampling/README.md": "9e7006738fe5ddcf59244effcbe0025ee8b7e81e63d6123199a5c226c5f49e4a"
+  }
+}

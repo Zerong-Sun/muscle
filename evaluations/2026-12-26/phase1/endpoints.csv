@@ -1,0 +1,14 @@
+pair,series,axis,minutes,other,first,last,first_gap_pp,last_gap_pp,change_pp,exceeds_12pp
+Bgl3A-AB,one,pH,60,37,3.0,7.0,-48,-81,-33,1
+Bgl3A-AC,one,pH,60,37,3.0,7.0,-52,-90,-38,1
+Bgl3A-BC,one,pH,60,37,3.0,7.0,-4,-9,-5,0
+EstSIT-AB,one,pH,60,55,6.0,8.0,-4,-10,-6,0
+GtCel5-AB,one,pH,60,37,1.0,12.0,0,23,23,1
+TaBglI-AB,Ec,T,60,6,40.0,55.0,6,-89,-95,1
+TaBglI-AB,Ec,pH,overnight,4,3.0,6.0,18,32,14,1
+TaBglI-AB,Km,T,60,6,60.0,80.0,-31,-3,28,1
+TaBglI-AB,Km,pH,overnight,4,3.0,6.0,13,-3,-16,1
+TrBGL-AB,one,T,30,5.5,30.0,55.0,0,-11,-11,0
+TrBGL-AC,one,T,30,5.5,30.0,55.0,0,-8,-8,0
+TrBGL-BC,one,T,30,5.5,30.0,55.0,0,3,3,0
+TrBGL-BC,one,pH,360,4,4.4,9.5,19,-14,-33,1

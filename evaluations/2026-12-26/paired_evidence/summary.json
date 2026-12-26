@@ -1,0 +1,165 @@
+{
+  "added_ph": 78,
+  "added_temperatures": 45,
+  "added_vs_baseline": 123,
+  "confirmation_status": {
+    "seen": 14
+  },
+  "decisions": {
+    "baseline": 6,
+    "baseline_exploratory": 1,
+    "baseline_extended": 1,
+    "baseline_no_heat": 1,
+    "descriptive": 2,
+    "excluded": 2,
+    "supplement": 1
+  },
+  "exploratory_original_pairs_with_multiple_ph": 21,
+  "extensions": {
+    "baseline_extended": {
+      "both_clear_2": [
+        "XynR-05",
+        "XynR-06"
+      ],
+      "both_clear_3": [
+        "XynR-05",
+        "XynR-06"
+      ],
+      "both_clear_5": [
+        "XynR-05",
+        "XynR-06"
+      ],
+      "both_n": [
+        "XynR-04",
+        "XynR-05",
+        "XynR-06"
+      ],
+      "comparisons": 61,
+      "heat": 11,
+      "pH_opposite_3pp": [],
+      "pairs": 10,
+      "ph": 50,
+      "reused": 10,
+      "temp_C_opposite_3pp": []
+    },
+    "baseline_no_heat": {
+      "both_clear_2": [],
+      "both_clear_3": [],
+      "both_clear_5": [],
+      "both_n": [],
+      "comparisons": 12,
+      "heat": 0,
+      "pH_opposite_3pp": [
+        "XynA-02"
+      ],
+      "pairs": 3,
+      "ph": 12,
+      "reused": 0,
+      "temp_C_opposite_3pp": []
+    },
+    "descriptive": {
+      "both_clear_2": [],
+      "both_clear_3": [],
+      "both_clear_5": [],
+      "both_n": [
+        "BaxA-01",
+        "BglTM-01"
+      ],
+      "comparisons": 24,
+      "heat": 13,
+      "pH_opposite_3pp": [
+        "BaxA-01"
+      ],
+      "pairs": 2,
+      "ph": 11,
+      "reused": 0,
+      "temp_C_opposite_3pp": []
+    },
+    "supplement": {
+      "both_clear_2": [
+        "Mtx-01",
+        "Mtx-02",
+        "Mtx-03"
+      ],
+      "both_clear_3": [
+        "Mtx-01",
+        "Mtx-02",
+        "Mtx-03"
+      ],
+      "both_clear_5": [
+        "Mtx-01",
+        "Mtx-02",
+        "Mtx-03"
+      ],
+      "both_n": [
+        "Mtx-01",
+        "Mtx-02",
+        "Mtx-03"
+      ],
+      "comparisons": 36,
+      "heat": 21,
+      "pH_opposite_3pp": [],
+      "pairs": 3,
+      "ph": 15,
+      "reused": 0,
+      "temp_C_opposite_3pp": []
+    }
+  },
+  "historical": {
+    "coarse_groups": 6,
+    "decidable_pairs": 37,
+    "multiph_pairs": [
+      "BSP165-01",
+      "BSP165-02",
+      "BSP165-03",
+      "BSP165-04",
+      "GlcDH-01",
+      "GlcDH-02",
+      "GlcDH-04",
+      "PCL-01",
+      "Xyn11-01",
+      "XynA-01",
+      "XynA-02",
+      "XynA-03"
+    ],
+    "multitemp_pairs": 0,
+    "old_holdouts": 3,
+    "pairs": 39,
+    "predicted_switches": [],
+    "rows": 106,
+    "sources": 9,
+    "states": {
+      "hit": 66,
+      "miss": 15,
+      "unresolved": 25
+    },
+    "switches": [
+      "BSP165-03",
+      "XynA-01",
+      "XynA-03"
+    ],
+    "switches_with_recorded_same_buffer": [
+      "BSP165-03",
+      "XynA-01"
+    ]
+  },
+  "original_pair_status": {
+    "both": 2,
+    "neither": 16,
+    "no_old_direction": 2,
+    "ph_only": 19
+  },
+  "paired_rows": 133,
+  "replay": {
+    "dynamic_differs_from_static": 0,
+    "higher": 2,
+    "lower": 3,
+    "missing_readout": 65,
+    "open": 160,
+    "open_measured": 95,
+    "panel": 160
+  },
+  "reused_rows": 10,
+  "reviewed_sources": 14,
+  "transcribed_readings": 159
+}

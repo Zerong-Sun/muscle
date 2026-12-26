@@ -1,8 +1,18 @@
 # Muscle 研究进展与历次复验
 
+[2026-12-26 第三阶段四组独立评价](2026-12-26/phase3_execution/README.md) · [六项审查与修复清单](2026-12-26/phase3_execution/REVIEW.md) · [入选原因](2026-12-26/phase3_execution/diagnosis.csv) · [预算凭证](2026-12-26/phase3_execution/budget_check.csv)
+
+[2026-12-26 第三阶段设计响应核查](2026-12-26/phase3/README.md) · [四臂回放](2026-12-26/phase3/contrasts.csv) · [验收缺口](2026-12-26/phase3/eligibility.csv)
+
+[2026-12-26 第二阶段验证方案](2026-12-26/phase2/README.md) · [独立性核查](2026-12-26/phase2/README.md#identity) · [设计验收规则](2026-12-26/phase2/README.md#acceptance)
+
+[2026-12-26 第一阶段扩检与独立机器复核](2026-12-26/phase1/README.md) · [跨温度和 pH 覆盖](2026-12-26/phase1/coverage.csv) · [预留分组](2026-12-26/phase1/README.md#reserve)
+
+[2026-12-26 配对证据、来源与失败案例](2026-12-26/paired_evidence/README.md) · [逐对缺口](2026-12-26/paired_evidence/gaps.csv) · [项目阶段计划与最终设计验收](../prd/project_review.md#plan)
+
 [蛋白质评分方法与复算 · 2026-12-21](retention/README.md) · 按实测差距复核已有排序，含方法与指标字典、跨库示例及 SQLite 和 DuckDB 查询库。
 
-[最新报告 v0.10](2026-12-19/v10/README.md) · [项目首页](../README.md) · [数据库与训练指南](../properties/README.md)
+[v0.10 跨温度复验](2026-12-19/v10/README.md) · [项目首页](../README.md) · [数据库与训练指南](../properties/README.md)
 
 以下按版本倒序列出各轮结论和原始报告。各版样本有重叠，不能累加。
 

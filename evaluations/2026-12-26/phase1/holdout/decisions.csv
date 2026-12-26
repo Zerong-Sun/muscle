@@ -1,0 +1,8 @@
+group,scope,eligibility,reason,keep_together
+B04,temperature,candidate,图4记录多温度处理后残活。尚未读图。雅典农业大学有机构字样重合但未发现与旧文的同名作者或同亲本标识,整篇和同亲本来源
+B05,temperature_and_pH,candidate,图5B和5D的说明标明两类处理。作者姓名逆序后有一条同名记录。原GlcDH属于相同酶类需按家族另作排除,PMC13022228及原GlcDH关联组待核
+B01,temperature_and_pH,related_team,同一机构且多名作者重叠。另有相近的果糖基转移酶研究,PMC11431173 PMC13711822
+B02,temperature_and_pH,related_team,同团队另有历史脂肪酶研究。旧文是否进过评估需核查,PMC10692048
+B03,temperature,different_reference,图3A涉及熔解温度。图3B用共同野生型为参照。不可直接并入各自未处理分母,同文的全部面板
+B06,temperature,external_domain,酮己糖激酶研究域与工业酶任务不同。仅预留为跨领域检验,整篇
+R01,temperature_and_pH,related_author,与PCL有同名作者且与PulA有机构交叠。属于嵌合材料,PCL PulA

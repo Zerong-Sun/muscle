@@ -1,0 +1,113 @@
+{
+  "blocks": {
+    "frozen": {
+      "changed_pick": 0,
+      "changed_sets": 1,
+      "changed_slots": 10,
+      "coverage": {
+        "shared": 5
+      },
+      "joint": {
+        "agreement": 3,
+        "single_id": 2
+      },
+      "robust_lead": 4
+    },
+    "heldout": {
+      "changed_pick": 0,
+      "changed_sets": 1,
+      "changed_slots": 6,
+      "coverage": {
+        "shared": 5
+      },
+      "joint": {
+        "agreement": 2,
+        "single_id": 2,
+        "tie_retained": 1
+      },
+      "robust_lead": 4
+    },
+    "open": {
+      "changed_pick": 1,
+      "changed_sets": 0,
+      "changed_slots": 6,
+      "coverage": {
+        "lower": 1,
+        "missing": 2,
+        "shared": 2
+      },
+      "joint": {
+        "agreement": 2,
+        "different_pick": 1,
+        "single_id": 2
+      },
+      "robust_lead": 3
+    },
+    "panel": {
+      "changed_pick": 0,
+      "changed_sets": 0,
+      "changed_slots": 5,
+      "coverage": {
+        "shared": 5
+      },
+      "joint": {
+        "agreement": 2,
+        "single_id": 2,
+        "tie_retained": 1
+      },
+      "robust_lead": 4
+    }
+  },
+  "changed_option_selected": 0,
+  "changed_steps": 29,
+  "costs": {
+    "dynamic": {
+      "cells": 60,
+      "cpu_median_ns": 57000.0,
+      "cpu_peak_ns": 101000,
+      "cpu_total_ns": 1201000,
+      "matched": 55,
+      "runs": 20,
+      "total_wall_ns": 305091876
+    },
+    "joint": {
+      "cells": 60,
+      "cpu_median_ns": 62500.0,
+      "cpu_peak_ns": 92000,
+      "cpu_total_ns": 1284000,
+      "matched": 55,
+      "runs": 20,
+      "total_wall_ns": 309608250
+    },
+    "original": {
+      "cells": 60,
+      "cpu_median_ns": 60500.0,
+      "cpu_peak_ns": 79000,
+      "cpu_total_ns": 1087000,
+      "matched": 55,
+      "runs": 20,
+      "total_wall_ns": 296466415
+    },
+    "static": {
+      "cells": 60,
+      "cpu_median_ns": 51000.0,
+      "cpu_peak_ns": 86000,
+      "cpu_total_ns": 1113000,
+      "matched": 55,
+      "runs": 20,
+      "total_wall_ns": 292822252
+    }
+  },
+  "full_budget_confirmed": false,
+  "leading_option_changes": 0,
+  "max_affected_mass": 2.181099127186034e-06,
+  "max_tv": 2.758062209659598e-07,
+  "prospective": false,
+  "release": false,
+  "score_path": {
+    "direction_changed": 29,
+    "direction_unchanged": 130,
+    "one_step": 128,
+    "unchanged_context": 33
+  }
+}

@@ -1,0 +1,9 @@
+group,status,pmcid,doi,team,parent_class,figure,pmc_file,local_file,sha256,bytes
+B01,related_team,PMC11865173,10.1007/s10529-025-03566-8,Durban University of Technology,fungal fructosyltransferase,5,10529_2025_3566_Fig5_HTML.jpg,B01-5.jpg,8c140726ae20939d9d2beac95cf2bf11c1b392b33272851c512f0c8b465f7dba,75209
+B02,related_team,PMC9728341,10.4014/jmb.1907.07057,The Catholic University of Korea,Alteromonas sp. 39-G1 esterase,5,JMB-30-2-216-f5.jpg,B02-5.jpg,d6444b9539898da713da89fbb8da33a846ffc17a25db6e8a8c246124340b2752,123945
+B02,related_team,PMC9728341,10.4014/jmb.1907.07057,The Catholic University of Korea,Alteromonas sp. 39-G1 esterase,6,JMB-30-2-216-f6.jpg,B02-6.jpg,4099beeb071058e11a5d4369a2585d444f45553d0ac370502de284e612109f6c,80335
+R01,related_author,PMC9017332,10.3389/fbioe.2022.881421,Tianjin University of Science and Technology,chimeric glucoamylase,4,fbioe-10-881421-g004.jpg,R01-4.jpg,edf4f068f22e9c0c544a8d1bbfe7e98f18027e856f5756781d3550092a8350df,108671
+B03,different_reference,PMC7762957,10.1074/jbc.RA120.015925,University of East Anglia,Bifidobacterium longum MINPP,3,SB-JBCJ200811F003.jpg,B03-3.jpg,e62a4e27486bd7e090efa3d7d169693c3570876ddbbe72df0855b84f466339c5,47769
+B04,candidate,PMC11593036,10.3390/foods13223584,Agricultural University of Athens,Lolium perenne GST,4,foods-13-03584-g004.jpg,B04-4.jpg,9720faaefd52199c678b79980161deffc58c4b7cf30d5177cc22451162e77ea8,56399
+B05,candidate,PMC9681798,10.3389/fmicb.2022.1044226,Henan University,Bacillus subtilis 163 GDH,5,fmicb-13-1044226-g005.jpg,B05-5.jpg,1697e75635da81f3c32f090363a4d0234a0c1bc1fb4f5a4395c17675ca446235,115017
+B06,external_domain,PMC11332825,10.1016/j.jbc.2024.107538,New York University Abu Dhabi,ketohexokinase,7,gr7.jpg,B06-7.jpg,d2368dbabad6fbfa3f2ce668756a5c20be042c8aabebeb5a240f2aac34473d28,329328

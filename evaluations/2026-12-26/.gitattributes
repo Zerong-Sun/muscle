@@ -1,0 +1,6 @@
+# Keep the two small read-only, hash-pinned regression fixtures available in CI.
+alkali_dynamic/dynamic.json.gz -filter -diff -merge -text
+alkali_sampling/traces.json.gz -filter -diff -merge -text
+# Source tables supplied with CRLF endings, preserved byte for byte.
+phase1/brenda.csv -text whitespace=cr-at-eol
+phase1/machine_read.csv -text whitespace=cr-at-eol

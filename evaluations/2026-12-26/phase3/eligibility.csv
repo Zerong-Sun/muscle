@@ -1,0 +1,11 @@
+task,archived_arms,joint,actual_prelocked_slates,archived_temp_levels,archived_ph_levels,historical_cells,missing,cost,prospective,eligible
+H01-panel,3,posthoc,0,1,1,3,0,unverified,0,0
+H01-open,3,posthoc,0,1,1,3,0,unverified,0,0
+H02-panel,3,posthoc,0,1,4,4,0,unverified,0,0
+H02-open,3,posthoc,0,1,4,4,4,unverified,0,0
+H03-panel,3,posthoc,0,1,1,1,0,unverified,0,0
+H03-open,3,posthoc,0,1,1,1,0,unverified,0,0
+H04-panel,3,posthoc,0,1,1,1,0,unverified,0,0
+H04-open,3,posthoc,0,1,1,1,1,unverified,0,0
+H05-panel,3,posthoc,0,1,6,6,0,unverified,0,0
+H05-open,3,posthoc,0,1,6,12,0,unverified,0,0

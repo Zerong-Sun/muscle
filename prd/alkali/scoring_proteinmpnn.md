@@ -1,5 +1,7 @@
 # 耐碱评分接入 ProteinMPNN 的目标与验证方案
 
+当前验收口径见[项目阶段计划](../project_review.md#plan)和[设计回放失败案例](../../evaluations/2026-12-26/paired_evidence/README.md#failures)。
+
 [当前可运行版本](../../datasets/alkaliprotein/mpnn_bias/README.md)已完成全链导出及两轮采样测试。下文保留接入前的历史盘点和方案。
 
 第一版先回答一个问题：在同一亲本、同一工况下，现有分数能否判断单个替换对目标读数的影响方向？建议先用已有实测复核整序列排序，单独验证位点偏好。只有通过验证的偏好才进入采样矩阵。当前尚未验证采样收益。

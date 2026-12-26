@@ -1,0 +1,37 @@
+task,replay_id,arms,batch,doi,temp_C,pH,hours,historical_mid_pct,status
+H01-panel,H01I01,original static dynamic joint,bpn_fig33_ph12_37c_120min,10.1093/protein/1.4.319,37.0,12.0,2.0,55.0,observed
+H01-panel,H01I01,original static dynamic joint,bpn_fig33_ph12_37c_135min,10.1093/protein/1.4.319,37.0,12.0,2.25,50.400000000000006,observed
+H01-panel,H01I01,original static dynamic joint,bpn_fig33_ph12_37c_105min,10.1093/protein/1.4.319,37.0,12.0,1.75,60.099999999999994,observed
+H01-open,H01I01,original static dynamic joint,bpn_fig33_ph12_37c_120min,10.1093/protein/1.4.319,37.0,12.0,2.0,55.0,observed
+H01-open,H01I01,original static dynamic joint,bpn_fig33_ph12_37c_135min,10.1093/protein/1.4.319,37.0,12.0,2.25,50.400000000000006,observed
+H01-open,H01I01,original static dynamic joint,bpn_fig33_ph12_37c_105min,10.1093/protein/1.4.319,37.0,12.0,1.75,60.099999999999994,observed
+H02-panel,H02I01,original static dynamic joint,baik2005_glcdh_fig1_no_added_nacl_ph10p0,10.1128/AEM.71.6.3285-3293.2005,25.0,10.0,1.0,35.0,observed
+H02-panel,H02I01,original static dynamic joint,baik2005_glcdh_fig1_no_added_nacl_ph9p5,10.1128/AEM.71.6.3285-3293.2005,25.0,9.5,1.0,60.5,observed
+H02-panel,H02I01,original static dynamic joint,baik2005_glcdh_fig1_no_added_nacl_ph10p5,10.1128/AEM.71.6.3285-3293.2005,25.0,10.5,1.0,26.0,observed
+H02-panel,H02I01,original static dynamic joint,baik2005_glcdh_fig1_no_added_nacl_ph9p0,10.1128/AEM.71.6.3285-3293.2005,25.0,9.0,1.0,90.5,observed
+H02-open,H02I04,original static dynamic joint,baik2005_glcdh_fig1_no_added_nacl_ph10p0,10.1128/AEM.71.6.3285-3293.2005,25.0,10.0,1.0,,missing
+H02-open,H02I04,original static dynamic joint,baik2005_glcdh_fig1_no_added_nacl_ph9p5,10.1128/AEM.71.6.3285-3293.2005,25.0,9.5,1.0,,missing
+H02-open,H02I04,original static dynamic joint,baik2005_glcdh_fig1_no_added_nacl_ph10p5,10.1128/AEM.71.6.3285-3293.2005,25.0,10.5,1.0,,missing
+H02-open,H02I04,original static dynamic joint,baik2005_glcdh_fig1_no_added_nacl_ph9p0,10.1128/AEM.71.6.3285-3293.2005,25.0,9.0,1.0,,missing
+H03-panel,H03I01,original static dynamic joint,xynr_ph11_24h_37c_no_added_calcium,10.1038/s41598-024-57819-z,37.0,11.0,24.0,78.0,observed
+H03-open,H03I01,original static dynamic joint,xynr_ph11_24h_37c_no_added_calcium,10.1038/s41598-024-57819-z,37.0,11.0,24.0,78.0,observed
+H04-panel,H04I01,original static dynamic joint,zhou2023-bacpela-ph10-60c-4h-ca,10.3390/ijms24010538,60.0,10.0,4.0,75.6,observed
+H04-open,H04I02,original static dynamic joint,zhou2023-bacpela-ph10-60c-4h-ca,10.3390/ijms24010538,60.0,10.0,4.0,,missing
+H05-panel,H05I01,original static dynamic joint,Fig4C_8.5,10.1371/journal.pone.0014608,50.0,8.5,1.0,100.0,observed
+H05-panel,H05I01,original static dynamic joint,Fig4C_9,10.1371/journal.pone.0014608,50.0,9.0,1.0,99.0,observed
+H05-panel,H05I01,original static dynamic joint,Fig4C_9.5,10.1371/journal.pone.0014608,50.0,9.5,1.0,94.0,observed
+H05-panel,H05I01,original static dynamic joint,Fig4C_10,10.1371/journal.pone.0014608,50.0,10.0,1.0,92.0,observed
+H05-panel,H05I01,original static dynamic joint,Fig4C_10.5,10.1371/journal.pone.0014608,50.0,10.5,1.0,88.0,observed
+H05-panel,H05I01,original static dynamic joint,Fig4C_11,10.1371/journal.pone.0014608,50.0,11.0,1.0,4.0,observed
+H05-open,H05I01,original,Fig4C_8.5,10.1371/journal.pone.0014608,50.0,8.5,1.0,100.0,observed
+H05-open,H05I01,original,Fig4C_9,10.1371/journal.pone.0014608,50.0,9.0,1.0,99.0,observed
+H05-open,H05I01,original,Fig4C_9.5,10.1371/journal.pone.0014608,50.0,9.5,1.0,94.0,observed
+H05-open,H05I01,original,Fig4C_10,10.1371/journal.pone.0014608,50.0,10.0,1.0,92.0,observed
+H05-open,H05I01,original,Fig4C_10.5,10.1371/journal.pone.0014608,50.0,10.5,1.0,88.0,observed
+H05-open,H05I01,original,Fig4C_11,10.1371/journal.pone.0014608,50.0,11.0,1.0,4.0,observed
+H05-open,H05I02,static dynamic joint,Fig4C_8.5,10.1371/journal.pone.0014608,50.0,8.5,1.0,100.0,observed
+H05-open,H05I02,static dynamic joint,Fig4C_9,10.1371/journal.pone.0014608,50.0,9.0,1.0,90.0,observed
+H05-open,H05I02,static dynamic joint,Fig4C_9.5,10.1371/journal.pone.0014608,50.0,9.5,1.0,81.0,observed
+H05-open,H05I02,static dynamic joint,Fig4C_10,10.1371/journal.pone.0014608,50.0,10.0,1.0,10.0,observed
+H05-open,H05I02,static dynamic joint,Fig4C_10.5,10.1371/journal.pone.0014608,50.0,10.5,1.0,3.0,observed
+H05-open,H05I02,static dynamic joint,Fig4C_11,10.1371/journal.pone.0014608,50.0,11.0,1.0,1.0,observed

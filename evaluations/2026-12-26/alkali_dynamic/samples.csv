@@ -1,0 +1,11 @@
+protein,scope,measured_triples,max_probability_change,probability_changed_draws,static_changes,dynamic_changes,dynamic_vs_static,standard,static,dynamic,dynamic_minus_static,dynamic_minus_standard
+BPN,panel,32,0.0,0,0,0,0,55.166666666666664,55.166666666666664,55.166666666666664,0.0,0.0
+BPN,open,32,0.0,0,0,0,0,55.166666666666664,55.166666666666664,55.166666666666664,0.0,0.0
+GlcDH,panel,32,0.0,0,2,2,0,53.390625,53.66796875,53.66796875,0.0,0.27734375
+GlcDH,open,0,2.7558428428164916e-07,17,3,3,0,,,,,
+XynR,panel,32,0.0,0,1,1,0,71.4375,72.53125,72.53125,0.0,1.09375
+XynR,open,32,0.0,0,1,1,0,71.4375,72.53125,72.53125,0.0,1.09375
+BacPelA,panel,32,0.0,0,0,0,0,75.6,75.6,75.6,0.0,0.0
+BacPelA,open,0,1.3446742499022253e-22,12,0,0,0,,,,,
+BSP165,panel,32,0.0,0,2,2,0,65.5,63.5,63.5,0.0,-2.0
+BSP165,open,31,0.0,0,2,2,0,,,,,

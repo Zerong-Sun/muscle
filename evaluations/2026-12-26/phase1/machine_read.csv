@@ -1,0 +1,40 @@
+source,panel,axis,level,minutes,reference_marker,other_marker,reference_pct,other_pct,ambiguous,comment
+XR2.jpg,2,pH,9,1440,2B open circle,2A open circle,92.8,53.1,no,2B空心圆下缘靠近实心圆，圆心可辨。
+XR2.jpg,2,pH,9,1440,2B open circle,2A filled circle,92.8,88.8,no,2B空心圆下缘靠近实心圆，圆心可辨。
+XR2.jpg,2,pH,9,1440,2A open triangle,2B open triangle,8.3,6.7,no,按两图空心三角中心读数。
+XR2.jpg,2,pH,9.5,1440,2B open circle,2A open circle,83.6,41.0,no,2B两圆边缘接近，按空心圆中心读数。
+XR2.jpg,2,pH,9.5,1440,2B open circle,2A filled circle,83.6,86.8,no,2B两圆边缘接近，按空心圆中心读数。
+XR2.jpg,2,pH,9.5,1440,2A open triangle,2B open triangle,3.2,2.2,no,2B三角底边贴近零线。
+XR2.jpg,2,pH,10,1440,2B open circle,2A open circle,80.4,13.6,no,2B误差棒穿过空心圆。
+XR2.jpg,2,pH,10,1440,2B open circle,2A filled circle,80.4,87.9,no,2B误差棒穿过空心圆。
+XR2.jpg,2,pH,10,1440,2A open triangle,2B open triangle,0.8,0.0,yes,两图三角与零线重叠，按轮廓估读。
+XR2.jpg,2,pH,10.5,1440,2B open circle,2A open circle,57.0,8.8,no,2B空心圆误差棒较长。
+XR2.jpg,2,pH,10.5,1440,2B open circle,2A filled circle,57.0,85.6,no,2B空心圆误差棒较长。
+XR2.jpg,2,pH,10.5,1440,2A open triangle,2B open triangle,0.3,0.8,yes,两图三角与零线重叠，按轮廓估读。
+XR2.jpg,2,pH,11,1440,2B open circle,2A open circle,44.6,10.0,no,2B空心圆误差棒较长。
+XR2.jpg,2,pH,11,1440,2B open circle,2A filled circle,44.6,78.2,no,2B空心圆误差棒较长。
+XR2.jpg,2,pH,11,1440,2A open triangle,2B open triangle,1.1,0.8,yes,两图三角与零线重叠，按轮廓估读。
+XR4a.jpg + XR4b.jpg,4 left,temp_C,64,10,E,C,83.8,42.6,no,
+XR4a.jpg + XR4b.jpg,4 left,temp_C,65,10,E,C,73.3,50.1,no,
+XR4a.jpg + XR4b.jpg,4 left,temp_C,66,10,E,C,67.1,29.9,no,C图取实心菱形。
+XR4a.jpg + XR4b.jpg,4 left,temp_C,67,10,E,A,40.0,75.5,no,E图空心三角顶端与实心菱形相接，底边可辨。
+XR4a.jpg + XR4b.jpg,4 left,temp_C,68,10,E,A,44.1,82.6,no,E图实心菱形下缘与空心三角相接。
+XR4a.jpg + XR4b.jpg,4 left,temp_C,69,10,E,A,32.2,60.7,no,A图实心三角与下方空心三角相接。
+XR4a.jpg + XR4b.jpg,4 left,temp_C,58,10,D,B,75.9,80.7,no,
+XR4a.jpg + XR4b.jpg,4 left,temp_C,59,10,D,B,69.7,67.0,no,B图空心圆与实心三角相接，中心可辨。
+XR4a.jpg + XR4b.jpg,4 left,temp_C,60,10,D,B,62.1,61.6,no,B图空心圆与实心三角相接，中心可辨。
+XR4a.jpg + XR4b.jpg,4 left,temp_C,61,10,D,B,53.7,47.9,no,
+XR4a.jpg + XR4b.jpg,4 left,temp_C,62,10,D,B,25.8,33.7,no,
+XA.pdf,p2 S1,pH,10,30,d pink,c pink,77.2,100.8,no,按粉色菱形中心读数。
+XA.pdf,p2 S1,pH,10.5,30,d pink,c pink,86.2,52.6,yes,d图粉色菱形部分被黄色标记遮挡，按粉色误差棒中点及露出轮廓估读。
+XA.pdf,p2 S1,pH,11,30,d cyan,c cyan,76.7,91.5,no,c图青色右三角上缘与黄色误差棒相交，中心可辨。
+XA.pdf,p2 S1,pH,11.5,30,d cyan,c cyan,81.7,69.6,no,
+XA.pdf,p2 S1,pH,8,30,d green,a green,75.2,92.2,yes,a图绿色倒三角与蓝色三角重叠，按绿色误差棒中点及轮廓估读。
+XA.pdf,p2 S1,pH,8.5,30,d green,a green,80.2,89.6,no,
+XA.pdf,p2 S1,pH,9,30,d green,a green,81.7,71.2,no,
+XA.pdf,p2 S1,pH,9.5,30,d green,a green,58.1,68.8,no,取绿色倒三角。
+XA.pdf,p2 S1,pH,10.5,30,d pink,b pink,86.2,67.6,yes,d图粉色菱形部分被黄色标记遮挡，b图粉色误差棒较长。
+XA.pdf,p2 S1,pH,11,30,d cyan,b cyan,76.7,90.4,no,取青色右三角。
+BP4.png,4C,pH,8.5,60,triangle,square,100,87.3,yes,三角与圆和星形在100%附近重叠，按可见轮廓估读。
+BP4.png,4C,pH,9,60,triangle,square,98.8,90.1,yes,三角与圆部分重叠，方形与星形重叠。
+BP4.png,4C,pH,9.5,60,triangle,square,93.6,100,no,方形在100%刻度，三角轮廓清晰。

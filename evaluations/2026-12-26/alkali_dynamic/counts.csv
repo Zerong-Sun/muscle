@@ -1,0 +1,21 @@
+protein,scope,parent,code,variant,residual_pct,standard,static,dynamic
+BPN,panel,M,F,BPN' M50F,55.166666666666664,32,32,32
+BPN,open,M,F,BPN' M50F,55.166666666666664,32,32,32
+GlcDH,panel,EQ,EQ,GlcDH WT,5.0,3,2,2
+GlcDH,panel,EQ,KL,GlcDH Q252L/E170K,92.125,4,3,3
+GlcDH,panel,EQ,KQ,GlcDH E170K,53.0,25,27,27
+GlcDH,open,EQ,KS,,,1,1,1
+GlcDH,open,EQ,KT,,,9,9,9
+GlcDH,open,EQ,QS,,,7,4,4
+GlcDH,open,EQ,QT,,,15,18,18
+XynR,panel,T,S,T315S,43.0,6,5,5
+XynR,panel,T,T,WT,78.0,26,27,27
+XynR,open,T,S,T315S,43.0,6,5,5
+XynR,open,T,T,WT,78.0,26,27,27
+BacPelA,panel,RRA,GRC,BacPelA R150G-A238C,75.6,32,32,32
+BacPelA,open,RRA,GKC,,,32,32,32
+BSP165,panel,QE,RE,3JUG_Q91R,79.5,18,16,16
+BSP165,panel,QE,RG,3JUG_double,47.5,14,16,16
+BSP165,open,QE,RE,3JUG_Q91R,79.5,17,15,15
+BSP165,open,QE,RG,3JUG_double,47.5,14,16,16
+BSP165,open,QE,VE,,,1,1,1

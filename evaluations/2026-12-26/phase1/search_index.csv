@@ -1,0 +1,2340 @@
+pmcid,queries,prior_xml,prior_index
+PMC10017909,broader5,1,1
+PMC10018741,nc1,0,0
+PMC10028610,nc1,0,0
+PMC10033563,nc1 broader3 broader4 broader7,0,0
+PMC10036536,ep0 ep3 broader1 broader2,0,1
+PMC10042144,broader8,0,0
+PMC10048530,ep0 ep1 ep2 ep3 nc0 nc1 broader5 broader6,0,0
+PMC10049358,nc0 nc1,1,1
+PMC10053118,ep0 nc1,0,0
+PMC10056287,ep0 nc0,0,0
+PMC10057959,nc1,0,1
+PMC10059673,broader9,0,0
+PMC10071571,nc0 nc1 broader5 broader6,0,0
+PMC10071621,broader2 broader3,0,0
+PMC10087753,broader2,0,0
+PMC10096025,ep2,1,1
+PMC10096731,nc0,0,0
+PMC10101328,broader2 broader4 broader7,1,1
+PMC10113451,nc0 broader5 broader6,0,0
+PMC10119399,nc1 broader5,0,0
+PMC10122368,broader4 broader7 broader8,1,1
+PMC10128134,ep3 nc0 nc1 broader0 broader5 broader6 broader9,0,0
+PMC10133459,ep3 nc0,0,0
+PMC10142335,broader8,0,0
+PMC10145227,broader8,0,0
+PMC10146679,nc1,0,0
+PMC10161942,nc1,0,0
+PMC10165151,ep1 nc1 broader2 broader5,1,1
+PMC10177866,nc1,1,1
+PMC10180074,nc1,1,1
+PMC10180351,broader4 broader5 broader7 broader8 broader9,0,0
+PMC101873,nc0 nc1,0,0
+PMC10189120,ep0 ep2 nc0 nc1 broader6,0,0
+PMC101906,nc1,0,0
+PMC10192502,nc1,0,1
+PMC10197112,nc1 broader4 broader7 broader8,0,0
+PMC10198573,ep0 ep2 ep4 nc1 target_PCL broader8,1,1
+PMC10206251,broader3,1,1
+PMC10218239,broader8,0,0
+PMC10248269,nc0,0,1
+PMC10269817,broader6,0,0
+PMC10288326,ep0 nc0 broader1 broader6,1,1
+PMC10291996,nc0,0,0
+PMC10298073,nc1,1,1
+PMC10303625,broader8,0,0
+PMC10303728,broader5,0,0
+PMC10304677,nc1,0,0
+PMC10315481,broader8,0,0
+PMC10323146,broader6,0,0
+PMC10336728,broader2,0,0
+PMC10341886,ep0 ep1 ep2 ep3 nc1 broader0 broader2 broader4 broader7 broader8,1,1
+PMC10343422,broader2,0,0
+PMC10352616,broader6,0,0
+PMC10358999,nc1,0,0
+PMC10380807,nc1,0,0
+PMC10381586,nc1 broader3,1,1
+PMC10382486,broader2,0,0
+PMC10383722,nc1,1,1
+PMC10384113,ep0 nc0 nc1,0,1
+PMC10404669,nc0,0,0
+PMC10418366,nc0,0,0
+PMC10421094,target_GlcDH,0,0
+PMC10421103,ep1 ep3 nc1 broader2 broader5,1,1
+PMC10441804,broader3 broader9,0,0
+PMC10443355,ep0 ep2 nc1,1,1
+PMC10449746,nc1 broader5,1,1
+PMC10453301,ep3 nc0 nc1 broader4 broader5 broader6 broader7,0,1
+PMC10453622,nc1,1,1
+PMC10453637,broader7,0,0
+PMC10454679,broader4 broader7,0,0
+PMC10454905,ep0 nc0 broader5 broader6,0,0
+PMC10465243,broader2,0,0
+PMC10470887,broader0,0,0
+PMC10473253,nc0 nc1,0,0
+PMC10478311,broader2,0,0
+PMC10488352,ep2 nc1,1,1
+PMC10495362,nc1,1,1
+PMC10500658,nc1,0,0
+PMC10517122,broader7,0,0
+PMC10539294,nc1,0,0
+PMC10544939,nc1,0,0
+PMC10572589,ep1 nc1 broader2 broader5 broader8,0,0
+PMC10575979,ep1 nc1,0,0
+PMC10576769,nc0,0,0
+PMC10577388,broader2,0,0
+PMC10581189,broader6,0,0
+PMC10586288,nc1 broader4 broader7,1,1
+PMC10593723,nc1,0,1
+PMC10594873,broader5 broader6,0,0
+PMC10598543,broader2,0,0
+PMC10600342,broader0 broader8,0,0
+PMC106070,nc1,0,0
+PMC10607044,broader6,0,0
+PMC10611586,broader4 broader7,0,0
+PMC10625193,target_BPN,1,1
+PMC10629825,nc1,0,0
+PMC10643713,nc1,0,0
+PMC10649253,broader2,1,1
+PMC10655381,nc1,1,1
+PMC10655438,nc1,1,1
+PMC10655810,nc1,0,0
+PMC10656440,broader8,0,0
+PMC10656541,broader7,0,0
+PMC10670289,nc1 broader3,1,1
+PMC10670565,broader6,0,0
+PMC106722,nc0 nc1,0,0
+PMC10680341,nc0 nc1 target_GlcDH,0,0
+PMC10690365,ep3 nc0 nc1 broader1 broader4 broader5 broader6 broader7 broader8,1,1
+PMC10692048,ep0 nc1,1,1
+PMC10696099,ep1 ep3 nc1 broader0 broader1 broader2 broader3 broader4 broader7,0,1
+PMC10702442,nc0,0,0
+PMC10706272,ep0 ep3 broader2 broader4 broader7,1,1
+PMC10706719,nc1 broader5,0,0
+PMC10709299,broader7,0,0
+PMC10714810,nc1,0,0
+PMC10716491,broader6 broader8,0,0
+PMC10721477,broader0,0,0
+PMC10725956,nc1 broader8 broader9,0,0
+PMC10739917,nc1 broader5 broader6,0,0
+PMC10740195,ep2 broader2 broader3 broader5,1,1
+PMC10743139,ep3 nc0 broader7,0,0
+PMC10747462,broader9,0,0
+PMC10778502,ep0 nc0 broader6,1,1
+PMC10778931,nc1 broader8,0,0
+PMC10781821,broader8,1,1
+PMC10781878,nc1,1,1
+PMC10782431,nc1 broader5 broader6 broader7,1,1
+PMC10787698,broader0,0,0
+PMC10787880,nc1,0,0
+PMC10796634,broader3,0,0
+PMC10799840,nc1 broader9,0,0
+PMC10819066,broader6,0,1
+PMC10827958,nc0,0,0
+PMC10835850,broader7,0,0
+PMC10851751,ep0 ep2 nc0 nc1 broader6,0,0
+PMC10864237,nc0,0,0
+PMC10867124,ep0 nc0,0,0
+PMC10873454,ep0 ep1 ep2 nc0 nc1 broader4 broader6 broader7,1,1
+PMC10883975,ep1 ep2 nc1 broader5,1,1
+PMC10894483,ep1 ep2 nc1 broader1 broader2 broader4 broader5 broader6 broader7 broader8,1,1
+PMC10900206,nc1 broader0 broader4 broader5 broader7 broader9,0,0
+PMC10900210,nc0,0,0
+PMC10902247,nc0,0,0
+PMC10904013,broader4 broader7,1,1
+PMC10904899,broader4 broader5 broader7,0,0
+PMC10905417,nc0,0,0
+PMC10910319,nc1,0,0
+PMC10913048,nc1,0,0
+PMC10913051,broader0 broader6,0,0
+PMC10915792,nc1,0,0
+PMC10923713,nc1,0,0
+PMC10927987,nc0 broader1 broader6,1,1
+PMC10931519,broader8,0,0
+PMC10937689,ep2 nc1 broader8,1,1
+PMC10940756,target_BPN,0,0
+PMC10941664,broader3,0,0
+PMC10943489,broader2,0,0
+PMC10948491,nc1,1,1
+PMC10956057,ep0,1,1
+PMC10960309,broader7,0,0
+PMC10968539,nc0 nc1,0,0
+PMC10972627,broader6,0,0
+PMC10978715,broader8,0,0
+PMC10980517,broader8,0,0
+PMC10987364,ep0 ep1 nc1 broader2 broader3 broader8,1,1
+PMC10987496,ep4 nc1 target_XynR broader1 broader2,1,1
+PMC10990083,broader8,0,0
+PMC10991132,broader8,1,1
+PMC10991218,broader2,1,1
+PMC10991308,ep0,1,1
+PMC10992179,ep0 nc0 broader6,1,1
+PMC10992191,nc1 broader5 broader6,1,1
+PMC10992195,nc1,0,0
+PMC10992214,broader0 broader2,0,0
+PMC10992289,broader2 broader6,1,1
+PMC10992314,target_GlcDH,1,1
+PMC10992614,target_GlcDH,0,0
+PMC10992819,ep0 ep1 ep3 nc0 nc1 target_BSP165 broader1 broader2 broader4 broader5 broader6 broader7 broader8,1,1
+PMC10992825,ep3 nc0 nc1 broader4 broader7 broader8,1,1
+PMC10992840,broader2,0,0
+PMC10992911,broader2,0,0
+PMC10992930,ep3 nc0 broader1 broader7 broader8,0,0
+PMC11001196,broader8,0,0
+PMC11009388,broader8 broader9,0,0
+PMC11012184,nc1,1,1
+PMC11022540,nc1,0,0
+PMC11031446,ep0 broader2,1,1
+PMC11033087,nc1 broader8,1,1
+PMC11039872,ep0 ep1 ep3 nc0 nc1 broader0 broader2 broader3 broader4 broader5 broader6 broader7 broader8 broader9,1,1
+PMC11049000,broader3,0,0
+PMC11052142,ep2,0,0
+PMC11054572,ep2,1,1
+PMC11055803,nc1,1,1
+PMC11063116,nc1,0,0
+PMC11076350,broader2,0,0
+PMC11078827,nc0 broader2 broader3,0,0
+PMC11087917,ep0,0,0
+PMC11091700,nc1,0,0
+PMC11101740,ep0,0,0
+PMC11111645,nc1,0,0
+PMC11112094,nc1,0,0
+PMC11129466,broader2,1,1
+PMC11133268,nc1,0,0
+PMC11143039,broader2,0,0
+PMC11144326,nc0 nc1 broader0 broader6,1,1
+PMC11156621,nc0,0,1
+PMC11162409,nc1,1,1
+PMC11163330,nc1 broader5 broader6,0,0
+PMC11172353,ep1 nc1 broader2 broader5,1,1
+PMC11173315,broader7,1,1
+PMC11174407,broader2,0,0
+PMC11178733,ep0 ep2 nc0 nc1 broader3 broader6 broader9,1,1
+PMC11180912,broader2,0,0
+PMC11190939,nc1,1,1
+PMC11199421,broader6,0,0
+PMC11208286,nc1,0,0
+PMC11214618,broader6,0,0
+PMC11236705,broader8,0,0
+PMC11241248,nc1,1,1
+PMC11242144,nc1,0,1
+PMC11243177,broader2,0,0
+PMC11246346,nc1,0,0
+PMC11253516,broader6,0,0
+PMC11258105,nc0 nc1,0,0
+PMC11261300,nc1,0,0
+PMC11261448,broader4 broader7,0,0
+PMC11267573,broader8,0,0
+PMC11267935,nc1,0,0
+PMC11272489,broader2,0,0
+PMC11283445,nc1,0,0
+PMC11286754,broader0 broader9,0,0
+PMC11286919,ep0,1,1
+PMC11293438,broader2,0,0
+PMC11298896,nc1,0,0
+PMC11311821,nc1,0,0
+PMC1133174,target_BPN,0,0
+PMC11332825,broader6,0,0
+PMC1133776,nc1,0,0
+PMC11339117,broader2,1,1
+PMC11342369,nc1 broader8,0,0
+PMC1134288,nc1,0,0
+PMC1134732,nc1,0,0
+PMC1134903,target_BPN,0,0
+PMC11351693,nc1,0,0
+PMC11352566,ep3,0,0
+PMC11355416,nc1,0,0
+PMC11363342,broader2,0,0
+PMC11366526,nc1,1,1
+PMC11375749,broader8,0,0
+PMC11376533,broader4 broader7,0,0
+PMC11377520,ep0 ep3 nc0 broader2 broader7,1,1
+PMC11380507,ep0 ep1 ep3 nc0 nc1 broader2 broader3 broader5 broader6,1,1
+PMC11382147,ep1 nc1 broader2 broader5 broader8,1,1
+PMC11384511,broader8,0,0
+PMC11387445,nc0,0,0
+PMC11389854,broader7,0,0
+PMC11395237,nc1 broader4 broader5 broader7,0,0
+PMC11395424,nc0,1,1
+PMC11407993,broader4 broader7 broader8,0,0
+PMC11409707,broader2,0,0
+PMC11422588,broader4 broader7 broader8,0,0
+PMC11430584,ep0 ep1 ep2 ep3 ep4 target_XynA broader1 broader2 broader5 broader6 broader8,1,1
+PMC11431173,ep2 broader8,1,1
+PMC11432326,broader7,0,1
+PMC11435573,broader0,0,0
+PMC11436707,broader4 broader7,0,0
+PMC11439042,broader2,0,0
+PMC11446241,broader4 broader7 broader8,0,0
+PMC11459431,broader2 broader8,0,0
+PMC11459632,broader2,1,1
+PMC11465738,nc1,1,1
+PMC11467907,nc0,0,1
+PMC11468554,broader2,0,0
+PMC1147317,target_GlcDH,0,0
+PMC11477059,broader6,0,0
+PMC11477718,broader8,0,0
+PMC11480083,broader2,0,0
+PMC1148303,target_BPN,0,0
+PMC11488252,nc1,1,1
+PMC11489382,nc1 broader5,0,0
+PMC1149150,nc1,0,0
+PMC11507600,ep0 nc0 broader6,1,1
+PMC11509462,ep0 nc0,1,1
+PMC11510054,broader2,0,0
+PMC11511539,nc1 broader9,0,0
+PMC1151818,target_GlcDH,0,0
+PMC11522167,broader8 broader9,0,0
+PMC11536034,broader3,0,0
+PMC11545897,nc1,1,1
+PMC11547674,broader2 broader4 broader7,0,0
+PMC11547725,nc1,1,1
+PMC11550293,ep0 ep2 nc1 broader2 broader8,1,1
+PMC11564776,broader7,1,1
+PMC11573757,nc1,1,1
+PMC11582227,ep2 nc1 broader5 broader8,1,1
+PMC11585691,ep0 ep2 nc0 nc1 broader2 broader6,0,1
+PMC11586601,broader7,0,0
+PMC11593036,nc1 broader4 broader5 broader6 broader7,0,0
+PMC11594527,nc0 broader8,0,0
+PMC11598398,broader2,0,0
+PMC11602293,ep3 nc0 nc1 broader0 broader8,1,1
+PMC11607418,broader9,0,0
+PMC11607896,nc0,0,0
+PMC11610959,broader0,0,0
+PMC11611815,ep2 nc1,1,1
+PMC11615740,ep2 nc1 broader4 broader5 broader7 broader8,1,1
+PMC11618197,broader6,1,1
+PMC1162026,nc1,0,0
+PMC11621248,nc1,0,0
+PMC11627200,target_Sendai,0,0
+PMC11631191,nc1 broader7,0,0
+PMC11639928,nc0 broader6,0,0
+PMC11641334,broader2,0,0
+PMC11642820,broader3 broader8 broader9,0,0
+PMC11651597,nc1,1,1
+PMC11653730,nc1,0,0
+PMC11665688,ep0 ep1 ep3 nc1 broader2 broader4 broader5 broader7 broader8,1,1
+PMC11676285,ep0 ep1 ep2 ep3 nc0 nc1 broader4 broader5 broader6 broader7 broader8 broader9,1,1
+PMC11678492,broader3,1,1
+PMC11685841,broader7,1,1
+PMC11688210,broader4 broader7 broader8,0,0
+PMC1168981,target_BPN,0,0
+PMC11695551,nc1,0,0
+PMC11696053,broader8,1,1
+PMC11696622,broader7,0,0
+PMC11699674,nc0,1,1
+PMC11705215,broader8,1,1
+PMC11711429,nc1,0,0
+PMC11723331,ep0 nc0 nc1,1,1
+PMC11726925,broader2,0,0
+PMC11727178,ep0 ep1 ep3 ep4 nc0 nc1 target_PCL broader2 broader5 broader6,1,1
+PMC11732141,nc0 nc1 broader5 broader6,0,0
+PMC11753496,broader7,0,0
+PMC11763059,broader2,0,0
+PMC11767321,broader8,0,0
+PMC11816798,ep0,1,1
+PMC11819744,broader8,0,0
+PMC11823137,ep0 broader5,0,1
+PMC11828803,nc0 nc1,0,0
+PMC11833294,broader4 broader7,0,1
+PMC1183369,nc1,0,0
+PMC11835017,broader2,0,0
+PMC11835289,broader2,0,0
+PMC11855910,nc1 broader5,1,1
+PMC11858407,ep0 nc0 broader2 broader7,1,1
+PMC11864002,broader2,0,0
+PMC11865173,ep2 broader2,0,0
+PMC11866010,broader8,0,0
+PMC11875152,ep3 nc0,1,1
+PMC11877946,ep3 nc0 nc1 broader0 broader5 broader6,0,1
+PMC11884173,broader2,0,0
+PMC11887302,broader0,0,0
+PMC11890718,broader6,0,0
+PMC11891642,nc0 broader6,0,0
+PMC11894227,nc1 broader7,0,1
+PMC11905756,ep0 nc1 broader8,1,1
+PMC11912728,ep4,0,0
+PMC11925331,ep3 nc0,0,0
+PMC11926386,nc1,1,1
+PMC11931166,nc1,1,1
+PMC11940100,ep1 ep2 nc1 broader4 broader7,1,1
+PMC11940569,ep0 broader2,0,0
+PMC11943626,ep1,0,0
+PMC11944935,ep0 ep3 ep4 nc0 target_BacPelA broader2 broader4 broader6 broader7,1,1
+PMC11946107,nc1,0,1
+PMC11958812,broader0 broader9,0,0
+PMC11958948,nc0 nc1,0,0
+PMC11966585,broader6,1,1
+PMC11970705,target_BPN,1,1
+PMC11972304,nc0 nc1,0,0
+PMC11972475,broader2,0,0
+PMC11979787,nc1,0,0
+PMC11989904,nc1 target_Xyn11,1,1
+PMC11993233,broader2,0,0
+PMC11995439,nc1,0,0
+PMC12003775,broader8,0,0
+PMC12007714,ep1 nc1 broader3 broader5 broader6 broader7,1,1
+PMC12011716,broader8,0,0
+PMC12016104,broader6,0,0
+PMC12016552,broader2,0,0
+PMC12023411,broader2 broader8,1,1
+PMC12023779,nc1,1,1
+PMC12025185,ep0 ep1 ep2 ep3 nc0 nc1 broader1 broader2 broader5,1,1
+PMC12028427,ep0,0,1
+PMC12028748,ep0 nc0 nc1 broader6 broader8,0,0
+PMC12035519,nc0,0,0
+PMC12035875,broader2,0,0
+PMC12050165,broader7,0,0
+PMC12055943,broader8,0,0
+PMC12066988,nc1,0,0
+PMC12071452,ep1 broader2 broader5,0,0
+PMC12072002,broader2,1,1
+PMC12072009,ep0 ep1 ep2 ep3 nc0 nc1 broader2 broader5 broader6,1,1
+PMC12078924,nc1 target_PCL,0,1
+PMC12080268,broader2,0,0
+PMC12090337,broader2,0,0
+PMC12091262,ep2 broader3,1,1
+PMC12092377,broader8,0,0
+PMC12095705,broader3 broader6,0,1
+PMC12103065,nc1 broader7,1,1
+PMC12106716,nc1,0,0
+PMC12106739,broader3,0,0
+PMC12112969,broader2,1,1
+PMC12116972,ep0 ep1 ep3 nc0 nc1 broader2,1,1
+PMC12123629,nc1,0,0
+PMC12126322,broader9,0,0
+PMC12127313,broader6 broader8,0,0
+PMC12138187,broader8,0,0
+PMC12149444,nc1,0,0
+PMC12154041,broader2,1,1
+PMC12155586,ep4 target_Sendai,0,0
+PMC12159546,nc1,0,0
+PMC12169749,broader4 broader7 broader8,1,1
+PMC12172430,broader8,0,0
+PMC12173749,broader6,1,1
+PMC1217448,nc1,0,0
+PMC1217610,nc1,0,0
+PMC12177695,nc1,0,0
+PMC1218084,nc1,0,0
+PMC12186396,nc0,0,0
+PMC12187623,target_BSP165,0,0
+PMC1219014,nc1,0,0
+PMC1219045,nc1,0,0
+PMC12190498,nc1 broader9,0,0
+PMC12195020,ep2 nc1,1,1
+PMC12195979,ep0 ep3 nc0 broader2 broader6,0,0
+PMC12197818,broader2,1,1
+PMC12203485,nc1,1,1
+PMC12203602,broader2,0,0
+PMC1220695,nc0,0,0
+PMC12211328,ep0 ep1 ep3 nc0 nc1 broader0 broader1 broader2 broader3 broader5 broader6 broader9,1,1
+PMC1221190,nc1,0,1
+PMC1221270,nc0,0,0
+PMC12214910,broader4 broader5 broader7,1,1
+PMC1221860,nc1,0,0
+PMC1222118,nc0,0,0
+PMC12221678,nc1,0,0
+PMC12223823,broader6,1,1
+PMC12225646,nc0 nc1,0,1
+PMC1222611,nc1,0,0
+PMC12228664,nc1,0,0
+PMC12228687,broader8,0,0
+PMC1223421,nc1,0,0
+PMC12254305,broader2,0,0
+PMC12260655,broader8 broader9,0,0
+PMC12261746,broader8,0,0
+PMC12263691,nc1,0,0
+PMC12265866,broader3,1,1
+PMC12276384,nc0 nc1 broader0 broader5 broader6,0,0
+PMC12280919,nc1,0,0
+PMC12283258,broader2,0,0
+PMC12285257,broader4 broader7 broader8 broader9,0,0
+PMC12294462,broader6,1,1
+PMC12298329,broader6,0,0
+PMC12311647,nc1,1,1
+PMC12321500,ep1 ep2 ep4 nc1 broader2 broader5 broader6 broader7 broader8,1,1
+PMC12332596,broader4 broader7,0,0
+PMC12333336,nc1 broader5,0,0
+PMC12334443,nc1,1,1
+PMC12351435,broader2,0,0
+PMC12362738,ep3 nc0 broader1 broader6,0,0
+PMC12366361,broader8,0,1
+PMC12376360,nc1,1,1
+PMC12380051,broader2,0,0
+PMC12388735,broader5,1,1
+PMC12390404,nc0,0,0
+PMC12392658,nc1,1,1
+PMC123955,nc1,0,0
+PMC12401175,broader4 broader7,0,0
+PMC12418308,nc1,1,1
+PMC12427700,nc0 broader6,0,0
+PMC12428281,nc0 nc1,0,0
+PMC12429737,nc1 broader7,0,0
+PMC12442398,broader3,0,0
+PMC124454,nc1,0,0
+PMC12445492,broader7,0,0
+PMC12446244,nc1,1,1
+PMC12446779,ep0 nc0 broader2 broader6,0,0
+PMC12454679,broader6,0,0
+PMC12463676,broader8,0,0
+PMC12464284,nc1,1,1
+PMC124696,nc1,0,0
+PMC12470901,ep0,1,1
+PMC12474828,target_GlcDH,1,1
+PMC12477847,ep2,0,0
+PMC12478284,nc1,0,1
+PMC12488928,broader9,0,0
+PMC12497699,broader8,0,0
+PMC12502808,ep1 ep2 nc1 broader0 broader4 broader5 broader7 broader8,1,1
+PMC12504323,ep1 nc1 broader5,1,1
+PMC12507022,nc0,0,0
+PMC12508864,nc1 broader5,1,1
+PMC12512182,ep0 ep1 nc0 broader1 broader6,1,1
+PMC12514841,broader7,0,0
+PMC1251612,nc1 target_BPN,0,0
+PMC12518654,nc1,0,1
+PMC12519444,broader2,0,0
+PMC12521868,nc1,0,0
+PMC12522045,broader4 broader7 broader8,0,0
+PMC12526747,broader2,1,1
+PMC12527180,nc1,1,1
+PMC12529049,nc1,0,0
+PMC12529880,nc1 broader9,1,1
+PMC12532617,ep0,1,1
+PMC12534559,nc0,0,1
+PMC12548936,broader7,0,0
+PMC12549926,broader2,0,0
+PMC12550196,broader2,0,0
+PMC12550630,broader2,0,0
+PMC12557798,broader7,1,1
+PMC12559484,ep0 ep1 ep2 ep3 nc0 nc1 broader0 broader1 broader2 broader3 broader5 broader6 broader9,1,1
+PMC12561958,ep0 ep3 nc0 broader2,0,0
+PMC12562035,broader2,0,0
+PMC12562178,target_BPN,1,1
+PMC12569326,ep2 nc1,1,1
+PMC12574274,broader2,0,0
+PMC12576815,target_XynR,0,0
+PMC12577269,ep0 ep1 ep3 nc0 nc1 broader2 broader3 broader5 broader6,0,1
+PMC12605379,nc1,0,0
+PMC12605932,ep0 ep3 nc0 broader1 broader2 broader5 broader6,1,1
+PMC12609878,broader8,0,0
+PMC12611254,broader2,0,0
+PMC12613374,nc0 broader6,0,0
+PMC12615592,nc1 broader4 broader7,0,1
+PMC12616515,nc1 broader5,0,1
+PMC12616606,nc1,1,1
+PMC12621476,broader1 broader7,0,0
+PMC12628812,broader0 broader8 broader9,0,0
+PMC12630938,broader4 broader7,1,1
+PMC12635073,broader6,0,0
+PMC12635584,ep0 nc1 broader3,1,1
+PMC12648627,ep2 nc1 broader5 broader6,1,1
+PMC12650211,ep0 ep2 ep4 target_BPN,1,1
+PMC12651398,broader2 broader6,0,0
+PMC12652127,broader2,1,1
+PMC12654334,broader6,0,0
+PMC12654650,broader4 broader7,0,0
+PMC12654769,nc1,0,0
+PMC12656996,broader3,0,0
+PMC12657614,nc1 broader8,1,1
+PMC12659122,broader6,0,0
+PMC12666128,target_GlcDH,0,0
+PMC12667207,ep1,0,0
+PMC12667342,broader6,0,0
+PMC12670406,broader2,1,1
+PMC12670996,broader8,0,0
+PMC12671138,broader6,0,0
+PMC12671143,broader3,0,0
+PMC12671163,ep1 nc1 broader2,1,1
+PMC12672649,ep0 ep3 nc0 broader2 broader6,0,1
+PMC12678895,broader2,1,1
+PMC126819,target_BPN,0,0
+PMC12685850,broader8,0,0
+PMC12694216,nc0,0,1
+PMC12695923,ep1 ep3 nc1 broader1 broader2 broader5,1,1
+PMC12699148,broader6,0,0
+PMC12706811,nc1 broader8,0,1
+PMC12708505,nc0,0,0
+PMC12713246,nc1,0,0
+PMC12714195,broader2,0,1
+PMC12716728,broader3,0,0
+PMC12719197,broader8,0,0
+PMC12720421,nc1,0,0
+PMC12724004,broader7,1,1
+PMC12732231,broader6,0,0
+PMC12734981,nc1 broader2 broader8,1,1
+PMC12735216,nc1,1,1
+PMC12741466,ep0 nc0 broader6,0,0
+PMC12741742,broader6,0,0
+PMC12746484,ep3 nc0 broader4 broader7,1,1
+PMC12752248,nc0 nc1 broader0 broader9,0,0
+PMC12766707,broader8,0,1
+PMC12767270,broader2,1,1
+PMC12783253,ep0 nc1,1,1
+PMC12784944,broader2,0,0
+PMC12786156,ep2 nc1,1,1
+PMC12786184,broader6,0,0
+PMC12794275,nc1,0,0
+PMC12805851,ep0 nc0 broader6,0,0
+PMC1281181,target_BPN target_Sendai,0,0
+PMC12814337,broader3 broader8,1,1
+PMC12817654,nc0 broader6,1,1
+PMC1281788,nc1,0,0
+PMC12818220,broader9,0,0
+PMC12818417,broader3 broader9,0,0
+PMC12819950,nc0,0,0
+PMC12820602,broader2,0,0
+PMC12821454,nc1 broader8,0,0
+PMC12821954,nc1 target_XynA,0,1
+PMC12824721,broader2,0,0
+PMC12832766,ep2,0,0
+PMC12833820,broader2,0,0
+PMC12834898,ep0 nc0,1,1
+PMC12838322,ep1 ep2 ep4 nc1 target_BPN broader2 broader4 broader5 broader6 broader7 broader8,0,0
+PMC12840147,broader6,0,0
+PMC12843337,broader2,1,1
+PMC12843773,ep0 ep4 nc0 target_XynA broader6,0,1
+PMC12844164,broader2,0,0
+PMC12845622,broader5,0,0
+PMC12847574,nc1,0,0
+PMC12848742,nc1,1,1
+PMC12853909,nc0 nc1 broader6 broader8,1,1
+PMC12854893,broader3,0,0
+PMC12854894,broader8,1,1
+PMC12874731,ep3 nc0 broader4 broader6 broader7,1,1
+PMC12874829,broader2,1,1
+PMC12878712,nc1,0,0
+PMC12880817,nc1,1,1
+PMC12886402,nc1,0,0
+PMC12887932,broader2 broader6,1,1
+PMC12895370,broader1,0,0
+PMC12895679,broader3 broader9,0,0
+PMC12897587,broader2,0,0
+PMC12899241,ep0 nc0 nc1 broader4 broader7 broader8 broader9,0,0
+PMC12899640,ep1 nc1 broader2 broader3 broader5 broader9,1,1
+PMC12899693,broader3,0,0
+PMC12899955,broader2,1,1
+PMC12903485,broader2,0,0
+PMC12915356,broader4 broader7,1,1
+PMC12921032,nc1,0,0
+PMC12937638,broader4 broader7,0,0
+PMC12938171,broader8,0,0
+PMC12938175,broader5,0,0
+PMC12948841,broader8,0,0
+PMC12954824,broader2,0,0
+PMC12960341,ep0 ep1 nc0 nc1 broader0 broader3 broader6 broader8 broader9,1,1
+PMC12964626,nc1,1,1
+PMC12965367,broader3,0,0
+PMC12967048,broader3,0,0
+PMC12971771,ep0 ep1 ep3 nc1 broader1 broader4 broader5 broader6 broader7,1,1
+PMC12985077,broader2,0,1
+PMC12992946,broader2,0,0
+PMC12992998,broader2,0,0
+PMC13000629,ep0 ep1 nc0 broader4 broader5 broader6 broader7 broader8,0,0
+PMC13010154,nc1 broader7 broader8,1,1
+PMC13010445,broader6,0,0
+PMC13011397,broader2,0,0
+PMC13022873,ep2 broader3 broader9,0,0
+PMC13025290,ep3 nc0 broader4 broader6 broader7,1,1
+PMC13032998,nc1,0,1
+PMC13035632,nc0,1,1
+PMC13036166,ep0 ep1 ep3 nc0 nc1 broader2,1,1
+PMC13043942,broader0,0,0
+PMC13045459,nc1,0,0
+PMC13047136,broader7,0,0
+PMC13050008,broader8,0,0
+PMC13052012,nc1,1,1
+PMC13054033,broader8,0,0
+PMC13056091,broader7,0,0
+PMC13056782,broader0 broader2 broader3 broader6 broader9,1,1
+PMC13068980,broader8,0,0
+PMC13069658,ep3 nc0,1,1
+PMC13070324,ep1 nc1 broader2 broader3 broader4 broader5 broader7,1,1
+PMC13083688,nc1 broader8,1,1
+PMC13085578,ep3 nc0,1,1
+PMC13088663,broader8,0,0
+PMC13090721,broader2,0,0
+PMC13094655,broader2,0,0
+PMC13101489,nc0 broader6 broader8,0,0
+PMC13110184,broader2,0,0
+PMC13115111,broader2,0,0
+PMC13118177,nc1 broader8,0,0
+PMC13118209,broader2,0,0
+PMC13118234,broader2,0,0
+PMC13118911,ep1 nc1 broader2 broader5 broader6,0,1
+PMC13118943,nc0,0,0
+PMC13119103,broader2,0,0
+PMC13120364,ep3 nc0 nc1 broader5 broader6,0,0
+PMC13128441,broader9,0,0
+PMC13129169,ep0,0,0
+PMC13135025,nc0,0,0
+PMC13139375,ep2 broader2 broader8,1,1
+PMC13147314,nc1 broader4 broader7 broader8,0,0
+PMC13148135,nc1,0,0
+PMC13163881,broader2 broader6,1,1
+PMC13167907,ep0,1,1
+PMC13169356,nc1,0,0
+PMC1317388,nc0 nc1,0,0
+PMC1317409,nc0,0,0
+PMC13179323,broader8,0,0
+PMC13179365,nc1 broader7,0,0
+PMC13180774,ep0 ep3 nc0 broader2 broader6,1,1
+PMC13187877,broader8,0,0
+PMC13188917,broader8,0,0
+PMC13188927,ep0 ep1 ep3 nc0 nc1 broader0 broader2 broader5 broader6,1,1
+PMC13193363,nc0 nc1 broader6,0,0
+PMC13199048,ep0 nc0,0,0
+PMC13204829,broader8,0,0
+PMC13205129,broader2,0,0
+PMC13205672,broader2,0,0
+PMC13207279,broader2,0,0
+PMC13211687,broader6,0,0
+PMC13213659,nc1 broader4 broader7,0,0
+PMC13217557,broader2,0,0
+PMC13218526,broader8,0,0
+PMC13228064,broader8 broader9,0,0
+PMC13241774,ep0,0,0
+PMC13246685,broader6 broader8,0,0
+PMC13255071,broader7,0,0
+PMC13256911,nc1,1,1
+PMC13260023,broader8,0,0
+PMC13260292,nc0 broader8,0,0
+PMC13261307,nc0 nc1 broader4 broader7 broader8,1,1
+PMC13267296,ep0 ep1 ep3 nc1 broader1 broader2 broader3 broader5 broader8 broader9,1,1
+PMC13272390,ep3 nc0 broader1 broader4 broader6 broader7,1,1
+PMC13273052,nc0 nc1,0,0
+PMC13274178,broader2,0,0
+PMC13285139,broader8,0,0
+PMC13290996,broader8,0,0
+PMC13292204,broader2,1,1
+PMC13292679,broader6,0,0
+PMC13294906,broader2,0,0
+PMC13297978,broader2,1,1
+PMC13299239,nc1 broader8 broader9,0,0
+PMC13299706,ep0 ep4 target_PCL,1,1
+PMC13305069,nc1,0,0
+PMC13309918,nc1,0,0
+PMC13314786,nc0,1,1
+PMC13316540,broader1 broader7,0,1
+PMC13317365,nc1,0,0
+PMC13339719,nc1,0,0
+PMC13357436,nc0,0,0
+PMC13365542,broader8,0,0
+PMC13370729,nc1,0,0
+PMC13374357,broader2,0,0
+PMC13377700,broader0,0,0
+PMC13384301,broader1 broader7,0,0
+PMC13385302,nc1,0,0
+PMC13385700,broader3,0,0
+PMC13386471,nc1,0,0
+PMC13390341,broader2,0,0
+PMC13390481,ep0 ep3 nc0,0,0
+PMC13390486,nc0 broader6,0,0
+PMC13393625,ep3 nc0 broader1,1,1
+PMC13396203,nc0,0,0
+PMC13407619,broader3,0,0
+PMC13410083,broader8,0,0
+PMC13413597,broader4 broader7,0,0
+PMC13421919,nc0,0,0
+PMC13422392,nc0 broader2 broader4 broader7,0,0
+PMC13429565,ep0 ep1 ep2 ep3 nc0 nc1 broader1 broader2 broader3 broader4 broader7 broader8 broader9,1,1
+PMC13437956,broader2,0,0
+PMC13440614,nc1 broader3 broader8,0,0
+PMC13452249,ep0 ep3 ep4 nc0 broader2 broader6,0,0
+PMC13454050,broader2 broader4 broader5 broader6 broader7,1,1
+PMC13462943,ep4,0,0
+PMC13468693,ep0 nc0,0,0
+PMC13468754,broader2,0,0
+PMC13473057,nc1,0,0
+PMC13473920,broader2,0,0
+PMC13474930,nc1,0,0
+PMC13478894,broader8,0,0
+PMC13498043,nc0 nc1,0,0
+PMC13498779,nc1 broader4 broader5 broader7,1,1
+PMC13499061,broader6 broader8,1,1
+PMC13502555,nc1,0,0
+PMC13507307,broader3,0,0
+PMC13510768,broader4 broader7,1,1
+PMC13512263,nc1 broader3,1,1
+PMC13513295,broader4 broader7,1,1
+PMC13513542,ep0 nc0 broader6,1,1
+PMC13514251,nc0 broader6,0,1
+PMC13515285,broader8,0,0
+PMC13517648,ep3 nc0 nc1 broader5 broader6,1,1
+PMC13521456,nc0,0,0
+PMC1352300,target_GlcDH,0,0
+PMC13532299,broader6,0,0
+PMC13534868,broader2 broader8,0,0
+PMC13542005,broader6,0,0
+PMC13560338,broader4 broader7,0,0
+PMC13562976,nc1,0,0
+PMC13565478,ep1 broader5,1,1
+PMC13566255,ep3 nc0 broader4 broader7,1,1
+PMC13573560,broader4 broader6 broader7,1,1
+PMC13576789,broader2 broader5,0,0
+PMC13576866,broader2,1,1
+PMC13584793,ep3 nc0,0,0
+PMC13591771,nc0 broader1 broader7,0,0
+PMC13593842,broader2,0,0
+PMC13599479,ep0 ep3 nc0 broader1 broader2 broader4 broader6 broader7,1,1
+PMC13599480,broader3 broader8 broader9,0,0
+PMC13601345,ep0 ep3 nc0 broader2,1,1
+PMC13604187,broader6,1,1
+PMC13608592,broader2,0,0
+PMC13614602,broader2,0,0
+PMC13616300,broader2,1,1
+PMC13628449,nc1,0,0
+PMC1363667,nc1,0,0
+PMC13638630,nc0 nc1,0,0
+PMC13649963,broader8,0,0
+PMC13650222,ep1 nc1 broader2 broader3 broader8,1,1
+PMC13657089,ep3 broader2,0,0
+PMC13664581,nc1 broader4 broader7 broader8,1,1
+PMC13665343,broader6,0,1
+PMC13665675,broader8,0,0
+PMC13671375,ep0 ep1 nc0 broader2 broader3 broader4 broader6 broader7 broader8 broader9,1,1
+PMC13681885,broader8,0,0
+PMC13689097,broader4 broader6 broader7,1,1
+PMC13689474,broader8 broader9,0,0
+PMC13696812,nc1 broader2 broader3 broader4 broader7,0,0
+PMC13697599,ep0 nc0 nc1 broader5 broader6,1,1
+PMC13702168,nc1,1,1
+PMC13702498,broader4 broader7,1,1
+PMC13705442,broader2,0,0
+PMC13707456,ep3 nc1 broader2,0,0
+PMC13707735,broader1 broader4 broader7,1,1
+PMC13710976,ep4 nc0 target_XynA target_BacPelA broader6,0,1
+PMC13711822,ep1 ep2 nc1 broader1 broader2 broader5,1,1
+PMC13717040,broader6,0,0
+PMC13718208,nc1,1,1
+PMC13719932,ep0 ep3 nc0 broader2,1,1
+PMC13719933,ep0 nc0,0,0
+PMC13722301,broader3,0,0
+PMC13729983,broader5,1,1
+PMC13731026,broader9,0,0
+PMC13734777,broader2,0,0
+PMC13737867,broader2,1,1
+PMC13746197,broader2 broader6,0,0
+PMC13746407,ep3,1,1
+PMC13751682,broader0,0,0
+PMC13760221,broader2 broader4 broader7,0,0
+PMC13761517,ep3 broader1 broader2,0,0
+PMC13763107,ep0 ep1 ep3 nc0 nc1 broader2 broader3 broader5 broader6,1,1
+PMC13765675,broader5,1,1
+PMC13771853,broader2,0,0
+PMC13780296,nc1 broader4 broader5 broader7,0,0
+PMC13782508,broader2,0,0
+PMC13782512,broader2,0,0
+PMC13786922,broader2,0,0
+PMC13787472,ep2 nc1 broader2 broader3,1,1
+PMC13798827,broader7,0,0
+PMC13800084,broader6,0,0
+PMC13804324,nc0 broader6,1,1
+PMC13812271,broader2,0,0
+PMC13820053,broader6,0,0
+PMC13820095,broader8,0,0
+PMC13822406,broader8,0,0
+PMC13822466,ep0 ep1 ep2 ep3 nc1 broader1 broader2 broader5 broader8,1,1
+PMC13830592,broader8,1,1
+PMC13832091,broader2,0,0
+PMC13836129,broader2,0,0
+PMC1383698,nc1,0,0
+PMC13850066,nc1,0,0
+PMC13859915,nc1,1,1
+PMC13873410,broader6,1,1
+PMC13874071,nc1 broader3,1,1
+PMC13889685,broader2,0,0
+PMC13895173,nc1,0,0
+PMC13896361,broader2,0,0
+PMC143632,nc1,0,0
+PMC1472341,nc1,0,0
+PMC1479318,broader2,0,0
+PMC1489632,target_BPN,0,0
+PMC151491,nc1,0,0
+PMC152441,target_Sendai,0,0
+PMC154812,nc1,0,0
+PMC164862,nc1,0,0
+PMC166161,broader3,0,0
+PMC167449,nc1,0,0
+PMC1685200,nc1,0,0
+PMC168614,nc1,0,0
+PMC168651,nc0,0,0
+PMC169122,nc1,0,1
+PMC176982,nc1,0,0
+PMC177519,target_BPN,0,0
+PMC178123,nc0,0,0
+PMC178713,target_BPN,0,0
+PMC179745,nc1,0,0
+PMC1820797,nc1,0,0
+PMC182151,nc1,0,0
+PMC182544,nc1,0,0
+PMC183129,nc1,0,0
+PMC184074,nc0,0,0
+PMC18452,nc1,0,0
+PMC184861,nc1,0,0
+PMC1858500,target_BPN,0,0
+PMC186491,nc0,0,0
+PMC1892878,nc1,0,0
+PMC1913396,nc1,0,0
+PMC1913994,nc1,0,0
+PMC19247,nc1,0,0
+PMC1933424,ep0 ep1 nc0 broader2 broader4 broader5 broader6 broader7 broader8,1,1
+PMC1936996,broader2 broader4 broader7,1,1
+PMC193739,nc1,0,0
+PMC1948963,nc0,0,0
+PMC195217,nc1,0,0
+PMC201858,target_BPN,0,0
+PMC201886,nc1,0,1
+PMC202690,nc0 nc1,0,0
+PMC2042068,nc1,0,0
+PMC205644,nc0,0,0
+PMC205930,nc1,0,0
+PMC206315,target_GlcDH,0,0
+PMC208060,nc1,0,0
+PMC2114842,broader2,0,0
+PMC2116122,broader3,0,0
+PMC2121066,broader2,0,0
+PMC212182,nc0 nc1 target_BPN,0,0
+PMC2137535,broader2,0,0
+PMC2142912,target_BPN,0,0
+PMC2143016,target_BPN,0,0
+PMC2143541,nc1,0,0
+PMC2144005,nc1,0,0
+PMC2144569,nc1,0,1
+PMC2144638,nc1,0,0
+PMC21544,target_BPN,0,0
+PMC2168217,nc1,0,0
+PMC2174701,nc1,0,0
+PMC2265095,nc1,0,0
+PMC2267359,nc0,0,0
+PMC2293180,nc1,0,1
+PMC23604,nc1,0,0
+PMC2377374,nc1,0,0
+PMC238782,nc1,0,0
+PMC239174,nc0,0,0
+PMC242391,nc1,0,0
+PMC2441854,nc1,0,0
+PMC2443349,nc1,0,0
+PMC2446525,nc1,0,0
+PMC245576,target_BPN,0,0
+PMC246641,target_GlcDH,0,0
+PMC247282,nc1,0,0
+PMC247466,nc1,0,0
+PMC251625,nc1,0,0
+PMC2516601,ep1 nc1 broader2 broader3 broader5 broader6 broader8,1,1
+PMC2518083,broader3 broader9,0,0
+PMC2528886,nc1,0,0
+PMC2547122,nc0,0,0
+PMC2570871,nc0,0,0
+PMC2574716,nc1,0,0
+PMC2593222,nc1,0,0
+PMC2607524,broader7,0,0
+PMC2648161,nc1,0,0
+PMC2660318,broader2,0,0
+PMC2662298,nc0,0,0
+PMC2667288,broader4 broader7,0,0
+PMC2681792,nc0 nc1,0,0
+PMC2696590,broader7,0,0
+PMC2702311,nc1,1,1
+PMC2714454,nc1 broader6,1,1
+PMC2724506,ep1 broader0 broader2 broader3 broader4 broader5 broader7,1,1
+PMC2735976,nc1,0,0
+PMC2750649,target_BPN,0,0
+PMC2757599,nc1,1,1
+PMC2773364,ep4,0,0
+PMC2774429,nc1,0,0
+PMC2780388,broader6,1,1
+PMC2786418,nc1,0,0
+PMC279556,nc1,0,0
+PMC2843614,broader9,0,0
+PMC2844071,ep1 broader0 broader2 broader3 broader5 broader9,0,0
+PMC2847542,broader2,0,0
+PMC2873993,nc1,0,0
+PMC2876492,nc0,0,0
+PMC2880286,broader2,1,1
+PMC288823,target_BPN target_Sendai,0,0
+PMC2893209,ep1 nc1 broader2 broader3 broader5 broader6 broader8,1,1
+PMC2901645,nc0,0,0
+PMC2914677,nc1,1,1
+PMC2920302,nc1,0,0
+PMC2937407,nc0,0,0
+PMC2939539,ep1 nc0,0,0
+PMC2943254,target_BPN,0,0
+PMC2950461,nc1,0,0
+PMC2953480,nc0,0,0
+PMC2963163,broader6,0,1
+PMC2999897,broader2,1,1
+PMC3009609,nc0,0,0
+PMC3016150,broader3,0,0
+PMC3026677,ep4,0,0
+PMC3030357,nc1,0,0
+PMC3038135,ep0 nc0 nc1 broader3 broader6,1,1
+PMC3056771,broader2,0,0
+PMC3059134,ep0 nc0,1,1
+PMC3067227,nc1,0,0
+PMC3067430,nc0 nc1,0,0
+PMC3068306,broader4 broader7,1,1
+PMC3073003,broader2,0,0
+PMC3076507,broader0,0,0
+PMC3084875,nc1,0,1
+PMC3092513,nc1,0,0
+PMC3116164,ep2 nc1 broader3,1,1
+PMC3118342,broader2,0,0
+PMC3125179,ep2 nc1,0,0
+PMC3126444,nc1,0,0
+PMC3126815,broader2,0,0
+PMC3131601,ep0 ep1 ep2 ep3 nc0 nc1 broader1 broader2 broader3 broader5 broader6 broader8,1,1
+PMC3135529,ep4 target_BPN target_Sendai,0,1
+PMC3138573,nc1,0,0
+PMC3145076,nc0,0,0
+PMC3159907,broader8,0,0
+PMC3173206,broader4 broader7,0,0
+PMC3180650,nc0 nc1,0,0
+PMC3187809,ep4 nc0,0,0
+PMC3201859,broader9,0,0
+PMC3206062,broader0,0,0
+PMC3211034,ep2 nc1 broader3,0,0
+PMC3224744,broader3,0,0
+PMC3238333,nc1 broader2 broader3,1,1
+PMC3248863,ep0 ep1 ep3 nc0 nc1 broader1 broader2 broader5 broader6,1,1
+PMC3268036,target_BPN,1,1
+PMC3278969,broader2,0,0
+PMC3279470,broader4 broader7,0,0
+PMC3284191,ep2 nc1,1,1
+PMC328632,nc1,0,0
+PMC3286373,broader2,1,1
+PMC3292560,nc1,1,1
+PMC3299623,broader2,1,1
+PMC3302618,nc1,0,1
+PMC3308211,nc1,0,0
+PMC3317823,nc1,0,0
+PMC3321739,nc1,0,0
+PMC3339387,nc1,0,0
+PMC3339597,broader5,0,0
+PMC3339611,broader8,0,0
+PMC3339967,nc1,0,0
+PMC3346460,nc0 nc1,0,0
+PMC3346478,nc1,0,1
+PMC3347165,nc1,0,0
+PMC3347553,broader4 broader7,0,1
+PMC3359315,broader2,0,0
+PMC3366831,broader7,0,0
+PMC3370177,nc0,0,0
+PMC3370559,target_BPN,0,0
+PMC3371050,nc0,1,1
+PMC3371188,nc1 broader8 broader9,1,1
+PMC3375443,nc1,0,1
+PMC3375749,nc1,0,1
+PMC3376767,nc1 broader4 broader7,0,0
+PMC3382795,ep0 ep3 nc0,0,0
+PMC3386259,nc1,0,0
+PMC3403894,nc1 broader2,0,0
+PMC3416432,nc0,0,0
+PMC3416981,broader2 broader6,1,1
+PMC3426684,nc1,0,0
+PMC3434039,ep2 nc1 broader2,1,1
+PMC3448673,broader2 broader4 broader7,1,1
+PMC3457505,nc1,0,0
+PMC3457962,broader7,0,0
+PMC3458870,nc1 broader4 broader7,0,0
+PMC3462767,ep1 nc1 broader5 broader6,1,1
+PMC3466181,broader2 broader6,1,1
+PMC3468530,nc1,0,0
+PMC3485717,nc0,0,0
+PMC3485932,nc1,0,0
+PMC3491847,broader8,0,0
+PMC3503730,ep1 ep2 nc1 broader0 broader2 broader3 broader5 broader9,1,1
+PMC352574,nc0,0,0
+PMC3556326,broader3,0,0
+PMC3565319,ep4 nc0 target_BPN,0,1
+PMC356654,nc1,0,0
+PMC3574126,nc1 broader4 broader7,1,1
+PMC3581539,nc0 nc1,0,0
+PMC3582527,broader3,0,0
+PMC3589435,nc1,1,1
+PMC3589492,broader7,0,0
+PMC3591937,nc1,0,1
+PMC3598850,ep0 ep3 nc0 broader2 broader6,1,1
+PMC3600122,nc0 nc1,1,1
+PMC3611020,nc1,0,0
+PMC3618048,ep1 nc1,1,1
+PMC3618926,nc1,1,1
+PMC3620942,broader5,0,0
+PMC3623161,nc0,0,0
+PMC3623223,nc0 nc1,0,0
+PMC3624569,nc1,0,0
+PMC3631178,broader6,1,1
+PMC3639893,nc1 broader6,1,1
+PMC3643963,nc1 broader8,1,1
+PMC3655043,broader2,0,0
+PMC3662197,ep2,0,1
+PMC3669377,nc1 broader4 broader7,1,1
+PMC3670234,ep1 nc1 broader2 broader4 broader6 broader7 broader8,1,1
+PMC3674748,nc1,0,0
+PMC3678127,nc0 broader1,0,0
+PMC3678419,ep0 ep2 nc1,1,1
+PMC3681849,broader2,1,1
+PMC3691470,broader7,0,0
+PMC3697498,nc0,0,0
+PMC3726488,nc1,0,0
+PMC3728334,broader7,1,1
+PMC3733896,broader3,0,0
+PMC3738163,broader2,0,0
+PMC3745449,broader3,0,0
+PMC3754190,target_BPN,0,0
+PMC3767624,broader2,0,0
+PMC3768372,ep2 nc0 nc1 broader3,0,1
+PMC3768518,ep2,0,0
+PMC3768745,nc1,1,1
+PMC3777949,broader2 broader6,1,1
+PMC378312,target_GlcDH,0,0
+PMC3792869,nc1 broader4 broader7,0,1
+PMC3794790,broader8,0,0
+PMC3795758,nc1,1,1
+PMC3811186,nc0,0,0
+PMC3815294,ep1 nc1 broader5,0,0
+PMC3815412,target_BPN,0,0
+PMC3815946,ep1 broader5,0,0
+PMC3818420,nc0,0,0
+PMC3823863,ep0,1,1
+PMC3828181,broader2,1,1
+PMC3833158,nc1,0,0
+PMC3839596,nc1,0,0
+PMC3843095,target_BPN,0,0
+PMC3847498,target_BSP165,0,0
+PMC3848721,ep4 nc1 target_BPN,0,0
+PMC3855486,nc0,0,0
+PMC3856158,nc1,0,0
+PMC3865294,broader2,1,1
+PMC3876469,nc1,1,1
+PMC3877348,ep1 nc1 broader2 broader5 broader8,1,1
+PMC3879351,broader0,0,0
+PMC3880211,broader2,0,0
+PMC3881631,nc0,1,1
+PMC3886229,nc1,0,0
+PMC3891874,nc1 target_GlcDH,0,0
+PMC3892304,nc1,0,1
+PMC3893156,broader4 broader7,0,0
+PMC3894346,nc1,0,0
+PMC3895927,ep0 ep1 ep2 ep3 nc0 nc1 broader2 broader3 broader5 broader6 broader9,1,1
+PMC3901851,nc1 broader8,1,1
+PMC3902061,nc1,1,1
+PMC3903626,nc1 broader0 broader4 broader7 broader8 broader9,0,0
+PMC3907472,ep1 nc1 broader5 broader6 broader7,1,1
+PMC3911192,nc0 nc1,0,1
+PMC3918160,ep0 ep3 nc0 broader2,1,1
+PMC3922116,ep0 nc0 broader6,1,1
+PMC3928506,ep2 broader2 broader3,1,1
+PMC3948698,broader7,0,0
+PMC3949513,broader4 broader7,0,0
+PMC3953309,nc1,0,0
+PMC3953731,ep1 nc1,0,0
+PMC3954873,nc1 broader6,1,1
+PMC3958203,ep1 ep2 broader5,1,1
+PMC3960892,ep4 nc1 target_BPN,0,0
+PMC3964248,broader2 broader3 broader6,1,1
+PMC3978015,broader2,0,0
+PMC3981736,broader7,0,0
+PMC3983491,broader5,0,0
+PMC3983855,nc1,0,0
+PMC3988998,broader2,0,0
+PMC3993148,nc1,0,1
+PMC3994088,nc1,0,0
+PMC3997142,target_BPN,1,1
+PMC4007691,nc1 broader3,1,1
+PMC4015748,nc1 broader0 broader4 broader7 broader8,0,0
+PMC4021227,nc1,1,1
+PMC4029803,nc0 broader6,0,0
+PMC4030973,ep4 target_BPN,0,0
+PMC4031936,nc0 nc1,0,0
+PMC404394,nc1,0,0
+PMC4047069,nc0,0,0
+PMC4048267,nc0,0,0
+PMC4049505,broader8,0,0
+PMC4051777,nc0,0,1
+PMC4052312,nc1,1,1
+PMC4063753,broader4 broader7,0,0
+PMC4068682,nc1,0,0
+PMC4080824,broader2,0,1
+PMC408114,nc0,0,0
+PMC4081941,nc0,0,0
+PMC4089520,ep1 ep2 nc1 broader5,1,1
+PMC4093774,nc1,0,0
+PMC4101696,ep4,0,0
+PMC4103853,broader2,0,1
+PMC4106778,target_PCL broader5,1,1
+PMC4108320,nc1,0,0
+PMC4131155,ep4 target_BPN,0,1
+PMC4147282,ep1 ep2 nc1 broader2 broader4 broader5 broader7 broader8,0,1
+PMC4148704,broader4 broader7,1,1
+PMC4148875,target_Sendai,0,0
+PMC4152272,broader2,0,0
+PMC4153629,target_XynA,1,1
+PMC4163860,broader2,0,0
+PMC4170777,nc1 broader6,1,1
+PMC4178596,nc1,0,0
+PMC4178701,nc1,0,0
+PMC4183822,nc1,0,0
+PMC4190269,nc0,0,0
+PMC4200780,ep1 ep2 nc1 broader5,1,1
+PMC4207562,broader7,1,1
+PMC4209464,broader7,0,0
+PMC4214704,nc1,1,1
+PMC4219603,ep0 nc0 broader6,0,0
+PMC4230215,nc1,1,1
+PMC4231363,nc1,0,0
+PMC4237336,nc1,0,0
+PMC4239480,broader5,1,1
+PMC4244029,nc1,0,0
+PMC4249001,nc1,0,0
+PMC4250934,nc1 broader8 broader9,1,1
+PMC4257621,ep3 nc0,1,1
+PMC4264219,nc1 broader0 broader7,0,0
+PMC4264766,nc1,1,1
+PMC4273966,broader2,0,0
+PMC4287003,nc1,0,1
+PMC4299769,ep2,1,1
+PMC4300183,ep2,1,1
+PMC4306958,nc1,0,0
+PMC430905,nc1,0,0
+PMC4310329,broader5,0,0
+PMC4312968,broader1,0,0
+PMC4319962,ep1 nc1 broader2 broader5 broader8,1,1
+PMC4321988,broader7,0,0
+PMC4328092,broader2 broader6,0,0
+PMC4347658,broader2,1,1
+PMC4364632,nc0,1,1
+PMC4364654,nc0,1,1
+PMC4367281,nc1,0,0
+PMC4369062,ep2 broader3,1,1
+PMC4370742,nc1,0,0
+PMC4372403,broader2,0,0
+PMC4388643,broader2,1,1
+PMC4391949,nc1 broader4 broader7,0,0
+PMC4394454,target_PCL,1,1
+PMC4398375,ep0,0,0
+PMC4401446,broader2 broader4 broader7,0,0
+PMC4405872,broader2,1,1
+PMC4407209,nc0,0,0
+PMC4409224,nc1,0,0
+PMC4409275,nc0,0,1
+PMC4417512,ep2 nc1 broader4 broader5 broader7 broader8,0,0
+PMC4421074,nc0,0,0
+PMC4425016,ep0 ep3 nc0 broader2 broader6,1,1
+PMC4425037,nc0 nc1,0,0
+PMC4428508,nc1,0,0
+PMC4429965,ep1 nc1 broader5 broader6,1,1
+PMC4431682,ep1 nc1,1,1
+PMC4439038,broader2,0,0
+PMC4440266,ep1 nc1 broader5,0,0
+PMC4460051,ep2,0,1
+PMC4460186,nc1 broader5,0,0
+PMC4469483,nc1,0,0
+PMC4471580,broader2,0,0
+PMC4476818,target_GlcDH,0,0
+PMC4477212,nc0 nc1,1,1
+PMC4486847,nc1 broader8,1,1
+PMC4493141,broader2,1,1
+PMC4496674,broader4 broader7,0,0
+PMC4512081,ep2,1,1
+PMC4515248,nc1,0,0
+PMC4517919,ep3 nc0 nc1 broader2 broader5 broader6,0,0
+PMC4519908,nc1,0,0
+PMC4528153,nc0,0,0
+PMC4529890,broader6,0,0
+PMC4535380,ep2 broader4 broader5 broader6 broader7 broader8,0,0
+PMC4536007,broader2,0,0
+PMC4536891,broader2,0,0
+PMC4542223,nc0,0,0
+PMC4542237,nc1 target_BPN,0,1
+PMC4551233,nc1,0,0
+PMC4561696,nc1,0,1
+PMC4571213,target_BPN,0,0
+PMC4577117,broader2,0,0
+PMC4589676,broader1,0,1
+PMC4599659,nc0,0,0
+PMC4613230,ep4 nc0 target_PCL broader6,0,0
+PMC4616163,broader8,1,1
+PMC4618444,broader2,1,1
+PMC4619462,nc1,0,0
+PMC4619715,ep3 nc0 nc1,1,1
+PMC4632689,nc1,1,1
+PMC4633474,target_GlcDH,0,0
+PMC4634965,nc0,0,0
+PMC4643112,broader4 broader7,0,0
+PMC4653306,nc1,0,0
+PMC4666033,ep2 nc1 broader6,1,1
+PMC4666061,ep1 nc1 broader2 broader5 broader6 broader7,1,1
+PMC46772,target_BPN,0,0
+PMC4682842,nc0,1,1
+PMC4684068,broader2,0,0
+PMC4691071,broader0 broader7,0,0
+PMC4698717,ep0 nc0 nc1 broader6,0,0
+PMC4704807,nc1,0,1
+PMC4711130,nc1,0,0
+PMC4717575,ep2 nc1,1,1
+PMC4718913,ep2,0,0
+PMC4720395,ep0 ep1 ep2 ep3 nc0 nc1 broader2 broader5 broader6,1,1
+PMC4720410,ep2 nc1 target_BPN broader2 broader8,1,1
+PMC4722774,ep0 ep1 ep2 ep3 nc0 nc1 broader5 broader6,1,1
+PMC4723247,nc1 broader5,0,0
+PMC4730117,nc1 broader2 broader3 broader5 broader8,0,0
+PMC4743974,broader4 broader7,1,1
+PMC4745515,nc1,0,0
+PMC4750927,broader3,0,0
+PMC4751793,nc0,0,0
+PMC4751849,nc0,0,0
+PMC4752780,nc0,1,1
+PMC4752950,nc1,0,0
+PMC4754747,broader7,0,0
+PMC4757035,broader2 broader4 broader7,0,1
+PMC4757417,broader6,0,0
+PMC4758734,nc0,0,0
+PMC4761672,nc1,0,0
+PMC4761950,broader2,1,1
+PMC4771647,nc1 broader8 broader9,0,0
+PMC4772547,ep0 ep1 ep2 ep3 nc0 nc1 broader2 broader5 broader6,1,1
+PMC4773448,ep1 ep2 nc1 broader5,1,1
+PMC4774917,ep2 nc1,1,1
+PMC4775916,broader7,0,0
+PMC4795783,ep1 ep2 nc1 broader4 broader7 broader8,1,1
+PMC4803202,broader2,1,1
+PMC4810074,nc1,0,0
+PMC4815112,nc1,0,1
+PMC4821347,broader2 broader5,1,1
+PMC4830186,broader7,1,1
+PMC4831154,ep2,1,1
+PMC4839689,ep2 broader2 broader5,1,1
+PMC4848949,nc1,0,0
+PMC4851294,broader7,0,0
+PMC4852416,nc1,1,1
+PMC4855798,ep0 nc0 nc1 broader5 broader6,1,1
+PMC4856421,broader4 broader7,0,0
+PMC4861933,nc1,0,0
+PMC4876138,broader2,0,0
+PMC4881585,broader0,0,0
+PMC4881603,broader4 broader7,0,1
+PMC4897640,nc1 broader6 broader8,0,0
+PMC4906391,ep0 ep1 ep2 ep3 nc0 nc1 broader2,1,1
+PMC4906821,broader2 broader6 broader8,1,1
+PMC4909026,ep2 nc1,0,1
+PMC4909688,broader6,1,1
+PMC4912086,ep1 broader5,1,1
+PMC4916508,ep1 nc1 broader5 broader8,1,1
+PMC4926359,ep0 nc1,0,1
+PMC4930220,broader3,0,0
+PMC4932676,nc1 broader4 broader7,1,1
+PMC4933171,nc0,0,0
+PMC4933451,nc0,0,0
+PMC4935852,nc1 broader0 broader4 broader7 broader8,1,1
+PMC4938916,ep2 ep3 broader2,1,1
+PMC4951047,ep1 nc1 broader3 broader4 broader7,1,1
+PMC4954967,nc0 broader6,0,0
+PMC4955127,ep2 nc1 broader2 broader5 broader6 broader8,1,1
+PMC4957041,nc0,0,0
+PMC4957051,broader8,0,0
+PMC4957871,ep2 nc0 nc1,1,1
+PMC4961223,nc1 broader4 broader7,0,0
+PMC4963412,broader5 broader6,0,0
+PMC4967687,nc0,1,1
+PMC4973527,ep1 ep2 nc1 broader2 broader3 broader5,0,0
+PMC4973555,broader3,0,0
+PMC4974359,nc0,0,0
+PMC4981594,broader0 broader7,0,0
+PMC4989518,nc0,0,0
+PMC4995436,nc1,0,1
+PMC5000755,nc0 nc1,0,0
+PMC5009329,broader2,0,0
+PMC5010821,broader2,0,0
+PMC5011838,ep0 nc0 nc1 broader3 broader6 broader8 broader9,1,1
+PMC5016527,nc1 target_Xyn11,0,0
+PMC5023640,nc1,1,1
+PMC5033358,nc0 nc1 broader8 broader9,1,1
+PMC5036031,broader4 broader7,1,1
+PMC5040402,broader9,0,0
+PMC5055035,broader7,0,0
+PMC5068403,nc0 nc1,0,0
+PMC5069817,broader6,1,1
+PMC5072709,ep0 ep3 nc0 broader2,1,1
+PMC5074314,broader2,1,1
+PMC5074518,broader9,0,0
+PMC5075172,broader2 broader6,1,1
+PMC5082319,nc0,0,0
+PMC5095149,ep4 nc0,0,0
+PMC5099451,nc1,0,0
+PMC5101721,target_Xyn11 broader2 broader5 broader6,0,0
+PMC5106766,broader8,0,0
+PMC5116756,broader4 broader7,1,1
+PMC5126662,ep0 nc0 broader2 broader4 broader7,1,1
+PMC5133562,ep2 nc1 broader5 broader6,1,1
+PMC5143973,ep2 nc1 broader2 broader7,1,1
+PMC5153820,broader8,0,0
+PMC516584,nc1,0,0
+PMC5171882,nc1,1,1
+PMC5177683,broader7,1,1
+PMC5180188,broader0,0,0
+PMC5180356,ep0 ep2 nc0 nc1 broader3 broader4 broader6 broader7 broader8,1,1
+PMC5187593,broader7,0,0
+PMC5203636,ep3 nc0 nc1 broader4 broader7,1,1
+PMC522207,nc1,0,0
+PMC5223008,broader2,0,0
+PMC5241404,broader2,0,0
+PMC5245800,ep0 nc0,0,0
+PMC5245892,broader2,0,0
+PMC5266763,broader3,0,0
+PMC5268438,ep3 broader4 broader7,1,1
+PMC5270753,nc1,0,0
+PMC5282883,broader2,1,1
+PMC5286519,nc1 broader0 broader4 broader7 broader8,1,1
+PMC5286869,broader7,0,0
+PMC5287398,nc1,0,0
+PMC5290943,nc0 nc1,0,0
+PMC5295221,nc1,1,1
+PMC5297716,broader1,0,0
+PMC5301473,ep3 nc0,0,0
+PMC5302420,nc1,1,1
+PMC5302446,broader2 broader6,1,1
+PMC5307791,ep0 ep1 ep3 nc1 broader2 broader5,1,1
+PMC5321087,nc0 nc1,0,0
+PMC5328894,ep2,0,0
+PMC5331696,ep2 nc1 broader3,1,1
+PMC5333897,broader6,1,1
+PMC5335522,nc1,0,0
+PMC5355875,broader1 broader2,1,1
+PMC5356311,nc0,0,0
+PMC5358767,nc0,0,0
+PMC5359297,nc1 broader4 broader7 broader8,0,0
+PMC5360700,ep2,0,0
+PMC5362591,ep0 nc0 broader4 broader6 broader7,1,1
+PMC5372259,nc1,0,0
+PMC5374532,ep1 ep2 nc1 broader2 broader3 broader5,1,1
+PMC5376179,broader2,1,1
+PMC5384747,nc0 broader8,1,1
+PMC5395028,nc0,0,0
+PMC5397045,nc1,0,0
+PMC5399396,nc0,1,1
+PMC5403781,nc0,1,1
+PMC5407803,nc1,1,1
+PMC5413884,nc0,0,0
+PMC5421319,broader3,0,0
+PMC5425977,ep0 ep1 ep2 ep3 nc0 nc1 broader5 broader6,0,1
+PMC5429504,broader2,0,0
+PMC5431495,broader1 broader2 broader6,1,1
+PMC5432998,nc1,1,1
+PMC5433624,nc1,0,0
+PMC5439667,broader2,0,0
+PMC5439685,nc0,1,1
+PMC5442702,ep1 ep2 nc1 broader3 broader4 broader7 broader9,1,1
+PMC5445349,nc0,0,1
+PMC5452528,broader7,0,0
+PMC5452830,nc1,0,0
+PMC5457547,ep0 ep1 ep2 ep3 nc0 nc1 broader2 broader4 broader5 broader6 broader7 broader8,1,1
+PMC5465042,nc0 nc1,0,0
+PMC5466041,broader3,0,0
+PMC5466336,broader9,0,0
+PMC5468464,broader7,0,0
+PMC5471204,ep2,0,0
+PMC5477289,broader3,0,1
+PMC5478988,ep1 ep2 nc1 broader5 broader6,1,1
+PMC5481357,nc1 broader0 broader4 broader7 broader8,1,1
+PMC5481816,broader2,0,0
+PMC5482794,ep2 nc1,1,1
+PMC5485302,nc0 broader7,0,0
+PMC5486021,nc0 target_GlcDH,1,1
+PMC5492247,nc1,0,0
+PMC5496177,nc1 broader2 broader5,0,0
+PMC5511640,target_Xyn11 target_XynA,1,1
+PMC551599,broader7,0,0
+PMC5531466,nc0,0,0
+PMC5537068,broader3,0,0
+PMC5541203,nc1,0,0
+PMC5552909,broader3,1,1
+PMC5557999,broader0,0,0
+PMC5561669,nc1,1,1
+PMC5569350,target_XynR,0,0
+PMC5583480,nc1,0,0
+PMC5594479,ep2 nc1,1,1
+PMC5597601,broader4 broader7,1,1
+PMC5598387,broader2,0,0
+PMC5601347,nc1,0,0
+PMC5613278,broader2,0,0
+PMC5613506,broader2,0,0
+PMC5625996,broader7,0,0
+PMC5640710,broader3,0,0
+PMC5640797,broader2,0,0
+PMC5641347,nc0 nc1,0,0
+PMC5651918,broader2,1,1
+PMC5652080,broader2,0,0
+PMC5653652,broader2,0,0
+PMC5658623,broader8,0,0
+PMC5670125,nc1 broader4 broader7,0,0
+PMC5681632,broader2 broader6,1,1
+PMC5691422,broader2,1,1
+PMC5698383,broader5,0,0
+PMC5698967,nc1 broader8,1,1
+PMC5703901,ep3 nc0 nc1 broader0 broader1 broader4 broader7 broader8 broader9,1,1
+PMC5713198,ep0 ep1 ep3 nc0 nc1 broader1 broader2 broader5 broader6,1,1
+PMC5713214,broader4 broader7,0,0
+PMC5725463,ep1 ep2 nc1 broader2 broader4 broader5 broader7,1,1
+PMC5727346,broader4 broader7,0,0
+PMC5734046,nc1,0,0
+PMC5734778,broader2 broader6,1,1
+PMC5736513,ep2 broader3,1,1
+PMC5738361,broader2,1,1
+PMC5744941,nc1 broader2,1,1
+PMC5752860,nc1,0,1
+PMC5766984,nc0 broader4 broader7,1,1
+PMC5770038,broader2 broader7,1,1
+PMC5771013,broader8,0,0
+PMC5772639,broader0,0,0
+PMC5787917,nc1 broader2 broader5 broader6,1,1
+PMC5794828,target_PCL,1,1
+PMC5805324,nc1 broader1,0,0
+PMC5805665,nc0 nc1,0,0
+PMC5811441,nc0 nc1 broader1 broader2 broader4 broader5 broader6 broader7 broader8,1,1
+PMC5812043,broader2,0,1
+PMC5812240,ep2 nc1 broader3,0,0
+PMC5812247,nc1 broader0 broader7 broader8,0,1
+PMC5813194,nc1 broader4 broader7 broader8,1,1
+PMC5822527,nc1,1,1
+PMC5829244,broader4 broader7,0,0
+PMC5852479,nc1,0,0
+PMC5855647,broader4 broader7,1,1
+PMC5855782,nc0 nc1,1,1
+PMC5863444,ep0 ep1 ep3 nc0 nc1 broader0 broader1 broader2 broader3 broader4 broader7 broader8 broader9,1,1
+PMC5864845,broader2,0,0
+PMC5867624,nc1,0,0
+PMC5872382,nc1,0,0
+PMC5874221,nc1,0,0
+PMC5874288,broader2,0,0
+PMC5877544,broader3,0,0
+PMC5879998,ep2 nc1,1,1
+PMC5881061,nc0,0,0
+PMC5917092,nc1,0,0
+PMC5925831,ep2 nc1 broader2 broader4 broader5 broader6 broader7,1,1
+PMC5935602,broader2,0,0
+PMC5940873,nc1,0,0
+PMC5943319,broader5,0,0
+PMC5962637,nc1 broader0 broader4 broader5 broader6 broader7 broader8,1,1
+PMC5968413,broader2,1,1
+PMC5972919,broader7,0,0
+PMC5983286,nc1,0,0
+PMC5984754,broader1 broader2,1,1
+PMC5988928,nc0,1,1
+PMC5992652,broader2 broader6,1,1
+PMC5997607,nc1,0,0
+PMC6007111,nc0,0,0
+PMC6016776,nc0,0,0
+PMC6021441,nc1,0,0
+PMC6029080,target_GlcDH,0,0
+PMC6031936,ep4 target_Sendai,0,0
+PMC6047364,ep3 nc0 nc1 broader0 broader9,0,0
+PMC6049765,target_BSP165,0,0
+PMC6050298,broader3,0,0
+PMC6050966,broader9,0,0
+PMC6052263,nc1,0,0
+PMC6065411,broader8,0,0
+PMC6066303,nc0 nc1,0,0
+PMC6070756,nc1,0,1
+PMC6087540,target_BSP165,1,1
+PMC6090015,ep2,0,0
+PMC6099721,broader3,0,0
+PMC6107682,nc1 broader8,0,0
+PMC6109139,ep2 nc0 nc1,1,1
+PMC6119806,ep0 nc0 broader6,1,1
+PMC6119946,broader2,0,0
+PMC6130075,ep3 nc0 nc1 broader1,0,0
+PMC6138646,ep1 broader5,0,0
+PMC6146983,nc1,0,0
+PMC6147002,nc0,0,0
+PMC6149855,broader2,0,0
+PMC6151835,ep0 nc0 nc1 broader6,1,1
+PMC6151902,broader2,0,0
+PMC6152220,nc1 broader7,0,0
+PMC6155631,ep2 nc1,1,1
+PMC6163121,nc1,0,0
+PMC6164562,ep2 nc1,1,1
+PMC6165035,broader3,0,0
+PMC6165198,nc1,0,0
+PMC6165220,broader3,0,0
+PMC6167268,nc0 broader1,0,0
+PMC6181408,broader3,0,0
+PMC6182558,ep0 nc0 broader4 broader6 broader7,1,1
+PMC6191392,broader2,1,1
+PMC6192996,broader2 broader6,1,1
+PMC6198070,nc1,0,0
+PMC6199252,ep3 nc0 nc1 broader0 broader4 broader7 broader8,0,0
+PMC6199291,ep1 ep2 nc1 broader0 broader1 broader2 broader3 broader7,1,1
+PMC6201580,nc1 broader4 broader7 broader8,1,1
+PMC6205948,nc0,0,0
+PMC6209228,ep2 nc1 broader4 broader5 broader7,0,0
+PMC6213006,broader2,1,1
+PMC6213131,broader2,0,0
+PMC6213480,nc0 nc1,0,0
+PMC6215446,nc0 nc1,0,0
+PMC6215540,nc1 broader4 broader7,0,0
+PMC6217659,broader5,0,0
+PMC6220337,nc1,1,1
+PMC6222997,nc1,1,1
+PMC6236560,ep3 broader2,1,1
+PMC6238024,nc1,0,0
+PMC6238066,nc1 broader5,0,0
+PMC6240239,nc1 broader7,0,0
+PMC6255212,broader7,1,1
+PMC6262902,nc0,0,0
+PMC6264608,broader2 broader6,1,1
+PMC6267478,ep2,1,1
+PMC6269021,broader3 broader6,1,1
+PMC6271050,broader2,1,1
+PMC6272208,nc0,0,0
+PMC6273902,broader2,1,1
+PMC6274110,ep0 nc0 broader6,1,1
+PMC6274432,ep2,1,1
+PMC6278402,target_BacPelA,1,1
+PMC6281962,broader3,1,1
+PMC6287010,ep1 broader4 broader7 broader8,0,0
+PMC6287364,ep3,1,1
+PMC6290134,ep2 nc0 nc1,0,0
+PMC6293093,nc1,0,0
+PMC6301090,broader7,0,0
+PMC6305311,nc1,0,0
+PMC6308316,nc1,1,1
+PMC6310800,broader7,1,1
+PMC6315152,ep0 broader2 broader4 broader7,1,1
+PMC6320329,broader2,0,0
+PMC6328773,nc0 nc1,0,0
+PMC6329985,nc1,0,0
+PMC6331120,ep1 broader5,0,0
+PMC6335324,nc0,0,0
+PMC6338582,broader8,0,0
+PMC6345017,nc0 nc1 broader0 broader1 broader4 broader7 broader8 broader9,0,0
+PMC6351639,broader6,1,1
+PMC6353754,ep3 broader2 broader5,1,1
+PMC6353901,ep3 nc0,0,0
+PMC6356164,nc0 broader6 broader8,0,0
+PMC6356872,broader7,0,0
+PMC6378094,nc1,0,1
+PMC6378277,broader1 broader4 broader5 broader6 broader7,1,1
+PMC6381184,broader2,0,0
+PMC6383135,broader2,1,1
+PMC6384118,nc0 nc1,0,1
+PMC6386982,ep1 nc1 broader0 broader2 broader5 broader8,1,1
+PMC6388921,nc1,0,0
+PMC6408826,target_Xyn11 target_XynR,1,1
+PMC6412629,nc0 nc1,1,1
+PMC6412888,nc0,1,1
+PMC6414389,nc0,0,0
+PMC6415414,broader0 broader2 broader3 broader9,0,0
+PMC6416487,nc0 nc1,1,1
+PMC6422484,nc1,0,0
+PMC6432756,ep3 nc0 nc1 broader0 broader5 broader6,1,1
+PMC6434027,broader8,0,0
+PMC6443876,nc0,0,0
+PMC6449344,broader3,0,0
+PMC6454315,nc1,0,0
+PMC6458232,nc0,0,0
+PMC6460246,broader4 broader7 broader8,0,0
+PMC6470224,nc1,0,0
+PMC6470613,nc1,0,0
+PMC6471336,nc0 broader7,0,0
+PMC6471549,broader8,0,0
+PMC6472066,nc1,0,0
+PMC6478668,nc1,1,1
+PMC6479498,broader8,1,1
+PMC6479618,broader2,1,1
+PMC6479687,broader6,0,1
+PMC6480235,nc0,1,1
+PMC6481699,broader6,0,0
+PMC6487685,broader2 broader7,0,0
+PMC6508567,nc1 broader4 broader7 broader8,1,1
+PMC6517402,broader2,0,0
+PMC6539836,broader2,1,1
+PMC6541627,broader8 broader9,0,0
+PMC6544831,nc1,0,0
+PMC6545293,nc0 nc1,0,0
+PMC6550366,broader2,0,0
+PMC6550543,ep0 ep1 ep3 nc0 nc1 broader2,1,1
+PMC6556019,broader2,1,1
+PMC6562671,broader9,0,0
+PMC6563225,broader6,0,0
+PMC6563369,broader6,0,0
+PMC6566366,ep0 ep1 ep2 ep3 nc0 nc1 broader0 broader1 broader2 broader3 broader5 broader6,1,1
+PMC65700,ep4 target_BPN,0,0
+PMC6572788,broader7,0,0
+PMC6579819,nc1,1,1
+PMC6581707,broader7,0,0
+PMC6582352,broader9,0,0
+PMC6586891,broader2,0,0
+PMC6587912,ep0 nc1,1,1
+PMC6588899,broader5,0,0
+PMC6589881,ep2 nc1 broader3 broader6,0,1
+PMC6592943,nc1,0,0
+PMC6592948,target_BPN,1,1
+PMC6593452,nc1,1,1
+PMC6598307,ep1 nc1 broader2 broader4 broader5 broader7 broader8,1,1
+PMC6604391,nc1,1,1
+PMC6606979,broader7,0,0
+PMC6610755,broader8,0,0
+PMC6614494,ep1 target_Xyn11 broader2,1,1
+PMC6627055,broader8 broader9,0,0
+PMC6627557,target_BacPelA,0,0
+PMC6627800,ep2 broader2 broader3,1,1
+PMC6630635,nc0 nc1,0,0
+PMC6645578,ep1 nc1 broader0 broader5 broader8,1,1
+PMC6650940,broader2,0,0
+PMC6658535,nc1 broader7,0,0
+PMC6659274,ep0 ep1 ep2 ep3 nc0 nc1 broader0 broader1 broader2 broader5 broader6,1,1
+PMC6661730,ep2 nc1 broader5 broader6,1,1
+PMC6667821,ep0 nc1,0,0
+PMC6685357,broader4 broader7 broader8,0,0
+PMC6691016,nc1,1,1
+PMC6692403,broader6,0,0
+PMC6696095,nc0 nc1,0,0
+PMC6697735,nc1,0,0
+PMC6697834,nc1 broader0,0,0
+PMC6697849,nc1,1,1
+PMC6699074,ep1 ep2 broader4 broader5 broader7 broader8,1,1
+PMC6699422,target_BPN,0,0
+PMC6701081,broader2,0,0
+PMC6714547,broader8,0,0
+PMC6719137,ep4 target_Xyn11,0,0
+PMC6720575,broader2,0,0
+PMC6722743,ep2,1,1
+PMC6723167,ep0 nc0 nc1 broader6,1,1
+PMC6742608,ep2 nc1,1,1
+PMC6751238,ep2 nc1 broader2,0,0
+PMC6752015,nc1,0,0
+PMC6768110,broader4 broader7 broader9,0,0
+PMC6779876,broader7,0,1
+PMC6786304,nc1,0,1
+PMC6787118,nc1,0,0
+PMC6796002,ep2 target_BacPelA broader8,1,1
+PMC6801902,broader2 broader4 broader7,0,1
+PMC6813122,broader2,1,1
+PMC6813460,broader0 broader9,1,1
+PMC6820627,nc0 nc1,0,1
+PMC6821971,nc0,0,0
+PMC6825360,ep0 ep1 nc0 nc1 broader6,1,1
+PMC6831621,nc0,0,0
+PMC6835279,nc0 nc1,0,0
+PMC6835848,broader6,1,1
+PMC6836875,broader9,0,1
+PMC6856373,nc0,0,0
+PMC6862113,broader2,0,0
+PMC6862599,nc1,0,0
+PMC6883096,ep0 ep3 nc0 broader4 broader6 broader7,1,1
+PMC6887759,ep3 nc0 broader2,0,0
+PMC6892219,broader9,0,0
+PMC6892236,broader2 broader6,1,1
+PMC6892566,nc1 broader2,0,0
+PMC6910923,nc1,1,1
+PMC6920499,ep0,1,1
+PMC6921082,ep0 nc0 nc1 broader6,0,0
+PMC6925290,broader2,0,0
+PMC6940790,ep0 ep1 ep2 ep3 nc0 nc1 broader2 broader4 broader5 broader6 broader7,1,1
+PMC6961421,nc1,0,0
+PMC6982173,ep2 nc1 broader0 broader2 broader3 broader5 broader9,1,1
+PMC6989442,ep0 nc0 broader4 broader6 broader7,1,1
+PMC6995580,ep1 nc1 broader0 broader2 broader3 broader5 broader6 broader7 broader9,1,1
+PMC6997207,ep0 nc1 broader3,1,1
+PMC6997370,broader9,0,0
+PMC6999257,nc1,0,0
+PMC7008798,nc1,0,0
+PMC7008844,nc1,0,0
+PMC7008902,nc1,0,0
+PMC7009131,nc1,0,0
+PMC7009176,nc1,0,0
+PMC7009703,nc1,0,0
+PMC7015840,broader2,0,0
+PMC7022324,nc1,1,1
+PMC7022633,nc1 broader3 broader4 broader7,0,0
+PMC7024181,ep0 ep3 nc0 broader2,0,0
+PMC7028978,nc1,0,0
+PMC7037157,nc1 broader7 broader8,1,1
+PMC7039978,broader2,0,0
+PMC7042201,ep2 nc1,1,1
+PMC7045587,broader0 broader2 broader3,1,1
+PMC7046727,broader3,0,0
+PMC7046757,broader2,1,1
+PMC7048301,broader3,0,0
+PMC7062646,broader4 broader7,1,1
+PMC7063977,broader2 broader5,1,1
+PMC7073683,ep2 nc1 broader3,1,1
+PMC7074997,ep0,1,1
+PMC7076127,ep0 ep1 nc0 nc1 broader1 broader3 broader9,0,0
+PMC7080450,broader7,0,0
+PMC7084273,nc1,0,0
+PMC7084321,nc1 broader4 broader7,0,0
+PMC7087532,ep4 target_Sendai,0,0
+PMC7087606,ep4,0,0
+PMC7089401,broader8,0,0
+PMC7090752,broader0,0,0
+PMC7092541,ep1 nc1,0,0
+PMC7105671,nc1,0,0
+PMC7108717,broader7,0,0
+PMC7110813,broader3,0,0
+PMC7111224,target_Sendai,0,0
+PMC7112495,nc0 broader8 broader9,0,0
+PMC7114132,ep1 nc1 broader5,1,1
+PMC7139672,broader2,0,0
+PMC7143101,nc0,0,0
+PMC7143960,ep3 nc0 broader8,0,0
+PMC7144138,nc1,0,0
+PMC7145898,broader2,1,1
+PMC7158184,nc0,0,0
+PMC7161865,ep4,0,0
+PMC7162159,nc0,0,0
+PMC7162295,ep4,0,0
+PMC7163973,ep4,0,0
+PMC7163982,ep4 target_Sendai target_GlcDH,0,0
+PMC7166345,ep4,0,0
+PMC7167014,ep4 target_Sendai,0,0
+PMC7167254,broader6,0,0
+PMC7167879,ep4 target_Sendai,0,0
+PMC7170478,nc1,0,0
+PMC7175128,broader0,0,0
+PMC7178463,ep2 nc1 broader3,1,1
+PMC7215812,broader4 broader7,0,0
+PMC7218104,ep0 ep3 nc0 broader2 broader4 broader7,1,1
+PMC7229847,ep1 broader5,0,0
+PMC7230187,ep2,1,1
+PMC7239423,ep2 nc1 broader7,0,0
+PMC7247812,nc1 broader1,0,0
+PMC7248732,nc1,1,1
+PMC7256847,nc0,0,0
+PMC7268246,target_GlcDH,1,1
+PMC7268478,ep0 ep1 nc0,1,1
+PMC7268745,broader8,0,0
+PMC7270473,target_PCL,0,0
+PMC7276444,nc1,0,0
+PMC7281462,nc1 target_Xyn11,0,0
+PMC7283590,ep4 nc1 target_BPN,1,1
+PMC7288487,nc0,0,0
+PMC7294632,nc1 broader5 broader9,0,0
+PMC7310833,nc0 nc1,1,1
+PMC7312249,ep2 nc1 broader2,1,1
+PMC7320009,target_GlcDH broader9,0,0
+PMC7322897,ep2 nc1,1,1
+PMC7324462,nc1,0,0
+PMC7324511,nc0,0,0
+PMC7324980,nc0 nc1,0,0
+PMC7332973,ep0 nc0,1,1
+PMC7339066,ep0 nc1,1,1
+PMC7345639,ep1 ep2 nc1 broader0 broader2 broader3 broader8 broader9,1,1
+PMC7348039,broader8,0,0
+PMC7348985,broader8,0,0
+PMC7352059,ep2,1,1
+PMC7353701,ep0 nc0 broader6,1,1
+PMC7357490,ep0 nc0 broader5 broader6,1,1
+PMC7358221,nc0,0,0
+PMC7362650,target_BSP165 broader5,0,0
+PMC7372110,broader6,0,0
+PMC7396000,nc1,0,0
+PMC7396651,target_BacPelA,0,0
+PMC7397113,nc1,0,0
+PMC7401878,nc0,0,0
+PMC7402283,nc1,0,0
+PMC7412794,broader2,0,0
+PMC7414952,nc1 target_BacPelA,0,0
+PMC7414962,nc1,1,1
+PMC7419731,ep4 target_Sendai,0,0
+PMC7426729,nc1 broader4 broader7,0,1
+PMC7435748,ep0 ep3 nc0 broader1 broader2 broader4 broader6 broader7,1,1
+PMC7435863,ep0 ep3 ep4 nc0 target_PCL broader2 broader5 broader6,1,1
+PMC7440794,nc1,0,0
+PMC7448032,nc1,0,0
+PMC7448082,broader6,0,0
+PMC7460510,ep2 nc1,0,0
+PMC7460543,ep2 nc1,1,1
+PMC7461583,ep3 nc0 nc1 broader4 broader7,0,0
+PMC7464639,ep3 nc0 nc1 broader2 broader4 broader5 broader7,1,1
+PMC7477647,broader3,0,0
+PMC7492553,ep0 ep1 ep3 nc0 nc1 broader0 broader2 broader4 broader5 broader6 broader7,1,1
+PMC7493286,broader4 broader7,1,1
+PMC7503981,nc0,0,0
+PMC7504586,ep0 ep1 ep2 ep3 nc0 nc1 broader1 broader2 broader3 broader4 broader5 broader6 broader7,1,1
+PMC7508748,nc1,0,1
+PMC7527383,nc1,0,0
+PMC7531221,ep1 ep2 nc1 broader6,1,1
+PMC7532254,nc0 nc1,1,1
+PMC7536312,broader8,0,0
+PMC7545266,broader2,0,0
+PMC7561714,nc1,1,1
+PMC7567689,nc1,0,0
+PMC7568399,broader1 broader7,1,1
+PMC7583906,broader7,0,0
+PMC7587978,nc1,1,1
+PMC7600077,broader2,1,1
+PMC7601620,nc1,1,1
+PMC7606426,nc1,0,0
+PMC7613822,broader8,0,0
+PMC7619293,ep1 nc1,0,0
+PMC7643134,ep3 broader1,0,0
+PMC7652814,broader0 broader8,0,0
+PMC7658269,nc1,0,0
+PMC7661180,broader2 broader3 broader6,1,1
+PMC7661550,nc0,0,0
+PMC7664933,broader3,1,1
+PMC7675185,broader8,0,0
+PMC7683317,nc1,0,0
+PMC7688232,broader5,0,0
+PMC7695795,ep0,1,1
+PMC7695803,nc1,0,0
+PMC7695922,nc1,0,1
+PMC7701954,ep0,1,1
+PMC7705320,nc1,0,0
+PMC7706046,broader3,0,0
+PMC7710787,ep0 ep1 ep2 nc0 broader6 broader8,1,1
+PMC7719636,nc1,0,0
+PMC7728267,broader2,0,0
+PMC7744773,nc1,0,0
+PMC7755249,nc0,0,0
+PMC7762957,broader2,0,0
+PMC7769238,broader2,0,0
+PMC7771632,nc1,0,0
+PMC7776835,ep2,0,0
+PMC7779483,ep4 nc1 target_BPN broader4 broader5 broader7 broader8,1,1
+PMC7788806,target_GlcDH,0,0
+PMC7793271,ep1,0,0
+PMC7796666,nc1,0,0
+PMC7805345,broader2 broader4 broader5 broader7,0,0
+PMC7811066,broader2,1,1
+PMC7821111,broader7,1,1
+PMC7822948,broader2 broader4 broader7,1,1
+PMC7823203,broader2,0,0
+PMC7824956,broader2,1,1
+PMC7830863,ep1 ep3 nc1 broader2 broader5,1,1
+PMC7831320,nc1,0,0
+PMC7835964,nc1,0,0
+PMC7848910,broader2,0,0
+PMC7862497,nc1,0,0
+PMC7865465,ep1 ep2 nc1 broader5,0,0
+PMC7866039,nc1,0,0
+PMC7866195,ep2 nc1 broader2 broader3,0,0
+PMC7866418,nc0 broader0,0,0
+PMC7897274,nc1,0,0
+PMC7897485,nc1,0,0
+PMC7899989,nc0 nc1 broader6,0,0
+PMC7905190,ep1 nc1 broader2 broader5,1,1
+PMC7912862,broader2,0,0
+PMC7916272,broader2,0,0
+PMC7922427,broader6,0,0
+PMC7940930,broader7,0,0
+PMC7948977,broader7,0,0
+PMC7956174,nc1 broader4 broader7,0,1
+PMC7957516,nc0 nc1,0,0
+PMC7961098,ep0 nc0 broader6,1,1
+PMC7972884,broader4 broader7,0,0
+PMC7984044,broader8,0,0
+PMC7990933,broader9,0,1
+PMC7991022,nc0 nc1,1,1
+PMC7994357,ep0 ep3 ep4 nc0 target_PCL broader1 broader2,1,1
+PMC7994567,nc0,0,0
+PMC7998577,nc0,0,0
+PMC8002880,broader2,0,0
+PMC8003784,broader2,0,0
+PMC8003838,broader3,0,0
+PMC8007923,nc1,0,0
+PMC8007966,target_BSP165,1,1
+PMC8010977,ep0 broader2 broader4 broader6 broader7,0,0
+PMC8042219,target_GlcDH,0,0
+PMC8047080,broader1 broader7,0,0
+PMC8054146,broader6,0,0
+PMC8054668,nc0,1,1
+PMC8060642,nc1,0,0
+PMC8061786,nc1,0,0
+PMC8062742,nc0,0,0
+PMC8065536,ep2 nc1,1,1
+PMC8069351,ep0 nc0 nc1 broader5 broader6,0,0
+PMC8074230,ep2,0,0
+PMC8081293,nc1 broader8,1,1
+PMC8085982,broader2,1,1
+PMC8091735,broader2,1,1
+PMC8097379,broader8,0,0
+PMC8099499,nc1,0,0
+PMC8100143,broader8,0,0
+PMC8105381,nc0,1,1
+PMC8116177,target_Xyn11,1,1
+PMC8123676,target_Xyn11,1,1
+PMC8125234,broader0,0,0
+PMC8128909,target_Xyn11,1,1
+PMC8132074,ep1 nc1 broader2,1,1
+PMC8139272,ep0 ep3 nc0 broader2 broader6,0,0
+PMC8143184,nc1,0,0
+PMC8146660,nc1,1,1
+PMC8147764,ep2 nc1 broader2,0,0
+PMC8149590,broader2,1,1
+PMC8155666,target_GlcDH,0,0
+PMC8166090,broader2 broader3,0,0
+PMC8178419,broader4 broader7,1,1
+PMC8178886,nc1,1,1
+PMC8182278,nc0,0,0
+PMC8195388,ep2,0,0
+PMC8208146,nc0,0,0
+PMC8228626,broader4 broader7,0,0
+PMC8231228,broader6,0,0
+PMC8231724,nc1 broader4 broader7,1,1
+PMC8233224,ep2 nc0 nc1 broader6,1,1
+PMC8248431,broader0,0,0
+PMC8252050,nc1,0,0
+PMC8252522,ep1 ep2 nc1 broader2 broader4 broader5 broader7 broader8,1,1
+PMC8252718,nc1,0,0
+PMC8253974,ep0 nc0 nc1 broader4 broader6 broader7 broader8,1,1
+PMC8259862,broader4 broader7,0,0
+PMC8291790,ep3 broader2,0,0
+PMC8291819,ep3 nc0 broader2 broader6,1,1
+PMC8300647,broader7,0,0
+PMC8308117,nc1,1,1
+PMC8311932,nc0 broader0 broader5 broader6,0,0
+PMC8313266,broader2,0,0
+PMC8313942,nc1,0,1
+PMC8317173,broader2,1,1
+PMC8322401,ep0 nc1,0,0
+PMC8326265,broader2,1,1
+PMC8339078,nc0,1,1
+PMC8355836,nc1 broader2,1,1
+PMC8358834,ep0 nc1,0,0
+PMC8363652,ep2 nc1,1,1
+PMC8377429,broader2,0,0
+PMC8388747,broader2,0,0
+PMC8388806,nc0 nc1,0,0
+PMC8392543,ep1 nc1 broader2 broader5 broader6,1,1
+PMC8394091,broader2,0,0
+PMC8395246,broader4 broader7,0,0
+PMC8400822,nc0,0,0
+PMC8402813,broader6,0,0
+PMC8410836,broader6,0,0
+PMC8421597,nc1 broader9,0,0
+PMC8431773,ep0,0,1
+PMC8432526,nc0 nc1,0,0
+PMC8440911,broader2 broader6,1,1
+PMC8441490,nc1,1,1
+PMC8446577,ep2,0,0
+PMC8447715,broader2,0,0
+PMC8449922,ep2 nc0 nc1,1,1
+PMC8458939,nc0 target_Xyn11,0,0
+PMC8460897,nc1,1,1
+PMC8461255,broader3,0,0
+PMC8465469,nc1,0,0
+PMC8470970,broader6 broader9,0,0
+PMC8472226,broader6,0,0
+PMC8472802,nc0,1,1
+PMC8477953,ep0 nc0 broader6,0,0
+PMC8484414,broader2 broader5,1,1
+PMC8486284,nc1,0,0
+PMC8487158,ep0 ep3 nc0 broader2 broader4 broader5 broader6 broader7,1,1
+PMC8490864,broader2,0,0
+PMC8494705,broader2,1,1
+PMC8495465,ep4 target_Sendai,0,0
+PMC8508628,nc0 nc1 broader8,0,0
+PMC8509150,nc0 nc1,1,1
+PMC8510184,nc1 broader5,0,1
+PMC8517440,nc1 broader3,1,1
+PMC8518079,broader2,0,0
+PMC8520190,broader2 broader6,1,1
+PMC8521305,broader0,0,0
+PMC8528909,broader2 broader8,0,1
+PMC8537048,nc1,0,0
+PMC8543862,broader2,0,0
+PMC8543943,nc1 broader0,0,0
+PMC8546418,ep2 nc1 broader2 broader5 broader6 broader8,1,1
+PMC8550178,nc0,0,0
+PMC8552709,broader3,0,0
+PMC8555087,broader9,0,0
+PMC8557240,target_PCL,0,0
+PMC8558439,ep1 ep2 nc1 broader2 broader3 broader4 broader7 broader8,1,1
+PMC8568981,target_GlcDH,0,0
+PMC8583942,ep0 broader2,1,1
+PMC8611828,broader8,0,0
+PMC8618960,nc1 broader4 broader7,0,0
+PMC8622565,broader9,0,0
+PMC8626586,ep0 nc0,1,1
+PMC8629363,ep4 target_BPN,0,0
+PMC8648105,broader4 broader7,0,0
+PMC8655778,broader3,0,0
+PMC8657839,nc0 broader5,0,0
+PMC8667621,nc1,1,1
+PMC8675521,ep1 ep2 nc1 broader2 broader3 broader4 broader5 broader7 broader8 broader9,1,1
+PMC8692357,broader7,0,0
+PMC8694468,broader2 broader5,0,0
+PMC8695235,nc1,1,1
+PMC8695398,nc1,0,0
+PMC8695645,nc0 nc1,0,0
+PMC8698271,ep3 nc0 nc1 broader5 broader6,1,1
+PMC8699827,ep1 broader5,0,0
+PMC8703934,broader2,0,0
+PMC8704367,broader3,0,0
+PMC8705907,ep0 nc0,0,0
+PMC8709496,broader9,0,0
+PMC8715031,broader2,0,0
+PMC8741620,nc0,0,0
+PMC8744557,ep0 ep1 ep2 nc0 broader2,1,1
+PMC8745443,ep0 ep2 nc1 broader3 broader5 broader9,1,1
+PMC8745736,broader4 broader7,1,1
+PMC8746653,ep2 nc1 broader4 broader7,0,0
+PMC8752993,broader2,0,0
+PMC8753991,broader1 broader2 broader7,1,1
+PMC8766677,nc1,0,0
+PMC8776709,ep0 ep1 ep3 nc0 nc1 broader2 broader4 broader7,1,1
+PMC8777717,nc1,0,1
+PMC8777876,nc1,0,0
+PMC8781890,broader2,0,0
+PMC8791183,ep1 ep2 nc1 broader2 broader5,1,1
+PMC8801915,nc1 broader2 broader3 broader4 broader7 broader8,0,1
+PMC8805389,ep3 nc0 broader0 broader4 broader7 broader8,0,0
+PMC8806947,ep2 broader6,0,0
+PMC8809338,broader8,0,0
+PMC8819143,broader4 broader7,0,0
+PMC8822698,broader2,0,0
+PMC8826565,broader2,0,0
+PMC8830019,nc1,0,0
+PMC8834341,ep0 nc0 broader6,1,1
+PMC8847386,nc1 broader2,1,1
+PMC8847942,nc0 nc1 target_BSP165,1,1
+PMC8863062,nc1,0,0
+PMC8867573,nc1,1,1
+PMC8872362,nc1 broader0,0,0
+PMC8874783,broader3,0,0
+PMC8876663,nc1,1,1
+PMC8884915,broader2,0,0
+PMC8894805,target_GlcDH,0,1
+PMC8895400,nc0 nc1 broader8,0,0
+PMC8901205,ep4,0,0
+PMC8908422,ep2,1,1
+PMC8918354,nc1,0,0
+PMC8918476,nc1,0,0
+PMC8929556,nc1 target_Xyn11,1,1
+PMC8940973,broader2,0,0
+PMC8941426,broader0 broader8,0,0
+PMC8954191,broader6,0,0
+PMC8967036,nc1,0,0
+PMC8971944,broader0 broader8 broader9,0,0
+PMC8985420,nc1,1,1
+PMC8996469,broader7,0,0
+PMC8998264,broader2,0,1
+PMC9009511,nc1 broader8,1,1
+PMC9013152,ep0 ep1 ep3 nc1 broader2 broader5 broader8,1,1
+PMC9013435,broader4 broader7,0,1
+PMC9015711,broader9,0,0
+PMC9017332,nc1,0,0
+PMC9019997,broader2,1,1
+PMC9026008,broader2,0,0
+PMC9034189,nc1,0,0
+PMC9044933,broader2,0,0
+PMC9045302,nc1,0,0
+PMC9049628,nc0,0,0
+PMC9054759,broader8,0,0
+PMC9061262,broader6,0,0
+PMC9063844,broader2,0,0
+PMC9069702,ep0 ep2 nc0 nc1 broader3 broader6,1,1
+PMC9077275,ep0 ep3 nc0 broader2 broader6,1,1
+PMC9078263,nc0,0,0
+PMC9086285,ep0 nc0 nc1 broader7 broader8,1,1
+PMC9088276,nc0 nc1,0,0
+PMC9088361,nc1 target_GlcDH,0,0
+PMC9091645,broader2,1,1
+PMC9092651,ep0 ep1 ep3 nc0 nc1 broader0 broader2 broader3 broader5 broader6 broader9,0,0
+PMC9102848,ep0 ep1 nc0 nc1 broader3 broader9,0,0
+PMC9103125,broader2,0,0
+PMC9103228,nc0 nc1 broader8,1,1
+PMC9105970,broader2,1,1
+PMC9113129,broader2 broader6,1,1
+PMC9115876,nc1,0,0
+PMC9129912,nc0 nc1,1,1
+PMC9136977,broader2,0,0
+PMC9137491,broader8,0,0
+PMC91380,nc0 nc1,0,0
+PMC9141798,nc1,0,1
+PMC9141863,nc1,0,1
+PMC9144027,nc1,0,0
+PMC9145925,target_BPN,0,0
+PMC9148494,ep0 ep1 ep3 nc0 nc1 broader2 broader3 broader5 broader6,1,1
+PMC9150114,broader2,0,0
+PMC9152352,ep1 nc1 broader5,1,1
+PMC9153192,broader2,0,0
+PMC9169049,nc1,1,1
+PMC9185962,broader2 broader3 broader8 broader9,0,0
+PMC9195953,nc0 nc1,0,1
+PMC9218719,broader2,0,0
+PMC9221164,target_Xyn11 target_BSP165,1,1
+PMC9231299,nc0,0,0
+PMC9234714,broader2,1,1
+PMC9251316,ep0 ep1 ep3 nc0 nc1 broader0 broader5 broader6,0,0
+PMC9253678,broader2,0,0
+PMC92582,target_Sendai,0,0
+PMC9260423,broader2,1,1
+PMC92670,nc1,0,0
+PMC9267659,broader7,0,0
+PMC9268045,nc1,1,1
+PMC9273883,broader9,0,0
+PMC9278983,nc1 broader9,1,1
+PMC92793,nc1,0,0
+PMC9282225,broader8,0,0
+PMC9288575,nc1,0,0
+PMC92893,target_BPN,0,0
+PMC92914,nc1,0,0
+PMC9303343,nc1,0,0
+PMC9305538,broader8,0,0
+PMC9305861,broader2,1,1
+PMC93121,nc0,0,0
+PMC93130,nc1,0,0
+PMC9313006,nc0,0,0
+PMC9318251,ep1 nc1 broader2,0,0
+PMC93196,nc1,0,0
+PMC9321771,broader2,0,0
+PMC9323780,nc0 nc1,0,0
+PMC9332122,nc1,0,0
+PMC9332651,broader2,1,1
+PMC9343461,nc0,0,0
+PMC93508,nc0 nc1,0,0
+PMC9364692,broader2,0,0
+PMC9364981,nc1,1,1
+PMC9374873,nc0,0,0
+PMC9381709,broader8,0,0
+PMC9393121,nc1,0,0
+PMC9396377,nc1,0,0
+PMC9399603,ep0 ep3 nc0,1,1
+PMC9399683,broader2 broader4 broader7,1,1
+PMC9404780,broader2,0,0
+PMC9407119,nc1 broader0,1,1
+PMC9408933,ep4 target_PCL broader2 broader4 broader7,1,1
+PMC9410043,broader2 broader3,0,0
+PMC9414061,broader6,0,0
+PMC9418295,nc1,0,1
+PMC9423848,broader2,0,0
+PMC9429577,nc1,0,0
+PMC9431551,ep2 broader3,1,1
+PMC9433587,nc1,0,0
+PMC9433638,nc0 nc1,0,0
+PMC9452428,nc1,1,1
+PMC9454493,broader0,0,0
+PMC9455245,broader2,0,0
+PMC9455606,ep1 nc1 broader2 broader5 broader6,1,1
+PMC9456134,ep3 nc0 nc1 broader4 broader5 broader6 broader7 broader8,0,1
+PMC9459120,ep0 ep1 ep2 ep3 nc0 nc1 broader0 broader1 broader2 broader4 broader5 broader6 broader7 broader8,1,1
+PMC9459226,nc1,1,1
+PMC94593,nc1,0,0
+PMC9465369,broader4 broader7,0,0
+PMC94666,nc1,0,0
+PMC9472608,broader8,0,0
+PMC9490058,broader0 broader2,1,1
+PMC9496381,broader2,0,0
+PMC9499490,nc0 broader6,0,0
+PMC9499683,nc0,0,0
+PMC9512702,broader8,0,0
+PMC9518184,target_PCL,0,0
+PMC9525291,broader8,0,0
+PMC9527580,ep0 ep1 ep2 nc0 nc1 broader1 broader4 broader6 broader7,1,1
+PMC9527586,target_Sendai,0,1
+PMC9537760,broader8,0,0
+PMC9547174,nc1,1,1
+PMC9563585,ep4 target_PCL,1,1
+PMC9568505,nc1 broader3 broader4 broader7,1,1
+PMC9570233,nc1 broader5,0,1
+PMC9570282,ep0 nc0 broader1 broader6,0,0
+PMC9570332,broader7,0,0
+PMC9570413,nc0 nc1 broader4 broader7 broader8,0,0
+PMC9570478,nc1 target_PCL,1,1
+PMC9571395,nc1,1,1
+PMC9572581,nc1 broader5,1,1
+PMC9578694,ep0 ep2 nc0 nc1 broader4 broader7,1,1
+PMC9578706,nc1,0,0
+PMC9579014,nc0,0,0
+PMC9583313,nc1,1,1
+PMC9587228,nc1 broader1,1,1
+PMC9587714,broader3,0,0
+PMC9603655,nc1,0,0
+PMC9603792,nc1 target_GlcDH,0,0
+PMC9604484,nc0,0,0
+PMC9606173,broader2,0,0
+PMC9609965,nc1,0,0
+PMC9628817,nc1,0,0
+PMC9628834,nc1,1,1
+PMC9638930,broader9,0,0
+PMC9638991,nc0,0,0
+PMC9642013,nc1,0,0
+PMC9653530,broader3,0,0
+PMC9655155,ep2 nc1 broader8,0,0
+PMC9659587,nc1,0,0
+PMC9661855,ep2 nc1 broader3 broader5,0,0
+PMC9666576,ep2,0,0
+PMC9668961,ep2,0,0
+PMC9669568,ep0 ep2 ep4 nc0 nc1 target_Xyn11 broader2 broader5 broader6,1,1
+PMC9670274,broader9,0,0
+PMC9673795,ep0 nc0 broader6,0,0
+PMC9677063,nc1 broader0 broader4 broader5 broader6 broader7,1,1
+PMC9681798,ep3 nc0 nc1 target_GlcDH broader0 broader4 broader7 broader8,0,0
+PMC9687117,ep0 broader2,0,0
+PMC9689275,nc1,1,1
+PMC9691493,nc1,1,1
+PMC9701214,broader4 broader7,1,1
+PMC9706013,ep0 nc0 broader2 broader6,0,0
+PMC9706282,broader4 broader7,0,0
+PMC9727119,broader4 broader7,0,1
+PMC9728165,ep3,0,0
+PMC9728341,ep0 ep1 ep2 ep3 nc0 nc1 broader4 broader5 broader6 broader7,0,0
+PMC9730589,nc1,0,0
+PMC9730754,nc1,0,0
+PMC9734024,broader8,0,0
+PMC9740821,target_PCL,1,1
+PMC9741242,broader2,0,0
+PMC9745967,nc1 broader3,1,1
+PMC9763405,ep0 ep3 nc0 broader2 broader4 broader6 broader7,1,1
+PMC9764356,nc1 broader4 broader7 broader8,0,0
+PMC9769720,nc0 nc1,0,0
+PMC9769895,broader2,0,0
+PMC9772803,broader5,0,0
+PMC9778158,ep0 ep1 ep3 nc0 nc1 broader1 broader2 broader5 broader6,1,1
+PMC9786865,ep0 ep1 ep2 nc0 nc1 broader1 broader4 broader6 broader7 broader8,1,1
+PMC9787790,nc1,0,0
+PMC9794022,broader7,0,0
+PMC9798632,ep1 ep2 nc1 broader1 broader2 broader8,1,1
+PMC9816975,ep3 nc0 nc1 broader5 broader6,0,0
+PMC9820243,nc1,1,1
+PMC9820310,ep1 ep4 nc1 target_BacPelA broader2,1,1
+PMC9820451,nc1,0,0
+PMC9822392,nc1 broader0 broader9,0,0
+PMC9824665,nc1,0,0
+PMC9829697,nc1,0,0
+PMC9835603,nc1,0,0
+PMC9839772,broader2,0,0
+PMC9844952,nc1,0,0
+PMC9849395,ep0 ep1 ep3 nc0 nc1 broader5 broader6,1,1
+PMC9850050,broader8,0,0
+PMC9852402,broader2,1,1
+PMC9859979,nc0 nc1 broader3 broader6 broader8,0,0
+PMC9860158,ep3 broader1,0,1
+PMC9880975,nc1,0,0
+PMC9880977,ep0 nc0 broader2,1,1
+PMC9887927,ep0 ep2 nc1,1,1
+PMC9890683,broader4 broader7 broader8,0,0
+PMC9893222,ep3,0,1
+PMC9897432,broader7,0,0
+PMC9899757,broader3,1,1
+PMC99017,nc1 target_BPN,0,0
+PMC9916696,broader5,1,1
+PMC9917269,ep3 broader2,1,1
+PMC9920598,broader2,1,1
+PMC9936548,nc0,0,0
+PMC9941845,nc1,0,0
+PMC9944496,nc0 broader6,0,0
+PMC9947622,nc1,0,0
+PMC9957083,ep0 ep1 ep2 ep3 ep4 nc0 nc1 target_XynA broader2 broader5 broader6 broader8,1,1
+PMC9958047,broader3,0,0
+PMC9958223,nc1,0,0
+PMC9959473,nc1,0,0
+PMC9959719,broader4 broader5 broader6 broader7,0,0
+PMC9961482,broader0,0,0
+PMC99632,nc1,0,0
+PMC9963400,nc1 broader2,1,1
+PMC9965131,broader8,0,0
+PMC9971899,broader2,0,0
+PMC99726,nc1,0,1
+PMC99728,nc1,0,0
+PMC9972953,ep2 nc1 broader8,0,1
+PMC9975144,nc1,0,1
+PMC9986629,ep1 ep2 nc1 broader2 broader5 broader6,1,1
+PMC9996879,broader2,1,1
+PMC9998204,nc1 broader9,0,0

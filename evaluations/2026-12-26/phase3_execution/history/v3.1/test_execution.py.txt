@@ -1,0 +1,127 @@
+"""Independent checks for one closed execution, using synthetic IDs for negative tests."""
+
+import csv
+import io
+import json
+import unittest
+from collections import Counter
+
+from audit_run import build, difference, verify_record
+from worker import score
+
+from archive import ROOT, P
+
+
+class ExecutionTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.files = build()
+        cls.tasks = json.loads((ROOT / "anonymous.json").read_text())
+        cls.events = [json.loads(s) for s in (ROOT / "receipts.jsonl").read_text().splitlines()]
+
+    def records(self, name):
+        return list(csv.DictReader(io.StringIO(self.files[name])))
+
+    def test_complete(self):
+        for file, data in self.files.items():
+            self.assertEqual(data, (ROOT / file).read_text())
+        self.assertEqual(len(self.events), 80)
+        self.assertEqual(len(self.tasks), 20)
+        self.assertEqual(
+            {
+                set(r.keys()) == {"source", "pools", "ordinal"}
+                if r["source"] == "observed"
+                else set(r.keys()) == {"source", "ids", "masses", "ordinal", "uniforms"}
+                for r in self.tasks.values()
+            },
+            {True},
+        )
+        self.assertFalse(P["allow_release"])
+
+    def test_joint_fresh_recomputation(self):
+        for event in self.events:
+            r = json.loads(event["receipt"])
+            self.assertEqual(
+                score(dict(task=r["task"], arm=r["arm"], input=self.tasks[r["task"]])), r
+            )
+
+    def test_equal_units(self):
+        ledger = self.records("accounting.csv")
+        for arm in P["arms"]:
+            self.assertEqual(sum(r["arm"] == arm for r in ledger), 20)
+            self.assertEqual(sum(int(r["required"]) for r in ledger if r["arm"] == arm), 60)
+        for r in ledger:
+            self.assertEqual((r["slots"], r["seats"], r["retries"]), ("32", "1", "0"))
+            self.assertLessEqual(int(r["cpu_ns"]), P["cpu_ns_cap"])
+        checks = self.records("budget_check.csv")
+        self.assertEqual(sum(int(r["all_within_original"]) for r in checks), 2)
+        self.assertFalse(any(int(r["full_cost_verified"]) for r in checks))
+
+    def test_reject_drift(self):
+        event = self.events[0]
+        r = json.loads(event["receipt"])
+        for wrong in [
+            dict(cpu_ns=P["cpu_ns_cap"] + 1),
+            dict(input_sha256="modified"),
+            dict(receipt=json.dumps(dict(r, pick="unseen"))),
+            dict(receipt=json.dumps(dict(r, pool=r["pool"][:-1]))),
+        ]:
+            with self.assertRaises(ValueError):
+                verify_record({**event, **wrong}, r["task"], r["arm"], self.tasks[r["task"]])
+
+    def test_shared_pools(self):
+        contrast = self.records("effects.csv")
+        self.assertEqual(len(contrast), 80)
+        self.assertTrue(
+            all(not int(r["changed_slots"]) for r in contrast if r["contrast"] == "joint-original")
+        )
+        primary = [r for r in contrast if r["contrast"] == "dynamic-static"]
+        self.assertTrue(all(r["changed_pick"] == r["changed_slots"] == "0" for r in primary))
+        self.assertEqual(sum(r["status"] == "missing" for r in primary), 2)
+
+    def test_joint_reasons(self):
+        diagnoses = self.records("diagnosis.csv")
+        self.assertEqual(
+            Counter(r["joint_reason"] for r in diagnoses),
+            {"single_id": 8, "agreement": 9, "tie_retained": 2, "different_pick": 1},
+        )
+        for r in diagnoses:
+            if int(r["lead_exceeds_twice_changes"]):
+                self.assertEqual(int(r["dynamic_pick_changed"]), 0)
+            if r["max_static_dynamic_mass_gap"]:
+                self.assertEqual(float(r["max_static_dynamic_mass_gap"]), 0)
+
+    def test_reason_partition(self):
+        r = json.loads(self.files["summary.json"])
+        self.assertEqual(
+            r["score_path"],
+            dict(one_step=128, unchanged_context=33, direction_unchanged=130, direction_changed=29),
+        )
+        self.assertEqual(r["changed_option_selected"], 0)
+        self.assertEqual(r["leading_option_changes"], 0)
+        self.assertLess(r["max_affected_mass"], 0.0000022)
+        self.assertFalse(r["full_budget_confirmed"])
+
+    def test_opaque_ties_and_missing(self):
+        packet = dict(
+            task="test",
+            arm="joint",
+            input={
+                "source": "observed",
+                "pools": {"original": ["x"] * 17 + ["y"] * 15},
+                "ordinal": {"x": 0, "y": 1},
+            },
+        )
+        result = score(packet)
+        self.assertTrue(result["conflict"] and result["rank_tie"])
+        self.assertEqual(result["pick"], "x")
+        self.assertEqual(difference("x", "x", {}), ("missing", "", "", ""))
+        self.assertEqual(difference("x", "x", {"x": {"id": (2, 3, 4)}}), ("shared", 0, 0, 0))
+
+    def test_shared_random_numbers(self):
+        for task, t in self.tasks.items():
+            if task.endswith("-frozen"):
+                h = self.tasks[task.replace("-frozen", "-heldout")]
+                self.assertEqual(h["uniforms"], t["uniforms"])
+                self.assertEqual(t["ids"], h["ids"])
+                self.assertEqual(t["masses"]["original"], h["masses"]["original"])

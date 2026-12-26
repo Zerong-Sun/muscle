@@ -1,0 +1,81 @@
+{
+  "A0A165FYR3": {
+    "EC number": "2.5.1.18",
+    "Entry": "A0A165FYR3",
+    "Entry Name": "A0A165FYR3_LOLPR",
+    "Organism": "Lolium perenne (Perennial ryegrass)",
+    "Protein families": "GST superfamily",
+    "local_aux_matches": 0
+  },
+  "B04": {
+    "P19157_sites": 2,
+    "authors_checked": 4,
+    "aux_by_split": {
+      "testing": 7,
+      "training": 25,
+      "validation": 1
+    },
+    "doi": "10.3390/foods13223584",
+    "ec": "2.5.1.18",
+    "glcdh_citations": [],
+    "local_name_or_id_matches": [
+      [
+        "PMC12648627",
+        "labrou nikolaose",
+        true
+      ]
+    ],
+    "local_same_species_ec": [
+      "2.4.1.243",
+      "3.2.1.153",
+      "3.2.1.80"
+    ],
+    "orcid_count": 3,
+    "pmcid": "PMC11593036",
+    "xml_sha256": "c3e6375d61a1f9856fbff32d024d93fa79e7eb1782d00bb48872f6313c06da82"
+  },
+  "B05": {
+    "IWG3_rows": 16,
+    "authors_checked": 8,
+    "aux_by_split": {
+      "testing": 1,
+      "training": 1,
+      "validation": 4
+    },
+    "aux_same_species_and_ec": [
+      "A6N8S2"
+    ],
+    "doi": "10.3389/fmicb.2022.1044226",
+    "ec": "1.1.1.47",
+    "glcdh_citations": [
+      "ref5"
+    ],
+    "local_SDR_rows": 16,
+    "local_name_or_id_matches": [
+      [
+        "PMC13022228",
+        "jianfeng zhao",
+        false
+      ]
+    ],
+    "orcid_count": 0,
+    "pmcid": "PMC9681798",
+    "xml_sha256": "3d0ea6e2439e8cfb30a8cc360f0aae348843d1ce9bfd70f88b7a871512264c80"
+  },
+  "P40288": {
+    "EC number": "1.1.1.47",
+    "Entry": "P40288",
+    "Entry Name": "DHG_PRIMG",
+    "Organism": "Priestia megaterium (Bacillus megaterium)",
+    "Protein families": "Short-chain dehydrogenases/reductases (SDR) family",
+    "local_aux_matches": 1
+  },
+  "history": {
+    "n_observations": 3942,
+    "repeated_keys": 0,
+    "same_denominator": 244,
+    "skipped": [],
+    "studies": 83,
+    "xml_ids": 2761
+  }
+}

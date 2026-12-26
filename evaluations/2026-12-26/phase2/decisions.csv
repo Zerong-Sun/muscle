@@ -1,0 +1,3 @@
+group,pmcid,parent_marker,team_link,prior_source,prior_role,relationship,scope,disposition,confirmatory_groups,release
+B04,PMC11593036,LpGSTU25 / AMY26592 / A0A165FYR3,ORCID 0000-0003-1925-9867,PMC12648627,archive_screen_only,shared_author_and_lab,temperature_only_denominator_unresolved,sealed_related_team,0,no
+B05,PMC9681798,Bacillus subtilis 163 GDH,unresolved_name_Jianfeng_Zhao,PMC1151818 / PMC13022228,GlcDH_development / archive_screen_only,same_enzyme_class_and_direct_citation,temperature_and_pH_same_arms_unverified,sealed_related_family,0,no

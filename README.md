@@ -1,10 +1,14 @@
 # Muscle · 多环境蛋白质理化性质研究
 
+[项目审查与阶段计划](prd/project_review.md#plan) · [四组评价运行与评分变化分析](evaluations/2026-12-26/phase3_execution/README.md) · [六项审查与修复清单](evaluations/2026-12-26/phase3_execution/REVIEW.md) · [第三阶段设计响应与失败案例](evaluations/2026-12-26/phase3/README.md) · [第二阶段独立性核查与设计验收](evaluations/2026-12-26/phase2/README.md) · [第一阶段扩检、机器复核与盲测预留](evaluations/2026-12-26/phase1/README.md) · [首批配对证据](evaluations/2026-12-26/paired_evidence/README.md) · [设计回放与失败案例](evaluations/2026-12-26/paired_evidence/README.md#failures)
+
+项目以等预算下最终入选的 AI 蛋白质设计能否保留更多实测功能为验收目标。首批 37 对中有 2 对补齐两类环境对照，均来自同一研究。两组盲测候选核查后均有关联，独立设计收益待验证。
+
 [耐碱评分接入 ProteinMPNN](datasets/alkaliprotein/mpnn_bias/README.md) · [1XNB 示例矩阵](datasets/alkaliprotein/mpnn_bias/example/bias_by_res.jsonl) · [九篇论文逐篇验证](evaluations/2026-12-25/alkali_weighting/README.md)
 
 [蛋白质评分方法与复算 · 2026-12-21](evaluations/retention/README.md) · 按实测差距复核已有排序，含方法与指标字典、跨库示例及 SQLite 和 DuckDB 查询库。
 
-[最新进展 v0.10 · 跨研究与跨温度复验](evaluations/2026-12-19/v10/README.md) · [检索 288 篇论文及附件](evaluations/2026-12-19/v10/library.html) · [同条件比较结果](evaluations/2026-12-19/v10/scores.csv)
+[v0.10 · 跨研究与跨温度复验](evaluations/2026-12-19/v10/README.md) · [检索 288 篇论文及附件](evaluations/2026-12-19/v10/library.html) · [同条件比较结果](evaluations/2026-12-19/v10/scores.csv)
 
 按关联来源留出后，新方法相对旧温差公式的改进仍不确定。新增 4 篇的平均绝对误差为 0.549，高于旧公式的 0.416。11 篇另有同材料跨温度测量，可检验已有低温功能信息的价值。
 

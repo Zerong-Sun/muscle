@@ -1,0 +1,22 @@
+{
+  "id": "phase3.1",
+  "date": "2026-12-26",
+  "scope": "Independent execution of decisions on closed anonymous archives. No generator inference. No prospective claim.",
+  "blocks": ["panel", "open", "frozen", "heldout"],
+  "arms": ["original", "static", "dynamic", "joint"],
+  "observed": ["panel", "open"],
+  "distribution_check": ["frozen", "heldout"],
+  "distribution_rule": "One common stream of 32 uniforms per historical task applied to the archived mean distributions, same stream for frozen and heldout. This is a statistical sample of existing IDs only.",
+  "stream_key": "20261226-phase3.1-closed-01",
+  "draws_per_arm": 32,
+  "places": 1,
+  "retries": 0,
+  "cpu_ns_cap": 1000000,
+  "charge_boundary": "One CPU millisecond for parsing the prepared anonymous packet, statistical draws if applicable, decision, ties and serialization. Record raw CPU and wall clock. Interpreter, shared input preparation and downstream audit outside. Budget overrun invalidates whole task.",
+  "tie": "descending count, then first appearance",
+  "joint": "reuse original output. Equal-weight midranks of original frequency and archived environmental direction total, then original tie rule. No additional output positions.",
+  "measurement": "one historical readout per selected ID per registered condition per arm. No substitutions. Shared IDs join to the same record.",
+  "outcome_policy": "No scores from outcomes. Seal before historical join. No open-scope aggregate gain. No merging scopes or counting statistical samples as studies.",
+  "tolerance": 0.000001,
+  "allow_release": false
+}

@@ -1,0 +1,146 @@
+{
+  "ranking": {
+    "cluster": {
+      "ESM": {
+        "mean_min_loss_pp": 8.2346,
+        "min_gap_weighted_pct": 75.2614,
+        "paper_pct": 76.8519
+      },
+      "M2": {
+        "mean_min_loss_pp": 8.5145,
+        "min_gap_weighted_pct": 73.3351,
+        "paper_pct": 73.7654
+      },
+      "dynamic": {
+        "mean_min_loss_pp": 8.2346,
+        "min_gap_weighted_pct": 75.2614,
+        "paper_pct": 76.8519
+      },
+      "holdout_groups": 6,
+      "kernel": {
+        "mean_min_loss_pp": 8.2494,
+        "min_gap_weighted_pct": 63.2672,
+        "paper_pct": 65.1235
+      },
+      "temp": {
+        "mean_min_loss_pp": 8.2346,
+        "min_gap_weighted_pct": 75.2614,
+        "paper_pct": 76.8519
+      },
+      "temp_vs_ESM_different": 0
+    },
+    "decidable": 81,
+    "eligible": 106,
+    "family": {
+      "ESM": {
+        "mean_min_loss_pp": 9.6858,
+        "min_gap_weighted_pct": 61.232,
+        "paper_pct": 64.5062
+      },
+      "M2": {
+        "mean_min_loss_pp": 8.5774,
+        "min_gap_weighted_pct": 69.7752,
+        "paper_pct": 71.2963
+      },
+      "dynamic": {
+        "mean_min_loss_pp": 4.9261,
+        "min_gap_weighted_pct": 80.1935,
+        "paper_pct": 83.3951
+      },
+      "holdout_groups": 7,
+      "kernel": {
+        "mean_min_loss_pp": 8.3605,
+        "min_gap_weighted_pct": 63.0159,
+        "paper_pct": 63.8889
+      },
+      "temp": {
+        "mean_min_loss_pp": 5.2414,
+        "min_gap_weighted_pct": 70.3192,
+        "paper_pct": 71.9136
+      },
+      "temp_vs_ESM_different": 8
+    },
+    "multi_ph": {
+      "observed_switches_by_paper": {
+        "BPN": 0,
+        "BSP165": 1,
+        "BacPelA": 0,
+        "GlcDH": 0,
+        "PCL": 0,
+        "Sendai": 0,
+        "Xyn11": 0,
+        "XynA": 2,
+        "XynR": 0
+      },
+      "pairs": 12,
+      "papers": 5,
+      "temp_predicted_switches": 0
+    },
+    "multi_temperature_pairs": 0,
+    "multi_temperature_papers": 0,
+    "pairs": 37,
+    "paper": {
+      "ESM": {
+        "mean_min_loss_pp": 10.229,
+        "min_gap_weighted_pct": 58.3697,
+        "paper_pct": 60.8025
+      },
+      "M2": {
+        "mean_min_loss_pp": 8.0824,
+        "min_gap_weighted_pct": 74.3122,
+        "paper_pct": 75.0
+      },
+      "dynamic": {
+        "mean_min_loss_pp": 5.0236,
+        "min_gap_weighted_pct": 79.4191,
+        "paper_pct": 76.8519
+      },
+      "holdout_groups": 9,
+      "kernel": {
+        "mean_min_loss_pp": 5.6762,
+        "min_gap_weighted_pct": 79.4048,
+        "paper_pct": 78.7037
+      },
+      "temp": {
+        "mean_min_loss_pp": 4.8014,
+        "min_gap_weighted_pct": 85.4797,
+        "paper_pct": 84.2593
+      },
+      "temp_vs_ESM_different": 31
+    },
+    "papers": 9,
+    "sites": 15
+  },
+  "sampling": {
+    "frozen": {
+      "mean_pp": -0.40746,
+      "mean_without_protein_pp": {
+        "BPN": -0.50933,
+        "BSP165": 0.30701,
+        "BacPelA": -0.50933,
+        "GlcDH": -0.52794,
+        "XynR": -0.79772
+      }
+    },
+    "heldout": {
+      "mean_pp": 0.09635,
+      "mean_without_protein_pp": {
+        "BPN": 0.12044,
+        "BSP165": 0.93678,
+        "BacPelA": 0.12044,
+        "GlcDH": -0.67985,
+        "XynR": -0.01604
+      }
+    },
+    "open_draws": 160,
+    "open_measured": 95,
+    "panel_activity_pct": {
+      "dynamic": 64.09318,
+      "standard": 64.21896,
+      "static": 64.09318
+    },
+    "panel_changes": 5,
+    "panel_draws": 160,
+    "static_vs_dynamic_changes": 0
+  }
+}

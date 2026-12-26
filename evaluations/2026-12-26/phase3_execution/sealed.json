@@ -1,0 +1,9 @@
+{
+  "before_sha256": "9c75ba07541bd2ee80b906bd062e27333aa4ad0b3471996619263605bff55c68",
+  "receipts_sha256": "877eac3e9062f46b6e323d2974b7f453fc5f7f9b57a08cdff23135889dbe3dd6",
+  "python": "3.11.5",
+  "architecture": "arm64",
+  "system": "Darwin",
+  "clock": "clock_gettime(CLOCK_PROCESS_CPUTIME_ID)",
+  "closed_utc": "2026-12-26T11:53:17.637701+00:00"
+}

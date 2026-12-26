@@ -1,0 +1,17 @@
+task,pair,axis,level,minutes,common_pick,shared_historical_pct,in_original_table,pair_reader_agreement,changed_pick,selection_gap_pp
+H03-panel,XynR-06,pH,9,1440,H03I01,89,0,unresolved,0,0
+H03-panel,XynR-06,pH,9.5,1440,H03I01,87,0,unresolved,0,0
+H03-panel,XynR-06,pH,10,1440,H03I01,88,0,same,0,0
+H03-panel,XynR-06,pH,10.5,1440,H03I01,86,0,same,0,0
+H03-panel,XynR-06,pH,11,1440,H03I01,78,1,same,0,0
+H03-panel,XynR-06,temp_C,67,10,H03I01,76,0,same,0,0
+H03-panel,XynR-06,temp_C,68,10,H03I01,83,0,same,0,0
+H03-panel,XynR-06,temp_C,69,10,H03I01,61,0,same,0,0
+H03-open,XynR-06,pH,9,1440,H03I01,89,0,unresolved,0,0
+H03-open,XynR-06,pH,9.5,1440,H03I01,87,0,unresolved,0,0
+H03-open,XynR-06,pH,10,1440,H03I01,88,0,same,0,0
+H03-open,XynR-06,pH,10.5,1440,H03I01,86,0,same,0,0
+H03-open,XynR-06,pH,11,1440,H03I01,78,1,same,0,0
+H03-open,XynR-06,temp_C,67,10,H03I01,76,0,same,0,0
+H03-open,XynR-06,temp_C,68,10,H03I01,83,0,same,0,0
+H03-open,XynR-06,temp_C,69,10,H03I01,61,0,same,0,0

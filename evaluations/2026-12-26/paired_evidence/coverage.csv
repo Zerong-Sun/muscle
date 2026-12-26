@@ -1,0 +1,19 @@
+pair_id,arms,scope,pH_levels,pH_n,pH_endpoint_change_pp,pH_clear_2,pH_clear_3,pH_opposite_3pp,pH_clear_5,temp_C_levels,temp_C_n,temp_C_endpoint_change_pp,temp_C_clear_2,temp_C_clear_3,temp_C_opposite_3pp,temp_C_clear_5
+BaxA-01,AB,descriptive,3 4 5 6 7 8 9,7,-13,6,4,1,3,30 40 50 55 60 70 80 90,8,0,0,0,0,0
+BglTM-01,AB,descriptive,4.5 5.5 6.5 7.5,4,25,2,2,0,2,60 65 70 75 80,5,-31,1,1,0,1
+Mtx-01,AB,supplement,6 6.5 7 7.5 8,5,8,5,5,0,5,50 55 60 65 70 75 80,7,-4,7,7,0,6
+Mtx-02,AC,supplement,6 6.5 7 7.5 8,5,-12,5,5,0,5,50 55 60 65 70 75 80,7,9,7,7,0,6
+Mtx-03,AD,supplement,6 6.5 7 7.5 8,5,17,5,5,0,5,50 55 60 65 70 75 80,7,15,7,7,0,5
+XynA-01,DC,baseline_no_heat,8 8.5 9 9.5,4,1,3,3,0,3,,0,,0,0,0,0
+XynA-02,DA,baseline_no_heat,8 8.5 9 9.5,4,6,4,4,1,3,,0,,0,0,0,0
+XynA-03,DB,baseline_no_heat,8 8.5 9 9.5,4,-3,4,3,0,3,,0,,0,0,0,0
+XynR-01,DE,baseline_extended,9 9.5 10 10.5 11,5,42,5,5,0,5,,0,,0,0,0,0
+XynR-02,DC,baseline_extended,9 9.5 10 10.5 11,5,36,5,5,0,3,,0,,0,0,0,0
+XynR-03,DA,baseline_extended,9 9.5 10 10.5 11,5,3,5,5,0,5,,0,,0,0,0,0
+XynR-04,DB,baseline_extended,9 9.5 10 10.5 11,5,-2,0,0,0,0,58 59 60 61 62,5,-3,3,1,0,0
+XynR-05,EC,baseline_extended,9 9.5 10 10.5 11,5,-6,5,5,0,5,64 65 66,3,-3,3,3,0,3
+XynR-06,EA,baseline_extended,9 9.5 10 10.5 11,5,-39,3,3,0,2,67 68 69,3,7,3,3,0,3
+XynR-07,EB,baseline_extended,9 9.5 10 10.5 11,5,-44,5,5,0,5,,0,,0,0,0,0
+XynR-08,CA,baseline_extended,9 9.5 10 10.5 11,5,-33,5,5,0,5,,0,,0,0,0,0
+XynR-09,CB,baseline_extended,9 9.5 10 10.5 11,5,-38,5,5,0,3,,0,,0,0,0,0
+XynR-10,AB,baseline_extended,9 9.5 10 10.5 11,5,-5,5,5,0,5,,0,,0,0,0,0

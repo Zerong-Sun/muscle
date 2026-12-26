@@ -1,0 +1,21 @@
+{
+  "../alkali_dynamic/draws.csv": "ebc6edcee705edb7d92c8a6077e18903cfecd5912664b63174bce280d27077a0",
+  "../alkali_dynamic/expected.csv": "9cb6ec55f9348572513e5886daa3fbb8006d9f1cdfb46b474e1291d7d2aab59d",
+  "../paired_evidence/sources.csv": "b7d918d24db2c9cf063798a12472d635e6cba59a13c1e02f87f758c2d304d397",
+  "../phase1/author_check.csv": "66e712508385a15d1f641bf4057477f4031f282b93fad5e852755e67099501cd",
+  "../phase1/holdout/checks.csv": "379ae147198d184c45d7b85581cc2cb10d4b1104b5866ca683c37b6f750f46a5",
+  "../phase1/holdout/decisions.csv": "98662032f444de392d48bf832417a6230697054e1bedf420448a3f3fbafe23cd",
+  "../phase1/holdout/register.csv": "be42d78dcb08fa0b5b8a89e81b9859f909f54c9b1897da43f5902a0e0ec98a08",
+  "../phase1/reader_summary.json": "800904e23db3e159f87789cb70a00893dfe8987232851c12b1e5906fd5301aa1",
+  "README.md": "0fa00c46d6b4681ddc0044a68e1b44a4972fb728280e2639e33c3fbb09255e60",
+  "assessment.py": "4672583406617285f7bccfd38404113095d48966d484d5693e40f9d8b7af6bca",
+  "audit.py": "364226410755135d39f3afdd596820f46556cdfe0a4bc93abf00df9624e1d497",
+  "decisions.csv": "2f0a833b9353fcf26217c10bb0dec4dff65ceb94268d459348ed5cc15d01fe39",
+  "identity.json": "4d135979a9f7da6de3d8ee5f6c2ea20c413cadc7edc8ed9d080fbd21218797e7",
+  "independence.py": "154fd4c710066a31917c85ddecf9adb190acfd9e487bbe1f502c4fbb205677c1",
+  "planning.json": "da845fa5542242f023110bec6213122725cc35a8ad7d7f71f973047c1297858e",
+  "planning.py": "ae727434989244ea93cc54c34c812ce7c786bd3bb76423fff7c1d4a9df4f2e7b",
+  "protocol.json": "b17b1d752fb71af45d176faf60566f33a67457886faccfa7c82eacfcf5b1df9d",
+  "registration.csv": "162079efbfdc9d32945558ac18a8639b1ce3040b51fba1c423cd7fdcc8be101d",
+  "test_phase2.py": "dd6784b4ae3d06e10dc68a283d93db2a73912a1f141440900f73f970184d19bb"
+}

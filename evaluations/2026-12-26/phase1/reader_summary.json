@@ -1,0 +1,16 @@
+{
+  "ambiguous": {
+    "no": 31,
+    "yes": 8
+  },
+  "max_abs_pp": 1.4,
+  "median_abs_pp": 0.2,
+  "outcome": {
+    "boundary": 1,
+    "same": 27,
+    "unresolved": 11
+  },
+  "points": 78,
+  "rows": 39,
+  "within3": 78
+}

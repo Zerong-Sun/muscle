@@ -1,0 +1,8 @@
+pair_id,low_ph,high_ph,low_ref,high_ref,low_buffer,high_buffer,same_buffer_confirmed,low_min_gap_pp,high_min_gap_pp
+BSP165-03,8.5,9.5,comparisons.csv:16,comparisons.csv:24,-,gly_naoh,0,9.0,2.0
+BSP165-03,9.0,9.5,comparisons.csv:20,comparisons.csv:24,gly_naoh,gly_naoh,1,5.0,2.0
+XynA-01,10.0,10.5,comparisons.csv:53,comparisons.csv:50,gly_naoh,gly_naoh,1,16.0,26.0
+XynA-01,10.5,11.0,comparisons.csv:50,comparisons.csv:62,gly_naoh,phosphate_naoh,0,26.0,7.0
+XynA-01,10.0,11.5,comparisons.csv:53,comparisons.csv:56,gly_naoh,phosphate_naoh,0,16.0,5.0
+XynA-01,11.0,11.5,comparisons.csv:62,comparisons.csv:56,phosphate_naoh,phosphate_naoh,1,7.0,5.0
+XynA-03,10.5,11.0,comparisons.csv:52,comparisons.csv:64,gly_naoh,phosphate_naoh,0,11.0,6.0
