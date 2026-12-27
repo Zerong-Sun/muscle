@@ -1,0 +1,19 @@
+ns_ratio_101 2021.5556072921026
+     2021.90 real      5954.96 user       691.59 sys
+            95682560  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               10857  page reclaims
+                  41  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                  56  voluntary context switches
+           104205857  involuntary context switches
+      76717097886234  instructions retired
+      20928219312797  cycles elapsed
+            78021208  peak memory footprint

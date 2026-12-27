@@ -1,0 +1,87 @@
+LBB20_22:                               ;   Parent Loop BB20_13 Depth=1
+                                        ; =>  This Inner Loop Header: Depth=2
+	ldp	q7, q16, [x22, #-32]
+	ldp	q14, q6, [x22]
+	ldr	q15, [x22, #32]
+	frsqrte.4s	v0, v6
+	fmul.4s	v18, v6, v0
+	frsqrts.4s	v18, v18, v0
+	fmul.4s	v0, v0, v18
+	ldrsw	x23, [x20], #4
+	fmul.4s	v18, v6, v0
+	frsqrts.4s	v18, v18, v0
+	fmul.4s	v0, v0, v18
+	fmul.4s	v18, v6, v0
+	ldr	x2, [x24, #376]
+	add	x2, x2, x23, lsl #3
+	fadd.4s	v18, v18, v1
+	fmla.4s	v18, v19, v6
+	fmul.4s	v6, v18, v18
+	ld1r.4s	{ v19 }, [x2], #4
+	mov.16b	v20, v27
+	fmla.4s	v20, v30, v6
+	mov.16b	v22, v9
+	fmla.4s	v22, v6, v20
+	mov.16b	v20, v12
+	fmla.4s	v20, v6, v22
+	ldr	q22, [sp, #320]                 ; 16-byte Folded Reload
+	fmla.4s	v22, v2, v6
+	mov.16b	v27, v21
+	fmla.4s	v27, v6, v22
+	mov.16b	v22, v29
+	fmla.4s	v22, v6, v20
+	mov.16b	v20, v3
+	fmla.4s	v20, v6, v27
+	mov.16b	v27, v4
+	fmla.4s	v27, v6, v20
+	mov.16b	v20, v31
+	fmla.4s	v20, v6, v22
+	mov.16b	v22, v5
+	fmla.4s	v22, v6, v27
+	ldr	q27, [sp, #368]                 ; 16-byte Folded Reload
+	fadd.4s	v6, v23, v19
+	fmul.4s	v6, v0, v6
+	fmla.4s	v20, v18, v22
+	ldr	s18, [x2]
+	fmul.4s	v6, v6, v6
+	fmul.4s	v19, v6, v6
+	fmul.4s	v6, v6, v19
+	fmul.4s	v19, v25, v18[0]
+	fmul.4s	v19, v19, v6
+	fmul.4s	v6, v6, v28
+	fadd.4s	v6, v6, v26
+	fmul.4s	v6, v19, v6
+	dup.4s	v18, v18[0]
+	fcmeq.4s	v18, v18, #0.0
+	bic.16b	v6, v6, v18
+	ldr	x2, [x24, #360]
+	add	x2, x2, x23, lsl #4
+	ldr	s18, [x2, #12]
+	fmul.4s	v18, v24, v18[0]
+	fmul.4s	v18, v0, v18
+	fmul.4s	v19, v20, v20
+	fmul.4s	v18, v18, v19
+	ldr	q19, [sp, #384]                 ; 16-byte Folded Reload
+	fadd.4s	v6, v18, v6
+	fmul.4s	v0, v0, v0
+	fmul.4s	v0, v0, v6
+	and.16b	v0, v15, v0
+	fmul.4s	v6, v7, v0
+	fmul.4s	v7, v16, v0
+	fmul.4s	v0, v14, v0
+	lsl	x2, x23, #2
+	fadd.4s	v11, v11, v6
+	fadd.4s	v8, v8, v7
+	fadd.4s	v10, v10, v0
+	sxtw	x2, w2
+	lsl	x2, x2, #2
+	faddp.4s	v6, v6, v7
+	movi.2d	v7, #0000000000000000
+	faddp.4s	v0, v0, v7
+	ldr	q7, [x19, x2]
+	faddp.4s	v0, v6, v0
+	fsub.4s	v0, v7, v0
+	str	q0, [x19, x2]
+	add	x22, x22, #80
+	subs	x9, x9, #1
+	b.ne	LBB20_22

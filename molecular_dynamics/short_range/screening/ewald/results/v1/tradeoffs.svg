@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 895" role="img" aria-labelledby="title desc">
+<title id="title">去掉查表后，哪些方案真正省时</title><desc id="desc">左侧是 1 ps 与 3 ps 完整进程的配对耗时降幅，右侧是相对双精度屏蔽因子的最大相对力误差，以及循环中两类读取的合计。</desc>
+<rect width="900" height="895" fill="#F5F6F9"/>
+<g font-family="PingFang SC, Noto Sans CJK SC, sans-serif">
+<text x="30" y="46" font-size="26" fill="#242633" text-anchor="start" font-family="Songti SC, Noto Serif CJK SC, serif" font-weight="600">去掉查表后，哪些方案真正省时</text>
+<text x="30" y="80" font-size="16" fill="#565E72" text-anchor="start" >点为相对保序组合版的配对降幅中位数，线段为中间 50% 的轮次。负值表示变慢。</text>
+<text x="390" y="119" font-size="16" fill="#565E72" text-anchor="middle" >进程耗时降幅（%）</text>
+<text x="675" y="119" font-size="16" fill="#565E72" text-anchor="middle" >相对力误差</text>
+<text x="813" y="119" font-size="16" fill="#565E72" text-anchor="middle" >两类读取合计</text>
+<text x="675" y="143" font-size="14" fill="#565E72" text-anchor="middle" >× 10⁻⁷</text>
+<text x="813" y="143" font-size="14" fill="#565E72" text-anchor="middle" >MiB / 调用</text>
+<text x="221.0" y="143" font-size="14" fill="#565E72" text-anchor="middle" >-4</text>
+<path d="M221.0 184 L221.0 627" stroke="#BDC1CD" stroke-width="1" fill="none" />
+<path d="M221.0 668 L221.0 797" stroke="#BDC1CD" stroke-width="1" fill="none" />
+<text x="269.57" y="143" font-size="14" fill="#565E72" text-anchor="middle" >-2</text>
+<path d="M269.57 184 L269.57 627" stroke="#BDC1CD" stroke-width="1" fill="none" />
+<path d="M269.57 668 L269.57 797" stroke="#BDC1CD" stroke-width="1" fill="none" />
+<text x="318.14" y="143" font-size="14" fill="#565E72" text-anchor="middle" >0</text>
+<path d="M318.14 184 L318.14 627" stroke="#565E72" stroke-width="1" fill="none" />
+<path d="M318.14 668 L318.14 797" stroke="#565E72" stroke-width="1" fill="none" />
+<text x="366.71" y="143" font-size="14" fill="#565E72" text-anchor="middle" >2</text>
+<path d="M366.71 184 L366.71 627" stroke="#BDC1CD" stroke-width="1" fill="none" />
+<path d="M366.71 668 L366.71 797" stroke="#BDC1CD" stroke-width="1" fill="none" />
+<text x="415.29" y="143" font-size="14" fill="#565E72" text-anchor="middle" >4</text>
+<path d="M415.29 184 L415.29 627" stroke="#BDC1CD" stroke-width="1" fill="none" />
+<path d="M415.29 668 L415.29 797" stroke="#BDC1CD" stroke-width="1" fill="none" />
+<text x="463.86" y="143" font-size="14" fill="#565E72" text-anchor="middle" >6</text>
+<path d="M463.86 184 L463.86 627" stroke="#BDC1CD" stroke-width="1" fill="none" />
+<path d="M463.86 668 L463.86 797" stroke="#BDC1CD" stroke-width="1" fill="none" />
+<text x="512.43" y="143" font-size="14" fill="#565E72" text-anchor="middle" >8</text>
+<path d="M512.43 184 L512.43 627" stroke="#BDC1CD" stroke-width="1" fill="none" />
+<path d="M512.43 668 L512.43 797" stroke="#BDC1CD" stroke-width="1" fill="none" />
+<text x="561.0" y="143" font-size="14" fill="#565E72" text-anchor="middle" >10</text>
+<path d="M561.0 184 L561.0 627" stroke="#BDC1CD" stroke-width="1" fill="none" />
+<path d="M561.0 668 L561.0 797" stroke="#BDC1CD" stroke-width="1" fill="none" />
+<text x="30" y="169" font-size="16" fill="#565E72" text-anchor="start" >1 ps 初筛</text>
+<text x="30" y="654" font-size="16" fill="#565E72" text-anchor="start" >3 ps 追加复测</text>
+<text x="30" y="209" font-size="16" fill="#242633" text-anchor="start" >查表拆循环</text>
+<path d="M317.7 204 L358.68 204" stroke="#242633" stroke-width="2" fill="none" />
+<circle cx="353.12" cy="204" r="4.7" fill="#242633"/>
+<text x="620" y="209" font-size="15" fill="#242633" text-anchor="end" >+1.4</text>
+<text x="675" y="209" font-size="16" fill="#242633" text-anchor="middle" >4.43</text>
+<text x="813" y="209" font-size="16" fill="#242633" text-anchor="middle" >19.92</text>
+<text x="30" y="254" font-size="16" fill="#242633" text-anchor="start" >普通 17 次</text>
+<path d="M235.36 249 L251.67 249" stroke="#242633" stroke-width="2" fill="none" />
+<circle cx="241.95" cy="249" r="4.7" fill="#242633"/>
+<text x="620" y="254" font-size="15" fill="#242633" text-anchor="end" >-3.1</text>
+<text x="675" y="254" font-size="16" fill="#242633" text-anchor="middle" >2.54</text>
+<text x="813" y="254" font-size="16" fill="#242633" text-anchor="middle" >120.54</text>
+<text x="30" y="299" font-size="16" fill="#242633" text-anchor="start" >变换 13 次单链</text>
+<path d="M272.29 294 L303.51 294" stroke="#242633" stroke-width="2" fill="none" />
+<circle cx="283.71" cy="294" r="4.7" fill="#242633"/>
+<text x="620" y="299" font-size="15" fill="#242633" text-anchor="end" >-1.4</text>
+<text x="675" y="299" font-size="16" fill="#242633" text-anchor="middle" >3.00</text>
+<text x="813" y="299" font-size="16" fill="#242633" text-anchor="middle" >109.46</text>
+<text x="30" y="344" font-size="16" fill="#242633" text-anchor="start" >变换 13 次双链</text>
+<path d="M273.65 339 L348.63 339" stroke="#242633" stroke-width="2" fill="none" />
+<circle cx="326.32" cy="339" r="4.7" fill="#242633"/>
+<text x="620" y="344" font-size="15" fill="#242633" text-anchor="end" >+0.3</text>
+<text x="675" y="344" font-size="16" fill="#242633" text-anchor="middle" >3.02</text>
+<text x="813" y="344" font-size="16" fill="#242633" text-anchor="middle" >129.36</text>
+<text x="30" y="389" font-size="16" fill="#242633" text-anchor="start" >5/5 有理式</text>
+<path d="M465.35 384 L493.61 384" stroke="#242633" stroke-width="2" fill="none" />
+<circle cx="482.26" cy="384" r="4.7" fill="#242633"/>
+<text x="620" y="389" font-size="15" fill="#242633" text-anchor="end" >+6.8</text>
+<text x="675" y="389" font-size="16" fill="#242633" text-anchor="middle" >3.10</text>
+<text x="813" y="389" font-size="16" fill="#242633" text-anchor="middle" >3.40</text>
+<text x="30" y="434" font-size="16" fill="#242633" text-anchor="start" >平方还原 11 次</text>
+<path d="M332.49 429 L376.12 429" stroke="#242633" stroke-width="2" fill="none" />
+<circle cx="355.77" cy="429" r="4.7" fill="#242633"/>
+<text x="620" y="434" font-size="15" fill="#242633" text-anchor="end" >+1.5</text>
+<text x="675" y="434" font-size="16" fill="#242633" text-anchor="middle" >3.07</text>
+<text x="813" y="434" font-size="16" fill="#242633" text-anchor="middle" >109.46</text>
+<text x="30" y="479" font-size="16" fill="#242633" text-anchor="start" >11 次拆循环</text>
+<path d="M349.42 474 L378.58 474" stroke="#242633" stroke-width="2" fill="none" />
+<circle cx="362.81" cy="474" r="4.7" fill="#242633"/>
+<text x="620" y="479" font-size="15" fill="#242633" text-anchor="end" >+1.8</text>
+<text x="675" y="479" font-size="16" fill="#242633" text-anchor="middle" >3.07</text>
+<text x="813" y="479" font-size="16" fill="#242633" text-anchor="middle" >34.40</text>
+<text x="30" y="524" font-size="16" fill="#242633" text-anchor="start" >降至 9 次</text>
+<path d="M384.88 519 L413.31 519" stroke="#242633" stroke-width="2" fill="none" />
+<circle cx="397.17" cy="519" r="4.7" fill="#242633"/>
+<text x="620" y="524" font-size="15" fill="#242633" text-anchor="end" >+3.3</text>
+<text x="675" y="524" font-size="16" fill="#242633" text-anchor="middle" >15.43</text>
+<text x="813" y="524" font-size="16" fill="#242633" text-anchor="middle" >18.77</text>
+<text x="30" y="569" font-size="16" fill="#242633" text-anchor="start" >力与势能都平方</text>
+<path d="M351.99 564 L384.08 564" stroke="#242633" stroke-width="2" fill="none" />
+<circle cx="365.77" cy="564" r="4.7" fill="#242633"/>
+<text x="620" y="569" font-size="15" fill="#242633" text-anchor="end" >+2.0</text>
+<text x="675" y="569" font-size="16" fill="#242633" text-anchor="middle" >3.07</text>
+<text x="813" y="569" font-size="16" fill="#242633" text-anchor="middle" >15.63</text>
+<text x="30" y="614" font-size="16" fill="#242633" text-anchor="start" >进一步压紧系数</text>
+<path d="M307.49 609 L336.41 609" stroke="#242633" stroke-width="2" fill="none" />
+<circle cx="321.8" cy="609" r="4.7" fill="#242633"/>
+<text x="620" y="614" font-size="15" fill="#242633" text-anchor="end" >+0.2</text>
+<text x="675" y="614" font-size="16" fill="#242633" text-anchor="middle" >3.07</text>
+<text x="813" y="614" font-size="16" fill="#242633" text-anchor="middle" >0.00</text>
+<text x="30" y="691" font-size="16" fill="#242633" text-anchor="start" >5/5 有理式</text>
+<path d="M471.34 686 L501.47 686" stroke="#242633" stroke-width="2" fill="none" />
+<circle cx="484.05" cy="686" r="4.7" fill="#242633"/>
+<text x="620" y="691" font-size="15" fill="#242633" text-anchor="end" >+6.8</text>
+<text x="675" y="691" font-size="16" fill="#242633" text-anchor="middle" >3.10</text>
+<text x="813" y="691" font-size="16" fill="#242633" text-anchor="middle" >3.40</text>
+<text x="30" y="736" font-size="16" fill="#242633" text-anchor="start" >联合多项式</text>
+<path d="M287.13 731 L363.37 731" stroke="#242633" stroke-width="2" fill="none" />
+<circle cx="345.43" cy="731" r="4.7" fill="#242633"/>
+<text x="620" y="736" font-size="15" fill="#242633" text-anchor="end" >+1.1</text>
+<text x="675" y="736" font-size="16" fill="#242633" text-anchor="middle" >3.07</text>
+<text x="813" y="736" font-size="16" fill="#242633" text-anchor="middle" >15.63</text>
+<text x="30" y="781" font-size="16" fill="#A6473B" text-anchor="start" >混合版</text>
+<path d="M469.55 776 L516.34 776" stroke="#A6473B" stroke-width="2" fill="none" />
+<circle cx="503.69" cy="776" r="4.7" fill="#A6473B"/>
+<text x="620" y="781" font-size="15" fill="#A6473B" text-anchor="end" >+7.6</text>
+<text x="675" y="781" font-size="16" fill="#A6473B" text-anchor="middle" >3.10</text>
+<text x="813" y="781" font-size="16" fill="#A6473B" text-anchor="middle" >0.007</text>
+<path d="M30 811 L870 811" stroke="#BDC1CD" stroke-width="1" fill="none" />
+<text x="30" y="841" font-size="15" fill="#565E72" text-anchor="start" >力误差取 100 帧对照的最大值。读取量只计 Ewald 力表和编译器标出的栈重读。</text>
+<text x="30" y="870" font-size="14" fill="#565E72" text-anchor="start" >来源为 2026-12-27 的 paired.csv、audit.csv 和 traffic.csv，Apple M2 Pro，四线程计时。</text>
+</g></svg>

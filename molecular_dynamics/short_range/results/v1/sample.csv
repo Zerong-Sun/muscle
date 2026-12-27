@@ -1,0 +1,12 @@
+thread,exclusive_symbol,samples
+1,gmx::CoulombCalculator,2839
+1,gmx::invsqrt,394
+1,gmx::lennardJonesInteractionsSigmaEpsilon,5
+1,gmx::nbnxmKernelSimd,7330
+1,gmx::reduceIncr4ReturnSum,4
+1,outside,2423
+2,gmx::CoulombCalculator,2831
+2,gmx::invsqrt,449
+2,gmx::nbnxmKernelSimd,7334
+2,gmx::reduceIncr4ReturnSum,7
+2,outside,2374

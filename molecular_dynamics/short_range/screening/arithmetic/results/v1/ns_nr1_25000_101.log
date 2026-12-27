@@ -1,0 +1,19 @@
+ns_nr1_25000_101 98.00067558302544
+       98.30 real       303.39 user        38.01 sys
+            95174656  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+                7499  page reclaims
+                  51  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                  32  voluntary context switches
+             5150975  involuntary context switches
+       3831701779489  instructions retired
+       1075486535789  cycles elapsed
+            76644952  peak memory footprint

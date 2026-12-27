@@ -1,0 +1,3 @@
+label,seed,steps,interval,threads,deterministic,openmm,loop_s,time_tool_real_s,time_tool_user_s,time_tool_sys_s,time_tool_rss_bytes,time_tool_footprint_bytes,time_tool_instructions,time_tool_cycles
+fixed,101,500000,250,4,True,b399af4725573963b46d6c1083fdcf7a37615857,3456.345519958064,200.99,11331.95,762.05,106692608,82936408,5028180631943,2286123257450
+ordered,101,500000,250,4,True,b399af4725573963b46d6c1083fdcf7a37615857,2426.4793918749783,129.37,7143.13,775.60,96698368,76448320,4048530375803,1322818283019

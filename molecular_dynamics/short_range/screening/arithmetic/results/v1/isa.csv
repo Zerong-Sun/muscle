@@ -1,0 +1,10 @@
+variant,periodic_type,rsqrt_estimates,refinements,lookup_loads,bytes_per_load,pairwise_adds
+ordered,1,1,2,4,16,6
+ordered,2,1,2,4,16,6
+ordered,3,1,2,4,16,6
+combo,1,1,2,4,8,3
+combo,2,1,2,4,8,3
+combo,3,1,2,4,8,3
+nr1,1,1,1,4,8,3
+nr1,2,1,1,4,8,3
+nr1,3,1,1,4,8,3

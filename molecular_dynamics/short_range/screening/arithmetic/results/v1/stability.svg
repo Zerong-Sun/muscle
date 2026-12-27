@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 760" role="img" aria-labelledby="title desc">
+<title id="title">能量变化和坐标分离</title><desc id="desc">上图将 1 ns 总能量每 25 ps 分箱求均值。下图给出单轮精化相对保序版的最小镜像位移，横轴为时间，纵轴为均方根位移。</desc>
+<rect width="860" height="760" fill="#F5F6F9"/>
+<g font-family="PingFang SC, Noto Sans CJK SC, sans-serif">
+<text x="30" y="44" fill="#242633" font-size="26" text-anchor="start" font-family="Songti SC, Noto Serif CJK SC, serif" font-weight="600">总能量相对各自初值的变化</text>
+<path d="M 34 77 L 59 77" stroke="#242633" stroke-width="3" fill="none"/>
+<text x="69" y="83" fill="#242633" font-size="16" text-anchor="start" >保序版与组合版重合</text>
+<path d="M 289 77 L 314 77" stroke="#A6473B" stroke-width="3" fill="none"/>
+<text x="324" y="83" fill="#A6473B" font-size="16" text-anchor="start" >单轮精化组合</text>
+<text x="823" y="83" fill="#565E72" font-size="15" text-anchor="end" >每 25 ps 取均值，kJ/mol</text>
+<path d="M 90 310.0 L 810 310.0" stroke="#BDC1CD" stroke-width="1" fill="none"/>
+<text x="76" y="315.0" fill="#565E72" font-size="14" text-anchor="end" >-1</text>
+<path d="M 90 278.1666666666667 L 810 278.1666666666667" stroke="#565E72" stroke-width="1" fill="none"/>
+<text x="76" y="283.1666666666667" fill="#565E72" font-size="14" text-anchor="end" >0</text>
+<path d="M 90 246.33333333333334 L 810 246.33333333333334" stroke="#BDC1CD" stroke-width="1" fill="none"/>
+<text x="76" y="251.33333333333334" fill="#565E72" font-size="14" text-anchor="end" >1</text>
+<path d="M 90 214.5 L 810 214.5" stroke="#BDC1CD" stroke-width="1" fill="none"/>
+<text x="76" y="219.5" fill="#565E72" font-size="14" text-anchor="end" >2</text>
+<path d="M 90 182.66666666666669 L 810 182.66666666666669" stroke="#BDC1CD" stroke-width="1" fill="none"/>
+<text x="76" y="187.66666666666669" fill="#565E72" font-size="14" text-anchor="end" >3</text>
+<path d="M 90 150.83333333333334 L 810 150.83333333333334" stroke="#BDC1CD" stroke-width="1" fill="none"/>
+<text x="76" y="155.83333333333334" fill="#565E72" font-size="14" text-anchor="end" >4</text>
+<path d="M 90 119.0 L 810 119.0" stroke="#BDC1CD" stroke-width="1" fill="none"/>
+<text x="76" y="124.0" fill="#565E72" font-size="14" text-anchor="end" >5</text>
+<text x="90.0" y="335" fill="#565E72" font-size="14" text-anchor="middle" >0</text>
+<text x="234.0" y="335" fill="#565E72" font-size="14" text-anchor="middle" >200</text>
+<text x="378.0" y="335" fill="#565E72" font-size="14" text-anchor="middle" >400</text>
+<text x="522.0" y="335" fill="#565E72" font-size="14" text-anchor="middle" >600</text>
+<text x="666.0" y="335" fill="#565E72" font-size="14" text-anchor="middle" >800</text>
+<text x="810.0" y="335" fill="#565E72" font-size="14" text-anchor="middle" >1000</text>
+<polyline points="99.00,206.05 117.00,203.30 135.00,202.68 153.00,207.73 171.00,191.19 189.00,183.52 207.00,208.37 225.00,198.01 243.00,196.96 261.00,186.86 279.00,165.75 297.00,186.59 315.00,186.24 333.00,187.74 351.00,197.38 369.00,176.88 387.00,177.55 405.00,229.87 423.00,182.75 441.00,211.32 459.00,205.84 477.00,233.69 495.00,227.77 513.00,223.57 531.00,214.83 549.00,191.88 567.00,196.00 585.00,186.89 603.00,200.82 621.00,187.97 639.00,191.37 657.00,188.93 675.00,194.42 693.00,149.40 711.00,189.76 729.00,186.15 747.00,186.48 765.00,169.93 783.00,192.87 801.00,183.42" stroke="#242633" stroke-width="2.5" fill="none" stroke-linejoin="round"/>
+<polyline points="99.00,231.09 117.00,201.68 135.00,190.01 153.00,220.37 171.00,195.90 189.00,195.09 207.00,211.98 225.00,196.01 243.00,208.98 261.00,252.43 279.00,242.61 297.00,237.67 315.00,252.73 333.00,284.05 351.00,286.63 369.00,252.73 387.00,223.62 405.00,235.91 423.00,195.43 441.00,189.30 459.00,159.36 477.00,211.57 495.00,212.23 513.00,217.07 531.00,190.57 549.00,170.44 567.00,212.83 585.00,222.96 603.00,216.54 621.00,229.21 639.00,196.64 657.00,256.40 675.00,267.00 693.00,274.95 711.00,243.89 729.00,248.78 747.00,245.85 765.00,241.43 783.00,258.62 801.00,218.35" stroke="#A6473B" stroke-width="2.5" fill="none" stroke-linejoin="round"/>
+<text x="450" y="359" fill="#565E72" font-size="15" text-anchor="middle" >模拟时间（ps）</text>
+<text x="30" y="407" fill="#242633" font-size="26" text-anchor="start" font-family="Songti SC, Noto Serif CJK SC, serif" font-weight="600">单轮精化相对于保序版的坐标偏差</text>
+<path d="M 34 441 L 59 441" stroke="#A6473B" stroke-width="3" fill="none"/>
+<text x="69" y="447" fill="#A6473B" font-size="16" text-anchor="start" >全部原子</text>
+<path d="M 206 441 L 231 441" stroke="#242633" stroke-width="3" fill="none"/>
+<text x="241" y="447" fill="#242633" font-size="16" text-anchor="start" >蛋白质 Cα</text>
+<text x="823" y="447" fill="#565E72" font-size="15" text-anchor="end" >最小镜像位移的均方根，nm</text>
+<path d="M 90 672 L 810 672" stroke="#BDC1CD" stroke-width="1" fill="none"/>
+<text x="76" y="677" fill="#565E72" font-size="14" text-anchor="end" >1e-10</text>
+<path d="M 90 632 L 810 632" stroke="#BDC1CD" stroke-width="1" fill="none"/>
+<text x="76" y="637" fill="#565E72" font-size="14" text-anchor="end" >1e-8</text>
+<path d="M 90 592 L 810 592" stroke="#BDC1CD" stroke-width="1" fill="none"/>
+<text x="76" y="597" fill="#565E72" font-size="14" text-anchor="end" >1e-6</text>
+<path d="M 90 552 L 810 552" stroke="#BDC1CD" stroke-width="1" fill="none"/>
+<text x="76" y="557" fill="#565E72" font-size="14" text-anchor="end" >1e-4</text>
+<path d="M 90 512 L 810 512" stroke="#BDC1CD" stroke-width="1" fill="none"/>
+<text x="76" y="517" fill="#565E72" font-size="14" text-anchor="end" >1e-2</text>
+<path d="M 90 472 L 810 472" stroke="#BDC1CD" stroke-width="1" fill="none"/>
+<text x="76" y="477" fill="#565E72" font-size="14" text-anchor="end" >1</text>
+<text x="90.0" y="696" fill="#565E72" font-size="14" text-anchor="middle" >0.001</text>
+<text x="270.0" y="696" fill="#565E72" font-size="14" text-anchor="middle" >0.01</text>
+<text x="450.0" y="696" fill="#565E72" font-size="14" text-anchor="middle" >0.1</text>
+<text x="630.0" y="696" fill="#565E72" font-size="14" text-anchor="middle" >1</text>
+<text x="810.0" y="696" fill="#565E72" font-size="14" text-anchor="middle" >10</text>
+<polyline points="144.19,633.46 198.37,623.91 270.00,610.89 324.19,602.18 378.37,594.78 450.00,585.21 504.19,572.61 535.88,556.57 558.37,544.69 575.81,530.12 630.00,494.30 661.70,486.54 684.19,483.83 701.63,482.23 715.88,481.05 727.93,480.02 738.37,479.21 747.58,478.58 755.81,477.96 763.27,477.46 770.07,477.03 776.32,476.62 782.12,476.29 787.51,475.95 792.56,475.67 797.30,475.41 801.76,475.10 805.99,474.82 810.00,474.56" stroke="#A6473B" stroke-width="2.5" fill="none" stroke-linejoin="round"/>
+<circle cx="144.19" cy="633.46" r="2.6" fill="#A6473B"/>
+<circle cx="198.37" cy="623.91" r="2.6" fill="#A6473B"/>
+<circle cx="270.00" cy="610.89" r="2.6" fill="#A6473B"/>
+<circle cx="324.19" cy="602.18" r="2.6" fill="#A6473B"/>
+<circle cx="378.37" cy="594.78" r="2.6" fill="#A6473B"/>
+<circle cx="450.00" cy="585.21" r="2.6" fill="#A6473B"/>
+<circle cx="504.19" cy="572.61" r="2.6" fill="#A6473B"/>
+<circle cx="535.88" cy="556.57" r="2.6" fill="#A6473B"/>
+<circle cx="558.37" cy="544.69" r="2.6" fill="#A6473B"/>
+<circle cx="575.81" cy="530.12" r="2.6" fill="#A6473B"/>
+<circle cx="630.00" cy="494.30" r="2.6" fill="#A6473B"/>
+<circle cx="661.70" cy="486.54" r="2.6" fill="#A6473B"/>
+<circle cx="684.19" cy="483.83" r="2.6" fill="#A6473B"/>
+<circle cx="701.63" cy="482.23" r="2.6" fill="#A6473B"/>
+<circle cx="715.88" cy="481.05" r="2.6" fill="#A6473B"/>
+<circle cx="727.93" cy="480.02" r="2.6" fill="#A6473B"/>
+<circle cx="738.37" cy="479.21" r="2.6" fill="#A6473B"/>
+<circle cx="747.58" cy="478.58" r="2.6" fill="#A6473B"/>
+<circle cx="755.81" cy="477.96" r="2.6" fill="#A6473B"/>
+<circle cx="763.27" cy="477.46" r="2.6" fill="#A6473B"/>
+<circle cx="770.07" cy="477.03" r="2.6" fill="#A6473B"/>
+<circle cx="776.32" cy="476.62" r="2.6" fill="#A6473B"/>
+<circle cx="782.12" cy="476.29" r="2.6" fill="#A6473B"/>
+<circle cx="787.51" cy="475.95" r="2.6" fill="#A6473B"/>
+<circle cx="792.56" cy="475.67" r="2.6" fill="#A6473B"/>
+<circle cx="797.30" cy="475.41" r="2.6" fill="#A6473B"/>
+<circle cx="801.76" cy="475.10" r="2.6" fill="#A6473B"/>
+<circle cx="805.99" cy="474.82" r="2.6" fill="#A6473B"/>
+<circle cx="810.00" cy="474.56" r="2.6" fill="#A6473B"/>
+<polyline points="144.19,654.60 198.37,642.31 270.00,627.18 324.19,618.05 378.37,609.96 450.00,600.94 504.19,593.72 535.88,584.92 558.37,573.09 575.81,564.02 630.00,514.26 661.70,499.27 684.19,499.13 701.63,496.63 715.88,495.64 727.93,495.91 738.37,492.12 747.58,490.70 755.81,490.29 763.27,490.15 770.07,489.14 776.32,488.65 782.12,488.43 787.51,487.49 792.56,487.73 797.30,486.50 801.76,485.39 805.99,484.84 810.00,484.31" stroke="#242633" stroke-width="2.5" fill="none" stroke-linejoin="round"/>
+<circle cx="144.19" cy="654.60" r="2.6" fill="#242633"/>
+<circle cx="198.37" cy="642.31" r="2.6" fill="#242633"/>
+<circle cx="270.00" cy="627.18" r="2.6" fill="#242633"/>
+<circle cx="324.19" cy="618.05" r="2.6" fill="#242633"/>
+<circle cx="378.37" cy="609.96" r="2.6" fill="#242633"/>
+<circle cx="450.00" cy="600.94" r="2.6" fill="#242633"/>
+<circle cx="504.19" cy="593.72" r="2.6" fill="#242633"/>
+<circle cx="535.88" cy="584.92" r="2.6" fill="#242633"/>
+<circle cx="558.37" cy="573.09" r="2.6" fill="#242633"/>
+<circle cx="575.81" cy="564.02" r="2.6" fill="#242633"/>
+<circle cx="630.00" cy="514.26" r="2.6" fill="#242633"/>
+<circle cx="661.70" cy="499.27" r="2.6" fill="#242633"/>
+<circle cx="684.19" cy="499.13" r="2.6" fill="#242633"/>
+<circle cx="701.63" cy="496.63" r="2.6" fill="#242633"/>
+<circle cx="715.88" cy="495.64" r="2.6" fill="#242633"/>
+<circle cx="727.93" cy="495.91" r="2.6" fill="#242633"/>
+<circle cx="738.37" cy="492.12" r="2.6" fill="#242633"/>
+<circle cx="747.58" cy="490.70" r="2.6" fill="#242633"/>
+<circle cx="755.81" cy="490.29" r="2.6" fill="#242633"/>
+<circle cx="763.27" cy="490.15" r="2.6" fill="#242633"/>
+<circle cx="770.07" cy="489.14" r="2.6" fill="#242633"/>
+<circle cx="776.32" cy="488.65" r="2.6" fill="#242633"/>
+<circle cx="782.12" cy="488.43" r="2.6" fill="#242633"/>
+<circle cx="787.51" cy="487.49" r="2.6" fill="#242633"/>
+<circle cx="792.56" cy="487.73" r="2.6" fill="#242633"/>
+<circle cx="797.30" cy="486.50" r="2.6" fill="#242633"/>
+<circle cx="801.76" cy="485.39" r="2.6" fill="#242633"/>
+<circle cx="805.99" cy="484.84" r="2.6" fill="#242633"/>
+<circle cx="810.00" cy="484.31" r="2.6" fill="#242633"/>
+<text x="450" y="718" fill="#565E72" font-size="15" text-anchor="middle" >模拟时间（ps），双对数坐标</text>
+<text x="30" y="744" fill="#565E72" font-size="14" text-anchor="start" >来源为 2026-12-27 的 1 ns 记录和前 10 ps 重跑。组合版位移差为零，未画入对数坐标。</text>
+</g></svg>

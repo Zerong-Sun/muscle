@@ -1,0 +1,51 @@
+   dt                             = 0.002
+   nsteps                         = 5000
+   nstcomm                        = 100
+   nstlist                        = 1
+   verlet-buffer-tolerance        = 0.001
+   rlist                          = 1
+   fourierspacing                 = 0.12
+   fourier-nx                     = 42
+   fourier-ny                     = 40
+   fourier-nz                     = 36
+   pme-order                      = 4
+   lincs-order                    = 6
+   lincs-iter                     = 2
+   lincs-warnangle                = 30
+
+      R E A L   C Y C L E   A N D   T I M E   A C C O U N T I N G
+
+On 1 MPI rank, each using 2 OpenMP threads
+
+ Activity:              Num   Num      Call    Wall time         Giga-Cycles
+                        Ranks Threads  Count      (s)         total sum    %
+--------------------------------------------------------------------------------
+ Domain decomp.            1    2       5001       4.379          0.210   6.1
+ Neighbor search           1    2       5001      25.520          1.225  35.8
+ Force                     1    2       5001      37.384          1.794  52.5
+ PME mesh                  1    2       5001       3.208          0.154   4.5
+ NB X/F buffer ops.        1    2      10002       0.215          0.010   0.3
+ Update                    1    2       5001       0.136          0.007   0.2
+ Constraints               1    2       5003       0.401          0.019   0.6
+ Kinetic energy            1    2        201       0.008          0.000   0.0
+--------------------------------------------------------------------------------
+ Total                                            71.232          3.419 100.0
+--------------------------------------------------------------------------------
+ Breakdown of PME mesh activities
+--------------------------------------------------------------------------------
+ PME spread                1    2       5001       0.981          0.047   1.4
+ PME gather                1    2       5001       0.714          0.034   1.0
+ PME 3D-FFT                1    2      10002       1.277          0.061   1.8
+ PME solve Elec            1    2       5001       0.210          0.010   0.3
+--------------------------------------------------------------------------------
+
+NOTE: 6 % of the run time was spent in domain decomposition,
+      36 % of the run time was spent in pair search,
+      you might want to increase nstlist (this has no effect on accuracy)
+
+               Core t (s)   Wall t (s)        (%)
+       Time:      142.463       71.232      200.0
+                 (ns/day)    (hour/ns)
+Performance:       12.132        1.978
+Finished mdrun on rank 0 Sun Dec 27 00:02:27 2026
+

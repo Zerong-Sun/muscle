@@ -1,0 +1,19 @@
+{'seed': 101, 'steps': 500000, 'interval': 250, 'loop_s': 1308.918467459036, 'init_s': 0.26068629091605544, 'openmm': 'b399af4725573963b46d6c1083fdcf7a37615857', 'version': '8.6.1', 'props': {'DeviceIndex': '0', 'DeviceName': 'Apple M2 Pro', 'OpenCLPlatformIndex': '0', 'OpenCLPlatformName': 'Apple', 'Precision': 'single', 'UseCpuPme': 'false', 'DisablePmeStream': 'false'}, 'variant': 'wg128-narrow-dual-wide'}
+     1309.29 real        90.12 user        65.03 sys
+           103399424  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               10586  page reclaims
+                  41  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   1  messages sent
+                   0  messages received
+                   0  signals received
+                  69  voluntary context switches
+             5420189  involuntary context switches
+        979640468412  instructions retired
+        446994812461  cycles elapsed
+            75514600  peak memory footprint

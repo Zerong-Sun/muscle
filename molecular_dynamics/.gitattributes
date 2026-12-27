@@ -1,0 +1,4 @@
+# Keep the small, checksummed benchmark fixtures usable in a plain Git checkout.
+**/results/**/*.npz -filter -diff -merge -text
+**/results/**/*.zip -filter -diff -merge -text
+**/results/**/*.gz  -filter -diff -merge -text

@@ -1,0 +1,48 @@
+   dt                             = 0.002
+   nsteps                         = 5000
+   nstcomm                        = 100
+   nstlist                        = 10
+   verlet-buffer-tolerance        = -1
+   rlist                          = 1.15
+   fourierspacing                 = 0.12
+   fourier-nx                     = 42
+   fourier-ny                     = 40
+   fourier-nz                     = 36
+   pme-order                      = 4
+   lincs-order                    = 6
+   lincs-iter                     = 2
+   lincs-warnangle                = 30
+
+      R E A L   C Y C L E   A N D   T I M E   A C C O U N T I N G
+
+On 1 MPI rank, each using 2 OpenMP threads
+
+ Activity:              Num   Num      Call    Wall time         Giga-Cycles
+                        Ranks Threads  Count      (s)         total sum    %
+--------------------------------------------------------------------------------
+ Domain decomp.            1    2        501       0.448          0.022   0.8
+ Neighbor search           1    2        501       3.075          0.148   5.3
+ Force                     1    2       5001      50.755          2.436  87.1
+ PME mesh                  1    2       5001       3.156          0.151   5.4
+ NB X/F buffer ops.        1    2      10002       0.264          0.013   0.5
+ Update                    1    2       5001       0.132          0.006   0.2
+ Constraints               1    2       5003       0.392          0.019   0.7
+ Kinetic energy            1    2        201       0.008          0.000   0.0
+ Rest                                              0.019          0.001   0.0
+--------------------------------------------------------------------------------
+ Total                                            58.249          2.796 100.0
+--------------------------------------------------------------------------------
+ Breakdown of PME mesh activities
+--------------------------------------------------------------------------------
+ PME spread                1    2       5001       0.961          0.046   1.6
+ PME gather                1    2       5001       0.715          0.034   1.2
+ PME 3D-FFT                1    2      10002       1.252          0.060   2.1
+ PME solve Elec            1    2       5001       0.204          0.010   0.4
+--------------------------------------------------------------------------------
+
+               Core t (s)   Wall t (s)        (%)
+       Time:      116.498       58.249      200.0
+                 (ns/day)    (hour/ns)
+Performance:       14.836        1.618
+Finished mdrun on rank 0 Sun Dec 27 00:04:34 2026
+

@@ -1,0 +1,19 @@
+ns_combo_101 1968.8611248331144
+     1969.19 real      6305.99 user       682.64 sys
+            95780864  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               10379  page reclaims
+                  41  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   5  voluntary context switches
+           100279351  involuntary context switches
+      77480257482353  instructions retired
+      22204480832894  cycles elapsed
+            75858472  peak memory footprint

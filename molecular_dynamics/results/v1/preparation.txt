@@ -1,0 +1,10 @@
+em.log
+Steepest Descents converged to Fmax < 500 in 1413 steps
+Potential Energy  = -1.3339511e+05
+Maximum force     =  4.8258896e+02 on atom 40
+Norm of force     =  2.1360976e+01
+warm.log
+   dt                             = 0.002
+   nsteps                         = 2500
+       Time:       41.755       20.878      200.0
+Performance:       20.700        1.159

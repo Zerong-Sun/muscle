@@ -1,0 +1,43 @@
+;
+;	File 'topol.top' was generated
+;	At date: Sat Dec 26 23:49:25 2026
+;
+;	This is a standalone topology file
+;
+;	Created by:
+;	                :-) GROMACS - gmx pdb2gmx, 2025.1-Homebrew (-:
+;	
+;	Command line:
+;	  gmx pdb2gmx -f split.pdb -o start.gro -p topol.top -ff amber99sb -water tip3p -ignh
+;	Force field was read from the standard GROMACS share directory.
+;
+
+; Include forcefield parameters
+#include "amber99sb.ff/forcefield.itp"
+
+; Include chain topologies
+#include "topol_Protein.itp"
+#include "topol_Other2.itp"
+
+; Include water topology
+#include "amber99sb.ff/tip3p.itp"
+
+#ifdef POSRES_WATER
+; Position restraint for each water oxygen
+[ position_restraints ]
+;  i funct       fcx        fcy        fcz
+   1    1       1000       1000       1000
+#endif
+
+; Include topology for ions
+#include "amber99sb.ff/ions.itp"
+
+[ system ]
+; Name
+Villin N68H in explicit water
+
+[ molecules ]
+; Compound        #mols
+Protein             1
+Other2              1
+SOL              2761

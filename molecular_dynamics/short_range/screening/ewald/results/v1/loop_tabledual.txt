@@ -1,0 +1,86 @@
+LBB20_19:                               ;   Parent Loop BB20_10 Depth=1
+                                        ; =>  This Inner Loop Header: Depth=2
+	ldp	q25, q19, [x4]
+	ldp	q26, q27, [x4, #-32]
+	ldr	q28, [x4, #32]
+	frsqrte.4s	v20, v19
+	fmul.4s	v29, v19, v20
+	frsqrts.4s	v29, v29, v20
+	ldrsw	x5, [x3], #4
+	fmul.4s	v20, v20, v29
+	fmul.4s	v29, v19, v20
+	frsqrts.4s	v29, v29, v20
+	ldr	x6, [x24, #376]
+	add	x6, x6, x5, lsl #3
+	fmul.4s	v29, v20, v29
+	ld1r.4s	{ v20 }, [x6], #4
+	ldr	s30, [x6]
+	fadd.4s	v20, v0, v20
+	fmul.4s	v19, v19, v29
+	fmul.4s	v20, v29, v20
+	dup.4s	v31, v30[0]
+	ldr	x6, [x24, #360]
+	add	x6, x6, x5, lsl #4
+	fmul.4s	v20, v20, v20
+	ldr	s8, [x6, #12]
+	ldr	s9, [x24, #308]
+	fmul.4s	v19, v19, v9[0]
+	frintm.4s	v9, v19
+	fmin.4s	v9, v9, v16
+	fmul.4s	v10, v20, v20
+	fcvtzs.4s	v11, v9
+	ldr	x6, [x24, #232]
+	mov.s	w7, v11[1]
+	mov.s	w25, v11[2]
+	mov.s	w26, v11[3]
+	fmov	w27, s11
+	sbfiz	x27, x27, #2, #32
+	ldr	d11, [x6, x27]
+	fmul.4s	v20, v20, v10
+	fmul.4s	v30, v1, v30[0]
+	fmul.4s	v30, v30, v20
+	sbfiz	x7, x7, #2, #32
+	ldr	d10, [x6, x7]
+	fmul.4s	v20, v20, v23
+	fadd.4s	v20, v20, v24
+	fmul.4s	v20, v30, v20
+	sbfiz	x7, x25, #2, #32
+	ldr	d30, [x6, x7]
+	fcmeq.4s	v31, v31, #0.0
+	fmul.4s	v8, v6, v8[0]
+	fmul.4s	v8, v29, v8
+	sbfiz	x7, x26, #2, #32
+	mov.d	v11[1], v10[0]
+	ldr	d10, [x6, x7]
+	mov.d	v30[1], v10[0]
+	uzp1.4s	v10, v11, v30
+	uzp2.4s	v30, v11, v30
+	fsub.4s	v19, v19, v9
+	fmul.4s	v9, v19, v10
+	fsub.4s	v9, v10, v9
+	fmul.4s	v19, v19, v30
+	fadd.4s	v19, v19, v9
+	bic.16b	v20, v20, v31
+	fmul.4s	v19, v8, v19
+	fadd.4s	v19, v20, v19
+	fmul.4s	v20, v29, v29
+	fmul.4s	v19, v20, v19
+	and.16b	v19, v28, v19
+	lsl	x5, x5, #2
+	fmul.4s	v20, v26, v19
+	fmul.4s	v26, v27, v19
+	fmul.4s	v19, v25, v19
+	fadd.4s	v18, v18, v20
+	sxtw	x5, w5
+	fadd.4s	v7, v7, v26
+	lsl	x5, x5, #2
+	faddp.4s	v20, v20, v26
+	faddp.4s	v25, v19, v12
+	ldr	q26, [x19, x5]
+	fadd.4s	v17, v17, v19
+	faddp.4s	v19, v20, v25
+	fsub.4s	v19, v26, v19
+	str	q19, [x19, x5]
+	add	x4, x4, #80
+	subs	x2, x2, #1
+	b.ne	LBB20_19

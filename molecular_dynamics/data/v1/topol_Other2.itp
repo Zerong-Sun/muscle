@@ -1,0 +1,30 @@
+;
+;	File 'topol_Other2.itp' was generated
+;	At date: Sat Dec 26 23:49:25 2026
+;
+;	This is a include topology file
+;
+;	Created by:
+;	                :-) GROMACS - gmx pdb2gmx, 2025.1-Homebrew (-:
+;	
+;	Command line:
+;	  gmx pdb2gmx -f split.pdb -o start.gro -p topol.top -ff amber99sb -water tip3p -ignh
+;	Force field was read from the standard GROMACS share directory.
+;
+
+[ moleculetype ]
+; Name            nrexcl
+Other2              3
+
+[ atoms ]
+;   nr       type  resnr residue  atom   cgnr     charge       mass  typeB    chargeB      massB
+; residue  36 Cl  rtp CL   q -1.0
+     1         Cl     36     Cl     Cl      1         -1      35.45   ; qtot -1
+; residue  37 Cl  rtp CL   q -1.0
+     2         Cl     37     Cl     Cl      2         -1      35.45   ; qtot -2
+
+; Include Position restraint file
+#ifdef POSRES
+#include "posre_Other2.itp"
+#endif
+

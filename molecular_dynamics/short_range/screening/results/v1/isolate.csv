@@ -1,0 +1,4 @@
+reference,variant,frames,max_relative,max_force_component,max_energy_abs
+strict,dual,100,0.0,0.0,0.0
+strict,shells,100,6.581562245697399e-08,0.000732421875,0.000873565673828125
+shells,allbins,100,0.0,0.0,0.0

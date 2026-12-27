@@ -1,0 +1,11 @@
+{
+  "deterministic": true,
+  "variant": "plain",
+  "seed": 101,
+  "threads": 4,
+  "steps": 1000,
+  "interval": 250,
+  "loop_s": 5.983218417037278,
+  "init_s": 0.8213933331426233,
+  "openmm": "b399af4725573963b46d6c1083fdcf7a37615857"
+}

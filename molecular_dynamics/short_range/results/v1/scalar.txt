@@ -1,0 +1,12 @@
+Using plain-C-4x4 4x4 nonbonded short-range kernels
+Using Lorentz-Berthelot Lennard-Jones combination rule
+ NB=Group-cutoff nonbonded kernels    NxN=N-by-N cluster Verlet kernels
+ Computing:                               M-Number         M-Flops  % Flops
+ NxN Ewald Elec. + LJ [F]               962.524616       63526.625    48.1
+ NxN Ewald Elec. + LJ [V&F]              21.590728        2310.208     1.7
+ NxN Ewald Elec. [F]                    835.935704       50992.078    38.6
+ NxN Ewald Elec. [V&F]                   18.770184        1576.695     1.2
+ Neighbor search           1    2         51       0.273          0.013   3.1
+ Force                     1    2        501       8.055          0.387  91.1
+ PME mesh                  1    2        501       0.325          0.016   3.7
+       Time:       17.682        8.841      200.0

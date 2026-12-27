@@ -1,0 +1,19 @@
+{
+  "seed": 101,
+  "steps": 25000,
+  "interval": 250,
+  "loop_s": 68.13467970816419,
+  "init_s": 0.3244495829567313,
+  "openmm": "b399af4725573963b46d6c1083fdcf7a37615857",
+  "version": "8.6.1",
+  "props": {
+    "DeviceIndex": "0",
+    "DeviceName": "Apple M2 Pro",
+    "OpenCLPlatformIndex": "0",
+    "OpenCLPlatformName": "Apple",
+    "Precision": "single",
+    "UseCpuPme": "false",
+    "DisablePmeStream": "false"
+  },
+  "variant": "center-residual"
+}

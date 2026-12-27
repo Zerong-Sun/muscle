@@ -1,0 +1,19 @@
+ns_dual_101 2508.4000275
+     2508.75 real      6746.25 user       786.70 sys
+            94781440  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+                9332  page reclaims
+                  44  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                  38  voluntary context switches
+           105514606  involuntary context switches
+      78118991041389  instructions retired
+      23272035228291  cycles elapsed
+            77300264  peak memory footprint

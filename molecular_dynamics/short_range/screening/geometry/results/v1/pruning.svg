@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 447" role="img" aria-labelledby="title desc">
+<title id="title">预裁剪减少的距离判断与端到端耗时变化</title>
+<desc id="desc">五种几何预裁剪方案均减少完整三维距离计算，进程耗时仅小幅变化。两图使用不同刻度，右图标出配对节省的四分位区间。</desc>
+<rect width="940" height="447" fill="#F5F6F9"/>
+<style>text{font-family:'PingFang SC','Noto Sans CJK SC',sans-serif;font-size:15px;fill:#242633}.axis{fill:#565E72;font-size:14px}.h{font:600 25px 'Songti SC',serif}.s{font-weight:600;font-size:17px}</style>
+<text x="32" y="43" class="h">跳过的候选组越多，端到端收益未必越大</text>
+<text x="32" y="75" class="axis">左图按 1,006 次力调用统计。右图是独立 1 ps 计时的 8 轮配对降幅，正值表示更快。</text>
+<text x="195" y="122" class="s">力循环跳过的候选组（%）</text><text x="568" y="122" class="s">进程耗时降幅（%）</text>
+<path d="M195 145v206" stroke="#565E72" stroke-width="1.2"/><text class="axis" x="195" y="374" text-anchor="middle">0</text>
+<path d="M250 145v206" stroke="#BDC1CD" stroke-width="0.65"/><text class="axis" x="250" y="374" text-anchor="middle">5</text>
+<path d="M305 145v206" stroke="#BDC1CD" stroke-width="0.65"/><text class="axis" x="305" y="374" text-anchor="middle">10</text>
+<path d="M360 145v206" stroke="#BDC1CD" stroke-width="0.65"/><text class="axis" x="360" y="374" text-anchor="middle">15</text>
+<path d="M415 145v206" stroke="#BDC1CD" stroke-width="0.65"/><text class="axis" x="415" y="374" text-anchor="middle">20</text>
+<path d="M578 145v206" stroke="#BDC1CD" stroke-width="0.65"/><text class="axis" x="578" y="374" text-anchor="middle">-5</text>
+<path d="M611 145v206" stroke="#BDC1CD" stroke-width="0.65"/><text class="axis" x="611" y="374" text-anchor="middle">-4</text>
+<path d="M644 145v206" stroke="#BDC1CD" stroke-width="0.65"/><text class="axis" x="644" y="374" text-anchor="middle">-3</text>
+<path d="M677 145v206" stroke="#BDC1CD" stroke-width="0.65"/><text class="axis" x="677" y="374" text-anchor="middle">-2</text>
+<path d="M710 145v206" stroke="#BDC1CD" stroke-width="0.65"/><text class="axis" x="710" y="374" text-anchor="middle">-1</text>
+<path d="M743 145v206" stroke="#565E72" stroke-width="1.2"/><text class="axis" x="743" y="374" text-anchor="middle">0</text>
+<path d="M776 145v206" stroke="#BDC1CD" stroke-width="0.65"/><text class="axis" x="776" y="374" text-anchor="middle">1</text>
+<path d="M809 145v206" stroke="#BDC1CD" stroke-width="0.65"/><text class="axis" x="809" y="374" text-anchor="middle">2</text>
+<path d="M842 145v206" stroke="#BDC1CD" stroke-width="0.65"/><text class="axis" x="842" y="374" text-anchor="middle">3</text>
+<text x="32" y="170">分批压紧</text>
+<path d="M195 165h229.51" stroke="#A6473B" stroke-width="13"/>
+<text x="435.5" y="170">20.86</text>
+<path d="M783.62 165H810.00" stroke="#A6473B" stroke-width="2.2"/>
+<circle cx="795.15" cy="165" r="5" fill="#A6473B"/>
+<text x="898" y="170" text-anchor="end">+1.58</text>
+<text x="32" y="211">窄步长缓存</text>
+<path d="M195 206h202.19" stroke="#565E72" stroke-width="13"/>
+<text x="408.2" y="211">18.38</text>
+<path d="M708.12 206H762.16" stroke="#565E72" stroke-width="2.2"/>
+<circle cx="739.50" cy="206" r="5" fill="#565E72"/>
+<text x="898" y="211" text-anchor="end">-0.11</text>
+<text x="32" y="252">复用建表，分批</text>
+<path d="M195 247h187.09" stroke="#565E72" stroke-width="13"/>
+<text x="393.1" y="252">17.01</text>
+<path d="M610.98 247H792.84" stroke="#565E72" stroke-width="2.2"/>
+<circle cx="777.94" cy="247" r="5" fill="#565E72"/>
+<text x="898" y="252" text-anchor="end">+1.06</text>
+<text x="32" y="293">宽步长缓存</text>
+<path d="M195 288h174.72" stroke="#565E72" stroke-width="13"/>
+<text x="380.7" y="293">15.88</text>
+<path d="M760.53 288H789.62" stroke="#565E72" stroke-width="2.2"/>
+<circle cx="769.90" cy="288" r="5" fill="#565E72"/>
+<text x="898" y="293" text-anchor="end">+0.82</text>
+<text x="32" y="334">复用建表，缓存</text>
+<path d="M195 329h142.47" stroke="#565E72" stroke-width="13"/>
+<text x="348.5" y="334">12.95</text>
+<path d="M731.01 329H780.53" stroke="#565E72" stroke-width="2.2"/>
+<circle cx="759.46" cy="329" r="5" fill="#565E72"/>
+<text x="898" y="334" text-anchor="end">+0.50</text>
+<path d="M32 395h872" stroke="#BDC1CD"/>
+<text x="32" y="425" class="axis">左图未扣除建表新增的距离计算。右图圆点为中位数，横线为四分位区间。两幅图刻度不同。</text></svg>

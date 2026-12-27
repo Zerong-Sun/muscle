@@ -1,0 +1,81 @@
+frintm.4s	v10, v19
+	fmin.4s	v10, v10, v16
+	fcvtzs.4s	v11, v10
+	ldr	x6, [x24, #232]
+	mov.s	w7, v11[1]
+	mov.s	w25, v11[2]
+	mov.s	w26, v11[3]
+	fmov	w27, s11
+	sbfiz	x27, x27, #2, #32
+	ldr	d11, [x6, x27]
+	sbfiz	x7, x7, #2, #32
+	ldr	d12, [x6, x7]
+	fmul.4s	v8, v8, v23
+	fadd.4s	v8, v8, v24
+	fmul.4s	v8, v9, v8
+	mov.d	v11[1], v12[0]
+	sbfiz	x7, x25, #2, #32
+	ldr	d9, [x6, x7]
+	bic.16b	v31, v8, v31
+	sbfiz	x7, x26, #2, #32
+	ldr	d8, [x6, x7]
+	mov.d	v9[1], v8[0]
+	lsl	w5, w5, #2
+	uzp1.4s	v8, v11, v9
+	uzp2.4s	v9, v11, v9
+	fsub.4s	v19, v19, v10
+	fmul.4s	v10, v19, v8
+	fsub.4s	v8, v8, v10
+	fmul.4s	v19, v19, v9
+	fadd.4s	v19, v19, v8
+	fmul.4s	v19, v30, v19
+	fadd.4s	v19, v31, v19
+	fmul.4s	v29, v29, v29
+	fmul.4s	v19, v29, v19
+	and.16b	v19, v28, v19
+	fmul.4s	v25, v25, v19
+	fmul.4s	v26, v26, v19
+	fmul.4s	v19, v27, v19
+	fadd.4s	v18, v18, v25
+	fadd.4s	v7, v7, v26
+	fadd.4s	v17, v17, v19
+	sbfiz	x5, x5, #2, #32
+	faddp.4s	v25, v25, v26
+	movi.2d	v26, #0000000000000000
+	faddp.4s	v19, v19, v26
+	ldr	q26, [x19, x5]
+	faddp.4s	v19, v25, v19
+	fsub.4s	v19, v26, v19
+	str	q19, [x19, x5]
+	add	x4, x4, #80
+	subs	x2, x2, #1
+	b.eq	LBB20_9
+LBB20_16:                               ;   Parent Loop BB20_10 Depth=1
+                                        ; =>  This Inner Loop Header: Depth=2
+	ldp	q25, q26, [x4, #-32]
+	ldp	q27, q30, [x4]
+	ldrsw	x5, [x3], #4
+	ldr	q28, [x4, #32]
+	frsqrte.4s	v29, v30
+	fmul.4s	v31, v30, v29
+	frsqrts.4s	v31, v31, v29
+	fmul.4s	v29, v29, v31
+	fmul.4s	v31, v30, v29
+	frsqrts.4s	v31, v31, v29
+	ldr	x6, [x24, #376]
+	add	x6, x6, x5, lsl #3
+	ld1r.4s	{ v8 }, [x6], #4
+	fmul.4s	v29, v29, v31
+	fmul.4s	v10, v30, v29
+	ldr	s30, [x6]
+	fadd.4s	v31, v0, v8
+	fmul.4s	v31, v29, v31
+	fmul.4s	v31, v31, v31
+	fmul.4s	v8, v31, v31
+	fmul.4s	v8, v31, v8
+	dup.4s	v31, v30[0]
+	fmul.4s	v30, v1, v30[0]
+	fmul.4s	v9, v30, v8
+	fcmeq.4s	v31, v31, #0.0
+	ldr	x6, [x24, #360]
+	add	x6, x6, x5, lsl #4

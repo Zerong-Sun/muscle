@@ -1,0 +1,3 @@
+version,samples,v2,early,executed_late,late_hits,optimistic_saved,optimistic_pct
+tierfuse,256,2170261,2169608,60925,0,653,0.030089
+tierfusel,256,2170261,2169414,169833,4,847,0.039028

@@ -1,0 +1,19 @@
+ns_scratch_101 2310.2614360000007
+     2310.56 real      7054.66 user       747.34 sys
+            97140736  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+                7530  page reclaims
+                  41  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   3  voluntary context switches
+           106613902  involuntary context switches
+      77524502508592  instructions retired
+      24627745829855  cycles elapsed
+            76546624  peak memory footprint

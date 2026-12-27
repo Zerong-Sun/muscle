@@ -1,0 +1,12 @@
+Using SIMD4xM 4x4 nonbonded short-range kernels
+Using Lorentz-Berthelot Lennard-Jones combination rule
+ NB=Group-cutoff nonbonded kernels    NxN=N-by-N cluster Verlet kernels
+ Computing:                               M-Number         M-Flops  % Flops
+ NxN QSTab Elec. + LJ [F]               961.836648       39435.303    47.2
+ NxN QSTab Elec. + LJ [V&F]              21.574760        1272.911     1.5
+ NxN QSTab Elec. [F]                    836.095128       28427.234    34.0
+ NxN QSTab Elec. [V&F]                   18.781320         770.034     0.9
+ Neighbor search           1    2         51       0.266          0.013   5.3
+ Force                     1    2        501       4.257          0.204  85.4
+ PME mesh                  1    2        501       0.324          0.016   6.5
+       Time:        9.968        4.984      200.0

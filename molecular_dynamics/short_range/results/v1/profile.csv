@@ -1,0 +1,7 @@
+symbol,count,pct_of_all,pct_of_kernel
+gmx::CoulombCalculator,5670,21.8161,26.7541
+gmx::invsqrt,843,3.2436,3.9777
+gmx::lennardJonesInteractionsSigmaEpsilon,5,0.0192,0.0236
+gmx::nbnxmKernelSimd,14664,56.4217,69.1927
+gmx::reduceIncr4ReturnSum,11,0.0423,0.0519
+outside,4797,18.4571,

@@ -1,0 +1,3 @@
+bits,rounds,median_us_list,min_us_list,max_us_list,amortized_us_step
+2,8,3276.459,980.75,6205.54,468.0655714285714
+4,8,14396.79,8392.212,18920.195,2056.684285714286

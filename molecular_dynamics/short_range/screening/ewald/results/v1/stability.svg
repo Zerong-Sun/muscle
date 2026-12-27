@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 719" role="img" aria-labelledby="title desc">
+<title id="title">1 ns 能量变化与同轨迹势能差</title><desc id="desc">上图为每 25 ps 的分组均值，下图为两种势能近似在相同坐标下的差值。</desc>
+<rect width="900" height="719" fill="#F5F6F9"/>
+<g font-family="PingFang SC, Noto Sans CJK SC, sans-serif">
+<text x="30" y="46" font-size="26" fill="#242633" text-anchor="start" font-family="Songti SC, Noto Serif CJK SC, serif" font-weight="600">1 ns 能量变化与同轨迹势能差</text>
+<path d="M30 82 L58 82" stroke="#242633" stroke-width="2.4" fill="none" />
+<text x="68" y="88" font-size="16" fill="#242633" text-anchor="start" >保序查表</text>
+<path d="M181 82 L209 82" stroke="#565E72" stroke-width="2.4" fill="none" stroke-dasharray="6 4"/>
+<text x="219" y="88" font-size="16" fill="#565E72" text-anchor="start" >9 次版</text>
+<path d="M332 82 L360 82" stroke="#242633" stroke-width="2.4" fill="none" stroke-dasharray="2 3"/>
+<text x="370" y="88" font-size="16" fill="#242633" text-anchor="start" >11 次联合版</text>
+<path d="M483 82 L511 82" stroke="#A6473B" stroke-width="2.4" fill="none" />
+<text x="521" y="88" font-size="16" fill="#A6473B" text-anchor="start" >混合版</text>
+<text x="862" y="88" font-size="15" fill="#565E72" text-anchor="end" >相对各自初值，kJ/mol</text>
+<path d="M102 325.0 L843 325.0" stroke="#BDC1CD" stroke-width="1" fill="none" />
+<text x="89" y="330.0" font-size="14" fill="#565E72" text-anchor="end" >0</text>
+<path d="M102 284.0 L843 284.0" stroke="#BDC1CD" stroke-width="1" fill="none" />
+<text x="89" y="289.0" font-size="14" fill="#565E72" text-anchor="end" >1</text>
+<path d="M102 243.0 L843 243.0" stroke="#BDC1CD" stroke-width="1" fill="none" />
+<text x="89" y="248.0" font-size="14" fill="#565E72" text-anchor="end" >2</text>
+<path d="M102 202.0 L843 202.0" stroke="#BDC1CD" stroke-width="1" fill="none" />
+<text x="89" y="207.0" font-size="14" fill="#565E72" text-anchor="end" >3</text>
+<path d="M102 161.0 L843 161.0" stroke="#BDC1CD" stroke-width="1" fill="none" />
+<text x="89" y="166.0" font-size="14" fill="#565E72" text-anchor="end" >4</text>
+<path d="M102 120.0 L843 120.0" stroke="#BDC1CD" stroke-width="1" fill="none" />
+<text x="89" y="125.0" font-size="14" fill="#565E72" text-anchor="end" >5</text>
+<text x="102.0" y="349" font-size="14" fill="#565E72" text-anchor="middle" >0</text>
+<text x="250.2" y="349" font-size="14" fill="#565E72" text-anchor="middle" >200</text>
+<text x="398.4" y="349" font-size="14" fill="#565E72" text-anchor="middle" >400</text>
+<text x="546.5999999999999" y="349" font-size="14" fill="#565E72" text-anchor="middle" >600</text>
+<text x="694.8" y="349" font-size="14" fill="#565E72" text-anchor="middle" >800</text>
+<text x="843.0" y="349" font-size="14" fill="#565E72" text-anchor="middle" >1000</text>
+<polyline points="111.26,232.12 129.79,228.57 148.31,227.77 166.84,234.28 185.36,212.98 203.89,203.11 222.41,235.11 240.94,221.76 259.46,220.41 277.99,207.40 296.51,180.21 315.04,207.05 333.56,206.61 352.09,208.54 370.61,220.95 389.14,194.54 407.66,195.41 426.19,262.80 444.71,202.11 463.24,238.91 481.76,231.85 500.29,267.72 518.81,260.09 537.34,254.68 555.86,243.43 574.39,213.87 592.91,219.17 611.44,207.45 629.96,225.38 648.49,208.82 667.01,213.22 685.54,210.07 704.06,217.14 722.59,159.15 741.11,211.14 759.64,206.48 778.16,206.92 796.69,185.60 815.21,215.14 833.74,202.97" fill="none" stroke="#242633" stroke-width="2.4" stroke-linejoin="round" />
+<polyline points="111.26,209.60 129.79,242.82 148.31,171.32 166.84,212.96 185.36,240.34 203.89,264.62 222.41,235.12 240.94,230.61 259.46,228.34 277.99,301.13 296.51,212.22 315.04,209.28 333.56,263.35 352.09,250.32 370.61,273.35 389.14,243.58 407.66,175.98 426.19,232.27 444.71,228.22 463.24,285.47 481.76,245.58 500.29,250.99 518.81,231.74 537.34,263.87 555.86,237.36 574.39,185.09 592.91,218.33 611.44,223.48 629.96,274.15 648.49,197.99 667.01,266.01 685.54,275.59 704.06,194.20 722.59,198.08 741.11,209.91 759.64,241.24 778.16,230.95 796.69,245.15 815.21,236.18 833.74,284.13" fill="none" stroke="#565E72" stroke-width="2.4" stroke-linejoin="round" stroke-dasharray="6 4"/>
+<polyline points="111.26,199.62 129.79,180.72 148.31,241.71 166.84,184.24 185.36,220.41 203.89,232.70 222.41,214.70 240.94,253.52 259.46,226.61 277.99,199.98 296.51,226.26 315.04,243.57 333.56,246.19 352.09,214.94 370.61,192.19 389.14,181.43 407.66,197.62 426.19,178.39 444.71,239.03 463.24,214.79 481.76,175.32 500.29,210.34 518.81,186.05 537.34,146.12 555.86,166.07 574.39,153.35 592.91,157.67 611.44,193.96 629.96,196.21 648.49,198.88 667.01,219.54 685.54,241.49 704.06,226.85 722.59,176.70 741.11,217.25 759.64,175.93 778.16,213.26 796.69,175.67 815.21,176.36 833.74,164.19" fill="none" stroke="#242633" stroke-width="2.4" stroke-linejoin="round" stroke-dasharray="2 3"/>
+<polyline points="111.26,249.33 129.79,211.43 148.31,228.27 166.84,252.36 185.36,259.92 203.89,259.31 222.41,253.65 240.94,250.09 259.46,243.84 277.99,167.24 296.51,173.30 315.04,237.97 333.56,199.56 352.09,145.33 370.61,214.75 389.14,177.18 407.66,170.53 426.19,212.28 444.71,204.76 463.24,224.63 481.76,233.28 500.29,185.95 518.81,230.49 537.34,199.77 555.86,198.60 574.39,189.36 592.91,182.77 611.44,196.02 629.96,166.58 648.49,173.78 667.01,229.65 685.54,146.28 704.06,161.43 722.59,200.60 741.11,178.39 759.64,143.41 778.16,129.33 796.69,168.73 815.21,213.04 833.74,138.51" fill="none" stroke="#A6473B" stroke-width="2.4" stroke-linejoin="round" />
+<text x="473" y="372" font-size="15" fill="#565E72" text-anchor="middle" >模拟时间（ps）</text>
+<text x="30" y="422" font-size="26" fill="#242633" text-anchor="start" font-family="Songti SC, Noto Serif CJK SC, serif" font-weight="600">只改势能近似，读数相差多少</text>
+<text x="30" y="455" font-size="15" fill="#565E72" text-anchor="start" >红线为混合版减有理式，黑线为联合版减原 11 次版。每组的采样坐标与力都相同，单位为 J/mol。</text>
+<path d="M102 616.0 L843 616.0" stroke="#BDC1CD" stroke-width="1" fill="none" />
+<text x="89" y="621.0" font-size="14" fill="#565E72" text-anchor="end" >-6</text>
+<path d="M102 594.0 L843 594.0" stroke="#BDC1CD" stroke-width="1" fill="none" />
+<text x="89" y="599.0" font-size="14" fill="#565E72" text-anchor="end" >0</text>
+<path d="M102 572.0 L843 572.0" stroke="#BDC1CD" stroke-width="1" fill="none" />
+<text x="89" y="577.0" font-size="14" fill="#565E72" text-anchor="end" >6</text>
+<path d="M102 550.0 L843 550.0" stroke="#BDC1CD" stroke-width="1" fill="none" />
+<text x="89" y="555.0" font-size="14" fill="#565E72" text-anchor="end" >12</text>
+<path d="M102 528.0 L843 528.0" stroke="#BDC1CD" stroke-width="1" fill="none" />
+<text x="89" y="533.0" font-size="14" fill="#565E72" text-anchor="end" >18</text>
+<path d="M102 506.0 L843 506.0" stroke="#BDC1CD" stroke-width="1" fill="none" />
+<text x="89" y="511.0" font-size="14" fill="#565E72" text-anchor="end" >24</text>
+<path d="M102 484.0 L843 484.0" stroke="#BDC1CD" stroke-width="1" fill="none" />
+<text x="89" y="489.0" font-size="14" fill="#565E72" text-anchor="end" >30</text>
+<text x="102.0" y="640" font-size="14" fill="#565E72" text-anchor="middle" >0</text>
+<text x="250.2" y="640" font-size="14" fill="#565E72" text-anchor="middle" >200</text>
+<text x="398.4" y="640" font-size="14" fill="#565E72" text-anchor="middle" >400</text>
+<text x="546.5999999999999" y="640" font-size="14" fill="#565E72" text-anchor="middle" >600</text>
+<text x="694.8" y="640" font-size="14" fill="#565E72" text-anchor="middle" >800</text>
+<text x="843.0" y="640" font-size="14" fill="#565E72" text-anchor="middle" >1000</text>
+<polyline points="111.26,489.37 129.79,489.82 148.31,489.01 166.84,487.42 185.36,488.26 203.89,488.77 222.41,489.63 240.94,490.54 259.46,489.20 277.99,489.09 296.51,489.69 315.04,490.28 333.56,488.37 352.09,489.25 370.61,488.31 389.14,488.76 407.66,488.64 426.19,490.02 444.71,488.51 463.24,490.27 481.76,488.88 500.29,489.59 518.81,489.09 537.34,490.43 555.86,490.58 574.39,490.99 592.91,492.76 611.44,490.47 629.96,490.37 648.49,488.50 667.01,487.97 685.54,487.59 704.06,488.42 722.59,488.41 741.11,490.14 759.64,488.96 778.16,488.98 796.69,488.80 815.21,490.79 833.74,488.91" fill="none" stroke="#242633" stroke-width="2.4" stroke-linejoin="round" />
+<polyline points="111.26,589.44 129.79,589.25 148.31,583.82 166.84,585.87 185.36,581.79 203.89,582.05 222.41,575.31 240.94,587.01 259.46,588.62 277.99,582.47 296.51,584.42 315.04,585.81 333.56,588.91 352.09,579.68 370.61,585.67 389.14,583.61 407.66,584.03 426.19,584.00 444.71,585.12 463.24,582.91 481.76,583.59 500.29,585.65 518.81,586.43 537.34,589.70 555.86,584.05 574.39,590.47 592.91,587.77 611.44,585.43 629.96,587.69 648.49,582.58 667.01,578.62 685.54,583.01 704.06,594.03 722.59,586.87 741.11,585.70 759.64,587.25 778.16,582.06 796.69,583.72 815.21,586.43 833.74,585.33" fill="none" stroke="#A6473B" stroke-width="2.4" stroke-linejoin="round" />
+<text x="473" y="663" font-size="15" fill="#565E72" text-anchor="middle" >模拟时间（ps）</text>
+<text x="30" y="696" font-size="14" fill="#565E72" text-anchor="start" >来源为 2026-12-27 的六条能量记录。每点平均 25 ps 的 50 次采样，拟合使用全部 2,001 点。</text>
+</g></svg>

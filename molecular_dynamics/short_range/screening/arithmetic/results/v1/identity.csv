@@ -1,0 +1,5 @@
+variant,samples,x_mismatch,v_mismatch,f_mismatch,ek_mismatch
+ordered,2001,0,0,0,0
+combo,2001,0,0,0,0
+nr1_50ps,101,100,101,101,101
+nr1,2001,2000,2001,2001,2001

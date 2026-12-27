@@ -1,0 +1,41 @@
+round -1
+round 0
+wg128-narrow-dual-wide-center-motion-rank-packed16 3.58483 3.2244 0.23426 94.32812
+wg128-narrow-dual-wide-center-motion-rank-split16 3.65298 3.29437 0.23373 94.875
+wg128-narrow-dual-wide-center-motion-rank 3.74433 3.29469 0.31754 94.39062
+wg128-narrow-dual-wide-center-motion-rank-splitall 3.7536 3.38976 0.23433 93.85938
+round 1
+wg128-narrow-dual-wide-center-motion-rank-packed16 3.59283 3.23306 0.23432 94.25
+wg128-narrow-dual-wide-center-motion-rank-split16 3.64692 3.28826 0.23389 94.76562
+wg128-narrow-dual-wide-center-motion-rank 3.70891 3.30084 0.27722 93.96875
+wg128-narrow-dual-wide-center-motion-rank-splitall 3.75304 3.3915 0.23471 94.07812
+round 2
+wg128-narrow-dual-wide-center-motion-rank-packed16 3.59882 3.24079 0.23426 94.17188
+wg128-narrow-dual-wide-center-motion-rank-split16 3.64086 3.28214 0.23405 94.65625
+wg128-narrow-dual-wide-center-motion-rank 3.67348 3.29469 0.23732 94.03125
+wg128-narrow-dual-wide-center-motion-rank-splitall 3.7536 3.39324 0.23433 94.29688
+round 3
+wg128-narrow-dual-wide-center-motion-rank-packed16 3.59183 3.2326 0.23432 93.89062
+wg128-narrow-dual-wide-center-motion-rank-split16 3.63673 3.27494 0.23492 94.22656
+wg128-narrow-dual-wide-center-motion-rank 3.64521 3.278 0.23711 94.21094
+wg128-narrow-dual-wide-center-motion-rank-splitall 3.76047 3.3987 0.23394 94.07812
+round 4
+wg128-narrow-dual-wide-center-motion-rank-packed16 3.59882 3.24079 0.23438 94.17188
+wg128-narrow-dual-wide-center-motion-rank 3.61693 3.26131 0.2369 94.17188
+wg128-narrow-dual-wide-center-motion-rank-split16 3.6326 3.26775 0.23579 94.65625
+wg128-narrow-dual-wide-center-motion-rank-splitall 3.76734 3.40417 0.23356 94.29688
+round 5
+wg128-narrow-dual-wide-center-motion-rank-packed16 3.59982 3.24126 0.23432 93.89062
+wg128-narrow-dual-wide-center-motion-rank 3.61575 3.25872 0.23422 94.10156
+wg128-narrow-dual-wide-center-motion-rank-split16 3.63098 3.26463 0.2362 94.32812
+wg128-narrow-dual-wide-center-motion-rank-splitall 3.76047 3.3987 0.23327 94.32812
+round 6
+wg128-narrow-dual-wide-center-motion-rank-packed16 3.59882 3.24079 0.23438 93.60938
+wg128-narrow-dual-wide-center-motion-rank 3.61693 3.26131 0.2369 94.03125
+wg128-narrow-dual-wide-center-motion-rank-split16 3.62935 3.26151 0.23579 94.04688
+wg128-narrow-dual-wide-center-motion-rank-splitall 3.76027 3.40417 0.23299 94.29688
+round 7
+wg128-narrow-dual-wide-center-motion-rank-packed16 3.59982 3.24126 0.23432 93.82031
+wg128-narrow-dual-wide-center-motion-rank-split16 3.63098 3.26463 0.23585 94.02344
+wg128-narrow-dual-wide-center-motion-rank 3.64521 3.278 0.23603 93.97656
+wg128-narrow-dual-wide-center-motion-rank-splitall 3.76112 3.3996 0.23327 94.07812

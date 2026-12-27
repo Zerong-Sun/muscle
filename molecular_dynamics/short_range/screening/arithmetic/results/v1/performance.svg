@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 704" role="img" aria-labelledby="t desc">
+<title id="t">各改动相对保序版的耗时降幅</title><desc id="desc">圆点表示固定构象直接力，方块表示一皮秒完整模拟进程。短线表示四分位区间。</desc>
+<rect width="860" height="704" fill="#F5F6F9"/>
+<g font-family="PingFang SC, Noto Sans CJK SC, sans-serif">
+<text x="30" y="47" fill="#242633" font-size="26" text-anchor="start" font-family="Songti SC, Noto Serif CJK SC, serif" font-weight="600">直接力计算与完整模拟各省了多少时间</text>
+<text x="30" y="80" fill="#565E72" font-size="16" text-anchor="start" >相对保序版的配对耗时降幅，单位为 %。标记为中位数，横线覆盖中间 50% 的轮次。</text>
+<circle cx="36" cy="113" r="4.8" fill="#242633"/>
+<text x="51" y="119" fill="#242633" font-size="16" text-anchor="start" >固定构象直接力，31 轮</text>
+<rect x="291" y="109" width="8" height="8" fill="#565E72"/>
+<text x="310" y="119" fill="#565E72" font-size="16" text-anchor="start" >1 ps 完整进程，10 轮</text>
+<text x="693" y="145" fill="#565E72" font-size="15" text-anchor="middle" >直接力</text>
+<text x="791" y="145" fill="#565E72" font-size="15" text-anchor="middle" >完整进程</text>
+<path d="M 165.0 157 L 165.0 622" stroke="#BDC1CD" stroke-width="0.8" fill="none"/>
+<text x="165.0" y="145" fill="#565E72" font-size="14" text-anchor="middle" >-5</text>
+<path d="M 241.17 157 L 241.17 622" stroke="#565E72" stroke-width="1.6" fill="none"/>
+<text x="241.17" y="145" fill="#565E72" font-size="14" text-anchor="middle" >0</text>
+<path d="M 317.33 157 L 317.33 622" stroke="#BDC1CD" stroke-width="0.8" fill="none"/>
+<text x="317.33" y="145" fill="#565E72" font-size="14" text-anchor="middle" >5</text>
+<path d="M 393.5 157 L 393.5 622" stroke="#BDC1CD" stroke-width="0.8" fill="none"/>
+<text x="393.5" y="145" fill="#565E72" font-size="14" text-anchor="middle" >10</text>
+<path d="M 469.67 157 L 469.67 622" stroke="#BDC1CD" stroke-width="0.8" fill="none"/>
+<text x="469.67" y="145" fill="#565E72" font-size="14" text-anchor="middle" >15</text>
+<path d="M 545.83 157 L 545.83 622" stroke="#BDC1CD" stroke-width="0.8" fill="none"/>
+<text x="545.83" y="145" fill="#565E72" font-size="14" text-anchor="middle" >20</text>
+<path d="M 622.0 157 L 622.0 622" stroke="#BDC1CD" stroke-width="0.8" fill="none"/>
+<text x="622.0" y="145" fill="#565E72" font-size="14" text-anchor="middle" >25</text>
+<text x="30" y="189" fill="#242633" font-size="17" text-anchor="start" >力归约</text>
+<path d="M 329.4 176 L 353.22 176" stroke="#242633" stroke-width="2" fill="none"/>
+<circle cx="337.88" cy="176" r="4.8" fill="#242633"/>
+<text x="693" y="189" fill="#242633" font-size="17" text-anchor="middle" >+6.3%</text>
+<path d="M 280.33 190 L 296.81 190" stroke="#565E72" stroke-width="2" fill="none"/>
+<rect x="287.0" y="186" width="8" height="8" fill="#565E72"/>
+<text x="791" y="189" fill="#565E72" font-size="17" text-anchor="middle" >+3.3%</text>
+<text x="30" y="240" fill="#242633" font-size="17" text-anchor="start" >双值查表</text>
+<path d="M 267.4 227 L 290.68 227" stroke="#242633" stroke-width="2" fill="none"/>
+<circle cx="278.67" cy="227" r="4.8" fill="#242633"/>
+<text x="693" y="240" fill="#242633" font-size="17" text-anchor="middle" >+2.5%</text>
+<path d="M 254.4 241 L 282.99 241" stroke="#565E72" stroke-width="2" fill="none"/>
+<rect x="255.13" y="237" width="8" height="8" fill="#565E72"/>
+<text x="791" y="240" fill="#565E72" font-size="17" text-anchor="middle" >+1.2%</text>
+<text x="30" y="291" fill="#242633" font-size="17" text-anchor="start" >固定条件</text>
+<path d="M 244.12 278 L 267.45 278" stroke="#242633" stroke-width="2" fill="none"/>
+<circle cx="252.53" cy="278" r="4.8" fill="#242633"/>
+<text x="693" y="291" fill="#242633" font-size="17" text-anchor="middle" >+0.7%</text>
+<path d="M 241.13 292 L 255.29 292" stroke="#565E72" stroke-width="2" fill="none"/>
+<rect x="242.7" y="288" width="8" height="8" fill="#565E72"/>
+<text x="791" y="291" fill="#565E72" font-size="17" text-anchor="middle" >+0.4%</text>
+<text x="30" y="342" fill="#242633" font-size="17" text-anchor="start" >LJ 掩码</text>
+<path d="M 287.26 329 L 320.43 329" stroke="#242633" stroke-width="2" fill="none"/>
+<circle cx="311.02" cy="329" r="4.8" fill="#242633"/>
+<text x="693" y="342" fill="#242633" font-size="17" text-anchor="middle" >+4.6%</text>
+<path d="M 267.6 343 L 295.21 343" stroke="#565E72" stroke-width="2" fill="none"/>
+<rect x="271.14" y="339" width="8" height="8" fill="#565E72"/>
+<text x="791" y="342" fill="#565E72" font-size="17" text-anchor="middle" >+2.2%</text>
+<text x="30" y="393" fill="#242633" font-size="17" text-anchor="start" >条件与掩码</text>
+<path d="M 335.76 380 L 368.58 380" stroke="#242633" stroke-width="2" fill="none"/>
+<circle cx="352.16" cy="380" r="4.8" fill="#242633"/>
+<text x="693" y="393" fill="#242633" font-size="17" text-anchor="middle" >+7.3%</text>
+<path d="M 289.57 394 L 300.1 394" stroke="#565E72" stroke-width="2" fill="none"/>
+<rect x="290.14" y="390" width="8" height="8" fill="#565E72"/>
+<text x="791" y="393" fill="#565E72" font-size="17" text-anchor="middle" >+3.5%</text>
+<path d="M 28 413 L 832 413" stroke="#BDC1CD" stroke-width="1" fill="none"/>
+<text x="30" y="444" fill="#A6473B" font-size="17" text-anchor="start" >组合版</text>
+<path d="M 459.5 431 L 487.79 431" stroke="#A6473B" stroke-width="2" fill="none"/>
+<circle cx="472.69" cy="431" r="4.8" fill="#A6473B"/>
+<text x="693" y="444" fill="#A6473B" font-size="17" text-anchor="middle" >+15.2%</text>
+<path d="M 336.83 445 L 361.52 445" stroke="#A6473B" stroke-width="2" fill="none"/>
+<rect x="355.34" y="441" width="8" height="8" fill="#A6473B"/>
+<text x="791" y="444" fill="#A6473B" font-size="17" text-anchor="middle" >+7.8%</text>
+<text x="30" y="495" fill="#242633" font-size="17" text-anchor="start" >组合加展开</text>
+<path d="M 442.27 482 L 481.52 482" stroke="#242633" stroke-width="2" fill="none"/>
+<circle cx="469.74" cy="482" r="4.8" fill="#242633"/>
+<text x="693" y="495" fill="#242633" font-size="17" text-anchor="middle" >+15.0%</text>
+<path d="M 345.3 496 L 359.24 496" stroke="#565E72" stroke-width="2" fill="none"/>
+<rect x="345.77" y="492" width="8" height="8" fill="#565E72"/>
+<text x="791" y="495" fill="#565E72" font-size="17" text-anchor="middle" >+7.1%</text>
+<path d="M 28 515 L 832 515" stroke="#BDC1CD" stroke-width="1" fill="none"/>
+<text x="30" y="546" fill="#242633" font-size="17" text-anchor="start" >单轮牛顿</text>
+<path d="M 285.7 533 L 325.73 533" stroke="#242633" stroke-width="2" fill="none"/>
+<circle cx="314.08" cy="533" r="4.8" fill="#242633"/>
+<text x="693" y="546" fill="#242633" font-size="17" text-anchor="middle" >+4.8%</text>
+<path d="M 264.81 547 L 277.16 547" stroke="#565E72" stroke-width="2" fill="none"/>
+<rect x="267.68" y="543" width="8" height="8" fill="#565E72"/>
+<text x="791" y="546" fill="#565E72" font-size="17" text-anchor="middle" >+2.0%</text>
+<text x="30" y="597" fill="#242633" font-size="17" text-anchor="start" >组合改单轮</text>
+<path d="M 567.14 584 L 595.86 584" stroke="#242633" stroke-width="2" fill="none"/>
+<circle cx="579.3" cy="584" r="4.8" fill="#242633"/>
+<text x="693" y="597" fill="#242633" font-size="17" text-anchor="middle" >+22.2%</text>
+<path d="M 379.94 598 L 415.26 598" stroke="#565E72" stroke-width="2" fill="none"/>
+<rect x="403.9" y="594" width="8" height="8" fill="#565E72"/>
+<text x="791" y="597" fill="#565E72" font-size="17" text-anchor="middle" >+10.9%</text>
+<path d="M 28 628 L 832 628" stroke="#BDC1CD" stroke-width="1" fill="none"/>
+<text x="30" y="655" fill="#565E72" font-size="15" text-anchor="start" >负值表示耗时增加。末两行减少了一轮倒平方根精化，会改变力和能量。</text>
+<text x="30" y="681" fill="#565E72" font-size="14" text-anchor="start" >来源为 2026-12-27 的 direct_times.csv 和 bench.csv，Apple M2 Pro，四线程。</text>
+</g></svg>

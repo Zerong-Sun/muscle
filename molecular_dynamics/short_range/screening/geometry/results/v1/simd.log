@@ -1,0 +1,19 @@
+ns_simd_101 2298.703519666102
+     2299.00 real      7164.91 user       756.33 sys
+           115064832  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+                8673  page reclaims
+                  41  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   6  voluntary context switches
+           107008643  involuntary context switches
+      76220409963281  instructions retired
+      24939578326478  cycles elapsed
+            92996160  peak memory footprint

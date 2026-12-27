@@ -1,0 +1,8 @@
+path,samples,share_pct,estimated_s_unprofiled
+direct,23300,81.108,51.395
+PME_finish_or_other,2368,8.243,5.223
+neighbors,2232,7.77,4.923
+bonded,263,0.916,0.58
+other,210,0.731,0.463
+constraints,206,0.717,0.454
+update,148,0.515,0.326

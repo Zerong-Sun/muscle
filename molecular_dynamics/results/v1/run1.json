@@ -1,0 +1,72 @@
+{
+  "version": "8.6.1",
+  "seconds": 122.32997620804235,
+  "grid": [
+    3.12341327434,
+    42,
+    40,
+    36
+  ],
+  "marks": [
+    {
+      "phase": "python",
+      "elapsed_s": 0.014292208943516016,
+      "rss_bytes": 18350080,
+      "threads": 1
+    },
+    {
+      "phase": "imports",
+      "elapsed_s": 0.11393204191699624,
+      "rss_bytes": 48070656,
+      "threads": 1
+    },
+    {
+      "phase": "input",
+      "elapsed_s": 0.17848041700199246,
+      "rss_bytes": 63504384,
+      "threads": 1
+    },
+    {
+      "phase": "system",
+      "elapsed_s": 0.2659743339754641,
+      "rss_bytes": 67649536,
+      "threads": 1
+    },
+    {
+      "phase": "context",
+      "elapsed_s": 0.27323958394117653,
+      "rss_bytes": 75317248,
+      "threads": 3
+    },
+    {
+      "phase": "initial_energy",
+      "elapsed_s": 0.32464983384124935,
+      "rss_bytes": 88408064,
+      "threads": 18
+    },
+    {
+      "phase": "block1",
+      "elapsed_s": 1.6522721669171005,
+      "rss_bytes": 90947584,
+      "threads": 18
+    },
+    {
+      "phase": "block10",
+      "elapsed_s": 12.95203729183413,
+      "rss_bytes": 93798400,
+      "threads": 18
+    },
+    {
+      "phase": "block50",
+      "elapsed_s": 61.87680933391675,
+      "rss_bytes": 96534528,
+      "threads": 18
+    },
+    {
+      "phase": "block100",
+      "elapsed_s": 122.654712874908,
+      "rss_bytes": 62668800,
+      "threads": 18
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+LBB20_17:                               ;   Parent Loop BB20_11 Depth=1
+                                        ; =>  This Inner Loop Header: Depth=2
+	ldp	q14, q15, [x9, #-32]
+	ldp	q7, q18, [x9]
+	ldr	q1, [x9, #32]
+	ldrsw	x2, [x23], #4
+	frsqrte.4s	v0, v18
+	fmul.4s	v6, v18, v0
+	frsqrts.4s	v6, v6, v0
+	fmul.4s	v0, v0, v6
+	fmul.4s	v6, v18, v0
+	frsqrts.4s	v6, v6, v0
+	fmul.4s	v0, v0, v6
+	fmul.4s	v6, v18, v0
+	ldr	x3, [x24, #376]
+	add	x3, x3, x2, lsl #3
+	ld1r.4s	{ v16 }, [x3], #4
+	ldr	s20, [x3]
+	ldr	q19, [sp, #208]                 ; 16-byte Folded Reload
+	fadd.4s	v16, v19, v16
+	fmul.4s	v16, v0, v16
+	fmul.4s	v16, v16, v16
+	fmul.4s	v19, v16, v16
+	dup.4s	v21, v20[0]
+	fmul.4s	v19, v16, v19
+	ldp	q22, q16, [sp, #176]            ; 32-byte Folded Reload
+	fmul.4s	v16, v16, v20[0]
+	fmul.4s	v20, v16, v19
+	fcmeq.4s	v21, v21, #0.0
+	ldr	x3, [x24, #360]
+	add	x3, x3, x2, lsl #4
+	ldr	s16, [x3, #12]
+	fmul.4s	v16, v22, v16[0]
+	fmul.4s	v16, v0, v16
+	ldp	q22, q23, [sp, #112]            ; 32-byte Folded Reload
+	fadd.4s	v6, v6, v23
+	fmla.4s	v6, v22, v18
+	fmul.4s	v18, v6, v6
+	cbz	x20, LBB20_16
+LBB20_16:                               ;   in Loop: Header=BB20_17 Depth=2
+	ldp	q22, q23, [sp, #144]            ; 32-byte Folded Reload
+	fmul.4s	v19, v19, v23
+	fadd.4s	v19, v19, v22
+	fmul.4s	v19, v20, v19
+	bic.16b	v19, v19, v21
+	lsl	w2, w2, #2
+	ldp	q20, q21, [sp, #80]             ; 32-byte Folded Reload
+	fmla.4s	v20, v21, v18
+	ldr	q21, [sp, #64]                  ; 16-byte Folded Reload
+	fmla.4s	v21, v18, v20
+	ldr	q20, [sp, #48]                  ; 16-byte Folded Reload
+	fmla.4s	v20, v18, v21
+	mov.16b	v21, v26
+	fmla.4s	v21, v18, v20
+	mov.16b	v20, v27
+	fmla.4s	v20, v18, v21
+	mov.16b	v21, v29
+	fmla.4s	v21, v28, v18
+	mov.16b	v22, v30
+	fmla.4s	v22, v18, v21
+	mov.16b	v21, v31
+	fmla.4s	v21, v18, v22
+	mov.16b	v22, v9
+	fmla.4s	v22, v18, v21
+	mov.16b	v21, v12
+	fmla.4s	v21, v18, v22
+	fmla.4s	v20, v6, v21
+	fmul.4s	v6, v20, v16
+	fadd.4s	v6, v6, v19
+	fmul.4s	v0, v0, v0
+	fmul.4s	v0, v0, v6
+	and.16b	v0, v1, v0
+	fmul.4s	v1, v14, v0
+	fmul.4s	v6, v15, v0
+	fmul.4s	v0, v7, v0
+	fadd.4s	v11, v11, v1
+	fadd.4s	v8, v8, v6
+	fadd.4s	v10, v10, v0
+	sbfiz	x2, x2, #2, #32
+	faddp.4s	v1, v1, v6
+	movi.2d	v6, #0000000000000000
+	faddp.4s	v0, v0, v6
+	ldr	q6, [x19, x2]
+	faddp.4s	v0, v1, v0
+	fsub.4s	v0, v6, v0
+	str	q0, [x19, x2]
+	add	x9, x9, #80
+	subs	x22, x22, #1
+	b.eq	LBB20_10

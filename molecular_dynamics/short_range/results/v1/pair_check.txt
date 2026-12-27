@@ -1,0 +1,2 @@
+Double-precision distance test: 1860080 287100
+SIMD active lanes: [1860080  287100]

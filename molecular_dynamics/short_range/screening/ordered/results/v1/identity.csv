@@ -1,0 +1,6 @@
+seed,threads,steps,stride,samples,x_mismatch,v_mismatch,force_mismatch,energy_mismatch
+101,4,500000,250,2001,0,0,0,0
+202,1,500,1,501,0,0,0,0
+202,4,500,1,501,0,0,0,0
+303,1,500,1,501,0,0,0,0
+303,4,500,1,501,0,0,0,0

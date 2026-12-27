@@ -1,0 +1,7 @@
+group,median_ms,q25_ms,q75_ms
+NonbondedForce,9.97466,9.89637,10.03637
+reciprocal,1.0959,1.08536,1.11198
+HarmonicBondForce,0.08731,0.08601,0.09017
+HarmonicAngleForce,0.11551,0.1132,0.11873
+PeriodicTorsionForce,0.15895,0.15763,0.16295
+all,11.0929,10.97465,11.1754
