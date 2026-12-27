@@ -1,24 +1,45 @@
-# Muscle · 多环境蛋白质理化性质研究
+# Muscle｜蛋白质性质、设计评估与分子动力学
 
-[项目审查与阶段计划](prd/project_review.md#plan) · [四组评价运行与评分变化分析](evaluations/2026-12-26/phase3_execution/README.md) · [六项审查与修复清单](evaluations/2026-12-26/phase3_execution/REVIEW.md) · [第三阶段设计响应与失败案例](evaluations/2026-12-26/phase3/README.md) · [第二阶段独立性核查与设计验收](evaluations/2026-12-26/phase2/README.md) · [第一阶段扩检、机器复核与盲测预留](evaluations/2026-12-26/phase1/README.md) · [首批配对证据](evaluations/2026-12-26/paired_evidence/README.md) · [设计回放与失败案例](evaluations/2026-12-26/paired_evidence/README.md#failures)
+Muscle 研究环境变化如何影响蛋白质功能、评分能否改善设计选择，以及怎样降低分子动力学模拟的计算成本。各方向的代码、数据和复算入口按项目组织。
 
-项目以等预算下最终入选的 AI 蛋白质设计能否保留更多实测功能为验收目标。首批 37 对中有 2 对补齐两类环境对照，均来自同一研究。两组盲测候选核查后均有关联，独立设计收益待验证。
+| 研究方向 | 目前能做什么 | 从哪里开始 |
+|---|---|---|
+| 多环境蛋白质性质 | 整理带工况的实测记录，训练残余活性模型，比较同条件下的变体 | [数据与训练](properties/README.md) · [离线示例](#三步运行) |
+| 耐碱酶设计 | 生成逐位氨基酸偏好矩阵并接入 ProteinMPNN | [耐碱专项](datasets/alkaliprotein/README.md) · [矩阵工具](datasets/alkaliprotein/mpnn_bias/README.md) |
+| 设计与评分复验 | 回放历史候选，核对配对证据、评价预算、入选结果与失败案例 | [历次复验](evaluations/README.md) · [阶段结论](#evaluation) |
+| 经典分子动力学（MD） | 对照 CPU 与 GPU 性能，验证短程力、邻居表、能量漂移与静电近似 | [独立项目](molecular_dynamics/README.md) · [算法路线](molecular_dynamics/ALGORITHM.md) · [运行与复算](#md) |
 
-[耐碱评分接入 ProteinMPNN](datasets/alkaliprotein/mpnn_bias/README.md) · [1XNB 示例矩阵](datasets/alkaliprotein/mpnn_bias/example/bias_by_res.jsonl) · [九篇论文逐篇验证](evaluations/2026-12-25/alkali_weighting/README.md)
+[分子动力学](#md) · [设计与评分复验](#evaluation) · [数据如何进入模型](#数据如何进入模型) · [数据版本](#数据版本) · [三步运行](#三步运行) · [研究沿革](#研究沿革)
 
-[蛋白质评分方法与复算 · 2026-12-21](evaluations/retention/README.md) · 按实测差距复核已有排序，含方法与指标字典、跨库示例及 SQLite 和 DuckDB 查询库。
+<a id="md"></a>
+## 分子动力学的 CPU 与 GPU 实验
 
-[v0.10 · 跨研究与跨温度复验](evaluations/2026-12-19/v10/README.md) · [检索 288 篇论文及附件](evaluations/2026-12-19/v10/library.html) · [同条件比较结果](evaluations/2026-12-19/v10/scores.csv)
+模拟程序、输入、测试和版本化原始结果统一放在 [molecular_dynamics/](molecular_dynamics/)。以下为 2026 年 12 月 27 日 Apple M2 Pro 上 8,867 原子 Villin 体系的结果。CPU 与 GPU 各自对照不同基线，降幅不能相加。
 
-按关联来源留出后，新方法相对旧温差公式的改进仍不确定。新增 4 篇的平均绝对误差为 0.549，高于旧公式的 0.416。11 篇另有同材料跨温度测量，可检验已有低温功能信息的价值。
+| 实验 | 已核验的结果 | 复现入口 |
+|---|---|---|
+| [OpenMM CPU 保序裁剪](molecular_dynamics/short_range/screening/ordered/README.md) | 四线程、500 步、10 轮，进程耗时比固定调度的直接索引版低 31.6%。两版 1 ns 的 2,001 个采样点逐位一致 | [CPU 构建与核验](molecular_dynamics/short_range/screening/ordered/REPRODUCE.md) |
+| [OpenMM GPU 运动预测与按需排序](molecular_dynamics/gpu/diagnosis/MOTION.md#speed) | OpenCL 单精度、10 ps、6 轮，V2 进程耗时比原始安装包低 11.36%。长轨迹仍有正能量漂移 | [GPU 环境](molecular_dynamics/gpu/REPRODUCE.md) · [V2 复测](molecular_dynamics/gpu/diagnosis/MOTION.md#files) |
+| [按距离选择静电公式](molecular_dynamics/gpu/diagnosis/STEP_MATH.md) | V5 通过了 0.5 至 1 nm 区间的 GPU 单函数精度核验，完整模拟加速待测 | [原始结果与复算](molecular_dynamics/gpu/diagnosis/STEP_MATH.md#files) |
 
-[历次复验与研究计划](evaluations/README.md) · [数据如何进入模型](#数据如何进入模型) · [数据版本](#数据版本) · [三步运行](#三步运行) · [研究沿革](#研究沿革)
+从仓库根目录运行 `sh molecular_dynamics/tests/verify_archives.sh` 可离线核对已有实验。需要 Python、NumPy、C++17 编译器与 shasum。完整模拟另需[运行环境与依赖](molecular_dynamics/REPRODUCE.md#rerun)。[未获得稳定提速的分组与压缩实验](molecular_dynamics/gpu/diagnosis/COMPRESSION.md#integrity)也保留了原件。
 
-**同一对蛋白质变体，换一个环境后，功能差距会如何变化？** Muscle 研究酸碱、温度、静水压力与暴露时间对体外蛋白质性质的影响。我们分别记录化学变化、物理完整性和功能保留，检验化学分析实测与分子动力学（MD）能否帮助预测新样品的表现。
+<a id="evaluation"></a>
+## 设计与评分复验进展
 
-[数据库与训练指南](properties/README.md) · [研究方案](prd/conditioned_protein_properties.md) · [化学证据与验证设计](prd/chemical_evidence_research_design.md) · [历史回测](evaluations/2026-12-16/training.md) · [过往研究](archive/README.md)
+设计评价关注等预算下最终入选的 AI 蛋白质设计能否保留更多实测功能。首批 37 对中有 2 对补齐两类环境对照，均来自同一研究。两组盲测候选核查后均有关联，独立设计收益待验证。[项目审查与阶段计划](prd/project_review.md#plan) · [首批配对证据](evaluations/2026-12-26/paired_evidence/README.md) · [设计回放与失败案例](evaluations/2026-12-26/paired_evidence/README.md#failures)
+
+- [第一阶段扩检、机器复核与盲测预留](evaluations/2026-12-26/phase1/README.md) · [第二阶段独立性核查与设计验收](evaluations/2026-12-26/phase2/README.md)
+- [第三阶段设计响应与失败案例](evaluations/2026-12-26/phase3/README.md) · [四组评价运行与评分变化分析](evaluations/2026-12-26/phase3_execution/README.md) · [六项审查与修复清单](evaluations/2026-12-26/phase3_execution/REVIEW.md)
+- [1XNB 示例矩阵](datasets/alkaliprotein/mpnn_bias/example/bias_by_res.jsonl) · [九篇论文逐篇验证](evaluations/2026-12-25/alkali_weighting/README.md) · [蛋白质评分方法、指标与查询库](evaluations/retention/README.md)
+
+[v0.10 跨研究与跨温度复验](evaluations/2026-12-19/v10/README.md)按关联来源留出后，新方法相对旧温差公式的改进仍不确定。新增 4 篇的平均绝对误差为 0.549，高于旧公式的 0.416。11 篇另有同材料跨温度测量，可检验已有低温功能信息的价值。[检索 288 篇论文及附件](evaluations/2026-12-19/v10/library.html) · [同条件比较结果](evaluations/2026-12-19/v10/scores.csv)
 
 ## 数据如何进入模型
+
+多环境性质研究关注酸碱、温度、静水压力与暴露时间对体外蛋白质性质的影响。我们分别记录化学变化、物理完整性和功能保留，检验化学分析实测与 MD 能否帮助预测新样品的表现。
+
+[数据库与训练指南](properties/README.md) · [研究方案](prd/conditioned_protein_properties.md) · [化学证据与验证设计](prd/chemical_evidence_research_design.md) · [历史回测](evaluations/2026-12-16/training.md)
 
 | 层次 | 输入或监督 | 产出 |
 |---|---|---|
@@ -41,6 +62,8 @@ v0.1.0 已实现 CPU 训练、分组留出、区间与单侧删失处理、配�
 两版部分重叠，不能相加。Hub 版的原库部分使用 [AlkaliProtein 已发布快照](https://huggingface.co/datasets/kongdee/alkaliprotein/tree/567938c6f27d7ef207afb2a0bc94dbe6b8d0be44)，保留逐条来源和使用条款。[无需私有权限的重建步骤](properties/README.md#从公开上游重建)可复现相同的训练行和分组。
 
 ## 三步运行
+
+以下命令演示蛋白质性质模型的训练。MD 实验请使用[分子动力学复算入口](#md)。
 
 在仓库根目录使用 Python 3.11–3.13。以下示例完全离线使用合成记录，安装依赖时需要包源。
 

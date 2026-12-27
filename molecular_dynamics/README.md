@@ -1,8 +1,31 @@
-# GROMACS 与 OpenMM 端到端实测：短程力计算最耗时，邻居表值得优先验证
+# 分子动力学｜CPU、GPU 加速与数值稳定性
+
+本目录独立保存经典分子动力学（MD）的输入、代码、实验记录和研发文档。当前 CPU 推荐保序裁剪，GPU 推荐 V2 运动预测与按需排序。下一步研究如何在每轮计算中安全使用更短的静电公式。
+
+[算法路线与创新假设](ALGORITHM.md) · [CPU 短程力](short_range/README.md) · [GPU 版本对照](gpu/diagnosis/README.md) · [完整复现](REPRODUCE.md) · [基线测量](#baseline) · [复现与来源](#links)
+
+| 想做什么 | 实现和结果 | 结论与限制 |
+|---|---|---|
+| 复现 GROMACS 与 OpenMM CPU 基线 | [输入](data/v1/) · [测量程序](src/) · [原始结果](results/v1/) | 比较相同体系的耗时、内存和能量漂移 |
+| 优化 CPU 非键力 | [保序裁剪](short_range/screening/ordered/README.md) · [算术优化](short_range/screening/arithmetic/README.md) | 10 轮四线程测试，保序版比固定调度直接索引版进程耗时低 31.6% |
+| 优化 GPU 非键力和邻居表 | [V1 内核与约束](gpu/README.md) · [V2 运动预测](gpu/diagnosis/MOTION.md) · [源码](gpu/src/) | V2 在 6 轮 10 ps 配对中相对原始 OpenMM 进程耗时降低 11.36%，仍需跟踪长期漂移 |
+| 查看未带来稳定提速的方案 | [V3 分级与跳算](gpu/diagnosis/EXPERIMENTS.md) · [V4 压缩与维护](gpu/diagnosis/COMPRESSION.md) | 减少候选、轮次或存储量未能稳定降低总耗时 |
+| 研究每步计算量 | [V5 逐步回放](gpu/diagnosis/STEP_MATH.md) · [数据与内核](gpu/diagnosis/results/v5/) | 8 次近似在半纳米以外的指定区间通过单函数检查，尚未接入完整模拟 |
+
+以上数据限于 2026 年 12 月 27 日 Apple M2 Pro 上的 8,867 原子 Villin 测试。各行使用各自基线。使用 Python、NumPy、C++17 编译器和 shasum，在本目录运行以下命令即可离线复核已有 CPU、GPU 实验及 V5 归档校验值。
+
+```sh
+sh tests/verify_archives.sh
+```
+
+[离线核验脚本](tests/verify_archives.sh)不会启动新的 MD 轨迹。另见 [V5 逐项复算和 GPU 精度核验](gpu/diagnosis/STEP_MATH.md#files)、[CPU 环境](REPRODUCE.md#rerun)及 [GPU 构建与运行](gpu/REPRODUCE.md#rerun)。
+
+<a id="baseline"></a>
+## GROMACS 与 OpenMM 的 CPU 基线和专项报告
 
 本项目单独研究经典分子动力学（MD）。在 8,867 个原子的显式水蛋白测试中，GROMACS 的 Force 阶段占时 84.1%，OpenMM 主线程有 81.1% 的样本落在直接空间非键路径。内存热点不同，GROMACS 的粒子网格 Ewald（PME）占已采集存活堆的 34.1%，OpenMM 的邻居表占 43.0%。
 
-**优化时先检查邻居表与能量漂移，再提高力计算吞吐。** 本机对照显示，修改邻居表策略对短时能量斜率的影响大于加密 PME 网格。每条轨迹只有 10 ps，无法据此预测纳秒或微秒的误差。长期风险判断另用论文中的独立重复和长时间对照。
+**优化时先检查邻居表与能量漂移，再提高力计算吞吐。** 本机对照显示，修改邻居表策略对短时能量斜率的影响大于加密 PME 网格。本节基线每条轨迹只有 10 ps，无法据此预测纳秒或微秒的误差。长期风险判断另用论文中的独立重复和长时间对照。
 
 [自研 MD 算法路线与数学问题](ALGORITHM.md)区分物理模型和数值求解方法，整理与现有工作的差异。当前 GPU 推荐 V2，下一步优先验证分段静电公式。
 
