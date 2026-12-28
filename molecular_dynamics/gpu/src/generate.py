@@ -48,8 +48,26 @@ ratio=f'const float factor=fma(r*r2,({chain(h[:6],"r2")})/({chain(h[6:],"r2")}),
 dual=square(coeffs("dual","scale"),6)
 pot=square(coeffs("hybrid","potential"),7)
 raw=(root/'common/src/kernels/coulombLennardJones.cc').read_text()
+# V5 square-root fit. Keep the same global potential and dispatch on the
+# current r, independent of tile order, rebuilds, and previous positions.
+def split_ewald(kind):
+    path=Path(__file__).resolve().parents[1]/'diagnosis/results/v5/screen.cl'
+    code=path.read_text().split('inline float far8(float r) {')[1].split('}')[0]
+    assert code.count('fma(')==8
+    far=code.replace('return v*v;', 'factor=v*v;')
+    near=dual+'\n    factor=value*value;'
+    if kind=='far8mask':
+        return (near+ '\n    float slow=factor;\n    {' + far +
+                '}\n    factor=select(slow,factor,-(int)(r>=0.5f && r<1.0f));')
+    # Inactive lanes in wide also take the far branch. The original
+    # includeInteraction cutoff still masks their force and energy.
+    cond='r>=0.5f' if kind=='far8wide' else 'r>=0.5f && r<1.0f'
+    return 'if ('+cond+') {'+far+'} else {\n    '+near+'\n    }'
+
 def make_ewald(kind):
     formula=ratio if kind=='ratio' else dual+'\n    factor=value*value;'
+    if kind.startswith('far8'):
+        formula=split_ewald(kind)
     force='''    float factor;
     {
     '''+formula.replace('const float factor=', 'factor=')+'''
@@ -66,7 +84,7 @@ def make_ewald(kind):
     return body.replace('(erfcAlphaR+alphaR*expAlphaRSqr*TWO_OVER_SQRT_PI)','factor')
 calc=(root/'common/src/CommonCalcNonbondedForce.cpp').read_text()
 code='string pairCode=CommonKernelSources::coulombLennardJones;\n'
-for kind in ['ratio','dual']:
+for kind in ['ratio','dual','far8','far8mask','far8wide']:
     text=make_ewald(kind)
     emit(kind+'.cl',text)
     code+=f'''    if (getenv("EW") && string(getenv("EW"))=="{kind}") {{

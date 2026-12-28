@@ -14,13 +14,13 @@ Muscle 研究环境变化如何影响蛋白质功能、评分能否改善设计�
 <a id="md"></a>
 ## 分子动力学的 CPU 与 GPU 实验
 
-模拟程序、输入、测试和版本化原始结果统一放在 [molecular_dynamics/](molecular_dynamics/)。以下为 2026 年 12 月 27 日 Apple M2 Pro 上 8,867 原子 Villin 体系的结果。CPU 与 GPU 各自对照不同基线，降幅不能相加。
+模拟程序、输入、测试和版本化原始结果统一放在 [molecular_dynamics/](molecular_dynamics/)。以下为 2026 年 12 月 27–28 日 Apple M2 Pro 上 8,867 原子 Villin 体系的结果。CPU 与 GPU 各自对照不同基线，降幅不能相加。
 
 | 实验 | 已核验的结果 | 复现入口 |
 |---|---|---|
 | [OpenMM CPU 保序裁剪](molecular_dynamics/short_range/screening/ordered/README.md) | 四线程、500 步、10 轮，进程耗时比固定调度的直接索引版低 31.6%。两版 1 ns 的 2,001 个采样点逐位一致 | [CPU 构建与核验](molecular_dynamics/short_range/screening/ordered/REPRODUCE.md) |
 | [OpenMM GPU 运动预测与按需排序](molecular_dynamics/gpu/diagnosis/MOTION.md#speed) | OpenCL 单精度、10 ps、6 轮，V2 进程耗时比原始安装包低 11.36%。长轨迹仍有正能量漂移 | [GPU 环境](molecular_dynamics/gpu/REPRODUCE.md) · [V2 复测](molecular_dynamics/gpu/diagnosis/MOTION.md#files) |
-| [按距离选择静电公式](molecular_dynamics/gpu/diagnosis/STEP_MATH.md) | V5 通过了 0.5 至 1 nm 区间的 GPU 单函数精度核验，完整模拟加速待测 | [原始结果与复算](molecular_dynamics/gpu/diagnosis/STEP_MATH.md#files) |
+| [分段静电完整 GPU 测试](molecular_dynamics/gpu/diagnosis/SPLIT.md) | V6 复测未见稳定加速。两条 1 ns 的平均能量漂移从 V2 的 +110.04 变为 +111.01 kJ/(mol·ns) | [V5 公式](molecular_dynamics/gpu/diagnosis/STEP_MATH.md) · [长期验证](molecular_dynamics/gpu/diagnosis/SPLIT.md#drift) · [复算](molecular_dynamics/gpu/diagnosis/SPLIT.md#files) |
 
 从仓库根目录运行 `sh molecular_dynamics/tests/verify_archives.sh` 可离线核对已有实验。需要 Python、NumPy、C++17 编译器与 shasum。完整模拟另需[运行环境与依赖](molecular_dynamics/REPRODUCE.md#rerun)。[未获得稳定提速的分组与压缩实验](molecular_dynamics/gpu/diagnosis/COMPRESSION.md#integrity)也保留了原件。
 
