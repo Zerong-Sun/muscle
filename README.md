@@ -14,7 +14,7 @@ Muscle 研究环境变化如何影响蛋白质功能、评分能否改善设计�
 <a id="md"></a>
 ## 分子动力学的 CPU 与 GPU 实验
 
-模拟程序、输入、测试和版本化原始结果统一放在 [molecular_dynamics/](molecular_dynamics/)。以下为 2026 年 12 月 27–28 日 Apple M2 Pro 上 8,867 原子 Villin 体系的结果。CPU 与 GPU 各自对照不同基线，降幅不能相加。
+模拟程序、输入、测试和版本化原始结果统一放在 [molecular_dynamics/](molecular_dynamics/)。以下为 2026 年 12 月 27–29 日 Apple M2 Pro 上 8,867 原子 Villin 体系的结果。CPU 与 GPU 各自对照不同基线，降幅不能相加。
 
 | 实验 | 已核验的结果 | 复现入口 |
 |---|---|---|
@@ -26,6 +26,7 @@ Muscle 研究环境变化如何影响蛋白质功能、评分能否改善设计�
 | [GPU 有限精度静电](molecular_dynamics/gpu/diagnosis/FINITE.md) | V9 力因子均方根误差比 V8 低 35.4%，进程耗时比 V2 低约 2%。五个种子中仅两个的 1 ns 漂移低于 V8 | [计时](molecular_dynamics/gpu/diagnosis/FINITE.md#speed) · [长期漂移](molecular_dynamics/gpu/diagnosis/FINITE.md#drift) · [复算](molecular_dynamics/gpu/diagnosis/FINITE.md#files) |
 | [GPU 长期能量漂移](molecular_dynamics/gpu/diagnosis/ENERGY.md) | V10F 在 M2 Pro 的 Villin 测试中，八种子 1 ns 平均漂移较 V9 下降 84.33%，20 ps 进程耗时比 V2 低 2.43% | [误差分项](molecular_dynamics/gpu/diagnosis/ENERGY.md#factor) · [端到端计时](molecular_dynamics/gpu/diagnosis/ENERGY.md#speed) · [归档](molecular_dynamics/gpu/diagnosis/results/v10/) |
 | [GPU 坐标写回与质心操作](molecular_dynamics/gpu/diagnosis/ORIGIN.md) | V11 相对 V10F 的 11 组 1 ns 平均绝对漂移下降 54.56%，仍有负漂移。20 ps 进程耗时降低 1.26%，限连续运行 | [分项贡献](molecular_dynamics/gpu/diagnosis/ORIGIN.md#factor) · [计时](molecular_dynamics/gpu/diagnosis/ORIGIN.md#speed) · [归档](molecular_dynamics/gpu/diagnosis/results/v11/) |
+| [GPU 力坐标与积分误差](molecular_dynamics/gpu/diagnosis/PRECISION.md) | 14 组 1 ns 配对中，V12 平均绝对漂移比 V11 低 85.58%。20 ps 进程耗时比 V2 低 4.28%，与 V11 接近 | [做功分解](molecular_dynamics/gpu/diagnosis/PRECISION.md#work) · [计时](molecular_dynamics/gpu/diagnosis/PRECISION.md#speed) · [归档](molecular_dynamics/gpu/diagnosis/results/v12/) |
 
 从仓库根目录运行 `sh molecular_dynamics/tests/verify_archives.sh` 可离线核对已有实验。需要 Python、NumPy、C++17 编译器与 shasum。完整模拟另需[运行环境与依赖](molecular_dynamics/REPRODUCE.md#rerun)。[未获得稳定提速的分组与压缩实验](molecular_dynamics/gpu/diagnosis/COMPRESSION.md#integrity)也保留了原件。
 

@@ -1,6 +1,10 @@
-# OpenMM GPU 诊断｜V11 进一步降低绝对能量漂移，保留端到端加速
+# OpenMM GPU 诊断｜V12 降低平均绝对能量漂移，保留相对 V2 的加速
 
-**[V11 坐标写回与质心操作](ORIGIN.md)** 在 M2 Pro 单精度 Villin 测试中完成 11 组各 1 ns 的配对。相对 V10F，平均绝对漂移下降 54.56%，有符号均值从 +17.01 变为 −7.73 kJ/(mol·ns)。独立测量的 10 ps、20 ps 进程耗时分别降低 1.16%、1.26%。连续运行优先用 V11，需检查点时沿用 V10F。下列历史版本的结论沿用各自的对照。
+**[V12 力坐标与积分误差](PRECISION.md)** 在 2026 年 12 月 28–29 日的 M2 Pro 单精度 Villin 测试中完成 14 组各 1 ns 的配对。同步半步速度和坐标，修正约束残差后，平均绝对漂移较 V11 下降 85.58%，从 7.74 降到 1.12 kJ/(mol·ns)。12 条轨迹转为正漂移。20 ps 进程耗时比 V2 低 4.28%，与 V11 接近。V12 限连续运行，需检查点时沿用 V10F。下列历史结论保留各自的基线。
+
+[14 组漂移](PRECISION.md#drift) · [同帧力误差](PRECISION.md#force) · [做功分解](PRECISION.md#work) · [公式](PRECISION.md#update) · [失败实验](PRECISION.md#screen) · [计时](PRECISION.md#speed) · [复算](PRECISION.md#files) · [原件](results/v12/) · [V11 入口](README.v11.md)
+
+**[V11 坐标写回与质心操作](ORIGIN.md)** 在 M2 Pro 单精度 Villin 测试中完成 11 组各 1 ns 的配对。相对 V10F，平均绝对漂移下降 54.56%，有符号均值从 +17.01 变为 −7.73 kJ/(mol·ns)。独立测量的 10 ps、20 ps 进程耗时分别降低 1.16%、1.26%。
 
 [11 组漂移](ORIGIN.md#drift) · [分项贡献](ORIGIN.md#factor) · [写回公式](ORIGIN.md#position) · [质心操作](ORIGIN.md#cm) · [失败记录](ORIGIN.md#screen) · [端到端计时](ORIGIN.md#speed) · [复算](ORIGIN.md#files) · [原件](results/v11/) · [V10 入口](README.v10.md)
 

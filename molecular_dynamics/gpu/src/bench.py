@@ -2,8 +2,9 @@
 from pathlib import Path
 from energy import OPTIONS as ENERGY_OPTIONS
 from origin import VARIANTS
+import precision
 OPTIONS = dict(ENERGY_OPTIONS)
-OPTIONS.update({k: {**OPTIONS['compact'],**v} for k,v in VARIANTS.items()})
+OPTIONS.update({k: {**OPTIONS['compact'],**v} for k,v in {**VARIANTS,**precision.OPTIONS}.items()})
 from joint import MODES
 joint_modes=(*MODES,"fp7")
 import sys,subprocess,time,json,os,csv,random,re,statistics
@@ -43,7 +44,7 @@ def env(v,probe=False):
                      or parts[-1]!=selected[0]):
         raise ValueError('Use a single list experiment after wg128-narrow-dual-wide-center-motion-rank')
     e=os.environ.copy()
-    for key in {'OPENMM_PLUGIN_DIR','FLAGS','TILES','VARIANT','PROFILE_HEADER','ROUND_MASK'}|set().union(*modes.values(),*OPTIONS.values()):
+    for key in {'OPENMM_PLUGIN_DIR','FLAGS','TILES','VARIANT','PROFILE_HEADER','ROUND_MASK','MD_UPLOAD','MD_REPORT'}|set().union(*modes.values(),*OPTIONS.values()):
         e.pop(key,None)
     if v!='stock':
         e['OPENMM_PLUGIN_DIR']=str(Path('probe/plugin' if probe else 'plugin').resolve())

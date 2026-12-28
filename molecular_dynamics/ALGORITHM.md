@@ -1,6 +1,6 @@
 # 自研经典分子动力学算法｜先减少每步力计算，再验证能否降低更新频率
 
-建议先研发一套在 OpenMM 上运行的经典分子动力学（MD）求解算法。保留现有力场和 2 fs 时间步，让每次计算力时用更少的运算得到可核验的结果。在本项目固定的 M2 Pro 单精度 Villin 体系上，连续运行优先采用 [V11](gpu/diagnosis/ORIGIN.md)，需要检查点时沿用 [V10F](gpu/diagnosis/ENERGY.md)。V10F 沿用 [V2 运动预测与按需排序](gpu/diagnosis/MOTION.md)和 V9 静电，修正每步约束及速度更新。[V7 建表时选择整轮静电公式](gpu/diagnosis/ROUND_MASK.md)能提前确定 61.79% 的非空普通轮次全在远区。两种实现各测 20 个种子，均慢于 V2。[V8 全区间联合拟合](gpu/diagnosis/JOINT.md)在 30 个种子中有 28 个比 V2 快，耗时降低约 2%。最初两条 1 ns 的平均漂移增加 1.73%。[V9 按设备读数优化系数](gpu/diagnosis/FINITE.md)降低了力因子均方根误差，保留约 2% 的加速，五种子漂移未稳定下降。
+建议先研发一套在 OpenMM 上运行的经典分子动力学（MD）求解算法。保留现有力场和 2 fs 时间步，让每次计算力时用更少的运算得到可核验的结果。在本项目固定的 M2 Pro 单精度 Villin 体系上，连续运行优先采用 [V12](gpu/diagnosis/PRECISION.md)，需要检查点时沿用 [V10F](gpu/diagnosis/ENERGY.md)。V10F 沿用 [V2 运动预测与按需排序](gpu/diagnosis/MOTION.md)和 V9 静电，修正每步约束及速度更新。[V7 建表时选择整轮静电公式](gpu/diagnosis/ROUND_MASK.md)能提前确定 61.79% 的非空普通轮次全在远区。两种实现各测 20 个种子，均慢于 V2。[V8 全区间联合拟合](gpu/diagnosis/JOINT.md)在 30 个种子中有 28 个比 V2 快，耗时降低约 2%。最初两条 1 ns 的平均漂移增加 1.73%。[V9 按设备读数优化系数](gpu/diagnosis/FINITE.md)降低了力因子均方根误差，保留约 2% 的加速，五种子漂移未稳定下降。
 
 截至 2026 年 12 月 28 日（UTC+8），[V5 的 8 次公式](gpu/diagnosis/STEP_MATH.md)已经接入 M2 Pro 的完整模拟。**逐对分段未能稳定提速，保留 V2。** 两条 1 ns 的平均能量漂移从 +110.04 变为 +111.01 kJ/(mol·ns)，两个种子的变化方向相反。[V6 对照与原始数据](gpu/diagnosis/SPLIT.md)
 
@@ -80,7 +80,9 @@
 
 逐步记录每个水分子约束前后的质量加权位移残差，以及约束冲量对质心速度的贡献。将约束精度、累加精度和时间步长分别改变，每次只动一项。以 1 fs 对照 2 fs，比较等长轨迹的分窗漂移。如果改进约束比改变力近似更有效，应优先改约束。[V10 分项实测](gpu/diagnosis/ENERGY.md#factor)已区分几种机制。[约束推导和对照](gpu/README.md#stability)
 
-[V11 对照](gpu/diagnosis/ORIGIN.md#factor)显示，只改质心操作频率没有稳定降低漂移。把写回余量用于坐标更新和下一步约束，加上每 100 步处理一次质心，11 组 1 ns 的平均绝对漂移较 V10F 下降 54.56%，20 ps 进程耗时降低 1.26%。所有轨迹仍有负漂移。下一步固定质心间隔，比较主坐标与补偿坐标求力，再换水模型和 GPU 检验。
+[V11 对照](gpu/diagnosis/ORIGIN.md#factor)显示，只改质心操作频率没有稳定降低漂移。把写回余量用于坐标更新和下一步约束，加上每 100 步处理一次质心，11 组 1 ns 的平均绝对漂移较 V10F 下降 54.56%，20 ps 进程耗时降低 1.26%。所有轨迹仍有负漂移。
+
+[V12 逐步做功与分项实验](gpu/diagnosis/PRECISION.md#work)显示，补偿求力坐标可改善同帧精度，未稳定降低长期漂移。按最终半步速度推进并修正约束残差后，14 组平均绝对漂移比 V11 低 85.58%。20 ps 进程耗时比 V2 低 4.28%，与 V11 接近。下一步应单独检验水约束修正对正漂移的贡献，再换水模型和设备复测。
 
 <a id="test"></a>
 ## 5　下一轮如何决定保留或淘汰
@@ -98,6 +100,6 @@
 ## 6　来源与历史入口
 
 - 原始输入 [warm.gro](data/v1/warm.gro)、[topol.top](data/v1/topol.top) 与 [run.py](gpu/src/run.py)。[GPU 复测环境](gpu/REPRODUCE.md)。
-- 项目各阶段的 [V1](gpu/README.md)、[V2](gpu/diagnosis/MOTION.md)、[V3](gpu/diagnosis/EXPERIMENTS.md)、[V4](gpu/diagnosis/COMPRESSION.md)、[V5 函数核验](gpu/diagnosis/STEP_MATH.md#files)、[V6 完整模拟](gpu/diagnosis/SPLIT.md#files)、[V7 整轮选择](gpu/diagnosis/ROUND_MASK.md#files)、[V8 联合拟合](gpu/diagnosis/JOINT.md#files)、[V9 有限精度](gpu/diagnosis/FINITE.md#files)、[V10 长期能量漂移](gpu/diagnosis/ENERGY.md#files) 和 [V11 坐标与质心](gpu/diagnosis/ORIGIN.md#files)。
+- 项目各阶段的 [V1](gpu/README.md)、[V2](gpu/diagnosis/MOTION.md)、[V3](gpu/diagnosis/EXPERIMENTS.md)、[V4](gpu/diagnosis/COMPRESSION.md)、[V5 函数核验](gpu/diagnosis/STEP_MATH.md#files)、[V6 完整模拟](gpu/diagnosis/SPLIT.md#files)、[V7 整轮选择](gpu/diagnosis/ROUND_MASK.md#files)、[V8 联合拟合](gpu/diagnosis/JOINT.md#files)、[V9 有限精度](gpu/diagnosis/FINITE.md#files)、[V10 长期能量漂移](gpu/diagnosis/ENERGY.md#files)、[V11 坐标与质心](gpu/diagnosis/ORIGIN.md#files) 和 [V12 力坐标与积分误差](gpu/diagnosis/PRECISION.md#files)。
 - Páll 等，[GROMACS 异构并行与动态裁剪，第 V 节](https://arxiv.org/abs/2006.09167)。Thaler 与 Keller，[IPDPS 2026，压缩邻居表，第 II.B 节](https://arxiv.org/abs/2602.19873)。
 - OpenMM [标准力，第 19.6 节](https://docs.openmm.org/latest/userguide/theory/02_standard_forces.html)、[MTSIntegrator](https://docs.openmm.org/latest/api-python/generated/openmm.mtsintegrator.MTSIntegrator.html)。[Nonlinear Resonance Artifacts in Molecular Dynamics Simulations](https://www.sciencedirect.com/science/article/pii/S002199919895879X)。

@@ -29,7 +29,7 @@ def buffers(source):
                 posqCorrection.initialize<mm_float4>(*this, paddedNumAtoms, "writebackError");''')
 
 
-def feedback(registered,choice):
+def feedback(registered,choice=None):
     """Kahan update of position only. Key by original index across atom reorder."""
     start = registered.index('KERNEL void integrateVerletPart2')
     part = registered[start:]
@@ -42,7 +42,8 @@ def feedback(registered,choice):
             real3 next = pos.xyz+y;
             debt[logical] = (real4)(y-(next-pos.xyz),0.0f);
             pos.xyz = next;''')
-    return select(registered[:start]+part,'MD_CARRY',choice)
+    kernel = registered[:start]+part
+    return kernel if choice is None else select(kernel,'MD_CARRY',choice)
 
 
 def kernels(source):

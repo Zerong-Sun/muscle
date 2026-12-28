@@ -29,7 +29,7 @@ for token,kind,size in [('buffer = new cl::Buffer','alloc','size'),('getQueue().
 emit('OpenCLArray.cpp',arr)
 # Transcribe the previously fitted binary32 coefficients. Only for this fixed PME setup.
 import re, json
-import joint, finite
+import joint, finite, precision
 tables=json.loads(Path(__file__).with_name('coefficients.json').read_text())
 def coeffs(variant,part):
     return tables[variant+'_'+part]
@@ -99,7 +99,8 @@ for kind in ['ratio','dual','far8','far8mask','far8wide',*joint.MODES,'fp7']:
     }}
 '''
 calc=calc.replace('string source = cc.replaceStrings(CommonKernelSources::coulombLennardJones, defines);',code+'    string source = cc.replaceStrings(pairCode, defines);')
-emit('CommonCalcNonbondedForce.cpp',calc)
+emit('CommonCalcNonbondedForce.cpp',precision.mesh(calc,(root/'common/src/kernels/pme.cc').read_text()))
+emit('BondedUtilities.cpp',precision.bonded((root/'common/src/BondedUtilities.cpp').read_text()))
 # Test a conservative per-atom bound before the 32 exact distances.
 geom=(cl/'kernels/findInteractingBlocks.cl').read_text()
 needle='if (atom2 < NUM_ATOMS) {'
@@ -138,9 +139,11 @@ import energy, schedule, origin
 choice=energy.select(fixed,'RESIDUAL','CommonKernelSources::verlet')
 choice=energy.select(energy.impulse(verlet,original),'MD_IMPULSE',choice)
 choice=schedule.register(energy.impulse(verlet,original),choice)
-choice=origin.feedback(schedule.rounded_product(energy.impulse(verlet,original)),choice)
+carry=origin.feedback(schedule.rounded_product(energy.impulse(verlet,original)))
+choice=energy.select(carry,'MD_CARRY',choice)
+choice=energy.select(precision.sync(carry),'MD_SYNC',choice)
 common=common.replace('cc.compileProgram(CommonKernelSources::verlet);','cc.compileProgram('+choice+');',1)
-emit('CommonKernels.cpp',origin.kernels(common))
+emit('CommonKernels.cpp',precision.observe(origin.kernels(common)))
 emit('OpenCLContext.cpp',origin.buffers((cl/'OpenCLContext.cpp').read_text()))
 emit('ComputeContext.cpp',origin.centered((root/'common/src/ComputeContext.cpp').read_text()))
 # Separate local xyz accumulators from read-mostly parameters. Keep all barriers and rotations.
@@ -153,8 +156,8 @@ nb=nb.replace('string impl = kernelSource;', '''string impl = kernelSource;
 kahan=energy.compensated((cl/'kernels/nonbonded.cl').read_text())
 nb=nb.replace('string impl = kernelSource;', 'string impl = kernelSource;\n    if (getenv("MD_KAHAN")) impl=R"mmcode('+kahan+')mmcode";')
 from motion import patch
-emit('OpenCLNonbondedUtilities.cpp',patch(nb,(cl/'kernels/findInteractingBlocks.cl').read_text(),
-                                          (cl/'kernels/nonbonded.cl').read_text()))
+emit('OpenCLNonbondedUtilities.cpp',precision.direct(patch(nb,(cl/'kernels/findInteractingBlocks.cl').read_text(),
+                                          (cl/'kernels/nonbonded.cl').read_text()),(cl/'kernels/nonbonded.cl').read_text()))
 # Enforce zero net SETTLE constraint impulse with one common translation for all three atoms.
 it=(root/'common/src/IntegrationUtilities.cpp').read_text()
 settle=(root/'common/src/kernels/integrationUtilities.cc').read_text()
@@ -167,7 +170,12 @@ settle=settle.replace('xp0.x = xcom + xa3;', '''mixed3 old0=xp0.xyz, old1=xp1.xy
 choice=energy.select(settle,'CENTER','CommonKernelSources::integrationUtilities')
 choice=energy.select(energy.torque(settle),'MD_TORQUE',choice)
 choice=energy.select(schedule.joined(energy.torque(settle)),'MD_JOIN',choice)
-choice=energy.select(origin.bonds(schedule.joined(energy.torque(settle))),'MD_BOND',choice)
+corrected=origin.bonds(schedule.joined(energy.torque(settle)))
+choice=energy.select(corrected,'MD_BOND',choice)
+choice=energy.select(precision.constraints(corrected),'MD_TIGHT',choice)
+polished=precision.polish(corrected)
+choice=energy.select(polished,'MD_POLISH',choice)
+choice=energy.select(precision.constraints(polished),'MD_POLISH_TIGHT',choice)
 it=origin.args(schedule.arguments(it))
 emit('OpenCLIntegrationUtilities.cpp',schedule.dispatch((cl/'OpenCLIntegrationUtilities.cpp').read_text()))
 it=it.replace('context.compileProgram(CommonKernelSources::integrationUtilities, defines);','context.compileProgram('+choice+', defines);')

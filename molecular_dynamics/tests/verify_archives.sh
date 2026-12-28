@@ -22,7 +22,8 @@ for script in \
     gpu/diagnosis/src/check_joint.py \
     gpu/diagnosis/src/check_fp.py \
     gpu/diagnosis/src/check_energy.py \
-    gpu/diagnosis/src/check_origin.py
+    gpu/diagnosis/src/check_origin.py \
+    gpu/diagnosis/src/check_precision.py
 do
     printf '\n%s\n' "$script"
     python3 "$script"
