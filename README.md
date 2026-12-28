@@ -23,6 +23,7 @@ Muscle 研究环境变化如何影响蛋白质功能、评分能否改善设计�
 | [分段静电完整 GPU 测试](molecular_dynamics/gpu/diagnosis/SPLIT.md) | V6 复测未见稳定加速。两条 1 ns 的平均能量漂移从 V2 的 +110.04 变为 +111.01 kJ/(mol·ns) | [V5 公式](molecular_dynamics/gpu/diagnosis/STEP_MATH.md) · [长期验证](molecular_dynamics/gpu/diagnosis/SPLIT.md#drift) · [复算](molecular_dynamics/gpu/diagnosis/SPLIT.md#files) |
 | [建表时选择整轮静电公式](molecular_dynamics/gpu/diagnosis/ROUND_MASK.md) | V7 两种策略各测 20 个种子，均慢于 V2。统一回退到长公式时，相同位置的力会随建表历史变化 | [力与势能](molecular_dynamics/gpu/diagnosis/ROUND_MASK.md#force) · [四条 1 ns 轨迹](molecular_dynamics/gpu/diagnosis/ROUND_MASK.md#drift) · [复算](molecular_dynamics/gpu/diagnosis/ROUND_MASK.md#files) |
 | [无分支全区间静电近似](molecular_dynamics/gpu/diagnosis/JOINT.md) | V8 联合拟合势能与力，三批进程耗时相对 V2 降低 2.23%、2.11%、1.74%。两个种子的 1 ns 平均漂移增加 1.73% | [公式与精度](molecular_dynamics/gpu/diagnosis/JOINT.md#precision) · [长期漂移](molecular_dynamics/gpu/diagnosis/JOINT.md#drift) · [复算](molecular_dynamics/gpu/diagnosis/JOINT.md#files) |
+| [GPU 有限精度静电](molecular_dynamics/gpu/diagnosis/FINITE.md) | V9 力因子均方根误差比 V8 低 35.4%，进程耗时比 V2 低约 2%。五个种子中仅两个的 1 ns 漂移低于 V8 | [计时](molecular_dynamics/gpu/diagnosis/FINITE.md#speed) · [长期漂移](molecular_dynamics/gpu/diagnosis/FINITE.md#drift) · [复算](molecular_dynamics/gpu/diagnosis/FINITE.md#files) |
 
 从仓库根目录运行 `sh molecular_dynamics/tests/verify_archives.sh` 可离线核对已有实验。需要 Python、NumPy、C++17 编译器与 shasum。完整模拟另需[运行环境与依赖](molecular_dynamics/REPRODUCE.md#rerun)。[未获得稳定提速的分组与压缩实验](molecular_dynamics/gpu/diagnosis/COMPRESSION.md#integrity)也保留了原件。
 

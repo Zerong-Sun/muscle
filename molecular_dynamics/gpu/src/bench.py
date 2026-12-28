@@ -1,6 +1,7 @@
 """Run from scratch directory with stock wheel in Python environment."""
 from pathlib import Path
-from joint import MODES as joint_modes
+from joint import MODES
+joint_modes=(*MODES,"fp7")
 import sys,subprocess,time,json,os,csv,random,re,statistics
 src=Path(__file__).resolve().parent
 modes={'stock':{},'rebuild':{},'ratio':dict(EW='ratio'),'dual':dict(EW='dual'),'early':dict(EARLY='1'),

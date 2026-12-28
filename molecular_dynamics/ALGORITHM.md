@@ -1,6 +1,6 @@
 # 自研经典分子动力学算法｜先减少每步力计算，再验证能否降低更新频率
 
-建议先研发一套在 OpenMM 上运行的经典分子动力学（MD）求解算法。保留现有力场和 2 fs 时间步，让每次计算力时用更少的运算得到可核验的结果。当前推荐 [V2 运动预测与按需排序](gpu/diagnosis/MOTION.md)。[V7 建表时选择整轮静电公式](gpu/diagnosis/ROUND_MASK.md)能提前确定 61.79% 的非空普通轮次全在远区。两种实现各测 20 个种子，均慢于 V2。[V8 全区间联合拟合](gpu/diagnosis/JOINT.md)在 30 个种子中有 28 个比 V2 快，耗时降低约 2%。两条 1 ns 的平均漂移增加 1.73%，暂保留为速度候选。
+建议先研发一套在 OpenMM 上运行的经典分子动力学（MD）求解算法。保留现有力场和 2 fs 时间步，让每次计算力时用更少的运算得到可核验的结果。当前推荐 [V2 运动预测与按需排序](gpu/diagnosis/MOTION.md)。[V7 建表时选择整轮静电公式](gpu/diagnosis/ROUND_MASK.md)能提前确定 61.79% 的非空普通轮次全在远区。两种实现各测 20 个种子，均慢于 V2。[V8 全区间联合拟合](gpu/diagnosis/JOINT.md)在 30 个种子中有 28 个比 V2 快，耗时降低约 2%。最初两条 1 ns 的平均漂移增加 1.73%。[V9 按设备读数优化系数](gpu/diagnosis/FINITE.md)降低了力因子均方根误差，保留约 2% 的加速，五种子漂移未稳定下降。
 
 截至 2026 年 12 月 28 日（UTC+8），[V5 的 8 次公式](gpu/diagnosis/STEP_MATH.md)已经接入 M2 Pro 的完整模拟。**逐对分段未能稳定提速，保留 V2。** 两条 1 ns 的平均能量漂移从 +110.04 变为 +111.01 kJ/(mol·ns)，两个种子的变化方向相反。[V6 对照与原始数据](gpu/diagnosis/SPLIT.md)
 
@@ -58,7 +58,9 @@
 
 把静电势写成常数乘以 U(r)/r，对应力的屏蔽因子必须满足 S = U − rU′。V2 对两者分别拟合。[V6 往返扫描](gpu/diagnosis/SPLIT.md#force)中相同位置的力与势能一致，但按连续多项式计算，0.5 nm 接点仍有 4.56×10⁻⁸ 的屏蔽因子跳变。只降低单点误差不能说明能量漂移会下降。[既有导数诊断](short_range/screening/ewald/src/consistency.py) · [本轮扫描](gpu/diagnosis/results/v5/scan.csv)
 
-[V8](gpu/diagnosis/JOINT.md#math)用同一个指数因子乘两个多项式，在全区间联合约束势能、力、从势能求导得到的力和两种力之间的残差。7 次双链版把力屏蔽因子的常规算术从 27 次降到 18 次，另需一次原生指数求值。连续导数残差均方根降低约 63%，设备单精度下力因子均方根误差却增大约 13.5%。[两个种子的长期漂移](gpu/diagnosis/JOINT.md#drift)均略高于 V2。下一步应扩大匹配初态样本，并分别改变时间步和水约束精度，检查漂移来自哪里。
+[V8](gpu/diagnosis/JOINT.md#math)用同一个指数因子乘两个多项式，在全区间联合约束势能、力、从势能求导得到的力和两种力之间的残差。7 次双链版把力屏蔽因子的常规算术从 27 次降到 18 次，另需一次原生指数求值。连续导数残差均方根降低约 63%，设备单精度下力因子均方根误差却增大约 13.5%。[两个种子的长期漂移](gpu/diagnosis/JOINT.md#drift)均略高于 V2。
+
+[V9](gpu/diagnosis/FINITE.md#method)把指数偏移、融合乘加顺序和单精度系数一起搜索。改变指数的计算范围贡献了主要收益。设备力因子均方根误差比 V8 低 35.4%，但两个新旧样本组给出不同的漂移方向。在[五个匹配种子](gpu/diagnosis/FINITE.md#drift)上，V9 相对 V8 的平均斜率低 0.29%，新增三个种子却高 0.51%。下一步建议固定力公式，分别改变时间步和水约束精度，检查剩余漂移的来源。
 
 ### ③ 每步都需要重新计算整个长程电场吗
 
@@ -92,6 +94,6 @@
 ## 6　来源与历史入口
 
 - 原始输入 [warm.gro](data/v1/warm.gro)、[topol.top](data/v1/topol.top) 与 [run.py](gpu/src/run.py)。[GPU 复测环境](gpu/REPRODUCE.md)。
-- 项目各阶段的 [V1](gpu/README.md)、[V2](gpu/diagnosis/MOTION.md)、[V3](gpu/diagnosis/EXPERIMENTS.md)、[V4](gpu/diagnosis/COMPRESSION.md)、[V5 函数核验](gpu/diagnosis/STEP_MATH.md#files)、[V6 完整模拟](gpu/diagnosis/SPLIT.md#files)、[V7 整轮选择](gpu/diagnosis/ROUND_MASK.md#files) 和 [V8 联合拟合](gpu/diagnosis/JOINT.md#files)。
+- 项目各阶段的 [V1](gpu/README.md)、[V2](gpu/diagnosis/MOTION.md)、[V3](gpu/diagnosis/EXPERIMENTS.md)、[V4](gpu/diagnosis/COMPRESSION.md)、[V5 函数核验](gpu/diagnosis/STEP_MATH.md#files)、[V6 完整模拟](gpu/diagnosis/SPLIT.md#files)、[V7 整轮选择](gpu/diagnosis/ROUND_MASK.md#files)、[V8 联合拟合](gpu/diagnosis/JOINT.md#files) 和 [V9 有限精度](gpu/diagnosis/FINITE.md#files)。
 - Páll 等，[GROMACS 异构并行与动态裁剪，第 V 节](https://arxiv.org/abs/2006.09167)。Thaler 与 Keller，[IPDPS 2026，压缩邻居表，第 II.B 节](https://arxiv.org/abs/2602.19873)。
 - OpenMM [标准力，第 19.6 节](https://docs.openmm.org/latest/userguide/theory/02_standard_forces.html)、[MTSIntegrator](https://docs.openmm.org/latest/api-python/generated/openmm.mtsintegrator.MTSIntegrator.html)。[Nonlinear Resonance Artifacts in Molecular Dynamics Simulations](https://www.sciencedirect.com/science/article/pii/S002199919895879X)。

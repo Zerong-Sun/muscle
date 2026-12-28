@@ -29,7 +29,7 @@ for token,kind,size in [('buffer = new cl::Buffer','alloc','size'),('getQueue().
 emit('OpenCLArray.cpp',arr)
 # Transcribe the previously fitted binary32 coefficients. Only for this fixed PME setup.
 import re, json
-import joint
+import joint, finite
 tables=json.loads(Path(__file__).with_name('coefficients.json').read_text())
 def coeffs(variant,part):
     return tables[variant+'_'+part]
@@ -83,11 +83,13 @@ def make_ewald(kind):
 '''
     if kind in joint.MODES:
         force=joint.formula(kind)
+    if kind=="fp7":
+        force=finite.formula()
     body=raw[:raw.index('    const real alphaR')]+raw[raw.index('#if HAS_COULOMB'):raw.index('#ifdef USE_DOUBLE_PRECISION')]+force+raw[raw.index('    real tempForce'):]
     return body.replace('(erfcAlphaR+alphaR*expAlphaRSqr*TWO_OVER_SQRT_PI)','factor')
 calc=(root/'common/src/CommonCalcNonbondedForce.cpp').read_text()
 code='string pairCode=CommonKernelSources::coulombLennardJones;\n'
-for kind in ['ratio','dual','far8','far8mask','far8wide',*joint.MODES]:
+for kind in ['ratio','dual','far8','far8mask','far8wide',*joint.MODES,'fp7']:
     text=make_ewald(kind)
     emit(kind+'.cl',text)
     code+=f'''    if (getenv("EW") && string(getenv("EW"))=="{kind}") {{

@@ -48,7 +48,7 @@ def timing(source,out):
     report(out/'timing.csv','stage mode metric n V2_s test_s median_change_pct wins min_pct max_pct boot_low boot_high',summary)
 
 
-def frames(source,out):
+def frames(source,out,variants=NAMES,labels=LABEL,controls=None):
     rows=[]
     with np.load(source/'frames.npz') as data, np.load(V6/'frames.npz') as archive:
         def force(name):
@@ -57,25 +57,25 @@ def frames(source,out):
             assert hashlib.sha256(f.tobytes()).hexdigest()==key[6:]
             assert np.isfinite(f).all() and f.shape==(21,8867,3)
             return f
-        for ref in ['reference',BASE,'stock']:
+        for ref in controls or ['reference',BASE,'stock']:
             f0=force(ref)
             norm=lambda x: np.sqrt((x*x).sum(axis=(1,2)))
-            for v in [*NAMES,'repeat']:
+            for v in [*variants,'repeat']:
                 df=force(v)-f0
                 de=data['energy_'+v]-data['energy_'+ref]
                 assert np.isfinite(de).all()
                 rel=norm(df)/norm(f0)
                 for i in range(21):
-                    rows.append([LABEL.get(ref,ref),LABEL.get(v,v),50*i,rel[i],abs(df[i]).max(),
+                    rows.append([labels.get(ref,ref),labels.get(v,v),50*i,rel[i],abs(df[i]).max(),
                                  de[i],np.count_nonzero(df[i])])
     report(out/'forces.csv','control mode ps rel_l2 max_abs_force_kJ_mol_nm delta_E_kJ_mol components_changed',rows)
 
 
-def broad(source,out):
+def broad(source,out,variants=NAMES,labels=LABEL):
     # Direct energy is negative. F_x of the left charge equals dE/dr.
     # Use Simpson integration on the even number of intervals ending at 0.9990234375 nm.
     rows=[]
-    for name in NAMES:
+    for name in variants:
         data=read(source/('broad_'+name+'.csv'))
         assert len(data)==3840
         assert all(float(r['net_kJ_mol_nm'])==0. for r in data)
@@ -94,7 +94,7 @@ def broad(source,out):
             for lo,hi in [(0.0625,1.),(0.0625,.25),(.25,.5),(.5,.75),(.75,1.)]:
                 ix=(x[mid]>=lo)&(x[mid]<hi)
                 err=deriv[ix]-f[mid[ix]]
-                rows.append([LABEL[name],lo,hi,d*h,sum(ix),np.linalg.norm(err)/np.linalg.norm(f[mid[ix]]),
+                rows.append([labels[name],lo,hi,d*h,sum(ix),np.linalg.norm(err)/np.linalg.norm(f[mid[ix]]),
                              max(abs(err)),max(abs(f-fb)),max(abs(u-ub)),integ,u[-2]-u[0],integ-(u[-2]-u[0])])
     report(out/'broad.csv','mode lo_nm hi_nm h_nm n rel_l2 max_abs reverse_F reverse_E full_work full_dE full_residual',rows)
 

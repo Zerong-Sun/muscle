@@ -16,13 +16,13 @@ def copy(name):
     shutil.copyfile(p, dst/p.name)
 
 
-def pack_frames(destination, variants):
+def pack_frames(destination, variants, folder=Path(".")):
     # Never duplicate previous raw tensors. Each reference is a SHA-256
     # over the full 21-frame force array. Always store the new energy data.
     store = {}
     with np.load(V6/'frames.npz') as previous:
         for name in ['reference', 'stock', 'repeat', *variants]:
-            with np.load(name+'.npz') as raw:
+            with np.load(folder/(name+'.npz')) as raw:
                 force = raw['force']
                 key = hashlib.sha256(force.tobytes()).hexdigest()
                 if 'force_'+key not in previous:

@@ -2,3 +2,4 @@
 **/results/**/*.npz -filter -diff -merge -text
 **/results/**/*.zip -filter -diff -merge -text
 **/results/**/*.gz  -filter -diff -merge -text
+gpu/diagnosis/results/v9/candidates.npy -filter -diff -merge -text

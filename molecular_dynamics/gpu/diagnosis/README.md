@@ -1,4 +1,8 @@
-# OpenMM GPU 短程力与邻居表｜无分支静电提速约 2%，漂移略增
+# OpenMM GPU 短程力与邻居表｜有限精度优化保留约 2% 加速，漂移未稳定下降
+
+**[V9 有限精度静电](FINITE.md)** 于 2026 年 12 月 28 日在 Apple M2 Pro 完成实测。按 GPU 实际舍入输出筛选 2,012 组候选，力因子均方根误差比 V8 低 35.4%。两批进程耗时比 V2 低 2.21%、1.83%。五个种子中只有两个的 1 ns 能量漂移低于 V8，默认继续推荐 V2。
+
+[进程计时](FINITE.md#speed) · [五种子漂移](FINITE.md#drift) · [系数搜索](FINITE.md#method) · [精度与失败](FINITE.md#errors) · [完整内核](FINITE.md#force) · [原始记录](results/v9/) · [复算](FINITE.md#files) · [V8 入口](README.v8.md)
 
 **[V8 全区间联合拟合](JOINT.md)** 于 2026 年 12 月 28 日在 Apple M2 Pro 完成实测。7 次双链版 even7 在 30 个种子中有 28 个快于 V2，三批进程耗时中位数分别降低 2.23%、2.11%、1.74%。两条 1 ns 的平均能量漂移从 +110.04 增至 +111.94 kJ/(mol·ns)。保留 even7 供速度研究，默认仍推荐 V2。
 
