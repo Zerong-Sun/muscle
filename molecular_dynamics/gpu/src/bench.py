@@ -1,5 +1,6 @@
 """Run from scratch directory with stock wheel in Python environment."""
 from pathlib import Path
+from joint import MODES as joint_modes
 import sys,subprocess,time,json,os,csv,random,re,statistics
 src=Path(__file__).resolve().parent
 modes={'stock':{},'rebuild':{},'ratio':dict(EW='ratio'),'dual':dict(EW='dual'),'early':dict(EARLY='1'),
@@ -18,6 +19,9 @@ split_modes={'far8','far8mask','far8wide'}
 
 def env(v,probe=False):
     parts=v.split('-')
+    if set(joint_modes).intersection(parts):
+        if parts[:-1]!=['wg128','narrow','dual','wide','center','motion','rank'] or parts[-1] not in joint_modes:
+            raise ValueError('Joint Ewald requires a single option after V2')
     if round_modes.keys() & set(parts):
         if parts[:-1]!=['wg128','narrow','dual','wide','center','motion','rank'] or parts[-1] not in round_modes:
             raise ValueError('Round masks require a single option after V2')
@@ -37,7 +41,7 @@ def env(v,probe=False):
             if m in round_modes:
                 e.update(EW='far8wide', ROUND_MASK=round_modes[m])
             else:
-                e.update({'EW':m} if m in split_modes else modes[m])
+                e.update({'EW':m} if m in split_modes or m in joint_modes else modes[m])
     e['VARIANT']=v
     return e
 

@@ -16,12 +16,12 @@ def copy(name):
     shutil.copyfile(p, dst/p.name)
 
 
-def pack_frames():
+def pack_frames(destination, variants):
     # Never duplicate previous raw tensors. Each reference is a SHA-256
     # over the full 21-frame force array. Always store the new energy data.
     store = {}
     with np.load(V6/'frames.npz') as previous:
-        for name in ['reference', 'stock', 'repeat', *NAMES]:
+        for name in ['reference', 'stock', 'repeat', *variants]:
             with np.load(name+'.npz') as raw:
                 force = raw['force']
                 key = hashlib.sha256(force.tobytes()).hexdigest()
@@ -29,7 +29,7 @@ def pack_frames():
                     store['force_'+key] = force
                 store['key_'+name] = key
                 store['energy_'+name] = raw['energy']
-    np.savez_compressed(dst/'frames.npz', **store)
+    np.savez_compressed(destination/'frames.npz', **store)
 
 
 def archive():
@@ -53,7 +53,7 @@ def archive():
         with zipfile.ZipFile(dst/(stage+'_raw.zip'),'x',zipfile.ZIP_DEFLATED) as z:
             for p in sorted(Path(stage).glob('r*')):
                 z.write(p,p.name)
-    pack_frames()
+    pack_frames(dst,NAMES)
     summarize(dst,dst)
     gpu = Path(__file__).resolve().parents[2]
     with zipfile.ZipFile(dst/'source.zip','x',zipfile.ZIP_DEFLATED) as z:

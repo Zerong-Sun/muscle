@@ -42,7 +42,7 @@ def integrity():
     print('V7 hashes, previous force arrays and derived tables verified')
 
 
-def reprofile():
+def reprofile(root=root):
     # Independently rebuild the events
     # tables from the device logs without loading an OpenCL library.
     with tempfile.TemporaryDirectory() as tmp:
@@ -75,21 +75,22 @@ def stress():
     print('Displacement, periodic image and rebuild checks verified')
 
 
-def benchmarks():
-    for stage in STAGES:
+def benchmarks(root=root, stages=STAGES):
+    for stage in stages:
         rows = read(root/(stage+'.csv'))
         pilot = stage=='pilot'
-        assert len(rows)==(10 if pilot else 55)
+        expected=22 if stage=='confirm' else 55
+        assert len(rows)==(10 if pilot else expected)
         with zipfile.ZipFile(root/(stage+'_raw.zip')) as z:
             assert z.testzip() is None
-            assert len([p for p in z.namelist() if p.endswith('.json')])==(15 if pilot else 55)
+            assert len([p for p in z.namelist() if p.endswith('.json')])==(15 if pilot else expected)
             for r in rows:
                 key = f"r{r['round']}_{r['variant']}"
                 m = json.loads(z.read(key+'.json'))
                 assert m['props']['DeviceName']=='Apple M2 Pro' and m['props']['Precision']=='single'
                 assert m['variant']==r['variant'] and m['props']['UseCpuPme']=='false'
                 assert m['seed']==int(r.get('seed',101)) and m['steps']==int(r['steps'])
-                assert m['steps']==(1000 if pilot else 250 if r['round']=='-1' else 5000)
+                assert m['steps']==(1000 if pilot else 250 if r['round']=='-1' else 10000 if stage=='confirm' else 5000)
                 assert 0<m['loop_s']==float(r['loop_s'])<float(r['wall_s'])
                 assert m['init_s']==float(r['init_s'])
                 energies = list(csv.DictReader(io.StringIO(z.read(key+'.csv').decode())))

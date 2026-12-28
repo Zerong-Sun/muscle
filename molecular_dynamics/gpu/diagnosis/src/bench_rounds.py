@@ -11,10 +11,11 @@ BASE = 'wg128-narrow-dual-wide-center-motion-rank'
 NAMES = [BASE]+[BASE+'-'+s for s in ['far8wide','roundmark','roundfar','roundgroup']]
 
 
-def batch(stage):
-    offset = {'balanced':27,'holdout':37}[stage]
+def batch(stage, variants=NAMES, start=27):
+    offset = {'balanced':start,'holdout':start+10}[stage]
     rng = random.Random(821+offset)
-    order = NAMES.copy()
+    assert len(variants)==5
+    order = variants.copy()
     rng.shuffle(order)
     Path(stage).mkdir()
     with open(stage+'.csv','x') as f:

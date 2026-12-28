@@ -1,8 +1,12 @@
-# OpenMM GPU 短程力与邻居表｜建表时选择整轮公式仍慢于 V2
+# OpenMM GPU 短程力与邻居表｜无分支静电提速约 2%，漂移略增
+
+**[V8 全区间联合拟合](JOINT.md)** 于 2026 年 12 月 28 日在 Apple M2 Pro 完成实测。7 次双链版 even7 在 30 个种子中有 28 个快于 V2，三批进程耗时中位数分别降低 2.23%、2.11%、1.74%。两条 1 ns 的平均能量漂移从 +110.04 增至 +111.94 kJ/(mol·ns)。保留 even7 供速度研究，默认仍推荐 V2。
+
+[速度](JOINT.md#speed) · [公式](JOINT.md#math) · [淘汰记录](JOINT.md#precision) · [力与势能](JOINT.md#force) · [四条 1 ns 轨迹](JOINT.md#drift) · [原始记录](results/v8/) · [复算](JOINT.md#files) · [V7 入口](README.v7.md)
 
 **[V7 建表时选择整轮公式](ROUND_MASK.md)已于 2026 年 12 月 28 日完成。** 建表时可确认 61.79% 的非空普通轮次全在远区。每种策略各测 20 个种子，均未跑赢 V2 或逐对分段版。未确认轮次保留逐对判断时，21 帧力与逐对版一致。统一用长公式时，出现了相同位置、不同建表历史给出不同力的情况。两版各跑两个种子、每条 1 ns，平均漂移为 +111.01 和 +111.05 kJ/(mol·ns)，V2 为 +110.04。继续推荐 V2。
 
-[计时与成本](ROUND_MASK.md#speed) · [建表算法](ROUND_MASK.md#mask) · [力的历史依赖](ROUND_MASK.md#history) · [力与势能核验](ROUND_MASK.md#force) · [四条 1 ns 漂移](ROUND_MASK.md#drift) · [原始记录](results/v7/) · [复算](ROUND_MASK.md#files) · [上版入口](README.v6.md)
+[计时与成本](ROUND_MASK.md#speed) · [建表算法](ROUND_MASK.md#mask) · [力的历史依赖](ROUND_MASK.md#history) · [力与势能核验](ROUND_MASK.md#force) · [四条 1 ns 漂移](ROUND_MASK.md#drift) · [原始记录](results/v7/) · [复算](ROUND_MASK.md#files) · [V6 入口](README.v6.md)
 
 [V6 逐对分段](SPLIT.md)两批各 8 组的进程耗时中位数按配对计算增加 4.49% 和 0.56%。两条 1 ns 的平均能量漂移由 +110.04 变为 +111.01 kJ/(mol·ns)，两个种子的变化方向相反。[原始数据](results/v6/) · [V5 入口](README.v5.md)
 

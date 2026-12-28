@@ -1,6 +1,6 @@
 # 分子动力学｜CPU、GPU 加速与数值稳定性
 
-本目录独立保存经典分子动力学（MD）的输入、代码、实验记录和研发文档。当前 CPU 推荐保序裁剪，GPU 推荐 V2 运动预测与按需排序。[V7 建表时选择整轮公式](gpu/diagnosis/ROUND_MASK.md)在 20 个种子上均慢于 V2，统一回退到长公式还会使力依赖建表历史。
+本目录独立保存经典分子动力学（MD）的输入、代码、实验记录和研发文档。当前 CPU 推荐保序裁剪，GPU 推荐 V2 运动预测与按需排序。[V8 无分支静电](gpu/diagnosis/JOINT.md)在三批端到端计时中均比 V2 快约 2%，两个种子的 1 ns 漂移略增，暂作速度候选。
 
 [算法路线与创新假设](ALGORITHM.md) · [CPU 短程力](short_range/README.md) · [GPU 版本对照](gpu/diagnosis/README.md) · [完整复现](REPRODUCE.md) · [基线测量](#baseline) · [复现与来源](#links)
 
@@ -13,8 +13,9 @@
 | 研究每步计算量 | [V5 逐步回放](gpu/diagnosis/STEP_MATH.md) · [数据与内核](gpu/diagnosis/results/v5/) | 8 次近似在半纳米以外的指定区间通过单函数检查 |
 | 检验完整模拟的速度和漂移 | [V6 端到端](gpu/diagnosis/SPLIT.md) · [两条 1 ns 轨迹](gpu/diagnosis/SPLIT.md#drift) · [力与势能](gpu/diagnosis/SPLIT.md#force) | 严格分段版两批进程耗时增加 4.49% 和 0.56%。平均漂移从 +110.04 变为 +111.01 kJ/(mol·ns) |
 | 检验能否省去逐对分支 | [V7 整轮判断](gpu/diagnosis/ROUND_MASK.md) · [设备跟踪](gpu/diagnosis/ROUND_MASK.md#history) · [四条 1 ns 轨迹](gpu/diagnosis/ROUND_MASK.md#drift) | 61.79% 的非空普通轮次可提前判定全远，两种策略复测相对 V2 多用 13.97% 和 11.99% 进程时间 |
+| 联合优化势能与力 | [V8 全区间近似](gpu/diagnosis/JOINT.md) · [精度与淘汰记录](gpu/diagnosis/JOINT.md#precision) · [四条 1 ns 轨迹](gpu/diagnosis/JOINT.md#drift) | even7 在 30 组中 28 组更快，平均漂移从 V2 的 +110.04 增至 +111.94 kJ/(mol·ns) |
 
-以上数据限于 2026 年 12 月 27–28 日 Apple M2 Pro 上的 8,867 原子 Villin 测试。各行使用各自基线。使用 Python、NumPy、C++17 编译器和 shasum，在本目录运行以下命令即可离线复核已有 CPU、GPU 实验及 V5 至 V7 归档。
+以上数据限于 2026 年 12 月 27–28 日 Apple M2 Pro 上的 8,867 原子 Villin 测试。各行使用各自基线。使用 Python、NumPy、C++17 编译器和 shasum，在本目录运行以下命令即可离线复核已有 CPU、GPU 实验及 V5 至 V8 归档。
 
 ```sh
 sh tests/verify_archives.sh
@@ -29,7 +30,7 @@ sh tests/verify_archives.sh
 
 **优化时先检查邻居表与能量漂移，再提高力计算吞吐。** 本机对照显示，修改邻居表策略对短时能量斜率的影响大于加密 PME 网格。本节基线每条轨迹只有 10 ps，无法据此预测纳秒或微秒的误差。长期风险判断另用论文中的独立重复和长时间对照。
 
-[自研 MD 算法路线与数学问题](ALGORITHM.md)区分物理模型和数值求解方法，整理与现有工作的差异。当前 GPU 推荐 V2，下一步建议优先测试不增加轮内分支的单一近似，并约束力与势能导数的残差。
+[自研 MD 算法路线与数学问题](ALGORITHM.md)区分物理模型和数值求解方法，整理与现有工作的差异。当前 GPU 推荐 V2，下一步建议用更多匹配初态区分力近似、时间步长与约束精度对漂移的影响。
 
 [独立 GPU 优化与数值稳定性实验](gpu/README.md)以原始 OpenMM OpenCL 单精度版为基线。短程性能组合加刚性水约束修正后，10 ps 端到端耗时下降 5.68%。两组种子 1 ns 的平均能量漂移降低 82.46%，仍为正值。
 

@@ -17,14 +17,6 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[2]/'src'))
 from bench import env
 from split_report import BASE, MAIN
 
-settings = {v:env(v) for v in (BASE, MAIN)}
-
-
-def activate(v):
-    os.environ['EW'] = settings[v]['EW']
-    os.environ['VARIANT'] = v
-
-
 def digest(ctx):
     state = ctx.getState(positions=True, velocities=True)
     x = state.getPositions(asNumpy=True)._value
@@ -32,25 +24,32 @@ def digest(ctx):
     return hashlib.sha256(x.tobytes()+v.tobytes()).hexdigest()
 
 
-def run():
+def run(candidate=MAIN, pairs=32):
+    settings = {v:env(v) for v in (BASE, candidate)}
+
+    def activate(v):
+        os.environ['EW'] = settings[v]['EW']
+        os.environ['VARIANT'] = v
+
+    assert pairs>0 and pairs%2==0
     os.environ.update(settings[BASE])
     from run import context
     live = {}
-    orders = [0,1]*16
+    orders = [0,1]*(pairs//2)
     random.Random(97541).shuffle(orders)
     with np.load('initial_101.npz') as init:
-        for name in (BASE,MAIN):
+        for name in (BASE,candidate):
             activate(name)
             ctx, integrator, _ = context()
             ctx.setPositions(init['x'])
             ctx.setVelocities(init['v'])
             live[name] = ctx, integrator
-    assert digest(live[BASE][0]) == digest(live[MAIN][0])
+    assert digest(live[BASE][0]) == digest(live[candidate][0])
     with open('interleave.csv','x') as out:
         w = csv.writer(out)
         w.writerow('block order variant step loop_s total_kJ_mol xv_sha256'.split())
         for i,reverse in enumerate([0]+orders,-1):
-            for j,name in enumerate((MAIN,BASE) if reverse else (BASE,MAIN)):
+            for j,name in enumerate((candidate,BASE) if reverse else (BASE,candidate)):
                 activate(name)
                 ctx, integrator = live[name]
                 start = perf_counter()
