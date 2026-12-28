@@ -1,6 +1,9 @@
 """Run from scratch directory with stock wheel in Python environment."""
 from pathlib import Path
-from energy import OPTIONS
+from energy import OPTIONS as ENERGY_OPTIONS
+from origin import VARIANTS
+OPTIONS = dict(ENERGY_OPTIONS)
+OPTIONS.update({k: {**OPTIONS['compact'],**v} for k,v in VARIANTS.items()})
 from joint import MODES
 joint_modes=(*MODES,"fp7")
 import sys,subprocess,time,json,os,csv,random,re,statistics

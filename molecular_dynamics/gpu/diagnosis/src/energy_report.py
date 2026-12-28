@@ -160,15 +160,16 @@ def replay(source,out):
     report(out/'free.csv','arm dt_ps step changed101 changed202 changed303 max_abs_nm_ps mean_delta_kJ_mol',rows)
 
 
-def alternating(source,out,candidate=V10,prefix='interleave_',title='V10'):
+def alternating(source,out,candidate=V10,prefix='interleave_',title='V10',
+                labels=LABEL,refs=(BASE,V9),lookup=None):
     rows = []
-    for ref in [BASE,V9]:
-        raw = read(source/(prefix+LABEL[ref]+'.csv'))
+    for ref in refs:
+        raw = read(source/(prefix+labels[ref]+'.csv'))
         assert len(raw)==130
         data = []
         for v in (ref,candidate):
             folder = source if candidate==V10 or v==candidate else source.parent
-            long = read(trace(folder,101,v))
+            long = read(lookup(source,v) if lookup else trace(folder,101,v))
             short = [r for r in raw if r['variant']==v]
             assert [int(r['block']) for r in short]==list(range(-1,64))
             for i,r in enumerate(short,1):
@@ -181,7 +182,7 @@ def alternating(source,out,candidate=V10,prefix='interleave_',title='V10'):
             times = np.array([[float(r['loop_s']) for r in pair] for pair in zip(a,b)
                               if order=='both' or pair[1]['order']==order])
             changes = 100*(times[:,1]/times[:,0]-1)
-            rows.append([LABEL[ref],order,len(changes),sum(changes<0),*times.sum(axis=0),
+            rows.append([labels[ref],order,len(changes),sum(changes<0),*times.sum(axis=0),
                          *np.percentile(changes,[25,50,75])])
     report(out/'alternating.csv',f'control test_order n wins control_s {title}_s p25_pct median_pct p75_pct',rows)
 

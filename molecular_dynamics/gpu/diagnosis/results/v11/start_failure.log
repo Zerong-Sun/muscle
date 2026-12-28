@@ -1,0 +1,3 @@
+Starting 909 wg128-narrow-dual-wide-center-motion-rank-fp7-compact
+    a,b,d = np.loadtxt('constraints.csv', delimiter=',', skiprows=1, unpack=True)
+FileNotFoundError: constraints.csv not found.

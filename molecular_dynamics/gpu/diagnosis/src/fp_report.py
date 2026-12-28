@@ -14,19 +14,20 @@ OLD=V2.parent/'v8'
 COMPARISONS=((BASE,V8),(BASE,V9),(V8,V9))
 
 
-def timing(source,out, names=NAMES, batches=BATCHES, comparisons=COMPARISONS, labels=LABEL):
+def timing(source,out, names=NAMES, batches=BATCHES, comparisons=COMPARISONS, labels=LABEL, planned=None):
     pairs,summary=[],[]
     rng=np.random.default_rng(92311)
     for stage,(offset,steps) in batches.items():
         raw=read(source/(stage+'.csv'))
-        assert len(raw)==39
+        assert len(raw)==13*len(names)
         t={(int(r['round']),r['variant']):r for r in raw}
         for i in range(-1,12):
-            assert sorted(int(t[i,v]['order']) for v in names)==list(range(3))
+            assert sorted(int(t[i,v]['order']) for v in names)==list(range(len(names)))
             assert all(int(t[i,v]['steps'])==(steps if i>=0 else 250) and
                        int(t[i,v]['seed'])==(offset+max(0,i))*101 for v in names)
         orders=[tuple(sorted(names,key=lambda v:int(t[i,v]['order']))) for i in range(12)]
-        assert sorted(orders)==sorted(list(permutations(names))*2)
+        expected=list(permutations(names))*2 if planned is None else planned(stage)
+        assert sorted(orders)==sorted(expected)
         for a,b in comparisons:
             for metric in ('wall_s','loop_s'):
                 x,y=[np.array([float(t[i,v][metric]) for i in range(12)]) for v in (a,b)]

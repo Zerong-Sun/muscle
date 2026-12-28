@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 534" role="img" aria-labelledby="t d">
+<title id="t">11 个种子的 1 ns 总能量漂移</title>
+<desc id="d">同一列使用完全匹配的初态。圆点是 V10F，方块是 V11。离零线越近，绝对漂移越小。</desc>
+<rect width="1040" height="534" fill="#F5F6F9"/>
+<g font-family="PingFang SC,Noto Sans CJK SC,sans-serif" font-size="20" fill="#565E72">
+<text x="76" y="38">总能量斜率（kJ/(mol·ns)）</text>
+<circle cx="739" cy="31" r="6"/><text x="755" y="38">V10F</text>
+<rect x="873" y="25" width="12" height="12" fill="#A6473B"/><text x="896" y="38">V11</text>
+<text x="58" y="421" text-anchor="end">-10</text>
+<path d="M78 414 H992" stroke="#BDC1CD" stroke-width="1"/>
+<text x="58" y="371" text-anchor="end">-5</text>
+<path d="M78 364 H992" stroke="#BDC1CD" stroke-width="1"/>
+<text x="58" y="321" text-anchor="end">0</text>
+<path d="M78 314 H992" stroke="#565E72" stroke-width="2"/>
+<text x="58" y="271" text-anchor="end">5</text>
+<path d="M78 264 H992" stroke="#BDC1CD" stroke-width="1"/>
+<text x="58" y="221" text-anchor="end">10</text>
+<path d="M78 214 H992" stroke="#BDC1CD" stroke-width="1"/>
+<text x="58" y="171" text-anchor="end">15</text>
+<path d="M78 164 H992" stroke="#BDC1CD" stroke-width="1"/>
+<text x="58" y="121" text-anchor="end">20</text>
+<path d="M78 114 H992" stroke="#BDC1CD" stroke-width="1"/>
+<path d="M117 125.2V385.1" stroke="#BDC1CD" stroke-width="3"/>
+<circle cx="117" cy="125.2" r="6"/>
+<rect x="111" y="379.1" width="12" height="12" fill="#A6473B"/>
+<rect x="86" y="92.2" width="62" height="21" fill="#F5F6F9"/>
+<rect x="86" y="395.1" width="62" height="22" fill="#F5F6F9"/>
+<text x="117" y="110.2" text-anchor="middle">+18.9</text>
+<text x="117" y="413.1" text-anchor="middle" fill="#A6473B">-7.1</text>
+<text x="117" y="475" text-anchor="middle" fill="#242633">101</text>
+<path d="M200 131.4V405.2" stroke="#BDC1CD" stroke-width="3"/>
+<circle cx="200" cy="131.4" r="6"/>
+<rect x="194" y="399.2" width="12" height="12" fill="#A6473B"/>
+<rect x="169" y="98.4" width="62" height="21" fill="#F5F6F9"/>
+<rect x="169" y="415.2" width="62" height="22" fill="#F5F6F9"/>
+<text x="200" y="116.4" text-anchor="middle">+18.3</text>
+<text x="200" y="433.2" text-anchor="middle" fill="#A6473B">-9.1</text>
+<text x="200" y="475" text-anchor="middle" fill="#242633">202</text>
+<path d="M283 167.7V383.9" stroke="#BDC1CD" stroke-width="3"/>
+<circle cx="283" cy="167.7" r="6"/>
+<rect x="277" y="377.9" width="12" height="12" fill="#A6473B"/>
+<rect x="252" y="134.7" width="62" height="21" fill="#F5F6F9"/>
+<rect x="252" y="393.9" width="62" height="22" fill="#F5F6F9"/>
+<text x="283" y="152.7" text-anchor="middle">+14.6</text>
+<text x="283" y="411.9" text-anchor="middle" fill="#A6473B">-7.0</text>
+<text x="283" y="475" text-anchor="middle" fill="#242633">303</text>
+<path d="M366 151.0V382.1" stroke="#BDC1CD" stroke-width="3"/>
+<circle cx="366" cy="151.0" r="6"/>
+<rect x="360" y="376.1" width="12" height="12" fill="#A6473B"/>
+<rect x="335" y="118.0" width="62" height="21" fill="#F5F6F9"/>
+<rect x="335" y="392.1" width="62" height="22" fill="#F5F6F9"/>
+<text x="366" y="136.0" text-anchor="middle">+16.3</text>
+<text x="366" y="410.1" text-anchor="middle" fill="#A6473B">-6.8</text>
+<text x="366" y="475" text-anchor="middle" fill="#242633">404</text>
+<path d="M449 143.8V388.5" stroke="#BDC1CD" stroke-width="3"/>
+<circle cx="449" cy="143.8" r="6"/>
+<rect x="443" y="382.5" width="12" height="12" fill="#A6473B"/>
+<rect x="418" y="110.8" width="62" height="21" fill="#F5F6F9"/>
+<rect x="418" y="398.5" width="62" height="22" fill="#F5F6F9"/>
+<text x="449" y="128.8" text-anchor="middle">+17.0</text>
+<text x="449" y="416.5" text-anchor="middle" fill="#A6473B">-7.5</text>
+<text x="449" y="475" text-anchor="middle" fill="#242633">505</text>
+<path d="M532 155.4V393.7" stroke="#BDC1CD" stroke-width="3"/>
+<circle cx="532" cy="155.4" r="6"/>
+<rect x="526" y="387.7" width="12" height="12" fill="#A6473B"/>
+<rect x="501" y="122.4" width="62" height="21" fill="#F5F6F9"/>
+<rect x="501" y="403.7" width="62" height="22" fill="#F5F6F9"/>
+<text x="532" y="140.4" text-anchor="middle">+15.9</text>
+<text x="532" y="421.7" text-anchor="middle" fill="#A6473B">-8.0</text>
+<text x="532" y="475" text-anchor="middle" fill="#242633">606</text>
+<path d="M615 137.6V409.2" stroke="#BDC1CD" stroke-width="3"/>
+<circle cx="615" cy="137.6" r="6"/>
+<rect x="609" y="403.2" width="12" height="12" fill="#A6473B"/>
+<rect x="584" y="104.6" width="62" height="21" fill="#F5F6F9"/>
+<rect x="584" y="419.2" width="62" height="22" fill="#F5F6F9"/>
+<text x="615" y="122.6" text-anchor="middle">+17.6</text>
+<text x="615" y="437.2" text-anchor="middle" fill="#A6473B">-9.5</text>
+<text x="615" y="475" text-anchor="middle" fill="#242633">707</text>
+<path d="M698 99.6V395.7" stroke="#BDC1CD" stroke-width="3"/>
+<circle cx="698" cy="99.6" r="6"/>
+<rect x="692" y="389.7" width="12" height="12" fill="#A6473B"/>
+<rect x="667" y="66.6" width="62" height="21" fill="#F5F6F9"/>
+<rect x="667" y="405.7" width="62" height="22" fill="#F5F6F9"/>
+<text x="698" y="84.6" text-anchor="middle">+21.4</text>
+<text x="698" y="423.7" text-anchor="middle" fill="#A6473B">-8.2</text>
+<text x="698" y="475" text-anchor="middle" fill="#242633">808</text>
+<path d="M781 155.2V386.1" stroke="#BDC1CD" stroke-width="3"/>
+<circle cx="781" cy="155.2" r="6"/>
+<rect x="775" y="380.1" width="12" height="12" fill="#A6473B"/>
+<rect x="750" y="122.2" width="62" height="21" fill="#F5F6F9"/>
+<rect x="750" y="396.1" width="62" height="22" fill="#F5F6F9"/>
+<text x="781" y="140.2" text-anchor="middle">+15.9</text>
+<text x="781" y="414.1" text-anchor="middle" fill="#A6473B">-7.2</text>
+<text x="781" y="475" text-anchor="middle" fill="#242633">909</text>
+<path d="M864 159.3V392.7" stroke="#BDC1CD" stroke-width="3"/>
+<circle cx="864" cy="159.3" r="6"/>
+<rect x="858" y="386.7" width="12" height="12" fill="#A6473B"/>
+<rect x="833" y="126.3" width="62" height="21" fill="#F5F6F9"/>
+<rect x="833" y="402.7" width="62" height="22" fill="#F5F6F9"/>
+<text x="864" y="144.3" text-anchor="middle">+15.5</text>
+<text x="864" y="420.7" text-anchor="middle" fill="#A6473B">-7.9</text>
+<text x="864" y="475" text-anchor="middle" fill="#242633">1010</text>
+<path d="M947 156.7V382.1" stroke="#BDC1CD" stroke-width="3"/>
+<circle cx="947" cy="156.7" r="6"/>
+<rect x="941" y="376.1" width="12" height="12" fill="#A6473B"/>
+<rect x="916" y="123.7" width="62" height="21" fill="#F5F6F9"/>
+<rect x="916" y="392.1" width="62" height="22" fill="#F5F6F9"/>
+<text x="947" y="141.7" text-anchor="middle">+15.7</text>
+<text x="947" y="410.1" text-anchor="middle" fill="#A6473B">-6.8</text>
+<text x="947" y="475" text-anchor="middle" fill="#242633">1111</text>
+<text x="532" y="516" text-anchor="middle">初始速度种子</text>
+</g></svg>

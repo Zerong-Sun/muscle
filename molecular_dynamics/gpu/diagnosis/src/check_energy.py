@@ -34,7 +34,7 @@ def recompute(root,reducers):
                         assert np.isclose(float(x[k]),float(y[k]),rtol=1e-9,atol=1e-11),(p,k,x,y)
 
 
-def forces_check(root,variants,labels,test):
+def forces_check(root,variants,labels,test,ref=V9):
     tiles = read(root/'tiles.csv')
     audit = read(root/'audit.csv')
     forces = read(root/'forces.csv')
@@ -50,9 +50,10 @@ def forces_check(root,variants,labels,test):
             np.testing.assert_allclose([float(x[k]) for k in ('ref_l2','ref_max','ref_dE')],
                                        [float(y[k]) for k in ('rel_l2','max_abs_force_kJ_mol_nm','delta_E_kJ_mol')],
                                        rtol=1e-10,atol=1e-12)
-    assert all(int(r['components_changed'])==0 for r in forces if r['control']=='V9' and r['mode']==labels[test])
+    matched = [r for r in forces if r['control']==labels[ref] and r['mode']==labels[test]]
+    assert len(matched)==21 and all(int(r['components_changed'])==0 for r in matched)
     for kind in ('pair','broad'):
-        a,b = [(root/f'{kind}_{v}.csv').read_bytes() for v in (V9,test)]
+        a,b = [(root/f'{kind}_{v}.csv').read_bytes() for v in (ref,test)]
         assert a==b
 
 

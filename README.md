@@ -25,6 +25,7 @@ Muscle 研究环境变化如何影响蛋白质功能、评分能否改善设计�
 | [无分支全区间静电近似](molecular_dynamics/gpu/diagnosis/JOINT.md) | V8 联合拟合势能与力，三批进程耗时相对 V2 降低 2.23%、2.11%、1.74%。两个种子的 1 ns 平均漂移增加 1.73% | [公式与精度](molecular_dynamics/gpu/diagnosis/JOINT.md#precision) · [长期漂移](molecular_dynamics/gpu/diagnosis/JOINT.md#drift) · [复算](molecular_dynamics/gpu/diagnosis/JOINT.md#files) |
 | [GPU 有限精度静电](molecular_dynamics/gpu/diagnosis/FINITE.md) | V9 力因子均方根误差比 V8 低 35.4%，进程耗时比 V2 低约 2%。五个种子中仅两个的 1 ns 漂移低于 V8 | [计时](molecular_dynamics/gpu/diagnosis/FINITE.md#speed) · [长期漂移](molecular_dynamics/gpu/diagnosis/FINITE.md#drift) · [复算](molecular_dynamics/gpu/diagnosis/FINITE.md#files) |
 | [GPU 长期能量漂移](molecular_dynamics/gpu/diagnosis/ENERGY.md) | V10F 在 M2 Pro 的 Villin 测试中，八种子 1 ns 平均漂移较 V9 下降 84.33%，20 ps 进程耗时比 V2 低 2.43% | [误差分项](molecular_dynamics/gpu/diagnosis/ENERGY.md#factor) · [端到端计时](molecular_dynamics/gpu/diagnosis/ENERGY.md#speed) · [归档](molecular_dynamics/gpu/diagnosis/results/v10/) |
+| [GPU 坐标写回与质心操作](molecular_dynamics/gpu/diagnosis/ORIGIN.md) | V11 相对 V10F 的 11 组 1 ns 平均绝对漂移下降 54.56%，仍有负漂移。20 ps 进程耗时降低 1.26%，限连续运行 | [分项贡献](molecular_dynamics/gpu/diagnosis/ORIGIN.md#factor) · [计时](molecular_dynamics/gpu/diagnosis/ORIGIN.md#speed) · [归档](molecular_dynamics/gpu/diagnosis/results/v11/) |
 
 从仓库根目录运行 `sh molecular_dynamics/tests/verify_archives.sh` 可离线核对已有实验。需要 Python、NumPy、C++17 编译器与 shasum。完整模拟另需[运行环境与依赖](molecular_dynamics/REPRODUCE.md#rerun)。[未获得稳定提速的分组与压缩实验](molecular_dynamics/gpu/diagnosis/COMPRESSION.md#integrity)也保留了原件。
 

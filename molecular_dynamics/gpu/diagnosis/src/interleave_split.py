@@ -27,7 +27,7 @@ def digest(ctx):
 def run(candidate=MAIN, pairs=32, control=BASE, output='interleave.csv'):
     settings = {v:env(v) for v in (control, candidate)}
 
-    from energy import OPTIONS
+    from bench import OPTIONS
     switches = {'EW','VARIANT'} | set().union(*OPTIONS.values())
 
     def activate(v):

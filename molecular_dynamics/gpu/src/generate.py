@@ -134,12 +134,15 @@ original=next(line for line in verlet.splitlines() if 'delta.x*correction' in li
 fixed=verlet.replace(original,'''            mixed3 q = delta.xyz*oneOverDt;
             mixed3 residual = fma(-q,(mixed3)(stepSize.y),delta.xyz);
             velocity.xyz = fma(residual,(mixed3)(oneOverDt),q);''')
-import energy, schedule
+import energy, schedule, origin
 choice=energy.select(fixed,'RESIDUAL','CommonKernelSources::verlet')
 choice=energy.select(energy.impulse(verlet,original),'MD_IMPULSE',choice)
 choice=schedule.register(energy.impulse(verlet,original),choice)
+choice=origin.feedback(schedule.rounded_product(energy.impulse(verlet,original)),choice)
 common=common.replace('cc.compileProgram(CommonKernelSources::verlet);','cc.compileProgram('+choice+');',1)
-emit('CommonKernels.cpp',common)
+emit('CommonKernels.cpp',origin.kernels(common))
+emit('OpenCLContext.cpp',origin.buffers((cl/'OpenCLContext.cpp').read_text()))
+emit('ComputeContext.cpp',origin.centered((root/'common/src/ComputeContext.cpp').read_text()))
 # Separate local xyz accumulators from read-mostly parameters. Keep all barriers and rotations.
 layout=(cl/'kernels/nonbonded.cl').read_text().replace('real fx, fy, fz;','').replace('real padding;','')
 layout=layout.replace('__local AtomData localData','__local real4 partial[FORCE_WORK_GROUP_SIZE];\n    __local AtomData localData')
@@ -164,7 +167,8 @@ settle=settle.replace('xp0.x = xcom + xa3;', '''mixed3 old0=xp0.xyz, old1=xp1.xy
 choice=energy.select(settle,'CENTER','CommonKernelSources::integrationUtilities')
 choice=energy.select(energy.torque(settle),'MD_TORQUE',choice)
 choice=energy.select(schedule.joined(energy.torque(settle)),'MD_JOIN',choice)
-it=schedule.arguments(it)
+choice=energy.select(origin.bonds(schedule.joined(energy.torque(settle))),'MD_BOND',choice)
+it=origin.args(schedule.arguments(it))
 emit('OpenCLIntegrationUtilities.cpp',schedule.dispatch((cl/'OpenCLIntegrationUtilities.cpp').read_text()))
 it=it.replace('context.compileProgram(CommonKernelSources::integrationUtilities, defines);','context.compileProgram('+choice+', defines);')
 emit('IntegrationUtilities.cpp',it)

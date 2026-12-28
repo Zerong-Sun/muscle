@@ -1,6 +1,10 @@
-# OpenMM GPU 诊断｜V10F 保留加速，八种子平均能量漂移降低 84.33%
+# OpenMM GPU 诊断｜V11 进一步降低绝对能量漂移，保留端到端加速
 
-**[V10F 机制与实测](ENERGY.md)** 于 2026 年 12 月 28 日在 M2 Pro 上完成。修正刚性水角冲量和速度回写后，八个种子各跑 1 ns，平均漂移从 V9 的 +111.73 降至 +17.50 kJ/(mol·ns)。首版 V10 失去加速。V10F 改进执行方式后，10 ps、20 ps 进程耗时相对 V2 低 2.21%、2.43%。当前固定 Villin 测试优先采用 V10F。以下各版的推荐和结果保留当时的对照条件。
+**[V11 坐标写回与质心操作](ORIGIN.md)** 在 M2 Pro 单精度 Villin 测试中完成 11 组各 1 ns 的配对。相对 V10F，平均绝对漂移下降 54.56%，有符号均值从 +17.01 变为 −7.73 kJ/(mol·ns)。独立测量的 10 ps、20 ps 进程耗时分别降低 1.16%、1.26%。连续运行优先用 V11，需检查点时沿用 V10F。下列历史版本的结论沿用各自的对照。
+
+[11 组漂移](ORIGIN.md#drift) · [分项贡献](ORIGIN.md#factor) · [写回公式](ORIGIN.md#position) · [质心操作](ORIGIN.md#cm) · [失败记录](ORIGIN.md#screen) · [端到端计时](ORIGIN.md#speed) · [复算](ORIGIN.md#files) · [原件](results/v11/) · [V10 入口](README.v10.md)
+
+**[V10F 机制与实测](ENERGY.md)** 于 2026 年 12 月 28 日在 M2 Pro 上完成。修正刚性水角冲量和速度回写后，八个种子各跑 1 ns，平均漂移从 V9 的 +111.73 降至 +17.50 kJ/(mol·ns)。首版 V10 失去加速。V10F 改进执行方式后，10 ps、20 ps 进程耗时相对 V2 低 2.21%、2.43%。
 
 [八种子漂移](ENERGY.md#drift) · [分项贡献](ENERGY.md#factor) · [失败记录](ENERGY.md#screen) · [计时](ENERGY.md#speed) · [原件](results/v10/) · [复算](ENERGY.md#files) · [V9 入口](README.v9.md)
 

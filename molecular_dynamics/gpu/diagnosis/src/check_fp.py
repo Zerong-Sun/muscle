@@ -100,11 +100,11 @@ def integrity(root):
     print('V9 hashes, sources and derived tables verified')
 
 
-def timing(root,batches=BATCHES,version="V9"):
+def timing(root,batches=BATCHES,version="V9",width=3):
     for stage,(_,steps) in batches.items():
         rows=read(root/(stage+'.csv'))
         with zipfile.ZipFile(root/(stage+'_raw.zip')) as z:
-            assert z.testzip() is None and len(z.namelist())==3*39
+            assert z.testzip() is None and len(z.namelist())==3*13*width
             for r in rows:
                 key=f"r{r['round']}_{r['variant']}"
                 m=json.loads(z.read(key+'.json'))

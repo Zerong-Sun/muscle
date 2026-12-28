@@ -2,12 +2,16 @@
 from energy import select
 
 
-def register(impulse, default):
+def rounded_product(impulse):
     # Keep a rounded product without volatile private storage. h is positive.
     rounded = impulse.replace('volatile mixed3 freeDelta = velocity.xyz*stepSize.y;',
                               'mixed3 freeDelta = copysign(fabs(velocity.xyz*stepSize.y),velocity.xyz);')
     assert rounded!=impulse
-    return select(rounded,'MD_REG',default)
+    return rounded
+
+
+def register(impulse, default):
+    return select(rounded_product(impulse),'MD_REG',default)
 
 
 def joined(source):

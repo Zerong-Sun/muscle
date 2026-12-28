@@ -13,9 +13,9 @@ BATCHES={'short':(77,5000),'extended':(89,10000)}
 LABEL=dict(zip(NAMES,('V2','V8','V9')))
 
 
-def batch(stage, names=NAMES, batches=BATCHES):
+def batch(stage, names=NAMES, batches=BATCHES, orders=None):
     offset,steps=batches[stage]
-    orders=list(permutations(names))*2
+    orders=list(permutations(names))*2 if orders is None else list(orders)
     random.Random(90721+offset).shuffle(orders)
     Path(stage).mkdir()
     with open(stage+'.csv','x') as f:
