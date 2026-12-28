@@ -71,5 +71,5 @@ for path in sorted(Path().glob('events_*.json')):
     assert buf['alloc','interactingAtoms'][-1]==capacity*32*width
     # 278 diagonal tiles have one endpoint per lane, remaining tiles have two.
     endpoints=32*(2*(mean+468)-278)
-    idx=(4+32*width)
+    idx=(8 if "-round" in v else 4)+32*width
     memory.writerow([v,width,mean,max(counts),capacity,idx*capacity,(mean+468)*1024,idx*mean,endpoints*24,endpoints*24,sum(flags),calls,idx*sum(x*f for x,f in zip(counts,flags))/calls])

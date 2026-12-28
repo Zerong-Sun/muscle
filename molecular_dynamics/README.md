@@ -1,6 +1,6 @@
 # 分子动力学｜CPU、GPU 加速与数值稳定性
 
-本目录独立保存经典分子动力学（MD）的输入、代码、实验记录和研发文档。当前 CPU 推荐保序裁剪，GPU 推荐 V2 运动预测与按需排序。[V6 分段静电实测](gpu/diagnosis/SPLIT.md)未能稳定提速，两个种子的能量漂移变化方向相反。
+本目录独立保存经典分子动力学（MD）的输入、代码、实验记录和研发文档。当前 CPU 推荐保序裁剪，GPU 推荐 V2 运动预测与按需排序。[V7 建表时选择整轮公式](gpu/diagnosis/ROUND_MASK.md)在 20 个种子上均慢于 V2，统一回退到长公式还会使力依赖建表历史。
 
 [算法路线与创新假设](ALGORITHM.md) · [CPU 短程力](short_range/README.md) · [GPU 版本对照](gpu/diagnosis/README.md) · [完整复现](REPRODUCE.md) · [基线测量](#baseline) · [复现与来源](#links)
 
@@ -12,8 +12,9 @@
 | 查看未带来稳定提速的方案 | [V3 分级与跳算](gpu/diagnosis/EXPERIMENTS.md) · [V4 压缩与维护](gpu/diagnosis/COMPRESSION.md) | 减少候选、轮次或存储量未能稳定降低总耗时 |
 | 研究每步计算量 | [V5 逐步回放](gpu/diagnosis/STEP_MATH.md) · [数据与内核](gpu/diagnosis/results/v5/) | 8 次近似在半纳米以外的指定区间通过单函数检查 |
 | 检验完整模拟的速度和漂移 | [V6 端到端](gpu/diagnosis/SPLIT.md) · [两条 1 ns 轨迹](gpu/diagnosis/SPLIT.md#drift) · [力与势能](gpu/diagnosis/SPLIT.md#force) | 严格分段版两批进程耗时增加 4.49% 和 0.56%。平均漂移从 +110.04 变为 +111.01 kJ/(mol·ns) |
+| 检验能否省去逐对分支 | [V7 整轮判断](gpu/diagnosis/ROUND_MASK.md) · [设备跟踪](gpu/diagnosis/ROUND_MASK.md#history) · [四条 1 ns 轨迹](gpu/diagnosis/ROUND_MASK.md#drift) | 61.79% 的非空普通轮次可提前判定全远，两种策略复测相对 V2 多用 13.97% 和 11.99% 进程时间 |
 
-以上数据限于 2026 年 12 月 27–28 日 Apple M2 Pro 上的 8,867 原子 Villin 测试。各行使用各自基线。使用 Python、NumPy、C++17 编译器和 shasum，在本目录运行以下命令即可离线复核已有 CPU、GPU 实验及 V5、V6 归档。
+以上数据限于 2026 年 12 月 27–28 日 Apple M2 Pro 上的 8,867 原子 Villin 测试。各行使用各自基线。使用 Python、NumPy、C++17 编译器和 shasum，在本目录运行以下命令即可离线复核已有 CPU、GPU 实验及 V5 至 V7 归档。
 
 ```sh
 sh tests/verify_archives.sh
@@ -28,7 +29,7 @@ sh tests/verify_archives.sh
 
 **优化时先检查邻居表与能量漂移，再提高力计算吞吐。** 本机对照显示，修改邻居表策略对短时能量斜率的影响大于加密 PME 网格。本节基线每条轨迹只有 10 ps，无法据此预测纳秒或微秒的误差。长期风险判断另用论文中的独立重复和长时间对照。
 
-[自研 MD 算法路线与数学问题](ALGORITHM.md)区分物理模型和数值求解方法，整理与现有工作的差异。当前 GPU 推荐 V2，下一步可验证按整轮选择静电公式。
+[自研 MD 算法路线与数学问题](ALGORITHM.md)区分物理模型和数值求解方法，整理与现有工作的差异。当前 GPU 推荐 V2，下一步建议优先测试不增加轮内分支的单一近似，并约束力与势能导数的残差。
 
 [独立 GPU 优化与数值稳定性实验](gpu/README.md)以原始 OpenMM OpenCL 单精度版为基线。短程性能组合加刚性水约束修正后，10 ps 端到端耗时下降 5.68%。两组种子 1 ns 的平均能量漂移降低 82.46%，仍为正值。
 

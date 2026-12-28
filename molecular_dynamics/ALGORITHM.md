@@ -1,6 +1,6 @@
 # 自研经典分子动力学算法｜先减少每步力计算，再验证能否降低更新频率
 
-建议先研发一套在 OpenMM 上运行的经典分子动力学（MD）求解算法。保留现有力场和 2 fs 时间步，让每次计算力时用更少的运算得到可核验的结果。当前推荐 [V2 运动预测与按需排序](gpu/diagnosis/MOTION.md)。下一项优先验证的假设是，能否在建邻居表时就判定哪些整组原子对可以使用计算量更小的静电公式。
+建议先研发一套在 OpenMM 上运行的经典分子动力学（MD）求解算法。保留现有力场和 2 fs 时间步，让每次计算力时用更少的运算得到可核验的结果。当前推荐 [V2 运动预测与按需排序](gpu/diagnosis/MOTION.md)。[V7 建表时选择整轮静电公式](gpu/diagnosis/ROUND_MASK.md)能提前确定 61.79% 的非空普通轮次全在远区。两种实现各测 20 个种子，均慢于 V2。下一步建议先研究全区间单一近似，同时限制力与势能导数的残差。
 
 截至 2026 年 12 月 28 日（UTC+8），[V5 的 8 次公式](gpu/diagnosis/STEP_MATH.md)已经接入 M2 Pro 的完整模拟。**逐对分段未能稳定提速，保留 V2。** 两条 1 ns 的平均能量漂移从 +110.04 变为 +111.01 kJ/(mol·ns)，两个种子的变化方向相反。[V6 对照与原始数据](gpu/diagnosis/SPLIT.md)
 
@@ -24,10 +24,10 @@
 |---|---|---|
 | [GROMACS 的粒子簇、双层表和滚动裁剪](https://arxiv.org/pdf/2006.09167) | V2 按速度移动每个原子的预测球心，区分氢与其他原子的活动半径。每步先查越界，仅重建时排序 | [6 轮 10 ps 配对](gpu/diagnosis/MOTION.md#speed)相对原始 OpenMM 进程耗时中位降幅 11.36%，相对 V1 降 6.97%。已有按需排序时，加运动预测后进程耗时再降 1.85% |
 | [Thaler 与 Keller，IPDPS 2026](https://arxiv.org/abs/2602.19873)用空间填充曲线和簇编号差分压缩列表 | V3、V4 保留既有原子顺序，按两个端点的运动等级索引待激活的相互作用，另做了块标记版本 | [逐对索引](gpu/diagnosis/COMPRESSION.md#codec)最多缩小 49.04%，维护变慢。[块标记版](gpu/diagnosis/COMPRESSION.md#timing)两批进程耗时中位增加 2.38% 和 1.59%，两者是不同实验 |
-| [OpenMM 的实空间静电](https://docs.openmm.org/latest/userguide/theory/02_standard_forces.html)和[项目已有双链近似](gpu/README.md#transfer) | 本次提出把运动范围的用途从“整组能否跳过”扩展到“这一整组最低需要几次多项式”。不用保存上一步的逐对力 | [7 帧回放](gpu/diagnosis/STEP_MATH.md#rounds)和[设备公式核验](gpu/diagnosis/STEP_MATH.md#factor)支持试做。能否用同一距离稳定地选公式仍需解决 |
+| [OpenMM 的实空间静电](https://docs.openmm.org/latest/userguide/theory/02_standard_forces.html)和[项目已有双链近似](gpu/README.md#transfer) | 本次提出把运动范围的用途从“整组能否跳过”扩展到“这一整组最低需要几次多项式”。不用保存上一步的逐对力 | [V7 实机验证](gpu/diagnosis/ROUND_MASK.md#history)发现，未确认轮次统一用长公式时，同一距离的力会依赖建表历史。保留逐对判断能避免这个问题，但耗时增加 |
 | OpenMM 刚性水约束 | 约束后按质量补回共同平移，尽量消除单精度内部冲量残差 | [V1 两个种子各 1 ns](gpu/README.md#stability)的平均漂移从 +647.10 降到 +113.50 kJ/(mol·ns)。[V2](gpu/diagnosis/MOTION.md#accuracy)仍有 +110.04，原因未完全分离 |
 
-**最值得检验的创新假设**是让同一个几何下界同时决定是否算、用哪种公式算、何时需要恢复。若它比每步重新判别更便宜，而且不引入依赖邻居表历史的力误差，就有独立的算法价值。速度预测、分段近似、压缩和多时间步都有既有研究。以上比较只说明项目差异，尚不足以主张首创或快于 GROMACS、IPDPS 论文实现。
+**已测试的算法假设**是让同一个几何下界同时决定是否算、用哪种公式算、何时需要恢复。若它比每步重新判别更便宜，而且不引入依赖邻居表历史的力误差，就有独立的算法价值。速度预测、分段近似、压缩和多时间步都有既有研究。以上比较只说明项目差异，尚不足以主张首创或快于 GROMACS、IPDPS 论文实现。
 
 <a id="step"></a>
 ## 3　每个时间步到底重复了哪些计算
@@ -52,7 +52,7 @@
 
 对 1 nm 内的短程静电，近处变化快，较远处可在更窄区间拟合。先试 0.5 nm 分界。[当前回放](gpu/diagnosis/STEP_MATH.md#rounds)中，89.74% 的普通命中落在远段，75.31% 的非空轮次全部落在远段，57.40% 可以由建表时的距离加位移界提前确认。第三个数决定能否免去每步逐对分类。
 
-关键问题是**相同距离在不同邻居表下是否得到不同的力**。[V6](gpu/diagnosis/SPLIT.md#implementation)已完成按当前距离逐对选公式的对照。下一步可让确定全远的轮次省去判断。混合轮中同一距离仍按相同规则求值。另测整轮退回 V2 带来的差异。若为了统一规则必须多算两套公式，先测这笔代价再决定是否接入。
+[V6](gpu/diagnosis/SPLIT.md#implementation)按当前距离逐对选择。[V7](gpu/diagnosis/ROUND_MASK.md#speed)只在已确认全远的轮次省去判断，复测比逐对版慢 7.41%。若其余轮次统一使用长公式，仍慢 5.50%，而且在往返扫描的 225 个位置中有 14 处力不同。**几何下界足以确认短公式适用，却不能把其余轮次全部判为近区。**
 
 ### ② 能否让力与势能共用一个数学约束
 
@@ -79,7 +79,7 @@
 
 | 顺序 | 研发交付物 | 验收与停止条件 |
 |---|---|---|
-| 第一轮，固定积分器 | V2、只加分组标记、逐对分段、整轮分段四组开关 | 两种种子逐帧穷举普通对与特殊块，漏算、重复、误分到适用域外均为零。另测越界、跨盒、重排和接点 |
+| 第一轮，固定积分器 | V2、全区间单一近似、联合约束力和势能导数的近似 | 两种种子逐帧穷举普通对与特殊块，漏算、重复、误分到适用域外均为零。另测越界、跨盒、重排和接点 |
 | 第二轮，同坐标验证 | 与双精度参考及 V2 的逐原子力、势能、净力和接点误差表 | 分开比较均方与最大误差。若超出预先由 V2 重复测量确定的容差，先修正公式。按相同坐标强制重建，检查力是否依赖列表历史 |
 | 第三轮，完整设备测试 | 建表、力内核、积分与进程计时，分开报告 | 建议至少 8 轮随机交叉配对，换种子复测，报告配对中位降幅和区间。若区间含零，保留实验分支。通过后再用多个种子各跑 1 ns 验证漂移，并增加第二种规模 |
 | 独立分支 | 2/2 fs 与 2/4 fs 的分裂积分测试 | 单独报告积分误差和收益，不与短程百分比相加。出现共振或稳定性退化时停用 |
@@ -90,6 +90,6 @@
 ## 6　来源与历史入口
 
 - 原始输入 [warm.gro](data/v1/warm.gro)、[topol.top](data/v1/topol.top) 与 [run.py](gpu/src/run.py)。[GPU 复测环境](gpu/REPRODUCE.md)。
-- 项目各阶段的 [V1](gpu/README.md)、[V2](gpu/diagnosis/MOTION.md)、[V3](gpu/diagnosis/EXPERIMENTS.md)、[V4](gpu/diagnosis/COMPRESSION.md)、[V5 函数核验](gpu/diagnosis/STEP_MATH.md#files) 和 [V6 完整模拟](gpu/diagnosis/SPLIT.md#files)。
+- 项目各阶段的 [V1](gpu/README.md)、[V2](gpu/diagnosis/MOTION.md)、[V3](gpu/diagnosis/EXPERIMENTS.md)、[V4](gpu/diagnosis/COMPRESSION.md)、[V5 函数核验](gpu/diagnosis/STEP_MATH.md#files)、[V6 完整模拟](gpu/diagnosis/SPLIT.md#files) 和 [V7 整轮选择](gpu/diagnosis/ROUND_MASK.md#files)。
 - Páll 等，[GROMACS 异构并行与动态裁剪，第 V 节](https://arxiv.org/abs/2006.09167)。Thaler 与 Keller，[IPDPS 2026，压缩邻居表，第 II.B 节](https://arxiv.org/abs/2602.19873)。
 - OpenMM [标准力，第 19.6 节](https://docs.openmm.org/latest/userguide/theory/02_standard_forces.html)、[MTSIntegrator](https://docs.openmm.org/latest/api-python/generated/openmm.mtsintegrator.MTSIntegrator.html)。[Nonlinear Resonance Artifacts in Molecular Dynamics Simulations](https://www.sciencedirect.com/science/article/pii/S002199919895879X)。

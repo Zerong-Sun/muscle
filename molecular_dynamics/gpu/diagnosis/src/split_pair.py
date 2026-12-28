@@ -20,7 +20,7 @@ RADII = np.unique(np.r_[0.5+np.arange(-64, 65)*2.**-12,
                         [0.25, 0.375, 0.625, 0.75, 0.875, 1.-2.**-20, 1., 1.+2.**-20]])
 
 
-def single(name):
+def single(name, probe=None):
     import openmm as mm
     from openmm import app, unit as u
     from os import environ
@@ -48,6 +48,8 @@ def single(name):
     assert (Path(environ['OPENMM_PLUGIN_DIR'])/'libOpenMMOpenCL.dylib').resolve() in [
         Path(x).resolve() for x in mm.pluginLoadedLibNames]
     xyz[0] = [0., 1., 1.]
+    if probe is not None:
+        return probe(ctx, xyz, g.getPeriodicBoxVectors()[0][0].value_in_unit(u.nanometer))
     with open(name+'.csv', 'x') as f:
         w = csv.writer(f)
         w.writerow('sweep r_nm energy_kJ_mol force_kJ_mol_nm net_kJ_mol_nm'.split())

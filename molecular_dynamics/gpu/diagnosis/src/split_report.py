@@ -87,13 +87,13 @@ def trajectories(source, out):
     report(out/'drift_means.csv','start_ps end_ps seeds v2_kJ_mol_ns far8_kJ_mol_ns delta_kJ_mol_ns change_pct',averages)
 
 
-def pair_test(source, out):
+def pair_test(source, out, names=('pair_v2','pair_far8','pair_wide')):
     # The sampling grid is binary exact. The two adjacent floats at the
     # threshold are reserved for the jump check, not the uniform quadrature.
     rows, details = [], []
     h = 2.**-12
     points = 0.5+np.arange(-64,65)*h
-    for name in ['pair_v2','pair_far8','pair_wide']:
+    for name in names:
         records = read(source/(name+'.csv'))
         arrays = []
         for sweep in ['forward','reverse']:

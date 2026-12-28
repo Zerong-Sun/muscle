@@ -17,7 +17,8 @@ for script in \
     gpu/diagnosis/src/check_sample.py \
     gpu/diagnosis/src/check_halves.py \
     gpu/diagnosis/src/check_tiers.py \
-    gpu/diagnosis/src/check_split.py
+    gpu/diagnosis/src/check_split.py \
+    gpu/diagnosis/src/check_rounds.py
 do
     printf '\n%s\n' "$script"
     python3 "$script"

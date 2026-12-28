@@ -13,10 +13,14 @@ modes.update({name:dict(TIER=name[4:] or 'base') for name in tier_modes})
 modes['tierall']['TIER']='full'
 half_modes=tier_modes|{'split16','splitall','packed16'}
 
+round_modes={'roundmark': 'mark', 'roundfar': 'far', 'roundgroup': 'group'}
 split_modes={'far8','far8mask','far8wide'}
 
 def env(v,probe=False):
     parts=v.split('-')
+    if round_modes.keys() & set(parts):
+        if parts[:-1]!=['wg128','narrow','dual','wide','center','motion','rank'] or parts[-1] not in round_modes:
+            raise ValueError('Round masks require a single option after V2')
     if split_modes.intersection(parts):
         if parts[:7]!=['wg128','narrow','dual','wide','center','motion','rank'] or parts[7] not in split_modes or parts[8:] not in ([],['early']):
             raise ValueError('Split Ewald requires the V2 Villin baseline')
@@ -25,11 +29,15 @@ def env(v,probe=False):
                      or parts[-1]!=selected[0]):
         raise ValueError('Use a single list experiment after wg128-narrow-dual-wide-center-motion-rank')
     e=os.environ.copy()
-    for key in {'OPENMM_PLUGIN_DIR','FLAGS','TILES','VARIANT','PROFILE_HEADER'}|set().union(*modes.values()):
+    for key in {'OPENMM_PLUGIN_DIR','FLAGS','TILES','VARIANT','PROFILE_HEADER','ROUND_MASK'}|set().union(*modes.values()):
         e.pop(key,None)
     if v!='stock':
         e['OPENMM_PLUGIN_DIR']=str(Path('probe/plugin' if probe else 'plugin').resolve())
-        for m in parts: e.update({'EW':m} if m in split_modes else modes[m])
+        for m in parts:
+            if m in round_modes:
+                e.update(EW='far8wide', ROUND_MASK=round_modes[m])
+            else:
+                e.update({'EW':m} if m in split_modes else modes[m])
     e['VARIANT']=v
     return e
 

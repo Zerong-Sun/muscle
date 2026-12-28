@@ -136,4 +136,5 @@ inline real4 sphere(real4 p, real4 v) {
     nb = replace(nb, arg, arg+'''
             if (getenv("MOTION")) kernels.findInteractingBlocksKernel.setArg<cl::Buffer>(19, context.getVelm().getDeviceBuffer());''')
     from tiers import adapt as add_tiers
-    return add_tiers(nb, original, force, replace)
+    from round_mask import adapt as add_rounds
+    return add_rounds(add_tiers(nb, original, force, replace), original, force, replace)

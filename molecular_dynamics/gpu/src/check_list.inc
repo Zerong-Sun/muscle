@@ -13,7 +13,13 @@
         context.getPosq().download(x);
         exclusionTiles.download(ex);
         exclusions.download(mask);
-        interactingTiles.download(t);
+        if (getenv("ROUND_MASK")) {
+            vector<mm_int2> headers;
+            interactingTiles.download(headers);
+            for (int k=0; k<nt; ++k) {
+                t.push_back(headers[k].x);
+            }
+        } else interactingTiles.download(t);
         if(getenv("NARROW")){
             vector<cl_ushort> shortIDs;
             interactingAtoms.download(shortIDs);

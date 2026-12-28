@@ -1,0 +1,11 @@
+mode,sweep,positions,different_force,max_abs_dF,max_abs_dE,loop_kJ_mol
+V2,pair,139,0,0.0,0.0,
+V2,history,225,0,0.0,0.0,0.0
+wide,pair,139,0,0.0,0.0,
+wide,history,225,0,0.0,0.0,0.0
+mark,pair,139,0,0.0,0.0,
+mark,history,225,0,0.0,0.0,0.0
+far,pair,139,0,0.0,0.0,
+far,history,225,0,0.0,0.0,0.0
+group,pair,139,0,0.0,0.0,
+group,history,225,14,3.0517578125e-05,0.0,-1.7881393432617188e-07
