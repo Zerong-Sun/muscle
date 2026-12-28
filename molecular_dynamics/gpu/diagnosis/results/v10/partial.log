@@ -1,0 +1,10 @@
+generate
+control
+Traceback (most recent call last):
+  File "replay_energy.py", line 87, in <module>
+    replay(path,arm)
+    ~~~~~~^^^^^^^^^^
+  File "replay_energy.py", line 72, in replay
+    assert np.array_equal(state,[x,v])
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^
+AssertionError

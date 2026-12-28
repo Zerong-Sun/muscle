@@ -27,9 +27,15 @@ def digest(ctx):
 def run(candidate=MAIN, pairs=32, control=BASE, output='interleave.csv'):
     settings = {v:env(v) for v in (control, candidate)}
 
+    from energy import OPTIONS
+    switches = {'EW','VARIANT'} | set().union(*OPTIONS.values())
+
     def activate(v):
-        os.environ['EW'] = settings[v]['EW']
-        os.environ['VARIANT'] = v
+        for key in switches:
+            if key in settings[v]:
+                os.environ[key] = settings[v][key]
+            else:
+                os.environ.pop(key, None)
 
     assert pairs>0 and pairs%2==0
     os.environ.update(settings[control])

@@ -14,25 +14,25 @@ OLD=V2.parent/'v8'
 COMPARISONS=((BASE,V8),(BASE,V9),(V8,V9))
 
 
-def timing(source,out):
+def timing(source,out, names=NAMES, batches=BATCHES, comparisons=COMPARISONS, labels=LABEL):
     pairs,summary=[],[]
     rng=np.random.default_rng(92311)
-    for stage,(offset,steps) in BATCHES.items():
+    for stage,(offset,steps) in batches.items():
         raw=read(source/(stage+'.csv'))
         assert len(raw)==39
         t={(int(r['round']),r['variant']):r for r in raw}
         for i in range(-1,12):
-            assert sorted(int(t[i,v]['order']) for v in NAMES)==list(range(3))
+            assert sorted(int(t[i,v]['order']) for v in names)==list(range(3))
             assert all(int(t[i,v]['steps'])==(steps if i>=0 else 250) and
-                       int(t[i,v]['seed'])==(offset+max(0,i))*101 for v in NAMES)
-        orders=[tuple(sorted(NAMES,key=lambda v:int(t[i,v]['order']))) for i in range(12)]
-        assert sorted(orders)==sorted(list(permutations(NAMES))*2)
-        for a,b in COMPARISONS:
+                       int(t[i,v]['seed'])==(offset+max(0,i))*101 for v in names)
+        orders=[tuple(sorted(names,key=lambda v:int(t[i,v]['order']))) for i in range(12)]
+        assert sorted(orders)==sorted(list(permutations(names))*2)
+        for a,b in comparisons:
             for metric in ('wall_s','loop_s'):
                 x,y=[np.array([float(t[i,v][metric]) for i in range(12)]) for v in (a,b)]
                 assert np.isfinite(x+y).all() and min(x)>0 and min(y)>0
                 change=100*(y/x-1)
-                key=[stage,LABEL[a],LABEL[b],metric]
+                key=[stage,labels[a],labels[b],metric]
                 for i in range(12):
                     pairs.append([*key,i,t[i,b]['seed'],x[i],y[i],change[i]])
                 samples=rng.choice(change,size=(20000,12))

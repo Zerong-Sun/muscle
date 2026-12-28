@@ -1,0 +1,13 @@
+variant,call,tile_count,exclusion_tiles,sentinels,in_radius,valid_pairs,missed,duplicate,duplicate_slots
+wg128-narrow-dual-wide-center-motion-rank-fp7,0,8429,468,4575,1871553,1860084,0,0,0
+wg128-narrow-dual-wide-center-motion-rank-fp7,4,8429,468,4575,1871528,1860059,0,0,0
+wg128-narrow-dual-wide-center-motion-rank-fp7,9,8425,468,4467,1871210,1859741,0,0,0
+wg128-narrow-dual-wide-center-motion-rank-fp7,30,8445,468,4307,1871486,1860017,0,0,0
+wg128-narrow-dual-wide-center-motion-rank-fp7,101,8507,468,4023,1871175,1859706,0,0,0
+wg128-narrow-dual-wide-center-motion-rank-fp7,250,8627,468,4285,1871262,1859793,0,0,0
+wg128-narrow-dual-wide-center-motion-rank-fp7-compact,0,8429,468,4575,1871553,1860084,0,0,0
+wg128-narrow-dual-wide-center-motion-rank-fp7-compact,4,8429,468,4575,1871528,1860059,0,0,0
+wg128-narrow-dual-wide-center-motion-rank-fp7-compact,9,8425,468,4467,1871210,1859741,0,0,0
+wg128-narrow-dual-wide-center-motion-rank-fp7-compact,30,8445,468,4307,1871487,1860018,0,0,0
+wg128-narrow-dual-wide-center-motion-rank-fp7-compact,101,8507,468,4023,1871173,1859704,0,0,0
+wg128-narrow-dual-wide-center-motion-rank-fp7-compact,250,8627,468,4274,1871267,1859798,0,0,0

@@ -100,8 +100,8 @@ def integrity(root):
     print('V9 hashes, sources and derived tables verified')
 
 
-def timing(root):
-    for stage,(_,steps) in BATCHES.items():
+def timing(root,batches=BATCHES,version="V9"):
+    for stage,(_,steps) in batches.items():
         rows=read(root/(stage+'.csv'))
         with zipfile.ZipFile(root/(stage+'_raw.zip')) as z:
             assert z.testzip() is None and len(z.namelist())==3*39
@@ -117,7 +117,7 @@ def timing(root):
                 energies=list(csv.DictReader(io.StringIO(z.read(key+'.csv').decode())))
                 assert [int(e['step']) for e in energies]==list(range(0,m['steps']+1,250))
                 assert np.isfinite([float(e['total']) for e in energies]).all()
-    print('V9 matched timing metadata and energy logs verified')
+    print(version,'matched timing metadata and energy logs verified')
 
 
 def checks(root):

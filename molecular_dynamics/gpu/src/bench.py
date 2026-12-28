@@ -1,5 +1,6 @@
 """Run from scratch directory with stock wheel in Python environment."""
 from pathlib import Path
+from energy import OPTIONS
 from joint import MODES
 joint_modes=(*MODES,"fp7")
 import sys,subprocess,time,json,os,csv,random,re,statistics
@@ -20,6 +21,11 @@ split_modes={'far8','far8mask','far8wide'}
 
 def env(v,probe=False):
     parts=v.split('-')
+    overrides={}
+    if parts[-1] in OPTIONS:
+        overrides=OPTIONS[parts.pop()]
+        if parts[-1:]!=['fp7']:
+            raise ValueError('Drift probes require V9')
     if set(joint_modes).intersection(parts):
         if parts[:-1]!=['wg128','narrow','dual','wide','center','motion','rank'] or parts[-1] not in joint_modes:
             raise ValueError('Joint Ewald requires a single option after V2')
@@ -34,7 +40,7 @@ def env(v,probe=False):
                      or parts[-1]!=selected[0]):
         raise ValueError('Use a single list experiment after wg128-narrow-dual-wide-center-motion-rank')
     e=os.environ.copy()
-    for key in {'OPENMM_PLUGIN_DIR','FLAGS','TILES','VARIANT','PROFILE_HEADER','ROUND_MASK'}|set().union(*modes.values()):
+    for key in {'OPENMM_PLUGIN_DIR','FLAGS','TILES','VARIANT','PROFILE_HEADER','ROUND_MASK'}|set().union(*modes.values(),*OPTIONS.values()):
         e.pop(key,None)
     if v!='stock':
         e['OPENMM_PLUGIN_DIR']=str(Path('probe/plugin' if probe else 'plugin').resolve())
@@ -43,6 +49,11 @@ def env(v,probe=False):
                 e.update(EW='far8wide', ROUND_MASK=round_modes[m])
             else:
                 e.update({'EW':m} if m in split_modes or m in joint_modes else modes[m])
+    for key,value in overrides.items():
+        if value is None:
+            e.pop(key,None)
+        else:
+            e[key]=value
     e['VARIANT']=v
     return e
 

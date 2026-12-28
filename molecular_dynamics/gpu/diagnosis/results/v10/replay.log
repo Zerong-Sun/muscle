@@ -1,0 +1,8 @@
+generate
+control
+raw
+torque
+impulse
+both
+quotient
+kahan

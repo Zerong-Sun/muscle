@@ -134,7 +134,11 @@ original=next(line for line in verlet.splitlines() if 'delta.x*correction' in li
 fixed=verlet.replace(original,'''            mixed3 q = delta.xyz*oneOverDt;
             mixed3 residual = fma(-q,(mixed3)(stepSize.y),delta.xyz);
             velocity.xyz = fma(residual,(mixed3)(oneOverDt),q);''')
-common=common.replace('cc.compileProgram(CommonKernelSources::verlet);','cc.compileProgram(getenv("RESIDUAL") ? string(R"mmcode('+fixed+')mmcode") : CommonKernelSources::verlet);',1)
+import energy, schedule
+choice=energy.select(fixed,'RESIDUAL','CommonKernelSources::verlet')
+choice=energy.select(energy.impulse(verlet,original),'MD_IMPULSE',choice)
+choice=schedule.register(energy.impulse(verlet,original),choice)
+common=common.replace('cc.compileProgram(CommonKernelSources::verlet);','cc.compileProgram('+choice+');',1)
 emit('CommonKernels.cpp',common)
 # Separate local xyz accumulators from read-mostly parameters. Keep all barriers and rotations.
 layout=(cl/'kernels/nonbonded.cl').read_text().replace('real fx, fy, fz;','').replace('real padding;','')
@@ -143,6 +147,8 @@ layout=re.sub(r'localData\[([^\]]+)\]\.f([xyz])',r'partial[\1].\2',layout)
 nb=nb.replace('string impl = kernelSource;', '''string impl = kernelSource;
     if (getenv("PACK")) impl=R"mmcode('''+layout+''')mmcode";
     if (getenv("UNROLL")) impl=context.replaceStrings(impl,{{"for (j = 0; j < TILE_SIZE; j++)", "#pragma unroll 4\\nfor (j = 0; j < TILE_SIZE; j++)"}});''')
+kahan=energy.compensated((cl/'kernels/nonbonded.cl').read_text())
+nb=nb.replace('string impl = kernelSource;', 'string impl = kernelSource;\n    if (getenv("MD_KAHAN")) impl=R"mmcode('+kahan+')mmcode";')
 from motion import patch
 emit('OpenCLNonbondedUtilities.cpp',patch(nb,(cl/'kernels/findInteractingBlocks.cl').read_text(),
                                           (cl/'kernels/nonbonded.cl').read_text()))
@@ -155,5 +161,10 @@ settle=settle.replace('xp0.x = xcom + xa3;', '''mixed3 old0=xp0.xyz, old1=xp1.xy
         xp1.xyz+=dr;
         xp2.xyz+=dr;
         posDelta[atoms.x] = xp0;''',1)
-it=it.replace('context.compileProgram(CommonKernelSources::integrationUtilities, defines);','context.compileProgram(getenv("CENTER") ? string(R"mmcode('+settle+')mmcode") : CommonKernelSources::integrationUtilities, defines);')
+choice=energy.select(settle,'CENTER','CommonKernelSources::integrationUtilities')
+choice=energy.select(energy.torque(settle),'MD_TORQUE',choice)
+choice=energy.select(schedule.joined(energy.torque(settle)),'MD_JOIN',choice)
+it=schedule.arguments(it)
+emit('OpenCLIntegrationUtilities.cpp',schedule.dispatch((cl/'OpenCLIntegrationUtilities.cpp').read_text()))
+it=it.replace('context.compileProgram(CommonKernelSources::integrationUtilities, defines);','context.compileProgram('+choice+', defines);')
 emit('IntegrationUtilities.cpp',it)

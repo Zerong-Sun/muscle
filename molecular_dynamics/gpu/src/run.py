@@ -5,10 +5,10 @@ import numpy as np
 import openmm as mm
 from openmm import unit as u, app
 
-def context(split=False,reference=False):
+def context(split=False,reference=False,remove_cm=True):
     g=app.GromacsGroFile('warm.gro')
     top=app.GromacsTopFile('topol.top',periodicBoxVectors=g.getPeriodicBoxVectors(),includeDir=os.environ['GMX_INC'])
-    s=top.createSystem(nonbondedMethod=app.PME,nonbondedCutoff=1*u.nanometer,constraints=app.HBonds,rigidWater=True,removeCMMotion=True,ewaldErrorTolerance=1e-5)
+    s=top.createSystem(nonbondedMethod=app.PME,nonbondedCutoff=1*u.nanometer,constraints=app.HBonds,rigidWater=True,removeCMMotion=remove_cm,ewaldErrorTolerance=1e-5)
     assert s.getNumParticles()==8867
     for f in s.getForces():
         if isinstance(f,mm.NonbondedForce):

@@ -2,6 +2,8 @@
 
 在 Apple M2 Pro 上使用含 8,867 个原子的显式水 Villin 蛋白，以原始 OpenMM 8.6.1 OpenCL 单精度版为基线。**短程力和邻居表优化节省了计算时间，刚性水约束修正降低了能量漂移。** 10 ps 进程耗时配对下降 5.68%，8 轮均更快。两组种子各运行 1 ns，平均能量漂移从 +647.10 降至 +113.50 kJ/(mol·ns)，仍有明显正漂移。[计时](results/v1/paired.csv) · [长轨迹](results/v1/long_summary.csv)
 
+**最新进展。** [V10F 水约束和速度回写](diagnosis/ENERGY.md)在同一 M2 Pro 体系上将 V9 八种子 1 ns 平均漂移从 +111.73 降到 +17.50 kJ/(mol·ns)。20 ps 的进程耗时相对 V2 降低 2.43%。[分项实验](diagnosis/ENERGY.md#factor) · [完整计时](diagnosis/ENERGY.md#speed)
+
 后续的[运动预测与按需排序实验](diagnosis/MOTION.md)相对本文优化版再节省 6.97% 进程时间。[分级预测与整组跳算实验](diagnosis/EXPERIMENTS.md)在离线回放中排除 83.18% 的额外候选。独立的 GPU 对半分组实验少算 13.05% 的轮次，换种子后未观察到稳定净提速。[分级索引压缩实验](diagnosis/COMPRESSION.md)将 2 位表的额外存储减少 49.04%，GPU 端到端测试仍推荐运动预测和按需排序版。[V6 分段静电实机验证](diagnosis/SPLIT.md)完成了两批 10 ps 配对、21 帧同坐标核验与两个种子各 1 ns 的漂移对照，未见稳定收益。[V7 建表时选择整轮公式](diagnosis/ROUND_MASK.md)完成了 20 个种子的计时和四条 1 ns 轨迹，两种方案都慢于 V2。[V8 无分支全区间静电](diagnosis/JOINT.md)相对 V2 的进程耗时降低约 2%，两条 1 ns 的漂移均略增。[V9 按设备输出优化](diagnosis/FINITE.md)保留了约 2% 的速度收益，增加到五个匹配种子后未观察到稳定的漂移改善。以下保留第一轮实验的基线和结果。
 
 [算法瓶颈诊断与真实样本](diagnosis/README.md)说明哪些空算可以成组消除、保序调度的轮数下界，以及未来几步的位移上界怎样限制裁剪。

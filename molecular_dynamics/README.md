@@ -1,6 +1,6 @@
 # 分子动力学｜CPU、GPU 加速与数值稳定性
 
-本目录独立保存经典分子动力学（MD）的输入、代码、实验记录和研发文档。当前 CPU 推荐保序裁剪，GPU 推荐 V2 运动预测与按需排序。[V9 有限精度静电](gpu/diagnosis/FINITE.md)在两个批次中均比 V2 快约 2%，五个种子的 1 ns 漂移没有稳定低于 V8。
+本目录独立保存经典分子动力学（MD）的输入、代码、实验记录和研发文档。CPU 推荐保序裁剪。针对本项目的 M2 Pro 单精度 Villin 测试，GPU 优先采用 [V10F](gpu/diagnosis/ENERGY.md)。该版保留 V9 静电公式，修正水约束和速度回写。八种子 1 ns 平均漂移降低 84.33%，两批进程耗时比 V2 低 2.21% 和 2.43%。
 
 [算法路线与创新假设](ALGORITHM.md) · [CPU 短程力](short_range/README.md) · [GPU 版本对照](gpu/diagnosis/README.md) · [完整复现](REPRODUCE.md) · [基线测量](#baseline) · [复现与来源](#links)
 
@@ -15,8 +15,9 @@
 | 检验能否省去逐对分支 | [V7 整轮判断](gpu/diagnosis/ROUND_MASK.md) · [设备跟踪](gpu/diagnosis/ROUND_MASK.md#history) · [四条 1 ns 轨迹](gpu/diagnosis/ROUND_MASK.md#drift) | 61.79% 的非空普通轮次可提前判定全远，两种策略复测相对 V2 多用 13.97% 和 11.99% 进程时间 |
 | 联合优化势能与力 | [V8 全区间近似](gpu/diagnosis/JOINT.md) · [精度与淘汰记录](gpu/diagnosis/JOINT.md#precision) · [四条 1 ns 轨迹](gpu/diagnosis/JOINT.md#drift) | even7 在 30 组中 28 组更快，平均漂移从 V2 的 +110.04 增至 +111.94 kJ/(mol·ns) |
 | 按 GPU 实际舍入误差选系数 | [V9 全流程](gpu/diagnosis/FINITE.md) · [五种子配对](gpu/diagnosis/FINITE.md#drift) · [搜索回放](gpu/diagnosis/FINITE.md#files) | 力因子均方根误差比 V8 低 35.4%，五种子平均漂移低 0.29%，仅两个种子改善 |
+| 定位长期漂移并验证加速 | [V10 分项实验](gpu/diagnosis/ENERGY.md#factor) · [V10F 独立计时](gpu/diagnosis/ENERGY.md#speed) · [全部原件](gpu/diagnosis/results/v10/) | 八组漂移都降低。首版失去加速，优化回写并合并约束后，20 ps 测试 12 组全部快于 V2 |
 
-以上数据限于 2026 年 12 月 27–28 日 Apple M2 Pro 上的 8,867 原子 Villin 测试。各行使用各自基线。使用 Python、NumPy、C++17 编译器和 shasum，在本目录运行以下命令即可离线复核已有 CPU、GPU 实验及 V5 至 V9 归档。
+以上数据限于 2026 年 12 月 27–28 日 Apple M2 Pro 上的 8,867 原子 Villin 测试。各行使用各自基线。使用 Python、NumPy、C++17 编译器和 shasum，在本目录运行以下命令即可离线复核已有 CPU、GPU 实验及 V5 至 V10 归档。
 
 ```sh
 sh tests/verify_archives.sh
