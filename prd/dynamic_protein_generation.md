@@ -4,12 +4,12 @@
 
 [最新研究进度](dynamic_protein_progress.md) · [GitHub 推送记录](dynamic_protein_progress.md#git) · [方向与优先级](#map) · [静态模型的局限](#limits) · [本项目进展](#progress) · [目标与百倍口径](#goal) · [新模拟框架](#event) · [A 评测与数据](#a) · [B 跨态搜索](#b) · [C 数学与物理](#c) · [D 生成与学习](#d) · [E 计算与存储](#e) · [如何并行](#start) · [复算与来源](#refs)
 
-2026 年 12 月 30 日，[8 条研究分支](dynamic_protein_progress.md#git)已合入主线，覆盖 11 个方向。B3 的最新研究和 V17 长测仍在本地。 [仅本地可查的资料](#local-files)按原路径列在文末。
+2026 年 12 月 30 日，[8 条研究分支](dynamic_protein_progress.md#git)已合入主线，覆盖 11 个方向。B3 的四轮研究另存于[独立分支](https://github.com/Zerong-Sun/muscle/tree/research/b3-20261230)，V17 长测仍在本地。 [历史附件与分支资料](#local-files)按原路径列在文末。
 
 <a id="map"></a>
 ## 1　哪些方向可以分开探索
 
-**首选组合是 B3 找到未知的第二态，C2 和 C3 判断何时能赋予物理时间，D1 检验这些数据能否教会生成模型。** A 组先冻结答案和评价方式，B2 给 B3 提供多样起点，E1 并行降低每次物理核验的成本。[B3 第三轮](#b3)在开发题 t10 通过一次全链确认，三批新题尚未确认。Villin 两个局部侧链取向只供复核。
+**首选组合是 B3 找到未知的第二态，C2 和 C3 判断何时能赋予物理时间，D1 检验这些数据能否教会生成模型。** A 组先冻结答案和评价方式，B2 给 B3 提供多样起点，E1 并行降低每次物理核验的成本。[B3 第四轮](../molecular_dynamics/database/frontier/b3/README.md)在开发题 h02 确认两次，新题未确认，补充对照 a05 出现告警。Villin 两个局部侧链取向只供复核。
 
 [下载任务分工表](dynamic_protein_tracks.csv)。P0 是首批要打通的环节，P1 要在有初步证据后比较，P2 依赖更强前提。表中列出建议负责人角色和输入就绪后的首轮时限，实际进度见分工表的状态列。单击编号可看对照、失败判据和备选思路。
 
@@ -21,7 +21,7 @@
 | [A4 未见折叠泛化](#a4) · [已审计](../molecular_dynamics/database/frontier/a4/README.md) | 分离家族记忆与迁移能力 | 识别需要物理补算的样本 | P0 · 泛化评测 · 1 周 |
 | [B1 慢变量和状态边界](#b1) · [45 个条件均保留连续坐标](../molecular_dynamics/database/frontier/b1/README.md) | 识别会停留的不同状态 | 给出连续慢变量 | P0 · 统计物理 · 1 周 |
 | [B2 大幅构象提案](#b2) · [两轮实验与显式水复验](../molecular_dynamics/database/frontier/b2/README.md) | 从 A 提出远离原盆地的可行候选 | 改进局部构象支持范围 | P0 · 几何算法 · 1 周 |
-| [B3 未知终态搜索](#b3) · [候选生成与独立复验](#local-1) | 仅给 A 发现被隐藏的 B | 给出经验证的探索前沿 | P0 · 稀有事件采样 · 2 周 |
+| [B3 未知终态搜索](#b3) · [第四轮候选生成与独立复验](../molecular_dynamics/database/frontier/b3/README.md) | 仅给 A 发现被隐藏的 B | 给出经验证的探索前沿 | P0 · 稀有事件采样 · 2 周 |
 | [B4 已知端点的路径](#b4) | 验证 A 与 B 间通道 | 筛出可能的过渡区域 | P1 · 路径采样 · 2 周 |
 | [C1 平衡权重校正](#c1) | 从偏置候选恢复状态占比 | 识别缺失的状态支持 | P1 · 统计计算 · 2 周 |
 | [C2 带权分支与通量](#c2) | 以更低成本估计首达时间 | 给出通量区间或界限 | P0 · 动力学采样 · 2 周 |
@@ -256,15 +256,19 @@ $$
 <a id="b3"></a>
 ### B3　只给 A，寻找从未展示的 B
 
-**2026-12-30，B3 v3 仅调整候选生成，原提名规则与复验预算不变。** [主版本](#local-14)按起点结构在协同开合与分散扭转之间选择。开发题 t10 混合组首次通过全链确认，6 个种子中有 1 个成功，用 2,560 步。两根起点相距 0.01904 nm，均已在提名中心半径内。[独立复核](#local-15)支持短时重现，尚无从邻域外再访的证据。
+**2026-12-30，[B3 v4](../molecular_dynamics/database/frontier/b3/README.md) 在开发题 h02 确认两次，独立验收未通过。** [本轮只改候选生成](../molecular_dynamics/database/frontier/b3/v4/PLAN.md)，每次仍用 5,120 步，每轮至多提名两处，每处复验两次。h02 直接组 2/6、混合组 0/6。两次确认均由提名半径外的两个起点重现。末三帧逐帧达到接触变化数量要求，与隐藏参照同向且持续的只有 1–2 对。29 道开发题中，1,392 个入选点里有近邻的从 144 个降至 0 个。[逐帧记录](../molecular_dynamics/database/frontier/b3/v4/RECORD.md#h02) · [分散程度](../molecular_dynamics/database/frontier/b3/v4/RECORD.md#diversity)
 
-[三批新题](#local-1)的实验结构、轨迹和后加长链专项分别确认 0/6、0/4、0/2。主版本对照均无告警，补充版本在长链对照 h04 告警。长链题 h02 提名与两条复验的末三帧都匹配隐藏终态，但一条复验接触变化不足，亦无另一根重现。后续优先检验全链和活动区能否同时覆盖，保留 h02、h04 作为开发反例。未确认新题前不比较发现速度。[研究过程与复算](#local-16) · [逐次记录](#local-17) · [逐帧复核](#local-18)
+[轨迹副本](../molecular_dynamics/database/frontier/b3/v4/replicas/README.md)确认 0/3，按结构域计 0/2。[补充晶体](../molecular_dynamics/database/frontier/b3/v4/additional/README.md)确认 0/3，主版在 1/3 道对照告警。a05 的直接组与混合组各 6/6 告警，共用同一批种子。[原定晶体筛查](../molecular_dynamics/database/frontier/b3/v4/crystal/README.md)无合格题，修订排重后的探索组单列 0/1。c02 的另一条路径未满足全链距离。暂不替换上轮基线，不报告加速倍数。[逐次记录](../molecular_dynamics/database/frontier/b3/v4/results/2026-12-30/combined/discoveries.csv) · [复核与复算](../molecular_dynamics/database/frontier/b3/v4/RECORD.md#verify) · [独立 B3 分支](https://github.com/Zerong-Sun/muscle/tree/research/b3-20261230)
 
-**2026-12-29，[B3 v2](#local-19) 完成复验，全链发现目标未通过。** [A1 正式评分](#a1)中，五种方法各跑 6 个种子，每份对 12 道发现题均拒答，几何命中 0/8、误报 0/4。另设[7 道隐藏题和 3 道对照](#local-20)，原规则及放宽提名各跑 300 次。两版同样未确认 B，修订版在 1 道对照误报。放宽提名使精确 B 的事后可接纳数从 3/7 升到 7/7，但原始提案池未覆盖 B。据此决定第三轮保留原门槛，只改生成方式。[逐次总表](#local-21) · [按方法比较](#local-22) · [研究记录与复算](#local-23)
+**2026-12-30，B3 v3 仅调整候选生成，原提名规则与复验预算不变。** [主版本](../molecular_dynamics/database/frontier/b3/v3/PLAN.md)按起点结构在协同开合与分散扭转之间选择。开发题 t10 混合组首次通过全链确认，6 个种子中有 1 个成功，用 2,560 步。两根起点相距 0.01904 nm，均已在提名中心半径内。[独立复核](../molecular_dynamics/database/frontier/b3/v3/audit/README.md)支持短时重现，尚无从邻域外再访的证据。
 
-[同一物理协议的全原子局部试验](#local-24)中，Villin 的 10 个独立参考取向里找回 4 个。另从 A 发射 6 条 30 ps 轨迹，第 5 位 −60° 和第 30 位 180° 各在两条中自发出现。没有合格的同轨迹往返再访。只供人工复查，暂不输出稳态占比、时间或力标签。[局部交接表](../molecular_dynamics/database/frontier/b3/v2/atomic/results/2026-12-29/scores/handoff.csv)
+[第三轮新题](../molecular_dynamics/database/frontier/b3/README-v3.md#loss)的实验结构、轨迹和后加长链专项分别确认 0/6、0/4、0/2。主版本对照均无告警，补充版本在长链对照 h04 告警。长链题 h02 提名与两条复验的末三帧都匹配隐藏终态，但一条复验接触变化不足，亦无另一根重现。后续优先检验全链和活动区能否同时覆盖，保留 h02、h04 作为开发反例。未确认新题前不比较发现速度。[研究过程与复算](../molecular_dynamics/database/frontier/b3/v3/RECORD.md) · [逐次记录](../molecular_dynamics/database/frontier/b3/v3/results/2026-12-29/combined/discoveries.csv) · [逐帧复核](../molecular_dynamics/database/frontier/b3/v3/results/2026-12-29/review/frames.csv)
 
-**首轮存档。** [v1 三批盲测](#local-25)共 8 道隐藏题、4 道对照、360 次搜索。各法确认 0/8，最终告警 0/4。首批 9 段末三帧匹配未获提名。跨种子重复的 6 个候选各换 4 套初速，160 步时 23/24 通过，1,600 步时 0/24 通过。[逐次记录](#local-26) · [成本](#local-27) · [v1 复算](#local-28)
+**2026-12-29，[B3 v2](../molecular_dynamics/database/frontier/b3/README-v2.md) 完成复验，全链发现目标未通过。** [A1 正式评分](../molecular_dynamics/database/frontier/b3/v2/a1_review/README.md)中，五种方法各跑 6 个种子，每份对 12 道发现题均拒答，几何命中 0/8、误报 0/4。另设[7 道隐藏题和 3 道对照](../molecular_dynamics/database/frontier/b3/v2/heldout/README.md)，原规则及放宽提名各跑 300 次。两版同样未确认 B，修订版在 1 道对照误报。放宽提名使精确 B 的事后可接纳数从 3/7 升到 7/7，但原始提案池未覆盖 B。据此决定第三轮保留原门槛，只改生成方式。[逐次总表](../molecular_dynamics/database/frontier/b3/v2/results/2026-12-29/discoveries.csv) · [按方法比较](../molecular_dynamics/database/frontier/b3/v2/results/2026-12-29/contrast/methods.csv) · [研究记录与复算](../molecular_dynamics/database/frontier/b3/v2/RECORD.md)
+
+[同一物理协议的全原子局部试验](../molecular_dynamics/database/frontier/b3/v2/atomic/README.md)中，Villin 的 10 个独立参考取向里找回 4 个。另从 A 发射 6 条 30 ps 轨迹，第 5 位 −60° 和第 30 位 180° 各在两条中自发出现。没有合格的同轨迹往返再访。只供人工复查，暂不输出稳态占比、时间或力标签。[局部交接表](../molecular_dynamics/database/frontier/b3/v2/atomic/results/2026-12-29/scores/handoff.csv)
+
+**首轮存档。** [v1 三批盲测](../molecular_dynamics/database/frontier/b3/archive/2026-12-29-v1.md)共 8 道隐藏题、4 道对照、360 次搜索。各法确认 0/8，最终告警 0/4。首批 9 段末三帧匹配未获提名。跨种子重复的 6 个候选各换 4 套初速，160 步时 23/24 通过，1,600 步时 0/24 通过。[逐次记录](../molecular_dynamics/database/frontier/b3/v1/results/2026-12-29/combined/discoveries.csv) · [成本](../molecular_dynamics/database/frontier/b3/v1/results/2026-12-29/combined/costs.csv) · [v1 复算](../molecular_dynamics/database/frontier/b3/v1/RECORD.md)
 
 **原定方案。** 同一起点和总预算安排四组，分别为独立短 MD 重启、B2 直接生成再校正、连续路径的自适应界面搜索、生成与路径搜索结合。候选 B 只由探索数据定义，冻结后交给隐藏答案评分。已知答案不得用于设进度坐标、筛选或停止。
 
@@ -438,7 +442,7 @@ $$
 | 工作路 | 可立刻开始的部分 | 第一次交接 | 决定是否继续 |
 |---|---|---|---|
 | 甲，数据和独立判分 | [A1、A2](#a1)已交盲测与索引，[A3、A4](#a3)已完成约束和分层核查 | 新题独立评分，复核近邻与时序许可 | 评分应拒绝时间打乱、伪跨态和训练泄漏，否则暂停盲测 |
-| 乙，找新状态 | [B2 已交付 12 个跨溶剂复核起点](#b2)，[B1 已交付连续坐标，未确认分态](#b1) | [B3 第三轮开发题确认，新题未确认](#b3)，用 h02 复查接触变化、h04 复查告警 | 同误报上限下，确认隐藏状态的成本是否下降 |
+| 乙，找新状态 | [B2 已交付 12 个跨溶剂复核起点](#b2)，[B1 已交付连续坐标，未确认分态](#b1) | [B3 第四轮新题未通过](#b3)，用 c02 检查全链误差、a05 检查误报 | 同误报上限下，确认隐藏状态的成本是否下降 |
 | 丙，数学与物理 | [C3 事件模拟](#c3)与 [C4 直接求解](#c4)已完成合成检验和交接核查，[C5](#c5)已完成短时协议拆分与水环境复验，C2 先做重复和权重守恒 | 2 周交等待分布、通量、删失和无效时钟反例。通过后接入 B1、B3 | 能否在独立发射上正确估计等待和出口。按 C4 的独立验证决定能否报告首达时间，证据不足时只保留集合 |
 | 丁，训练和系统 | [D1 已交消融、盲测与独立留出](#d1)，[E1 已核算合格成本并完成 1 ns 配对](#e1) | [训练](../molecular_dynamics/database/frontier/d1/v2/transfer/fit.py) · [预算曲线](../molecular_dynamics/database/frontier/d1/v2/transfer/runs/2026-12-29-D1-E02/results/return.csv) · [单体系与批量成本](../molecular_dynamics/database/frontier/d1/v1/runs/2026-12-29-D1-001/review/batch.csv) | 在同样本预算下能否测出有效增量，计时对照是否可复现 |
 
@@ -502,11 +506,11 @@ SELECT status, count(*) FROM v11_md_observations GROUP BY status;
 - 语言模型和跨学科计算见 [Sample, Mix, or Verify](https://arxiv.org/abs/2610.23255)、[ExpDis](https://arxiv.org/abs/2610.10536)、[TTT-Discover](https://proceedings.mlr.press/v306/yuksekgonul26a.html)、[朗之万推测采样](https://arxiv.org/abs/2606.02455)。
 
 <a id="local-files"></a>
-### 仅在本地保留的引用
+### 历史附件与 B3 分支资料
 
-以下路径相对于仓库根目录。主线中的 [B3 交接记录](../molecular_dynamics/database/frontier/b3/README.md#decision)仅用于复核 C3 的输入。下列 B3 资料引用的是本地研究版本。其他历史附件也未随这 8 条分支提交。
+以下路径相对于仓库根目录。[早期交接记录](../molecular_dynamics/database/frontier/b3/README-c3.md#decision)用于复核 C3 的输入。以下 B3 链接指向本研究分支，其他历史附件未随原有 8 条分支提交。
 
-- <a id="local-1"></a>候选生成与独立复验见 `molecular_dynamics/database/frontier/b3/README.md`。
+- <a id="local-1"></a>[第四轮候选生成与独立复验](../molecular_dynamics/database/frontier/b3/README.md)
 - <a id="local-2"></a>五体系各两次的均值见 `molecular_dynamics/database/frontier/internal/results/summary.csv`。
 - <a id="local-3"></a>10 ps 基线耗时与 moment 耗时之比见 `molecular_dynamics/database/frontier/internal/README.md`。
 - <a id="local-4"></a>代表帧压缩见 `molecular_dynamics/database/frontier/sampling/CORESET.md`。
@@ -519,19 +523,19 @@ SELECT status, count(*) FROM v11_md_observations GROUP BY status;
 - <a id="local-11"></a>内坐标前三轮 96 次见 `molecular_dynamics/database/frontier/internal/results/round3/support.csv`。
 - <a id="local-12"></a>追加 12 次定向提案后见 `molecular_dynamics/database/frontier/internal/results/support.csv`。
 - <a id="local-13"></a>联合下界和可行上界见 `molecular_dynamics/database/frontier/internal/results/joint.csv`。
-- <a id="local-14"></a>主版本见 `molecular_dynamics/database/frontier/b3/v3/PLAN.md`。
-- <a id="local-15"></a>独立复核见 `molecular_dynamics/database/frontier/b3/v3/audit/README.md`。
-- <a id="local-16"></a>研究过程与复算见 `molecular_dynamics/database/frontier/b3/v3/RECORD.md`。
-- <a id="local-17"></a>逐次记录见 `molecular_dynamics/database/frontier/b3/v3/results/2026-12-29/combined/discoveries.csv`。
-- <a id="local-18"></a>逐帧复核见 `molecular_dynamics/database/frontier/b3/v3/results/2026-12-29/review/frames.csv`。
-- <a id="local-19"></a>B3 v2见 `molecular_dynamics/database/frontier/b3/README-v2.md`。
-- <a id="local-20"></a>7 道隐藏题和 3 道对照见 `molecular_dynamics/database/frontier/b3/v2/heldout/README.md`。
-- <a id="local-21"></a>逐次总表见 `molecular_dynamics/database/frontier/b3/v2/results/2026-12-29/discoveries.csv`。
-- <a id="local-22"></a>按方法比较见 `molecular_dynamics/database/frontier/b3/v2/results/2026-12-29/contrast/methods.csv`。
-- <a id="local-23"></a>研究记录与复算见 `molecular_dynamics/database/frontier/b3/v2/RECORD.md`。
-- <a id="local-24"></a>同一物理协议的全原子局部试验见 `molecular_dynamics/database/frontier/b3/v2/atomic/README.md`。
-- <a id="local-25"></a>v1 三批盲测见 `molecular_dynamics/database/frontier/b3/archive/2026-12-29-v1.md`。
-- <a id="local-26"></a>逐次记录见 `molecular_dynamics/database/frontier/b3/v1/results/2026-12-29/combined/discoveries.csv`。
-- <a id="local-27"></a>成本见 `molecular_dynamics/database/frontier/b3/v1/results/2026-12-29/combined/costs.csv`。
-- <a id="local-28"></a>v1 复算见 `molecular_dynamics/database/frontier/b3/v1/RECORD.md`。
+- <a id="local-14"></a>[主版本](../molecular_dynamics/database/frontier/b3/v3/PLAN.md)
+- <a id="local-15"></a>[独立复核](../molecular_dynamics/database/frontier/b3/v3/audit/README.md)
+- <a id="local-16"></a>[研究过程与复算](../molecular_dynamics/database/frontier/b3/v3/RECORD.md)
+- <a id="local-17"></a>[逐次记录](../molecular_dynamics/database/frontier/b3/v3/results/2026-12-29/combined/discoveries.csv)
+- <a id="local-18"></a>[逐帧复核](../molecular_dynamics/database/frontier/b3/v3/results/2026-12-29/review/frames.csv)
+- <a id="local-19"></a>[B3 v2](../molecular_dynamics/database/frontier/b3/README-v2.md)
+- <a id="local-20"></a>[7 道隐藏题和 3 道对照](../molecular_dynamics/database/frontier/b3/v2/heldout/README.md)
+- <a id="local-21"></a>[逐次总表](../molecular_dynamics/database/frontier/b3/v2/results/2026-12-29/discoveries.csv)
+- <a id="local-22"></a>[按方法比较](../molecular_dynamics/database/frontier/b3/v2/results/2026-12-29/contrast/methods.csv)
+- <a id="local-23"></a>[研究记录与复算](../molecular_dynamics/database/frontier/b3/v2/RECORD.md)
+- <a id="local-24"></a>[同一物理协议的全原子局部试验](../molecular_dynamics/database/frontier/b3/v2/atomic/README.md)
+- <a id="local-25"></a>[v1 三批盲测](../molecular_dynamics/database/frontier/b3/archive/2026-12-29-v1.md)
+- <a id="local-26"></a>[逐次记录](../molecular_dynamics/database/frontier/b3/v1/results/2026-12-29/combined/discoveries.csv)
+- <a id="local-27"></a>[成本](../molecular_dynamics/database/frontier/b3/v1/results/2026-12-29/combined/costs.csv)
+- <a id="local-28"></a>[v1 复算](../molecular_dynamics/database/frontier/b3/v1/RECORD.md)
 - <a id="local-29"></a>verify.py见 `molecular_dynamics/database/frontier/internal/verify.py`。

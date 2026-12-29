@@ -12,6 +12,8 @@
 
 [B2 协同开合与显式水复验](frontier/b2/README.md)保留 [12 个结构起点](frontier/b2/v2/results/2026-12-29_B2_002/supported.csv)。两轮模拟和显式水复验均观察到同组接触打开，尚未确认第二稳态。
 
+[B3 未知终态搜索](frontier/b3/README.md)第四轮只改候选生成。开发题 h02 直接组确认 2/6，独立新题仍未确认，补充晶体对照 a05 出现告警。[逐次记录](frontier/b3/v4/results/2026-12-30/combined/discoveries.csv)含本轮 2,940 次新运行和 870 次历史基线。[局部取向交接表](frontier/b3/v2/atomic/results/2026-12-29/scores/handoff.csv)仅供复核，不提供占比、物理时间或全原子力标签。
+
 [C4 直接求解与定向补样](frontier/c4/README.md)已完成合成验证。[C5 环境对照与独立复验](frontier/c5/README.md)显示，水构型会影响 Villin 在 0.2 ps 内的局部越界概率。两项研究均未确认真实状态的首达时间。
 
 [D1 条件构象生成](frontier/d1/README.md)已完成独立留出与盲测。新接触误差升高，暂停扩库。[新增预算收益](frontier/d1/v2/transfer/README.md#budget)

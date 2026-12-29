@@ -12,6 +12,8 @@
 
 [B2 协同开合与显式水复验](b2/README.md)保留 [12 个结构起点](b2/v2/results/2026-12-29_B2_002/supported.csv)。两轮模拟和显式水复验均观察到同组接触打开，尚未确认第二稳态。
 
+[B3 未知终态搜索](b3/README.md)第四轮只改候选生成。开发题 h02 直接组确认 2/6，独立新题仍未确认，补充晶体对照 a05 出现告警。
+
 [C3 事件驱动模拟](c3/README.md)在分段点未知的合成试验中检验出口与等待时间。带记忆且变化较弱时，每入口训练量从 1,536 条增至 6,144 条，新入态可同时报出口和等待时间的次数从 0/24 增至 24/24。真实蛋白仍缺少跨态计时证据。
 
 [C4 直接求解与定向补样](c4/README.md)已完成合成验证。[C5 环境对照与独立复验](c5/README.md)显示，水构型会影响 Villin 在 0.2 ps 内的局部越界概率。两项研究均未确认真实状态的首达时间。
@@ -26,4 +28,4 @@
 
 GPU 的精度与成本依据见 [V16 原始对照](../../gpu/diagnosis/V16.md)、[E1 第二轮复核程序](e1/v2/check.py)和[近场与远场计算方案](../README.md#math)。
 
-B3 仅随 C3 收录了[早期交接记录](b3/README.md#decision)及其依赖。新一轮搜索记录和 V17 长测留在本地。部分历史报告引用了未随分支提交的附件，原始引用保留在 [B3 题组](b3/v1/panel/README.md)、[B3 上游资料](b3/v2/upstream/README.md)、[内部评测](internal/ASSESS.md)、[方法说明](internal/METHODS.md)和[采样记录](sampling/README.md)中。
+主线随 C3 收录了 B3 的[早期交接记录](b3/README-c3.md#decision)及其依赖。B3 四轮搜索另存于[独立分支](https://github.com/Zerong-Sun/muscle/tree/research/b3-20261230)，V17 长测留在本地。部分历史报告引用了未随分支提交的附件，原始引用保留在 [B3 题组](b3/v1/panel/README.md)、[B3 上游资料](b3/v2/upstream/README.md)、[内部评测](internal/ASSESS.md)、[方法说明](internal/METHODS.md)和[采样记录](sampling/README.md)中。
