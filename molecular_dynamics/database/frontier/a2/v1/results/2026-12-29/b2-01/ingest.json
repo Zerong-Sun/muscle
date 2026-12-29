@@ -1,0 +1,54 @@
+{
+  "added": {
+    "candidate": 1280,
+    "segment": 265
+  },
+  "added_md_frames": 1810,
+  "added_valid": {
+    "valid_force": 0,
+    "valid_population": 0,
+    "valid_structure": 454,
+    "valid_time": 0
+  },
+  "base_rows": 5128,
+  "branch_cpu_core_s": 12.095478000000007,
+  "branch_wall_s": 130.9637761306949,
+  "duplicate_sources": {
+    "b2": 81,
+    "internal": 760
+  },
+  "duplicates": 841,
+  "inputs": {
+    "molecular_dynamics/database/frontier/a2/v1/ingest.py": "68b1fc34c55fd43d93e011c4c110e376f3f9602b74207d989297b39738a3c563",
+    "molecular_dynamics/database/frontier/a2/v1/results/2026-12-29/run-01/audit.json": "7f8c1172566b6068612a9c3702869888ca1a3824bd15cb728e5d282b7d575312",
+    "molecular_dynamics/database/frontier/a2/v1/results/2026-12-29/run-01/records.parquet": "5bd72b8b4ac24e25e801338bfb03d8791030aa8d6562c434c387684ecfc1f5a4",
+    "molecular_dynamics/database/frontier/b2/v1/design.json": "b79ee63c5181bb770bb142156cb30e9a24e3b67cb6035278cd86a15a283e595b",
+    "molecular_dynamics/database/frontier/b2/v1/inputs/1e8rA00.npz": "7c0493e8b1478cd913b4b49e47899bc4c565792e788cc60c05780be278bcfb59",
+    "molecular_dynamics/database/frontier/b2/v1/inputs/1gcyA02.npz": "e2448386a4bab4cc1f9b682754f0678ef8ad635789922a7c3fe842066f3fd899",
+    "molecular_dynamics/database/frontier/b2/v1/inputs/1ha8A00.npz": "27a7a77ac404df0ee37e57ac672cedfd21a0c7e5299e82845e9d7ebe1633d509",
+    "molecular_dynamics/database/frontier/b2/v1/inputs/1kloA01.npz": "65956df0ca1b496f41ea4aef1f9ce915eb236f7aa131c3fd92b21b16e12cd221",
+    "molecular_dynamics/database/frontier/b2/v1/inputs/1kwgA03.npz": "77e5223ba8ebc7a307a188fac220568cc921b823a29cc24291379ae845566e3b",
+    "molecular_dynamics/database/frontier/b2/v1/results/2026-12-29_B2_001/candidates.csv": "72c712bb4c4e5749449df357f7aac6888ae07004a2b179eb496a12a047cd345e",
+    "molecular_dynamics/database/frontier/b2/v1/results/2026-12-29_B2_001/cross.physical.json": "45a9a9614a7dccd6bca9ee1239ba06158f6c2a79602f3ffecc1ff2f60d72a61a",
+    "molecular_dynamics/database/frontier/b2/v1/results/2026-12-29_B2_001/mixed.physical.json": "24277a5afe27f78ebc24a976a8e253cb8afa227190aa1116a6ce7517dfe01316",
+    "molecular_dynamics/database/frontier/b2/v1/results/2026-12-29_B2_001/paths.csv": "3ba3a3eda2a5e5c6c7956ec52678d368132d9d7ea46587817699dda81f338954",
+    "molecular_dynamics/database/frontier/b2/v1/results/2026-12-29_B2_001/proposals.parquet": "5b74fa7f5d214ff0c8348d2322984353b776ba37fd9889dd94d5874ca7e4ccee",
+    "molecular_dynamics/database/frontier/b2/v1/results/2026-12-29_B2_001/segments.parquet": "32230837f086d6296f1b7b75a117b777fc2ecbda98833d8faa5d8dd2b4d3e5a5"
+  },
+  "rejected": {
+    "clash": 370,
+    "duplicate_geometry": 721
+  },
+  "rows": 6673,
+  "sha256": "d464892cd03db8847a873359d73ff853423a5fd8b1fda85a243ec50d996d1d50",
+  "total_valid": {
+    "valid_force": 0,
+    "valid_population": 0,
+    "valid_structure": 4931,
+    "valid_time": 735
+  },
+  "valid_by_kind": {
+    "candidate": 189,
+    "segment": 265
+  }
+}
