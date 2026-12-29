@@ -16,7 +16,7 @@ def jobs():
     for block in (1, 2, 3):
         for job in reversed(list(explicit.jobs("S04"))):
             if job["block"] == block:
-                yield dict(job, block=block + 3, seeds=[s + 2000 for s in job["seeds"]])
+                yield dict(job, block=block + 3, seeds=[s + 2000 for s in reversed(job["seeds"])])
 
 
 def main(out, thermal, build):
