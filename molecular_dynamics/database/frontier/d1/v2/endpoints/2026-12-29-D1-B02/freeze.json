@@ -1,0 +1,40 @@
+{
+  "inputs": {
+    "training": {
+      "weights.npz": "5963de45b0ad3982662031eb90e2b255019184944a583ead8b617c5619a99e99",
+      "split.json": "32e29a38cfa79229ad59c5df1b5075eebe43cb65d346521044319ee06e2931a6"
+    },
+    "code": {
+      "molecular_dynamics/database/frontier/d1/v2/endpoints/predict.py": "032e6a0e0ba4589ebec92696bd8a9f339b9288b9ea77607eb3e86c2306bbbddb",
+      "molecular_dynamics/database/frontier/d1/v2/endpoints/protocol.md": "d34a19e24379de1b17b0e5a2e909e17c42f1c77cfce1ae1f65639491702c7080",
+      "molecular_dynamics/database/frontier/d1/v1/model.py": "e5143e0d6382137e22e0482bc77facb5888dc56be8873a8a3e160ae60d1c4fc6",
+      "molecular_dynamics/database/frontier/d1/v2/correlated.py": "3174dde31a35c16d2c4d047189084458c6ab4819aea50d247bf5f0af99e83bb0",
+      "molecular_dynamics/database/frontier/d1/v1/panel.py": "cfd4c07d56a5bfdbd89202f4ec6eb735d7ad553cc7c1f373bf261da602207606",
+      "molecular_dynamics/database/frontier/d1/v1/runs/2026-12-29-D1-001/freeze.json": "f465a2d927d4b5acb79055290956e056c8bf3a3d878a3ad66dc8492573ed2129"
+    },
+    "starts": {
+      "q01": "120d12418283fb243af9813178561400bd6ac667a17260e18de1398481b6e164",
+      "q02": "ee44816d935927e50df9c49c3c0fb41525530875ad6925973e1efdcc12026bc5",
+      "q03": "6d015c76a7631ae49f67b68c0fbe73f8067ecbb6cfc644fe0913118e4ced1266",
+      "q04": "e9a022b064acdd98edf3efc446942cb73ce5a9cacb967ab66f71d73590673ea4",
+      "q05": "7eeec2288be6f553e989c98dce3eae9b1d34044747dda4b0e9ab5dd693954d79",
+      "x01": "a7aba06978693396409daec66739ae35e4c4263b9ccb879f0160f88e70c1fefa",
+      "x02": "251bd2681be46e8cc73cc856c53ab28e21be64b8b13f2459fa512845241a473c",
+      "x03": "033ee26447cf2d7cc3eca55a871299bb40f7a942f5ff27d129543199d6bd470c",
+      "x04": "e39fa29dcf9c788e299404c64f8c1a52054718547bd6c114c6209d7b31f9b86a",
+      "m01": "b5e7affdfded6fabcbe56f24ebb59886a315ff4cff891e4f236cb00b24440fa3",
+      "m02": "32b544cbe179bdeb68ec1d1ea93a296997ed173877341e97f90e087ad3dd33a3",
+      "m03": "9c2c6b4cecfe6d940a7da8a0630ecd015174e13b7352b3093a23593c42b0270e"
+    }
+  },
+  "files": {
+    "predictions.npz": "12c2366a0c8fef5b90050e1a5ee505dc5d6b0d631e291a4056961af84bcf4fe4",
+    "jobs.csv": "d93612cf6c9d26ca51c0115815f9c7b214ad0e9109976eeb6f2048df89a56f6c"
+  },
+  "python": "3.11.5",
+  "numpy": "2.4.6",
+  "device": "CPU",
+  "frozen": "2026-12-29T22:44:49.828696+08:00",
+  "wall_s": 3.532253332901746,
+  "cpu_s": 2.316335
+}

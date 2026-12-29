@@ -1,0 +1,16 @@
+domain,topology,family,record_id,parent_id,seed,array_key,offset,frames,temperature_K,timestep_ps,save_interval_ps,coordinate_unit,valid_time,valid_population,valid_force,wall_s
+1ha8A00,1.10.10,1.10.10.190,internal/1ha8A00/prep,,21900,1ha8A00_initial,0,1,320,0.002,,nm,False,False,False,4.482113625155762
+1ha8A00,1.10.10,1.10.10.190,internal/1ha8A00/ref1,internal/1ha8A00/prep,21901,1ha8A00_refs,0,50,320,0.002,0.2,nm,True,False,False,33.36952016595751
+1ha8A00,1.10.10,1.10.10.190,internal/1ha8A00/ref2,internal/1ha8A00/prep,21902,1ha8A00_refs,50,50,320,0.002,0.2,nm,True,False,False,30.81943566701375
+1e8rA00,2.30.32,2.30.32.30,internal/1e8rA00/prep,,21900,1e8rA00_initial,0,1,320,0.002,,nm,False,False,False,8.097851500147954
+1e8rA00,2.30.32,2.30.32.30,internal/1e8rA00/ref1,internal/1e8rA00/prep,21901,1e8rA00_refs,0,50,320,0.002,0.2,nm,True,False,False,32.26481533399783
+1e8rA00,2.30.32,2.30.32.30,internal/1e8rA00/ref2,internal/1e8rA00/prep,21902,1e8rA00_refs,50,50,320,0.002,0.2,nm,True,False,False,32.574159750016406
+1kloA01,2.10.25,2.10.25.10,internal/1kloA01/prep,,21900,1kloA01_initial,0,1,320,0.002,,nm,False,False,False,6.020865875063464
+1kloA01,2.10.25,2.10.25.10,internal/1kloA01/ref1,internal/1kloA01/prep,21901,1kloA01_refs,0,50,320,0.002,0.2,nm,True,False,False,31.977170916972682
+1kloA01,2.10.25,2.10.25.10,internal/1kloA01/ref2,internal/1kloA01/prep,21902,1kloA01_refs,50,50,320,0.002,0.2,nm,True,False,False,33.551294749835506
+1kwgA03,2.60.40,2.60.40.1180,internal/1kwgA03/prep,,21900,1kwgA03_initial,0,1,320,0.002,,nm,False,False,False,6.070854207966477
+1kwgA03,2.60.40,2.60.40.1180,internal/1kwgA03/ref1,internal/1kwgA03/prep,21901,1kwgA03_refs,0,50,320,0.002,0.2,nm,True,False,False,32.9049593328964
+1kwgA03,2.60.40,2.60.40.1180,internal/1kwgA03/ref2,internal/1kwgA03/prep,21902,1kwgA03_refs,50,50,320,0.002,0.2,nm,True,False,False,32.315352249890566
+1gcyA02,2.60.40,2.60.40.1180,internal/1gcyA02/prep,,21900,1gcyA02_initial,0,1,320,0.002,,nm,False,False,False,5.877258624881506
+1gcyA02,2.60.40,2.60.40.1180,internal/1gcyA02/ref1,internal/1gcyA02/prep,21901,1gcyA02_refs,0,50,320,0.002,0.2,nm,True,False,False,32.36494387499988
+1gcyA02,2.60.40,2.60.40.1180,internal/1gcyA02/ref2,internal/1gcyA02/prep,21902,1gcyA02_refs,50,50,320,0.002,0.2,nm,True,False,False,34.64042745903134

@@ -1,0 +1,14 @@
+{
+  "wall_s": 23.671157999895513,
+  "cpu_s": 13.538079,
+  "code": "56090454448c03b018bf0cd0717ba109621ca73fb67cdbcd912164fb3dbbe319",
+  "files": {
+    "ablation.csv": "08e7cc97684dcc8d4cb6179e8cec7cfad1eb93b258ffc0614e549b1cd3e9b8b0",
+    "long.csv": "2fd73ddda0167efbd364ebdc2e132ecd711cfcd7a92df6e5bdbc7043f6ef9a6e",
+    "paired.csv": "d38f0580a92dcee707d485d50860bf3bed7729eb33f3357314f615d6ee2f905f",
+    "return.csv": "7d32e6d968e8e4b05d67176675ebb4b878ad7ab7bc4aed1472d15e5e1b6c57df",
+    "scores.csv": "c6ceb1337f06c71438060b2953972559f35a29368714125dcea197ff91b7d9fc",
+    "seeds.csv": "a6aa16781e26506c7c55606a39a45c111030f2d69cdb9e51100aaf2714a4a68c",
+    "simulation.csv": "2f547279df2ab0564ea514d429b4ad293cbedb088d137b842bb051a5fcac2d91"
+  }
+}

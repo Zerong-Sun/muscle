@@ -1,0 +1,41 @@
+{
+  "group": "G5-raw",
+  "run": "2026-12-29-D1-001",
+  "started": "2026-12-29T22:38:17.011527+08:00",
+  "source_sha256": {
+    "molecular_dynamics/database/frontier/d1/v2/physical/simulate.py": "8a08bf968f86107390515cba2d88f3effcd293a93a931f756b9b7b9b507ffbf3",
+    "molecular_dynamics/database/frontier/d1/v1/rebuild/replay.py": "680c4aaa42be39a6dcbc05446bc62f09b5e28ca8e65bda9aa1f527df69d2e191",
+    "molecular_dynamics/database/frontier/internal/system_md.py": "28570d02efbedf0edd1fd24abd673a0e3db10982dc99743693006d72f62159e1",
+    "molecular_dynamics/database/frontier/internal/data/1ha8A00.pdb": "91f1d7f5744731ffd1acbf24f834d88ab96574ef1c376dead218d8aaab173e90",
+    "molecular_dynamics/database/frontier/internal/data/1ha8A00.bonds": "8d08b5c45979c00e0eeee28935705d79382981537f265fa0ef1af45fe2577f5a",
+    "molecular_dynamics/database/frontier/internal/data/1e8rA00.pdb": "c106a8e059199d8a03097b3bcce0b9593a9d6363dd4064500a5c8f7840b1ef53",
+    "molecular_dynamics/database/frontier/internal/data/1e8rA00.bonds": "3e6b7d083f3689178cf008680efe32f7c87fe03d21166fcf18e4fe18d767bf11",
+    "molecular_dynamics/database/frontier/internal/data/1kloA01.pdb": "7536d492f8c81a7a8f705ac96828d16aba1817fd069c53a920e09289671c6199",
+    "molecular_dynamics/database/frontier/internal/data/1kloA01.bonds": "92066317cb8b311cbbeb907652423680717c63f37c6c51d17df20d6f2ab86e5e",
+    "molecular_dynamics/database/frontier/internal/data/1kwgA03.pdb": "fc677af6f3cfd97eafe2e8a7395e2054b5c51e380ad6e7a337cca6901e802893",
+    "molecular_dynamics/database/frontier/internal/data/1kwgA03.bonds": "87ee1b3a3a0a769a8020d894633abf2abdf52fbf87adc69ad4c8249b2593871f",
+    "molecular_dynamics/database/frontier/internal/data/1gcyA02.pdb": "1a367797c91ec58e90e369c893f43600acffa0ed4eb82de02485b81ac2cd8f2a",
+    "molecular_dynamics/database/frontier/internal/data/1gcyA02.bonds": "fab70eba021291459384d9f9d168a984d747e0f110d53c86b825e34001a0bba0"
+  },
+  "frozen_predictions_sha256": "f8e289570e2fb29138b8dfd509fe27874eb160d1a145dcb3e2807a1387873c49",
+  "openmm": "8.3.1",
+  "numpy": "1.24.3",
+  "python": "3.11.5",
+  "platform": "macOS-26.5.2-arm64-arm-64bit",
+  "workers": 4,
+  "threads_per_context": 1,
+  "device": "CPU",
+  "coordinates": "nm",
+  "md_completed": 19,
+  "failures": 1,
+  "md_valid": 18,
+  "files": {
+    "all_atom.npz": "33d42a00eb0e814c5a29790e934df67fbf4acfe93c58f72857770a9ab6db13d6",
+    "stages.csv": "a4c9e875042d275dc3bc16ede56c551bede16fd0301e27658dff309ef2b4c0e1"
+  },
+  "all_workers_cpu_s": 252.797371,
+  "parent": {
+    "wall_s": 79.88397741597146,
+    "cpu_s": 0.07211799999999999
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "freeze": "99ec6f9bbe7927dd7a1fc16b5059210ad1e8aefa369890c66e72ae08a681fcc8",
+  "test": "772697329e523c4d51a50b5dfd477232338e38db7abcd951e0f93ad6260bf61c",
+  "scores": {
+    "paired.csv": "c94f51efb80f1ba2d1c82dbba94b2c66edfdf8fb3e8f1064cd425cabd47f2439",
+    "replicas.csv": "b00d673604db0db95b29b90557504996af537dc01d1b94cbceefe73faceec1c6",
+    "scores.csv": "706912f8165895bc156b78a09deba79d695122c8147b6b7efa92d8c41787671a",
+    "summary.csv": "038cfb8bc846ae4228eac32d5ba0b41e70980e1f4ee3bf4e0f5ca433e93ca8c6"
+  },
+  "completed": "2026-12-29T22:53:23.936570+08:00",
+  "total_wall_s": 6.467098708031699,
+  "total_cpu_s": 3.7332690000000004
+}

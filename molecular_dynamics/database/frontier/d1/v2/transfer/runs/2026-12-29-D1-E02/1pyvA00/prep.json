@@ -1,0 +1,40 @@
+{
+  "name": "1pyvA00",
+  "op": "prep",
+  "seed": 31900,
+  "steps": 200,
+  "n": 828,
+  "nca": 53,
+  "props": {
+    "DeviceIndex": "0",
+    "DeviceName": "Apple M2 Pro",
+    "OpenCLPlatformIndex": "0",
+    "OpenCLPlatformName": "Apple",
+    "Precision": "single",
+    "UseCpuPme": "false",
+    "DisablePmeStream": "false"
+  },
+  "init_s": 4.627602458931506,
+  "temperature_K": 320,
+  "wall_s": 5.226280040806159,
+  "cpu_s": 0.789899,
+  "pH": null,
+  "ligand": null,
+  "assembly": null,
+  "force_field": "ff14SB",
+  "solvent": "OBC2",
+  "dt_ps": 0.002,
+  "openmm": "8.6.1",
+  "valid_structure": true,
+  "valid_population": false,
+  "valid_force": false,
+  "valid_time": false,
+  "role": "input",
+  "saved_ps": null,
+  "sha256": "f9f71e942fd8d8901e25fc34cb15248acde54c291dc55be8db9380b0c9ad62c4",
+  "code": "4899b69c5d2698f6f2edb6a6189652808ddb22f5454152fc0a2229bf1f2012aa",
+  "integrate_output_s": 0.5369316251017153,
+  "potential": [
+    -6447.767707824707
+  ]
+}

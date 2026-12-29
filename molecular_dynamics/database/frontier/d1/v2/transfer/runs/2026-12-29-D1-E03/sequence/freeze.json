@@ -1,0 +1,11 @@
+{
+  "frozen": "2026-12-29T23:12:16.809610+08:00",
+  "files": {
+    "jobs.csv": "63e547a27fdc71d09a159632361c5574b533735a3b3dda3671b5bdbbab442208",
+    "predictions.npz": "30bc9fdd033b60dfc53d291889a7b77c7239ca998210bb9cb7784605de8b0a6e"
+  },
+  "fit": "e5bf2705ca568ba156d28314b67853c87db5d2f2e2d640f654806dab6659760d",
+  "sequences": "af8020e71debb2096f3934a201e4dcdd27c84f28b67588906578bae91c9f788f",
+  "prepared": null,
+  "code": "77b643ffb479427df7da3f2fcaa69c843e2105b862635369c910a0aa2a02dd7c"
+}

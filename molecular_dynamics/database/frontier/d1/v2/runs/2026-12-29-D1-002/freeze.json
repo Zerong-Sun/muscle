@@ -1,0 +1,13 @@
+{
+  "frozen": "2026-12-29T22:39:01.446828+08:00",
+  "rho": 0.5,
+  "v1_sha256": "f465a2d927d4b5acb79055290956e056c8bf3a3d878a3ad66dc8492573ed2129",
+  "code": "3174dde31a35c16d2c4d047189084458c6ab4819aea50d247bf5f0af99e83bb0",
+  "files": {
+    "decode.csv": "6de6b27fa2abbc6061602fe4ffe9fad8c5eae1aaf5ab07fd7648331cec87ddb4",
+    "jobs.csv": "53cd2151b968b301f360c2b7e2457c5e6871c722339491f0c51e4ecfae9c6eaa",
+    "predictions.npz": "ca5fddeec373f164edff6648418efaa7293465eb724d0d144c2156bfcca971b3",
+    "split.json": "32e29a38cfa79229ad59c5df1b5075eebe43cb65d346521044319ee06e2931a6"
+  },
+  "predictions_sha256": "ca5fddeec373f164edff6648418efaa7293465eb724d0d144c2156bfcca971b3"
+}

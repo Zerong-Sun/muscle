@@ -1,0 +1,29 @@
+{
+  "source": {
+    "code": "c61a39f3f26fda3d97e712bf86404d3b1f7db38832ed6a6c7f0ec6db5ff1e97a",
+    "freeze": "fd373985bcb56ac4e9907e98b089cd9d3fa66aea94b0bdc021349737dbdda049",
+    "original": "c8bfdb75e4de86f7c039115c21872693cbae0bd5ba1508c9701f89b467a980b9",
+    "judges": {
+      "panel": {
+        "judge.py": "f9b77b816eff18866104c6d079311864eae593621ee802c1f791b944e5b2435b",
+        "seal.sha256": "e69f804d6d5e7e240543b04df43e61041e35422a6a6d5705b5b6e16f346df4f2"
+      },
+      "replication": {
+        "judge.py": "579cd85d15f4f038d7723d34142526dcd6ff372eac7fa6ffec4127cf0168528e",
+        "seal.sha256": "a66f9d31d45318fa0ff422d45dab78a520a16a4c002e6a1c9a9a41580c0af393"
+      },
+      "midrange": {
+        "judge.py": "310325d6de28f913d1c9bb02e7cdaeb282f936c258245d83c9112b1273898209",
+        "seal.sha256": "0d7579e66bfb2780a5e89053807751bb1e5c80fbfada5171873d2ef57614f612"
+      }
+    }
+  },
+  "files": {
+    "scores.csv": "8ee471b61622edeeb08d36c79c1a45b7b33aa37d241492c42a92df15242e61a4",
+    "cases.csv": "0c888f6836fd5312b5a70cf59d579fb051005538cde0ef8634a6df2fb646d326",
+    "rates.csv": "c4787b81b8f7118b6d78662a9054fa6fe234faf96e3ab7444463d18717798207",
+    "scoring_costs.csv": "6535bf5d60da9e728f1ddd75b517de2ebe0d59177c8e8748236fa719adefbe3d"
+  },
+  "wall_s": 11.149354541907087,
+  "cpu_s": 10.492477000000001
+}
