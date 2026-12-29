@@ -1,0 +1,8 @@
+pool,method,total,eligible,selected_any,large,eligible_large,groups,eligible_groups
+cross,crossing,640,596,140,0,0,41,37
+mixed,crossing,80,74,24,0,0,6,4
+mixed,hinge,120,51,23,63,16,75,24
+mixed,local,120,100,32,0,0,8,4
+mixed,modal,120,36,22,84,30,108,29
+mixed,multiscale,120,46,18,66,17,93,23
+mixed,random,80,7,6,65,3,79,6
