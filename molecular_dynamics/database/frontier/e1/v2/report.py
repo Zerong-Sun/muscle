@@ -279,6 +279,31 @@ def summarize(table):
                 )
 
 
+def system_ranges(table):
+    """Give each system the same weight within each pair of complete batches."""
+    grouped = defaultdict(list)
+    for d in table["quality"]:
+        key = (d["stage"], d["engine"], d["mode"], d["reference"], d["domain"])
+        grouped[key].append(d)
+    for (stage, eng, mode, ref, domain), group in sorted(grouped.items()):
+        blocks = sorted(d["block"] for d in group)
+        assert blocks == ([1] if stage == "X01" else [1, 2])
+        row = dict(
+            stage=stage, engine=eng, mode=mode, reference=ref, domain=domain,
+            batches=len(group), passed=sum(d["pass_all"] for d in group),
+        )
+        for key in r.PRIMARY:
+            vals = [d[key] for d in group]
+            limits = [d["ref_" + key] for d in group]
+            assert len(set(limits)) == 1 and np.isfinite(vals).all()
+            row["limit_" + key] = limits[0]
+            row["mean_" + key] = np.mean(vals)
+            row["min_" + key] = min(vals) if len(vals) > 1 else ""
+            row["max_" + key] = max(vals) if len(vals) > 1 else ""
+            row["passed_" + key] = sum(d["pass_" + key] for d in group)
+        table["systems"].append(row)
+
+
 def load(table):
     for stage in r.FORMAL:
         ledger = list(
@@ -442,6 +467,7 @@ def full():
     thermal(table)
     pairs(table)
     summarize(table)
+    system_ranges(table)
     load(table)
     import ledger
 
