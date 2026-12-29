@@ -44,6 +44,8 @@
 - 逐项检查相邻 Cα 为 0.27–0.46 nm、非相邻至少 0.25 nm。96 帧中少于 87 帧有效，或可评分对不足三对时拒答。拒答计入所有尝试，对应最坏风险记 1。缺失条件不用于跨实验拼接。
 - [分层统计](results/2026-12-29/run-01/strata.csv)以域等权，先平均同域的两条可用外部参考，再求域均值。[配对差值](results/2026-12-29/run-01/paired.csv)先在同域减结构近邻。每层按 n 个连通组有放回抽 n 组，穷举 nⁿ 种，组内所有域一起保留，取 2.5% 和 97.5% 分位。小样本区间只反映本批域的选择敏感性。没有对五法择优作显著性推断。
 
+[逐域误差范围](results/2026-12-29/validation-01/ranges.csv)补列各外部域两条参考的最小值与最大值。接触误差按比例保存，逐位波动误差单位为 nm。已见域只有一条留出初速，区间留空。[核验脚本](validation/ranges.py)逐项核查 65 个均值和初速去重。代码与正式运行快照见提交 `9069e79`。
+
 <a id="cost"></a>
 ## 实际消耗是多少
 
@@ -59,6 +61,7 @@ m=molecular_dynamics.database.frontier.a4.v1
 d=molecular_dynamics/database/frontier/a4/v1
 .venv/bin/python -m "$m.run" "$d/results/2026-12-29/run-01" --verify
 .venv/bin/python -m "$m.run" "$(mktemp -d)/replay"
+.venv/bin/python "$d/validation/ranges.py" --check
 .venv/bin/python -m pytest tests/test_dynamic_a4.py
 ```
 
@@ -73,7 +76,7 @@ python -m "$m.embed" "$SNAPSHOT" "$tmp"
 <a id="sources"></a>
 ## 输入原件及来源
 
-- [panel.csv](inputs/panel.csv)逐域列出发布日期及 PDBe、mdCATH 来源。[accessions.csv](inputs/accessions.csv)为 PDBe UniProt 按链映射及原回复指纹。[alignment.csv](inputs/alignment.csv)记录 [TM-align](https://pmc.ncbi.nlm.nih.gov/articles/PMC1084323/) 的对齐、两种长度归一化得分和所用版本。[阈值依据](https://doi.org/10.1093/bioinformatics/btq066)
-- [A2 records.parquet](../../a2/v1/results/2026-12-29/run-01/records.parquet) · [conformations.npz](../../internal/results/conformations.npz) · [D1-E02 归档路径及指纹](inputs/upstream.csv) · [mdCATH 版本](https://huggingface.co/datasets/compsciencelab/mdCATH/tree/5e3ed8aec62b689e01751db16275fdcdbc39e47f) · [Mirarchi 等，2024](https://doi.org/10.1038/s41597-024-04140-z)。按 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 使用 mdCATH 输入，提取域序列及 Cα，参考为本地模拟。
+- [panel.csv](inputs/panel.csv)逐域列出发布日期及 PDBe、mdCATH 来源。[accessions.csv](inputs/accessions.csv)为 PDBe UniProt 按链映射及原回复指纹。[alignment.csv](inputs/alignment.csv)记录 [TM-align](https://pmc.ncbi.nlm.nih.gov/articles/PMC1084323/) 的对齐、两种长度归一化得分和所用版本。[阈值依据](https://pmc.ncbi.nlm.nih.gov/articles/PMC2913670/)
+- [A2 records.parquet](../../a2/v1/results/2026-12-29/run-01/records.parquet) · [conformations.npz](../../internal/results/conformations.npz) · [D1-E02 归档路径及指纹](inputs/upstream.csv) · [mdCATH 版本](https://huggingface.co/datasets/compsciencelab/mdCATH/tree/5e3ed8aec62b689e01751db16275fdcdbc39e47f) · [Mirarchi 等，2024](https://www.nature.com/articles/s41597-024-04140-z)。按 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 使用 mdCATH 输入，提取域序列及 Cα，参考为本地模拟。
 - [高斯网络原理](https://bahargroup.org/Faculty/bahar/publications/conformational_dynamics.html) · [ESM-2 训练库版本表](https://github.com/Biohub/esm-archive) · [权重版本元数据](https://huggingface.co/api/models/biohub/esm2_t6_8M_UR50D/revision/c731040fcd8d73dceaa04b0a8e6329b345b0f5df) · [预训练指纹](inputs/pretraining.json)
 - [prepare.py](prepare.py) · [embed.py](embed.py) · [starts.npz](inputs/starts.npz) · [fit.npz](inputs/fit.npz) · [score.npz](inputs/score.npz) · [esm.npz](inputs/esm.npz) · [SHA256SUMS](inputs/SHA256SUMS) · [专项测试](../../../../../tests/test_dynamic_a4.py)
