@@ -1,0 +1,13 @@
+2026-12-29 13:17 UTC+8   Battery 47%, estimated 21 minutes remaining.
+Scheduler paused after the two seed-505 jobs started. Both jobs continued.
+2026-12-29 13:23 UTC+8   Battery 33%, estimated 15 minutes remaining.
+All 10 new trajectories for seeds 101 through 505 have 2,001 energy and state records each.
+Seed 505 completion messages were read directly from the two worker logs.
+Stopped the suspended parent queue (exit 137) before dispatching seeds 606, 707 and 808.
+These three seeds are present only in the held-out frame and work panels.
+The reproduction script runs the five completed seeds without suspending a process.
+2026-12-29 13:25 UTC+8   AC power restored during the repeated timing panel.
+Three additional seeds were scheduled for after the repetition, in more.py.
+The above note excluding those three seeds applies only to the initial phase.
+2026-12-29 13:56 UTC+8   All 9 additional trajectories finished, 2,001 samples per trajectory.
+Final totals are 8 complete triples, including 5 archived V13 controls and 19 new 1 ns runs.

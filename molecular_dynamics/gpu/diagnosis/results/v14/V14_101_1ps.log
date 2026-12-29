@@ -1,0 +1,2 @@
+V14 5 42 40 36 55926.1 000 10 32
+{'seed': 101, 'steps': 500, 'interval': 250, 'loop_s': 0.23265516688115895, 'init_s': 0.2324385829269886, 'openmm': 'b399af4725573963b46d6c1083fdcf7a37615857', 'version': '8.6.1', 'props': {'DeviceIndex': '0', 'DeviceName': 'Apple M2 Pro', 'OpenCLPlatformIndex': '0', 'OpenCLPlatformName': 'Apple', 'Precision': 'single', 'UseCpuPme': 'false', 'DisablePmeStream': 'false'}, 'variant': 'tickfive'}

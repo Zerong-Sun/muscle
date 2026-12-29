@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="514" viewBox="0 0 1040 514" role="img" aria-labelledby="title desc">
+<title id="title">复测中同种子进程耗时相对 V13 的变化</title>
+<desc id="desc">圆点为各组，菱形为配对中位数，粗线为按种子重采样的 95% 区间。负数表示用时减少。</desc>
+<rect width="1040" height="514" fill="#F5F6F9"/>
+<g fill="#242633" font-size="17" font-family="PingFang SC,Noto Sans CJK SC,sans-serif">
+<text x="32" y="46" font-size="27" font-weight="600" font-family="Songti SC,Noto Serif CJK SC,serif">每组复测的进程时间相对 V13 变化了多少</text>
+<text x="32" y="83" fill="#565E72">Apple M2 Pro · Villin · 相同初速配对 · 负数表示耗时减少</text>
+<text x="984" y="125" text-anchor="end">配对中位数</text>
+<path d="M180.00 142V432" stroke="#BDC1CD"/><text x="180.00" y="125" text-anchor="middle">-8%</text>
+<path d="M270.00 142V432" stroke="#BDC1CD"/><text x="270.00" y="125" text-anchor="middle">-6%</text>
+<path d="M360.00 142V432" stroke="#BDC1CD"/><text x="360.00" y="125" text-anchor="middle">-4%</text>
+<path d="M450.00 142V432" stroke="#BDC1CD"/><text x="450.00" y="125" text-anchor="middle">-2%</text>
+<path d="M540.00 142V432" stroke="#565E72"/><text x="540.00" y="125" text-anchor="middle">0%</text>
+<path d="M630.00 142V432" stroke="#BDC1CD"/><text x="630.00" y="125" text-anchor="middle">2%</text>
+<path d="M720.00 142V432" stroke="#BDC1CD"/><text x="720.00" y="125" text-anchor="middle">4%</text>
+<path d="M810.00 142V432" stroke="#BDC1CD"/><text x="810.00" y="125" text-anchor="middle">6%</text>
+<text x="32" y="183">10 ps</text><text x="99" y="183" font-weight="600">V14</text>
+<circle cx="471.36" cy="169" r="3.8" fill="#565E72" opacity="0.72"/>
+<circle cx="468.62" cy="163" r="3.8" fill="#565E72" opacity="0.72"/>
+<circle cx="444.06" cy="157" r="3.8" fill="#565E72" opacity="0.72"/>
+<circle cx="437.52" cy="169" r="3.8" fill="#565E72" opacity="0.72"/>
+<circle cx="439.71" cy="163" r="3.8" fill="#565E72" opacity="0.72"/>
+<circle cx="536.72" cy="157" r="3.8" fill="#565E72" opacity="0.72"/>
+<circle cx="463.17" cy="169" r="3.8" fill="#565E72" opacity="0.72"/>
+<circle cx="481.10" cy="163" r="3.8" fill="#565E72" opacity="0.72"/>
+<circle cx="465.67" cy="157" r="3.8" fill="#565E72" opacity="0.72"/>
+<circle cx="443.89" cy="169" r="3.8" fill="#565E72" opacity="0.72"/>
+<circle cx="465.34" cy="163" r="3.8" fill="#565E72" opacity="0.72"/>
+<circle cx="191.87" cy="157" r="3.8" fill="#565E72" opacity="0.72"/>
+<path d="M441.80 186H469.99" stroke-width="4" stroke="#A6473B"/>
+<path d="M464.26 178l8 8-8 8-8-8Z" fill="#A6473B"/>
+<text x="984" y="188" text-anchor="end" fill="#A6473B">-1.68%</text>
+<text x="32" y="254">10 ps</text><text x="99" y="254" font-weight="600">V14F</text>
+<circle cx="509.16" cy="240" r="3.8" fill="#565E72" opacity="0.72"/>
+<circle cx="522.98" cy="234" r="3.8" fill="#565E72" opacity="0.72"/>
+<circle cx="471.58" cy="228" r="3.8" fill="#565E72" opacity="0.72"/>
+<circle cx="491.43" cy="240" r="3.8" fill="#565E72" opacity="0.72"/>
+<circle cx="476.62" cy="234" r="3.8" fill="#565E72" opacity="0.72"/>
+<circle cx="482.39" cy="228" r="3.8" fill="#565E72" opacity="0.72"/>
+<circle cx="496.73" cy="240" r="3.8" fill="#565E72" opacity="0.72"/>
+<circle cx="498.56" cy="234" r="3.8" fill="#565E72" opacity="0.72"/>
+<circle cx="513.91" cy="228" r="3.8" fill="#565E72" opacity="0.72"/>
+<circle cx="470.85" cy="240" r="3.8" fill="#565E72" opacity="0.72"/>
+<circle cx="509.09" cy="234" r="3.8" fill="#565E72" opacity="0.72"/>
+<circle cx="226.87" cy="228" r="3.8" fill="#565E72" opacity="0.72"/>
+<path d="M474.10 257H509.12" stroke-width="4" stroke="#242633"/>
+<path d="M494.08 249l8 8-8 8-8-8Z" fill="#242633"/>
+<text x="984" y="259" text-anchor="end" fill="#242633">-1.02%</text>
+<text x="32" y="325">20 ps</text><text x="99" y="325" font-weight="600">V14</text>
+<circle cx="450.41" cy="311" r="3.8" fill="#565E72" opacity="0.72"/>
+<circle cx="461.24" cy="305" r="3.8" fill="#565E72" opacity="0.72"/>
+<circle cx="525.28" cy="299" r="3.8" fill="#565E72" opacity="0.72"/>
+<circle cx="423.38" cy="311" r="3.8" fill="#565E72" opacity="0.72"/>
+<circle cx="269.21" cy="305" r="3.8" fill="#565E72" opacity="0.72"/>
+<circle cx="311.88" cy="299" r="3.8" fill="#565E72" opacity="0.72"/>
+<circle cx="610.21" cy="311" r="3.8" fill="#565E72" opacity="0.72"/>
+<circle cx="250.38" cy="305" r="3.8" fill="#565E72" opacity="0.72"/>
+<path d="M269.21 328H525.28" stroke-width="4" stroke="#A6473B"/>
+<path d="M436.89 320l8 8-8 8-8-8Z" fill="#A6473B"/>
+<text x="984" y="330" text-anchor="end" fill="#A6473B">-2.29%</text>
+<text x="32" y="396">20 ps</text><text x="99" y="396" font-weight="600">V14F</text>
+<circle cx="519.20" cy="382" r="3.8" fill="#565E72" opacity="0.72"/>
+<circle cx="500.27" cy="376" r="3.8" fill="#565E72" opacity="0.72"/>
+<circle cx="526.01" cy="370" r="3.8" fill="#565E72" opacity="0.72"/>
+<circle cx="798.73" cy="382" r="3.8" fill="#565E72" opacity="0.72"/>
+<circle cx="264.65" cy="376" r="3.8" fill="#565E72" opacity="0.72"/>
+<circle cx="455.43" cy="370" r="3.8" fill="#565E72" opacity="0.72"/>
+<circle cx="278.45" cy="382" r="3.8" fill="#565E72" opacity="0.72"/>
+<circle cx="268.07" cy="376" r="3.8" fill="#565E72" opacity="0.72"/>
+<path d="M268.07 399H526.01" stroke-width="4" stroke="#242633"/>
+<path d="M477.85 391l8 8-8 8-8-8Z" fill="#242633"/>
+<text x="984" y="401" text-anchor="end" fill="#242633">-1.38%</text>
+<text x="32" y="475" fill="#565E72">圆点代表单组测量，菱形代表中位数，粗线为 95% 重采样区间。数据来自 repeat10.csv 和 repeat20.csv。</text>
+</g></svg>
