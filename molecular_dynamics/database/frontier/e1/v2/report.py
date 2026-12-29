@@ -33,13 +33,15 @@ def resample(family, nblocks, seed=SEED):
     ids = family_ids() if family else np.arange(len(r.NAMES))
     n = int(ids.max()) + 1
     order = rng.integers(n, size=(N, n))
-    draws = rng.integers(nblocks, size=(N, len(ids), nblocks))
+    # Each outer draw has its own block draws even when a family is repeated.
+    rows, _, domains = np.nonzero(order[:, :, None] == ids)
+    draws = rng.integers(nblocks, size=(len(rows), nblocks))
+    weights = np.bincount(ids)[ids] * n
 
     def apply(values):
         assert values.shape == (len(ids), nblocks)
-        obs = values[np.arange(len(ids))[None, :, None], draws].mean(axis=-1)
-        paired = np.stack([obs[:, ids == k].mean(axis=1) for k in range(n)], axis=-1)
-        return np.take_along_axis(paired, order, axis=1).mean(axis=1)
+        obs = values[domains[:, None], draws].mean(axis=1)
+        return np.bincount(rows, weights=obs / weights[domains], minlength=N)
 
     return apply
 
@@ -192,6 +194,23 @@ def score_cost(table, stage):
     }
 
 
+def qualification(stage, mode, count, isolates, assessed):
+    expected_domains = [r.VILLIN] if stage == "X04" else r.NAMES
+    blocks = [1] if stage == "X01" else [1, 2]
+    expected = {(n, b) for n in expected_domains for b in blocks}
+    assert len(assessed) == len(expected)
+    assert {(d["domain"], d["block"]) for d in assessed} == expected
+    per_batch = 2 if stage == "X01" else r.CONFIG[stage]["replicas"]
+    assert count == len(expected) * per_batch
+    if mode == "cold":
+        assert not isolates
+        return True
+    assert len(isolates) == count == len({d["seed"] for d in isolates})
+    for n, b in expected:
+        assert len(select(isolates, domain=n, block=b)) == per_batch
+    return all(d["matched"] for d in isolates)
+
+
 def summarize(table):
     acc = {k: score_cost(table, k) for k in ("X03", "X05")}
     profile = table["profile"]
@@ -241,7 +260,7 @@ def summarize(table):
                     table["quality"], stage=stage, engine=engine, mode=mode, reference=label
                 )
                 passes = sum(d["pass_all"] for d in assessed)
-                good = sum(d["matched"] for d in isolates) == len(isolates)
+                good = qualification(stage, mode, count, isolates, assessed)
                 table["qualified"].append(
                     dict(
                         stage=stage,
@@ -250,7 +269,7 @@ def summarize(table):
                         reference=label,
                         passed=passes,
                         total=len(assessed),
-                        isolation_ok=int(good),
+                        isolation_ok=int(good) if mode != "cold" else "",
                         complete=int(good and passes == len(assessed)),
                         full_s_per_success=(total + verify["wall_s"]) / passes
                         if good and passes and verify
@@ -280,10 +299,20 @@ def load(table):
             renderer_pct_max=max(d["renderer_pct"] for d in samples),
         )
         table["exclusivity"].append(prefix)
-        if stage not in PRODUCTION:
-            continue
-        with r.ZipFile(r.RAW / stage / "raw.zip") as z:
-            observations = r.lines(z, "load.jsonl")
+        rel = r.RAW.relative_to(r.ROOT) / stage
+        if stage in ("Y02", "K02"):
+            sub, name = ("sync", "load") if stage == "Y02" else ("sweep", "timed_load")
+            src = r.ROOT / sub / rel / (name + ".jsonl")
+            observations = list(map(json.loads, src.read_text().splitlines()))
+        else:
+            root = r.ROOT / "neighbor" if stage == "N02" else r.ROOT
+            with r.ZipFile(root / rel / "raw.zip") as z:
+                observations = r.lines(z, "load.jsonl")
+        assert observations and all(
+            prefix["start"] <= q["time"] <= prefix["end"] and not q["other_v17"]
+            for q in observations
+        )
+        prefix["thermal_reads"] = len(observations)
         for p in select(table["profile"], stage=stage):
             assert prefix["start"] <= p["start"] < p["end"] <= prefix["end"]
             window = [q for q in observations if p["start"] <= q["time"] <= p["end"]]
@@ -292,6 +321,7 @@ def load(table):
                 p[k] = median(q[k] for q in window) if window else ""
         for k in ("gpu_pct", "die_max_C", "thermal_state", "load1"):
             vals = [q[k] for q in observations]
+            prefix[k + "_min"] = min(vals)
             prefix[k + "_median"] = median(vals)
             prefix[k + "_max"] = max(vals)
 
@@ -405,6 +435,7 @@ def full():
     import persistence
 
     persistence.audit(table, ref)
+    persistence.nanosecond(table, ref)
     validate_repeats(table)
     deltas(table, "X03")
     deltas(table, "X05")

@@ -1,0 +1,3 @@
+seed,frames,same_state,first_state_diff_ps,changed_energy,first_energy_diff_ps,max_abs_dE_kJ_mol,delta_slope_kJ_mol_ns
+101,2001,2001,,1908,0.0,0.0302734375,0.00023056321957652567
+202,2001,2001,,1929,0.0,0.033203125,-0.00029571838393989815

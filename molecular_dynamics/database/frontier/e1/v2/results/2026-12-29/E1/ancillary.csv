@@ -1,0 +1,5 @@
+stage,component,calls,measured_s
+T01,create,1,0.8289252500981092
+T01,contact,6,0.042377125238999724
+N02,prepare,6,25.377433456946164
+N02,reference,6,1.689362792065367

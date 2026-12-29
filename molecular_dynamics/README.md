@@ -4,7 +4,7 @@
 
 [对标主流引擎与建库决策](database/README.md) · [算法路线与创新假设](ALGORITHM.md) · [CPU 短程力](short_range/README.md) · [GPU 版本对照](gpu/diagnosis/README.md) · [完整复现](REPRODUCE.md) · [基线测量](#baseline) · [复现与来源](#links)
 
-[E1 GPU 单步与短任务](database/frontier/e1/README.md)复核了五个结构域和显式水 Villin。固定起点后批处理可复现坐标，尚未证明合格标签成本下降，连续运行保留 V16。
+[E1 GPU 单步与短任务](database/frontier/e1/README.md)已完成两轮。五域并行复现 20 对轨迹，含核验节时 24.87%，仅 2/10 批合格。Villin 两对 1 ns 合计节时 10.88%，漂移和集合误差未过关，保留 V16。
 
 | 想做什么 | 实现和结果 | 结论与限制 |
 |---|---|---|

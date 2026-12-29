@@ -106,6 +106,30 @@ class Replay(unittest.TestCase):
         self.assertAlmostEqual(s["absolute_kJ_mol_ns"], 2.0)
         self.assertAlmostEqual(s["detrended_rms_kJ_mol"], 0.0)
 
+    def test_missing_blocks_and_isolation(self):
+        cases = [dict(domain=n, block=b) for n in r.NAMES for b in (1, 2)]
+        with self.assertRaises(AssertionError):
+            report.qualification("X05", "parallel", 20, [], cases)
+        with self.assertRaises(AssertionError):
+            report.qualification("X05", "cold", 20, [], cases[:-1])
+        with self.assertRaises(AssertionError):
+            report.qualification("X05", "cold", 20, [], cases[:-1] + cases[:1])
+        self.assertTrue(report.qualification("X05", "cold", 20, [], cases))
+
+    def test_frozen_long_pair(self):
+        import marathon
+        import persistence
+
+        selected = "z24_r675_mid_p28"
+        jobs = list(marathon.jobs(selected))
+        self.assertEqual([x["seed"] for x in jobs], [101, 101, 202, 202])
+        self.assertEqual([x["engine"] for x in jobs], ["v16", selected, selected, "v16"])
+        self.assertTrue(all((x["steps"], x["stride"]) == (500000, 250) for x in jobs))
+        with self.assertRaises(AssertionError):
+            persistence.check_kernel(selected, b"BCC rect 32 30 24 0.7 -848120")
+        with self.assertRaises(AssertionError):
+            persistence.check_kernel("v16", b"V14 5 42 40 36")
+
     def test_unseen_seeds_and_order(self):
         plan = list(sustained.jobs("q90"))
         self.assertEqual(len(plan), 8)
