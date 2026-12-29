@@ -1,0 +1,4 @@
+# Compressed B1 features and trajectories are small, checksummed replay inputs.
+**/*.npz -filter -diff -merge -text
+# Preserve the original line endings used by each experimental writer.
+**/*.csv -text whitespace=cr-at-eol
