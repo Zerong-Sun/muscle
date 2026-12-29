@@ -1,0 +1,9 @@
+case,unit,decision,rho,coverage,primary_failures,failed,unstable,min_boundary_iou,dwell_0,dwell_1,ratio_low_0,ratio_low_1,return_replicas_0,return_replicas_1
+trace000,tick,two_state,0.8329899791867497,0.999375,,,,1.0,32.0,31.0,27.0,24.0,4,4
+trace001,tick,continuous_only,-0.03552536477348524,0.18604166666666666,low_memory|no_valley|short_0|short_1,primary|inner|outer|exit_early|exit_late|longer|thinned|lag2|lag8|contacts,longer|thinned|lag2|lag8|contacts,0.8571428571428571,3.0,3.0,3.0,3.0,4,4
+trace002,tick,two_state,0.7875990028828076,0.999375,,,,1.0,109.0,18.0,64.0,16.0,4,4
+trace003,tick,continuous_only,0.8208754467400745,0.6883333333333334,no_valley|short_0|short_1,primary|inner|outer|exit_early|exit_late|longer|thinned|lag2|lag8|contacts,,0.9643811219946572,16.0,13.0,0.43333333333333335,1.2222222222222223,4,4
+trace004,tick,continuous_only,0.9804752166948437,0.0,exits_0|returns_0|unresolved_0|exits_1|returns_1|unresolved_1,primary|inner|outer|exit_early|exit_late|longer|thinned|lag2|lag8|contacts,inner|outer|exit_early|exit_late|longer|thinned|lag2|lag8|contacts,0.0,,,,,0,0
+trace005,tick,continuous_only,0.974867434023367,1.0,exits_0|returns_0|unresolved_0|exits_1|returns_1|unresolved_1,primary|inner|outer|exit_early|exit_late|longer|thinned|lag2|lag8|contacts,,0.9987520798668885,,,,,0,0
+trace006,tick,continuous_only,0.8320033296123688,0.999375,,contacts,contacts,0.9988349514563106,32.0,31.0,27.0,24.0,4,4
+trace007,tick,insufficient_data,,0.0,no_variance|low_memory|no_valley|rare_core|exits_0|returns_0|unresolved_0|exits_1|returns_1|unresolved_1,primary|inner|outer|exit_early|exit_late|longer|thinned|lag2|lag8|contacts,inner|outer|exit_early|exit_late|longer|thinned|lag2|lag8|contacts,0.0,,,,,0,0

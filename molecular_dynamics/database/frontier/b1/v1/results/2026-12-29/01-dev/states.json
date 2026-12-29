@@ -1,0 +1,925 @@
+{
+  "protocol": {
+    "version": "B1-v1",
+    "dev_seed": 1709,
+    "check_seeds": [
+      8011,
+      8012,
+      8013,
+      8014,
+      8015
+    ],
+    "n_train": 2,
+    "n_check_mdcath": 3,
+    "n_check_synthetic": 4,
+    "min_frames_per_replica": 80,
+    "primary": {
+      "feature": "geometry",
+      "method": "tica",
+      "lag": 4,
+      "stride": 1,
+      "core": 0.6,
+      "buffer": 0.1,
+      "span": 2
+    },
+    "sensitivity": {
+      "inner": {
+        "core": 0.55
+      },
+      "outer": {
+        "core": 0.65
+      },
+      "exit_early": {
+        "buffer": 0.15
+      },
+      "exit_late": {
+        "buffer": 0.05
+      },
+      "longer": {
+        "span": 3
+      },
+      "thinned": {
+        "stride": 2
+      },
+      "lag2": {
+        "lag": 2
+      },
+      "lag8": {
+        "lag": 8
+      },
+      "contacts": {
+        "feature": "contacts"
+      }
+    },
+    "comparators": {
+      "pca": {
+        "method": "pca"
+      },
+      "vamp": {
+        "method": "vamp"
+      },
+      "shuffle": {
+        "shuffle": true
+      }
+    },
+    "rank": 12,
+    "ridge": 0.001,
+    "evaluation_lag": 4,
+    "limits": {
+      "min_correlation": 0.5,
+      "max_valley": 0.5,
+      "min_core_fraction": 0.05,
+      "min_exits": 4,
+      "min_return_replicas": 2,
+      "min_ratio_lower": 3,
+      "min_iou_boundary": 0.75,
+      "min_iou_other": 0.65
+    }
+  },
+  "role": "diagnostics_only",
+  "missing_label": -1,
+  "formula": "q = observations[feature_order] @ weight + offset",
+  "cases": [
+    {
+      "case": "trace000",
+      "fit": [
+        "trace000/0",
+        "trace000/1"
+      ],
+      "held_out": [
+        "trace000/2",
+        "trace000/3",
+        "trace000/4",
+        "trace000/5"
+      ],
+      "frames": 1200,
+      "dt": 1,
+      "unit": "tick",
+      "decision": "two_state",
+      "failed": [],
+      "unstable": [],
+      "valid_time": false,
+      "valid_population": false,
+      "valid_structure": false,
+      "valid_force": false,
+      "feature_order": [
+        "x0",
+        "x1",
+        "x2",
+        "x3",
+        "x4",
+        "x5",
+        "x6",
+        "x7"
+      ],
+      "model": {
+        "weight": [
+          0.3198360235750583,
+          0.4127504818542069,
+          0.2711912107889609,
+          0.007237450193105265,
+          0.004149914199656172,
+          -0.06547782464976419,
+          -0.014172882380502736,
+          0.06267642138017972
+        ],
+        "offset": 0.006693079837710121
+      },
+      "lifetimes": [
+        {
+          "state": 0,
+          "n_events": 49,
+          "n_exits": 42,
+          "n_observed_exits": 46,
+          "n_left": 4,
+          "n_right": 3,
+          "n_revisits": 43,
+          "n_replicas": 4,
+          "n_exit_replicas": 4,
+          "n_return_replicas": 4,
+          "dwell": 32.0,
+          "dwell_low": 27.0,
+          "dwell_high": 37.0,
+          "dwell_valid_fraction": 1.0,
+          "relaxation": 1.0,
+          "relaxation_low": 1.0,
+          "relaxation_high": 1.0,
+          "relaxation_valid_fraction": 1.0,
+          "ratio": 32.0,
+          "ratio_low": 27.0,
+          "ratio_high": 37.0,
+          "ratio_valid_fraction": 1.0
+        },
+        {
+          "state": 1,
+          "n_events": 44,
+          "n_exits": 43,
+          "n_observed_exits": 43,
+          "n_left": 0,
+          "n_right": 1,
+          "n_revisits": 40,
+          "n_replicas": 4,
+          "n_exit_replicas": 4,
+          "n_return_replicas": 4,
+          "dwell": 31.0,
+          "dwell_low": 24.0,
+          "dwell_high": 39.0,
+          "dwell_valid_fraction": 1.0,
+          "relaxation": 1.0,
+          "relaxation_low": 1.0,
+          "relaxation_high": 1.0,
+          "relaxation_valid_fraction": 1.0,
+          "ratio": 31.0,
+          "ratio_low": 24.0,
+          "ratio_high": 39.0,
+          "ratio_valid_fraction": 1.0
+        }
+      ]
+    },
+    {
+      "case": "trace001",
+      "fit": [
+        "trace001/0",
+        "trace001/1"
+      ],
+      "held_out": [
+        "trace001/2",
+        "trace001/3",
+        "trace001/4",
+        "trace001/5"
+      ],
+      "frames": 1200,
+      "dt": 1,
+      "unit": "tick",
+      "decision": "continuous_only",
+      "failed": [
+        "primary",
+        "inner",
+        "outer",
+        "exit_early",
+        "exit_late",
+        "longer",
+        "thinned",
+        "lag2",
+        "lag8",
+        "contacts"
+      ],
+      "unstable": [
+        "longer",
+        "thinned",
+        "lag2",
+        "lag8",
+        "contacts"
+      ],
+      "valid_time": false,
+      "valid_population": false,
+      "valid_structure": false,
+      "valid_force": false,
+      "feature_order": [
+        "x0",
+        "x1",
+        "x2",
+        "x3",
+        "x4",
+        "x5",
+        "x6",
+        "x7"
+      ],
+      "model": {
+        "weight": [
+          -0.8856353012626669,
+          2.003818856479422,
+          -0.6140530169411594,
+          0.8911082481744594,
+          -2.0133664341363353,
+          2.2696913868330895,
+          -0.2878509480345341,
+          -1.0035371827393589
+        ],
+        "offset": 0.02711476643261141
+      },
+      "lifetimes": [
+        {
+          "state": 0,
+          "n_events": 109,
+          "n_exits": 109,
+          "n_observed_exits": 109,
+          "n_left": 0,
+          "n_right": 0,
+          "n_revisits": 65,
+          "n_replicas": 4,
+          "n_exit_replicas": 4,
+          "n_return_replicas": 4,
+          "dwell": 3.0,
+          "dwell_low": 3.0,
+          "dwell_high": 4.0,
+          "dwell_valid_fraction": 1.0,
+          "relaxation": 1.0,
+          "relaxation_low": 1.0,
+          "relaxation_high": 1.0,
+          "relaxation_valid_fraction": 0.99609375,
+          "ratio": 3.0,
+          "ratio_low": 3.0,
+          "ratio_high": 4.0,
+          "ratio_valid_fraction": 0.99609375
+        },
+        {
+          "state": 1,
+          "n_events": 121,
+          "n_exits": 121,
+          "n_observed_exits": 121,
+          "n_left": 0,
+          "n_right": 0,
+          "n_revisits": 65,
+          "n_replicas": 4,
+          "n_exit_replicas": 4,
+          "n_return_replicas": 4,
+          "dwell": 3.0,
+          "dwell_low": 3.0,
+          "dwell_high": 4.0,
+          "dwell_valid_fraction": 1.0,
+          "relaxation": 1.0,
+          "relaxation_low": 1.0,
+          "relaxation_high": 1.0,
+          "relaxation_valid_fraction": 0.99609375,
+          "ratio": 3.0,
+          "ratio_low": 3.0,
+          "ratio_high": 4.0,
+          "ratio_valid_fraction": 0.99609375
+        }
+      ]
+    },
+    {
+      "case": "trace002",
+      "fit": [
+        "trace002/0",
+        "trace002/1"
+      ],
+      "held_out": [
+        "trace002/2",
+        "trace002/3",
+        "trace002/4",
+        "trace002/5"
+      ],
+      "frames": 1200,
+      "dt": 1,
+      "unit": "tick",
+      "decision": "two_state",
+      "failed": [],
+      "unstable": [],
+      "valid_time": false,
+      "valid_population": false,
+      "valid_structure": false,
+      "valid_force": false,
+      "feature_order": [
+        "x0",
+        "x1",
+        "x2",
+        "x3",
+        "x4",
+        "x5",
+        "x6",
+        "x7"
+      ],
+      "model": {
+        "weight": [
+          0.31356650491156496,
+          0.33916589178098294,
+          0.35131949655251754,
+          -0.004527207731326182,
+          0.0020331094696189387,
+          -0.00668502240897774,
+          -0.01577357763388739,
+          0.01868734672398535
+        ],
+        "offset": 0.0037269628913636403
+      },
+      "lifetimes": [
+        {
+          "state": 0,
+          "n_events": 32,
+          "n_exits": 25,
+          "n_observed_exits": 29,
+          "n_left": 4,
+          "n_right": 3,
+          "n_revisits": 28,
+          "n_replicas": 4,
+          "n_exit_replicas": 4,
+          "n_return_replicas": 4,
+          "dwell": 109.0,
+          "dwell_low": 64.0,
+          "dwell_high": 156.0,
+          "dwell_valid_fraction": 1.0,
+          "relaxation": 1.0,
+          "relaxation_low": 1.0,
+          "relaxation_high": 1.0,
+          "relaxation_valid_fraction": 1.0,
+          "ratio": 109.0,
+          "ratio_low": 64.0,
+          "ratio_high": 156.0,
+          "ratio_valid_fraction": 1.0
+        },
+        {
+          "state": 1,
+          "n_events": 29,
+          "n_exits": 28,
+          "n_observed_exits": 28,
+          "n_left": 0,
+          "n_right": 1,
+          "n_revisits": 25,
+          "n_replicas": 4,
+          "n_exit_replicas": 4,
+          "n_return_replicas": 4,
+          "dwell": 18.0,
+          "dwell_low": 16.0,
+          "dwell_high": 20.0,
+          "dwell_valid_fraction": 1.0,
+          "relaxation": 1.0,
+          "relaxation_low": 1.0,
+          "relaxation_high": 1.0,
+          "relaxation_valid_fraction": 1.0,
+          "ratio": 18.0,
+          "ratio_low": 16.0,
+          "ratio_high": 20.0,
+          "ratio_valid_fraction": 1.0
+        }
+      ]
+    },
+    {
+      "case": "trace003",
+      "fit": [
+        "trace003/0",
+        "trace003/1"
+      ],
+      "held_out": [
+        "trace003/2",
+        "trace003/3",
+        "trace003/4",
+        "trace003/5"
+      ],
+      "frames": 1200,
+      "dt": 1,
+      "unit": "tick",
+      "decision": "continuous_only",
+      "failed": [
+        "primary",
+        "inner",
+        "outer",
+        "exit_early",
+        "exit_late",
+        "longer",
+        "thinned",
+        "lag2",
+        "lag8",
+        "contacts"
+      ],
+      "unstable": [],
+      "valid_time": false,
+      "valid_population": false,
+      "valid_structure": false,
+      "valid_force": false,
+      "feature_order": [
+        "x0",
+        "x1",
+        "x2",
+        "x3",
+        "x4",
+        "x5",
+        "x6",
+        "x7"
+      ],
+      "model": {
+        "weight": [
+          0.4822990639020265,
+          0.3818945596543328,
+          0.40979785196567925,
+          -0.04588893070049251,
+          0.0757791968790282,
+          -0.011109392701320078,
+          -0.05454455451854833,
+          0.029617944260510298
+        ],
+        "offset": -0.3518335837060197
+      },
+      "lifetimes": [
+        {
+          "state": 0,
+          "n_events": 87,
+          "n_exits": 85,
+          "n_observed_exits": 86,
+          "n_left": 1,
+          "n_right": 1,
+          "n_revisits": 39,
+          "n_replicas": 4,
+          "n_exit_replicas": 4,
+          "n_return_replicas": 4,
+          "dwell": 16.0,
+          "dwell_low": 13.0,
+          "dwell_high": 18.0,
+          "dwell_valid_fraction": 1.0,
+          "relaxation": 22.0,
+          "relaxation_low": 8.0,
+          "relaxation_high": 35.0,
+          "relaxation_valid_fraction": 1.0,
+          "ratio": 0.7272727272727273,
+          "ratio_low": 0.43333333333333335,
+          "ratio_high": 2.0,
+          "ratio_valid_fraction": 1.0
+        },
+        {
+          "state": 1,
+          "n_events": 61,
+          "n_exits": 59,
+          "n_observed_exits": 60,
+          "n_left": 1,
+          "n_right": 1,
+          "n_revisits": 38,
+          "n_replicas": 4,
+          "n_exit_replicas": 4,
+          "n_return_replicas": 4,
+          "dwell": 13.0,
+          "dwell_low": 10.0,
+          "dwell_high": 14.0,
+          "dwell_valid_fraction": 1.0,
+          "relaxation": 7.0,
+          "relaxation_low": 6.0,
+          "relaxation_high": 9.0,
+          "relaxation_valid_fraction": 0.99609375,
+          "ratio": 1.8571428571428572,
+          "ratio_low": 1.2222222222222223,
+          "ratio_high": 2.3333333333333335,
+          "ratio_valid_fraction": 0.99609375
+        }
+      ]
+    },
+    {
+      "case": "trace004",
+      "fit": [
+        "trace004/0",
+        "trace004/1"
+      ],
+      "held_out": [
+        "trace004/2",
+        "trace004/3",
+        "trace004/4",
+        "trace004/5"
+      ],
+      "frames": 1200,
+      "dt": 1,
+      "unit": "tick",
+      "decision": "continuous_only",
+      "failed": [
+        "primary",
+        "inner",
+        "outer",
+        "exit_early",
+        "exit_late",
+        "longer",
+        "thinned",
+        "lag2",
+        "lag8",
+        "contacts"
+      ],
+      "unstable": [
+        "inner",
+        "outer",
+        "exit_early",
+        "exit_late",
+        "longer",
+        "thinned",
+        "lag2",
+        "lag8",
+        "contacts"
+      ],
+      "valid_time": false,
+      "valid_population": false,
+      "valid_structure": false,
+      "valid_force": false,
+      "feature_order": [
+        "x0",
+        "x1",
+        "x2",
+        "x3",
+        "x4",
+        "x5",
+        "x6",
+        "x7"
+      ],
+      "model": {
+        "weight": [
+          0.32502786181051446,
+          0.33536906584041076,
+          0.3368530807592398,
+          0.015606622733761984,
+          -0.029228081859659007,
+          0.017504146892529014,
+          -0.011878569070590195,
+          0.009387563705804828
+        ],
+        "offset": -0.0004422478586716446
+      },
+      "lifetimes": [
+        {
+          "state": 0,
+          "n_events": 0,
+          "n_exits": 0,
+          "n_observed_exits": 0,
+          "n_left": 0,
+          "n_right": 0,
+          "n_revisits": 0,
+          "n_replicas": 0,
+          "n_exit_replicas": 0,
+          "n_return_replicas": 0,
+          "dwell": null,
+          "dwell_low": null,
+          "dwell_high": null,
+          "dwell_valid_fraction": 0.0,
+          "relaxation": null,
+          "relaxation_low": null,
+          "relaxation_high": null,
+          "relaxation_valid_fraction": 0.0,
+          "ratio": null,
+          "ratio_low": null,
+          "ratio_high": null,
+          "ratio_valid_fraction": 0.0
+        },
+        {
+          "state": 1,
+          "n_events": 0,
+          "n_exits": 0,
+          "n_observed_exits": 0,
+          "n_left": 0,
+          "n_right": 0,
+          "n_revisits": 0,
+          "n_replicas": 0,
+          "n_exit_replicas": 0,
+          "n_return_replicas": 0,
+          "dwell": null,
+          "dwell_low": null,
+          "dwell_high": null,
+          "dwell_valid_fraction": 0.0,
+          "relaxation": null,
+          "relaxation_low": null,
+          "relaxation_high": null,
+          "relaxation_valid_fraction": 0.0,
+          "ratio": null,
+          "ratio_low": null,
+          "ratio_high": null,
+          "ratio_valid_fraction": 0.0
+        }
+      ]
+    },
+    {
+      "case": "trace005",
+      "fit": [
+        "trace005/0",
+        "trace005/1"
+      ],
+      "held_out": [
+        "trace005/2",
+        "trace005/3",
+        "trace005/4",
+        "trace005/5"
+      ],
+      "frames": 1200,
+      "dt": 1,
+      "unit": "tick",
+      "decision": "continuous_only",
+      "failed": [
+        "primary",
+        "inner",
+        "outer",
+        "exit_early",
+        "exit_late",
+        "longer",
+        "thinned",
+        "lag2",
+        "lag8",
+        "contacts"
+      ],
+      "unstable": [],
+      "valid_time": false,
+      "valid_population": false,
+      "valid_structure": false,
+      "valid_force": false,
+      "feature_order": [
+        "x0",
+        "x1",
+        "x2",
+        "x3",
+        "x4",
+        "x5",
+        "x6",
+        "x7"
+      ],
+      "model": {
+        "weight": [
+          0.3228324909650747,
+          0.3184420329283915,
+          0.3558649386549625,
+          0.015101192944792065,
+          0.00241512738024081,
+          0.01028072960152714,
+          -0.007278313336205584,
+          -0.008991979031120863
+        ],
+        "offset": 0.0005257286881452355
+      },
+      "lifetimes": [
+        {
+          "state": 0,
+          "n_events": 4,
+          "n_exits": 0,
+          "n_observed_exits": 4,
+          "n_left": 4,
+          "n_right": 0,
+          "n_revisits": 0,
+          "n_replicas": 4,
+          "n_exit_replicas": 0,
+          "n_return_replicas": 0,
+          "dwell": null,
+          "dwell_low": null,
+          "dwell_high": null,
+          "dwell_valid_fraction": 0.0,
+          "relaxation": 1.0,
+          "relaxation_low": 1.0,
+          "relaxation_high": 1.0,
+          "relaxation_valid_fraction": 0.984375,
+          "ratio": null,
+          "ratio_low": null,
+          "ratio_high": null,
+          "ratio_valid_fraction": 0.0
+        },
+        {
+          "state": 1,
+          "n_events": 4,
+          "n_exits": 0,
+          "n_observed_exits": 0,
+          "n_left": 0,
+          "n_right": 4,
+          "n_revisits": 0,
+          "n_replicas": 4,
+          "n_exit_replicas": 0,
+          "n_return_replicas": 0,
+          "dwell": null,
+          "dwell_low": null,
+          "dwell_high": null,
+          "dwell_valid_fraction": 0.0,
+          "relaxation": 1.0,
+          "relaxation_low": 1.0,
+          "relaxation_high": 1.0,
+          "relaxation_valid_fraction": 0.984375,
+          "ratio": null,
+          "ratio_low": null,
+          "ratio_high": null,
+          "ratio_valid_fraction": 0.0
+        }
+      ]
+    },
+    {
+      "case": "trace006",
+      "fit": [
+        "trace006/0",
+        "trace006/1"
+      ],
+      "held_out": [
+        "trace006/2",
+        "trace006/3",
+        "trace006/4",
+        "trace006/5"
+      ],
+      "frames": 1200,
+      "dt": 1,
+      "unit": "tick",
+      "decision": "continuous_only",
+      "failed": [
+        "contacts"
+      ],
+      "unstable": [
+        "contacts"
+      ],
+      "valid_time": false,
+      "valid_population": false,
+      "valid_structure": false,
+      "valid_force": false,
+      "feature_order": [
+        "x0",
+        "x1",
+        "x2",
+        "x3",
+        "x4",
+        "x5",
+        "x6",
+        "x7"
+      ],
+      "model": {
+        "weight": [
+          0.3859010165936165,
+          0.30943314806031214,
+          0.30465040310482333,
+          -0.042555345130694665,
+          -0.028449598164166246,
+          -0.002687354435224625,
+          0.03823259414661707,
+          0.0216331539443585
+        ],
+        "offset": 0.00013065115462203855
+      },
+      "lifetimes": [
+        {
+          "state": 0,
+          "n_events": 49,
+          "n_exits": 42,
+          "n_observed_exits": 46,
+          "n_left": 4,
+          "n_right": 3,
+          "n_revisits": 43,
+          "n_replicas": 4,
+          "n_exit_replicas": 4,
+          "n_return_replicas": 4,
+          "dwell": 32.0,
+          "dwell_low": 27.0,
+          "dwell_high": 37.0,
+          "dwell_valid_fraction": 1.0,
+          "relaxation": 1.0,
+          "relaxation_low": 1.0,
+          "relaxation_high": 1.0,
+          "relaxation_valid_fraction": 1.0,
+          "ratio": 32.0,
+          "ratio_low": 27.0,
+          "ratio_high": 37.0,
+          "ratio_valid_fraction": 1.0
+        },
+        {
+          "state": 1,
+          "n_events": 44,
+          "n_exits": 43,
+          "n_observed_exits": 43,
+          "n_left": 0,
+          "n_right": 1,
+          "n_revisits": 40,
+          "n_replicas": 4,
+          "n_exit_replicas": 4,
+          "n_return_replicas": 4,
+          "dwell": 31.0,
+          "dwell_low": 24.0,
+          "dwell_high": 39.0,
+          "dwell_valid_fraction": 1.0,
+          "relaxation": 1.0,
+          "relaxation_low": 1.0,
+          "relaxation_high": 1.0,
+          "relaxation_valid_fraction": 1.0,
+          "ratio": 31.0,
+          "ratio_low": 24.0,
+          "ratio_high": 39.0,
+          "ratio_valid_fraction": 1.0
+        }
+      ]
+    },
+    {
+      "case": "trace007",
+      "fit": [
+        "trace007/0",
+        "trace007/1"
+      ],
+      "held_out": [
+        "trace007/2",
+        "trace007/3",
+        "trace007/4",
+        "trace007/5"
+      ],
+      "frames": 1200,
+      "dt": 1,
+      "unit": "tick",
+      "decision": "insufficient_data",
+      "failed": [
+        "primary",
+        "inner",
+        "outer",
+        "exit_early",
+        "exit_late",
+        "longer",
+        "thinned",
+        "lag2",
+        "lag8",
+        "contacts"
+      ],
+      "unstable": [
+        "inner",
+        "outer",
+        "exit_early",
+        "exit_late",
+        "longer",
+        "thinned",
+        "lag2",
+        "lag8",
+        "contacts"
+      ],
+      "valid_time": false,
+      "valid_population": false,
+      "valid_structure": false,
+      "valid_force": false,
+      "feature_order": [
+        "x0",
+        "x1",
+        "x2",
+        "x3",
+        "x4",
+        "x5",
+        "x6",
+        "x7"
+      ],
+      "model": null,
+      "lifetimes": [
+        {
+          "state": 0,
+          "n_events": 0,
+          "n_exits": 0,
+          "n_observed_exits": 0,
+          "n_left": 0,
+          "n_right": 0,
+          "n_revisits": 0,
+          "n_replicas": 0,
+          "n_exit_replicas": 0,
+          "n_return_replicas": 0,
+          "dwell": null,
+          "dwell_low": null,
+          "dwell_high": null,
+          "dwell_valid_fraction": 0.0,
+          "relaxation": null,
+          "relaxation_low": null,
+          "relaxation_high": null,
+          "relaxation_valid_fraction": 0.0,
+          "ratio": null,
+          "ratio_low": null,
+          "ratio_high": null,
+          "ratio_valid_fraction": 0.0
+        },
+        {
+          "state": 1,
+          "n_events": 0,
+          "n_exits": 0,
+          "n_observed_exits": 0,
+          "n_left": 0,
+          "n_right": 0,
+          "n_revisits": 0,
+          "n_replicas": 0,
+          "n_exit_replicas": 0,
+          "n_return_replicas": 0,
+          "dwell": null,
+          "dwell_low": null,
+          "dwell_high": null,
+          "dwell_valid_fraction": 0.0,
+          "relaxation": null,
+          "relaxation_low": null,
+          "relaxation_high": null,
+          "relaxation_valid_fraction": 0.0,
+          "ratio": null,
+          "ratio_low": null,
+          "ratio_high": null,
+          "ratio_valid_fraction": 0.0
+        }
+      ]
+    }
+  ]
+}

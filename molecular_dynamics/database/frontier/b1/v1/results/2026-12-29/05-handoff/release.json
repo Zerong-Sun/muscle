@@ -1,0 +1,18 @@
+{
+  "start": "2026-12-29T22:41:12.221350+08:00",
+  "code_sha256": "9f51df0118bdaaac6e38449278b2305a640ed70db04447ce477bbb7c2912788b",
+  "manifest_id": "5dfcb183c19b04ad6096c2211a6ae4fd53af101b8a19e6d265374bec603e4f9d",
+  "records_sha256": "5bd72b8b4ac24e25e801338bfb03d8791030aa8d6562c434c387684ecfc1f5a4",
+  "states_sha256": "4fdc34324e05d080f18f386a172750aed30abe1ef14f44f8a52e851c4ab50155",
+  "source_hashes": {
+    "molecular_dynamics/database/frontier/sampling/observations.npz": "48bffe2f6045435698ff583063b9321c6068a9b3eaa689be23902300c8db047b",
+    "molecular_dynamics/database/frontier/internal/results/conformations.npz": "d81dcdaf140ee65a32d0f769b4fee34e76a272971a47e36386075d72f6e052e7"
+  },
+  "split": {
+    "regression": 127
+  },
+  "matched_cases": 26,
+  "wall_s": 0.26736816694028676,
+  "cpu_s": 0.282179,
+  "gpu_hours": 0
+}
