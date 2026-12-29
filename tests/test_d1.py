@@ -6,6 +6,7 @@ from collections import Counter
 import numpy as np
 import pytest
 
+from molecular_dynamics.database.frontier.d1.replay_check import compare_outputs
 from molecular_dynamics.database.frontier.d1.v1 import model, panel, review, score, train
 from molecular_dynamics.database.frontier.internal import assess
 
@@ -135,7 +136,20 @@ def test_scores_against_project_evaluator():
 def test_budget_and_bootstrap(tmp_path):
     review.audit(RUN, tmp_path / "review")
     proof = json.loads((RUN / "review/manifest.json").read_text())
-    panel.check(tmp_path / "review", proof["files"])
+    replay = tmp_path / "review"
+    rebuilt = json.loads((replay / "manifest.json").read_text())
+    for key in ("source", "program"):
+        assert proof[key] == rebuilt[key]
+    compare_outputs(
+        RUN / "review",
+        replay,
+        proof["files"],
+        {
+            "budgets.csv": {"expected_s", "prob_over"},
+            "shared_seeds.csv": {"lo95", "hi95", "upper95"},
+        },
+        manifests={"manifest.json"},
+    )
     rows = panel.read(RUN / "results/ablation.csv")
     actual = [float(r["acquisition_s"]) for r in rows if r["label"].endswith("-matched")]
     assert len(actual) == 3

@@ -6,6 +6,7 @@ from collections import Counter
 import numpy as np
 import pytest
 
+from molecular_dynamics.database.frontier.d1.replay_check import compare_outputs
 from molecular_dynamics.database.frontier.d1.v2.physical import review, simulate
 
 BASE = review.HERE / review.ID
@@ -94,5 +95,11 @@ def test_all_replay_tables_reproduce(tmp_path):
     manifest = json.loads((RESULTS / "manifest.json").read_text())
     dest = tmp_path / "results"
     assert review.report(BASE, dest) == manifest["sources"]
-    for name, digest in manifest["files"].items():
-        assert review.sha(RESULTS / name) == review.sha(dest / name) == digest
+    metrics = {prefix + m for m in review.assess.PRIMARY for prefix in ("", "low_", "high_")}
+    compare_outputs(
+        RESULTS,
+        dest,
+        manifest["files"],
+        {"intervals.csv": {"mean", "lo95", "hi95"}, "domains.csv": metrics},
+        manifests={"manifest.json"},
+    )

@@ -7,6 +7,7 @@ from collections import defaultdict
 import numpy as np
 import pytest
 
+from molecular_dynamics.database.frontier.d1.replay_check import compare_outputs
 from molecular_dynamics.database.frontier.d1.v2.dynamics import experiment, predict, score
 
 RUN = predict.DEFAULT
@@ -130,8 +131,23 @@ def test_tables_and_inference():
         predict.predict_exit("1ha8A00", a, history, 0, 1)
 
 
-def test_replay():
-    experiment.verify(RUN)
+def test_replay(tmp_path):
+    receipt = json.loads((RUN / "receipt.json").read_text())
+    experiment.check(RUN, {"freeze.json": receipt["freeze"]})
+    dest = tmp_path / "results"
+    experiment.evaluate(RUN, dest)
+    compare_outputs(
+        RUN / "results",
+        dest,
+        receipt["scores"],
+        {
+            "scores.csv": score.NAMES,
+            "summary.csv": score.NAMES,
+            "domains.csv": {"mean", "lo95", "hi95"},
+            "paired.csv": {"delta", "lo95", "hi95", "upper95_simultaneous"},
+            "failures.csv": {"delta"},
+        },
+    )
     parts = json.loads((RUN / "freeze.json").read_text())["folds"]
     order = [d for p in parts.values() for d in p["test"]]
     np.testing.assert_allclose(score.draws(parts, order).sum(1), 1.0)

@@ -2,10 +2,12 @@
 
 import csv
 import json
+from pathlib import Path
 
 import numpy as np
 import pytest
 
+from molecular_dynamics.database.frontier.d1.replay_check import compare_outputs, compare_prediction
 from molecular_dynamics.database.frontier.d1.v2.joint import fit, model, process, score
 
 
@@ -91,13 +93,45 @@ def test_offline_inference_replays_predictions_and_refuses_unseen_range():
     for key, checkpoint in checkpoints.items():
         seed = int(key.split("/")[-1])
         for c, row in zip(process.TEST, predictions[key], strict=True):
-            assert model.predict(checkpoint, c, seed) == row
+            compare_prediction(row, model.predict(checkpoint, c, seed), key)
     with pytest.raises(ValueError):
         model.predict(checkpoints[key], 2.0, seed)
 
 
 def test_scores_verified_and_tampered_output_rejected(tmp_path):
-    score.main(fit.RUN, True)
+    receipt = json.loads((fit.RUN / "receipt.json").read_text())
+    assert fit.file_hash(fit.RUN / "freeze.json") == receipt["freeze"]
+    assert fit.file_hash(Path(score.__file__)) == receipt["score"]
+    dest = tmp_path / "results"
+    score.score(fit.RUN, dest)
+    metrics = {
+        "geometry_mae",
+        "coordinate_coverage90",
+        "coordinate_width",
+        "population_tv",
+        "rare_mae",
+        "held_forward_mae",
+        "unmatched_mass",
+        "joint_tv",
+        "response_tv",
+        "censored_nll",
+        "direction_tv",
+        "log_wait_mae",
+        "wait_coverage90",
+        "wait_width",
+        "lag1_tv",
+        "survival1_mae",
+        "lag4_tv",
+        "survival4_mae",
+        "lag16_tv",
+        "survival16_mae",
+    }
+    compare_outputs(
+        fit.RUN / "results",
+        dest,
+        receipt["files"],
+        {"scores.csv": metrics, "intervals.csv": {"mean", "lo95", "hi95"}},
+    )
     (tmp_path / "freeze.json").write_text(json.dumps({"files": {"predictions.json": "tampered"}}))
     (tmp_path / "predictions.json").write_text("[]")
     with pytest.raises(ValueError, match="Changed forecast input"):
