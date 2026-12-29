@@ -1,0 +1,40 @@
+{
+  "source_sha256": {
+    "database/frontier/internal/results/conformations.npz": "d81dcdaf140ee65a32d0f769b4fee34e76a272971a47e36386075d72f6e052e7",
+    "database/frontier/internal/results/runs.json.gz": "aa83f454d64b0533b0ccc4fc40c7620457fbe445d52e1cb0c370ac0ad28a9dec",
+    "database/frontier/internal/results/scores.csv": "c856dfb18a6b9cf5f1afbdf2faee39a934596b30752656ecd5e55af2873a26a2",
+    "database/frontier/internal/results/costs.csv": "6d7dc30797f9b7ed12196b74a4854e607ccbf3bb7eaa298e09f439cf2ad86b3d",
+    "database/frontier/internal/results/controls.csv": "ec60038b725335b9c4e85439f6045a056d17829234674bb893725cab1cc02cdf",
+    "database/frontier/internal/correct.py": "2d057d16c8150852ac38b0f04817f222804036a535e6dc4fdf85687d094a5052",
+    "database/frontier/internal/system_md.py": "28570d02efbedf0edd1fd24abd673a0e3db10982dc99743693006d72f62159e1",
+    "database/frontier/internal/assess.py": "c8384bf600d50f62976b993ef0991c40b4d6fd3604aa1632acdf536d82e64905",
+    "database/frontier/internal/baseline.py": "a66c2a4642712cb23853efe35d8220999e1118c7a1a3852bfcc2a37d73b6c2b3",
+    "database/frontier/generation/results/conformations.npz": "a6cf9cb57223a4a5437473ccfbbd04c81f970479c1958c6211a84e66cad262a7",
+    "database/frontier/generation/results/measurements.json": "416656b6d9df00767fc73124d7f5958ace5152d077cad6376c136cf91ef8ba10",
+    "database/frontier/generation/results/states.csv": "823a36960bea1858f99588021b25b95d1e5ad17a6b96ff5274ab0d63a6488045",
+    "database/frontier/generation/results/prepare.csv": "dd10299f22dfe520522412356d7a79159c656aa0faebd4ff24d5c8a4c27f8e2f",
+    "database/frontier/generation/results/scores.csv": "b98aceae34ced52717f20eaf2065410966da201d0c7066f5a469cd16955f66bf",
+    "database/frontier/generation/produce.py": "e56e8fc79ec995bfea3bf9631a6fd792495d7b9ea944adb68b565a688f2f8ae7",
+    "gpu/src/run.py": "d24ccd1859dc8367b1f5019a65648bb2551ad0b1c7b8b4893e8735b05f66cf80",
+    "data/v1/topol.top": "c2f13b03ad40650626dd1a6feb3063c07e1f26ee4d26720d5e39673ea3092c2d",
+    "gpu/results/v1/ns_stock_101.log": "453854f7f3697b87caeb4dc1d39e192136f051be21960f4036f2af2377e26523",
+    "gpu/results/v1/ns_stock_202.log": "afac5bc22a8f0b1d27f42681ff481ea2fb63a1958075625f0283b8bf80ad8fab"
+  },
+  "script_sha256": "9737eb17e69467c011d9d45a9f4243606f366c5a5bef3abe9e40de30720942e8",
+  "results_sha256": {
+    "paired.csv": "9f6b4c6aa8fad1af1d488d2bf69048b67645c0cd2c9d8a758532f6724fd0a298",
+    "runs.csv": "e373d991fb6268c62eb465319644a9115bc75d541cd998583c8861f72fe7ad43",
+    "controls.csv": "53264e29936eb657d28552460a68d8cedd5be43a357fc9391ec386e87f321033",
+    "summary.csv": "037029d226c61e84c06bfd4a216549b9f5ee70deb4d1980e0efe8dec3c13550d",
+    "cohorts.csv": "7fb2b1ad77aa673319ebb0ad597fff0a34ecddcdeaa3c4bea62df42a89b168ed"
+  },
+  "run": "C5-archive-001",
+  "table_bytes": 57125,
+  "completed": "2026-12-29T22:38:22.322573+08:00",
+  "python": "3.11.5",
+  "numpy": "2.4.6",
+  "wall_s": 0.37690091715194285,
+  "cpu_s": 0.37351900000000005,
+  "gpu_s": 0,
+  "fee": null
+}

@@ -1,0 +1,18 @@
+{
+  "end": "2026-12-29T22:41:22.329070+08:00",
+  "wall_s": 2.1097423748578876,
+  "cpu_s": 2.086631,
+  "gpu_s": 0,
+  "fee": null,
+  "retries": 0,
+  "bytes_before_manifest": 341962,
+  "files": {
+    "validation.csv": "c3a43c803c0a8ae5008f7426424439ca2b7c796e8eb991e8cfa37eb1e148ccd8",
+    "paired.csv": "9e8813178c88bb9a07b7eaccc5339df431642ee118f8466da739b6adba889d12",
+    "frozen.json": "d16d3695fb797cffd8b0ff6201f59d7c448aec0538870eb0dec6a814b7b688b7",
+    "draws.npz": "d86bc991c6d98e86ba5d97878507559b114824743569803f4af44ac078eec4e2",
+    "costs.csv": "ea4b32b0e3419fd42b27a30d8189e84fabb9bfb6999557d811ead8b6f33360f0",
+    "inputs.json": "6335e729be6cbec6078ffe372e48b91b52fcbb9c2b053df6f47b3bc25e89e220"
+  },
+  "failures": []
+}

@@ -1,0 +1,26 @@
+{
+  "run": "C5-temperature-001",
+  "inputs": {
+    "observations.npz": "48bffe2f6045435698ff583063b9321c6068a9b3eaa689be23902300c8db047b",
+    "source.csv": "f806e615bf14af36b844d885bf22eb2edd99b98c22964f736bf69a826246c861",
+    "conditions.csv": "5fd3c8a1a76faf4d8235ec039a2403b8399dbacf7fc26cab02ae254ff361dbb8",
+    "replay.py": "7f5ef32f28ea93416324a4c0003a72ed4da4265b94dd4072ae473c925c9d4274",
+    "extract.py": "65c8a5d9377082e575fb875c9ba995b87af3f4c6da81ba6c3f5655692fbc7b1e"
+  },
+  "script": "5884a60ed1f499bfc455ac8c02c8f4a2b31b509d3be0e07cae2691ad4847359d",
+  "outputs": {
+    "replicas.csv": "a294dff8c932938a6efd10b4f501ddc8f75f376ced36a20eccd1662a94a7f8f1",
+    "conditions.csv": "823b439a802ebbcb27445c8788dbe34e9e7ef3baf477ce611dc030442a3695ce",
+    "temperatures.csv": "53c4ccd5f24788e1ef9b4e78c2583b52f3b7e78f19a891dc3394f67709123386"
+  },
+  "table_bytes": 21462,
+  "replicas": 125,
+  "frames": 50000,
+  "completed": "2026-12-29T22:46:18.740785+08:00",
+  "python": "3.11.5",
+  "numpy": "2.4.6",
+  "wall_s": 0.12895162496715784,
+  "cpu_s": 0.12784099999999998,
+  "gpu_s": 0,
+  "fee": null
+}

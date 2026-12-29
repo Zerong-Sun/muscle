@@ -1,0 +1,11 @@
+{
+  "frozen": "2026-12-29T22:41:15.451500+08:00",
+  "git_base": "36ae852f164afec9d1c0d54aa8d03f21d1ec8626",
+  "sources": {
+    "protocol.json": "d6a065388be4570dfd83b990e5684dfb56f13a40da95c66729dbda83aee806b3",
+    "PROTOCOL.md": "9737cd19a39c941678f969759dabd8af72a6e597223c9f2fca525080a7470dc2",
+    "sample.py": "d1d615645a3f6d7d05322931cb0c25fcdf937a3edb785ac8beb1e761622bb307",
+    "score.py": "770e756517303e60bcf86d11045c6f5b43a81de7d7e003060c5137b534937e61",
+    "run.py": "cf10bff19279571ad1d3e4de291aa5f41f3b5476e0a16af8eb785671dc3ef902"
+  }
+}
