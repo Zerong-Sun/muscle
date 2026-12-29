@@ -1,0 +1,5 @@
+# Small, checksum-verified ledgers in a plain Git checkout.
+**/paths.parquet -filter -diff -merge -text
+a1/results/observations.npz -filter -diff -merge -text
+**/results/**/*.csv -text
+a1/results/*.csv -text whitespace=cr-at-eol
