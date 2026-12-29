@@ -1,0 +1,11 @@
+phase,system,repeat,launches,steps,status,wall_s,cpu_s,gpu_s,fee
+reference,triple,0,147456,154231292,ok,7.11222850,6.68640100,0,unknown
+reference,triple,1,147456,154396937,ok,8.55893167,8.18557500,0,unknown
+reference,triple,2,147456,154611733,ok,8.49841067,7.50135200,0,unknown
+reference,triple,3,147456,153641660,ok,7.83845854,7.29240500,0,unknown
+reference,triple,4,147456,154269603,ok,7.62274837,7.43391700,0,unknown
+reference,triple,5,147456,154543397,ok,7.13321712,6.82523600,0,unknown
+reference,triple,6,147456,154606250,ok,5.36949400,5.29063600,0,unknown
+reference,triple,7,147456,154570112,ok,5.96428371,5.86833200,0,unknown
+residuals,triple,,147456,2359296,ok,0.68862292,0.68574200,0,unknown
+score,all,,0,0,ok,0.12889008,0.12207100,0,unknown
