@@ -1,0 +1,7 @@
+height,method,control,decision,first_block_weight,independent
+0,pilot,wrong_A,wrong_source,0.0,64
+0,pilot,shared_root,ancestry,0.0,1
+0,pilot,first_tick,unsteady,0.0,64
+6,pilot,wrong_A,wrong_source,0.0,64
+6,pilot,shared_root,ancestry,0.0,1
+6,pilot,first_tick,unsteady,0.0,64

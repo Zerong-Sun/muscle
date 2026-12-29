@@ -1,0 +1,5 @@
+# Small offline ledgers for reproducing C2.
+results/**/*.parquet -filter -diff -merge -text
+results/**/*.csv -text
+budget/failed-first-export/*.parquet -filter -diff -merge -text
+source_records/**/*.txt -text

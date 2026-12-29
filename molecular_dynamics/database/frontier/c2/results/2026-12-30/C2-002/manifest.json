@@ -1,0 +1,22 @@
+{
+  "seed": 2026123003,
+  "block_ticks": 8,
+  "compile_wall": 0.5500748329795897,
+  "compile_cpu": 0.004460999999999993,
+  "archive_wall": 0.11150300013832748,
+  "archive_cpu": 0.10443899999999928,
+  "wall_s": 24.837499542161822,
+  "cpu_s": 24.259812999999998,
+  "code": {
+    "run.py": "b56e95bf3559e44164764143932bf3d56db38c7bb617060cccbbab83fe7fe0fd",
+    "strata.c": "da83bdc090bf48c06977554ec438d3b101bc95eab07727e8fd91608ad84b3f36",
+    "PROTOCOL.md": "109d92868fcb826fffabd5074f1db6f6d14d3aed6754f8960aff3d284dd02874",
+    "../walk.c": "8c33c9b97f021220d86df52c6c34b6439dd69cccb8b29455cbe68628c012947c",
+    "../engine.py": "e22fc908e4345a2729f03e6d9939441568daa61b80f8d9a60673f914163d1646"
+  },
+  "outputs": {
+    "blocks.parquet": "c5b9f26cad08e9a690bfd44183d8eb4fccc3de4d9eaae5d36044c33990ec275d",
+    "families.parquet": "45dceb764eda7f2edbe56769dacd4a31b5c7305f3a052c678e746f83548a7938",
+    "runs.csv": "aaa591204c38e9bce088fc0c0a15524d679336e355c91c88d6fbd1cd3f5cebb0"
+  }
+}
