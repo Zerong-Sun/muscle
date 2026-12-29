@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<link rel="icon" href="data:,">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>曲妥珠单抗的实测条件窗口｜耐碱蛋白 AI 设计</title>
+<style>
+:root{--paper:#F5F6F9;--text:#242633;--muted:#565E72;--rule:#BDC1CD;--red:#A6473B;--light:color-mix(in srgb,var(--rule) 22%,var(--paper));--serif:"Songti SC","Source Han Serif SC","Noto Serif CJK SC",serif}
+*{box-sizing:border-box}body{margin:0;color:var(--text);background:var(--paper);font:17px/1.75 "PingFang SC","Source Han Sans SC",sans-serif;font-variant-numeric:tabular-nums}
+a{color:var(--red);text-underline-offset:.2em}button,select,input{font:inherit;color:inherit;accent-color:var(--red);cursor:pointer}button{border:1px solid var(--rule);background:var(--paper);border-radius:4px;padding:.22em .65em}button:hover{background:var(--light)}
+button:focus-visible,a:focus-visible,summary:focus-visible,input:focus-visible{outline:2px solid var(--red);outline-offset:3px}
+nav{position:fixed;inset:0 auto 0 0;width:215px;border-right:1px solid var(--rule);padding:32px 23px;background:var(--paper);font-size:15px;z-index:5}
+nav a{display:block;margin:16px 0;text-decoration:none;color:var(--text)}nav a:hover{color:var(--red)}nav a span{color:var(--red);margin-right:10px;font-size:13px}
+#navbtn{font-size:14px;border:none;padding:0;color:var(--muted)}#links{margin-top:36px}body.hide nav{bottom:auto;width:auto;border:0;padding:12px 16px}body.hide #links{display:none}
+main{padding:54px 46px 84px;margin:0 0 0 215px}body.hide main{margin-left:0}article{max-width:840px;margin:auto}
+h1,summary,h2{font-family:var(--serif);font-weight:600}h1{font-size:48px;line-height:1.28;margin:10px 0 20px}h2{font-size:21px;margin:24px 0 10px}
+p{margin:0 0 1em;max-width:42em}small,.note,footer,.eyebrow{color:var(--muted);font-size:14px;line-height:1.75}.eyebrow{letter-spacing:.08em}
+details{border-top:1px solid var(--rule);margin-top:32px;scroll-margin-top:48px}summary{cursor:pointer;font-size:26px;line-height:1.5;padding:16px 0;display:flex;align-items:center;justify-content:space-between}summary::-webkit-details-marker{display:none}summary:after{content:'＋';font:18px sans-serif;color:var(--muted)}details[open]>summary:after{content:'−'}
+.sliders{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin:0 0 14px}label{cursor:pointer}.sliders label{display:flex;gap:6px;align-items:center;justify-content:space-between;font-size:15px}input[type=range]{width:100%;margin:12px 0 0}input[type=checkbox]{height:17px;width:17px;margin:0 5px 0 0;vertical-align:-3px}output{font-weight:600;white-space:nowrap}.actions{display:flex;flex-wrap:wrap;align-items:center;gap:12px 25px;font-size:15px}.actions button{margin-left:auto;font-size:14px}
+#count{font-family:var(--serif);font-size:22px;font-weight:600;margin:6px 0}#count b{color:var(--red)}
+table{width:100%;border-collapse:collapse;font-size:15px;text-align:left}td,th{padding:7px 3px;border-bottom:1px solid var(--rule)}th{font-weight:500;color:var(--muted)}#matrix{table-layout:fixed;text-align:center;margin:10px 0 12px}#matrix th,#matrix td{padding:4px;border:0}#matrix button{position:relative;width:100%;padding:11px 0;background:var(--paper);font:inherit}#matrix button:after{content:"";position:absolute;bottom:0;left:0;height:4px;width:var(--pass);background:var(--muted)}#matrix button[aria-pressed=true]{border-color:var(--red);box-shadow:inset 0 0 0 1px var(--red);color:var(--red);font-weight:600}#matrix button[aria-pressed=true]:after{background:var(--red)}#matrix button:hover{background:var(--light)}#matrix button:disabled{border:0;color:var(--muted);cursor:default}#detail td{vertical-align:top}#detail small{display:block}.bad{font-weight:600;text-decoration:underline dotted;text-underline-offset:4px}
+@media(max-width:970px){main{margin:0;padding:64px 26px}nav,body.hide nav{bottom:auto;top:0;left:0;right:0;width:auto;border:0;border-bottom:1px solid var(--rule);padding:8px 22px}#links{margin:8px 0 0}#links a{margin:10px 0}}
+@media(max-width:700px){body{font-size:16px}h1{font-size:32px}summary{font-size:22px}.sliders{grid-template-columns:1fr;gap:12px}.sliders input[type=range]{margin-top:5px}main{padding:60px 16px}details{margin-top:24px}#matrix th,#matrix td{padding:2px 1px}#matrix{font-size:13px}#count{font-size:20px}#detail thead{display:none}#detail tr{display:grid;grid-template-columns:repeat(3,1fr);padding:10px 0;border-top:1px solid var(--rule)}#detail td{border:none;padding:3px}#detail td:first-child,#detail td:last-child{grid-column:1/-1}#detail td[data-name]:before{content:attr(data-name);display:block;font-size:14px;color:var(--muted)}}
+</style>
+<nav aria-label="章节"><button id="navbtn" aria-controls="links"></button><div id="links">
+<a href="#limits"><span>01</span>选择验收条件</a>
+<a href="#grid"><span>02</span>查看实测窗口</a>
+<a href="#runs"><span>03</span>逐组核对</a>
+<a href="#sources"><span>04</span>读数与来源</a>
+</div></nav>
+<main><article>
+<div class="eyebrow">耐碱蛋白 AI 设计　/　实测示例　·　2026-12-29</div>
+<h1>哪些条件能让同一抗体达标？</h1>
+<p>曲妥珠单抗在 pH 9、40 °C 下处理 336 小时后，一组样品的高分子组分只有 1.1%，轻链 N30 的脱酰胺却达到 95.9%。两项测量看的是不同变化。调整下方上限，查看哪些处理组同时满足要求。</p>
+<p class="note">来自 <a href="#sources">Kronsbein 等的 64 组实测</a>。所有阈值仅作演示。页面不填补未测条件，也不推算整条蛋白完好的比例。</p>
+<details id="limits" open><summary>选择验收条件</summary>
+<div class="sliders">
+<div><label for="hmw">高分子组分上限 <output id="hv"></output></label><input type="range" id="hmw" min="0" max="15" step="0.1" value="2"></div>
+<div><label for="dea">N30 脱酰胺上限 <output id="dv"></output></label><input type="range" id="dea" min="0" max="100" value="50"></div>
+<div><label for="spr">相对结合下限 <output id="sv"></output></label><input type="range" id="spr" min="0" max="110" value="80" disabled></div>
+</div>
+<div class="actions"><label><input type="checkbox" id="fn">也要求结合达标</label><label><input type="checkbox" id="clean">只看三项附加应力均为零的组</label><button id="reset">恢复示例</button></div>
+</details>
+<details id="grid" open><summary>查看实测窗口</summary>
+<div aria-live="polite"><div id="count"></div><div id="lost"></div></div>
+<table id="matrix" aria-label="不同温度和 pH 的达标组数与已测组数"></table>
+<p class="note">每格显示达标组数 / 已测组数。横线表示达标组数所占比例，空缺用「—」标出。选择格子查看下方读数。每组的附加应力可能不同，组数比例不代表存活概率。</p>
+</details>
+<details id="runs" open><summary>逐组核对</summary><div id="chosen"></div>
+<p class="note">附加应力依次为过氧化叔丁醇（%）、葡萄糖（mol/L）和光照（lux）。带点状下划线的读数未达当前要求。结合未纳入时仍显示原读数。</p></details>
+<details id="sources" open><summary>读数与来源</summary>
+<p>高分子组分是体积排阻色谱中的高分子峰面积占比。N30 脱酰胺是质谱测得的轻链一个位点的修饰比例。相对结合由表面等离子体共振测量，以独立未受应力的标准品作参照，可以超过 100%。三项的分母不同。</p>
+<p>这批实验只有一种抗体、一个暴露时长。实际采集条件不均衡，无法单独归因于 pH。三个附加应力均为零也不代表未经处理。原研究未在这张表中给出整链完整率和中和后的构象恢复曲线。</p>
+<footer>据 <a href="https://doi.org/10.1016/j.ijbiomac.2026.152614">Kronsbein 等，2026，补充表 mmc5</a>（CC BY 4.0）选列并按温度与 pH 重排。<a href="../../../properties/sources/kronsbein.csv">kronsbein.csv</a> · <a href="../../../properties/expansion.py">expansion.py</a> · <a href="results.json">results.json</a> · <a href="../../../prd/alkali/protein_integrity.md">项目审查</a></footer>
+</details>
+</article></main>
+<script>
+// [run, pH, °C, tBHP %, glucose M, light lux, HMW %, LC N30 %, relative binding %]
+const rows = [[1.0, 5.0, 25.0, 0.01, 0.0, 0.0, 0.1, 3.3, 107.0],
+[2.0, 5.5, 25.0, 0.0, 0.025, 600.0, 0.1, 3.5, 105.2],
+[3.0, 7.5, 25.0, 0.0, 0.0, 600.0, 0.6, 15.6, 100.3],
+[4.0, 8.0, 40.0, 0.0, 0.0, 600.0, 1.1, 57.4, 81.1],
+[5.0, 8.0, 25.0, 0.0, 0.025, 600.0, 0.8, 21.0, 102.5],
+[6.0, 5.0, 25.0, 0.0, 0.0, 600.0, 0.1, 3.2, 108.9],
+[7.0, 5.0, 25.0, 0.0, 0.025, 0.0, 0.0, 3.4, 106.5],
+[8.0, 8.0, 25.0, 0.01, 0.025, 0.0, 1.0, 20.8, 96.5],
+[9.0, 7.5, 40.0, 0.0, 0.0, 0.0, 0.4, 41.0, 85.5],
+[10.0, 7.5, 40.0, 0.01, 0.0, 600.0, 2.1, 41.0, 76.6],
+[11.0, 5.0, 40.0, 0.0, 0.025, 600.0, 0.1, 3.4, 104.6],
+[12.0, 5.0, 40.0, 0.01, 0.0, 600.0, 0.2, 3.4, 97.7],
+[13.0, 8.0, 25.0, 0.01, 0.0, 600.0, 0.9, 20.6, 95.7],
+[14.0, 5.5, 25.0, 0.01, 0.0, 600.0, 0.0, 3.6, 107.7],
+[15.0, 5.5, 40.0, 0.0, 0.025, 0.0, 0.1, 4.4, 99.9],
+[16.0, 8.0, 40.0, 0.01, 0.0, 0.0, 2.2, 51.3, 73.4],
+[17.0, 5.0, 40.0, 0.01, 0.025, 0.0, 0.1, 3.3, 99.6],
+[18.0, 8.0, 40.0, 0.0, 0.025, 0.0, 0.7, 55.1, 82.6],
+[19.0, 5.5, 25.0, 0.01, 0.025, 0.0, 0.1, 3.8, 101.7],
+[20.0, 5.5, 25.0, 0.0, 0.0, 0.0, 0.1, 3.7, 106.6],
+[21.0, 5.0, 40.0, 0.0, 0.0, 0.0, 0.1, 3.1, 101.4],
+[22.0, 5.5, 40.0, 0.01, 0.0, 0.0, 0.1, 4.3, 92.9],
+[23.0, 5.0, 25.0, 0.01, 0.025, 600.0, 0.1, 3.4, 102.7],
+[24.0, 7.5, 25.0, 0.01, 0.0, 0.0, 0.7, 16.0, 95.2],
+[25.0, 7.5, 40.0, 0.01, 0.025, 0.0, 1.2, 41.0, 77.8],
+[26.0, 5.5, 40.0, 0.0, 0.0, 600.0, 0.0, 4.5, 99.1],
+[27.0, 7.5, 40.0, 0.0, 0.025, 600.0, 0.8, 42.9, 82.7],
+[28.0, 8.0, 25.0, 0.0, 0.0, 0.0, 0.3, 20.3, 98.4],
+[29.0, 5.5, 40.0, 0.01, 0.025, 600.0, 0.1, 4.3, 92.5],
+[30.0, 8.0, 40.0, 0.01, 0.025, 600.0, 2.0, 54.8, 71.2],
+[31.0, 7.5, 25.0, 0.01, 0.025, 600.0, 0.7, 15.3, 95.5],
+[32.0, 7.5, 25.0, 0.0, 0.025, 0.0, 0.3, 15.3, 98.6],
+[33.0, 5.5, 40.0, 0.05, 0.0, 3000.0, 0.4, 4.3, 68.1],
+[34.0, 4.0, 25.0, 0.05, 0.5, 0.0, 0.0, 3.1, 89.7],
+[35.0, 9.0, 40.0, 0.0, 0.0, 0.0, 1.1, 95.9, 60.3],
+[36.0, 4.0, 40.0, 0.05, 0.5, 3000.0, 0.3, 2.0, 68.7],
+[37.0, 9.0, 25.0, 0.0, 0.0, 3000.0, 5.2, 63.4, 81.0],
+[38.0, 4.0, 40.0, 0.0, 0.0, 3000.0, 0.0, 2.2, 98.3],
+[39.0, 7.5, 25.0, 0.05, 0.5, 0.0, 0.6, 14.2, 84.9],
+[40.0, 7.5, 40.0, 0.05, 0.5, 3000.0, 1.4, 33.2, 60.1],
+[41.0, 9.0, 25.0, 0.05, 0.5, 3000.0, 2.0, 44.2, 71.4],
+[42.0, 4.0, 25.0, 0.0, 0.0, 0.0, 0.0, 3.0, 103.8],
+[43.0, 9.0, 40.0, 0.05, 0.5, 0.0, 2.7, 73.7, 51.3],
+[44.0, 4.0, 40.0, 0.0, 0.5, 0.0, 0.0, 2.1, 101.4],
+[45.0, 5.5, 25.0, 0.05, 0.5, 3000.0, 0.1, 3.7, 88.5],
+[46.0, 5.5, 25.0, 0.05, 0.0, 0.0, 0.2, 3.7, 90.2],
+[47.0, 4.0, 25.0, 0.0, 0.5, 3000.0, 0.1, 2.9, 101.2],
+[48.0, 5.5, 40.0, 0.05, 0.5, 0.0, 0.1, 4.0, 74.6],
+[49.0, 7.5, 25.0, 0.0, 0.0, 0.0, 0.4, 15.2, 98.0],
+[50.0, 7.5, 40.0, 0.0, 0.0, 3000.0, 1.8, 43.6, 80.6],
+[51.0, 7.5, 25.0, 0.05, 0.0, 3000.0, 3.0, 15.2, 77.4],
+[52.0, 5.5, 25.0, 0.0, 0.0, 3000.0, 0.1, 3.8, 102.4],
+[53.0, 5.5, 40.0, 0.0, 0.5, 3000.0, 0.2, 4.3, 91.9],
+[54.0, 9.0, 40.0, 0.0, 0.5, 3000.0, 9.1, 78.3, 54.1],
+[55.0, 5.5, 40.0, 0.0, 0.0, 0.0, 0.1, 4.2, 99.2],
+[56.0, 4.0, 25.0, 0.05, 0.0, 3000.0, 0.1, 3.1, 88.9],
+[57.0, 7.5, 25.0, 0.0, 0.5, 3000.0, 0.8, 14.0, 98.3],
+[58.0, 4.0, 40.0, 0.05, 0.0, 0.0, 0.2, 2.1, 73.3],
+[59.0, 9.0, 25.0, 0.0, 0.5, 0.0, 1.0, 46.4, 85.6],
+[60.0, 7.5, 40.0, 0.0, 0.5, 0.0, 1.1, 36.7, 82.0],
+[61.0, 9.0, 25.0, 0.05, 0.0, 0.0, 7.7, 62.8, 66.0],
+[62.0, 9.0, 40.0, 0.05, 0.0, 3000.0, 13.8, 91.2, 26.4],
+[63.0, 7.5, 40.0, 0.05, 0.0, 0.0, 3.4, 37.3, 58.4],
+[64.0, 5.5, 25.0, 0.0, 0.5, 0.0, 0.1, 3.6, 102.6]];
+const el=id=>document.getElementById(id);
+const mobile=matchMedia('(max-width:970px)');
+function collapse(hide){
+  document.body.classList.toggle('hide',hide);
+  el('navbtn').textContent=hide?'☰　目录':'收起目录　‹';
+  el('navbtn').setAttribute('aria-expanded',String(!hide));
+}
+collapse(mobile.matches);
+mobile.addEventListener('change',()=>collapse(mobile.matches));
+el('navbtn').onclick=()=>collapse(!document.body.classList.contains('hide'));
+document.querySelectorAll('a[href^="#"]').forEach(a=>a.onclick=()=>{
+  el(a.hash.slice(1)).open=true;
+  if(mobile.matches)collapse(true);
+});
+let ph=9, temp=40;
+const phs=[4,5,5.5,7.5,8,9];
+const temps=[25,40];
+const shown=()=>rows.filter(r=>!el('clean').checked||r.slice(3,6).every(x=>x===0));
+const matches=(r,p,t)=>r[1]===p&&r[2]===t;
+function misses(r){
+  return [r[6]>+el('hmw').value,r[7]>+el('dea').value,el('fn').checked&&r[8]<+el('spr').value];
+}
+const ok=r=>!misses(r).some(Boolean);
+const pct=x=>x.toFixed(1)+'%';
+function render(){
+  const data=shown();
+  el('hv').textContent=pct(+el('hmw').value);
+  el('dv').textContent=el('dea').value+'%';
+  el('spr').disabled=!el('fn').checked;
+  el('sv').textContent=el('spr').disabled?'未纳入':el('spr').value+'%';
+  el('count').innerHTML='共 '+data.length+' 组，<b>'+data.filter(ok).length+' 组</b> 满足当前要求';
+  const gap=data.filter(r=>!misses(r)[0]&&misses(r)[1]).length;
+  el('lost').textContent=gap?'未达标组中，有 '+gap+' 组高分子组分达标，N30 脱酰胺超限。':'当前没有高分子组分达标而 N30 脱酰胺超限的组。';
+  if(!data.some(r=>matches(r,ph,temp))) [ph,temp]=[9,40];
+  const buttons=[];
+  el('matrix').innerHTML='<thead><tr><th>pH</th>'+phs.map(p=>'<th scope="col">'+p+'</th>').join('')+'</tr></thead><tbody>'+
+    temps.map(t=>'<tr><th scope="row">'+t+'°C</th>'+phs.map(p=>{
+      const cell=data.filter(r=>matches(r,p,t)), n=cell.length, k=cell.filter(ok).length;
+      buttons.push([p,t]);
+      return '<td><button aria-label="pH '+p+'，'+t+' 度，'+(n?k+' 组达标，共 '+n+' 组':'未测')+'" aria-pressed="'+(p===ph&&t===temp)+'" style="--pass:'+(n?100*k/n:0)+'%" '+(n?'':'disabled')+'>'+(n?k+'/'+n:'—')+'</button></td>';
+    }).join('')+'</tr>').join('')+'</tbody>';
+  el('matrix').querySelectorAll('button').forEach((b,i)=>b.onclick=()=>{
+    [ph,temp]=buttons[i];el('runs').open=true;render();
+    el('matrix').querySelector('[aria-pressed=true]').focus({preventScroll:true});
+  });
+  const names=['高分子组分','N30 脱酰胺','相对结合'];
+  el('chosen').innerHTML='<h2>pH '+ph+'　·　'+temp+' °C　·　336 小时</h2><table id="detail"><thead><tr><th>实验编号与附加应力</th>'+names.map(n=>'<th>'+n+'</th>').join('')+'<th>判定</th></tr></thead><tbody>'+
+    data.filter(r=>matches(r,ph,temp)).map(r=>{
+      const m=misses(r);
+      return '<tr><td>第 '+r[0]+' 组<small>'+r.slice(3,6).join(' / ')+'</small></td>'+names.map((n,j)=>'<td data-name="'+n+'" class="'+(m[j]?'bad':'')+'">'+pct(r[j+6])+'</td>').join('')+
+        '<td>'+(ok(r)?'达标':names.filter((n,j)=>m[j]).join('、')+'未达标')+'</td></tr>';
+    }).join('')+'</tbody></table>';
+}
+for(const id of ['hmw','dea','spr','fn','clean'])el(id).oninput=render;
+el('reset').onclick=()=>{
+  el('hmw').value=2;el('dea').value=50;el('spr').value=80;
+  el('clean').checked=false;el('fn').checked=false;ph=9;temp=40;render();
+};
+render();
+</script>
+</html>

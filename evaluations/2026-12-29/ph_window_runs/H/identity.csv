@@ -1,0 +1,103 @@
+study,material,parent_id,chain_headers,identity_level,reference_id,evidence,unresolved
+10.1002/pro.398,ct-01bd67e4c9ea445647c5db85,P01012,,reference_only,ref-9c3b8761dc01b044164ff4b3,"Table I, S320A; Methods, RNA extraction and cloning, vector construction, and alkaline treatment",source_parent
+10.1002/pro.398,ct-37d5737848d1487a3e3e1692,P01012,,reference_only,ref-b38f6b61fcd45b702a4d752c,"Table I, WT; Methods, RNA extraction and cloning, vector construction, and alkaline treatment",source_parent
+10.1002/pro.398,ct-6392b168bd9c2935e1933244,P01012,,reference_only,ref-ef9a6fd44f3b08a3d9e4f640,"Table I, R142A/S320A; Methods, RNA extraction and cloning, vector construction, and alkaline treatment",source_parent
+10.1002/pro.398,ct-64de0ea9af9ebf4ea0486991,P01012,,reference_only,ref-d377e9922f8db83818cf1ed1,"Table I, S164A/S320A; Methods, RNA extraction and cloning, vector construction, and alkaline treatment",source_parent
+10.1002/pro.398,ct-8cd5b85ffe25191aa98abb0d,P01012,,reference_only,ref-b14ad5f679e1af07a00a7968,"Table I, S164A; Methods, RNA extraction and cloning, vector construction, and alkaline treatment",source_parent
+10.1002/pro.398,ct-8dcb94eea38b93153fb0d0c3,P01012,,reference_only,ref-a7cd9e083c78d2b5fbd49b95,"Table I, S236A; Methods, RNA extraction and cloning, vector construction, and alkaline treatment",source_parent
+10.1002/pro.398,ct-e11a22716c1ce0b3f3b5f54a,P01012,,reference_only,ref-51a0abd28bae20ac97b9e319,"Table I, R142A; Methods, RNA extraction and cloning, vector construction, and alkaline treatment",source_parent
+10.1007/s11095-025-03825-3,Alirocumab,alirocumab,,named_product,ref-db82471c725ae817dbc3d2de,Table I,product_name_only
+10.1007/s11095-025-03825-3,Evolocumab,evolocumab,,named_product,ref-ad72c64279c22c555250446a,Table I,product_name_only
+10.1007/s11095-025-03825-3,Golimumab,golimumab,,named_product,ref-2a6532e1ff41978cee72f069,Table I,product_name_only
+10.1007/s11095-025-03825-3,Trastuzumab,trastuzumab,,named_product,ref-7f5454284d9ea471cdc59199,Table I,product_name_only
+10.1016/j.ijbiomac.2026.152614,trastuzumab,trastuzumab,,named_product,,"mmc5.csv run 1, HC_nonCDR_Dehydro-18_E001+E006 [%]",product_name_only
+10.1016/j.jpba.2026.117716,B-Body,,,study_label,ref-cfecbf3ffc73cfbd9e28636b,Table 4,unverified
+10.1021/acsomega.1c06305,bsAb1,,,study_label,ref-9cb7aae0272b747d563b2b24,Table S1 p2 / high pH + thermal stress / LMW1,unverified
+10.1074/jbc.M305926200,ct-dbafb49c9cbed6b3052bfe90,,,verified_reconstructed,ref-3b7d9142ba78de4e7d36e256,"Figure 1a and 1c; Materials and Results, pp. 35525–35526",unverified
+10.1080/19420862.2018.1478646,ct-2f220be2a6107148199f5184,,,unknown,ref-2e8c562f051bc039777bf6ce,"Supplementary Table S2, row 7",unverified
+10.1080/19420862.2018.1478646,ct-7a12d83a1e3fc3459ad35594,,,unknown,ref-364e269660b6f308f2ab4b35,"Supplementary Table S4, row 7",unverified
+10.1080/19420862.2018.1478646,ct-b1424d20781d68c31fb251cd,,,reference_only,ref-80a99054c64d23b871422e53,"Supplementary Table S2, row 4",unverified
+10.1080/19420862.2018.1478646,ct-cfbbbed542667c171a40b35d,,,unknown,ref-268cf1d35c6b7ee8de64e1f0,"Supplementary Table S4, row 5",unverified
+10.1080/19420862.2018.1504726,25,,,study_label,ref-834774ceefadd99c19b5e57e,"Table 4, variant #25, pH 5.5, N30",unverified
+10.1080/19420862.2018.1504726,26,,,study_label,ref-7e17ecf7020b040cb6260ca5,"Table 4, variant #26, pH 5.5, N30",unverified
+10.1080/19420862.2018.1504726,35,,,study_label,ref-98404123d7bb3d72462ef9b2,"Table 4, variant #35, pH 5.5, N28",unverified
+10.1080/19420862.2018.1504726,54,,,study_label,ref-e818542b2815204ee44b7262,"Table 4, variant #54, pH 5.5, N30",unverified
+10.1080/19420862.2018.1504726,56,,,study_label,ref-ee6598bbf62b78c8c58957de,"Table 4, variant #56, pH 5.5, N28",unverified
+10.1080/19420862.2018.1548233,ct-018a7e6d446d21c1362d6a80,,,reference_only,ref-8187e6ac1c2716872f010369,"Supplementary Table S2, reference Lu2019_S2_038",unverified
+10.1080/19420862.2018.1548233,ct-0193f717e47bbc463f2c9060,,,reference_only,ref-3974808a8c1952a1780d47c6,"Supplementary Table S2, reference Lu2019_S2_007",unverified
+10.1080/19420862.2018.1548233,ct-14500a8f7e2334c23a9e9605,,,reference_only,ref-7431823c3eb802b856a338e8,"Supplementary Table S2, reference Lu2019_S2_042",unverified
+10.1080/19420862.2018.1548233,ct-14955a6afa9419628e90837a,,,reference_only,ref-ff308b98e7abfe0800534420,"Supplementary Table S5B, reference Lu2019_S5B_102",unverified
+10.1080/19420862.2018.1548233,ct-185e05f9301f3d4ea8bf1642,,,reference_only,ref-87a17470caaa0e17c968c3f3,"Supplementary Table S2, reference Lu2019_S2_036",unverified
+10.1080/19420862.2018.1548233,ct-189c1f0bcf9babd47c0a4719,,,reference_only,ref-3252b1ef8bfeb276667d9a6e,"Supplementary Table S5A, reference Lu2019_S5A_096",unverified
+10.1080/19420862.2018.1548233,ct-19bd055e40e31a3a04d0f243,,,reference_only,ref-4e8b3ba48657ad4a28ea6876,"Supplementary Table S2, reference Lu2019_S2_004",unverified
+10.1080/19420862.2018.1548233,ct-1a6188ec377590ab0fcb0f7c,,,reference_only,ref-923e9756a58c01b0a94bd713,"Supplementary Table S2, reference Lu2019_S2_022",unverified
+10.1080/19420862.2018.1548233,ct-1bc950754810c14370b96289,,,reference_only,ref-2fd09f4a0f3324d9c4fde319,"Supplementary Table S2, reference Lu2019_S2_017",unverified
+10.1080/19420862.2018.1548233,ct-1c42bccb0009eca08d553678,,,reference_only,ref-7ba4d91d71547816a61417d7,"Supplementary Table S5A, reference Lu2019_S5A_099",unverified
+10.1080/19420862.2018.1548233,ct-1ed37c47b3e196cd3207220b,,,reference_only,ref-a50df48f1052352666ff57b9,"Supplementary Table S2, reference Lu2019_S2_027",unverified
+10.1080/19420862.2018.1548233,ct-2500105d26505ad2114bbf8a,,,reference_only,ref-db10c4590cb7e85dd0a075b1,"Supplementary Table S2, reference Lu2019_S2_010",unverified
+10.1080/19420862.2018.1548233,ct-287a9116e22ab81f6f719c07,,,reference_only,ref-a8d5c6d8136af0b9ad9ecbdb,"Supplementary Table S2, reference Lu2019_S2_012",unverified
+10.1080/19420862.2018.1548233,ct-2b58ada7b6b7dba92ce6e843,,,reference_only,ref-45b1ec546e6971c1c6e5780a,"Supplementary Table S2, reference Lu2019_S2_005",unverified
+10.1080/19420862.2018.1548233,ct-30cf44ca0024e11ec8355456,,,reference_only,ref-3b7280ac1653cd835141b403,"Supplementary Table S2, reference Lu2019_S2_030",unverified
+10.1080/19420862.2018.1548233,ct-33feae0d7decc663eaad72a5,,,reference_only,ref-9345381b249af6a85e412bbc,"Supplementary Table S2, reference Lu2019_S2_032",unverified
+10.1080/19420862.2018.1548233,ct-36ecd8117c0571598c4666e1,,,reference_only,ref-5de0a51365ebdf091d56181a,"Supplementary Table S5A, reference Lu2019_S5A_097",unverified
+10.1080/19420862.2018.1548233,ct-3cd336328c2518342097ee0f,,,reference_only,ref-6b14ca310fe6bf2219f836c9,"Supplementary Table S2, reference Lu2019_S2_033",unverified
+10.1080/19420862.2018.1548233,ct-3f539aeeabc9780171fce9e3,,,reference_only,ref-0462ab21049bc8e208334598,"Supplementary Table S2, reference Lu2019_S2_013",unverified
+10.1080/19420862.2018.1548233,ct-478481bf590c1b7a481bed8e,,,reference_only,ref-084370138e2ddb66b6c1b37d,"Supplementary Table S2, reference Lu2019_S2_029",unverified
+10.1080/19420862.2018.1548233,ct-5be8098de32b9ec19685f63f,,,reference_only,ref-da863cf635e568e7aca1b795,"Supplementary Table S5A, reference Lu2019_S5A_101",unverified
+10.1080/19420862.2018.1548233,ct-6203208516fb4a13aa10c5ab,,,reference_only,ref-19d902c3c99684f6136c55c0,"Supplementary Table S2, reference Lu2019_S2_024",unverified
+10.1080/19420862.2018.1548233,ct-645c504067e5750497fe0b57,,,reference_only,ref-90ada0adcac38faf859a40d4,"Supplementary Table S2, reference Lu2019_S2_028",unverified
+10.1080/19420862.2018.1548233,ct-67f205db1f17f2f801a0eb40,,,reference_only,ref-84130a279dd978c99f4afdfd,"Supplementary Table S2, reference Lu2019_S2_018",unverified
+10.1080/19420862.2018.1548233,ct-6ffaa51a3a080c7879347333,,,reference_only,ref-04db803055e2193039bda596,"Supplementary Table S2, reference Lu2019_S2_014",unverified
+10.1080/19420862.2018.1548233,ct-729838c56be9563081d6f6bc,,,reference_only,ref-3bc6561da5394ca29a7a1100,"Supplementary Table S2, reference Lu2019_S2_040",unverified
+10.1080/19420862.2018.1548233,ct-72d97d04d9d7c4df7017713b,,,reference_only,ref-72004f03d1dd3611369bd710,"Supplementary Table S2, reference Lu2019_S2_031",unverified
+10.1080/19420862.2018.1548233,ct-7360bce13d4b997a402191c2,,,reference_only,ref-468ab436023fb610ec5c2eed,"Supplementary Table S5B, reference Lu2019_S5B_105",unverified
+10.1080/19420862.2018.1548233,ct-798fe6b64210e20a96f5ff00,,,reference_only,ref-5bf0194d42f411f47770fb9b,"Supplementary Table S2, reference Lu2019_S2_037",unverified
+10.1080/19420862.2018.1548233,ct-7e09cbf0a566b74ce5a1cd71,,,reference_only,ref-46d96533218984e728e2eb7a,"Supplementary Table S1, reference Lu2019_S1_002",unverified
+10.1080/19420862.2018.1548233,ct-8cd51c6a8122150fbd8338ce,,,reference_only,ref-3c9396bc0fc4f493479d7029,"Supplementary Table S2, reference Lu2019_S2_025",unverified
+10.1080/19420862.2018.1548233,ct-affba462c66072d2f452e9a4,,,reference_only,ref-5999c16cbdd312ec95410219,"Supplementary Table S5B, reference Lu2019_S5B_103",unverified
+10.1080/19420862.2018.1548233,ct-b962a25f4db33d0594896b7b,,,reference_only,ref-04597e60ceb7d819ffe8c8ed,"Supplementary Table S2, reference Lu2019_S2_039",unverified
+10.1080/19420862.2018.1548233,ct-c472cdaf04530899d40d82ac,,,reference_only,ref-734082b553c36a1f28c68b0b,"Supplementary Table S2, reference Lu2019_S2_041",unverified
+10.1080/19420862.2018.1548233,ct-c699baf350cdeb9b8b71684a,,,reference_only,ref-8ae08c83c339ad743ed9f622,"Supplementary Table S5B, reference Lu2019_S5B_110",unverified
+10.1080/19420862.2018.1548233,ct-cb0380e1b44aaaf3938f7625,,,reference_only,ref-c02fb9040541975f09bdacaa,"Supplementary Table S5A, reference Lu2019_S5A_098",unverified
+10.1080/19420862.2018.1548233,ct-ccd6f21d207756765c46cd56,,,reference_only,ref-08c970f24b821766f5393cf8,"Supplementary Table S5A, reference Lu2019_S5A_095",unverified
+10.1080/19420862.2018.1548233,ct-cd22e77fa889c7f18fc28e47,,,reference_only,ref-1c46bb47f14abf7362c508e1,"Supplementary Table S2, reference Lu2019_S2_034",unverified
+10.1080/19420862.2018.1548233,ct-cd65a813975954093e070cb8,,,reference_only,ref-d367d57c3d37d7747146ccb6,"Supplementary Table S5A, reference Lu2019_S5A_100",unverified
+10.1080/19420862.2018.1548233,ct-cf129a2375340fc2ef3aa775,,,reference_only,ref-404b9c9fa9efe3d0776f5b8c,"Supplementary Table S5B, reference Lu2019_S5B_108",unverified
+10.1080/19420862.2018.1548233,ct-cff0f2daa2ab9f458659bdcf,,,reference_only,ref-efd573e7308f23eaf8013323,"Supplementary Table S5B, reference Lu2019_S5B_106",unverified
+10.1080/19420862.2018.1548233,ct-d9b961a59cbe8ed2309d32ff,,,reference_only,ref-037cb50253c35a6700ed016c,"Supplementary Table S2, reference Lu2019_S2_008",unverified
+10.1080/19420862.2018.1548233,ct-dde274d526ea9bf0b615ff1e,,,reference_only,ref-a13679ee1bcd7717a0d786e2,"Supplementary Table S2, reference Lu2019_S2_035",unverified
+10.1080/19420862.2018.1548233,ct-eea88a5aa1d954fe42797352,,,reference_only,ref-922a3460ce2b42235a983f82,"Supplementary Table S5B, reference Lu2019_S5B_104",unverified
+10.1080/19420862.2018.1548233,ct-f3e55df2375825e23859d699,,,reference_only,ref-e4cdb994ab0e3e228ac48f00,"Supplementary Table S2, reference Lu2019_S2_020",unverified
+10.1080/19420862.2018.1548233,ct-f69e396a6ac749f0e4183a5a,,,reference_only,ref-be9ce2e9d71edd52df243129,"Supplementary Table S2, reference Lu2019_S2_023",unverified
+10.1080/19420862.2018.1548233,ct-fbdb6d76a1ccedd25a14af13,,,reference_only,ref-e785428dfe6694dc275644ab,"Supplementary Table S2, reference Lu2019_S2_026",unverified
+10.1080/19420862.2018.1548233,ct-fcddf2db6452ed24b1e88cbb,,,reference_only,ref-a4eafc941def2222c0bd80fb,"Supplementary Table S5B, reference Lu2019_S5B_111",unverified
+10.1080/19420862.2024.2374607,mAb-A,,,study_label,ref-0a9cc2b868f6090ecb190857,"KMAB_A_2374607_SM1816.pptx, slide 1, table 3, pH 5.5/40ºC, 2 Weeks, HC M48 oxidation",unverified
+10.1080/19420862.2024.2374607,mAb-B,,,study_label,ref-f153fa4560782d5e78ba821c,"KMAB_A_2374607_SM1813.pptx, slide 1, table 6, pH 6.0/40ºC, 1 Week, HC E1 pyroglutamate",unverified
+10.1080/19420862.2024.2374607,mAb-C,,,study_label,ref-2d9c36408bde04afdca6a996,"KMAB_A_2374607_SM1818.pptx, slide 1, table 4, pH 5.5/40ºC, 2 Weeks, VHH M34 oxidation",unverified
+10.1080/19420862.2024.2374607,mAb-D,,,study_label,ref-b65c3a403ad3a42ee82958ae,"KMAB_A_2374607_SM1815.pptx, slide 1, table 4, pH 5.5/40ºC, 2 Weeks, HC M48 oxidation",unverified
+10.1093/jb/mvag023,PT,Fc_gamma_RIIIa_PT,,named_construct,ref-0066ff44f0476ed9ee0b9e97|ref-c26f516dfe7ffd08af57212f,Supplementary Table 3,study_parent_only
+10.1093/jb/mvag023,Y59F,Fc_gamma_RIIIa_PT,,named_construct,ref-23b5cfec05106961e9bf545b|ref-cf30cf57d2e2536e3229f457,Supplementary Table 3,study_parent_only
+10.1186/s40643-024-00796-y,bsAb A,,,study_label,ref-1a222cffa677a131f86964e1,"Fig 7 A results, body p[37]",unverified
+10.1371/journal.pone.0030295,HER2,,,study_label,ref-f8d606623fa5f892fbeb22e3,"Table 2, 7 d/40°C, LC-isoAsp-30, LysC",unverified
+10.1371/journal.pone.0030295,Mab1,,,study_label,ref-acba9758632f632076947476,"Table 3, 7 d/40°C, HC-Asu-389,394,395, LysC",unverified
+FDA-BLA-761072,ct-561452fd6ec78788df4336e7,,,reference_only,ref-03bf6fa02a03353dfcf656b9,"Printed p. 108, change from T=0, SE-HPLC, low-molecular-mass species; lot linkage §3.2.R.3.3.3 p. 141",unverified
+FDA-BLA-761072,ct-a7d0056bb5aea98f15c42673,,,reference_only,ref-8f3ef5e3c59007c6743a37be,"Printed p. 108, change from T=0, SE-HPLC, low-molecular-mass species; lot linkage §3.2.R.3.3.3 p. 141",unverified
+FDA-BLA-761072,ct-efa2ce601b3be4eaf1b4bb41,,,reference_only,ref-722f334801eb6362d55548c2,"Printed p. 108, change from T=0, SE-HPLC, monomer; lot linkage §3.2.R.3.3.3 p. 141",unverified
+Hong_2025,DENO,,,panel_alias,H:DENO,https://pmc.ncbi.nlm.nih.gov/articles/PMC12736099/#pharmaceuticals-18-01846-t001,actual_chain_and_lot
+Hong_2025,PEM,,,panel_alias,H:PEM,https://pmc.ncbi.nlm.nih.gov/articles/PMC12736099/#pharmaceuticals-18-01846-t001,actual_chain_and_lot
+Siegmund_2025,FabH-Fc,shared_Fc,HC|LC,header_link,S:FabH-Fc,https://pmc.ncbi.nlm.nih.gov/articles/PMC12407640/#t0003,actual_chain_and_lot
+Siegmund_2025,FabH-Fc-VHHH,shared_Fc,HC|LC,header_link,S:FabH-Fc-VHHH,https://pmc.ncbi.nlm.nih.gov/articles/PMC12407640/#t0003,actual_chain_and_lot
+Siegmund_2025,FabH-Fc-VHHL,shared_Fc,HC|LC,header_link,S:FabH-Fc-VHHL,https://pmc.ncbi.nlm.nih.gov/articles/PMC12407640/#t0003,actual_chain_and_lot
+Siegmund_2025,FabH-Fc-VHHM,shared_Fc,HC|LC,header_link,S:FabH-Fc-VHHM,https://pmc.ncbi.nlm.nih.gov/articles/PMC12407640/#t0003,actual_chain_and_lot
+Siegmund_2025,FabL-Fc,shared_Fc,HC|LC,header_link,S:FabL-Fc,https://pmc.ncbi.nlm.nih.gov/articles/PMC12407640/#t0003,actual_chain_and_lot
+Siegmund_2025,FabL-Fc-VHHH,shared_Fc,HC|LC,header_link,S:FabL-Fc-VHHH,https://pmc.ncbi.nlm.nih.gov/articles/PMC12407640/#t0003,actual_chain_and_lot
+Siegmund_2025,FabL-Fc-VHHL,shared_Fc,HC|LC,header_link,S:FabL-Fc-VHHL,https://pmc.ncbi.nlm.nih.gov/articles/PMC12407640/#t0003,actual_chain_and_lot
+Siegmund_2025,FabL-Fc-VHHM,shared_Fc,HC|LC,header_link,S:FabL-Fc-VHHM,https://pmc.ncbi.nlm.nih.gov/articles/PMC12407640/#t0003,actual_chain_and_lot
+Siegmund_2025,FabM-Fc,shared_Fc,HC|LC,header_link,S:FabM-Fc,https://pmc.ncbi.nlm.nih.gov/articles/PMC12407640/#t0003,actual_chain_and_lot
+Siegmund_2025,FabM-Fc-VHHH,shared_Fc,HC|LC,header_link,S:FabM-Fc-VHHH,https://pmc.ncbi.nlm.nih.gov/articles/PMC12407640/#t0003,actual_chain_and_lot
+Siegmund_2025,FabM-Fc-VHHL,shared_Fc,HC|LC,header_link,S:FabM-Fc-VHHL,https://pmc.ncbi.nlm.nih.gov/articles/PMC12407640/#t0003,actual_chain_and_lot
+Siegmund_2025,FabM-Fc-VHHM,shared_Fc,HC|LC,header_link,S:FabM-Fc-VHHM,https://pmc.ncbi.nlm.nih.gov/articles/PMC12407640/#t0003,actual_chain_and_lot
+Siegmund_2025,Fc-VHHH,shared_Fc,HC,header_link,S:Fc-VHHH,https://pmc.ncbi.nlm.nih.gov/articles/PMC12407640/#t0003,actual_chain_and_lot
+Siegmund_2025,Fc-VHHL,shared_Fc,HC,header_link,S:Fc-VHHL,https://pmc.ncbi.nlm.nih.gov/articles/PMC12407640/#t0003,actual_chain_and_lot
+Siegmund_2025,Fc-VHHM,shared_Fc,HC,header_link,S:Fc-VHHM,https://pmc.ncbi.nlm.nih.gov/articles/PMC12407640/#t0003,actual_chain_and_lot
+WO2021126657A1,dostarlimab,dostarlimab,,named_product,ref-42f7bc517eb5c0977fd600f8|ref-54d101ffa85f656489051755,"Tables 9, 10, 12",product_name_only

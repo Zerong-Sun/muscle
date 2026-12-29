@@ -1,0 +1,4 @@
+﻿pmcid,image,sha256,size_px,axis,zero_px,high_px,high_value,tolerance_px
+PMC6392840,https://pmc-oa-opendata.s3.amazonaws.com/PMC6392840.1/FSN3-7-412-g003.jpg,6e15d5d0988fe13ce1325b792bdb881a7c2ac6d5fb4efc930ce3aeb2882d731b,709x800,x,101,694,150,3
+PMC8227346,https://pmc-oa-opendata.s3.amazonaws.com/PMC8227346.1/foods-10-01283-g002.jpg,1cd03c6cbd7f4f552b6d90f81cf2587485e95579ab2e94e374431ead70297cb8,742x983,y,442,65,40,3
+PMC8909572,https://pmc-oa-opendata.s3.amazonaws.com/PMC8909572.1/foods-11-00695-g001.jpg,7aec70327bb0334ad51fb385ab1d542a9a57d7d4bdb74aee8033c37042ce0b37,746x993,y,918,557,16,3

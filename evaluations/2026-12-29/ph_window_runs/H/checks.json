@@ -1,0 +1,20 @@
+{
+  "input_hashes": {
+    "A/registry.csv": "ead0d810dfae3dd2fdbd1da1c6debdc15b065befcb53ce7969208c934188456d",
+    "D/return_review.csv": "b80db42d08efecfd5b7e634f7c8ae8f947a9738906a34fc7aedd04d4e3af27dd",
+    "E/overlap.csv": "3285b16cfe056fd6841393ed99034f7c1be3b66b4d9fdf0fd20410524f371fbd",
+    "G/predictions.csv": "66e99de37e28cd7ab01fb2cc6a700010b4662cbf8ef3b246e888e4c86b27b950",
+    "G/time_forward.csv": "8da483095fea464bcc8fa9d16fd56db2700efd4117449e5c3d87c8d56ef6029d",
+    "G/metrics.csv": "7b08d27ba4baf1476b4095748b06faf4da11c75c92cdbeb926ce5f850b5f05de",
+    "H/protocol.md": "a50eb3ec0fc24dd62b940b29bb613dbc040e85c4c93a2ac320a9320179eddf28"
+  },
+  "identity_rows": 102,
+  "confirmed_transfer_folds": 0,
+  "manifest_roles": {
+    "not_evaluable": 7954,
+    "train": 56,
+    "test": 20
+  },
+  "scope": "retrospective",
+  "protocol_commit": "9e3396a0716982c65e0e4c1a24b455a21f035f7e"
+}

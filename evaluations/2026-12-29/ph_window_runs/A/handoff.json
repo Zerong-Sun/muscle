@@ -1,0 +1,61 @@
+{
+  "task": "A",
+  "status": "ready",
+  "as_of": "2026-12-29",
+  "files": [
+    "README.md",
+    "audit.json",
+    "build.py",
+    "collect.py",
+    "coverage.csv",
+    "examples.csv",
+    "exclusions.csv",
+    "multi_time.csv",
+    "registry.csv",
+    "schema.md",
+    "single_ph.csv",
+    "support.csv"
+  ],
+  "checks": [
+    "SQLite 3942/257/231/157",
+    "8 audit outputs byte-identical",
+    "207/207 groups matched",
+    "3937 readings / 167 groups / 85 study materials / 15 studies",
+    "80 single-pH, 13 repeated-time candidates",
+    "Yan 74/74, Celik 3/8",
+    "119 groups, 385 readings without Kronsbein",
+    "5950 unique record and original row keys",
+    "7 CSV and audit JSON byte-identical across two builds",
+    "Ruff and local links passed"
+  ],
+  "open_items": [
+    "Actual assayed chain and product identity are separate. No cross-family inference.",
+    "Only 12 records admitted for within-material time diagnostics.",
+    "B–F additions pending separate merge and identity review."
+  ],
+  "local_only": [
+    "registry.csv",
+    "support.csv",
+    "examples.csv",
+    "exclusions.csv"
+  ],
+  "consumers": [
+    "G",
+    "H",
+    "C"
+  ],
+  "sha256": {
+    "README.md": "2ef50d6e1fa8b00894339967fe097ae3434e7e0adec5c7d738ca71260f14f09e",
+    "audit.json": "393e754ae1bc5b29db734ba48270c5b2a034fa9aee2c317ecf3062ccc6e38252",
+    "build.py": "9a267d58249b9702fa1b215acb2793becf558282c66097f5862125ac7c35de3b",
+    "collect.py": "19d1ed1f464fac4fc33fd18f2611885299075c5da3382ef4933367ae925a759f",
+    "coverage.csv": "a1ee607c7d02511ee3eeb10df4166ad15900af1f7c3643026918ad99a70700ed",
+    "examples.csv": "597f5bcd12bb1505386a47a4432555477d981668b42f11a8df5704513e1a414e",
+    "exclusions.csv": "6980baf0e174cc483c72a1919c605aefc70d135b19f3e2c5f384a5ec36a3606a",
+    "multi_time.csv": "e503eef819b6e8b756917becd6aaf8d1b6d9a09ac741bd71bed7e114880576f7",
+    "registry.csv": "ead0d810dfae3dd2fdbd1da1c6debdc15b065befcb53ce7969208c934188456d",
+    "schema.md": "4ef8e71ad8daa174129372e1823652b579e76f3eb70ad5fb33ce14014e4b2937",
+    "single_ph.csv": "ce84694f09ad89ea0ad02960e46a71a70f1a30c9728ed49231bba7373ae50ae2",
+    "support.csv": "20be4a923686e061a88ab7206a77a1bd4adab06b3b468ca436da598946ac606c"
+  }
+}

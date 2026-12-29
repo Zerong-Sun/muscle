@@ -1,0 +1,7 @@
+﻿batch,scope,pmcid,pmid,doi,title,source,snapshot
+B00,酸中与回调后对照，核对原图与分母,,26563206,10.1007/s11095-015-1821-0,Monoclonal Antibodies Follow Distinct Aggregation Pathways During Production-Relevant Acidic Incubation and Neutralization.,https://doi.org/10.1007/s11095-015-1821-0,leads.csv
+B00,白蛋白回调轨迹与补图 S3、S4，核对表 S2,,39359130,10.1039/d4ob01289e,An albumin unfolding and refolding cycle induced by a time-controlled pH jump.,https://doi.org/10.1039/d4ob01289e,leads.csv
+B00,仅核图 1、图 5 回调后时序，表 1 归 D,PMC12736099,41471335,10.3390/ph18121846,Understanding the Role of Polyols and Sugars in Reducing Aggregation in IgG2 and IgG4 Monoclonal Antibodies During Low-pH Viral Inactivation Step,https://pmc.ncbi.nlm.nih.gov/articles/PMC12736099/,return.csv
+B01,回调与复性,PMC10058559,36985085,10.3390/mi14030678,Nearly Reversible Expansion and Shrinkage of Casein Microparticles Triggered by Extreme pH Changes.,https://pmc.ncbi.nlm.nih.gov/articles/PMC10058559/,screening.csv
+B01,回调与复性,PMC1153157,6882395,10.1042/bj2120801,The folding of ovalbumin. Renaturation in vitro versus biosynthesis in vitro.,https://pmc.ncbi.nlm.nih.gov/articles/PMC1153157/,screening.csv
+B01,回调与复性,PMC6191964,30345143,10.1016/j.jpha.2017.09.002,Solution pH jump during antibody and Fc-fusion protein thaw leads to increased aggregation.,https://pmc.ncbi.nlm.nih.gov/articles/PMC6191964/,screening.csv

@@ -1,0 +1,16 @@
+source_id,step,distinct_keys,n_values,scope
+lysate,all,1675,11795,S4 unique identifier
+lysate,no_catalytic_flags,624,4450,S4 unique identifier
+lysate,with_support,232,1697,S4 unique identifier
+lysate,with_support_ref,227,1660,positive raw sample and common reference
+lysate,with_support_without_disputed_5_8_ref,227,1441,positive raw sample and common reference
+lysate,two_unique_peptides,175,1198,nonreference ratio only
+K-Pro,alkaline,44,44,one parent
+CamSol,nonenzyme,7,51,42 material/pH keys incl. seven qualitative cells
+CamSol,numeric,7,44,numeric PEG1/2
+Martell,unfiltered,13853,13853,no nonenzyme validation
+thermal,multi_ph,363,522,"39 parent hashes, 84 PMID"
+thermal,cross_bins,53,108,"9 parent hashes, 11 PMID"
+thermal,ddg,,43,cross bins index entries
+thermal,dg,,44,cross bins index entries
+thermal,tm,,21,cross bins index entries

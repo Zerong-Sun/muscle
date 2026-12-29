@@ -1,0 +1,43 @@
+{
+  "task": "D",
+  "status": "ready",
+  "as_of": "2026-12-29",
+  "files": [
+    "README.md",
+    "checks.json",
+    "discrepancies.csv",
+    "extension.csv",
+    "panel_links.csv",
+    "return_review.csv",
+    "review.py",
+    "source_review.csv",
+    "transcription.csv"
+  ],
+  "checks": [
+    "40 reviewed, 38 paired, 37 after recovery QC",
+    "7 flags located; 14 papers and 2 panels",
+    "58 extension cells outside the primary set; 34 and 3 known duplicate links"
+  ],
+  "open_items": [
+    "Composition alone cannot imply recovery. Four D01 public sections only.",
+    "One source has contradictory mass loss; quarantine all 20 entries."
+  ],
+  "local_only": [
+    "return_review.csv",
+    "discrepancies.csv",
+    "extension.csv",
+    "panel_links.csv",
+    "transcription.csv"
+  ],
+  "sha256": {
+    "README.md": "1687f30687205a323ef2be06e81c2e0dae025c937e7fd9d56cc407375d447cd4",
+    "checks.json": "95e01a3bdd6410e06f1efc00bea2b5d415d2780a3d3c884779b89ec7f45c9588",
+    "discrepancies.csv": "02a613cfba286098c8db25dc45986b8e5832951fc5bb9c633856e9f6bc306ea9",
+    "extension.csv": "b0ddb1e8a76b8eebbe2c1517c195d9bdf7a423df8b1ce2359ae2b7a533549e6c",
+    "panel_links.csv": "caa99969759f94c902483497d5c7487155ed765ee98b0110081196bcd9c7d4dc",
+    "return_review.csv": "b80db42d08efecfd5b7e634f7c8ae8f947a9738906a34fc7aedd04d4e3af27dd",
+    "review.py": "81335eab3b78734e5ee7ad9461f0e67ca12e5b22667533d5fc076a03b7caa796",
+    "source_review.csv": "7d8112af4cd5f69d8168741466dd4d191ffe2389eabd82fee5111f26ce3bc10f",
+    "transcription.csv": "23ad5e3dff9105cc9ce018fb0e70d1d48040e06cae0b659fa15ff1a764013ba3"
+  }
+}

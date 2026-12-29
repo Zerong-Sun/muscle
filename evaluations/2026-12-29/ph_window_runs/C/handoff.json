@@ -1,0 +1,41 @@
+{
+  "task": "C",
+  "status": "ready",
+  "as_of": "2026-12-29",
+  "files": [
+    "alkaline_gaps.csv",
+    "alkaline_readouts.csv",
+    "source_review.csv",
+    "audit.json",
+    "README.md",
+    "review.py"
+  ],
+  "local_only": [
+    "alkaline_readouts.csv"
+  ],
+  "checks": [
+    "105 base groups, 69 study materials, 14 extreme, 8 OVA and 6 Okuda",
+    "1 original nominal multi-pH material, 0 matched base gradients",
+    "16/16 Okuda rows, Lu 48 groups and 57 points + 1 limit",
+    "6+2 queue, 6 dossiers and 65 primary cells",
+    "5 candidate conditions, no admitted new parents",
+    "repeat serialization and source hashes"
+  ],
+  "open_items": [
+    "PMC2094677/PMC477492 index only. PMC1300999/PMC498420 abstract only.",
+    "Confirm identity before merge. Recheck figure points independently.",
+    "Article figures from historical transcription are provisional. C does not modify A."
+  ],
+  "consumers": [
+    "G",
+    "H"
+  ],
+  "sha256": {
+    "alkaline_gaps.csv": "f6f29102bf172093345f65af57a20ee97f69b8bc10c7fde76871a398ac59395a",
+    "alkaline_readouts.csv": "8fbda6e037d277d663b52d647ce7e05e13ebb7d6c8a84469ece54563d277aaba",
+    "source_review.csv": "80b19b8fba1444106e566d76897b00a253c9deb773445bc528efb21b121c91ac",
+    "audit.json": "c557ca911391057ba830181502496aa9dbef8c8f2935018f64c723b3d45a61fe",
+    "README.md": "ea67585ec179c968a47e6447414d53392b12e816d57f24a04d12aab6558f4528",
+    "review.py": "721e0ee55d0dbff6567d2177210682acdbc04fd16b9810aa34b086df00b8cc2f"
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "source_rows": 86,
+  "F00": {
+    "papers": 7,
+    "rows": 78,
+    "by_direction": {
+      "control": 16,
+      "acid": 16,
+      "base": 46
+    },
+    "nonreference_by_endpoint": {
+      "helix": 47,
+      "solids_solubility": 15
+    },
+    "unknown_error_type": 19
+  },
+  "F01": {
+    "papers": 5,
+    "rows": 96,
+    "evidence": {
+      "text": 13,
+      "table": 10,
+      "digitized_interval": 73
+    },
+    "by_role": {
+      "reference": 13,
+      "exposed": 4,
+      "comparator": 5,
+      "process": 5,
+      "assay": 68,
+      "internal_anchor": 1
+    },
+    "by_source": {
+      "PMC12870881": 6,
+      "PMC13763306": 4,
+      "PMC6392840": 56,
+      "PMC8227346": 4,
+      "PMC8909572": 26
+    }
+  },
+  "F02": {
+    "count": 72,
+    "decisions": {
+      "暂缓": 32,
+      "优先复核": 29,
+      "排除": 11
+    },
+    "by_route": {
+      "F": 64,
+      "C": 2,
+      "D": 5,
+      "B": 1
+    },
+    "values_added": 0
+  },
+  "local_only": {
+    "records": 2,
+    "whey_conditions": 15,
+    "ovotransferrin_entries": 6,
+    "values_added": 0
+  },
+  "readings": 174,
+  "material_ids": 23,
+  "comparison_count": 220,
+  "primary": 139,
+  "comparison_types": {
+    "unclear": 92,
+    "ph_matched": 96,
+    "joint": 25,
+    "co_only": 4,
+    "route_matched": 3
+  },
+  "single_chain_labels": 0,
+  "status": "verified"
+}

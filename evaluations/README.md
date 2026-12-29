@@ -1,5 +1,7 @@
 # Muscle 研究进展与历次复验
 
+[2026-12-29 非酶蛋白酸碱耐受窗口验收](2026-12-29/ph_window_runs/README.md) · [八项任务记录](2026-12-29/ph_window_runs/task_results.csv) · [逐条验收](2026-12-29/ph_window_runs/acceptance.csv) · [共享 SQLite 查询库](2026-12-29/ph_window_runs/archive/ph_window.sqlite)
+
 [2026-12-26 第三阶段四组独立评价](2026-12-26/phase3_execution/README.md) · [六项审查与修复清单](2026-12-26/phase3_execution/REVIEW.md) · [入选原因](2026-12-26/phase3_execution/diagnosis.csv) · [预算凭证](2026-12-26/phase3_execution/budget_check.csv)
 
 [2026-12-26 第三阶段设计响应核查](2026-12-26/phase3/README.md) · [四臂回放](2026-12-26/phase3/contrasts.csv) · [验收缺口](2026-12-26/phase3/eligibility.csv)

@@ -1,0 +1,155 @@
+pmcid,table,tr_1based,cell_1based,type,material,endpoint,pool,source
+2827033,1,12,3,acid,去辅基肌红蛋白,圆二色谱复折叠可观测相速率,acid_refolding,https://pmc.ncbi.nlm.nih.gov/articles/PMC2827033/#T1
+2827033,1,13,3,acid,去辅基肌红蛋白,圆二色谱复折叠可观测相速率,acid_refolding,https://pmc.ncbi.nlm.nih.gov/articles/PMC2827033/#T1
+2827033,1,14,3,acid,去辅基肌红蛋白,圆二色谱复折叠可观测相速率,acid_refolding,https://pmc.ncbi.nlm.nih.gov/articles/PMC2827033/#T1
+3143293,1,3,3,acid,去辅基肌红蛋白,圆二色谱复折叠可观测相速率,acid_refolding,https://pmc.ncbi.nlm.nih.gov/articles/PMC3143293/#T1
+3143293,1,4,3,acid,去辅基肌红蛋白,圆二色谱复折叠可观测相速率,acid_refolding,https://pmc.ncbi.nlm.nih.gov/articles/PMC3143293/#T1
+3143293,1,5,3,acid,去辅基肌红蛋白,圆二色谱复折叠可观测相速率,acid_refolding,https://pmc.ncbi.nlm.nih.gov/articles/PMC3143293/#T1
+4067146,2,3,2,acid,去辅基肌红蛋白,荧光复折叠第一相速率,acid_refolding,https://pmc.ncbi.nlm.nih.gov/articles/PMC4067146/#tbl2
+4067146,2,3,3,acid,去辅基肌红蛋白,荧光复折叠第一相速率,acid_refolding,https://pmc.ncbi.nlm.nih.gov/articles/PMC4067146/#tbl2
+4067146,2,3,4,acid,去辅基肌红蛋白,荧光复折叠第一相速率,acid_refolding,https://pmc.ncbi.nlm.nih.gov/articles/PMC4067146/#tbl2
+4067146,2,11,2,acid,去辅基肌红蛋白,荧光复折叠第一相速率,acid_refolding,https://pmc.ncbi.nlm.nih.gov/articles/PMC4067146/#tbl2
+4067146,2,11,4,acid,去辅基肌红蛋白,荧光复折叠第一相速率,acid_refolding,https://pmc.ncbi.nlm.nih.gov/articles/PMC4067146/#tbl2
+3605742,4,2,2,acid,牛血清白蛋白,α 螺旋比例,in_situ,https://pmc.ncbi.nlm.nih.gov/articles/PMC3605742/#T4
+3605742,4,3,2,acid,牛血清白蛋白,α 螺旋比例,in_situ,https://pmc.ncbi.nlm.nih.gov/articles/PMC3605742/#T4
+3605742,4,4,2,acid,牛血清白蛋白,α 螺旋比例,in_situ,https://pmc.ncbi.nlm.nih.gov/articles/PMC3605742/#T4
+3605742,4,5,2,acid,牛血清白蛋白,α 螺旋比例,in_situ,https://pmc.ncbi.nlm.nih.gov/articles/PMC3605742/#T4
+3605742,4,6,2,acid,牛血清白蛋白,α 螺旋比例,in_situ,https://pmc.ncbi.nlm.nih.gov/articles/PMC3605742/#T4
+3605742,4,7,2,acid,牛血清白蛋白,α 螺旋比例,in_situ,https://pmc.ncbi.nlm.nih.gov/articles/PMC3605742/#T4
+3605742,4,8,2,acid,牛血清白蛋白,α 螺旋比例,in_situ,https://pmc.ncbi.nlm.nih.gov/articles/PMC3605742/#T4
+3605742,4,2,4,base,牛血清白蛋白,α 螺旋比例,in_situ,https://pmc.ncbi.nlm.nih.gov/articles/PMC3605742/#T4
+3605742,4,3,4,base,牛血清白蛋白,α 螺旋比例,in_situ,https://pmc.ncbi.nlm.nih.gov/articles/PMC3605742/#T4
+3605742,4,4,4,base,牛血清白蛋白,α 螺旋比例,in_situ,https://pmc.ncbi.nlm.nih.gov/articles/PMC3605742/#T4
+3605742,4,5,4,base,牛血清白蛋白,α 螺旋比例,in_situ,https://pmc.ncbi.nlm.nih.gov/articles/PMC3605742/#T4
+3605742,4,6,4,base,牛血清白蛋白,α 螺旋比例,in_situ,https://pmc.ncbi.nlm.nih.gov/articles/PMC3605742/#T4
+3605742,4,7,4,base,牛血清白蛋白,α 螺旋比例,in_situ,https://pmc.ncbi.nlm.nih.gov/articles/PMC3605742/#T4
+3605742,4,8,4,base,牛血清白蛋白,α 螺旋比例,in_situ,https://pmc.ncbi.nlm.nih.gov/articles/PMC3605742/#T4
+3605742,4,9,4,base,牛血清白蛋白,α 螺旋比例,in_situ,https://pmc.ncbi.nlm.nih.gov/articles/PMC3605742/#T4
+3605742,4,10,4,base,牛血清白蛋白,α 螺旋比例,in_situ,https://pmc.ncbi.nlm.nih.gov/articles/PMC3605742/#T4
+6155906,3,2,3,control,人和牛血清白蛋白,α 螺旋比例,ageing,https://pmc.ncbi.nlm.nih.gov/articles/PMC6155906/#molecules-22-00034-t003
+6155906,3,3,3,base,人和牛血清白蛋白,α 螺旋比例,ageing,https://pmc.ncbi.nlm.nih.gov/articles/PMC6155906/#molecules-22-00034-t003
+6155906,3,4,3,control,人和牛血清白蛋白,α 螺旋比例,ageing,https://pmc.ncbi.nlm.nih.gov/articles/PMC6155906/#molecules-22-00034-t003
+6155906,3,5,3,base,人和牛血清白蛋白,α 螺旋比例,ageing,https://pmc.ncbi.nlm.nih.gov/articles/PMC6155906/#molecules-22-00034-t003
+6723850,3,2,2,acid,人血清白蛋白,红外 α 螺旋比例,no_ph,https://pmc.ncbi.nlm.nih.gov/articles/PMC6723850/#biomolecules-09-00359-t003
+6723850,3,3,2,acid,人血清白蛋白,红外 α 螺旋比例,no_ph,https://pmc.ncbi.nlm.nih.gov/articles/PMC6723850/#biomolecules-09-00359-t003
+6723850,3,4,2,acid,人血清白蛋白,红外 α 螺旋比例,no_ph,https://pmc.ncbi.nlm.nih.gov/articles/PMC6723850/#biomolecules-09-00359-t003
+6723850,3,5,2,acid,人血清白蛋白,红外 α 螺旋比例,no_ph,https://pmc.ncbi.nlm.nih.gov/articles/PMC6723850/#biomolecules-09-00359-t003
+6723850,3,6,2,acid,人血清白蛋白,红外 α 螺旋比例,no_ph,https://pmc.ncbi.nlm.nih.gov/articles/PMC6723850/#biomolecules-09-00359-t003
+6723850,3,7,2,acid,人血清白蛋白,红外 α 螺旋比例,no_ph,https://pmc.ncbi.nlm.nih.gov/articles/PMC6723850/#biomolecules-09-00359-t003
+6723850,3,8,2,acid,人血清白蛋白,红外 α 螺旋比例,no_ph,https://pmc.ncbi.nlm.nih.gov/articles/PMC6723850/#biomolecules-09-00359-t003
+6723850,3,9,2,acid,人血清白蛋白,红外 α 螺旋比例,no_ph,https://pmc.ncbi.nlm.nih.gov/articles/PMC6723850/#biomolecules-09-00359-t003
+6723850,3,10,2,acid,人血清白蛋白,红外 α 螺旋比例,no_ph,https://pmc.ncbi.nlm.nih.gov/articles/PMC6723850/#biomolecules-09-00359-t003
+6723850,3,11,2,acid,人血清白蛋白,红外 α 螺旋比例,no_ph,https://pmc.ncbi.nlm.nih.gov/articles/PMC6723850/#biomolecules-09-00359-t003
+6723850,3,12,2,acid,人血清白蛋白,红外 α 螺旋比例,no_ph,https://pmc.ncbi.nlm.nih.gov/articles/PMC6723850/#biomolecules-09-00359-t003
+6723850,3,13,2,acid,人血清白蛋白,红外 α 螺旋比例,no_ph,https://pmc.ncbi.nlm.nih.gov/articles/PMC6723850/#biomolecules-09-00359-t003
+6723850,3,14,2,acid,人血清白蛋白,红外 α 螺旋比例,no_ph,https://pmc.ncbi.nlm.nih.gov/articles/PMC6723850/#biomolecules-09-00359-t003
+6723850,3,15,2,acid,人血清白蛋白,红外 α 螺旋比例,no_ph,https://pmc.ncbi.nlm.nih.gov/articles/PMC6723850/#biomolecules-09-00359-t003
+6723850,3,16,2,acid,人血清白蛋白,红外 α 螺旋比例,no_ph,https://pmc.ncbi.nlm.nih.gov/articles/PMC6723850/#biomolecules-09-00359-t003
+6723850,4,2,2,acid,人血清白蛋白,红外 α 螺旋比例,no_ph,https://pmc.ncbi.nlm.nih.gov/articles/PMC6723850/#biomolecules-09-00359-t004
+6723850,4,3,2,acid,人血清白蛋白,红外 α 螺旋比例,no_ph,https://pmc.ncbi.nlm.nih.gov/articles/PMC6723850/#biomolecules-09-00359-t004
+6723850,4,4,2,acid,人血清白蛋白,红外 α 螺旋比例,no_ph,https://pmc.ncbi.nlm.nih.gov/articles/PMC6723850/#biomolecules-09-00359-t004
+6723850,4,5,2,acid,人血清白蛋白,红外 α 螺旋比例,no_ph,https://pmc.ncbi.nlm.nih.gov/articles/PMC6723850/#biomolecules-09-00359-t004
+6723850,4,6,2,acid,人血清白蛋白,红外 α 螺旋比例,no_ph,https://pmc.ncbi.nlm.nih.gov/articles/PMC6723850/#biomolecules-09-00359-t004
+6723850,4,7,2,acid,人血清白蛋白,红外 α 螺旋比例,no_ph,https://pmc.ncbi.nlm.nih.gov/articles/PMC6723850/#biomolecules-09-00359-t004
+6723850,4,8,2,acid,人血清白蛋白,红外 α 螺旋比例,no_ph,https://pmc.ncbi.nlm.nih.gov/articles/PMC6723850/#biomolecules-09-00359-t004
+6723850,4,9,2,acid,人血清白蛋白,红外 α 螺旋比例,no_ph,https://pmc.ncbi.nlm.nih.gov/articles/PMC6723850/#biomolecules-09-00359-t004
+6723850,4,10,2,acid,人血清白蛋白,红外 α 螺旋比例,no_ph,https://pmc.ncbi.nlm.nih.gov/articles/PMC6723850/#biomolecules-09-00359-t004
+6723850,4,11,2,acid,人血清白蛋白,红外 α 螺旋比例,no_ph,https://pmc.ncbi.nlm.nih.gov/articles/PMC6723850/#biomolecules-09-00359-t004
+6723850,4,12,2,acid,人血清白蛋白,红外 α 螺旋比例,no_ph,https://pmc.ncbi.nlm.nih.gov/articles/PMC6723850/#biomolecules-09-00359-t004
+6723850,4,13,2,acid,人血清白蛋白,红外 α 螺旋比例,no_ph,https://pmc.ncbi.nlm.nih.gov/articles/PMC6723850/#biomolecules-09-00359-t004
+6723850,4,14,2,acid,人血清白蛋白,红外 α 螺旋比例,no_ph,https://pmc.ncbi.nlm.nih.gov/articles/PMC6723850/#biomolecules-09-00359-t004
+6723850,4,15,2,acid,人血清白蛋白,红外 α 螺旋比例,no_ph,https://pmc.ncbi.nlm.nih.gov/articles/PMC6723850/#biomolecules-09-00359-t004
+6723850,4,16,2,acid,人血清白蛋白,红外 α 螺旋比例,no_ph,https://pmc.ncbi.nlm.nih.gov/articles/PMC6723850/#biomolecules-09-00359-t004
+6723850,5,2,2,base,人血清白蛋白,红外 α 螺旋比例,no_ph,https://pmc.ncbi.nlm.nih.gov/articles/PMC6723850/#biomolecules-09-00359-t005
+6723850,5,3,2,base,人血清白蛋白,红外 α 螺旋比例,no_ph,https://pmc.ncbi.nlm.nih.gov/articles/PMC6723850/#biomolecules-09-00359-t005
+6723850,5,4,2,base,人血清白蛋白,红外 α 螺旋比例,no_ph,https://pmc.ncbi.nlm.nih.gov/articles/PMC6723850/#biomolecules-09-00359-t005
+6723850,5,5,2,base,人血清白蛋白,红外 α 螺旋比例,no_ph,https://pmc.ncbi.nlm.nih.gov/articles/PMC6723850/#biomolecules-09-00359-t005
+6723850,5,6,2,base,人血清白蛋白,红外 α 螺旋比例,no_ph,https://pmc.ncbi.nlm.nih.gov/articles/PMC6723850/#biomolecules-09-00359-t005
+6723850,5,7,2,base,人血清白蛋白,红外 α 螺旋比例,no_ph,https://pmc.ncbi.nlm.nih.gov/articles/PMC6723850/#biomolecules-09-00359-t005
+6723850,5,8,2,base,人血清白蛋白,红外 α 螺旋比例,no_ph,https://pmc.ncbi.nlm.nih.gov/articles/PMC6723850/#biomolecules-09-00359-t005
+6723850,5,9,2,base,人血清白蛋白,红外 α 螺旋比例,no_ph,https://pmc.ncbi.nlm.nih.gov/articles/PMC6723850/#biomolecules-09-00359-t005
+6723850,5,10,2,base,人血清白蛋白,红外 α 螺旋比例,no_ph,https://pmc.ncbi.nlm.nih.gov/articles/PMC6723850/#biomolecules-09-00359-t005
+6723850,5,11,2,base,人血清白蛋白,红外 α 螺旋比例,no_ph,https://pmc.ncbi.nlm.nih.gov/articles/PMC6723850/#biomolecules-09-00359-t005
+6723850,5,12,2,base,人血清白蛋白,红外 α 螺旋比例,no_ph,https://pmc.ncbi.nlm.nih.gov/articles/PMC6723850/#biomolecules-09-00359-t005
+6723850,5,13,2,base,人血清白蛋白,红外 α 螺旋比例,no_ph,https://pmc.ncbi.nlm.nih.gov/articles/PMC6723850/#biomolecules-09-00359-t005
+6723850,5,14,2,base,人血清白蛋白,红外 α 螺旋比例,no_ph,https://pmc.ncbi.nlm.nih.gov/articles/PMC6723850/#biomolecules-09-00359-t005
+6723850,5,15,2,base,人血清白蛋白,红外 α 螺旋比例,no_ph,https://pmc.ncbi.nlm.nih.gov/articles/PMC6723850/#biomolecules-09-00359-t005
+6723850,5,16,2,base,人血清白蛋白,红外 α 螺旋比例,no_ph,https://pmc.ncbi.nlm.nih.gov/articles/PMC6723850/#biomolecules-09-00359-t005
+11545115,1,2,2,control,花生蛋白组分,α 螺旋比例,food_mix,https://pmc.ncbi.nlm.nih.gov/articles/PMC11545115/#foods-13-03467-t001
+11545115,1,2,3,acid,花生蛋白组分,α 螺旋比例,food_mix,https://pmc.ncbi.nlm.nih.gov/articles/PMC11545115/#foods-13-03467-t001
+11545115,1,2,4,acid,花生蛋白组分,α 螺旋比例,food_mix,https://pmc.ncbi.nlm.nih.gov/articles/PMC11545115/#foods-13-03467-t001
+11545115,1,2,5,acid,花生蛋白组分,α 螺旋比例,food_mix,https://pmc.ncbi.nlm.nih.gov/articles/PMC11545115/#foods-13-03467-t001
+11545115,1,2,6,base,花生蛋白组分,α 螺旋比例,food_mix,https://pmc.ncbi.nlm.nih.gov/articles/PMC11545115/#foods-13-03467-t001
+11545115,1,2,7,base,花生蛋白组分,α 螺旋比例,food_mix,https://pmc.ncbi.nlm.nih.gov/articles/PMC11545115/#foods-13-03467-t001
+11545115,1,2,8,base,花生蛋白组分,α 螺旋比例,food_mix,https://pmc.ncbi.nlm.nih.gov/articles/PMC11545115/#foods-13-03467-t001
+9352455,1,3,2,control,豌豆分离蛋白,α 螺旋比例,food_mix,https://pmc.ncbi.nlm.nih.gov/articles/PMC9352455/#t0005
+9352455,1,3,3,base,豌豆分离蛋白,α 螺旋比例,food_mix,https://pmc.ncbi.nlm.nih.gov/articles/PMC9352455/#t0005
+9352455,1,4,2,control,豌豆分离蛋白,α 螺旋比例,food_mix,https://pmc.ncbi.nlm.nih.gov/articles/PMC9352455/#t0005
+9352455,1,4,3,base,豌豆分离蛋白,α 螺旋比例,food_mix,https://pmc.ncbi.nlm.nih.gov/articles/PMC9352455/#t0005
+9352455,1,5,2,control,豌豆分离蛋白,α 螺旋比例,food_mix,https://pmc.ncbi.nlm.nih.gov/articles/PMC9352455/#t0005
+9352455,1,5,3,base,豌豆分离蛋白,α 螺旋比例,food_mix,https://pmc.ncbi.nlm.nih.gov/articles/PMC9352455/#t0005
+9352455,1,6,2,control,豌豆分离蛋白,α 螺旋比例,food_mix,https://pmc.ncbi.nlm.nih.gov/articles/PMC9352455/#t0005
+9352455,1,6,3,base,豌豆分离蛋白,α 螺旋比例,food_mix,https://pmc.ncbi.nlm.nih.gov/articles/PMC9352455/#t0005
+9352455,1,7,2,control,豌豆分离蛋白,α 螺旋比例,food_mix,https://pmc.ncbi.nlm.nih.gov/articles/PMC9352455/#t0005
+9352455,1,7,3,base,豌豆分离蛋白,α 螺旋比例,food_mix,https://pmc.ncbi.nlm.nih.gov/articles/PMC9352455/#t0005
+9352455,1,8,2,control,豌豆分离蛋白,α 螺旋比例,food_mix,https://pmc.ncbi.nlm.nih.gov/articles/PMC9352455/#t0005
+9352455,1,8,3,base,豌豆分离蛋白,α 螺旋比例,food_mix,https://pmc.ncbi.nlm.nih.gov/articles/PMC9352455/#t0005
+13195590,1,2,2,control,葵花籽蛋白,α 螺旋比例,food_mix,https://pmc.ncbi.nlm.nih.gov/articles/PMC13195590/#t0005
+13195590,1,3,2,base,葵花籽蛋白,α 螺旋比例,food_mix,https://pmc.ncbi.nlm.nih.gov/articles/PMC13195590/#t0005
+13195590,1,4,2,base,葵花籽蛋白,α 螺旋比例,food_mix,https://pmc.ncbi.nlm.nih.gov/articles/PMC13195590/#t0005
+13195590,1,5,2,base,葵花籽蛋白,α 螺旋比例,food_mix,https://pmc.ncbi.nlm.nih.gov/articles/PMC13195590/#t0005
+13195590,1,6,2,base,葵花籽蛋白,α 螺旋比例,food_mix,https://pmc.ncbi.nlm.nih.gov/articles/PMC13195590/#t0005
+13195590,1,7,2,base,葵花籽蛋白,α 螺旋比例,food_mix,https://pmc.ncbi.nlm.nih.gov/articles/PMC13195590/#t0005
+13195590,1,8,2,base,葵花籽蛋白,α 螺旋比例,food_mix,https://pmc.ncbi.nlm.nih.gov/articles/PMC13195590/#t0005
+13195590,1,9,2,base,葵花籽蛋白,α 螺旋比例,food_mix,https://pmc.ncbi.nlm.nih.gov/articles/PMC13195590/#t0005
+12810341,1,2,2,control,豌豆提取物,α 螺旋比例,food_mix,https://pmc.ncbi.nlm.nih.gov/articles/PMC12810341/#tbl1
+12810341,1,3,2,base,豌豆提取物,α 螺旋比例,food_mix,https://pmc.ncbi.nlm.nih.gov/articles/PMC12810341/#tbl1
+12810341,1,4,2,control,豌豆提取物,α 螺旋比例,food_mix,https://pmc.ncbi.nlm.nih.gov/articles/PMC12810341/#tbl1
+12810341,1,5,2,base,豌豆提取物,α 螺旋比例,food_mix,https://pmc.ncbi.nlm.nih.gov/articles/PMC12810341/#tbl1
+13512436,1,2,3,control,马铃薯与蛋清复合物,α 螺旋比例,food_mix,https://pmc.ncbi.nlm.nih.gov/articles/PMC13512436/#gels-12-00686-t001
+13512436,1,3,3,acid,马铃薯与蛋清复合物,α 螺旋比例,food_mix,https://pmc.ncbi.nlm.nih.gov/articles/PMC13512436/#gels-12-00686-t001
+13512436,1,4,2,acid,马铃薯与蛋清复合物,α 螺旋比例,food_mix,https://pmc.ncbi.nlm.nih.gov/articles/PMC13512436/#gels-12-00686-t001
+13512436,1,5,2,acid,马铃薯与蛋清复合物,α 螺旋比例,food_mix,https://pmc.ncbi.nlm.nih.gov/articles/PMC13512436/#gels-12-00686-t001
+13512436,1,6,2,base,马铃薯与蛋清复合物,α 螺旋比例,food_mix,https://pmc.ncbi.nlm.nih.gov/articles/PMC13512436/#gels-12-00686-t001
+13512436,1,7,2,base,马铃薯与蛋清复合物,α 螺旋比例,food_mix,https://pmc.ncbi.nlm.nih.gov/articles/PMC13512436/#gels-12-00686-t001
+13512436,1,8,2,base,马铃薯与蛋清复合物,α 螺旋比例,food_mix,https://pmc.ncbi.nlm.nih.gov/articles/PMC13512436/#gels-12-00686-t001
+13512436,1,9,3,acid,马铃薯与蛋清复合物,α 螺旋比例,food_mix,https://pmc.ncbi.nlm.nih.gov/articles/PMC13512436/#gels-12-00686-t001
+13512436,1,10,2,acid,马铃薯与蛋清复合物,α 螺旋比例,food_mix,https://pmc.ncbi.nlm.nih.gov/articles/PMC13512436/#gels-12-00686-t001
+13512436,1,11,2,acid,马铃薯与蛋清复合物,α 螺旋比例,food_mix,https://pmc.ncbi.nlm.nih.gov/articles/PMC13512436/#gels-12-00686-t001
+13512436,1,12,2,base,马铃薯与蛋清复合物,α 螺旋比例,food_mix,https://pmc.ncbi.nlm.nih.gov/articles/PMC13512436/#gels-12-00686-t001
+13512436,1,13,2,base,马铃薯与蛋清复合物,α 螺旋比例,food_mix,https://pmc.ncbi.nlm.nih.gov/articles/PMC13512436/#gels-12-00686-t001
+13512436,1,14,2,base,马铃薯与蛋清复合物,α 螺旋比例,food_mix,https://pmc.ncbi.nlm.nih.gov/articles/PMC13512436/#gels-12-00686-t001
+13512436,1,15,3,acid,马铃薯与蛋清复合物,α 螺旋比例,food_mix,https://pmc.ncbi.nlm.nih.gov/articles/PMC13512436/#gels-12-00686-t001
+13512436,1,16,2,acid,马铃薯与蛋清复合物,α 螺旋比例,food_mix,https://pmc.ncbi.nlm.nih.gov/articles/PMC13512436/#gels-12-00686-t001
+13512436,1,17,2,acid,马铃薯与蛋清复合物,α 螺旋比例,food_mix,https://pmc.ncbi.nlm.nih.gov/articles/PMC13512436/#gels-12-00686-t001
+13512436,1,18,2,base,马铃薯与蛋清复合物,α 螺旋比例,food_mix,https://pmc.ncbi.nlm.nih.gov/articles/PMC13512436/#gels-12-00686-t001
+13512436,1,19,2,base,马铃薯与蛋清复合物,α 螺旋比例,food_mix,https://pmc.ncbi.nlm.nih.gov/articles/PMC13512436/#gels-12-00686-t001
+13512436,1,20,2,base,马铃薯与蛋清复合物,α 螺旋比例,food_mix,https://pmc.ncbi.nlm.nih.gov/articles/PMC13512436/#gels-12-00686-t001
+11396366,1,2,2,acid,甜瓜籽蛋白,α 螺旋比例,food_mix,https://pmc.ncbi.nlm.nih.gov/articles/PMC11396366/#t0005
+11396366,1,3,2,acid,甜瓜籽蛋白,α 螺旋比例,food_mix,https://pmc.ncbi.nlm.nih.gov/articles/PMC11396366/#t0005
+11396366,1,4,2,acid,甜瓜籽蛋白,α 螺旋比例,food_mix,https://pmc.ncbi.nlm.nih.gov/articles/PMC11396366/#t0005
+11396366,1,5,2,acid,甜瓜籽蛋白,α 螺旋比例,food_mix,https://pmc.ncbi.nlm.nih.gov/articles/PMC11396366/#t0005
+11396366,1,6,2,control,甜瓜籽蛋白,α 螺旋比例,food_mix,https://pmc.ncbi.nlm.nih.gov/articles/PMC11396366/#t0005
+11396366,1,7,2,control,甜瓜籽蛋白,α 螺旋比例,food_mix,https://pmc.ncbi.nlm.nih.gov/articles/PMC11396366/#t0005
+11396366,1,8,2,base,甜瓜籽蛋白,α 螺旋比例,food_mix,https://pmc.ncbi.nlm.nih.gov/articles/PMC11396366/#t0005
+11396366,1,9,2,base,甜瓜籽蛋白,α 螺旋比例,food_mix,https://pmc.ncbi.nlm.nih.gov/articles/PMC11396366/#t0005
+11396366,1,10,2,base,甜瓜籽蛋白,α 螺旋比例,food_mix,https://pmc.ncbi.nlm.nih.gov/articles/PMC11396366/#t0005
+11396366,1,11,2,base,甜瓜籽蛋白,α 螺旋比例,food_mix,https://pmc.ncbi.nlm.nih.gov/articles/PMC11396366/#t0005
+9272034,1,2,3,control,乳蛋白浓缩物、胶束酪蛋白、乳清分离物,溶解性指数,food_mix,https://pmc.ncbi.nlm.nih.gov/articles/PMC9272034/#t0005
+9272034,1,2,4,control,乳蛋白浓缩物、胶束酪蛋白、乳清分离物,溶解性指数,food_mix,https://pmc.ncbi.nlm.nih.gov/articles/PMC9272034/#t0005
+9272034,1,2,5,control,乳蛋白浓缩物、胶束酪蛋白、乳清分离物,溶解性指数,food_mix,https://pmc.ncbi.nlm.nih.gov/articles/PMC9272034/#t0005
+9272034,1,3,2,base,乳蛋白浓缩物、胶束酪蛋白、乳清分离物,溶解性指数,food_mix,https://pmc.ncbi.nlm.nih.gov/articles/PMC9272034/#t0005
+9272034,1,3,3,base,乳蛋白浓缩物、胶束酪蛋白、乳清分离物,溶解性指数,food_mix,https://pmc.ncbi.nlm.nih.gov/articles/PMC9272034/#t0005
+9272034,1,3,4,base,乳蛋白浓缩物、胶束酪蛋白、乳清分离物,溶解性指数,food_mix,https://pmc.ncbi.nlm.nih.gov/articles/PMC9272034/#t0005
+9272034,1,4,2,base,乳蛋白浓缩物、胶束酪蛋白、乳清分离物,溶解性指数,food_mix,https://pmc.ncbi.nlm.nih.gov/articles/PMC9272034/#t0005
+9272034,1,4,3,base,乳蛋白浓缩物、胶束酪蛋白、乳清分离物,溶解性指数,food_mix,https://pmc.ncbi.nlm.nih.gov/articles/PMC9272034/#t0005
+9272034,1,4,4,base,乳蛋白浓缩物、胶束酪蛋白、乳清分离物,溶解性指数,food_mix,https://pmc.ncbi.nlm.nih.gov/articles/PMC9272034/#t0005
+9272034,1,5,2,base,乳蛋白浓缩物、胶束酪蛋白、乳清分离物,溶解性指数,food_mix,https://pmc.ncbi.nlm.nih.gov/articles/PMC9272034/#t0005
+9272034,1,5,3,base,乳蛋白浓缩物、胶束酪蛋白、乳清分离物,溶解性指数,food_mix,https://pmc.ncbi.nlm.nih.gov/articles/PMC9272034/#t0005
+9272034,1,5,4,base,乳蛋白浓缩物、胶束酪蛋白、乳清分离物,溶解性指数,food_mix,https://pmc.ncbi.nlm.nih.gov/articles/PMC9272034/#t0005
+9272034,1,6,2,base,乳蛋白浓缩物、胶束酪蛋白、乳清分离物,溶解性指数,food_mix,https://pmc.ncbi.nlm.nih.gov/articles/PMC9272034/#t0005
+9272034,1,6,3,base,乳蛋白浓缩物、胶束酪蛋白、乳清分离物,溶解性指数,food_mix,https://pmc.ncbi.nlm.nih.gov/articles/PMC9272034/#t0005
+9272034,1,6,4,base,乳蛋白浓缩物、胶束酪蛋白、乳清分离物,溶解性指数,food_mix,https://pmc.ncbi.nlm.nih.gov/articles/PMC9272034/#t0005
+9272034,1,7,2,base,乳蛋白浓缩物、胶束酪蛋白、乳清分离物,溶解性指数,food_mix,https://pmc.ncbi.nlm.nih.gov/articles/PMC9272034/#t0005
+9272034,1,7,3,base,乳蛋白浓缩物、胶束酪蛋白、乳清分离物,溶解性指数,food_mix,https://pmc.ncbi.nlm.nih.gov/articles/PMC9272034/#t0005
+9272034,1,7,4,base,乳蛋白浓缩物、胶束酪蛋白、乳清分离物,溶解性指数,food_mix,https://pmc.ncbi.nlm.nih.gov/articles/PMC9272034/#t0005

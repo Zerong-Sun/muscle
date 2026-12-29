@@ -1,0 +1,22 @@
+check,n,result,evidence
+new_parent:eligibility,0,not_evaluable,1 targets before ID check
+new_parent,3977,not_evaluable,80 linked blocks. No independent folds claimed
+new_parent:record_id,2,pass,injected edge detected
+new_parent:parent_group,2,pass,injected edge detected
+new_parent:trajectory_id,2,pass,injected edge detected
+new_parent:control_group,2,pass,injected edge detected
+new_parent:duplicate,2,pass,injected edge detected
+new_parent:study,2,pass,study only: not parent criterion
+new_parent:transitive,3,pass,chain detected
+new_study:eligibility,0,not_evaluable,0 targets before ID check
+new_study,3977,not_evaluable,16 linked blocks. No independent folds claimed
+new_study:record_id,2,pass,injected edge detected
+new_study:parent_group,2,pass,injected edge detected
+new_study:trajectory_id,2,pass,injected edge detected
+new_study:control_group,2,pass,injected edge detected
+new_study:duplicate,2,pass,injected edge detected
+new_study:study,2,pass,injected edge detected
+new_study:transitive,3,pass,chain detected
+within_ph,12,pass,"no held-out pH in fit; shared T0, not transfer"
+time_forward,8,pass,all training times precede target
+auxiliary,6,isolated,all G fit IDs resolved to Hong or Okuda. No external task included

@@ -1,0 +1,133 @@
+{
+  "v10_sha256": "5d21316a04379e8a853c5b287ab1eafb86776159a39ae13559ff1a65fb036717",
+  "catalog": {
+    "assays": 87,
+    "analytical": 4983,
+    "thermal": 4870,
+    "stability": 18538,
+    "multi_ph": 522,
+    "v10_catalog": 288,
+    "literature_readouts": 232,
+    "v6_chem_readouts": 785,
+    "v7_chem_readouts": 285,
+    "v7_form_readouts": 737,
+    "v7_form_ph_thermal": 60,
+    "v7_form_ph_sec": 30,
+    "v8_form_monomer": 26,
+    "v8_form_graph": 68,
+    "v9_form_paired": 19,
+    "multi_ph_cross_bins": 108,
+    "cross_bin_unique_child_hashes": 53,
+    "rt_held_out": 12
+  },
+  "search": {
+    "raw": 1434,
+    "raw_by_topic": {
+      "acid_antibody": 376,
+      "base_antibody": 96,
+      "return": 79,
+      "food": 494,
+      "base_structure": 280,
+      "proteomics": 18,
+      "affinity": 91
+    },
+    "by_topic": {
+      "base_structure": 279,
+      "acid_antibody": 376,
+      "base_antibody": 96,
+      "food": 494,
+      "return": 79,
+      "affinity": 91,
+      "proteomics": 18
+    },
+    "unique": 1374,
+    "with_pmcid": 316,
+    "with_doi": 1161,
+    "by_source": {
+      "MED": 1162,
+      "AGR": 172,
+      "PPR": 30,
+      "ETH": 2,
+      "PAT": 6,
+      "PMC": 2
+    },
+    "v10_overlap": 4,
+    "nonmatching_with_pmcid": 312,
+    "primary_in_search": 7,
+    "primary_tables": 15,
+    "primary_studies": 13,
+    "primary_value_locations": 154,
+    "secondary_panel_pmcs_in_catalog": [
+      "PMC12407640"
+    ]
+  },
+  "groups": {
+    "acid": {
+      "by_ph": {
+        "6.0": 9,
+        "5.0": 8,
+        "5.5": 35,
+        "4.0": 10
+      },
+      "n_ph_per_study_material": {
+        "1": 20,
+        "3": 1
+      },
+      "per_domain_materials": {
+        "physical": 12,
+        "chemical": 17
+      },
+      "multi_ph_studies": {
+        "10.1016/j.ijbiomac.2026.152614": 1
+      }
+    },
+    "base": {
+      "by_ph": {
+        "10.0": 8,
+        "8.0": 11,
+        "9.0": 16,
+        "8.5": 64,
+        "12.5": 6
+      },
+      "n_ph_per_study_material": {
+        "1": 68,
+        "2": 1
+      },
+      "per_domain_materials": {
+        "physical": 17,
+        "chemical": 56
+      },
+      "multi_ph_studies": {
+        "10.1016/j.ijbiomac.2026.152614": 1
+      }
+    },
+    "both": {
+      "by_ph": {
+        "10.0": 8,
+        "6.0": 9,
+        "5.0": 8,
+        "8.0": 11,
+        "5.5": 35,
+        "4.0": 10,
+        "9.0": 16,
+        "8.5": 64,
+        "12.5": 6
+      },
+      "n_ph_per_study_material": {
+        "1": 80,
+        "5": 1,
+        "2": 4
+      },
+      "per_domain_materials": {
+        "physical": 24,
+        "chemical": 71
+      },
+      "multi_ph_studies": {
+        "10.1016/j.ijbiomac.2026.152614": 1,
+        "10.1021/acsomega.1c06305": 1,
+        "10.1093/jb/mvag023": 2,
+        "WO2021126657A1": 1
+      }
+    }
+  }
+}

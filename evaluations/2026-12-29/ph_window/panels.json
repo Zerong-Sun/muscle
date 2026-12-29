@@ -1,0 +1,90 @@
+{
+  "PMC12407640_table3": {
+    "materials": 15,
+    "numeric_recovery_by_ph": {
+      "3.5": 15,
+      "11.0": 15
+    },
+    "sec_and_recovery_by_ph": {
+      "3.5": 14,
+      "11.0": 14
+    },
+    "missing_by_reason": {
+      "insufficient_recovery": 2
+    },
+    "reported_recovery_above_100": 1,
+    "higher_post_than_pre_sec_monomer": 27,
+    "higher_sec_monomer_despite_recovery_below_100": 26,
+    "median_recovery_percent_by_ph": {
+      "11.0": 84.4,
+      "3.5": 86.3
+    }
+  },
+  "Okuda_soluble": {
+    "constructs": 2,
+    "all": 16,
+    "positive_time_numeric_by_ph": {
+      "5.5": 6,
+      "12.5": 6
+    }
+  },
+  "Celik_Soliris": {
+    "counts_including_controls": {
+      "OR_untreated": 4,
+      "OR_pH9": 4,
+      "OR_pH4": 4
+    },
+    "exposed_numeric": 8,
+    "overlap_vs_frozen": 3,
+    "new_vs_frozen": 5
+  },
+  "B_Body": {
+    "arms": 2,
+    "outcomes": {
+      "physical_integrity": {
+        "cells": 16,
+        "numeric_stressed": 16,
+        "numeric_both_sides": 16
+      },
+      "molecular_charge": {
+        "cells": 4,
+        "numeric_stressed": 4,
+        "numeric_both_sides": 4
+      },
+      "chemical_integrity": {
+        "cells": 38,
+        "numeric_stressed": 18,
+        "numeric_both_sides": 13
+      },
+      "functional_binding": {
+        "cells": 4,
+        "numeric_stressed": 4,
+        "numeric_both_sides": 4
+      }
+    }
+  },
+  "NISTmAb_10.1021/jasms.5c00457_numeric_comparisons_by_duration_h": {
+    "120": 2,
+    "168": 7
+  },
+  "Zirabev_FDA_761099": {
+    "lots": 4,
+    "numeric_pairs_by_method": {
+      "UV spectroscopy": 4,
+      "iCE": 12,
+      "SEC-HPLC": 8,
+      "Reducing CGE": 8,
+      "Cell-based bioassay": 4
+    }
+  },
+  "source_sha256": {
+    "properties/sources/v7_form/ph_sec.csv": "7e1e7e51ca904d03079d8d9a208b7f335f467abc65943476e4c7dd8dd700b90e",
+    "outputs/alkali-mac-training/optimization-v2/source-review/okuda-fcgriia-p12/soluble_protein.tsv": "dfbc4ae1d3e65dc4f07e550950fe53332aff00917ba8b529b133fca251306cac",
+    "outputs/alkali-mac-training/optimization-v2/source-review/soliris-eculizumab-celik-2025/matched_readouts.tsv": "62593f52732846086336401055fa176b0568c5ec978714fbc31fcfb2b8907352",
+    "outputs/alkali-mac-training/ephod-training/data/training.sqlite": "a8b3d7caef37c3c19af7038f94def160bb75e70af4d4c42510ab1b6a678b15f9",
+    "outputs/alkali-mac-training/optimization-v2/source-review/bbody-paired-panel/assay_readouts.tsv": "8e4b03927d59dcf18c5a276c7f62329ef0ccd54dc445a679e4a532f974bbfd01",
+    "outputs/alkali-mac-training/optimization-v2/source-review/bbody-paired-panel/sample_arms.tsv": "1ebc1f1eb08ca399e59e77e190c5ec72cb02da6575668cfb275a1c9155e3e549",
+    "outputs/alkali-mac-training/optimization-v2/source-review/nistmab-deamidation/matched_site_observations.tsv": "c9f45178f98162a3728e5ffb21a69d42f97412bcd7e01fe59c51eb17b8a7a447",
+    "outputs/alkali-mac-training/optimization-v2/source-review/zirabev-fda-ph75/paired_readouts.tsv": "e18445c7cd7c7826ac0632e45015eb84499cbd45ee26675c6be6570a6f80a4ac"
+  }
+}

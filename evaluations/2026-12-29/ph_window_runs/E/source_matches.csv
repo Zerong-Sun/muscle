@@ -1,0 +1,46 @@
+source_id,target,n_source_doi,n_target_doi,matched_doi,matched_pmcid,source_doi_coverage
+lysate,groups.csv + return.csv,1,15,,,available
+lysate,primary/papers.csv,1,13,,,available
+lysate,v10_catalog,1,288,,,available
+lysate,leads.csv (bibliography),1,1161,10.1093/jimb/kuag016,PMC13339084,available
+lysate,A/registry.csv,1,13,,,available
+lysate,B/recovery_stages.csv,1,9,,,available
+lysate,C/source_review.csv,1,22,,,available
+lysate,D/source_review.csv,1,16,,,available
+lysate,F/mixtures.csv,1,12,,,available
+K-Pro,groups.csv + return.csv,1,15,,,available
+K-Pro,primary/papers.csv,1,13,,,available
+K-Pro,v10_catalog,1,288,,,available
+K-Pro,leads.csv (bibliography),1,1161,,,available
+K-Pro,A/registry.csv,1,13,,,available
+K-Pro,B/recovery_stages.csv,1,9,,,available
+K-Pro,C/source_review.csv,1,22,,,available
+K-Pro,D/source_review.csv,1,16,,,available
+K-Pro,F/mixtures.csv,1,12,,,available
+CamSol,groups.csv + return.csv,1,15,,,available
+CamSol,primary/papers.csv,1,13,,,available
+CamSol,v10_catalog,1,288,,,available
+CamSol,leads.csv (bibliography),1,1161,,,available
+CamSol,A/registry.csv,1,13,,,available
+CamSol,B/recovery_stages.csv,1,9,,,available
+CamSol,C/source_review.csv,1,22,,,available
+CamSol,D/source_review.csv,1,16,,,available
+CamSol,F/mixtures.csv,1,12,,,available
+Martell,groups.csv + return.csv,0,15,,,unknown
+Martell,primary/papers.csv,0,13,,,unknown
+Martell,v10_catalog,0,288,,,unknown
+Martell,leads.csv (bibliography),0,1161,,,unknown
+Martell,A/registry.csv,0,13,,,unknown
+Martell,B/recovery_stages.csv,0,9,,,unknown
+Martell,C/source_review.csv,0,22,,,unknown
+Martell,D/source_review.csv,0,16,,,unknown
+Martell,F/mixtures.csv,0,12,,,unknown
+thermal,groups.csv + return.csv,81,15,,,partial
+thermal,primary/papers.csv,81,13,,,partial
+thermal,v10_catalog,81,288,,,partial
+thermal,leads.csv (bibliography),81,1161,,,partial
+thermal,A/registry.csv,81,13,,,partial
+thermal,B/recovery_stages.csv,81,9,,,partial
+thermal,C/source_review.csv,81,22,,,partial
+thermal,D/source_review.csv,81,16,,,partial
+thermal,F/mixtures.csv,81,12,,,partial

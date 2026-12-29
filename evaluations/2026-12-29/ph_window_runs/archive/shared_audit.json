@@ -1,0 +1,97 @@
+{
+  "verified_at": "2026-12-29T15:40:36+00:00",
+  "scope": "shared",
+  "task_ledger_sha256": "a90b246d23b9024e2a233eaa5398ce515129885fd8d08d8af4745b5b4da10dd6",
+  "manifest_sha256": "d48ca2f5716263f7d7af7274b482175f5c10a7c9b7fbe6ec6c034a0d5179d1f6",
+  "return_panel_sha256": "0cfa0de79f8a827ba8b236bca84a618f190270b7e29c79e1162cf5321be398fc",
+  "test_files": [
+    "evaluations/2026-12-29/ph_window_runs",
+    "tests/test_alkali_ph_tolerance_profile.py",
+    "tests/test_alkali_endpoint_registry.py"
+  ],
+  "passed": 50,
+  "skipped": [
+    {
+      "test": "test_comparisons",
+      "reason": "F requires the local evidence tables"
+    },
+    {
+      "test": "test_coordinates",
+      "reason": "F requires the local evidence tables"
+    },
+    {
+      "test": "test_measures",
+      "reason": "F requires the local evidence tables"
+    },
+    {
+      "test": "test_no_duplicate_or_unscreened",
+      "reason": "F requires the local evidence tables"
+    },
+    {
+      "test": "test_calibrated_grid_uses_interval_bounds_and_keeps_ambiguous_points",
+      "reason": "Requires the local frozen models"
+    },
+    {
+      "test": "test_control_readout_cannot_be_omitted",
+      "reason": "Requires the local frozen models"
+    },
+    {
+      "test": "test_frozen_assay_preserves_exact_context_and_abstains_outside_range",
+      "reason": "Requires the local frozen models"
+    },
+    {
+      "test": "test_measured_grid_requires_matching_readout_and_adjacent_source_points",
+      "reason": "Requires the local frozen models"
+    },
+    {
+      "test": "test_poly_aspartate_never_inherits_the_condition_fallback",
+      "reason": "Requires the local frozen models"
+    },
+    {
+      "test": "test_recorded_buffer_carries_to_shifted_ph_for_coverage",
+      "reason": "Requires the local frozen models"
+    }
+  ],
+  "failed": 0,
+  "byte_identical_replays": [
+    "G/case_results.csv",
+    "G/metrics.csv",
+    "G/observed_windows.csv",
+    "G/predictions.csv"
+  ],
+  "sqlite_rebuild": "identical",
+  "verified": {
+    "scope": "shared",
+    "databases": {
+      "ph_window.sqlite": {
+        "file": "ph_window.sqlite",
+        "sha256": "ee4218dc6dc88be53edc93fa83ac376fd7f5d263db6039f5887324e792d1cd4b",
+        "tables": 33,
+        "rows_including_audits": 1613,
+        "integrity": "pass",
+        "field_comparison": "pass",
+        "checks": {
+          "task_results": 8,
+          "acceptance": 26,
+          "v_progress": 8,
+          "routed_leads": 8,
+          "inputs": 2,
+          "a_coverage": 85,
+          "a_single_ph": 80,
+          "a_multi_time": 13,
+          "b_albumin_trajectories": 10,
+          "b_screening_log": 9,
+          "c_source_review": 26,
+          "c_alkaline_gaps": 272,
+          "d_source_review": 16,
+          "e_thermal_endpoints": 3,
+          "e_auxiliary_tasks": 5,
+          "f_screening_log": 86,
+          "g_predictions": 12,
+          "g_review_replay": 55,
+          "h_identity": 102
+        }
+      }
+    }
+  }
+}

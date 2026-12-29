@@ -1,0 +1,265 @@
+{
+  "sha256": {
+    "properties/sources/kronsbein.csv": "7ac15706d4b509167b91b7d77f46a88489e253b2f766e8faabf2576b193e1c87",
+    "datasets/alkaliprotein/mpnn_bias/example/contrasts.csv": "aa301d0d9222bed44dbaff37a082fcd3db780092f8d37fa5be06824647de359a",
+    "evaluations/2026-12-26/alkali_dynamic/draws.csv": "ebc6edcee705edb7d92c8a6077e18903cfecd5912664b63174bce280d27077a0",
+    "evaluations/2026-12-26/phase3_execution/path_audit.csv": "4094ed2fc7d91fd765a9a964c9cc7539854a99a7b5cf4676437772ffff5d272b"
+  },
+  "bias": {
+    "substitutions": 3515,
+    "unique_esm_deltas": 3515,
+    "unique_biases": 4,
+    "positions_by_number_of_biases": {
+      "1": 1,
+      "2": 22,
+      "3": 61,
+      "4": 101
+    },
+    "draws": 320,
+    "different_static_dynamic": 0,
+    "path_reasons": {
+      "one_step": 128,
+      "direction_unchanged": 130,
+      "unchanged_context": 33,
+      "direction_changed": 29
+    },
+    "max_affected_probability": 2.181099127186034e-06
+  },
+  "panel": {
+    "runs": 64,
+    "ph_temperature_cells": 12,
+    "stress_groups": 15,
+    "in_sample_mae_floor_pp": {
+      "HMW [%]": 0.660938,
+      "LC_CDR1_Dea1_N030 [%]": 1.63125,
+      "SPR_HER2 [%]": 6.196875
+    },
+    "ph9_40C_by_run": {
+      "35": {
+        "HMW [%]": 1.1,
+        "LC_CDR1_Dea1_N030 [%]": 95.9,
+        "SPR_HER2 [%]": 60.3
+      },
+      "43": {
+        "HMW [%]": 2.7,
+        "LC_CDR1_Dea1_N030 [%]": 73.7,
+        "SPR_HER2 [%]": 51.3
+      },
+      "54": {
+        "HMW [%]": 9.1,
+        "LC_CDR1_Dea1_N030 [%]": 78.3,
+        "SPR_HER2 [%]": 54.1
+      },
+      "62": {
+        "HMW [%]": 13.8,
+        "LC_CDR1_Dea1_N030 [%]": 91.2,
+        "SPR_HER2 [%]": 26.4
+      }
+    },
+    "base": {
+      "held_out_stressor_mae_pp": {
+        "HMW [%]": 0.881696,
+        "LC_CDR1_Dea1_N030 [%]": 2.165625,
+        "SPR_HER2 [%]": 8.333333
+      },
+      "bounded_stressor_mae_pp": {
+        "HMW [%]": 0.881696,
+        "LC_CDR1_Dea1_N030 [%]": 2.165625,
+        "SPR_HER2 [%]": 8.333333
+      },
+      "out_of_range_counts": {
+        "HMW [%]": 0,
+        "LC_CDR1_Dea1_N030 [%]": 0
+      },
+      "held_out_ph9_mae_pp": {
+        "HMW [%]": 3.762998,
+        "LC_CDR1_Dea1_N030 [%]": 15.321206,
+        "SPR_HER2 [%]": 10.126453
+      },
+      "held_out_ph9_runs": 8
+    },
+    "with_stressors": {
+      "held_out_stressor_mae_pp": {
+        "HMW [%]": 1.145191,
+        "LC_CDR1_Dea1_N030 [%]": 2.543987,
+        "SPR_HER2 [%]": 3.571029
+      },
+      "bounded_stressor_mae_pp": {
+        "HMW [%]": 0.984892,
+        "LC_CDR1_Dea1_N030 [%]": 2.468673,
+        "SPR_HER2 [%]": 3.571029
+      },
+      "out_of_range_counts": {
+        "HMW [%]": 16,
+        "LC_CDR1_Dea1_N030 [%]": 5
+      },
+      "held_out_ph9_mae_pp": {
+        "HMW [%]": 3.519868,
+        "LC_CDR1_Dea1_N030 [%]": 15.226406,
+        "SPR_HER2 [%]": 7.089642
+      },
+      "held_out_ph9_runs": 8
+    }
+  },
+  "local_view": {
+    "sha256": "f671cddfb5d1b04a06c1a0127db0f4b39debdeee6c40a3e67b16d8ca1041d260",
+    "observations": 3942,
+    "eligible": 118,
+    "domains": {
+      "enzyme": 87,
+      "affinity": 27,
+      "physical": 2,
+      "chemical": 2
+    },
+    "tasks": {
+      "enzyme_residual_activity_after_alkali": 62,
+      "enzyme_residual_activity_after_alkali_heat": 25,
+      "column_dbc10": 27,
+      "reference_thermal_transition_shift_after_alkali": 1,
+      "insulin_fibrillation_lag_vs_formulation_control": 1,
+      "insulin_other_related_substances_fraction": 2
+    },
+    "physical_chemical_constructs": 2
+  },
+  "day10": {
+    "sha256": "29fc2c7764688b1e4a13b5657e44b57841fe90be66f9aeb6d206e9e48187cc18",
+    "time_cells": 84,
+    "reported": 60,
+    "single": {
+      "series": 8,
+      "materials": 4,
+      "series_mae_pp": {
+        "unchanged_baseline": 7.2125,
+        "carry_day5": 3.475,
+        "linear": 0.4875
+      },
+      "material_mae_pp": {
+        "unchanged_baseline": 8.5125,
+        "carry_day5": 4.04375,
+        "linear": 0.625
+      }
+    },
+    "preparation_flag": {
+      "series": 3,
+      "materials": 3,
+      "series_mae_pp": {
+        "unchanged_baseline": 0.766667,
+        "carry_day5": 0.3,
+        "linear": 0.633333
+      },
+      "material_mae_pp": {
+        "unchanged_baseline": 0.766667,
+        "carry_day5": 0.3,
+        "linear": 0.633333
+      }
+    },
+    "joint_peptide": {
+      "series": 3,
+      "materials": 3,
+      "series_mae_pp": {
+        "unchanged_baseline": 34.766667,
+        "carry_day5": 12.833333,
+        "linear": 9.1
+      },
+      "material_mae_pp": {
+        "unchanged_baseline": 34.766667,
+        "carry_day5": 12.833333,
+        "linear": 9.1
+      }
+    }
+  },
+  "same_series_day10": {
+    "sha256": "29fc2c7764688b1e4a13b5657e44b57841fe90be66f9aeb6d206e9e48187cc18",
+    "time_cells": 84,
+    "reported": 60,
+    "single": {
+      "series": 7,
+      "materials": 3,
+      "series_mae_pp": {
+        "unchanged_baseline": 4.642857,
+        "carry_day5": 2.3,
+        "linear": 0.3
+      },
+      "material_mae_pp": {
+        "unchanged_baseline": 2.95,
+        "carry_day5": 1.491667,
+        "linear": 0.233333
+      }
+    },
+    "preparation_flag": {
+      "series": 3,
+      "materials": 3,
+      "series_mae_pp": {
+        "unchanged_baseline": 0.766667,
+        "carry_day5": 0.3,
+        "linear": 0.633333
+      },
+      "material_mae_pp": {
+        "unchanged_baseline": 0.766667,
+        "carry_day5": 0.3,
+        "linear": 0.633333
+      }
+    },
+    "joint_peptide": {
+      "series": 3,
+      "materials": 3,
+      "series_mae_pp": {
+        "unchanged_baseline": 34.766667,
+        "carry_day5": 12.833333,
+        "linear": 9.1
+      },
+      "material_mae_pp": {
+        "unchanged_baseline": 34.766667,
+        "carry_day5": 12.833333,
+        "linear": 9.1
+      }
+    }
+  },
+  "same_series_day20": {
+    "sha256": "29fc2c7764688b1e4a13b5657e44b57841fe90be66f9aeb6d206e9e48187cc18",
+    "time_cells": 84,
+    "reported": 60,
+    "single": {
+      "series": 7,
+      "materials": 3,
+      "series_mae_pp": {
+        "unchanged_baseline": 7.842857,
+        "carry_day5": 5.5,
+        "linear": 1.642857
+      },
+      "material_mae_pp": {
+        "unchanged_baseline": 4.975,
+        "carry_day5": 3.516667,
+        "linear": 0.991667
+      }
+    },
+    "preparation_flag": {
+      "series": 3,
+      "materials": 3,
+      "series_mae_pp": {
+        "unchanged_baseline": 1.666667,
+        "carry_day5": 1.2,
+        "linear": 1.0
+      },
+      "material_mae_pp": {
+        "unchanged_baseline": 1.666667,
+        "carry_day5": 1.2,
+        "linear": 1.0
+      }
+    },
+    "joint_peptide": {
+      "series": 3,
+      "materials": 3,
+      "series_mae_pp": {
+        "unchanged_baseline": 45.2,
+        "carry_day5": 23.266667,
+        "linear": 42.533333
+      },
+      "material_mae_pp": {
+        "unchanged_baseline": 45.2,
+        "carry_day5": 23.266667,
+        "linear": 42.533333
+      }
+    }
+  }
+}

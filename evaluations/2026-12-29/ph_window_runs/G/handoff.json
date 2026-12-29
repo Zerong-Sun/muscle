@@ -1,0 +1,44 @@
+{
+  "task": "G",
+  "status": "ready",
+  "as_of": "2026-12-29",
+  "files": [
+    "README.md",
+    "baselines.md",
+    "case_results.csv",
+    "forward.py",
+    "metrics.csv",
+    "observed_windows.csv",
+    "predictions.csv",
+    "review_replay.csv",
+    "test_window.py",
+    "time_forward.csv",
+    "window.py"
+  ],
+  "checks": [
+    "15/15 case verdicts; 35 unit checks",
+    "55/55 consistent after D review",
+    "6 internal pH holdouts x 2 methods, 8 time-forward tests"
+  ],
+  "open_items": [
+    "No threshold for Siegmund table. Conditional interpolation cannot establish transfer."
+  ],
+  "local_only": [
+    "observed_windows.csv",
+    "case_results.csv",
+    "time_forward.csv"
+  ],
+  "sha256": {
+    "README.md": "fecc871da7dd7da61813b0c2e53e18069244808cd69eaac95d5f33990939ab21",
+    "baselines.md": "3b8c9747e05a950c6609f4a98e643c481cc957742c8cd36705b33e9d60cdcdf2",
+    "case_results.csv": "5182e7a00eeab1c187fdbb81d901497a68db74d7ef016ecfe50d9aba9a0b9304",
+    "forward.py": "b6500eface4f2dcee1a43aae62792539eda7f136c9cfbe37bb5bc43e1a771db0",
+    "metrics.csv": "7b08d27ba4baf1476b4095748b06faf4da11c75c92cdbeb926ce5f850b5f05de",
+    "observed_windows.csv": "acc41b85a9a9014fa45fae8c9cf335ea4e69d68332b7ae0f5f2fd47655b62648",
+    "predictions.csv": "66e99de37e28cd7ab01fb2cc6a700010b4662cbf8ef3b246e888e4c86b27b950",
+    "review_replay.csv": "2be2377d4f8cfb462000e99cfcbcd6cc9b2bb5174f1b63394006d035e92dc1af",
+    "test_window.py": "92250812e281c3002db91341760d0c1d4e4a84f6efa09c6d6dee461346585e37",
+    "time_forward.csv": "8da483095fea464bcc8fa9d16fd56db2700efd4117449e5c3d87c8d56ef6029d",
+    "window.py": "06378f4542bdb4147f28168d1d8430a954cc449b76fe2530ba140df161b98292"
+  }
+}

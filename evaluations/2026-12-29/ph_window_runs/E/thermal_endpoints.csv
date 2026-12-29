@@ -1,0 +1,4 @@
+source_id,version,endpoint,unit,matrix,reference,n_raw,n_eligible,n_parent,identity_status,allowed_use,limitation,licence,locator,n_raw_parent,n_raw_child,n_raw_pmid,n_cross_child,n_cross_pmid
+thermal,V10,ddg,index,mixed,multi_ph,111,43,5,mixed,cross-bin lookup only,no protocol equivalence,catalog_card.md CC BY 4.0,properties/catalog_card.md,21,104,25,40,5
+thermal,V10,dg,index,mixed,multi_ph,116,44,6,mixed,cross-bin lookup only,no protocol equivalence,catalog_card.md CC BY 4.0,properties/catalog_card.md,21,107,27,41,6
+thermal,V10,tm,index,mixed,multi_ph,295,21,5,mixed,cross-bin lookup only,no protocol equivalence,catalog_card.md CC BY 4.0,properties/catalog_card.md,28,279,65,21,7

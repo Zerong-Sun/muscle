@@ -1,0 +1,152 @@
+{
+  "task": "F",
+  "status": "ready",
+  "as_of": "2026-12-29T23:22:53+08:00",
+  "files": [
+    "README.md",
+    "abstracts.csv",
+    "build.py",
+    "collect.py",
+    "comparisons.csv",
+    "decisions.tsv",
+    "figure_axes.csv",
+    "mixtures.csv",
+    "screening_log.csv",
+    "selected_cells.csv",
+    "source_versions.csv",
+    "summary.json",
+    "test_f.py"
+  ],
+  "checks": [
+    "78/78 original table cells matched and replayed; 62 treated, 16 controls",
+    "5/5 extension full texts checked, 96 additional values including 73 digitized intervals",
+    "72/72 titles triaged, two existing source panels kept apart",
+    "Second source retrieval returned identical selected-cell, abstract and source version files",
+    "V10 and two original panels exact-ID overlap 0; shared lots unresolved",
+    "Rebuilt 5 output files byte-for-byte; four independent unittest checks and Ruff passed",
+    "No mixture-to-single-chain label transfer"
+  ],
+  "open_items": [
+    "73 graph points use ±3 px, not author SD; 19 alpha-helix uncertainty types unknown",
+    "Route 8 F02 leads to B/C/D for separate review; two tuna-study comparators lack tested-chain evidence",
+    "F02 triage only. Confirm publisher permissions before training or redistribution."
+  ],
+  "summary": {
+    "source_rows": 86,
+    "F00": {
+      "papers": 7,
+      "rows": 78,
+      "by_direction": {
+        "control": 16,
+        "acid": 16,
+        "base": 46
+      },
+      "nonreference_by_endpoint": {
+        "helix": 47,
+        "solids_solubility": 15
+      },
+      "unknown_error_type": 19
+    },
+    "F01": {
+      "papers": 5,
+      "rows": 96,
+      "evidence": {
+        "text": 13,
+        "table": 10,
+        "digitized_interval": 73
+      },
+      "by_role": {
+        "reference": 13,
+        "exposed": 4,
+        "comparator": 5,
+        "process": 5,
+        "assay": 68,
+        "internal_anchor": 1
+      },
+      "by_source": {
+        "PMC12870881": 6,
+        "PMC13763306": 4,
+        "PMC6392840": 56,
+        "PMC8227346": 4,
+        "PMC8909572": 26
+      }
+    },
+    "F02": {
+      "count": 72,
+      "decisions": {
+        "暂缓": 32,
+        "优先复核": 29,
+        "排除": 11
+      },
+      "by_route": {
+        "F": 64,
+        "C": 2,
+        "D": 5,
+        "B": 1
+      },
+      "values_added": 0
+    },
+    "local_only": {
+      "records": 2,
+      "whey_conditions": 15,
+      "ovotransferrin_entries": 6,
+      "values_added": 0
+    },
+    "readings": 174,
+    "material_ids": 23,
+    "comparison_count": 220,
+    "primary": 139,
+    "comparison_types": {
+      "unclear": 92,
+      "ph_matched": 96,
+      "joint": 25,
+      "co_only": 4,
+      "route_matched": 3
+    },
+    "single_chain_labels": 0,
+    "status": "verified"
+  },
+  "sha256": {
+    "README.md": "93b67e9273e6565d2b985486d93c9711311fc79e7587e0e1ec68bcd6ff95ba57",
+    "abstracts.csv": "53558f0ae23aafcd5c0509cebdd64ef1027e4ceb7ef1521147d5f48b8c047174",
+    "build.py": "6cfb136553268ded4371e1ccca1ba013a58bdd33a9dca808a3aa2683c4e2ef7c",
+    "collect.py": "666216a6ab3a4de7ceadc70d040c3722e3db961507084616d0ef5b84e01158cf",
+    "comparisons.csv": "c3a3d28845ea435eb9869576115e29396c0f085c7b276301776deeb717b050c5",
+    "decisions.tsv": "c6aba5ad4902055d8aa872063494975fcf60633728fe533e8d40c4feaccfd568",
+    "figure_axes.csv": "22fa5fc4cca51ee8edd5de7686d8fac377aa86af54a5d25dabf8a5e72e714cf6",
+    "mixtures.csv": "d6b7c8a39fc2af812c0741cd00d346b43550dc6d428ba63a8f897bb2c60a49f7",
+    "screening_log.csv": "f6611877baa7608622edf353ca581772bd04a508c08af519be6c18effc1a5720",
+    "selected_cells.csv": "fedc067ea01cb2acdac9f2cf54857633525b3383f16aa0a96d9080e0d5fd6a28",
+    "source_versions.csv": "4be85d8c3d966a6158ca2093cf03d543be704bb8a792abfd00448794aac21c5f",
+    "summary.json": "dc73da2757456847bd107ca669f4896d5a284de537257ead027f7d052c9e7c2f",
+    "test_f.py": "cd2eca7fe5ceafdc50c3dc70378446b669dd6df3b9fd8ba6ffa3d8474637bd4a"
+  },
+  "input_sha256": {
+    "prd/alkali/ph_window_tasks/inputs/F_sources.csv": "55f9491cad17a8048eade058710dd43f327d866795df946e7b29d0a52ba10fa5",
+    "prd/alkali/ph_window_tasks/F.md": "0890de553ea6a6698740f67567fb41175ed771a619564851198b2855fd7eba3a",
+    "evaluations/2026-12-29/ph_window/primary/cells.csv": "8bf692a8fbf35ac0bd7cd3c38f6e9d69fc339af391200b5feeaad2ea1821050a",
+    "evaluations/2026-12-29/ph_window/primary/papers.csv": "ca99b08d2f3be0376dc8e1b71cffd548ff2c5164ac224246d6e53185a66634c7",
+    "evaluations/2026-12-29/ph_window/primary/inspect_nonenzymes.py": "7dde3c78b263da1516010a12dfa4bcfa65b4e40ffd32e8ab46d2a98cf488fef7",
+    "evaluations/2026-12-29/ph_window/groups.csv": "dddb69618b7591390637be37eb683826e9f7945c1b957926cfed1d00de2767ea",
+    "evaluations/2026-12-29/ph_window/return.csv": "0cfa0de79f8a827ba8b236bca84a618f190270b7e29c79e1162cf5321be398fc",
+    "evaluations/2026-12-29/ph_window/screening.csv": "f23c361256d0e62976259565faebbfec83456d574b6fd32feaaad9b3c4d2f7e5",
+    "outputs/properties/v10/local/properties.duckdb": "5d21316a04379e8a853c5b287ab1eafb86776159a39ae13559ff1a65fb036717",
+    "outputs/alkali-mac-training/optimization-v2/source-review/accardo-whey-intact-signals/README.md": "7b317fea36d4989539e31120f4552a1df8bc4430c8aa714d39a1a173d4f53a77",
+    "outputs/alkali-mac-training/optimization-v2/source-review/su-ovotransferrin-extraction/README.md": "74ce76b5497336e1d31a16bc733e3146d93f9e9bce7579a66d318690ec4a2c92",
+    "outputs/alkali-mac-training/optimization-v2/source-review/accardo-whey-intact-signals/intact_protein_detection.tsv": "f567f2dc808dd703974b561a34776a3bdeeeb2c8fdeb8bfc3c7e2a1cdd1f5880",
+    "outputs/alkali-mac-training/optimization-v2/source-review/su-ovotransferrin-extraction/ph-series.tsv": "5e345543daed37b0d2cd6f061939703547950529c4156a24056d45213847a7d5"
+  },
+  "local_only": [
+    "selected_cells.csv",
+    "mixtures.csv",
+    "comparisons.csv"
+  ],
+  "downstream": [
+    "A",
+    "G",
+    "H",
+    "B",
+    "C",
+    "D"
+  ]
+}

@@ -1,0 +1,16 @@
+﻿case_id,study,material,exposure_ph,min_recovery_pct,composition,op,composition_limit_pct,expected,reason
+G01,Hong_2025,PEM,3.1,90,SEC_aggregate_pct,le,5,fail,原表均值回放
+G02,Hong_2025,PEM,3.2,90,SEC_aggregate_pct,le,5,fail,原表均值回放
+G03,Hong_2025,PEM,3.3,90,SEC_aggregate_pct,le,5,fail,原表均值回放
+G04,Hong_2025,PEM,3.4,90,SEC_aggregate_pct,le,5,fail,原表均值回放
+G05,Hong_2025,PEM,3.5,90,SEC_aggregate_pct,le,5,pass,原表均值回放
+G06,Hong_2025,DENO,3.1,90,SEC_aggregate_pct,le,5,fail,原表均值回放
+G07,Hong_2025,DENO,3.2,90,SEC_aggregate_pct,le,5,fail,原表均值回放
+G08,Hong_2025,DENO,3.3,90,SEC_aggregate_pct,le,5,fail,原表均值回放
+G09,Hong_2025,DENO,3.4,90,SEC_aggregate_pct,le,5,pass,原表均值回放
+G10,Hong_2025,DENO,3.5,90,SEC_aggregate_pct,le,5,pass,原表均值回放
+G11,Hong_2025,DENO,3.45,90,SEC_aggregate_pct,le,5,unknown,实测模式下缺少该点，不能用相邻点代替
+G12,Siegmund_2025,FabL-Fc-VHHL,3.5,90,SEC_monomer_pct,ge,95,fail,回收已明确低于下限，仍要报告单体比例缺失
+G13,Siegmund_2025,FabL-Fc-VHHL,3.5,30,SEC_monomer_pct,ge,95,unknown,降低测试用回收下限后，单体缺失仍不得判通过
+G14,Hong_2025,PEM,3.5,99.6,SEC_aggregate_pct,le,2.05,pass,上下限恰好等于报告均值，两项均含边界
+G15,Hong_2025,DENO,3.5,90,SEC_monomer_pct,ge,95,unknown,原表只有聚集体比例，不能换算成未报告的单体比例

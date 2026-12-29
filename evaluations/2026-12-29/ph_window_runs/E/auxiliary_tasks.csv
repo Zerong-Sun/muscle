@@ -1,0 +1,6 @@
+source_id,version,endpoint,unit,matrix,reference,n_raw,n_eligible,n_parent,identity_status,allowed_use,limitation,licence,locator
+lysate,2026_04,relative_solubility,ratio,lysate,pH6.8,11795,1198,,175 noncatalytic candidates,within-study only,24/48 h and 5.6/5.8 conflicts,article CC BY 4.0; check SI terms,https://doi.org/10.1093/jimb/kuag016
+K-Pro,283c1399fb810394b89bab066f2fab7c86c7c3a7f4fc715b8c23412e2a372be3,ln(kf)_H2O,ln(rate),TNfn3,assay column pH5,1529,44,1,annotation support,one-parent rate,method pH12.4 not rate assay pH,check redistribution,https://folding.biofold.org/k-pro/data.html
+CamSol,17483f677acfc489777a4a606d8fb9a31a757a84f2fb61aa5f93d275cbccd8ce,PEG1/2,PEG %,formulation,S4,57,44,,7 materials,relative solubility only,7 qualitative cells,CC BY-NC 4.0,https://pmc.ncbi.nlm.nih.gov/articles/PMC10025429/
+Martell,5ab3cb5dc7c1cfe4524f94351b64f7cb2fa5a2f8,soluble_change,log2 fold change,isolated domains,pH4 single condition,13853,,,unresolved,quarantine,no recovery or nonenzyme filter,check dataset licence,https://huggingface.co/datasets/cmartell/pH4_Aggregation/resolve/5ab3cb5dc7c1cfe4524f94351b64f7cb2fa5a2f8/dataset_pH4.csv
+thermal,V10,Tm/dG/ddG,index,mixed,multi_ph,522,108,9,mixed,cross-bin lookup only,no protocol equivalence,catalog_card.md CC BY 4.0,properties/catalog_card.md

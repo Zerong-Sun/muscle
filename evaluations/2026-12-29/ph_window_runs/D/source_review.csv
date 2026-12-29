@@ -1,0 +1,17 @@
+pmcid,doi,locator,method,scope,reason,source,terms,review_level,sha256
+PMC10150727,10.1021/acs.jpclett.3c00258,Fig 1–2,SAXS/SEC-SAXS,solution_structure,尺寸和紧凑度不能代替回收量,https://pmc.ncbi.nlm.nih.gov/articles/PMC10150727/,restricted: verify original,xml,064867e19bfb5ab5eb21b89c6d995e76bbe4eb56016370735b0ec03f04fad8a3
+PMC10418478,10.3390/ijms241512042,Fig 1a,SAXS,secondary_analysis,复用文献数据，不增加独立样本,https://pmc.ncbi.nlm.nih.gov/articles/PMC10418478/,CC BY 4.0,xml,6d15e932662567b2a54b90985038ceded1b30ac08f8863cbf6f8a85d92a34bcc
+PMC10497874,10.3389/fbioe.2023.1257665,Fig 1A–B and Results,SEC-HPLC,composition_only,原文含上界，无总量分母,https://pmc.ncbi.nlm.nih.gov/articles/PMC10497874/,CC BY 4.0,xml,0f83a37e85179675b0654698c90857d619f0cea99711a27db41856b673da6dbf
+PMC10539359,10.1038/s41598-023-42698-7,Tables 1–2,crystallography/MD,structure_only,结构与轨迹不作实测恢复,https://pmc.ncbi.nlm.nih.gov/articles/PMC10539359/,CC BY 4.0,xml,192766bdb9a19b4c33c71555d98723e31ea7dc9b1314cf7b4725fffe20f9faae
+PMC12006759,10.3389/fbioe.2025.1567923,Tables 5–6,SEC-HPLC,process_panel,洗脱液条件不同于收集液 pH，工艺得率单列,https://pmc.ncbi.nlm.nih.gov/articles/PMC12006759/,CC BY 4.0,xml,89785bbac9a63d5af340eb91b398570c5e3140f8c55b2dc089b396651e36b8ed
+PMC13441358,10.1002/btpr.88516,"Fig 5, Table 5",HMWC,process_confounded,混合速度与设备改变，表 5 为混合效能,https://pmc.ncbi.nlm.nih.gov/articles/PMC13441358/,CC BY 4.0,xml,7252ce5b1fadf5d603a58fa42a42d87ce86f6cf99267182a3a61b6a5494b7aee
+PMC3256859,10.1074/jbc.m111.297697,"aggregation kinetics, SEC",SEC,mixture_kinetics,包含不同全长蛋白和片段混合，未识别独立质量回收,https://pmc.ncbi.nlm.nih.gov/articles/PMC3256859/,check original,html,320d8040f1c61e9f3cf7306e83de7087e5eab583779262b297fd66635c8c7c59
+PMC4582070,10.1016/j.chroma.2015.08.068,"Figs 3,5,7",SEC,graph_only,柱前史和浓度影响单体损失，未取图上点值,https://pmc.ncbi.nlm.nih.gov/articles/PMC4582070/,CC BY 4.0,xml,8ea984f5189317df844f83a088ee61d5f8353c83b50e3f2c36c773ec81f18bbf
+PMC4968106,10.1080/19420862.2016.1197443,Fig 3A,monomer loss,composition_only,单体损失百分数不等于总蛋白损失,https://pmc.ncbi.nlm.nih.gov/articles/PMC4968106/,check original,public_indexed_sections,
+PMC6748598,10.1080/19420862.2019.1631116,"Table 3B, Fig 4",SE-HPLC / A280,quarantine,表与正文 24 小时损失不一致，列名和图注编号也有差异,https://pmc.ncbi.nlm.nih.gov/articles/PMC6748598/,check original,public_indexed_sections,
+PMC6797627,10.3389/fimmu.2019.02415,Fig 1A,aggregation,aggregate_summary,混合来源 IgG，汇总中位数不能作逐样品读数,https://pmc.ncbi.nlm.nih.gov/articles/PMC6797627/,CC BY 4.0,xml,d548a30f30a6e58cc6c1ade4fc09b59adba686711f4befe70d0baa5f906151a4
+PMC6816434,10.1080/19420862.2019.1658493,Table 1,HMW,stage_candidate,有共同起始物与酸中、回调后占比，规模与混合共变，缺确证链和整体质量,https://pmc.ncbi.nlm.nih.gov/articles/PMC6816434/,check original,public_indexed_sections,
+PMC7077836,10.1371/journal.pone.0229027,"Fig 2, Tables 1–2",SEC / DSC,graph_only,组分图和热转变表不可替代质量平衡,https://pmc.ncbi.nlm.nih.gov/articles/PMC7077836/,CC BY 4.0,xml,8f6571e7d41d7370aa7002f32f3571c42422d7df90ffadb7521913652f22827c
+PMC7184777,10.1002/pro.3852,Fig 1 and Results,HMWS,composition_only,构型比较只有高分子量组分，未见可配对的回收量,https://pmc.ncbi.nlm.nih.gov/articles/PMC7184777/,check original,public_indexed_sections,
+,10.1016/j.jpba.2026.117716,panel_links.csv,B-Body,duplicate,A 已有两组，核对 34 项,https://doi.org/10.1016/j.jpba.2026.117716,local check,local_table,
+,10.3390/ph18040579,panel_links.csv,Çelik,partial_overlap,3 项重复，5 项室温记录无同程对照,https://doi.org/10.3390/ph18040579,local check,local_table,

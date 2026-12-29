@@ -1,0 +1,7 @@
+study,material,method,n,false_accept,accepted,false_reject,risk,coverage,unknown_truth,recovery_mae_pp,recovery_min_pp,recovery_max_pp,aggregate_mae_pp,aggregate_min_pp,aggregate_max_pp
+Hong_2025,DENO,nearest,3,0,0,1,NA (0/0),3/3,0,3.6333,0.3,7.9,8.9833,2.23,19.03
+Hong_2025,DENO,linear,3,0,1,0,0/1,3/3,0,1.6000,0.7,2.6,3.0117,0.635,6.67
+Hong_2025,PEM,nearest,3,0,0,0,NA (0/0),3/3,0,8.1667,7.8,8.5,11.3667,4.89,23.95
+Hong_2025,PEM,linear,3,0,0,0,NA (0/0),3/3,0,0.5500,0.15,1.3,7.1850,5.075,9.53
+Hong_2025,pooled,nearest,6,0,0,1,NA (0/0),6/6,0,5.9000,0.3,8.5,10.1750,2.23,23.95
+Hong_2025,pooled,linear,6,0,1,0,0/1,6/6,0,1.0750,0.15,2.6,5.0983,0.635,9.53

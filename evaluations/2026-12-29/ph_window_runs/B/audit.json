@@ -1,0 +1,70 @@
+{
+  "snapshot": "2026-12-29",
+  "generated_on": "2026-12-29",
+  "checks": {
+    "source_count": 9,
+    "main_sources": 6,
+    "rate_sources": 3,
+    "named_parent_labels": [
+      "BSA",
+      "DENO",
+      "HSA",
+      "PEM",
+      "apoMb",
+      "hen OA"
+    ],
+    "verified_parents": 0,
+    "stage_rows": 337,
+    "stage_kinds": {
+      "caption_only": 30,
+      "source_table": 229,
+      "reported_rounded": 1,
+      "figure_estimate": 60,
+      "qualitative": 6,
+      "coordinate_checked": 11
+    },
+    "candidate_rows": 195,
+    "candidate_track_ids": 57,
+    "candidates_by_status": {
+      "reported_design_only": 18,
+      "continuous_rg": 61,
+      "continuous_rg_hold": 20,
+      "continuous_fluorescence": 42,
+      "post_return_series": 25,
+      "material_cycle": 3,
+      "two_stage_qualitative": 2,
+      "process_only": 24
+    },
+    "strict_triplets": 0,
+    "fixed_ph_phenotype_triplets": 0,
+    "dynamic_rg_endpoints": 7,
+    "dynamic_rg_arms": 10,
+    "post_return_tracks": 10,
+    "rate_coordinates": 11,
+    "ratios": 0,
+    "ratio_boundary_tests": 9,
+    "hong_table1_copied": 0
+  },
+  "inputs_sha256": {
+    "prd/alkali/ph_window_tasks/inputs/B_sources.csv": "9f55089f741cc00b4b69aa76228af219f2d08d3fff532b858d45785fcb2923e7",
+    "evaluations/2026-12-29/ph_window/primary/papers.csv": "ca99b08d2f3be0376dc8e1b71cffd548ff2c5164ac224246d6e53185a66634c7",
+    "evaluations/2026-12-29/ph_window/leads.csv": "f5c7775d00b5297f67d4b3d6dfb13ef517192ed3f2cc636fbdc949869f57fcc8",
+    "evaluations/2026-12-29/ph_window/screening.csv": "f23c361256d0e62976259565faebbfec83456d574b6fd32feaaad9b3c4d2f7e5",
+    "evaluations/2026-12-29/ph_window/return.csv": "0cfa0de79f8a827ba8b236bca84a618f190270b7e29c79e1162cf5321be398fc",
+    "evaluations/2026-12-29/ph_window/audit_return.py": "e76a6d9fcd8fecd4c32d5ac8c06a71604ff9a049f299ae08ec5719202cd265d6",
+    "evaluations/2026-12-29/ph_window/primary/cells.csv": "8bf692a8fbf35ac0bd7cd3c38f6e9d69fc339af391200b5feeaad2ea1821050a",
+    "evaluations/2026-12-29/ph_window_runs/B/figures.csv": "4d5a340f58369347a41796dc247112fb0e6774408d013ec656a0f69372cdf670",
+    "evaluations/2026-12-29/ph_window_runs/B/figure_readings.csv": "5e639cebca0d47af3882339b38a21bd81b75e732246c7658e52d3b6de89f3326",
+    "evaluations/2026-12-29/ph_window_runs/B/albumin_data.csv": "1b0ae21356c5f1c7d3f38766112c4f55e4f0a5e96f36bafacc07263fd9806258",
+    "evaluations/2026-12-29/ph_window_runs/B/albumin_trajectories.csv": "2fc7259bf4feb9ab254cfa469308dcb8d4faf32bb4a03300360cedefd99e077a"
+  },
+  "outputs_sha256": {
+    "albumin_data.csv": "1b0ae21356c5f1c7d3f38766112c4f55e4f0a5e96f36bafacc07263fd9806258",
+    "albumin_trajectories.csv": "2fc7259bf4feb9ab254cfa469308dcb8d4faf32bb4a03300360cedefd99e077a",
+    "figure_readings.csv": "5e639cebca0d47af3882339b38a21bd81b75e732246c7658e52d3b6de89f3326",
+    "figures.csv": "4d5a340f58369347a41796dc247112fb0e6774408d013ec656a0f69372cdf670",
+    "recovery_pairs.csv": "3e42df15af15fe969693ca87514a2613a3962a6a4d58cf4f37b531883dcbfffb",
+    "recovery_stages.csv": "11af2b610142b711e1ec428f1ef3c84273bbeef77e171fe957691cbfd11bd108",
+    "screening_log.csv": "c0ef192bf4e08ca28d563f59dc0f39ded6fb35e196e1cf4beb6365e6c2bc8ec2"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "scope": "shared",
+  "databases": {
+    "ph_window.sqlite": {
+      "file": "ph_window.sqlite",
+      "sha256": "ee4218dc6dc88be53edc93fa83ac376fd7f5d263db6039f5887324e792d1cd4b",
+      "tables": 33,
+      "rows_including_audits": 1613,
+      "integrity": "pass",
+      "field_comparison": "pass",
+      "checks": {
+        "task_results": 8,
+        "acceptance": 26,
+        "v_progress": 8,
+        "routed_leads": 8,
+        "inputs": 2,
+        "a_coverage": 85,
+        "a_single_ph": 80,
+        "a_multi_time": 13,
+        "b_albumin_trajectories": 10,
+        "b_screening_log": 9,
+        "c_source_review": 26,
+        "c_alkaline_gaps": 272,
+        "d_source_review": 16,
+        "e_thermal_endpoints": 3,
+        "e_auxiliary_tasks": 5,
+        "f_screening_log": 86,
+        "g_predictions": 12,
+        "g_review_replay": 55,
+        "h_identity": 102
+      }
+    }
+  }
+}

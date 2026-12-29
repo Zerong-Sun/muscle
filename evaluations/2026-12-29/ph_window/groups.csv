@@ -1,0 +1,208 @@
+﻿study,material,arm,ph,temperature_c,hours,partition,physical,chemical,sources
+10.1002/pro.398,ct-01bd67e4c9ea445647c5db85,ex-2d256a1f1b1a597b7bdcc648,10.0,50.0,24.0,base,1,0,frozen
+10.1002/pro.398,ct-37d5737848d1487a3e3e1692,ex-2d256a1f1b1a597b7bdcc648,10.0,50.0,24.0,base,1,0,frozen
+10.1002/pro.398,ct-6392b168bd9c2935e1933244,ex-2d256a1f1b1a597b7bdcc648,10.0,50.0,24.0,base,1,0,frozen
+10.1002/pro.398,ct-64de0ea9af9ebf4ea0486991,ex-2d256a1f1b1a597b7bdcc648,10.0,50.0,24.0,base,1,0,frozen
+10.1002/pro.398,ct-8cd5b85ffe25191aa98abb0d,ex-2d256a1f1b1a597b7bdcc648,10.0,50.0,24.0,base,1,0,frozen
+10.1002/pro.398,ct-8dcb94eea38b93153fb0d0c3,ex-2d256a1f1b1a597b7bdcc648,10.0,50.0,24.0,base,1,0,frozen
+10.1002/pro.398,ct-e11a22716c1ce0b3f3b5f54a,ex-2d256a1f1b1a597b7bdcc648,10.0,50.0,24.0,base,1,0,frozen
+10.1007/s11095-025-03825-3,Alirocumab,6.0-21,6.0,40.0,504.0,acid,0,2,literature_readouts
+10.1007/s11095-025-03825-3,Alirocumab,7.4-14,7.4,40.0,336.0,middle,0,2,literature_readouts
+10.1007/s11095-025-03825-3,Alirocumab,7.4-28,7.4,40.0,672.0,middle,0,2,literature_readouts
+10.1007/s11095-025-03825-3,Evolocumab,6.0-21,6.0,40.0,504.0,acid,0,2,literature_readouts
+10.1007/s11095-025-03825-3,Evolocumab,7.4-14,7.4,40.0,336.0,middle,0,2,literature_readouts
+10.1007/s11095-025-03825-3,Evolocumab,7.4-28,7.4,40.0,672.0,middle,0,2,literature_readouts
+10.1007/s11095-025-03825-3,Golimumab,6.0-21,6.0,40.0,504.0,acid,0,3,literature_readouts
+10.1007/s11095-025-03825-3,Golimumab,7.4-14,7.4,40.0,336.0,middle,0,3,literature_readouts
+10.1007/s11095-025-03825-3,Golimumab,7.4-28,7.4,40.0,672.0,middle,0,3,literature_readouts
+10.1007/s11095-025-03825-3,Ramucirumab,7.4-14,7.4,40.0,336.0,middle,0,1,literature_readouts
+10.1007/s11095-025-03825-3,Ramucirumab,7.4-28,7.4,40.0,672.0,middle,0,1,literature_readouts
+10.1007/s11095-025-03825-3,Trastuzumab,6.0-21,6.0,40.0,504.0,acid,0,3,literature_readouts
+10.1007/s11095-025-03825-3,Trastuzumab,6.0-28,6.0,40.0,672.0,acid,0,3,literature_readouts
+10.1007/s11095-025-03825-3,Trastuzumab,7.4-14,7.4,40.0,336.0,middle,0,3,literature_readouts
+10.1007/s11095-025-03825-3,Trastuzumab,7.4-21,7.4,40.0,504.0,middle,0,3,literature_readouts
+10.1007/s11095-025-03825-3,Trastuzumab,7.4-28,7.4,40.0,672.0,middle,0,3,literature_readouts
+10.1007/s11095-025-03825-3,Trastuzumab,7.4-7,7.4,40.0,168.0,middle,0,3,literature_readouts
+10.1016/j.ijbiomac.2026.152614,trastuzumab,1,5.0,25.0,336.0,acid,2,72,analytical
+10.1016/j.ijbiomac.2026.152614,trastuzumab,10,7.5,40.0,336.0,middle,2,72,analytical
+10.1016/j.ijbiomac.2026.152614,trastuzumab,11,5.0,40.0,336.0,acid,2,72,analytical
+10.1016/j.ijbiomac.2026.152614,trastuzumab,12,5.0,40.0,336.0,acid,2,72,analytical
+10.1016/j.ijbiomac.2026.152614,trastuzumab,13,8.0,25.0,336.0,base,2,72,analytical
+10.1016/j.ijbiomac.2026.152614,trastuzumab,14,5.5,25.0,336.0,acid,2,72,analytical
+10.1016/j.ijbiomac.2026.152614,trastuzumab,15,5.5,40.0,336.0,acid,2,72,analytical
+10.1016/j.ijbiomac.2026.152614,trastuzumab,16,8.0,40.0,336.0,base,2,72,analytical
+10.1016/j.ijbiomac.2026.152614,trastuzumab,17,5.0,40.0,336.0,acid,2,72,analytical
+10.1016/j.ijbiomac.2026.152614,trastuzumab,18,8.0,40.0,336.0,base,2,72,analytical
+10.1016/j.ijbiomac.2026.152614,trastuzumab,19,5.5,25.0,336.0,acid,2,72,analytical
+10.1016/j.ijbiomac.2026.152614,trastuzumab,2,5.5,25.0,336.0,acid,2,72,analytical
+10.1016/j.ijbiomac.2026.152614,trastuzumab,20,5.5,25.0,336.0,acid,2,72,analytical
+10.1016/j.ijbiomac.2026.152614,trastuzumab,21,5.0,40.0,336.0,acid,2,72,analytical
+10.1016/j.ijbiomac.2026.152614,trastuzumab,22,5.5,40.0,336.0,acid,2,72,analytical
+10.1016/j.ijbiomac.2026.152614,trastuzumab,23,5.0,25.0,336.0,acid,2,72,analytical
+10.1016/j.ijbiomac.2026.152614,trastuzumab,24,7.5,25.0,336.0,middle,2,72,analytical
+10.1016/j.ijbiomac.2026.152614,trastuzumab,25,7.5,40.0,336.0,middle,2,72,analytical
+10.1016/j.ijbiomac.2026.152614,trastuzumab,26,5.5,40.0,336.0,acid,2,72,analytical
+10.1016/j.ijbiomac.2026.152614,trastuzumab,27,7.5,40.0,336.0,middle,2,72,analytical
+10.1016/j.ijbiomac.2026.152614,trastuzumab,28,8.0,25.0,336.0,base,2,72,analytical
+10.1016/j.ijbiomac.2026.152614,trastuzumab,29,5.5,40.0,336.0,acid,2,72,analytical
+10.1016/j.ijbiomac.2026.152614,trastuzumab,3,7.5,25.0,336.0,middle,2,72,analytical
+10.1016/j.ijbiomac.2026.152614,trastuzumab,30,8.0,40.0,336.0,base,2,72,analytical
+10.1016/j.ijbiomac.2026.152614,trastuzumab,31,7.5,25.0,336.0,middle,2,72,analytical
+10.1016/j.ijbiomac.2026.152614,trastuzumab,32,7.5,25.0,336.0,middle,2,72,analytical
+10.1016/j.ijbiomac.2026.152614,trastuzumab,33,5.5,40.0,336.0,acid,2,72,analytical
+10.1016/j.ijbiomac.2026.152614,trastuzumab,34,4.0,25.0,336.0,acid,2,72,analytical
+10.1016/j.ijbiomac.2026.152614,trastuzumab,35,9.0,40.0,336.0,base,2,72,analytical
+10.1016/j.ijbiomac.2026.152614,trastuzumab,36,4.0,40.0,336.0,acid,2,72,analytical
+10.1016/j.ijbiomac.2026.152614,trastuzumab,37,9.0,25.0,336.0,base,2,72,analytical
+10.1016/j.ijbiomac.2026.152614,trastuzumab,38,4.0,40.0,336.0,acid,2,72,analytical
+10.1016/j.ijbiomac.2026.152614,trastuzumab,39,7.5,25.0,336.0,middle,2,72,analytical
+10.1016/j.ijbiomac.2026.152614,trastuzumab,4,8.0,40.0,336.0,base,2,72,analytical
+10.1016/j.ijbiomac.2026.152614,trastuzumab,40,7.5,40.0,336.0,middle,2,72,analytical
+10.1016/j.ijbiomac.2026.152614,trastuzumab,41,9.0,25.0,336.0,base,2,72,analytical
+10.1016/j.ijbiomac.2026.152614,trastuzumab,42,4.0,25.0,336.0,acid,2,72,analytical
+10.1016/j.ijbiomac.2026.152614,trastuzumab,43,9.0,40.0,336.0,base,2,72,analytical
+10.1016/j.ijbiomac.2026.152614,trastuzumab,44,4.0,40.0,336.0,acid,2,72,analytical
+10.1016/j.ijbiomac.2026.152614,trastuzumab,45,5.5,25.0,336.0,acid,2,72,analytical
+10.1016/j.ijbiomac.2026.152614,trastuzumab,46,5.5,25.0,336.0,acid,2,72,analytical
+10.1016/j.ijbiomac.2026.152614,trastuzumab,47,4.0,25.0,336.0,acid,2,72,analytical
+10.1016/j.ijbiomac.2026.152614,trastuzumab,48,5.5,40.0,336.0,acid,2,72,analytical
+10.1016/j.ijbiomac.2026.152614,trastuzumab,49,7.5,25.0,336.0,middle,2,72,analytical
+10.1016/j.ijbiomac.2026.152614,trastuzumab,5,8.0,25.0,336.0,base,2,72,analytical
+10.1016/j.ijbiomac.2026.152614,trastuzumab,50,7.5,40.0,336.0,middle,2,72,analytical
+10.1016/j.ijbiomac.2026.152614,trastuzumab,51,7.5,25.0,336.0,middle,2,72,analytical
+10.1016/j.ijbiomac.2026.152614,trastuzumab,52,5.5,25.0,336.0,acid,2,72,analytical
+10.1016/j.ijbiomac.2026.152614,trastuzumab,53,5.5,40.0,336.0,acid,2,72,analytical
+10.1016/j.ijbiomac.2026.152614,trastuzumab,54,9.0,40.0,336.0,base,2,72,analytical
+10.1016/j.ijbiomac.2026.152614,trastuzumab,55,5.5,40.0,336.0,acid,2,72,analytical
+10.1016/j.ijbiomac.2026.152614,trastuzumab,56,4.0,25.0,336.0,acid,2,72,analytical
+10.1016/j.ijbiomac.2026.152614,trastuzumab,57,7.5,25.0,336.0,middle,2,72,analytical
+10.1016/j.ijbiomac.2026.152614,trastuzumab,58,4.0,40.0,336.0,acid,2,72,analytical
+10.1016/j.ijbiomac.2026.152614,trastuzumab,59,9.0,25.0,336.0,base,2,72,analytical
+10.1016/j.ijbiomac.2026.152614,trastuzumab,6,5.0,25.0,336.0,acid,2,72,analytical
+10.1016/j.ijbiomac.2026.152614,trastuzumab,60,7.5,40.0,336.0,middle,2,72,analytical
+10.1016/j.ijbiomac.2026.152614,trastuzumab,61,9.0,25.0,336.0,base,2,72,analytical
+10.1016/j.ijbiomac.2026.152614,trastuzumab,62,9.0,40.0,336.0,base,2,72,analytical
+10.1016/j.ijbiomac.2026.152614,trastuzumab,63,7.5,40.0,336.0,middle,2,72,analytical
+10.1016/j.ijbiomac.2026.152614,trastuzumab,64,5.5,25.0,336.0,acid,2,72,analytical
+10.1016/j.ijbiomac.2026.152614,trastuzumab,7,5.0,25.0,336.0,acid,2,72,analytical
+10.1016/j.ijbiomac.2026.152614,trastuzumab,8,8.0,25.0,336.0,base,2,72,analytical
+10.1016/j.ijbiomac.2026.152614,trastuzumab,9,7.5,40.0,336.0,middle,2,72,analytical
+10.1016/j.jpba.2026.117716,B-Body,FD-5,9.0,25.0,168.0,base,8,9,bbody
+10.1016/j.jpba.2026.117716,B-Body,FD-6,9.0,37.0,168.0,base,8,9,bbody
+10.1021/acsomega.1c06305,bsAb1,high pH + thermal stress,9.0,37.0,168.0,base,5,16,v7_form_readouts
+10.1021/acsomega.1c06305,bsAb1,high pH stress,9.0,25.0,168.0,base,5,16,v7_form_readouts
+10.1021/acsomega.1c06305,bsAb1,low pH stress,4.0,25.0,120.0,acid,5,16,v7_form_readouts
+10.1021/acsomega.1c06305,bsAb1,physiological stress,7.4,37.0,336.0,middle,5,16,v7_form_readouts
+10.1074/jbc.M305926200,ct-dbafb49c9cbed6b3052bfe90,ex-a255b4fcddb27eea8a39fcb4,10.0,30.0,168.0,base,1,0,frozen
+10.1080/19420862.2018.1478646,ct-2f220be2a6107148199f5184,ex-24fc37d79b4890ed0284c4d9,8.5,37.0,120.0,base,0,6,frozen
+10.1080/19420862.2018.1478646,ct-2f220be2a6107148199f5184,ex-283c2c08e0360aa2f9227e93,8.5,37.0,72.0,base,0,6,frozen
+10.1080/19420862.2018.1478646,ct-2f220be2a6107148199f5184,ex-a0e21015b3f06de68f053c36,8.5,37.0,720.0,base,0,6,frozen
+10.1080/19420862.2018.1478646,ct-2f220be2a6107148199f5184,ex-c4e81942d79507306638def7,8.5,37.0,480.0,base,0,6,frozen
+10.1080/19420862.2018.1478646,ct-2f220be2a6107148199f5184,ex-e5db81f06b9ff18ab4621059,8.5,37.0,240.0,base,0,6,frozen
+10.1080/19420862.2018.1478646,ct-7a12d83a1e3fc3459ad35594,ex-24fc37d79b4890ed0284c4d9,8.5,37.0,120.0,base,0,4,frozen
+10.1080/19420862.2018.1478646,ct-7a12d83a1e3fc3459ad35594,ex-c4e81942d79507306638def7,8.5,37.0,480.0,base,0,4,frozen
+10.1080/19420862.2018.1478646,ct-7a12d83a1e3fc3459ad35594,ex-e5db81f06b9ff18ab4621059,8.5,37.0,240.0,base,0,4,frozen
+10.1080/19420862.2018.1478646,ct-b1424d20781d68c31fb251cd,ex-24fc37d79b4890ed0284c4d9,8.5,37.0,120.0,base,0,1,frozen
+10.1080/19420862.2018.1478646,ct-b1424d20781d68c31fb251cd,ex-5cc1499931e380acf9c655ea,8.5,37.0,168.0,base,0,1,frozen
+10.1080/19420862.2018.1478646,ct-b1424d20781d68c31fb251cd,ex-e5db81f06b9ff18ab4621059,8.5,37.0,240.0,base,0,1,frozen
+10.1080/19420862.2018.1478646,ct-cfbbbed542667c171a40b35d,ex-24fc37d79b4890ed0284c4d9,8.5,37.0,120.0,base,0,3,frozen
+10.1080/19420862.2018.1478646,ct-cfbbbed542667c171a40b35d,ex-283c2c08e0360aa2f9227e93,8.5,37.0,72.0,base,0,3,frozen
+10.1080/19420862.2018.1478646,ct-cfbbbed542667c171a40b35d,ex-a0e21015b3f06de68f053c36,8.5,37.0,720.0,base,0,3,frozen
+10.1080/19420862.2018.1478646,ct-cfbbbed542667c171a40b35d,ex-c4e81942d79507306638def7,8.5,37.0,480.0,base,0,3,frozen
+10.1080/19420862.2018.1478646,ct-cfbbbed542667c171a40b35d,ex-e5db81f06b9ff18ab4621059,8.5,37.0,240.0,base,0,3,frozen
+10.1080/19420862.2018.1504726,25,25,5.5,40.0,336.0,acid,0,2,variant_confirmation
+10.1080/19420862.2018.1504726,25,25,7.4,37.0,336.0,middle,0,2,variant_confirmation
+10.1080/19420862.2018.1504726,26,26,5.5,40.0,336.0,acid,0,2,variant_confirmation
+10.1080/19420862.2018.1504726,26,26,7.4,37.0,336.0,middle,0,2,variant_confirmation
+10.1080/19420862.2018.1504726,35,35,5.5,40.0,336.0,acid,0,1,variant_confirmation
+10.1080/19420862.2018.1504726,35,35,7.4,37.0,336.0,middle,0,1,variant_confirmation
+10.1080/19420862.2018.1504726,54,54,5.5,40.0,336.0,acid,0,2,variant_confirmation
+10.1080/19420862.2018.1504726,54,54,7.4,37.0,336.0,middle,0,1,variant_confirmation
+10.1080/19420862.2018.1504726,56,56,5.5,40.0,336.0,acid,0,1,variant_confirmation
+10.1080/19420862.2018.1504726,56,56,7.4,37.0,336.0,middle,0,1,variant_confirmation
+10.1080/19420862.2018.1548233,ct-018a7e6d446d21c1362d6a80,ex-0080bdd1b95f54c5700490de,8.5,40.0,168.0,base,0,1,frozen
+10.1080/19420862.2018.1548233,ct-0193f717e47bbc463f2c9060,ex-0080bdd1b95f54c5700490de,8.5,40.0,168.0,base,0,2,frozen
+10.1080/19420862.2018.1548233,ct-14500a8f7e2334c23a9e9605,ex-0080bdd1b95f54c5700490de,8.5,40.0,168.0,base,0,1,frozen
+10.1080/19420862.2018.1548233,ct-14955a6afa9419628e90837a,ex-0080bdd1b95f54c5700490de,8.5,40.0,168.0,base,0,1,frozen
+10.1080/19420862.2018.1548233,ct-185e05f9301f3d4ea8bf1642,ex-0080bdd1b95f54c5700490de,8.5,40.0,168.0,base,0,1,frozen
+10.1080/19420862.2018.1548233,ct-189c1f0bcf9babd47c0a4719,ex-0080bdd1b95f54c5700490de,8.5,40.0,168.0,base,0,1,frozen
+10.1080/19420862.2018.1548233,ct-19bd055e40e31a3a04d0f243,ex-0080bdd1b95f54c5700490de,8.5,40.0,168.0,base,0,1,frozen
+10.1080/19420862.2018.1548233,ct-1a6188ec377590ab0fcb0f7c,ex-0080bdd1b95f54c5700490de,8.5,40.0,168.0,base,0,2,frozen
+10.1080/19420862.2018.1548233,ct-1bc950754810c14370b96289,ex-0080bdd1b95f54c5700490de,8.5,40.0,168.0,base,0,3,frozen
+10.1080/19420862.2018.1548233,ct-1c42bccb0009eca08d553678,ex-0080bdd1b95f54c5700490de,8.5,40.0,168.0,base,0,1,frozen
+10.1080/19420862.2018.1548233,ct-1ed37c47b3e196cd3207220b,ex-0080bdd1b95f54c5700490de,8.5,40.0,168.0,base,0,2,frozen
+10.1080/19420862.2018.1548233,ct-2500105d26505ad2114bbf8a,ex-0080bdd1b95f54c5700490de,8.5,40.0,168.0,base,0,1,frozen
+10.1080/19420862.2018.1548233,ct-287a9116e22ab81f6f719c07,ex-0080bdd1b95f54c5700490de,8.5,40.0,168.0,base,0,2,frozen
+10.1080/19420862.2018.1548233,ct-2b58ada7b6b7dba92ce6e843,ex-0080bdd1b95f54c5700490de,8.5,40.0,168.0,base,0,1,frozen
+10.1080/19420862.2018.1548233,ct-30cf44ca0024e11ec8355456,ex-0080bdd1b95f54c5700490de,8.5,40.0,168.0,base,0,1,frozen
+10.1080/19420862.2018.1548233,ct-33feae0d7decc663eaad72a5,ex-0080bdd1b95f54c5700490de,8.5,40.0,168.0,base,0,1,frozen
+10.1080/19420862.2018.1548233,ct-36ecd8117c0571598c4666e1,ex-0080bdd1b95f54c5700490de,8.5,40.0,168.0,base,0,1,frozen
+10.1080/19420862.2018.1548233,ct-3cd336328c2518342097ee0f,ex-0080bdd1b95f54c5700490de,8.5,40.0,168.0,base,0,1,frozen
+10.1080/19420862.2018.1548233,ct-3f539aeeabc9780171fce9e3,ex-0080bdd1b95f54c5700490de,8.5,40.0,168.0,base,0,1,frozen
+10.1080/19420862.2018.1548233,ct-478481bf590c1b7a481bed8e,ex-0080bdd1b95f54c5700490de,8.5,40.0,168.0,base,0,1,frozen
+10.1080/19420862.2018.1548233,ct-5be8098de32b9ec19685f63f,ex-0080bdd1b95f54c5700490de,8.5,40.0,168.0,base,0,1,frozen
+10.1080/19420862.2018.1548233,ct-6203208516fb4a13aa10c5ab,ex-0080bdd1b95f54c5700490de,8.5,40.0,168.0,base,0,1,frozen
+10.1080/19420862.2018.1548233,ct-645c504067e5750497fe0b57,ex-0080bdd1b95f54c5700490de,8.5,40.0,168.0,base,0,1,frozen
+10.1080/19420862.2018.1548233,ct-67f205db1f17f2f801a0eb40,ex-0080bdd1b95f54c5700490de,8.5,40.0,168.0,base,0,1,frozen
+10.1080/19420862.2018.1548233,ct-6ffaa51a3a080c7879347333,ex-0080bdd1b95f54c5700490de,8.5,40.0,168.0,base,0,1,frozen
+10.1080/19420862.2018.1548233,ct-729838c56be9563081d6f6bc,ex-0080bdd1b95f54c5700490de,8.5,40.0,168.0,base,0,1,frozen
+10.1080/19420862.2018.1548233,ct-72d97d04d9d7c4df7017713b,ex-0080bdd1b95f54c5700490de,8.5,40.0,168.0,base,0,1,frozen
+10.1080/19420862.2018.1548233,ct-7360bce13d4b997a402191c2,ex-0080bdd1b95f54c5700490de,8.5,40.0,168.0,base,0,1,frozen
+10.1080/19420862.2018.1548233,ct-798fe6b64210e20a96f5ff00,ex-0080bdd1b95f54c5700490de,8.5,40.0,168.0,base,0,1,frozen
+10.1080/19420862.2018.1548233,ct-7e09cbf0a566b74ce5a1cd71,ex-0080bdd1b95f54c5700490de,8.5,40.0,168.0,base,0,1,frozen
+10.1080/19420862.2018.1548233,ct-8cd51c6a8122150fbd8338ce,ex-0080bdd1b95f54c5700490de,8.5,40.0,168.0,base,0,1,frozen
+10.1080/19420862.2018.1548233,ct-affba462c66072d2f452e9a4,ex-0080bdd1b95f54c5700490de,8.5,40.0,168.0,base,0,2,frozen
+10.1080/19420862.2018.1548233,ct-b962a25f4db33d0594896b7b,ex-0080bdd1b95f54c5700490de,8.5,40.0,168.0,base,0,1,frozen
+10.1080/19420862.2018.1548233,ct-c472cdaf04530899d40d82ac,ex-0080bdd1b95f54c5700490de,8.5,40.0,168.0,base,0,1,frozen
+10.1080/19420862.2018.1548233,ct-c699baf350cdeb9b8b71684a,ex-0080bdd1b95f54c5700490de,8.5,40.0,168.0,base,0,1,frozen
+10.1080/19420862.2018.1548233,ct-cb0380e1b44aaaf3938f7625,ex-0080bdd1b95f54c5700490de,8.5,40.0,168.0,base,0,1,frozen
+10.1080/19420862.2018.1548233,ct-ccd6f21d207756765c46cd56,ex-0080bdd1b95f54c5700490de,8.5,40.0,168.0,base,0,1,frozen
+10.1080/19420862.2018.1548233,ct-cd22e77fa889c7f18fc28e47,ex-0080bdd1b95f54c5700490de,8.5,40.0,168.0,base,0,2,frozen
+10.1080/19420862.2018.1548233,ct-cd65a813975954093e070cb8,ex-0080bdd1b95f54c5700490de,8.5,40.0,168.0,base,0,1,frozen
+10.1080/19420862.2018.1548233,ct-cf129a2375340fc2ef3aa775,ex-0080bdd1b95f54c5700490de,8.5,40.0,168.0,base,0,1,frozen
+10.1080/19420862.2018.1548233,ct-cff0f2daa2ab9f458659bdcf,ex-0080bdd1b95f54c5700490de,8.5,40.0,168.0,base,0,1,frozen
+10.1080/19420862.2018.1548233,ct-d9b961a59cbe8ed2309d32ff,ex-0080bdd1b95f54c5700490de,8.5,40.0,168.0,base,0,1,frozen
+10.1080/19420862.2018.1548233,ct-dde274d526ea9bf0b615ff1e,ex-0080bdd1b95f54c5700490de,8.5,40.0,168.0,base,0,1,frozen
+10.1080/19420862.2018.1548233,ct-eea88a5aa1d954fe42797352,ex-0080bdd1b95f54c5700490de,8.5,40.0,168.0,base,0,1,frozen
+10.1080/19420862.2018.1548233,ct-f3e55df2375825e23859d699,ex-0080bdd1b95f54c5700490de,8.5,40.0,168.0,base,0,2,frozen
+10.1080/19420862.2018.1548233,ct-f69e396a6ac749f0e4183a5a,ex-0080bdd1b95f54c5700490de,8.5,40.0,168.0,base,0,1,frozen
+10.1080/19420862.2018.1548233,ct-fbdb6d76a1ccedd25a14af13,ex-0080bdd1b95f54c5700490de,8.5,40.0,168.0,base,0,1,frozen
+10.1080/19420862.2018.1548233,ct-fcddf2db6452ed24b1e88cbb,ex-0080bdd1b95f54c5700490de,8.5,40.0,168.0,base,0,1,frozen
+10.1080/19420862.2024.2374607,mAb-A,pH 5.5/40ºC 2 Weeks,5.5,40.0,336.0,acid,2,8,v7_chem_readouts
+10.1080/19420862.2024.2374607,mAb-A,pH 5.5/40ºC 4 Weeks,5.5,40.0,672.0,acid,2,8,v7_chem_readouts
+10.1080/19420862.2024.2374607,mAb-A,pH 7.4/40ºC 2 Weeks,7.4,40.0,336.0,middle,2,8,v7_chem_readouts
+10.1080/19420862.2024.2374607,mAb-A,pH 7.4/40ºC 4 Weeks,7.4,40.0,672.0,middle,2,8,v7_chem_readouts
+10.1080/19420862.2024.2374607,mAb-B,pH 6.0/40ºC 1 Week,6.0,40.0,168.0,acid,1,5,v7_chem_readouts
+10.1080/19420862.2024.2374607,mAb-B,pH 6.0/40ºC 2 Weeks,6.0,40.0,336.0,acid,1,5,v7_chem_readouts
+10.1080/19420862.2024.2374607,mAb-B,pH 7.4/40ºC 1 Week,7.4,40.0,168.0,middle,1,5,v7_chem_readouts
+10.1080/19420862.2024.2374607,mAb-B,pH 7.4/40ºC 2 Weeks,7.4,40.0,336.0,middle,1,5,v7_chem_readouts
+10.1080/19420862.2024.2374607,mAb-C,pH 5.5/40ºC 2 Weeks,5.5,40.0,336.0,acid,2,3,v7_chem_readouts
+10.1080/19420862.2024.2374607,mAb-C,pH 5.5/40ºC 4 Weeks,5.5,40.0,672.0,acid,2,3,v7_chem_readouts
+10.1080/19420862.2024.2374607,mAb-D,pH 5.5/40ºC 2 Weeks,5.5,40.0,336.0,acid,2,8,v7_chem_readouts
+10.1080/19420862.2024.2374607,mAb-D,pH 5.5/40ºC 4 Weeks,5.5,40.0,672.0,acid,2,8,v7_chem_readouts
+10.1080/19420862.2024.2374607,mAb-D,pH 7.4/40ºC 2 Weeks,7.4,40.0,336.0,middle,2,8,v7_chem_readouts
+10.1080/19420862.2024.2374607,mAb-D,pH 7.4/40ºC 4 Weeks,7.4,40.0,672.0,middle,2,8,v7_chem_readouts
+10.1093/jb/mvag023,PT,soluble,5.5,30.0,0.5,acid,1,0,soluble_protein
+10.1093/jb/mvag023,PT,soluble,5.5,30.0,1.0,acid,1,0,soluble_protein
+10.1093/jb/mvag023,PT,soluble,5.5,30.0,1.5,acid,1,0,soluble_protein
+10.1093/jb/mvag023,PT,soluble,12.5,30.0,0.5,base,1,0,soluble_protein
+10.1093/jb/mvag023,PT,soluble,12.5,30.0,1.0,base,1,0,soluble_protein
+10.1093/jb/mvag023,PT,soluble,12.5,30.0,1.5,base,1,0,soluble_protein
+10.1093/jb/mvag023,Y59F,soluble,5.5,30.0,0.5,acid,1,0,soluble_protein
+10.1093/jb/mvag023,Y59F,soluble,5.5,30.0,1.0,acid,1,0,soluble_protein
+10.1093/jb/mvag023,Y59F,soluble,5.5,30.0,1.5,acid,1,0,soluble_protein
+10.1093/jb/mvag023,Y59F,soluble,12.5,30.0,0.5,base,1,0,soluble_protein
+10.1093/jb/mvag023,Y59F,soluble,12.5,30.0,1.0,base,1,0,soluble_protein
+10.1093/jb/mvag023,Y59F,soluble,12.5,30.0,1.5,base,1,0,soluble_protein
+10.1186/s40643-024-00796-y,bsAb A,40C,5.5,40.0,72.0,acid,1,0,v8_form_monomer
+10.1186/s40643-024-00796-y,bsAb A,40C,5.5,40.0,720.0,acid,1,0,v8_form_monomer
+10.1371/journal.pone.0030295,HER2,7 d/40°C,6.0,40.0,168.0,acid,1,11,v6_chem_readouts|v6_three_readouts
+10.1371/journal.pone.0030295,Mab1,7 d/40°C,6.0,40.0,168.0,acid,1,9,v6_chem_readouts|v6_three_readouts
+FDA-BLA-761072,ct-561452fd6ec78788df4336e7,ex-037e5d6a994b1bc825e573b0,8.0,40.0,336.0,base,5,0,frozen
+FDA-BLA-761072,ct-a7d0056bb5aea98f15c42673,ex-037e5d6a994b1bc825e573b0,8.0,40.0,336.0,base,4,0,frozen
+FDA-BLA-761072,ct-efa2ce601b3be4eaf1b4bb41,ex-037e5d6a994b1bc825e573b0,8.0,40.0,336.0,base,5,0,frozen
+WO2021126657A1,dostarlimab,acid_21d,4.0,25.0,504.0,acid,3,0,analytical
+WO2021126657A1,dostarlimab,base_14d,9.0,40.0,336.0,base,3,0,analytical
+WO2021126657A1,dostarlimab,base_21d,9.0,40.0,504.0,base,3,0,analytical
+WO2021126657A1,dostarlimab,base_3d,9.0,40.0,72.0,base,3,0,analytical
+WO2021126657A1,dostarlimab,base_7d,9.0,40.0,168.0,base,3,15,analytical

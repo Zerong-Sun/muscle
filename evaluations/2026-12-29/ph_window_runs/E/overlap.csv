@@ -1,0 +1,7 @@
+source_id,scope,match,evidence,action
+thermal,all 522,1 parent / 0 child hash matches V10 chains,"parent outside cross-bin; 81/84 DOI known, 0 matches vs groups + return; no shared PMID with v10_catalog",exclude match
+thermal,108 cross-bin,0 chain hashes,no known DOI overlap with groups + return,unknown homologs; isolate
+lysate,lysate,no DOI match vs groups + return,10.1093/jimb/kuag016,isolate; parent identity unresolved vs panel
+K-Pro,single parent,no DOI match vs groups + return,10.1006/jmbi.2000.3517,isolate; parent identity unresolved vs panel
+CamSol,"albumin, IgG identities unresolved",no DOI match vs groups + return,10.1093/bib/bbad004,isolate; parent identity unresolved vs panel
+Martell,domain IDs not verified,unknown,preprint PMCID only; dataset DOI unresolved,isolate; parent identity unresolved vs panel

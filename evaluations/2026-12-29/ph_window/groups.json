@@ -1,0 +1,228 @@
+{
+  "all": {
+    "groups": 207,
+    "studies": 15,
+    "materials": 86,
+    "physical": 241,
+    "chemical": 4988,
+    "groups_physical": 116,
+    "groups_chemical": 178,
+    "both": 87
+  },
+  "selected": {
+    "groups": 167,
+    "studies": 15,
+    "materials": 85,
+    "physical": 194,
+    "chemical": 3743,
+    "groups_physical": 93,
+    "groups_chemical": 138,
+    "both": 64
+  },
+  "by_partition": {
+    "acid": {
+      "groups": 62,
+      "studies": 9,
+      "materials": 21,
+      "physical": 96,
+      "chemical": 2409,
+      "groups_physical": 52,
+      "groups_chemical": 53,
+      "both": 43
+    },
+    "base": {
+      "groups": 105,
+      "studies": 10,
+      "materials": 69,
+      "physical": 98,
+      "chemical": 1334,
+      "groups_physical": 41,
+      "groups_chemical": 85,
+      "both": 21
+    },
+    "middle": {
+      "groups": 40,
+      "studies": 5,
+      "materials": 15,
+      "physical": 47,
+      "chemical": 1245,
+      "groups_physical": 23,
+      "groups_chemical": 40,
+      "both": 23
+    }
+  },
+  "extremes": {
+    "pH<=4": {
+      "groups": 10,
+      "studies": 3,
+      "materials": 3,
+      "physical": 24,
+      "chemical": 592,
+      "groups_physical": 10,
+      "groups_chemical": 9,
+      "both": 9
+    },
+    "pH>=10": {
+      "groups": 14,
+      "studies": 3,
+      "materials": 10,
+      "physical": 14,
+      "chemical": 0,
+      "groups_physical": 14,
+      "groups_chemical": 0,
+      "both": 0
+    }
+  },
+  "by_source": {
+    "10.1002/pro.398": {
+      "groups": 7,
+      "studies": 1,
+      "materials": 7,
+      "physical": 7,
+      "chemical": 0,
+      "groups_physical": 7,
+      "groups_chemical": 0,
+      "both": 0
+    },
+    "10.1007/s11095-025-03825-3": {
+      "groups": 5,
+      "studies": 1,
+      "materials": 4,
+      "physical": 0,
+      "chemical": 13,
+      "groups_physical": 0,
+      "groups_chemical": 5,
+      "both": 0
+    },
+    "10.1016/j.ijbiomac.2026.152614": {
+      "groups": 48,
+      "studies": 1,
+      "materials": 1,
+      "physical": 96,
+      "chemical": 3456,
+      "groups_physical": 48,
+      "groups_chemical": 48,
+      "both": 48
+    },
+    "10.1016/j.jpba.2026.117716": {
+      "groups": 2,
+      "studies": 1,
+      "materials": 1,
+      "physical": 16,
+      "chemical": 18,
+      "groups_physical": 2,
+      "groups_chemical": 2,
+      "both": 2
+    },
+    "10.1021/acsomega.1c06305": {
+      "groups": 3,
+      "studies": 1,
+      "materials": 1,
+      "physical": 15,
+      "chemical": 48,
+      "groups_physical": 3,
+      "groups_chemical": 3,
+      "both": 3
+    },
+    "10.1074/jbc.M305926200": {
+      "groups": 1,
+      "studies": 1,
+      "materials": 1,
+      "physical": 1,
+      "chemical": 0,
+      "groups_physical": 1,
+      "groups_chemical": 0,
+      "both": 0
+    },
+    "10.1080/19420862.2018.1478646": {
+      "groups": 16,
+      "studies": 1,
+      "materials": 4,
+      "physical": 0,
+      "chemical": 60,
+      "groups_physical": 0,
+      "groups_chemical": 16,
+      "both": 0
+    },
+    "10.1080/19420862.2018.1504726": {
+      "groups": 5,
+      "studies": 1,
+      "materials": 5,
+      "physical": 0,
+      "chemical": 8,
+      "groups_physical": 0,
+      "groups_chemical": 5,
+      "both": 0
+    },
+    "10.1080/19420862.2018.1548233": {
+      "groups": 48,
+      "studies": 1,
+      "materials": 48,
+      "physical": 0,
+      "chemical": 57,
+      "groups_physical": 0,
+      "groups_chemical": 48,
+      "both": 0
+    },
+    "10.1080/19420862.2024.2374607": {
+      "groups": 8,
+      "studies": 1,
+      "materials": 4,
+      "physical": 14,
+      "chemical": 48,
+      "groups_physical": 8,
+      "groups_chemical": 8,
+      "both": 8
+    },
+    "10.1093/jb/mvag023": {
+      "groups": 12,
+      "studies": 1,
+      "materials": 2,
+      "physical": 12,
+      "chemical": 0,
+      "groups_physical": 12,
+      "groups_chemical": 0,
+      "both": 0
+    },
+    "10.1186/s40643-024-00796-y": {
+      "groups": 2,
+      "studies": 1,
+      "materials": 1,
+      "physical": 2,
+      "chemical": 0,
+      "groups_physical": 2,
+      "groups_chemical": 0,
+      "both": 0
+    },
+    "10.1371/journal.pone.0030295": {
+      "groups": 2,
+      "studies": 1,
+      "materials": 2,
+      "physical": 2,
+      "chemical": 20,
+      "groups_physical": 2,
+      "groups_chemical": 2,
+      "both": 2
+    },
+    "FDA-BLA-761072": {
+      "groups": 3,
+      "studies": 1,
+      "materials": 3,
+      "physical": 14,
+      "chemical": 0,
+      "groups_physical": 3,
+      "groups_chemical": 0,
+      "both": 0
+    },
+    "WO2021126657A1": {
+      "groups": 5,
+      "studies": 1,
+      "materials": 1,
+      "physical": 15,
+      "chemical": 15,
+      "groups_physical": 5,
+      "groups_chemical": 1,
+      "both": 1
+    }
+  }
+}

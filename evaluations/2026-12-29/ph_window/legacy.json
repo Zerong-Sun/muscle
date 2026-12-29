@@ -1,0 +1,189 @@
+{
+  "input_sha256": {
+    "outputs/alkali-mac-training/ephod-training/data/training.sqlite": "a8b3d7caef37c3c19af7038f94def160bb75e70af4d4c42510ab1b6a678b15f9",
+    "outputs/alkali-mac-training/optimization-v2/source-review/yan-igg1-ph85-sites/alkaline_deamidation_time_series.tsv": "29fc2c7764688b1e4a13b5657e44b57841fe90be66f9aeb6d206e9e48187cc18"
+  },
+  "all_rows": 3942,
+  "all_by_domain": {
+    "affinity": 690,
+    "charge": 21,
+    "chemical": 147,
+    "enzyme": 2991,
+    "functional": 4,
+    "physical": 27,
+    "reference_protein": 62
+  },
+  "old_eligible_by_domain": {
+    "affinity": 27,
+    "chemical": 2,
+    "enzyme": 87,
+    "physical": 2
+  },
+  "all_physical_or_chemical": 257,
+  "excluded_by_family": {
+    "A1_aspartic_protease": 1,
+    "C1_cysteine_protease": 1,
+    "GH5": 3,
+    "S1_serine_protease": 2,
+    "ribonuclease_A": 1,
+    "yeast_CRS1": 18
+  },
+  "non_enzyme_physical_or_chemical": {
+    "rows": 231,
+    "studies": 12,
+    "construct_ids": 74,
+    "study_construct_exposure_keys": 101,
+    "old_model_eligible": 4,
+    "by_study": {
+      "10.1002/pro.398": 7,
+      "10.1042/bj1890507": 2,
+      "10.1074/jbc.M305926200": 2,
+      "10.1080/19420862.2018.1478646": 74,
+      "10.1080/19420862.2018.1548233": 58,
+      "10.1080/19420862.2024.2341641": 10,
+      "10.1093/protein/2.8.571": 2,
+      "10.1371/journal.pone.0040410": 2,
+      "10.3390/ph18040579": 8,
+      "FDA-BLA-761072": 41,
+      "RUIZ2021_CH3": 22,
+      "US20260216297A1": 3
+    },
+    "by_endpoint": {
+      "C-global": 27,
+      "C-site": 145,
+      "P-assembly": 38,
+      "P-chain": 9,
+      "P-shape": 12
+    },
+    "by_family": {
+      "GFP": 2,
+      "insulin": 4,
+      "monellin": 2,
+      "ovalbumin": 9,
+      "serum_albumin": 1,
+      "therapeutic_IgG": 191,
+      "yeast_ZEO1": 22
+    },
+    "by_label": {
+      "interval": 22,
+      "left_censored": 1,
+      "point": 197,
+      "qualitative": 11
+    },
+    "by_sequence_status": {
+      "reference_only": 140,
+      "unknown": 84,
+      "verified_complete": 2,
+      "verified_reconstructed": 5
+    },
+    "by_readout_state": {
+      "after_buffer_exchange": 9,
+      "after_neutralization_no_storage": 1,
+      "after_neutralization_time_unspecified": 1,
+      "after_post_neutralization_storage": 1,
+      "at_alkaline_ph": 2,
+      "unknown": 217
+    },
+    "by_old_layer": {
+      "(missing)": 85,
+      "A": 4,
+      "B": 83,
+      "C": 48,
+      "D": 11
+    },
+    "by_numeric_ph": null
+  },
+  "point_with_ph_temp_and_positive_duration": {
+    "rows": 157,
+    "studies": 5,
+    "construct_ids": 63,
+    "study_construct_exposure_keys": 75,
+    "old_model_eligible": 1,
+    "by_study": {
+      "10.1002/pro.398": 7,
+      "10.1074/jbc.M305926200": 1,
+      "10.1080/19420862.2018.1478646": 60,
+      "10.1080/19420862.2018.1548233": 57,
+      "FDA-BLA-761072": 32
+    },
+    "by_endpoint": {
+      "C-global": 18,
+      "C-site": 117,
+      "P-assembly": 9,
+      "P-chain": 5,
+      "P-shape": 8
+    },
+    "by_family": {
+      "ovalbumin": 8,
+      "therapeutic_IgG": 149
+    },
+    "by_label": {
+      "point": 157
+    },
+    "by_sequence_status": {
+      "reference_only": 99,
+      "unknown": 57,
+      "verified_reconstructed": 1
+    },
+    "by_readout_state": {
+      "after_buffer_exchange": 8,
+      "unknown": 149
+    },
+    "by_old_layer": {
+      "(missing)": 57,
+      "A": 1,
+      "B": 52,
+      "C": 47
+    },
+    "by_numeric_ph": {
+      "8.0": 32,
+      "8.5": 117,
+      "10.0": 8
+    }
+  },
+  "timed_point_by_ph": {
+    "8.0": 32,
+    "8.5": 117,
+    "10.0": 8
+  },
+  "timed_point_by_task": {
+    "igg_chemical_delta_deamidation": 41,
+    "igg_chemical_delta_isomerization": 7,
+    "igg_chemical_delta_mass_unchanged_peptide_chromatographic_variant": 9,
+    "igg_ice_acidic_delta": 3,
+    "igg_ice_basic_delta": 3,
+    "igg_ice_cpb_acidic_delta": 3,
+    "igg_ice_cpb_basic_delta": 3,
+    "igg_ice_cpb_main_delta": 3,
+    "igg_ice_main_delta": 3,
+    "igg_nr_cge_fragment_delta": 3,
+    "igg_nr_cge_intact_delta": 2,
+    "igg_sec_hmms_delta": 3,
+    "igg_sec_lmms_delta": 3,
+    "igg_sec_monomer_delta": 3,
+    "igg_site_absolute_deamidated_fraction": 60,
+    "reference_thermal_transition_shift_after_alkali": 8
+  },
+  "yan_2018_overlap": {
+    "time_cells": 84,
+    "reported_treated": 60,
+    "unique_reported_controls": 14,
+    "in_frozen": 74,
+    "matched": 74,
+    "new_vs_frozen": 0,
+    "unmatched_frozen": 0
+  },
+  "supplemental_by_source": {
+    "../../optimization-v2/reference-catalog/public_residual_reference.csv": 26,
+    "../integrity/source-evidence/hewl_reference_observations.csv": 41,
+    "../integrity/source-evidence/proteina_2013_cleavage_sites.csv": 2
+  },
+  "supplemental_by_label": {
+    "figure_reading_interval": 18,
+    "interval": 26,
+    "qualitative": 2,
+    "reported_approximate": 7,
+    "reported_fit": 5,
+    "reported_mean": 11
+  }
+}

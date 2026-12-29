@@ -1,0 +1,41 @@
+{
+  "task": "E",
+  "status": "ready",
+  "as_of": "2026-12-29",
+  "files": [
+    "README.md",
+    "auxiliary_tasks.csv",
+    "camsol_local.csv",
+    "filter_counts.csv",
+    "overlap.csv",
+    "reference_sources.csv",
+    "source_matches.csv",
+    "sources.py",
+    "thermal_endpoints.csv",
+    "verified_public.json",
+    "verified_s4.json"
+  ],
+  "checks": [
+    "All 10 public input digests matched; DOCX CRC and 51 coordinates matched",
+    "5 separately scoped datasets; 175 candidates and 1198 ratios; overlap checked"
+  ],
+  "open_items": [
+    "No auxiliary data admitted as primary. Unknown homology and usage rights isolated."
+  ],
+  "local_only": [
+    "camsol_local.csv"
+  ],
+  "sha256": {
+    "README.md": "db4b626faba12a3896557fd59cdd1b7d94f828d2e6a00208a7908545c90aa898",
+    "auxiliary_tasks.csv": "4d9b7e5e6bf3dff16ff246af7d587a13ee35f447ddea4a443eaa708da7212c12",
+    "camsol_local.csv": "b7196c9925f1c05ed4c71dd667ecdc17cec3527e81132fbe1fd3c82fe0643b39",
+    "filter_counts.csv": "552841f3d7989a0efa507f96942c3b306f2e3715cd38817bd38633f00d5be609",
+    "overlap.csv": "3285b16cfe056fd6841393ed99034f7c1be3b66b4d9fdf0fd20410524f371fbd",
+    "reference_sources.csv": "2d9ed81e8fad77872a9eb3b44053ea7d38dc5383b80b85ef8e4a2b37178313f4",
+    "source_matches.csv": "8e10983a43c713bee401ec431627cbfb50b9406e760a2627374e99f0e58dd2c2",
+    "sources.py": "3965e04b06be787c9580f54eb4196e11854ecc172e49d6c5674c46bac22ecea4",
+    "thermal_endpoints.csv": "82186df34c12203d520b4672d3782d1c9dca8577612992f09753c71f5baacb6a",
+    "verified_public.json": "eecf8c0324cb46f7def5e2ab0ac1e5c9b53bdc1be14efbdf4768484b90e3fde0",
+    "verified_s4.json": "b7f88964629e774a1c02cf51d337fa1b43b0d58e5323d9c84b5b6891ee73ee34"
+  }
+}

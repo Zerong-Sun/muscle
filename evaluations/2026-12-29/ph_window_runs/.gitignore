@@ -1,0 +1,25 @@
+# Detailed source reviews are local. See artifacts.csv for digests.
+/A/examples.csv
+/A/exclusions.csv
+/A/registry.csv
+/A/support.csv
+/B/figure_readings.csv
+/B/figures.csv
+/B/recovery_pairs.csv
+/B/recovery_stages.csv
+/C/alkaline_readouts.csv
+/D/discrepancies.csv
+/D/extension.csv
+/D/panel_links.csv
+/D/return_review.csv
+/D/transcription.csv
+/E/camsol_local.csv
+/F/comparisons.csv
+/F/mixtures.csv
+/F/selected_cells.csv
+/G/case_results.csv
+/G/observed_windows.csv
+/G/time_forward.csv
+/H/split_manifest.csv
+/*/history/
+/history/

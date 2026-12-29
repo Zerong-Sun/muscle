@@ -1,0 +1,38 @@
+{
+  "task": "H",
+  "status": "ready",
+  "as_of": "2026-12-29",
+  "files": [
+    "README.md",
+    "check.py",
+    "checks.json",
+    "decision.md",
+    "identity.csv",
+    "leakage_checks.csv",
+    "protocol.md",
+    "sensitivity.csv",
+    "split_manifest.csv"
+  ],
+  "checks": [
+    "15 constructs / 27 headers / 17 references",
+    "Leak injection and transitive-link tests",
+    "All diagnostic predictions recalculated; no eligible independent transfer fold"
+  ],
+  "open_items": [
+    "No deployment risk bound. No independent identity-confirmed comparison of feature sets."
+  ],
+  "local_only": [
+    "split_manifest.csv"
+  ],
+  "sha256": {
+    "README.md": "922e8302be0a8d22198a9c3b25834dc95dd69806556702513a7193ce87fad145",
+    "check.py": "65d8f3bc6406131714af0b173a4410205a74e73887937ffa899109fa556fce7f",
+    "checks.json": "05f743fc578e75880b02e36bdd3100b70f6e0b01dac1e81de0f66952385a87db",
+    "decision.md": "bc0c0770a033cc82dfcadaf854b6020c1eb28c9c4b567c6445c518dc9bfb36a1",
+    "identity.csv": "58acee8fc31a0d7476f58c5a3061405e848e7cbe0257c616e8e206613873f594",
+    "leakage_checks.csv": "7058b38d28f5e2b4c23ec9ca643665f90fa9dd37b757095f663c5448e46bbfde",
+    "protocol.md": "a50eb3ec0fc24dd62b940b29bb613dbc040e85c4c93a2ac320a9320179eddf28",
+    "sensitivity.csv": "8ce22fa5adbe0f40f3aa7b15d6683a8cf6dd8ad73ad58a73d895e412416b1720",
+    "split_manifest.csv": "d36df6341aedf1478da46a3ed37420c334df31134f3eec3c7f4729d1d8f5acb1"
+  }
+}

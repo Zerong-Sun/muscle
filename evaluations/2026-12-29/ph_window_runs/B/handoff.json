@@ -1,0 +1,55 @@
+{
+  "task": "B",
+  "status": "ready",
+  "as_of": "2026-12-29",
+  "files": [
+    "README.md",
+    "albumin_data.csv",
+    "albumin_trajectories.csv",
+    "audit.json",
+    "build.py",
+    "extract_albumin.py",
+    "figure_readings.csv",
+    "figures.csv",
+    "recovery_pairs.csv",
+    "recovery_stages.csv",
+    "screening_log.csv"
+  ],
+  "checks": [
+    "6 个入口和 3 篇速率反例逐篇审查，337 行阶段记录，195 个复测或候选位置，57 个候选轨迹编号。",
+    "白蛋白归档按散列复算，4 种配置、10 个动态处理臂，7 条首末尺寸可比较。连续 pH 下无固定回调时钟。",
+    "Hong 图 1A、5A 共 10 组 25 次回调后图读值，另有 5 个参照。表 1 重复计数为 0。",
+    "11 个速率坐标只作类别核查。严格三联 0，固定回调定量表型三联 0，恢复比例 0。9 个比例边界测试均通过。",
+    "7 张 CSV 的行宽和校验值、来源编号、文档目录和本地链接均已核验，Ruff 检查通过。",
+    "本地图读依据含 60 条估值与 3 条定性记录。迁出脚本后原有 6 张 CSV 的 SHA-256 未变，缺少图读依据时拒绝不完整回放。"
+  ],
+  "open_items": [
+    "Skamris 仅能核实公开图注与部分出版商预览。18 个安排不能用作定量观测，需获授权原图或积分表核实。",
+    "未确认实际受测链、完全可比分装及适用噪声界。匿名材料的独立亲本总数待核实。",
+    "Kent 图点仅供内部核查，对外再利用前需单独核实许可。"
+  ],
+  "receivers": {
+    "D": "Hong 仅含图 1A、5A，表 1 归 D。",
+    "G": "按 status、quant_gaps、same_scale_dynamic 和 flag 区分连续 pH、回调后和排除项。",
+    "H": "按 study、trajectory_id 与 reference_id 追踪同臂及共享对照。"
+  },
+  "local_only": [
+    "figure_readings.csv",
+    "figures.csv",
+    "recovery_pairs.csv",
+    "recovery_stages.csv"
+  ],
+  "sha256": {
+    "README.md": "25dadf15a1e1d48e14c5e39e180d90652be448b5142893cc969c60998bb8982c",
+    "albumin_data.csv": "1b0ae21356c5f1c7d3f38766112c4f55e4f0a5e96f36bafacc07263fd9806258",
+    "albumin_trajectories.csv": "2fc7259bf4feb9ab254cfa469308dcb8d4faf32bb4a03300360cedefd99e077a",
+    "audit.json": "ca690528d85e1f325038f1f84be1ccd3f77f242173346baa99314ffae1d9b196",
+    "build.py": "1340f25cad39a8381d5e6d641be23062f1adab2a45933e8ae85f641c605fc241",
+    "extract_albumin.py": "7432c4c534224038949b991665ef87d71660bd29296b1139322698652e1b1140",
+    "figure_readings.csv": "5e639cebca0d47af3882339b38a21bd81b75e732246c7658e52d3b6de89f3326",
+    "figures.csv": "4d5a340f58369347a41796dc247112fb0e6774408d013ec656a0f69372cdf670",
+    "recovery_pairs.csv": "3e42df15af15fe969693ca87514a2613a3962a6a4d58cf4f37b531883dcbfffb",
+    "recovery_stages.csv": "11af2b610142b711e1ec428f1ef3c84273bbeef77e171fe957691cbfd11bd108",
+    "screening_log.csv": "c0ef192bf4e08ca28d563f59dc0f39ded6fb35e196e1cf4beb6365e6c2bc8ec2"
+  }
+}

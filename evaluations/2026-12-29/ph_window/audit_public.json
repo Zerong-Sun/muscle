@@ -1,0 +1,228 @@
+{
+  "inputs": {
+    "supplement": {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13339084.1/kuag016_supplemental_files.zip",
+      "sha256": "b1bb61a335d4c25489a6b692c0352261adb7741416eb06ad76b79cdb7f1502dd"
+    },
+    "uniprot": {
+      "source": "https://rest.uniprot.org/uniprotkb/stream?format=tsv&query=proteome%3AUP000000625+AND+reviewed%3Atrue&fields=accession,ec,cc_catalytic_activity,go_f,keyword",
+      "sha256": "55b6e6eba1e19e47fa144c68117def7f3db5af72ff2ad09e99def33138e0783d",
+      "release": "2026_04"
+    },
+    "catalytic": {
+      "source": "https://rest.uniprot.org/uniprotkb/stream?format=tsv&query=proteome%3AUP000000625+AND+reviewed%3Atrue+AND+go%3A0003824&fields=accession",
+      "sha256": "88b8d9ba4ca29423690c175750d19c2a9e33da9fd45d183d7b27c972f8b7478a",
+      "release": "2026_04"
+    },
+    "support": {
+      "source": "https://rest.uniprot.org/uniprotkb/stream?format=tsv&query=proteome%3AUP000000625+AND+reviewed%3Atrue+AND+%28go%3A0005198+OR+go%3A0005215+OR+go%3A0140110+OR+go%3A0098772%29&fields=accession",
+      "sha256": "316d0e807f8e08b261a286a7c5ed7997ee0c34af068e4549c703cf79f1be7dfb",
+      "release": "2026_04"
+    },
+    "k_uniprot": {
+      "source": "https://rest.uniprot.org/uniprotkb/stream?format=tsv&query=accession%3AP24821+AND+reviewed%3Atrue&fields=accession,ec,cc_catalytic_activity,go_f,keyword",
+      "sha256": "3cac5acfd624fd7dfa5d139202df98f0195ba1e68d104410969004dcf512b042",
+      "release": "2026_04"
+    },
+    "k_catalytic": {
+      "source": "https://rest.uniprot.org/uniprotkb/stream?format=tsv&query=accession%3AP24821+AND+reviewed%3Atrue+AND+go%3A0003824&fields=accession",
+      "sha256": "1f477034262e7554ac8406615dc5488953a910c5d8a230473903d634fb4b337f",
+      "release": "2026_04"
+    },
+    "k_support": {
+      "source": "https://rest.uniprot.org/uniprotkb/stream?format=tsv&query=accession%3AP24821+AND+reviewed%3Atrue+AND+%28go%3A0005198+OR+go%3A0005215+OR+go%3A0140110+OR+go%3A0098772%29&fields=accession",
+      "sha256": "fed58d547eabd844e8af34a3e2315a25a5280d4cb388e1fdb37312d7d829ecfd",
+      "release": "2026_04"
+    },
+    "aggregates": {
+      "source": "https://huggingface.co/datasets/cmartell/pH4_Aggregation/resolve/5ab3cb5dc7c1cfe4524f94351b64f7cb2fa5a2f8/dataset_pH4.csv",
+      "sha256": "4999dee32292520e72bb006854e943643e7a350777d3248a2d5a205ded916652"
+    },
+    "kpro": {
+      "source": "https://folding.biofold.org/k-pro/data/k-pro-db.tsv",
+      "sha256": "283c1399fb810394b89bab066f2fab7c86c7c3a7f4fc715b8c23412e2a372be3"
+    },
+    "structural_domain": {
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC2291451.1/PMC2291451.1.xml",
+      "sha256": "8bc94becc22a162b8e692c083bc12b0d8b613126589e77ffef292ebfa04a6da9"
+    }
+  },
+  "acid_lysate": {
+    "s3": 2390,
+    "s4": 1675,
+    "s4_unmatched": 0,
+    "all": {
+      "ids": 1675,
+      "nonreference_values": 11795,
+      "numeric_ph50": 1458,
+      "one_sided_ph50": 53,
+      "same_reference_ids": 1635,
+      "same_reference_nonreference_values": 11565,
+      "same_reference_values_gt_one": 2665,
+      "same_reference_full_grid": 724,
+      "same_reference_single_unique_peptide_ids": 303,
+      "same_reference_min_two_unique_peptides_ids": 1332,
+      "same_reference_min_two_unique_peptides_values": 9951,
+      "same_reference_single_crossing": 1002,
+      "same_reference_multiple_crossings": 328,
+      "same_reference_all_pass": 305,
+      "same_reference_counts": {
+        "pH 2.5": 1184,
+        "pH 2.8": 1146,
+        "pH 3.5": 998,
+        "pH 3.8": 993,
+        "pH 4.3": 1058,
+        "pH 5.2": 1498,
+        "pH 5.4": 1525,
+        "pH 5.8": 1575,
+        "pH 6.0": 1588
+      },
+      "same_reference_fits": {
+        "estimated": 1429,
+        "stable": 139,
+        "pH50 <5.2": 35,
+        "pH50 <5.4": 4,
+        "other": 17,
+        "pH50 <5.8": 4,
+        "pH50 <4.3": 5,
+        "acid enriched": 2
+      }
+    },
+    "s4_catalytic_annotation": 1051,
+    "no_catalytic_flags": {
+      "ids": 624,
+      "nonreference_values": 4450,
+      "numeric_ph50": 511,
+      "one_sided_ph50": 18,
+      "same_reference_ids": 610,
+      "same_reference_nonreference_values": 4356,
+      "same_reference_values_gt_one": 1243,
+      "same_reference_full_grid": 284,
+      "same_reference_single_unique_peptide_ids": 145,
+      "same_reference_min_two_unique_peptides_ids": 465,
+      "same_reference_min_two_unique_peptides_values": 3555,
+      "same_reference_single_crossing": 327,
+      "same_reference_all_pass": 134,
+      "same_reference_multiple_crossings": 149,
+      "same_reference_counts": {
+        "pH 2.5": 452,
+        "pH 2.8": 445,
+        "pH 3.5": 392,
+        "pH 3.8": 386,
+        "pH 4.3": 408,
+        "pH 5.2": 551,
+        "pH 5.4": 553,
+        "pH 5.8": 583,
+        "pH 6.0": 586
+      },
+      "same_reference_fits": {
+        "estimated": 502,
+        "stable": 81,
+        "other": 9,
+        "pH50 <5.2": 13,
+        "acid enriched": 2,
+        "pH50 <4.3": 2,
+        "pH50 <5.4": 1
+      }
+    },
+    "with_support": {
+      "ids": 232,
+      "nonreference_values": 1697,
+      "numeric_ph50": 181,
+      "one_sided_ph50": 3,
+      "same_reference_ids": 227,
+      "same_reference_nonreference_values": 1660,
+      "same_reference_values_gt_one": 496,
+      "same_reference_full_grid": 124,
+      "same_reference_single_unique_peptide_ids": 52,
+      "same_reference_min_two_unique_peptides_ids": 175,
+      "same_reference_min_two_unique_peptides_values": 1370,
+      "same_reference_single_crossing": 121,
+      "same_reference_all_pass": 58,
+      "same_reference_multiple_crossings": 48,
+      "same_reference_counts": {
+        "pH 2.5": 177,
+        "pH 2.8": 175,
+        "pH 3.5": 152,
+        "pH 3.8": 159,
+        "pH 4.3": 154,
+        "pH 5.2": 205,
+        "pH 5.4": 202,
+        "pH 5.8": 219,
+        "pH 6.0": 217
+      },
+      "same_reference_fits": {
+        "estimated": 179,
+        "stable": 39,
+        "pH50 <5.2": 3,
+        "other": 5,
+        "acid enriched": 1
+      }
+    },
+    "with_support_without_disputed_5_8": {
+      "ids": 232,
+      "nonreference_values": 1473,
+      "numeric_ph50": 181,
+      "one_sided_ph50": 3,
+      "same_reference_ids": 227,
+      "same_reference_nonreference_values": 1441,
+      "same_reference_values_gt_one": 427,
+      "same_reference_full_grid": 124,
+      "same_reference_single_unique_peptide_ids": 52,
+      "same_reference_min_two_unique_peptides_ids": 175,
+      "same_reference_min_two_unique_peptides_values": 1198,
+      "same_reference_single_crossing": 121,
+      "same_reference_all_pass": 60,
+      "same_reference_multiple_crossings": 46,
+      "same_reference_counts": {
+        "pH 2.5": 177,
+        "pH 2.8": 175,
+        "pH 3.5": 152,
+        "pH 3.8": 159,
+        "pH 4.3": 154,
+        "pH 5.2": 205,
+        "pH 5.4": 202,
+        "pH 6.0": 217
+      },
+      "same_reference_fits": {
+        "estimated": 179,
+        "stable": 39,
+        "pH50 <5.2": 3,
+        "other": 5,
+        "acid enriched": 1
+      }
+    }
+  },
+  "aggregation": {
+    "rows": 13853,
+    "distinct_ids": 13853,
+    "distinct_encodings": 13853,
+    "split": {
+      "train": 9774,
+      "test": 2800,
+      "valid": 1279
+    }
+  },
+  "kpro": {
+    "rows": 1529,
+    "alkaline_method_rows": 44,
+    "pH_column": {
+      "5.0": 44
+    },
+    "method": {
+      "alkaline unfolding (pH 12.4)": 44
+    },
+    "alkaline_numeric_kf": 44,
+    "alkaline_reversible": 44,
+    "alkaline_pmid": {
+      "10704314": 44
+    },
+    "alkaline_parent_count": 1,
+    "alkaline_parents_with_support": 1,
+    "distinct_construct_keys": 44
+  },
+  "CAfn2_Table2": {
+    "rows": 26,
+    "kf_values": 25
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "counts": {
+    "acid": {
+      "arms": 25,
+      "paired": 24,
+      "values": 49
+    },
+    "base": {
+      "arms": 15,
+      "paired": 14,
+      "values": 29
+    }
+  },
+  "flags": {
+    "reported": 33,
+    "delta_rounding": 4,
+    "above_100": 1,
+    "insufficient_recovery": 2
+  },
+  "example_yield_ge90_aggregate_le5": {
+    "PEM": [
+      3.5
+    ],
+    "DENO": [
+      3.4,
+      3.5
+    ]
+  },
+  "sha256": {
+    "outputs/properties/v6/documents/20261218/open/PMC12407640/PMC12407640.1.xml": "0a28649a5337ee745d033169035c88c40fd8c77859952dfac884bc3756a1c15d",
+    "outputs/properties/v6/documents/20261218/open/PMC12407640/KMAB_A_2553622_SM1024.txt": "ad57137ccc0cfb592ac006d79d105b9184d13091fc626c12220b2eb6437cc414",
+    "properties/sources/v7_form/ph_sec.csv": "7e1e7e51ca904d03079d8d9a208b7f335f467abc65943476e4c7dd8dd700b90e",
+    "PMC12736099": "e211fe883f2462c1a7a3775f23f4eb320174a51c3b655df555455d361378d05b"
+  }
+}

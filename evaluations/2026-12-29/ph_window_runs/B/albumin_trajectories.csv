@@ -1,0 +1,11 @@
+﻿trajectory_id,configuration,source_stock_id,first_id,last_id,source_file,si,stock_ph,stock_rg_nm,first_ph,first_clock_min,first_rg_nm,last_ph,last_clock_min,last_rg_nm,rows_including_commented,released_frames,comment_lines,flagged_not_commented,last_flag,last_minus_first_nm
+BfT5_NAA40mM,BfT5,B0031,B0035,B0051,SelectedData/BfT5_NAA40mM/Subtracted/BfT5_NAA40mM_SAXSanalysis.csv,Table S2; Fig S3,8.015,3.3942,2.1508,5.13,4.2371,5.555,264.43,3.3164,9,9,0,0,,-0.9207
+BfT5_NAA80mM,BfT5,B0031,B0053,B0069,SelectedData/BfT5_NAA80mM/Subtracted/BfT5_NAA80mM_SAXSanalysis.csv,Table S2; Fig S3,8.015,3.3942,1.6674,4.16,4.5667,5.44,244,3.3529,9,2,0,7,offline_ph_after_10min,
+HdT10_NAA40mM,HdT10,B0032,B0071,B0087,SelectedData/HdT10_NAA40mM/Subtracted/HdT10_NAA40mM_SAXSanalysis.csv,Table S2; Fig S3,8.1081,3.4483,2.1196,4.09,4.4248,5.4441,31.22,3.3796,9,8,0,1,,-1.0452
+HdT10_NAA60mM,HdT10,B0032,B0089,B0105,SelectedData/HdT10_NAA60mM/Subtracted/HdT10_NAA60mM_SAXSanalysis.csv,Table S2; Fig S3,8.1081,3.4483,1.8422,4.28,4.4926,5.5178,194.16,3.3237,9,9,0,0,,-1.1689
+HdT5_NAA20mM,HdT5,B0033,B0107,B0125,SelectedData/HdT5_NAA20mM/Subtracted/HdT5_NAA20mM_SAXSanalysis.csv,Table S2; Fig S3,8.0206,3.4377,2.886,4.84,3.9804,5.4631,35.63,3.3794,10,10,0,0,,-0.601
+HdT5_NAA40mM,HdT5,B0033,B0127,B0147,SelectedData/HdT5_NAA40mM/Subtracted/HdT5_NAA40mM_SAXSanalysis.csv,Table S2; Fig S3,8.0206,3.4377,2.1227,5.04,4.4427,5.801,598.78,3.317,11,11,0,0,,-1.1257
+HdT5_NAA50mM,HdT5,B0033,B0149,B0165,SelectedData/HdT5_NAA50mM/Subtracted/HdT5_NAA50mM_SAXSanalysis.csv,Table S2; Fig 4a-c,8.0206,3.4377,1.9133,4.08,4.5149,5.1007,31.08,3.4032,9,9,0,0,,-1.1117
+HdT5_NAA80mM,HdT5,B0033,B0167,B0179,SelectedData/HdT5_NAA80mM/Subtracted/HdT5_NAA80mM_SAXSanalysis.csv,Table S2; Fig S3,8.0206,3.4377,1.6646,4.12,4.525,5.61,411.15,3.2901,8,2,1,5,offline_ph_after_10min,
+HfT5_NAA40mM,HfT5,B0034,B0181,B0197,SelectedData/HfT5_NAA40mM/Subtracted/HfT5_NAA40mM_SAXSanalysis.csv,Table S2; Fig S3,8.0294,3.0842,2.073,4.15,4.0852,5.654,352.12,3.019,9,9,0,0,,-1.0662
+HfT5_NAA80mM,HfT5,B0034,B0199,B0215,SelectedData/HfT5_NAA80mM/Subtracted/HfT5_NAA80mM_SAXSanalysis.csv,Table S2; Fig S3,8.0294,3.0842,1.676,4.16,4.2757,5.374,331.66,2.9975,9,2,0,7,offline_ph_after_10min,
