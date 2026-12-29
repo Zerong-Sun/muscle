@@ -2,6 +2,8 @@
 
 2026 年 12 月 29 日（UTC+8）。面向显式水、全原子经典 MD 数据库。V12 在 Villin 上比原生 OpenMM 单精度少用 [14.40% 的 10 ps 进程时间](v12/timing.csv)，比自研 V11 降低 [85.58% 的 1 ns 平均绝对漂移](../gpu/diagnosis/results/v12/means.csv)。两项基线不同。**没有证据表明它是最快、最准或最适合批量生产的引擎。** 建议先用成熟引擎产出小批可验收数据，V12 在同一批输入上并行对照。
 
+[D1 条件构象生成](frontier/d1/README.md)已完成独立留出与盲测。新接触误差升高，暂停扩库。[新增预算收益](frontier/d1/v2/transfer/README.md#budget)
+
 本次对[既有 GPU 数据](../gpu/diagnosis/PRECISION.md)重新分析，并在 OpenMM Reference 上用九帧归档坐标做了静电与坐标量化试验。关键发现是同一套粒子网格 Ewald（PME）参数会掩盖共同误差，低精度坐标还可能让力标签失配。另在 M2 Pro 上新增 36 次正式 GPU 短测和 3 次预热，未新增长轨迹。下文的外部倍数均为原作者报告，不能移作本项目收益。
 
 [1 已证实的优势](#evidence) · [2 同行对标](#frontier) · [3 数学与实测](#math) · [4 数据质量](#labels) · [5 建库与成本](#scale) · [6 实验顺序](#plan) · [7 复核与来源](#sources)
