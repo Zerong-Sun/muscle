@@ -1,0 +1,14 @@
+{
+  "id": "2026-12-29_B2_001", "split": "development", "temperature_K": 320,
+  "domains": ["1ha8A00", "1kloA01", "1kwgA03", "1e8rA00", "1gcyA02"],
+  "seeds": [22001, 22002], "pools": ["cross", "mixed"], "size": 64,
+  "policies": {"8R": [8,0], "8E": [0,8], "6R2E": [6,2], "4R4E": [4,4], "4R": [4,0], "3R1E": [3,1]},
+  "steps_total": 800, "sample_stride": 20, "dt_ps": 0.002, "frames_per_slot": 5,
+  "contact_nm": 0.8, "exclude_end": 3, "separation": 4, "margin_nm": 0.03,
+  "min_contact_group": 2, "min_distinct_sites": 4, "tail_frames": 3, "max_rg_change": 0.12,
+  "min_large_ca_nm": 0.30, "max_heavy_compression_nm": 0.05,
+  "budget": "Shortest complete policy time per pool, domain and seed. Consume in rank order. Also report 800 steps.",
+  "primary": "Same signed internal contact changes past both margins, on the same candidate at placement and at every tail sample. Never a state label.",
+  "secondary": "Frozen shortlist scored on historical gaps and four ensemble errors, separate protocols.",
+  "stop": "Do not promote displacement alone, or any short survival, to an independently verified second state."
+}

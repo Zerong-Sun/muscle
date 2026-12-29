@@ -5,3 +5,5 @@ a1/v1/results/**/answers.fernet -filter -diff -merge -text
 # PDB columns are fixed width. Preserve padding and checksums.
 generation/villin_four_19001.pdb -text whitespace=-blank-at-eol
 internal/data/*.pdb -text whitespace=-blank-at-eol
+# Five fixed reference arrays for offline B2 scoring.
+internal/data/*.npz -filter -diff -merge -text
