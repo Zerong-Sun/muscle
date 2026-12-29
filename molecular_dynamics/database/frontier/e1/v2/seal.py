@@ -9,7 +9,7 @@ from batch import NAMES, digest, jobs
 
 import pack as legacy
 
-FORMAL = ("X01", "N02", "F01", "K02", "Y02", "X02", "X03", "X04", "R01")
+FORMAL = ("X01", "N02", "F01", "K02", "K03", "Y02", "X02", "X03", "X04", "R01")
 PHYSICS = ("L01", "L02")
 PRODUCTION = ("F01", "R01", "X01", "X02", "X03", "X04")
 
@@ -17,6 +17,16 @@ PRODUCTION = ("F01", "R01", "X01", "X02", "X03", "X04")
 def pack(src, root):
     stage = src.name
     dest = root / stage
+    if stage == "K03":
+        dest.mkdir(parents=True)
+        with ZipFile(dest / "raw.zip", "x", compression=ZIP_DEFLATED) as z:
+            files = ["load.jsonl", "plan.json", "process.jsonl"]
+            files += [
+                f"{i:03d}/{f}" for i in range(8) for f in ("record.json", "ca.npz", "log.txt")
+            ]
+            for file in files:
+                z.write(src / file, file)
+        return
     if stage in ("X01", *PHYSICS):
         legacy.pack(src, dest)
         if stage in PHYSICS:
@@ -62,7 +72,7 @@ def pack(src, root):
 
 if __name__ == "__main__":
     source, root = [Path(p).resolve() for p in sys.argv[1:3]]
-    for stage in sys.argv[3:] or (*PRODUCTION, *PHYSICS):
+    for stage in sys.argv[3:] or (*PRODUCTION, *PHYSICS, "K03"):
         if stage == "exclusive":
             dest = root / stage
             dest.mkdir(parents=True)

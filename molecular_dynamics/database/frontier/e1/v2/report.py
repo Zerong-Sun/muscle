@@ -394,6 +394,9 @@ def full():
             **r.score(r.VILLIN, np.concatenate(frames), ref, ref["villin_refs"]),
         )
     )
+    import persistence
+
+    persistence.audit(table, ref)
     validate_repeats(table)
     deltas(table)
     thermal(table)

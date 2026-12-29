@@ -27,3 +27,4 @@ run_case K02 "$W/sweep/run.py" timed "$T/K02" --build "$sweep" --thermal "$therm
 for stage in X02 X03 X04 R01; do
     run_case "$stage" "$W/batch.py" "$stage" "$T/$stage" "$thermal" "$build" "$T/F01"
 done
+run_case K03 "$W/sustained.py" "$T/K03" "$T/K02" "$sweep" "$thermal"
