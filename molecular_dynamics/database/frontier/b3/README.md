@@ -22,7 +22,7 @@
 
 [主生成器](v4/shear/generator.py)把候选分配到两个主要运动方向的四种正负组合，加入较弱的协同运动和独立扭转。h02 直接组从 0/6 提高到 2/6，混合组仍为 0/6。种子 [31902](v4/results/2026-12-30/combined/domains-shear-h02_31902_direct-17.pdb) 和 [31906](v4/results/2026-12-30/combined/domains-shear-h02_31906_direct-25.pdb) 的两条路径均从提名半径外出发，起点均未匹配 B。后一种子的 64 个原始候选也都未匹配。
 
-两次确认各有 12 帧达到每帧至少 3 对接触变化的要求。各段末三帧中，与 B 同向且持续变化的只有 1–2 对，B 共改变 13 对。原条件下的接触数量得以保持，完整接触网络仍未恢复。[逐帧证据和结构快照说明](v4/RECORD.md#h02)
+两次确认各有 12 帧达到每帧至少 3 对接触变化的要求。各段末三帧中，与 B 同向且持续变化的只有 1–2 对，B 共改变 13 对。原条件下的接触数量得以保持，完整接触网络仍未恢复。[补充审计](v4/audit/EXTRA.md#contacts)进一步发现，贯穿全部 12 帧的变化各只有 1 对，均已出现在两个起点。仅 31902 的这一对与 B 一致。[逐帧证据和结构快照说明](v4/RECORD.md#h02)
 
 [候选间距复核](v4/RECORD.md#diversity)显示，29 道开发题的 1,392 个入选点中，0.10 nm 内有近邻的从 144 个降至 0 个。新题两版均为 0/720。主版在 a05 告警中涉及 22 对不同起点，每对间距都超过 0.10 nm。只控制起点间距仍不足以避免误报。[告警配对](v4/results/2026-12-30/alerts.csv)
 
@@ -34,7 +34,7 @@
 <a id="files"></a>
 ## 原始记录和历史版本
 
-[研究过程和复算](v4/RECORD.md) · [冻结协议](v4/protocol.json) · [旧题复盘](v4/diagnosis/README.md) · [逐次发现与删失](v4/results/2026-12-30/combined/discoveries.csv) · [按步数与核秒比较](v4/results/2026-12-30/combined/budget.csv) · [3,810 次重判日志](v4/results/2026-12-30/release-replay.log) · [v4 文件清单](v4/SHA256SUMS) · [总计划 B3](../../../../prd/dynamic_protein_generation.md#b3)
+[研究过程和复算](v4/RECORD.md) · [冻结协议](v4/protocol.json) · [旧题复盘](v4/diagnosis/README.md) · [逐次发现与删失](v4/results/2026-12-30/combined/discoveries.csv) · [按步数与核秒比较](v4/results/2026-12-30/combined/budget.csv) · [3,810 次重判日志](v4/results/2026-12-30/release-replay.log) · [v4 文件清单](v4/SHA256SUMS) · [补充审计前的原件](archive/2026-12-30-v4/) · [总计划 B3](../../../../prd/dynamic_protein_generation.md#b3)
 
 [v3 原结论](README-v3.md) · [v2 原结论](README-v2.md) · [v1 原结论](archive/2026-12-29-v1.md) · [v3 原校验单](archive/RELEASE-2026-12-30-v3.sha256) · [v3 历史入口校验单](RELEASE-2026-12-30-v3.sha256)
 
