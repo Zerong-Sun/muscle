@@ -15,7 +15,7 @@ from batch import buckets
 
 class Replay(unittest.TestCase):
     def test_same_work_and_reverse(self):
-        for stage in ("X02", "X03", "X04"):
+        for stage in ("X02", "X03", "X04", "X05"):
             plan = list(r.jobs(stage))
             cfg = r.CONFIG[stage]
             for eng in cfg.get("engines", ["stock"]):
@@ -45,7 +45,7 @@ class Replay(unittest.TestCase):
 
     def test_separate_random_streams(self):
         streams = set()
-        for stage in ("R01", "X02", "X03"):
+        for stage in ("R01", "X02", "X03", "X05"):
             current = [
                 seed
                 for job in r.jobs(stage)

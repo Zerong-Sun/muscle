@@ -7,6 +7,7 @@ import io
 import json
 import math
 import shutil
+from datetime import datetime
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
@@ -195,11 +196,16 @@ def audit(base, source=None):
     if base.name == "Y02":
         guard = source.parent / "exclusive/Y02.jsonl" if source else base / "exclusive.jsonl"
         watch = read_lines(guard)
+        ledger = read_lines((source or base) / "process.jsonl")
         require(
             watch[0]["phase"] == "before"
             and watch[-1]["phase"] == "end"
             and watch[-1]["rc"] == 0
             and not watch[-1]["overlap"]
+            and datetime.fromisoformat(watch[0]["time"])
+            <= datetime.fromisoformat(ledger[0]["start"])
+            and datetime.fromisoformat(watch[-1]["time"])
+            >= datetime.fromisoformat(ledger[-1]["stop"])
             and all(r["foreign"] == 0 for r in watch[:-1])
             and any(r["own"] > 0 for r in watch[:-1]),
             "unverified GPU exclusivity",
@@ -235,6 +241,34 @@ def audit(base, source=None):
     require((base / "SHA256SUMS").read_text() == hashes, base)
 
 
+def compare():
+    for arm in ENGINES:
+        for role in ROLES:
+            trial = f"{arm}_{role}"
+            a, b = [
+                json.loads((ROOT / y / trial / "samples.json").read_text())["rows"]
+                for y in ("Y01", "Y02")
+            ]
+            for x, y in zip(a, b, strict=True):
+                require(x["x"] == y["x"] and x["kinetic"] == y["kinetic"], trial)
+        for stage in ("Y01", "Y02"):
+            folder = ROOT / stage / f"{arm}_trace"
+            with (folder / "calls.csv").open() as stream:
+                records = list(csv.DictReader(stream))
+            require(all(r["main"] == "1" for r in records), (stage, arm, "thread"))
+            waits = []
+            for sample in json.loads((folder / "samples.json").read_text())["rows"]:
+                start, stop = sample["times_ns"][:2]
+                entries = [
+                    (int(r["start_ns"]), int(r["stop_ns"]))
+                    for r in records
+                    if r["op"] == "wait" and start <= int(r["start_ns"]) < stop
+                ]
+                require(len(entries) == 50, (stage, arm, "event count"))
+                waits.append(union_ns(entries) / 1e6)
+            print(f"{stage} {arm}: 50-step waits {min(waits):.2f} to {max(waits):.2f} ms")
+
+
 if __name__ == "__main__":
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("--archive", choices=("Y01", "Y02"))
@@ -245,6 +279,6 @@ if __name__ == "__main__":
     if args.archive:
         audit(ROOT / args.archive, args.source)
     else:
-        require((ROOT / "Y01").is_dir(), "missing Y01")
-        for folder in sorted(ROOT.glob("Y[0-9][0-9]")):
-            audit(folder)
+        for name in ("Y01", "Y02"):
+            audit(ROOT / name)
+        compare()

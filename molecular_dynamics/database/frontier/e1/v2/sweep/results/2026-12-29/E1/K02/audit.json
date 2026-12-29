@@ -1,0 +1,20 @@
+{
+  "captured": "2026-12-29T23:58:00.547+08:00",
+  "monitor_sha256": "f617806eb1430346c1bc535adf641f6c803fd1d96627ee0e2360525d3c7dffd4",
+  "monitor_n": 202,
+  "amber99sb_at_pack": {
+    "forcefield.itp": "e1f59ec06c5686edb90d7fc9df96e3b583eb6aea4dccbd356e18bc8a3d5c5787",
+    "ffnonbonded.itp": "4c712502e6bd0d96b4aa5400b63f9d24c3768c805850df7f1065807aa0d9c5ce",
+    "ffbonded.itp": "af5c281e75c6e0ac61ff416ac44e0a1615f472447876764066025178f9170c01",
+    "ions.itp": "d6cbb4aeb3389fd15c981bdbff335c32ccbfe887ef004e0b7119d6da813cb098",
+    "tip3p.itp": "c3eeb41bd1840248b0da6070e40bc8229a94d253830a1f392542f329d1ff386b"
+  },
+  "sources": {
+    "database/frontier/e1/v2/sweep/archive.py": "3194471a93a5b8d7d1656474a6f7467b64d871ec30a81d865f32f8d4c00595b8",
+    "database/frontier/e1/v2/sweep/bounds.py": "06423f823fb03d14780914e4264e01fb49ee8d7ad93254acb56716b9f07e2a16",
+    "database/frontier/e1/v1/metrics.py": "0c42b8d6ead976da79810acfbb75e2275f261167da5ff07cdce31d71a2dcd3d4",
+    "database/frontier/e1/v1/results/2026-12-29/E1/reference.npz": "eeee9109f0c48cd8cadcd2fb8e61647a805f095e61ef8406f042324ece23a5dd",
+    "database/frontier/e1/v1/build/gpu/si4/si4.cl": "dd0372a20ebb3a710063b417c6689ae2a6155a428c48f6a7967d5c211163c14f",
+    "database/frontier/e1/v1/build/mesh/sites.json": "075d0040659e8ddc885e765959896509a61c0f3f2300f128c71613c1a4ac893e"
+  }
+}

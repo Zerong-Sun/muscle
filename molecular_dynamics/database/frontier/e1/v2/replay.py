@@ -26,6 +26,9 @@ def fingerprint(arr):
 
 def validate_stage(z, stage):
     plan = json.loads(z.read("plan.json"))
+    if stage == "X05":
+        extra = json.loads(z.read("extension.json"))
+        assert extra == dict(config=CONFIG["X05"], source=digest(ROOT / "x05.py"))
     if stage == "X01":
         assert plan["stage"] == "S06" and plan["jobs"] == list(extended.jobs())
         assert plan["config"] == extended.CFG
@@ -237,7 +240,7 @@ def judge(stage, groups, ref, matched, table):
         trials = sorted(trials, key=lambda v: v[0]["seed"])
         xyz = np.concatenate([ca for _, ca, _ in trials])
         refs = {"historical": ref[n + "_refs"]}
-        if stage == "X03":
+        if stage in ("X03", "X05"):
             refs["matched"] = matched[n]
         for label, reference in refs.items():
             anchor = dict(
@@ -251,7 +254,7 @@ def judge(stage, groups, ref, matched, table):
             )
             info = score(n, xyz, ref, reference)
             table["quality"].append(dict(**anchor, frames=len(xyz), **info))
-            if stage == "X03":
+            if stage in ("X03", "X05"):
                 for r, ca, _ in trials:
                     table["single"].append(
                         dict(**anchor, seed=r["seed"], **score(n, ca, ref, reference))
@@ -362,14 +365,14 @@ def long(stage, ref, table):
     return selected
 
 
-def acceptance(arm):
+def acceptance(arm, stage):
     ref = load_refs()
     table = defaultdict(list)
     matched = read_refs(collect("R01", ref, table))
-    groups = collect("X03", ref, table, arm)
-    judge("X03", groups, ref, matched, table)
+    groups = collect(stage, ref, table, arm)
+    judge(stage, groups, ref, matched, table)
     print(json.dumps(table["quality"], sort_keys=True, allow_nan=False))
 
 
 if __name__ == "__main__":
-    acceptance(sys.argv[1])
+    acceptance(*sys.argv[1:])

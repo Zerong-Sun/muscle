@@ -6,12 +6,13 @@ from pathlib import Path
 from zipfile import ZIP_DEFLATED, ZipFile
 
 from batch import NAMES, digest, jobs
+from x05 import CFG as X05
 
 import pack as legacy
 
-FORMAL = ("X01", "N02", "F01", "K02", "K03", "Y02", "X02", "X03", "X04", "R01")
+FORMAL = ("X01", "N02", "F01", "K02", "K03", "Y02", "X02", "X03", "X04", "X05", "R01")
 PHYSICS = ("L01", "L02")
-PRODUCTION = ("F01", "R01", "X01", "X02", "X03", "X04")
+PRODUCTION = ("F01", "R01", "X01", "X02", "X03", "X04", "X05")
 
 
 def pack(src, root):
@@ -51,6 +52,9 @@ def pack(src, root):
 
         for f in ("plan.json", "process.jsonl", "load.jsonl"):
             add(src / f, f)
+        if stage == "X05":
+            assert json.loads((src / "extension.json").read_text())["config"] == X05
+            add(src / "extension.json", "extension.json")
         for name in NAMES if stage == "F01" else ():
             add(src / (name + ".npz"), name + ".npz")
         for i, (job, row) in enumerate(zip(plan["jobs"], ledger, strict=True)):

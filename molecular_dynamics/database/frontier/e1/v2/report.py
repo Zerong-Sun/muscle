@@ -44,15 +44,15 @@ def resample(family, nblocks, seed=SEED):
     return apply
 
 
-def deltas(table):
+def deltas(table, stage):
     for label in ("historical", "matched"):
 
         def values(mode, key, label=label):
-            rows = select(table["quality"], stage="X03", reference=label, mode=mode)
+            rows = select(table["quality"], stage=stage, reference=label, mode=mode)
             d = {(x["domain"], x["block"]): x[key] for x in rows}
             return np.array([[d[n, b] for b in (1, 2)] for n in r.NAMES])
 
-        for arm in ("topology", "async"):
+        for arm in r.CONFIG[stage]["arms"][1:]:
             for key in r.PRIMARY:
                 x = values(arm, key) - values("cold", key)
                 for family in (False, True):
@@ -62,6 +62,7 @@ def deltas(table):
                     avg = float(np.mean([np.mean(x[ids == k]) for k in set(ids)]))
                     table["noninferiority"].append(
                         dict(
+                            stage=stage,
                             reference=label,
                             mode=arm,
                             metric=key,
@@ -99,8 +100,11 @@ def pairs(table):
         ("X03", "topology", "cold"),
         ("X03", "async", "cold"),
         ("X03", "async", "topology"),
+        ("X05", "async", "cold"),
+        ("X05", "parallel", "cold"),
+        ("X05", "parallel", "async"),
     ]:
-        units = buckets("bucket") if mode == "async" else [[n] for n in r.NAMES]
+        units = buckets("bucket") if mode in ("async", "parallel") else [[n] for n in r.NAMES]
         blocks = [1] if stage == "X01" else [1, 2]
 
         def wall(key, stage=stage, units=units, blocks=blocks):
@@ -172,28 +176,29 @@ def pairs(table):
             )
 
 
-def score_cost(table):
-    folder = r.RAW / "A01"
+def score_cost(table, stage):
+    folder = r.RAW / ("A01" if stage == "X03" else "A02")
     ledger = list(map(json.loads, (folder / "process.jsonl").read_text().splitlines()))
-    assert [v["arm"] for v in ledger] == ["cold", "topology", "async", "async", "topology", "cold"]
+    order = r.CONFIG[stage]["arms"]
+    assert [v["arm"] for v in ledger] == order + order[::-1]
     for i, v in enumerate(ledger):
         rows = json.loads((folder / f"{i}.json").read_text())
         assert v["slot"] == i and v["rc"] == 0 and v["wall_s"] > 0
-        expected = select(table["quality"], stage="X03", mode=v["arm"])
+        expected = select(table["quality"], stage=stage, mode=v["arm"])
         check(rows, expected)
     return {
         arm: {k: median(v[k] for v in select(ledger, arm=arm)) for k in ("wall_s", "cpu_s")}
-        for arm in r.CONFIG["X03"]["arms"]
+        for arm in r.CONFIG[stage]["arms"]
     }
 
 
 def summarize(table):
-    acc = score_cost(table)
+    acc = {k: score_cost(table, k) for k in ("X03", "X05")}
     profile = table["profile"]
     prep = select(profile, stage="F01")
     with r.ZipFile(r.LEGACY / "S03/raw.zip") as z:
         old = r.lines(z, "freeze.jsonl")
-    for stage in ("X01", "X02", "X03", "X04"):
+    for stage in ("X01", "X02", "X03", "X04", "X05"):
         stages = select(profile, stage=stage)
         for engine, mode in sorted(set((row["engine"], row["mode"]) for row in stages)):
             trials = select(stages, engine=engine, mode=mode)
@@ -202,7 +207,7 @@ def summarize(table):
             first = select(trials, block=1)
             second = select(trials, block=2)
             isolates = select(table["isolation"], stage=stage, engine=engine, mode=mode)
-            verify = acc[mode] if stage == "X03" else {}
+            verify = acc[stage][mode] if stage in acc else {}
             count = sum(d["replicas"] for d in trials)
             row = dict(
                 stage=stage,
@@ -231,7 +236,7 @@ def summarize(table):
                 max_dK_kJ_mol=max((d["max_dK_kJ_mol"] for d in isolates), default=""),
             )
             table["costs"].append(row)
-            for label in ("historical", "matched") if stage == "X03" else ("historical",):
+            for label in ("historical", "matched") if stage in acc else ("historical",):
                 assessed = select(
                     table["quality"], stage=stage, engine=engine, mode=mode, reference=label
                 )
@@ -298,6 +303,9 @@ def thermal(table):
             ("X03", "cold"),
             ("X03", "topology"),
             ("X03", "async"),
+            ("X05", "cold"),
+            ("X05", "async"),
+            ("X05", "parallel"),
         ):
             group = select(table["replicas"], domain=n, stage=stage, mode=mode)
             assert len(group) == 4 and len({g["rng"] for g in group}) == 4
@@ -398,7 +406,8 @@ def full():
 
     persistence.audit(table, ref)
     validate_repeats(table)
-    deltas(table)
+    deltas(table, "X03")
+    deltas(table, "X05")
     thermal(table)
     pairs(table)
     summarize(table)
