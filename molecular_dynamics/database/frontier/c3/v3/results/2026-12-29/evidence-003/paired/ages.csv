@@ -1,0 +1,7 @@
+group,age,total,evaluated,unsupported,offered,released,local_failure_on_offered,global_only_loss
+memory_weak/n1536,1,576,576,0,0,0,0,0
+memory_weak/n1536,3,576,576,0,0,0,0,0
+memory_weak/n1536,8,576,576,340,0,0,0,0
+memory_weak/n6144,1,576,576,0,576,576,0,0
+memory_weak/n6144,3,576,576,0,571,569,2,0
+memory_weak/n6144,8,576,576,65,508,506,2,0

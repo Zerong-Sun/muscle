@@ -1,0 +1,13 @@
+system,model,decision,checks,failed,default
+double,ctmc,joint,10,,True
+double,semi,joint,9,,False
+double,history,joint,9,,False
+double,fast,exit_only,10,survival|tail|joint|lag_tv|mfpt_log|coverage_error,False
+triple,ctmc,abstain,11,exit_tv|survival|tail|joint|corr|lag_tv|mfpt_log|ck_tv|coverage_error,False
+triple,semi,joint,10,,True
+triple,history,joint,10,,False
+triple,fast,abstain,11,exit_tv|survival|tail|joint|corr|lag_tv|mfpt_log|ck_tv|coverage_error,False
+memory,ctmc,abstain,11,exit_tv|history_gap|survival|tail|joint|corr|lag_tv|mfpt_log|coverage_error,False
+memory,semi,abstain,10,exit_tv|history_gap|survival|tail|joint|corr|lag_tv|mfpt_log|coverage_error,False
+memory,history,joint,10,,True
+memory,fast,abstain,11,exit_tv|history_gap|survival|tail|joint|corr|lag_tv|mfpt_log|coverage_error,False

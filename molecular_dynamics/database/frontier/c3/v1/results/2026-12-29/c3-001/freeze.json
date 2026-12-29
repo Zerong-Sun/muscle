@@ -1,0 +1,24 @@
+{
+  "files": {
+    "double_frozen.npz": "30ab4d3cda15067be7c3e4ff72c12bde77584dd8460401c26e159416040472da",
+    "double_train.npz": "ca2cdd68d00ba73a9795fe15dede63dea3a9dcbbecc71df395d413210e088da0",
+    "environment.json": "d5edf54346fce7b3c7f27f872d018a17316db10fbaf4a64acd1d16a36be01209",
+    "memory_frozen.npz": "45a983e7fa73521cc3f61429b18b81a8de260f22e03b212f3309f76e54ba1f98",
+    "memory_train.npz": "79961d20e68965a4aa5702d5d6d4bd5a3bbe25df7647f9689e78c73d95c8ade9",
+    "protocol.json": "74d2d201d30dcf870cf1e11122ae25ff295c378647c54a2843e1a41b76ff4cf0",
+    "triple_frozen.npz": "554f9f7dc5121f8f2579eadcbf2e5f840630fe05c03479a9779896f8a6379c9e",
+    "triple_train.npz": "3ca07d0d6bc5b952d6f4411b3fd2814ef91d3a57647942edad279fe59006b9a3"
+  },
+  "code": {
+    "PROTOCOL.md": "8e5919a89ba7144855285018676c2069d535c58a27a2dc58a2c5475de5c17b8f",
+    "benchmark.py": "41f5396798dda66338b704d094cd3b08687a8b005365186737589e61c6d799cb",
+    "develop.py": "3d524616e1758ec3046b43e88bd7552a253ae3d171a766cdc4673a760dd2967a",
+    "freeze.py": "999011c10ee0063cc0e83766a3704cfceb3724e2ac4845ec1e7fca7fc887be1b",
+    "kernel.py": "b962de24132e301c916f40a15d7be76acbf807ee3c32594b7eca893968e485d6",
+    "predict.py": "6b88bba58e2030c5bab1eef626b6b9ece4086287b66a908cf3a8e14e5bb68854",
+    "protocol.py": "2df4bd762442aa68b06c146ffad43bc6f888957bc08d6f65224ca4960c2bd62b",
+    "samples.py": "f299674904f90571bf7ba028c08e247bf2462abe03be20b286867f426835a8ba",
+    "score.py": "8167781ff3395b9598f7bc4b0f6bac5fda346e6849f94eaa063c25ba7f01a1e6",
+    "storage.py": "dc825803df40c6b930d8540e2043ffaeb0a581b0f4d285bb773271a649c69d2f"
+  }
+}

@@ -295,7 +295,11 @@ $$
 <a id="c3"></a>
 ### C3　实现可拒绝预测的事件驱动模拟器
 
-**2026-12-29，C3 v1 已完成合成验收。** 三组各 24 次独立重复（工作区文件）中，双阱用指数等待、普通三阱用分段等待、带记忆三阱加入口历史，分别通过全部适用检查。带记忆三阱中，保留历史使最差出口总变差的单侧 95% 同时上界从 0.359 降至 0.041。双阱速率故意加倍时只报出口。交接检查（工作区文件）中，B1 原定的 25 个条件均未确认分态，B3 首批 r01 的 297 条候选复验均无有效时间标签。kernel.json（工作区文件） · 留出等待曲线（工作区文件） · 逐项区间（工作区文件） · 过程、失败与复算（工作区文件）
+**2026-12-29，C3 v3 完成逐次盲测，计时仍限合成过程。** [主试验](../molecular_dynamics/database/frontier/c3/README.md)隐藏分段点和是否需要入口历史。普通三阱每入口 384 条时，两种变化强度各 24 次均通过。带记忆弱变化组的出口与等待关联失准，在[新抽的 24 对复验](../molecular_dynamics/database/frontier/c3/v3/DOSE.md)中，把每入口记录从 1,536 增至 6,144 条，相关系数误差上界从 0.1584 降至 0.0604，新入态获准计时从 0 次增至 24 次。已停留 8 个合成单位时，仅 506/576 个组合允许续推。样本量结论限本试验。[主试验参数](../molecular_dynamics/database/frontier/c3/v3/results/2026-12-29/c3-003/kernel.json) · [留出等待曲线](../molecular_dynamics/database/frontier/c3/v3/results/2026-12-29/c3-003/test/survival.csv) · [配对复验区间](../molecular_dynamics/database/frontier/c3/v3/results/2026-12-29/dose-003/test/scores.csv) · [拒答、通量和交接记录](../molecular_dynamics/database/frontier/c3/v3/RECORD.md)
+
+**2026-12-29，C3 v2 在隐藏分段点后通过了六组窗内合成检验。** [每组 24 次独立重复](../molecular_dynamics/database/frontier/c3/V2.md)，自动分段对下一状态、等待曲线和两者联合概率的误差，单侧 95% 同时上界最高分别为 4.30、4.97 和 5.38 个百分点，均在预设上限内。固定在时间 2 的对照没有一组能同时报出口和时间。两组双阱的训练记录完全相同，其中一组在观察窗外改变速率，长时留出检验失败，只报出口。上游交接的 26 个条件和 676 次提名均未提供可用的蛋白计时证据。[发布参数 kernel.json](../molecular_dynamics/database/frontier/c3/v2/results/2026-12-29/c3-002/kernel.json) · [留出等待曲线](../molecular_dynamics/database/frontier/c3/v2/results/2026-12-29/c3-002/survival.csv) · [逐项区间](../molecular_dynamics/database/frontier/c3/v2/results/2026-12-29/c3-002/scores.csv) · [研究记录与复算](../molecular_dynamics/database/frontier/c3/v2/RECORD.md)
+
+**2026-12-29，C3 v1 已完成合成验收。** [三组各 24 次独立重复](../molecular_dynamics/database/frontier/c3/V1.md)中，双阱用指数等待、普通三阱用分段等待、带记忆三阱加入口历史，分别通过全部适用检查。带记忆三阱中，保留历史使最差出口总变差的单侧 95% 同时上界从 0.359 降至 0.041。双阱速率故意加倍时只报出口。[交接检查](../molecular_dynamics/database/frontier/c3/v1/RECORD.md#handoff)中，B1 原定的 25 个条件均未确认分态，B3 首批 r01 的 297 条候选复验均无有效时间标签。[kernel.json](../molecular_dynamics/database/frontier/c3/v1/results/2026-12-29/c3-001/kernel.json) · [留出等待曲线](../molecular_dynamics/database/frontier/c3/v1/results/2026-12-29/c3-001/survival.csv) · [逐项区间](../molecular_dynamics/database/frontier/c3/v1/results/2026-12-29/c3-001/scores.csv) · [过程、失败与复算](../molecular_dynamics/database/frontier/c3/v1/RECORD.md)
 
 将[第 5 节](#event)落为三个依次加复杂度的模型。先做指数等待的连续时间马尔可夫链，再做非指数等待的半马尔可夫模型，最后加入入口方向、前一状态和局部水占位。比较同一初态下下一状态、等待时间及其相关性。对观察截止仍未退出、已知入态时刻的样本，用生存概率贡献似然，首段入态时刻不明的记录另作截断分析。
 

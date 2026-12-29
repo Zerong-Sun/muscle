@@ -1,0 +1,15 @@
+group,metric,offered,total,mean_on_offered,maximum_on_offered
+memory_weak/n1536,exit_tv,0,24,,
+memory_weak/n1536,survival_sup,0,24,,
+memory_weak/n1536,cif,0,24,,
+memory_weak/n1536,tail,0,24,,
+memory_weak/n1536,lag_tv,0,24,,
+memory_weak/n1536,mfpt_log,0,24,,
+memory_weak/n1536,coverage,0,24,,
+memory_weak/n6144,exit_tv,24,24,0.02797695554,0.05087798542
+memory_weak/n6144,survival_sup,24,24,0.03448841195,0.04332417176
+memory_weak/n6144,cif,24,24,0.03740985422,0.05301474105
+memory_weak/n6144,tail,24,24,0.01034121474,0.02057028465
+memory_weak/n6144,lag_tv,24,24,0.0448811849,0.060546875
+memory_weak/n6144,mfpt_log,24,24,0.05802975434,0.1094233743
+memory_weak/n6144,coverage,24,24,0.9492535061,0.9507446289

@@ -1,0 +1,3 @@
+group,repeats,pooled,history,unusable,constant,shared,by_state,calibration_group,test_group,exit_tv,survival_sup,cif,tail,lag_tv,mfpt_log,planned_joint,joint,exit_only,abstain
+memory_weak/n1536,24,0,24,0,9,0,15,exit_only,exit_only,0.04255513053,0.04957087175,0.05451276843,0.01977921415,0.05239727537,0.09307047093,0,0,23,1
+memory_weak/n6144,24,0,24,0,0,0,24,joint,joint,0.03180296182,0.03662146476,0.04043993612,0.0120981158,0.04765157248,0.06809227889,24,24,0,0

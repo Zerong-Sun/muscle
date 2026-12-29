@@ -12,6 +12,8 @@ Muscle 研究环境变化如何影响蛋白质功能、评分能否改善设计�
 
 [B2 协同开合与显式水复验](molecular_dynamics/database/frontier/b2/README.md)保留 [12 个结构起点](molecular_dynamics/database/frontier/b2/v2/results/2026-12-29_B2_002/supported.csv)。两轮模拟和显式水复验均观察到同组接触打开，尚未确认第二稳态。
 
+[C3 事件驱动模拟](molecular_dynamics/database/frontier/c3/README.md)在分段点未知的合成试验中检验出口与等待时间。带记忆且变化较弱时，每入口训练量从 1,536 条增至 6,144 条，新入态可同时报出口和等待时间的次数从 0/24 增至 24/24。真实蛋白仍缺少跨态计时证据。
+
 | 研究方向 | 目前能做什么 | 从哪里开始 |
 |---|---|---|
 | 多环境蛋白质性质 | 整理带工况的实测记录，训练残余活性模型，比较同条件下的变体 | [数据与训练](properties/README.md) · [离线示例](#三步运行) |

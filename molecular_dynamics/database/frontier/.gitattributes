@@ -8,3 +8,6 @@ internal/data/*.pdb -text whitespace=-blank-at-eol
 
 # Five fixed reference arrays for offline B2 scoring.
 internal/data/*.npz -filter -diff -merge -text
+
+# Preserve the original CRLF bytes in the hashed public C3 handoff fixture.
+b3/v2/atomic/results/2026-12-29/scores/handoff.csv -text whitespace=cr-at-eol
