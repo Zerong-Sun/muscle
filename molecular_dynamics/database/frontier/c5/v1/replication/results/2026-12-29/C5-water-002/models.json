@@ -1,0 +1,112 @@
+{
+  "systems": {
+    "explicit": {
+      "system_hash": "a7fb247587d39ca06916df137e3d569aba5e91a5b5cb478762bf78b28f3a4c73",
+      "properties": {
+        "DeviceIndex": "0",
+        "DeviceName": "Apple M2 Pro",
+        "OpenCLPlatformIndex": "0",
+        "OpenCLPlatformName": "Apple",
+        "Precision": "single",
+        "UseCpuPme": "false",
+        "DisablePmeStream": "false"
+      }
+    },
+    "water": {
+      "system_hash": "751aa4f8314e145fce69a53d824dafdf9f9a356106fea7ec87ec52fb1f3fa092",
+      "properties": {
+        "DeviceIndex": "0",
+        "DeviceName": "Apple M2 Pro",
+        "OpenCLPlatformIndex": "0",
+        "OpenCLPlatformName": "Apple",
+        "Precision": "single",
+        "UseCpuPme": "false",
+        "DisablePmeStream": "false"
+      }
+    },
+    "ion": {
+      "system_hash": "7e743ba52d342d716db517ece2a5281bf98b627637de61f1e75e3a962eccfdf9",
+      "properties": {
+        "DeviceIndex": "0",
+        "DeviceName": "Apple M2 Pro",
+        "OpenCLPlatformIndex": "0",
+        "OpenCLPlatformName": "Apple",
+        "Precision": "single",
+        "UseCpuPme": "false",
+        "DisablePmeStream": "false"
+      }
+    },
+    "base": {
+      "system_hash": "b6b561be9b337db1a5d51b3503b6310ae71bbfcde58075d88e3de4ced6bdac31",
+      "properties": {
+        "DeviceIndex": "0",
+        "DeviceName": "Apple M2 Pro",
+        "OpenCLPlatformIndex": "0",
+        "OpenCLPlatformName": "Apple",
+        "Precision": "single",
+        "UseCpuPme": "false",
+        "DisablePmeStream": "false"
+      }
+    },
+    "solvent": {
+      "system_hash": "585aeb9c567672552b6d352cd150be64443e42aaa21c14b42b341acf0d44a1d5",
+      "properties": {
+        "DeviceIndex": "0",
+        "DeviceName": "Apple M2 Pro",
+        "OpenCLPlatformIndex": "0",
+        "OpenCLPlatformName": "Apple",
+        "Precision": "single",
+        "UseCpuPme": "false",
+        "DisablePmeStream": "false"
+      }
+    },
+    "forcefield": {
+      "system_hash": "03b0edb7b19fcf35dcd210b13f851c3ad8eaee79eb3288f55e33c21e7998204d",
+      "properties": {
+        "DeviceIndex": "0",
+        "DeviceName": "Apple M2 Pro",
+        "OpenCLPlatformIndex": "0",
+        "OpenCLPlatformName": "Apple",
+        "Precision": "single",
+        "UseCpuPme": "false",
+        "DisablePmeStream": "false"
+      }
+    }
+  },
+  "force_hashes": {
+    "base": {
+      "HarmonicBondForce": "5a15210f309e70cb976ec9f9c5ce2cb919023418e81aff7d5a8e113a1a0d0608",
+      "PeriodicTorsionForce": "bdf57e08ac6fb0dfd8c47bc8a00479d95497eef98c8e598761c6f8d19aa4a63a",
+      "NonbondedForce": "c03efe8efa95a636e009c61bbbcba9382980766c29b669003f47f5b7b42b0e58",
+      "HarmonicAngleForce": "96f99ab575cea75e10f3b77b0a537117ddac7d9742785540c0be249238ebefc8",
+      "CustomGBForce": "abad998b71e0f4e0cb379ce18dc9a63810a00b35fabcca95ccea6149448aeac9"
+    },
+    "solvent": {
+      "HarmonicBondForce": "5a15210f309e70cb976ec9f9c5ce2cb919023418e81aff7d5a8e113a1a0d0608",
+      "PeriodicTorsionForce": "bdf57e08ac6fb0dfd8c47bc8a00479d95497eef98c8e598761c6f8d19aa4a63a",
+      "NonbondedForce": "c03efe8efa95a636e009c61bbbcba9382980766c29b669003f47f5b7b42b0e58",
+      "HarmonicAngleForce": "96f99ab575cea75e10f3b77b0a537117ddac7d9742785540c0be249238ebefc8",
+      "CustomGBForce": "9d38ec50f1df2ba47100d8fc7824233a93bf7a22d96566af42bff1b5314c3271"
+    },
+    "forcefield": {
+      "HarmonicBondForce": "5a15210f309e70cb976ec9f9c5ce2cb919023418e81aff7d5a8e113a1a0d0608",
+      "PeriodicTorsionForce": "3b530eda72c1003d3404e2880ef1e33e7d06ca9b8ce58e2cabb15c366df4393d",
+      "NonbondedForce": "c03efe8efa95a636e009c61bbbcba9382980766c29b669003f47f5b7b42b0e58",
+      "HarmonicAngleForce": "96f99ab575cea75e10f3b77b0a537117ddac7d9742785540c0be249238ebefc8",
+      "CustomGBForce": "abad998b71e0f4e0cb379ce18dc9a63810a00b35fabcca95ccea6149448aeac9"
+    }
+  },
+  "gromacs": {
+    "forcefield.itp": "e1f59ec06c5686edb90d7fc9df96e3b583eb6aea4dccbd356e18bc8a3d5c5787",
+    "ffnonbonded.itp": "4c712502e6bd0d96b4aa5400b63f9d24c3768c805850df7f1065807aa0d9c5ce",
+    "ffbonded.itp": "af5c281e75c6e0ac61ff416ac44e0a1615f472447876764066025178f9170c01",
+    "tip3p.itp": "c3eeb41bd1840248b0da6070e40bc8229a94d253830a1f392542f329d1ff386b",
+    "ions.itp": "d6cbb4aeb3389fd15c981bdbff335c32ccbfe887ef004e0b7119d6da813cb098"
+  },
+  "xml": {
+    "amber99sb.xml": "186f8570413f2ad3efe923578fc53cc895006d50de4b612e9fc58977a914c092",
+    "implicit/obc2.xml": "d8449fe91218c3e158c12f283367666976b2626d07b52cc1dfd241e5c21c6c6d",
+    "implicit/obc1.xml": "29be212099bc7c37585c1b1808429ece52dec23b3855ac1aac2d0f24331f960b",
+    "amber99sbildn.xml": "27b79a1ff342d95d6347f3f4797b4c84dbdf98e2c838d1b6b18979f77b04110d"
+  }
+}
