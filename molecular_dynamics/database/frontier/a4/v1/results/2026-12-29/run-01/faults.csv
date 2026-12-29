@@ -1,0 +1,9 @@
+probe,outcome,reason
+velocity_reuse,blocked,"trajectory, protocol, temperature or seed leakage"
+wrong_temperature,blocked,"trajectory, protocol, temperature or seed leakage"
+training_role_change,blocked,"trajectory, protocol, temperature or seed leakage"
+unregistered_parent,blocked,unknown simulation parent
+external_in_fit,blocked,"trajectory, protocol, temperature or seed leakage"
+future_template,blocked,post-cutoff template or inconsistent role
+cross_component,blocked,connected component leakage
+unknown_family,blocked,unknown classification

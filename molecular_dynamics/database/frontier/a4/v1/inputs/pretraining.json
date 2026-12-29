@@ -1,0 +1,17 @@
+{
+  "model": "facebook/esm2_t6_8M_UR50D",
+  "revision": "c731040fcd8d73dceaa04b0a8e6329b345b0f5df",
+  "source": "https://huggingface.co/facebook/esm2_t6_8M_UR50D/tree/c731040fcd8d73dceaa04b0a8e6329b345b0f5df",
+  "snapshot_sha256": {
+    "model.safetensors": "24c5fa474c48f3b754b86efe752d5f189d2bcd88190fa2270fc92b2ef3034189",
+    "config.json": "facb9355e8252149f6f99dff5fd1e32e890c3c655362b261d0c81cd6b5839c85",
+    "special_tokens_map.json": "3aedcd4211c0d43aec4e607ff60a63255f3174ead795e997350f09a5f8cd9ee1",
+    "tokenizer_config.json": "7e9161ecdb548ec45a41cbc6b24aa4476fdd418461f491c4207baa99419a29ad",
+    "vocab.txt": "0b82cc0a7c7cf9e567b1e5892d793285b9fbae822c964ca48696f7db44598e03"
+  },
+  "pretraining_exposure": "unknown",
+  "commit": "https://huggingface.co/api/models/biohub/esm2_t6_8M_UR50D/revision/c731040fcd8d73dceaa04b0a8e6329b345b0f5df",
+  "revision_last_modified_utc": "2023-03-21T15:05:17Z",
+  "pretraining_corpus": "UR50/D 2021_04",
+  "source_corpus": "https://github.com/Biohub/esm-archive#available-models-and-datasets"
+}

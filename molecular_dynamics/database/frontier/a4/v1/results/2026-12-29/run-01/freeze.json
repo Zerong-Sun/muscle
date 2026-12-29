@@ -1,0 +1,38 @@
+{
+  "input_hashes": {
+    "accessions.csv": "e0abf35662f5fbe19997e687e8fe0f36fd8b42aa8fb423afbef44b9c07f65e9c",
+    "alignment.csv": "221f7033960f4411fe267736e0b3756192409ebb78707e9890fc51129cb7da7d",
+    "panel.csv": "e2a48f1bad9e7cfa11e590cc83990febd11b1876916cf95cd2c2c9bc402e8b0b",
+    "simulations.csv": "2b8186c02dd3b565d86e8a9de586025bb7c0cdd29a24c0b5645d87f3534a0f3d",
+    "upstream.csv": "31a4bf74d46452f6316355c9de805261e080be86f707676b03677f394a6c6e1d",
+    "esm.npz": "c87f1040d6535b39eb9e25114150c2bd792eb3e971cfbdfb63ab3a8ff2e954cf",
+    "fit.npz": "fef39764a24b54050d8c3854c19a02c6930ac7b393ee4916ac33049aa31f77f6",
+    "score.npz": "b93fd86654a83d887bce8152f9684dd7fd6bd3648a649909d6a5453f75280db1",
+    "starts.npz": "6683e2dd19c73a404d3ebbaabfdfbffa6e59d7e06868dca4b525b4ba16bdeb52",
+    "encoding.json": "edd3a8bc6dd61ba348e257149c1cd580cbc7b811d8ff2edd5bc91a49ddff6533",
+    "pretraining.json": "e4fcd1d4957173d336b91930254fb388517bb1588f4dbe4f11badd59f4964667"
+  },
+  "scripts": {
+    "embed.py": "62f49f760a2e12538022c5747aaf64315c7ac7d1369049fbf26a358fb1dbb64c",
+    "evaluate.py": "862bfecffce63e7a9ebf5e7718f7e167a5ceaa9f19062b9757b9cf575892ea38",
+    "groups.py": "1a12b757053e8fd6fcec4ce330915ace9a1cfcd3505914013c70cf658888d43c",
+    "lineage.py": "0864a383e7e0f9f88b101e2311100a79a62cecb4d6bad4d913885d1ba5abf883",
+    "models.py": "83d80e1aee67e83c668951c2f3c940d78a0d68b7e727031a538d5c8a1ac16a46",
+    "prepare.py": "6d7a79303c7dbffe1f02192d0fb455eaa8d83e3b6bc0bd50606255772b91e355",
+    "run.py": "cdaf6e2a583c38a088af31938098c0d428da27a2d7d7c0cb8373925a3408439e",
+    "protocol.md": "92751f2d225c7c1be8856fcb255b5c2e176f272dd3a400d50c355d1b5f706b42"
+  },
+  "files": {
+    "weights.json": "d54d49f19d0d3ec3c1ff4abcd0dfbd32f5a56c51a8208bfa1f7f023c509326d0",
+    "predictions.json": "b5b08ebdca37d1b1836039e6c28387466135abc5a48817cb952bef6a9ca755a7",
+    "groups.csv": "6b74e9e5fc3e07e7b80f1dce8de2064d7dbfcd1434ad20c9cc9482af868396e0",
+    "overlap.csv": "a340f6e67345d3344ad26c53030ad58367cc143b468ae524a7f27bd618d7f024",
+    "conditions.csv": "478ad39f1e2d81adeb4fe696e598107d09a7630d5a7cca723797e6462285f142"
+  },
+  "seeds": [
+    17,
+    29,
+    43
+  ],
+  "frames": 32
+}

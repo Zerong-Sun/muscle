@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1600" viewBox="0 0 900 800" role="img" aria-labelledby="title desc">
+<title id="title">拟合散射后，三处荧光误差变大，八处仍允许短距离占比过半</title>
+<desc id="desc">左侧为指导生成减无约束生成的误差。右侧为两种观测约束下的可行区间。15 个区间均允许占比为零。</desc>
+<rect width="900" height="800" fill="#F5F6F9"/>
+<g font-family="PingFang SC, Noto Sans CJK SC, sans-serif">
+<text x="30" y="48" text-anchor="start" fill="#242633" font-size="31" font-family="Songti SC, Noto Serif CJK SC, serif" font-weight="600">散射拟合更好，仍有三处荧光预测变差</text>
+<text x="30" y="80" text-anchor="start" fill="#565E72" font-size="17">每行对应一个配对观测。D 为 6 M 尿素，N 为天然缓冲液。两组编号不配对。</text>
+<path d="M30.00 101.00L867.00 101.00" stroke="#BDC1CD" stroke-width="1"/>
+<text x="30" y="136" text-anchor="start" fill="#242633" font-size="16">编号</text>
+<text x="106" y="136" text-anchor="start" fill="#242633" font-size="18" font-family="Songti SC, Noto Serif CJK SC, serif" font-weight="600">荧光绝对误差变化（无量纲）</text>
+<text x="510" y="136" text-anchor="start" fill="#242633" font-size="18" font-family="Songti SC, Noto Serif CJK SC, serif" font-weight="600">短距离占比的可行范围（%）</text>
+<text x="149.79999999999998" y="169" text-anchor="middle" fill="#565E72" font-size="14">-0.4</text>
+<path d="M149.80 182.00L149.80 695.00" stroke="#BDC1CD" stroke-width="1"/>
+<text x="234.39999999999998" y="169" text-anchor="middle" fill="#565E72" font-size="14">-0.2</text>
+<path d="M234.40 182.00L234.40 695.00" stroke="#BDC1CD" stroke-width="1"/>
+<text x="319" y="169" text-anchor="middle" fill="#565E72" font-size="14">0</text>
+<path d="M319.00 182.00L319.00 695.00" stroke="#565E72" stroke-width="1"/>
+<text x="403.6" y="169" text-anchor="middle" fill="#565E72" font-size="14">0.2</text>
+<path d="M403.60 182.00L403.60 695.00" stroke="#BDC1CD" stroke-width="1"/>
+<text x="510.0" y="169" text-anchor="middle" fill="#565E72" font-size="14">0</text>
+<path d="M510.00 182.00L510.00 695.00" stroke="#BDC1CD" stroke-width="1"/>
+<text x="578.75" y="169" text-anchor="middle" fill="#565E72" font-size="14">25</text>
+<path d="M578.75 182.00L578.75 695.00" stroke="#BDC1CD" stroke-width="1"/>
+<text x="647.5" y="169" text-anchor="middle" fill="#565E72" font-size="14">50</text>
+<path d="M647.50 182.00L647.50 695.00" stroke="#565E72" stroke-width="1"/>
+<text x="716.25" y="169" text-anchor="middle" fill="#565E72" font-size="14">75</text>
+<path d="M716.25 182.00L716.25 695.00" stroke="#BDC1CD" stroke-width="1"/>
+<text x="785.0" y="169" text-anchor="middle" fill="#565E72" font-size="14">100</text>
+<path d="M785.00 182.00L785.00 695.00" stroke="#BDC1CD" stroke-width="1"/>
+<text x="30" y="204" text-anchor="start" fill="#565E72" font-size="16">D01</text>
+<path d="M319.00 199.00L197.50 199.00" stroke="#565E72" stroke-width="7"/>
+<text x="479" y="204" text-anchor="end" fill="#565E72" font-size="15">-0.287</text>
+<path d="M510.00 199.00L697.12 199.00" stroke="#242633" stroke-width="6"/>
+<text x="866" y="204" text-anchor="end" fill="#242633" font-size="15">0–68.0</text>
+<text x="30" y="237" text-anchor="start" fill="#565E72" font-size="16">D02</text>
+<path d="M319.00 232.00L217.75 232.00" stroke="#565E72" stroke-width="7"/>
+<text x="479" y="237" text-anchor="end" fill="#565E72" font-size="15">-0.239</text>
+<path d="M510.00 232.00L683.41 232.00" stroke="#242633" stroke-width="6"/>
+<text x="866" y="237" text-anchor="end" fill="#242633" font-size="15">0–63.1</text>
+<text x="30" y="270" text-anchor="start" fill="#565E72" font-size="16">D03</text>
+<path d="M319.00 265.00L293.43 265.00" stroke="#565E72" stroke-width="7"/>
+<text x="479" y="270" text-anchor="end" fill="#565E72" font-size="15">-0.060</text>
+<path d="M510.00 265.00L647.09 265.00" stroke="#242633" stroke-width="6"/>
+<text x="866" y="270" text-anchor="end" fill="#242633" font-size="15">0–49.9</text>
+<text x="30" y="303" text-anchor="start" fill="#A6473B" font-size="16">D04</text>
+<path d="M319.00 298.00L345.70 298.00" stroke="#A6473B" stroke-width="7"/>
+<text x="479" y="303" text-anchor="end" fill="#A6473B" font-size="15">+0.063</text>
+<path d="M510.00 298.00L641.00 298.00" stroke="#242633" stroke-width="6"/>
+<text x="866" y="303" text-anchor="end" fill="#242633" font-size="15">0–47.6</text>
+<text x="30" y="336" text-anchor="start" fill="#A6473B" font-size="16">D05</text>
+<path d="M319.00 331.00L328.10 331.00" stroke="#A6473B" stroke-width="7"/>
+<text x="479" y="336" text-anchor="end" fill="#A6473B" font-size="15">+0.022</text>
+<path d="M510.00 331.00L594.59 331.00" stroke="#242633" stroke-width="6"/>
+<text x="866" y="336" text-anchor="end" fill="#242633" font-size="15">0–30.8</text>
+<text x="30" y="369" text-anchor="start" fill="#565E72" font-size="16">D06</text>
+<path d="M319.00 364.00L302.42 364.00" stroke="#565E72" stroke-width="7"/>
+<text x="479" y="369" text-anchor="end" fill="#565E72" font-size="15">-0.039</text>
+<path d="M510.00 364.00L575.55 364.00" stroke="#242633" stroke-width="6"/>
+<text x="866" y="369" text-anchor="end" fill="#242633" font-size="15">0–23.8</text>
+<text x="30" y="402" text-anchor="start" fill="#565E72" font-size="16">D07</text>
+<path d="M319.00 397.00L298.68 397.00" stroke="#565E72" stroke-width="7"/>
+<text x="479" y="402" text-anchor="end" fill="#565E72" font-size="15">-0.048</text>
+<path d="M510.00 397.00L589.54 397.00" stroke="#242633" stroke-width="6"/>
+<text x="866" y="402" text-anchor="end" fill="#242633" font-size="15">0–28.9</text>
+<text x="30" y="435" text-anchor="start" fill="#565E72" font-size="16">D08</text>
+<path d="M319.00 430.00L294.88 430.00" stroke="#565E72" stroke-width="7"/>
+<text x="479" y="435" text-anchor="end" fill="#565E72" font-size="15">-0.057</text>
+<path d="M510.00 430.00L581.16 430.00" stroke="#242633" stroke-width="6"/>
+<text x="866" y="435" text-anchor="end" fill="#242633" font-size="15">0–25.9</text>
+<text x="30" y="486" text-anchor="start" fill="#565E72" font-size="16">N01</text>
+<path d="M319.00 481.00L143.77 481.00" stroke="#565E72" stroke-width="7"/>
+<text x="479" y="486" text-anchor="end" fill="#565E72" font-size="15">-0.414</text>
+<path d="M510.00 481.00L755.69 481.00" stroke="#242633" stroke-width="6"/>
+<text x="866" y="486" text-anchor="end" fill="#242633" font-size="15">0–89.3</text>
+<text x="30" y="519" text-anchor="start" fill="#565E72" font-size="16">N02</text>
+<path d="M319.00 514.00L162.19 514.00" stroke="#565E72" stroke-width="7"/>
+<text x="479" y="519" text-anchor="end" fill="#565E72" font-size="15">-0.371</text>
+<path d="M510.00 514.00L733.55 514.00" stroke="#242633" stroke-width="6"/>
+<text x="866" y="519" text-anchor="end" fill="#242633" font-size="15">0–81.3</text>
+<text x="30" y="552" text-anchor="start" fill="#565E72" font-size="16">N03</text>
+<path d="M319.00 547.00L256.67 547.00" stroke="#565E72" stroke-width="7"/>
+<text x="479" y="552" text-anchor="end" fill="#565E72" font-size="15">-0.147</text>
+<path d="M510.00 547.00L661.41 547.00" stroke="#242633" stroke-width="6"/>
+<text x="866" y="552" text-anchor="end" fill="#242633" font-size="15">0–55.1</text>
+<text x="30" y="585" text-anchor="start" fill="#565E72" font-size="16">N04</text>
+<path d="M319.00 580.00L307.48 580.00" stroke="#565E72" stroke-width="7"/>
+<text x="479" y="585" text-anchor="end" fill="#565E72" font-size="15">-0.027</text>
+<path d="M510.00 580.00L653.31 580.00" stroke="#242633" stroke-width="6"/>
+<text x="866" y="585" text-anchor="end" fill="#242633" font-size="15">0–52.1</text>
+<text x="30" y="618" text-anchor="start" fill="#565E72" font-size="16">N05</text>
+<path d="M319.00 613.00L319.00 613.00" stroke="#565E72" stroke-width="7"/>
+<text x="479" y="618" text-anchor="end" fill="#565E72" font-size="15">0.000</text>
+<path d="M510.00 613.00L647.65 613.00" stroke="#242633" stroke-width="6"/>
+<text x="866" y="618" text-anchor="end" fill="#242633" font-size="15">0–50.1</text>
+<text x="30" y="651" text-anchor="start" fill="#565E72" font-size="16">N06</text>
+<path d="M319.00 646.00L302.75 646.00" stroke="#565E72" stroke-width="7"/>
+<text x="479" y="651" text-anchor="end" fill="#565E72" font-size="15">-0.038</text>
+<path d="M510.00 646.00L692.07 646.00" stroke="#242633" stroke-width="6"/>
+<text x="866" y="651" text-anchor="end" fill="#242633" font-size="15">0–66.2</text>
+<text x="30" y="684" text-anchor="start" fill="#A6473B" font-size="16">N07</text>
+<path d="M319.00 679.00L398.99 679.00" stroke="#A6473B" stroke-width="7"/>
+<text x="479" y="684" text-anchor="end" fill="#A6473B" font-size="15">+0.189</text>
+<path d="M510.00 679.00L639.65 679.00" stroke="#242633" stroke-width="6"/>
+<text x="866" y="684" text-anchor="end" fill="#242633" font-size="15">0–47.1</text>
+<path d="M30.00 455.00L867.00 455.00" stroke="#BDC1CD" stroke-width="1"/>
+<path d="M30.00 704.00L867.00 704.00" stroke="#BDC1CD" stroke-width="1"/>
+<text x="30" y="734" text-anchor="start" fill="#242633" font-size="16">左图为指导组减无约束组，正值表示误差上升。右图以端距不超过 2 nm 为短距离。</text>
+<text x="30" y="761" text-anchor="start" fill="#565E72" font-size="14">来源  Fuertes 等（2017）图 2I 与 A3 回放。假定标尺 5 nm，采用扩展帧库，区间不代表置信度。</text>
+</g>
+</svg>

@@ -1,0 +1,39 @@
+{
+  "arms": [
+    "free",
+    "guided",
+    "reweighted"
+  ],
+  "cpu_seconds": 0.0009920000000000068,
+  "generator": "69d32a5f098c01bf103b73d02f6dee7c7878d4c78bf91cda5adfc46a6b2be652",
+  "hsqc": "817e58fd06e3f3205f5a21d58dfde11d6230b046446dfff4425898a6ba62c499",
+  "largest_predicted_separation": 0.04377005746209517,
+  "largest_predicted_separation_K": 288,
+  "n": 256,
+  "numpy": "2.4.6",
+  "predictions": "4069a9f30a70d87c7b5ed3621d955f4fb4b5b0ed9dfdd93e5a332d98738bad27",
+  "protocol": {
+    "D2O_percent": 5,
+    "DTT_mM": 2,
+    "HEPES_mM": 20,
+    "additional_salt": false,
+    "independent_preparation": false,
+    "isotope": "15N",
+    "organism": "Saccharomyces cerevisiae",
+    "pH": 7,
+    "pressure_bar": 1,
+    "protein": "Yfh1",
+    "protein_approx_mM": 0.5,
+    "temperature_K": [
+      283,
+      288,
+      293,
+      298,
+      303
+    ],
+    "valid_population": false,
+    "valid_time": false
+  },
+  "python": "3.11.5",
+  "wall_seconds": 0.0012349998578429222
+}

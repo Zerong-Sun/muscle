@@ -1,0 +1,19 @@
+{
+  "audit": "f0f741cf2bd8c59b0c0cabc1ad89b7c9dc71498d01aba30c768b004d2e875d85",
+  "chosen_K": 288,
+  "chosen_worse_despite_fit_gain": true,
+  "code": "ea967fa87c9535b0d637ecc25cfaabc432ed8dfe8ac0910ee656206a4a8e245b",
+  "cpu_seconds": 0.024375999999999995,
+  "decision": "stop",
+  "guided_minus_free_at_chosen_K": 0.01119989672,
+  "incompatible_at_2px": true,
+  "outputs": {
+    "corners.csv": "73e056e2ae46b880ceea28a9d2cdc81ff8d14195a2a60f2faf08ebc6b17f9ca4",
+    "intervals.csv": "c18c38e0f326ab5ba2fd9cd0cc7cfa3c874bdaa8bb3fcfaaad0dc9c523b8b23b",
+    "witness.csv": "8f0ca6e1dce3d1278535f00fc8decb97ee890fb4b3599c9b07117f0de50a4ae1"
+  },
+  "valid_population": false,
+  "valid_time": false,
+  "wall_seconds": 0.025417624972760677,
+  "worst_1px_corner_change": 0.000254067674
+}
