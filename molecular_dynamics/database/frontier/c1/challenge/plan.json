@@ -1,0 +1,24 @@
+{
+  "inputs": {
+    "STRESS.md": "68f123111e6663faf663a23c3e5368e4847662c60986ca9068b9a717136e0b8b",
+    "kernels.py": "87717825ba73f279748fea2701b25cdad5167a6fdc3165b6fafd03e5c3224271",
+    "run.py": "d521950612388f8ab8479d01d64953f215abfd3611a8df3994e607ed09040774",
+    "stress.py": "571420fd89964930d8000b670cb7c3dcbb9694c572d30c077f3aed45717adf15",
+    "stress_frozen.txt": "1e7f4dc84e5cfa2061f0813d3119078601fdbb5038adca8c653f1f6ba3c2799f"
+  },
+  "methods": [
+    "plain",
+    "mirror",
+    "wide",
+    "wide_mirror"
+  ],
+  "reps": 32,
+  "seed": 91307,
+  "sizes": [
+    128,
+    512,
+    2048,
+    8192
+  ],
+  "start": "2026-12-30T01:51:13+08:00"
+}

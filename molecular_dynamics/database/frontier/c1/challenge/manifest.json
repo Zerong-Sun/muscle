@@ -1,0 +1,10 @@
+{
+  "cpu_s": 0.35469399999999995,
+  "outputs": {
+    "plan.json": "bf10d437ea38fda1fc7a256b12809b37a1bf636d40572472435d12527d2eefae",
+    "runs.csv": "109dfee1abf109491239df4f07a0f4f12478ef6c138972018fbdfa1c0edcbf06",
+    "summary.csv": "914ce128bb4c79834f00a4990566388a1689f0e41a572b9b45cc61028eda7af1",
+    "weights.parquet": "a7d19c571cdee29401a8d9b5fe4508b920fbb3432b8e4ba140f391e7e987ce67"
+  },
+  "wall_s": 0.3646567908581346
+}

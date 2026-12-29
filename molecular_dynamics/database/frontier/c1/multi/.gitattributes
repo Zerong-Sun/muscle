@@ -1,0 +1,2 @@
+# Offline verification of representative samples.
+results/weights.parquet -filter -diff -merge -text
