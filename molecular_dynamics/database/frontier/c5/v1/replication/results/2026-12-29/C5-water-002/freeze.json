@@ -1,0 +1,108 @@
+{
+  "started": "2026-12-29T22:55:30.462300+08:00",
+  "code": {
+    "simulate.py": "692c95992f83e94a1b442152fdec093447c30179788255b6b888f584a030b61a",
+    "common.py": "ed3aeb5294a7cbc8fc02284ef2865f7cf3778a9040f14818cfa144bdc2ee7dbe",
+    "physics.py": "afa646aaead44286efe69a4ddee403f45fae17724466c625a02c3a156b6ac8ee",
+    "statistics_c5.py": "c2f53aa8d4489fe822aa67e7f9dd85e0c7b1efe9c81e0665fa6238583c9c2a48",
+    "design.json": "9e2eba4781eca48cdd5d23c2d65f840272bdab7fda6a5fc555039168e49d2f04",
+    "../replication/sample.py": "eb445bf6cbc22704ed237660f6f036b437d09eccd1d3e9517ae9fa5e0ddc5a67",
+    "../replication/PROTOCOL.md": "269899e752237a9395f91235f9abc2c3e860f36ca8dc094de3274d25cab8727f"
+  },
+  "first_seal": "7c7179bb417f5db1c117d95174a4913fe6082cbbb75c7eea1631ac1948c4aff7",
+  "radius_nm": 0.03627127719096826,
+  "protocol": {
+    "version": "C5-v1",
+    "system": "Villin N68H",
+    "root_seed": 202612295,
+    "n_dev": 32,
+    "blocks": 24,
+    "draws": 12,
+    "protocol_draws": 4,
+    "step_ps": 0.002,
+    "water_prep_steps": 200,
+    "ion_prep_steps": 50,
+    "sample_steps": 10,
+    "windows_ps": [
+      0.1,
+      0.2
+    ],
+    "temperature_K": 300.0,
+    "shell_nm": 0.45,
+    "bootstrap": 20000,
+    "practical_rms_pp": 10.0,
+    "mean_margin_pp": 10.0,
+    "support_gate": [
+      0.1,
+      0.9
+    ],
+    "models": {
+      "base": [
+        "amber99sb.xml",
+        "implicit/obc2.xml"
+      ],
+      "solvent": [
+        "amber99sb.xml",
+        "implicit/obc1.xml"
+      ],
+      "forcefield": [
+        "amber99sbildn.xml",
+        "implicit/obc2.xml"
+      ]
+    }
+  },
+  "blocks": [
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71
+  ],
+  "python": "3.13.5",
+  "numpy": "2.5.5",
+  "openmm": "8.6.1",
+  "system": "macOS-26.5.2-arm64-arm-64bit-Mach-O"
+}
