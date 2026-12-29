@@ -80,9 +80,15 @@ def main(path, cmd):
         inspect(previous)
         time.sleep(1)
         pre = inspect(previous)
-        emit(phase="before", **pre)
         if pre["foreign"]:
-            raise SystemExit("GPU compute client already active")
+            with path.with_suffix(".waiting").open("x") as wait:
+                clean = 0
+                while clean < 3:
+                    print(json.dumps(pre), file=wait, flush=True)
+                    time.sleep(2)
+                    pre = inspect(previous)
+                    clean = clean + 1 if not pre["foreign"] else 0
+        emit(phase="before", **pre)
         p = subprocess.Popen(cmd)
         contaminated = False
         while p.poll() is None:

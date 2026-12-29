@@ -1,0 +1,13 @@
+{"phase": "before", "time": "2026-12-29T23:54:55.906+08:00", "own": 0, "foreign": 0, "load1": 7.17822265625, "renderer_pct": 0.0, "desktop_pct": 26.45082995611181}
+{"phase": "run", "time": "2026-12-29T23:54:55.968+08:00", "own": 0, "foreign": 0, "load1": 7.17822265625, "renderer_pct": 0.0, "desktop_pct": 61.68704508299925}
+{"phase": "run", "time": "2026-12-29T23:54:56.535+08:00", "own": 1, "foreign": 0, "load1": 7.17822265625, "renderer_pct": 0.0, "desktop_pct": 22.71641836680715}
+{"phase": "run", "time": "2026-12-29T23:54:57.095+08:00", "own": 1, "foreign": 0, "load1": 7.17822265625, "renderer_pct": 0.0, "desktop_pct": 24.822996476936876}
+{"phase": "run", "time": "2026-12-29T23:54:57.658+08:00", "own": 1, "foreign": 0, "load1": 7.17822265625, "renderer_pct": 0.0, "desktop_pct": 24.837043557776834}
+{"phase": "run", "time": "2026-12-29T23:54:58.222+08:00", "own": 1, "foreign": 0, "load1": 7.17822265625, "renderer_pct": 0.0, "desktop_pct": 28.22880654935942}
+{"phase": "run", "time": "2026-12-29T23:54:58.789+08:00", "own": 1, "foreign": 0, "load1": 7.17822265625, "renderer_pct": 0.0, "desktop_pct": 11.647758483543532}
+{"phase": "run", "time": "2026-12-29T23:54:59.355+08:00", "own": 1, "foreign": 0, "load1": 6.68310546875, "renderer_pct": 0.0, "desktop_pct": 19.286231271373726}
+{"phase": "run", "time": "2026-12-29T23:54:59.922+08:00", "own": 0, "foreign": 0, "load1": 6.68310546875, "renderer_pct": 0.0, "desktop_pct": 34.91789210400913}
+{"phase": "run", "time": "2026-12-29T23:55:00.493+08:00", "own": 1, "foreign": 0, "load1": 6.68310546875, "renderer_pct": 0.0, "desktop_pct": 37.534834736705825}
+{"phase": "run", "time": "2026-12-29T23:55:01.055+08:00", "own": 0, "foreign": 0, "load1": 6.68310546875, "renderer_pct": 0.0, "desktop_pct": 20.410635695407773}
+{"phase": "run", "time": "2026-12-29T23:55:01.615+08:00", "own": 1, "foreign": 0, "load1": 6.68310546875, "renderer_pct": 0.0, "desktop_pct": 33.27456795165379}
+{"phase": "end", "rc": 0, "overlap": false, "time": "2026-12-29T23:55:01.854+08:00"}

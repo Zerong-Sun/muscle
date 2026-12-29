@@ -1,0 +1,11 @@
+{"phase": "before", "time": "2026-12-29T23:55:45.824+08:00", "own": 0, "foreign": 0, "load1": 4.52099609375, "renderer_pct": 0.0, "desktop_pct": 63.733274407029924}
+{"phase": "run", "time": "2026-12-29T23:55:45.886+08:00", "own": 0, "foreign": 0, "load1": 4.52099609375, "renderer_pct": 0.0, "desktop_pct": 85.68516044012438}
+{"phase": "run", "time": "2026-12-29T23:55:46.444+08:00", "own": 0, "foreign": 0, "load1": 4.52099609375, "renderer_pct": 0.0, "desktop_pct": 50.15658819801235}
+{"phase": "run", "time": "2026-12-29T23:55:47.007+08:00", "own": 0, "foreign": 0, "load1": 4.52099609375, "renderer_pct": 0.0, "desktop_pct": 19.35414870609458}
+{"phase": "run", "time": "2026-12-29T23:55:47.572+08:00", "own": 0, "foreign": 0, "load1": 4.52099609375, "renderer_pct": 0.0, "desktop_pct": 19.90451031035597}
+{"phase": "run", "time": "2026-12-29T23:55:48.136+08:00", "own": 0, "foreign": 0, "load1": 4.52099609375, "renderer_pct": 0.0, "desktop_pct": 15.924416388649162}
+{"phase": "run", "time": "2026-12-29T23:55:48.702+08:00", "own": 1, "foreign": 0, "load1": 4.52099609375, "renderer_pct": 0.0, "desktop_pct": 17.468167072262656}
+{"phase": "run", "time": "2026-12-29T23:55:49.290+08:00", "own": 1, "foreign": 0, "load1": 4.63916015625, "renderer_pct": 0.0, "desktop_pct": 11.5277165644897}
+{"phase": "run", "time": "2026-12-29T23:55:49.852+08:00", "own": 1, "foreign": 0, "load1": 4.63916015625, "renderer_pct": 0.0, "desktop_pct": 25.016280850061257}
+{"phase": "run", "time": "2026-12-29T23:55:50.419+08:00", "own": 0, "foreign": 0, "load1": 4.63916015625, "renderer_pct": 0.0, "desktop_pct": 8.31308628131626}
+{"phase": "end", "rc": 0, "overlap": false, "time": "2026-12-29T23:55:50.419+08:00"}
