@@ -1,0 +1,7 @@
+phase,run,wall_s,cpu_s,gpu_count,gpu_active_s,fee,source
+archive,C5-archive-001,0.37690091715194285,0.37351900000000005,0,0,unknown,archive/results/2026-12-29/C5-archive-001/meta.json
+handoff,C5-handoff-001,0.0593684168998152,0.064153,0,0,unknown,handoff/results/2026-12-29/C5-handoff-001/meta.json
+controls,C5-controls-001,2.1097423748578876,2.086631,0,0,unknown,controls/results/2026-12-29/C5-controls-001/manifest.json
+temperature,C5-temperature-001,0.12895162496715784,0.12784099999999998,0,0,unknown,temperature/results/2026-12-29/C5-temperature-001/meta.json
+physical,C5-physical-001,711.8135940828361,121.35436399999999,1,,unknown,physical/results/2026-12-29/C5-physical-001/sealed.json
+score,C5-001,2.2277848748490214,1.190728,0,0,unknown,results/2026-12-29/C5-001/manifest.json

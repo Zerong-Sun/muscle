@@ -1,0 +1,50 @@
+{
+  "upstream": {
+    "conditions": 26,
+    "regression_records": 127,
+    "state_clock_labels": 0,
+    "held_out_experiment": false
+  },
+  "synthetic_pass": 6,
+  "historical_pairs": 15,
+  "production_trajectories": 1560,
+  "paired_rows": 984,
+  "local_response": {
+    "water": {
+      "difference": "detected",
+      "magnitude": "unresolved",
+      "fixed_panel_upper_pp": null,
+      "population_upper_pp": 99.97379763715458
+    },
+    "ion": {
+      "difference": "unknown",
+      "magnitude": "unknown",
+      "fixed_panel_upper_pp": null,
+      "population_upper_pp": 59.36086457542841
+    }
+  },
+  "protocol_margins": {
+    "solvent": "within",
+    "forcefield": "within",
+    "window": "above",
+    "protocol_bundle": "unresolved"
+  },
+  "use": "proposal_and_diagnostics_only",
+  "train": false,
+  "rate": false,
+  "exit": false,
+  "weight": false,
+  "source_hashes": {
+    "archive/results/2026-12-29/C5-archive-001/meta.json": "6e0f0eb860935de6695d19244d8629081eaa891b294265f2ae75d99a71fe2c30",
+    "handoff/results/2026-12-29/C5-handoff-001/meta.json": "4500b31c3168cf9df9fdcb13f7235dd17b8fbb824f6143f1424375b58a842b3a",
+    "controls/results/2026-12-29/C5-controls-001/manifest.json": "b323130a30bf674752df7e401ebad6712b79c5d8d6c6052bfba7b92b7c718c86",
+    "temperature/results/2026-12-29/C5-temperature-001/meta.json": "6586997ea555a48546541ccf5ebc3a20b47e5930b3a6ef8c97409e7985181678",
+    "physical/results/2026-12-29/C5-physical-001/sealed.json": "7c7179bb417f5db1c117d95174a4913fe6082cbbb75c7eea1631ac1948c4aff7",
+    "results/2026-12-29/C5-001/manifest.json": "3b87b3298507196c31e6df3cfb4b230e70e40f3de58c2b4ace15196742f9e3a5"
+  },
+  "official_b1": {
+    "crosswalk.csv": "df1f16f740bb6d4488d00ec532d9b6be96d62ea7270a5f1fb208255d9c5ef276",
+    "release.json": "6e75322b635c1381f7979e0fe01ffde8c3ff3b6f4a89bc8a95f52b15874267fe"
+  },
+  "code": "48d3a09f0a4fee1c42e57f92359e3f32952d5859641dd3f18092f4d2903f5308"
+}

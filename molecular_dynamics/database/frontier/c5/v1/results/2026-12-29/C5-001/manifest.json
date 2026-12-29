@@ -1,0 +1,27 @@
+{
+  "run": "C5-001",
+  "raw": "C5-physical-001",
+  "sealed": "7c7179bb417f5db1c117d95174a4913fe6082cbbb75c7eea1631ac1948c4aff7",
+  "scored": "2026-12-29T22:54:11.050967+08:00",
+  "python": "3.11.5",
+  "numpy": "2.4.6",
+  "source": {
+    "common.py": "ed3aeb5294a7cbc8fc02284ef2865f7cf3778a9040f14818cfa144bdc2ee7dbe",
+    "statistics_c5.py": "c2f53aa8d4489fe822aa67e7f9dd85e0c7b1efe9c81e0665fa6238583c9c2a48",
+    "score.py": "d74717c0cb752ff4b889bb87af44383bf551c99e365ada981323fec01d2e1e3c",
+    "ANALYSIS.md": "97d19d47bf66a9decfcce76772bb2c052f0a6263537c114303af806a725b9f8c"
+  },
+  "sha256": {
+    "blocks.csv": "8628ee91c9a54fcbfc98bc4d5d88335a376b24b89e5097a2336a6e6517750419",
+    "environment.csv": "90b0bfc942f2651e6043be9ab69b7a770b488860818ed1b07b53207fab360b21",
+    "microstates.csv": "66475858fe56a016d2c1810d8e97092aa485fbea77325cd9ac210c978c45da75",
+    "observables.csv": "1fe04792ad8753d22e8823e70536d38715e1bfab4a1cec3932e02e6339778d6e",
+    "paired.csv": "50f331565cd1ae3a9cad5ca9b6205ef8ee91690348efcb79c7ecf0a43d2aa7f1",
+    "protocol_bias.csv": "c570853ba2802b286853cf6d7977be82deeb38c584940c62d160cd62a8f424e0",
+    "quality.json": "7ed01a31602b574fe22a98bda82b3f4ae5f1bbd3e53d974f735fd753a66bcbae"
+  },
+  "wall_s": 2.2277848748490214,
+  "cpu_s": 1.190728,
+  "gpu_count": 0,
+  "failures": []
+}
