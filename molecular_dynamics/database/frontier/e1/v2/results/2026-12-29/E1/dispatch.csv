@@ -1,0 +1,22 @@
+local_time_utc_plus_8,event,active_v17,observation
+2026-12-29T23:14:38,dispatch_hold,2,running jobs retained
+2026-12-29T23:21:19,job_exit,1,natural exit
+2026-12-29T23:32:35,power_event,,V17 resumed on AC
+2026-12-29T23:32:38,dispatch_running,,initial hold ended
+2026-12-29T23:33:04,dispatch_hold,2,additional job retained
+2026-12-29T23:38:44,job_exit,1,natural exit
+2026-12-29T23:53:52,job_exit,0,natural exit
+2026-12-29T23:53:52,render_hold,0,X01 F01 N02a
+2026-12-29T23:55:05,render_resumed,0,N02a inspection failed
+2026-12-29T23:55:32,render_hold,0,guard retry
+2026-12-29T23:55:33,render_resumed,0,missing continuation log before timing
+2026-12-29T23:55:42,render_hold,0,Y02 K02 X02 X03 X04 R01 N02 K03
+2026-12-30T00:04:58,render_resumed,0,after K03
+2026-12-30T00:05:00,render_hold,0,X05
+2026-12-30T00:07:23,render_resumed,0,after X05
+2026-12-30T00:07:25,render_hold,0,K04
+2026-12-30T00:23:15,render_resumed,0,after K04
+2026-12-30T00:23:16,renderer_running,0,confirmed running
+2026-12-30T00:23:16,dispatch_resumed,,after K04
+2026-12-30T00:23:17,dispatch_running,,confirmed no battery hold
+2026-12-30T00:23:23,shared_physics,2,recorded during L02
