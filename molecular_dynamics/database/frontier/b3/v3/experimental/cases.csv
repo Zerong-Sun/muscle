@@ -1,0 +1,10 @@
+case,A,B,label,stratum
+e01,1CQUA1,1CQUA16,positive,nmr_models
+e02,1BTBA16,1BTBA22,control,nmr_models
+e03,1HKAA1,1RB0A1,positive,crystal_ligand
+e04,2L3TA2,2L3TA5,positive,nmr_models
+e05,1XOBA6,1XOBA14,control,nmr_models
+e06,1G7DA1,1G7DA10,positive,nmr_models
+e07,1KZWA1,3IFBA1,positive,nmr_entries
+e08,1BVIA1,1BVIB1,control,crystal_chains
+e09,1NMFA1,1NMFA9,positive,nmr_models

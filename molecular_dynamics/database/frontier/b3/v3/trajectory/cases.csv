@@ -1,0 +1,7 @@
+case,kind,domain,n_ca,level,a,b,ab_nm,source_run,verified3,verified4
+d01,control,1ha8A00,51,2,r2.43,r2.44,0.0273719,,,
+d02,positive,1e8rA00,50,1,0.50,2.50,0.1828973,6,3,3
+d03,positive,1ha8A00,51,1,0.0,1.105,0.2315844,11,7,12
+d04,control,1gcyA02,56,2,r2.46,r2.47,0.0294597,,,
+d05,positive,1kwgA03,50,1,0.125,1.150,0.1513924,31,95,165
+d06,positive,1gcyA02,56,1,0.0,1.125,0.2475607,6,10,3
