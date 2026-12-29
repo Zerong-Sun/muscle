@@ -1,0 +1,284 @@
+{
+  "as_of": "2026-12-30",
+  "timezone": "Asia/Shanghai",
+  "base": "26042b63a7426838c85422ad03e79c193d525aca",
+  "protocol_commit": "7bd2695",
+  "tests": [
+    "evaluations/2026-12-29/ph_window_followup",
+    "evaluations/2026-12-29/ph_window_runs",
+    "tests/test_alkali_ph_tolerance_profile.py",
+    "tests/test_alkali_endpoint_registry.py"
+  ],
+  "local": {
+    "start": "2026-12-30T00:20:35.008638+08:00",
+    "passed": 70,
+    "subtests": 17,
+    "skipped": 0,
+    "skipped_reasons": {},
+    "failures": 0,
+    "errors": 0,
+    "junit_sha256": "b8c18f3e8975676ccb23beb92beba09640187f911c98b50344bd34fca9ae3788"
+  },
+  "shared": {
+    "start": "2026-12-30T00:20:32.323622+08:00",
+    "passed": 58,
+    "subtests": 9,
+    "skipped": 12,
+    "skipped_reasons": {
+      "local evidence only": 2,
+      "F requires the local evidence tables": 4,
+      "Requires the local frozen models": 6
+    },
+    "failures": 0,
+    "errors": 0,
+    "junit_sha256": "ee3c818678c14b2c1837ad317b337f9d12da35efa2bb6dcc72f31b014cc16c5e"
+  },
+  "ruff": "pass",
+  "local_database": {
+    "scope": "local",
+    "base_sha256": "fcda9e553195e41b6660a7b2319720bef772b404e724de385ab535651c41e5fb",
+    "manifest_sha256": "6464c7f630144a6a45baee5338ca354bc33d159b035aba7f5053d842b133012d",
+    "databases": {
+      "ph_window.sqlite": {
+        "sha256": "94ee29eaa172790240d45de33468cc488857f3d6f4345739eb6a1fbba7585665",
+        "tables": 102,
+        "rows_including_audits": 40601,
+        "field_comparison": "pass",
+        "checks": "pass"
+      },
+      "ph_window.duckdb": {
+        "sha256": "0d881dd0a6e08d0a9250514d40cc89ad10ebe63391968878edf224a00e0c2cc7",
+        "tables": 102,
+        "rows_including_audits": 40601,
+        "field_comparison": "pass",
+        "checks": "pass"
+      }
+    }
+  },
+  "shared_database": {
+    "scope": "shared",
+    "base_sha256": "ee4218dc6dc88be53edc93fa83ac376fd7f5d263db6039f5887324e792d1cd4b",
+    "manifest_sha256": "6464c7f630144a6a45baee5338ca354bc33d159b035aba7f5053d842b133012d",
+    "databases": {
+      "ph_window.sqlite": {
+        "sha256": "e5154d96256173e8f9437ab047b0b02437f3edef5843aa4e76b6304d3424d412",
+        "tables": 58,
+        "rows_including_audits": 2861,
+        "field_comparison": "pass",
+        "checks": "pass"
+      }
+    }
+  },
+  "replay": {
+    "shared_sqlite_byte_identical": true,
+    "aggregate_byte_identical": 11,
+    "identity_files": 6,
+    "review_files": 7,
+    "recovery_generated_files": 7,
+    "gradient_generated_files": 7,
+    "marker_pixels": 7,
+    "food_full_text_checksums": 25,
+    "prior_databases_read_only_verified": true
+  },
+  "links": {
+    "method": "HTTP GET with redirects, retries via curl. URL fragments checked locally for Markdown targets.",
+    "external_status": [
+      {
+        "url": "https://acp.copernicus.org/articles/20/3291/2020/",
+        "status": "200"
+      },
+      {
+        "url": "https://ars.els-cdn.com/content/image/1-s2.0-S0141813026025419-mmc1.docx",
+        "status": "200"
+      },
+      {
+        "url": "https://ars.els-cdn.com/content/image/1-s2.0-S0141813026025419-mmc5.csv",
+        "status": "200"
+      },
+      {
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "status": "200"
+      },
+      {
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "status": "200"
+      },
+      {
+        "url": "https://doi.org/10.1002/jms.1019",
+        "status": "403"
+      },
+      {
+        "url": "https://doi.org/10.1016/j.ijbiomac.2026.152614",
+        "status": "200"
+      },
+      {
+        "url": "https://doi.org/10.1074/jbc.M305926200",
+        "status": "200"
+      },
+      {
+        "url": "https://doi.org/10.1271/bbb.67.830",
+        "status": "403"
+      },
+      {
+        "url": "https://doi.org/10.3390/ijms24043889",
+        "status": "403"
+      },
+      {
+        "url": "https://doi.org/10.3929/ethz-b-000391914",
+        "status": "302"
+      },
+      {
+        "url": "https://doi.org/10.5281/zenodo.13169259",
+        "status": "200"
+      },
+      {
+        "url": "https://iris.uniroma1.it/bitstream/11573/1722304/1/DelGiudice_supplementare_An-albumin_2024.pdf",
+        "status": "403"
+      },
+      {
+        "url": "https://iris.uniroma1.it/handle/11573/1722304",
+        "status": "403"
+      },
+      {
+        "url": "https://mdpi-res.com/d_attachment/ijms/ijms-24-03889/article_deploy/html/images/ijms-24-03889-g001.png",
+        "status": "200"
+      },
+      {
+        "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12407640.1/KMAB_A_2553622_SM1025.docx",
+        "status": "200"
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10855866/",
+        "status": "200"
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11241723/",
+        "status": "200"
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11617681/",
+        "status": "200"
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12407640/",
+        "status": "200"
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12736099/",
+        "status": "200"
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13112020/",
+        "status": "200"
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2192414/pdf/",
+        "status": "200"
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2835945/",
+        "status": "200"
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2895244/",
+        "status": "200"
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3155373/",
+        "status": "200"
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3399096/",
+        "status": "200"
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3440338/",
+        "status": "200"
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3502241/",
+        "status": "200"
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4651016/",
+        "status": "200"
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5006049/",
+        "status": "200"
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5627599/",
+        "status": "200"
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6155906/",
+        "status": "200"
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6343770/",
+        "status": "200"
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6748598/",
+        "status": "200"
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6816434/",
+        "status": "200"
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6883049/",
+        "status": "200"
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6905150/",
+        "status": "200"
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7466219/",
+        "status": "200"
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9364021/",
+        "status": "200"
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9535325/",
+        "status": "200"
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9967780/",
+        "status": "200"
+      },
+      {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/14635128/",
+        "status": "203"
+      },
+      {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/7981212/",
+        "status": "203"
+      },
+      {
+        "url": "https://pubs.rsc.org/en/content/articlehtml/2024/ob/d4ob01289e",
+        "status": "403"
+      },
+      {
+        "url": "https://researchprofiles.ku.dk/en/publications/monoclonal-antibodies-follow-distinct-aggregation-pathways-during/",
+        "status": "403"
+      },
+      {
+        "url": "https://www.jci.org/articles/view/106456/files/pdf",
+        "status": "200"
+      },
+      {
+        "url": "https://www.researchgate.net/figure/SE-HPLC-results-for-three-IgG-subclasses-after-acidification-a-and-neutralization-b_fig2_283739949",
+        "status": "403"
+      },
+      {
+        "url": "https://www.researchgate.net/figure/The-percentage-of-monomer-dimer-and-higher-molecular-weight-species-HMWS-peak-areas_fig3_283739949",
+        "status": "403"
+      }
+    ]
+  }
+}

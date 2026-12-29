@@ -1,0 +1,32 @@
+﻿date,group,query,disposition
+2026-12-29,01,"""fluorescence"" GFP ""neutralization"" ""pH"" fluorescence recovery pH 2.0 renaturation table alkaline eGFP",CLAMP
+2026-12-29,01,"site:pmc.ncbi.nlm.nih.gov green fluorescent protein ""upon neutralization"" fluorescence recovery pH 2 acid denaturation",CLAMP
+2026-12-29,01,"""GFP"" fluorescence restoration ""pH"" change reversible cycle pH 3 neutral GFP observed intensity low refill",仅检索参考
+2026-12-29,02,"""circul* dichroism"" protein ""pH readjustment"" serum albumin tertiary structure original pH recovered alkaline conformation",未定量
+2026-12-29,02,"protein ""pH-shifting"" ""pH 12"" ""back to"" tertiary structure fluorescence table before pH 7 native dairy protein",DAI
+2026-12-29,02,"site:pmc.ncbi.nlm.nih.gov alkaline protein pH shift ""pH 12"" ""pH 7"" circular dichroism alkali neutralized native secondary structure values protein",DAI
+2026-12-29,03,"site:pmc.ncbi.nlm.nih.gov apoferritin ""reassembly"" ""DLS"" ""pH 2"" disassembly native hydrodynamic diameter size pH 7",AFM ACP XING
+2026-12-29,03,"site:pmc.ncbi.nlm.nih.gov ""apoferritin"" reassembly pH 2 SAXS reversible Rg pH 7 size",ACP SANS
+2026-12-29,03,"""pH 2"" disassembly of apoferritin pH 7  diameter ""reassembly"" SEC measured DLS nm",ACP
+2026-12-29,04,"""alkaline"" ""shifted back"" ""pH 12"" ""particle size"" protein isolate ""pH 7"" measured soy pH 12 measured transient alkaline structural changes pH cycle",混合食品与综述
+2026-12-29,04,"""pH 7-12-7"" protein isolate fluorescence ""pH 12"" structure protein",转05
+2026-12-29,04,"""pH 7→12→7"" ""protein"" structure pH 7 fluorescence measured structure table",转05
+2026-12-29,05,"""Probing the pH sensitivity of R-phycoerythrin"" ""12"" pH cycles structure reversible pdf",未核可用原表
+2026-12-29,05,"phycoerythrin ""pH cycle"" ""pH 7"" conformation reversibility pH recovery ""cycles"" table",未核可用原表
+2026-12-29,05,"""pH"" ""upon neutralization"" ""phycocyanin"" reversible acid particle spectra",未核可用原表
+2026-12-29,06,"""pH"" ""back to pH"" ""intrinsic fluorescence"" native neutralization beta-lactoglobulin shifts extreme pH 2 recovery reversible unfolding whey proteins",PMC1614494 XML 未获
+2026-12-29,06,"""protein"" ""back to pH 7"" ""pH 12"" reversed circular dichroism reversible folding solution secondary structure beta albumin",未新增
+2026-12-29,06,"""back to pH"" ""circular dichroism"" acid dissociation reassembly albumin nonenzymatic myoglobin reversibility",未新增
+2026-12-29,07,"""recovery of fluorescence"" ""pH"" superfolder sfGFP denaturation acid refolding pH 2 refolding fluorescence kinetics protein recovery 100% pH shift",HUA
+2026-12-29,07,"""fluorescence recovery"" ""acid"" pH green fluorescent protein ""refolding"" pH 2, denaturation  renaturation acid fluorescence pH 7.5",HUA
+2026-12-29,07,"""green fluorescent protein"" ""pH"" ""reversibility"" pH cycling recombinant protein pH 3 pH 7 eGFP pH recovered pH signal pH 2 buffer",转08
+2026-12-29,08,"""Reversible and irreversible fluorescence activity of the Enhanced Green Fluorescent Protein"" pdf ""pH"" dissertation thesis Brazil",S014181302034321X 未取原表
+2026-12-29,08,"""reversibilidade"" EGFP pH proteína fluorescente verde pH 4 tese recuperação fluorescência pH acido",未核可用原表
+2026-12-29,08,"""reversible and irreversible fluorescence activity"" green fluorescent data mendeley repository PDF eGFP buffer",未核可用原表
+2026-12-29,09,"""recovery of fluorescence"" ""pH"" superfolder ""acid-denatured"" acid unfold refolding buffer neutralized % GFP ""pH 2"" time ""Table"" site:pmc.ncbi.nlm.nih.gov",GFP
+2026-12-29,09,"site:pmc.ncbi.nlm.nih.gov ""acid denaturation"" GFP ""fluorescence"" pH ""refolding"" time acid denatured original fluorescence percentage",GFP
+2026-12-29,09,"site:pmc.ncbi.nlm.nih.gov ""pH"" fluorescence reversibility pH cycling fluorescent protein repeated cycles pH sensitivity pH 5 8 purified protein",XU LIU SIM
+2026-12-29,10,"""Thomas Skamris"" 2016 Monoclonal IgG3 ""SE-HPLC"" pdf thesis aggregates pH 3.3 Copenhagen skamris thesis ""Distinct aggregation pathways""",SK 初筛检索词未用作亚类证据
+2026-12-29,10,"""Monoclonal Antibodies Follow Distinct Aggregation Pathways"" Skamris filetype:pdf 2016 figure monomer recovery incubation 10 min normalized",SK
+2026-12-29,10,"""Skamris"" ""changes"" ""IgG4"" ""normalized"" 3.3 pdf incubation ""monomer"" IgG2 thesis Copenhagen Kobenhavn aggregation follow distinct",SK
+2026-12-29,11,"Europe PMC TITLE_ABS:""pH-shift"" AND TITLE_ABS:""alkaline""",接口响应未用于计数

@@ -1,0 +1,30 @@
+﻿id,engine,query,hits,snapshot_sha256
+EP00,Europe PMC,"OPEN_ACCESS:Y AND (TITLE_ABS:ovalbumin AND (""pH 10"" OR ""pH 11"" OR ""pH 12"" OR ""pH 9"") AND (""alkaline"" OR ""shifting""))",23,71bc22ce73b8ad8203cf138fb5d26b492de7ff6c1e5d9c0d0459ec323e9e75d4
+EP01,Europe PMC,"OPEN_ACCESS:Y AND (TITLE_ABS:""beta-lactoglobulin"" AND (""pH 10"" OR ""pH 11"" OR ""pH 12""))",4,03c3d39df07e6d451e62b2588b4be8479d852fc4a1801c7db53cd8a55ee17aec
+EP02,Europe PMC,"OPEN_ACCESS:Y AND (TITLE:""albumin"" AND (TITLE_ABS:""alkaline"" OR TITLE_ABS:""pH-induced"") AND (""pH 8"" OR ""pH 9"" OR ""pH 10""))",8,adfa3ba96ef20df4be605efcacc2a3b7b137ca77e2ee1a9657d2f2e3157acfb6
+EP03,Europe PMC,"OPEN_ACCESS:Y AND ((TITLE:myosin OR TITLE:myoglobin OR TITLE:hemoglobin) AND (""pH 10"" OR ""pH 11"" OR ""pH 12"" OR ""pH 9"") AND (""pH shift"" OR ""alkaline pH"" OR ""solubility""))",27,f64a694683adcaea3ecc145cfa7587984646b8cb5daf9c36889cb41f1f351e3d
+EP04,Europe PMC,"OPEN_ACCESS:Y AND ((TITLE:glycinin OR TITLE:conglycinin OR TITLE:zein OR TITLE:casein OR TITLE:caseinate) AND (""pH 10"" OR ""pH 11"" OR ""pH 12"") AND (""pH shift"" OR ""alkaline"" OR ""pH 9""))",43,ce9a9b57de5c31aec82923644d0a509527bea512929da0339b725084bae3fa67
+EP05,Europe PMC,"OPEN_ACCESS:Y AND ((TITLE:""pH-shifting"" OR TITLE:""pH-shift"" OR TITLE:""alkaline pH"" OR TITLE:""pH treatments"") AND (""protein"" AND (""pH 10"" OR ""pH 11"" OR ""pH 12"")))",58,4e046ee47e308433ecdf31d56c08fa6b23113f8bdd304c1bbc7d7537898454b4
+EP06,Europe PMC,"OPEN_ACCESS:Y AND ((TITLE:phycocyanin OR TITLE:lactoferrin OR TITLE:lactalbumin OR TITLE:ovalbumin OR TITLE:collagen OR TITLE:fibroin) AND (""pH 10"" OR ""pH 11"" OR ""pH 12"") AND (""pH 9"" OR ""pH 8"" OR ""alkaline pH""))",55,b968f1c052fea660afdcdc6b20bef315f6f53676be510304146bf042066a8ac5
+EP07,Europe PMC,"OPEN_ACCESS:Y AND ((TITLE:""pH"" AND TITLE:""stability"") AND (""pH 9"" OR ""pH 10"") AND (""protein"" AND (""secondary structure"" OR ""denaturation"")) NOT (TITLE:""enzyme"" OR TITLE:""activity""))",14,7af2d1687ac7ca5d09034ffcba57d600b0cd85dd463df546c4c2f10a102fed78
+EP08,Europe PMC,"OPEN_ACCESS:Y AND ((TITLE:""protein"" AND TITLE:""solubility"") AND (""pH 8"" OR ""pH 9"") AND (""pH 10"" OR ""pH 11"" OR ""pH 12""))",4,342cf5d34e8d07b75e02b8c452727aca88ae4eb75962570ca19b464f4eddd8b7
+EP09,Europe PMC,"OPEN_ACCESS:Y AND ((TITLE:""albumin"" OR TITLE:""globulin"") AND (""pH 9"" AND ""pH 10"") AND (""spectroscopy"" OR ""protein solubility""))",4,3c32df9136fb2d00478455624a95c3e484628508d2ea80c7f52d01445c49b030
+EP10,Europe PMC,"OPEN_ACCESS:Y AND (TITLE:collagen AND (""pH 10"" OR ""pH 11"" OR ""pH 12"" OR ""pH 9"") AND ""solubility"")",49,d7132e3c6b6c697be7690c2263a1446dabd9ab4720590d40743ea0f7738e30b2
+EP11,Europe PMC,"OPEN_ACCESS:Y AND (TITLE:gelatin AND (""pH 10"" OR ""pH 11"" OR ""pH 12"" OR ""pH 9"") AND ""solubility"")",71,b365534e72f5e13ebcc9114c95368bc1492f37e98ff2dbeda2e024eb3531b802
+EP12,Europe PMC,"OPEN_ACCESS:Y AND ((TITLE:globulin OR TITLE:albumin OR TITLE:conglycinin OR TITLE:""11S"" OR TITLE:""7S"" OR TITLE:""legumin"") AND (""solubility"" AND ""pH"" AND ""alkaline""))",157,535bb10259fc4746dd18f052ec1ae850a1472353a3238cc229ffd18b615d5fad
+EP13,Europe PMC,"OPEN_ACCESS:Y AND ((TITLE:""solubility"" OR TITLE:""pH"") AND TITLE_ABS:""protein isolate"" AND ""pH 10"")",23,8f067948d3f57f9f2f4e92e8a6dacfe56f1df5be49df09e4580b5bc8fa6851c3
+EP14,Europe PMC,"OPEN_ACCESS:Y AND (TITLE:""structural"" AND TITLE:""alkaline"" AND (""pH 10"" OR ""pH 11"" OR ""pH 12"" OR ""pH 9"") AND ""protein"")",12,06b539e0fc3a03adb4a5f26cebb9b592f2b874da071583cc7f3afc49a6ad8f99
+EP15,Europe PMC,"OPEN_ACCESS:Y AND ((TITLE:""pH"" AND TITLE:""protein"") AND (TITLE_ABS:""alkaline"" OR TITLE_ABS:""secondary structure"") AND ""pH 10"")",20,07672910a9967fe933227c9c4505f24399d9552f753fb6cfd0fa77670507fa11
+EP16,Europe PMC,"OPEN_ACCESS:Y AND ((TITLE:""ovalbumin"" OR TITLE:""ovotransferrin"" OR TITLE:""ovomucin"" OR TITLE:""ovomucoid"") AND (""pH 9"" OR ""pH 10"" OR ""pH 11"" OR ""pH 12"" OR ""alkaline treatment""))",20,8446555c146eeed895d3fa989fdf00713343013c6aa770b31f7b7f7fe82935df
+EP17,Europe PMC,"OPEN_ACCESS:Y AND ((TITLE:""solubility"" OR TITLE:""stability"") AND (""protein solubility"" OR ""protein isolate"") AND (""pH 9"" OR ""pH 10"" OR ""pH 11"" OR ""pH 12""))",68,a3aeaf6aba7ac2a5f6880a7711f18faa8b659050326c0767a32d94aa96afc654
+EP18,Europe PMC,"OPEN_ACCESS:Y AND ((TITLE:""pH"" OR TITLE:""alkali"") AND TITLE_ABS:""albumin"" AND ""alkaline"" AND ""structure"")",30,aa40d485cec183ecf4639a9e38fb2c9ee2f668ce015442d39ac94b12977223a4
+EP19,Europe PMC,"OPEN_ACCESS:Y AND ((TITLE:""protein"" OR TITLE:""gelatin"") AND TITLE_ABS:""alkaline"" AND TITLE_ABS:""pH"" AND (""pH 10"" AND ""pH 11"") AND ""solubility"")",24,ed035ab73f3fc1902365d62572ec29c1b18c415502eecb8ed8af7a44b74e7d9e
+EP20,Europe PMC,"OPEN_ACCESS:Y AND ((TITLE:""pH"" OR TITLE:""alkali"") AND (""isoelectric"" OR ""pH treatment"") AND (""pH 9"" OR ""pH 10"") AND (""food protein"" OR ""protein isolate"" OR ""myofibrillar""))",46,1c47f6ca198985e8cbfe5488de72477bd8686fde30f1b9415f1f37f4121ee36a
+W0,web,"""pH 10"" ""pH 11"" ""pH 12"" ovalbumin alkaline secondary structure solubility stability",,
+W1,web,"""pH 10"" ""pH 11"" ""pH 12"" ""bovine serum albumin"" alpha helix alkaline denaturation",,
+W2,web,"""pH 10"" ""pH 11"" ""pH 12"" ""beta-lactoglobulin"" pH-shift protein structure changes",,
+W3,web,"""pH 10"" ""pH 11"" ""pH 12"" ""glycinin"" alkaline protein structure soy secondary structure",,
+W4,web,PMC6905150 pH SPINK1 examination,,
+W5,web,PMC2192414 protein pH dissociation data,,
+W6,web,"""pH 10"" ""pH 11"" pH-shifting food protein pure myosin denaturation solubility",,
+W7,web,"""pH 10"" ""pH 11"" alkaline pH treatment phycocyanin stability at temperature",,

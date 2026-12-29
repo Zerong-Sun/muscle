@@ -1,0 +1,17 @@
+{
+  "papers": 8,
+  "counts": {
+    "PMC3399096": 11,
+    "PMC3502241": 14,
+    "PMC6816434": 7,
+    "PMC6748598": 20
+  },
+  "existing": 27,
+  "new_positions": 25,
+  "process_only": 3,
+  "shared_baseline": 1,
+  "disputed_cells": 2,
+  "isolated": 20,
+  "matched_graph_marks": 7,
+  "strict_three_stage": 0
+}

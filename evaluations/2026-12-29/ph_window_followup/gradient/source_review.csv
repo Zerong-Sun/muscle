@@ -1,0 +1,66 @@
+﻿pmcid,study,source,batch,n_tables,literal_ph_mentions,decision,reason
+PMC10058559,10.3390/mi14030678,https://pmc.ncbi.nlm.nih.gov/articles/PMC10058559/,EuropePMC,1,11,screen_only,仅初筛原文表头及碱性关键词，未进入数值复核，不推断无梯度。
+PMC10137522,10.3390/gels9040300,https://pmc.ncbi.nlm.nih.gov/articles/PMC10137522/,EuropePMC,3,9,screen_only,仅初筛原文表头及碱性关键词，未进入数值复核，不推断无梯度。
+PMC10137719,10.3390/gels9040270,https://pmc.ncbi.nlm.nih.gov/articles/PMC10137719/,EuropePMC,0,11|11.0|9|9.0,screen_only,仅初筛原文表头及碱性关键词，未进入数值复核，不推断无梯度。
+PMC10340486,10.3390/foods12132589,https://pmc.ncbi.nlm.nih.gov/articles/PMC10340486/,EuropePMC,1,10|11|8|8.5|9,temperature_missing,表 1 只报室温。藜麦提取与等电沉淀选择不同组分，不视作相同受测实体。
+PMC10453166,10.3390/foods12163046,https://pmc.ncbi.nlm.nih.gov/articles/PMC10453166/,EuropePMC,2,10|10.0|11|12|12.0|8.3|8.5,screen_only,仅初筛原文表头及碱性关键词，未进入数值复核，不推断无梯度。
+PMC10817565,10.3390/md22010045,https://pmc.ncbi.nlm.nih.gov/articles/PMC10817565/,EuropePMC,0,10|8|8.3,no_hold,图 3–5，鱼皮胶原不同 pH 的红外信号缺明确暴露时长及温度。微观结构和电位另测。
+PMC10855866,10.3390/ijms25031743,https://pmc.ncbi.nlm.nih.gov/articles/PMC10855866/,EuropePMC,1,10|8|8.5|9,no_hold,图 7E 结果段。αS1 酪蛋白 CD 谷位及对应椭圆率，缺停留时间、配方与温度，7F 另测。
+PMC11049473,10.3390/gels10040237,https://pmc.ncbi.nlm.nih.gov/articles/PMC11049473/,EuropePMC,2,8.0|9.75,screen_only,仅初筛原文表头及碱性关键词，未进入数值复核，不推断无梯度。
+PMC11157214,10.1016/j.crfs.2024.100778,https://pmc.ncbi.nlm.nih.gov/articles/PMC11157214/,EuropePMC,4,9|9.5,single_base,表 2 实验背景下碱侧仅 9.5，添加不同成分不能增补 pH。
+PMC11203782,10.3390/ijms25126369,https://pmc.ncbi.nlm.nih.gov/articles/PMC11203782/,EuropePMC,3,10|11|12|8|9,stock,表 3 为不同提取溶剂标称 pH、不同回收组成的酒糟混合蛋白。原料加入后实测 pH 未核到。
+PMC11241723,10.3390/foods13131988,https://pmc.ncbi.nlm.nih.gov/articles/PMC11241723/,EuropePMC,2,10|11|11.0|11.5|12|8.0|9,mixture,表 1，无磁场，猪肉先处理后分离肌原纤维组分，热转变有选择性。另臂磁场和温度未匹配，排除。
+PMC11336609,10.1016/j.heliyon.2024.e35438,https://pmc.ncbi.nlm.nih.gov/articles/PMC11336609/,EuropePMC,3,12,changing_formula,表 1 与表 3，卵清蛋白溶剂配比随 pH 变化。黏度、扩散及热力学估计不转损伤率。
+PMC11476811,10.3390/ijms251910439,https://pmc.ncbi.nlm.nih.gov/articles/PMC11476811/,EuropePMC,0,10|8|9,screen_only,仅初筛原文表头及碱性关键词，未进入数值复核，不推断无梯度。
+PMC11617681,10.1016/j.psj.2024.104515,https://pmc.ncbi.nlm.nih.gov/articles/PMC11617681/,EuropePMC,2,10|10.0|9,no_hold,表 1，5% 水相卵清蛋白。预试时温组合未逐行关联，沉降分母定义不足。不借用巴氏条件。
+PMC11640181,10.3390/foods13233857,https://pmc.ncbi.nlm.nih.gov/articles/PMC11640181/,EuropePMC,1,10,screen_only,仅初筛原文表头及碱性关键词，未进入数值复核，不推断无梯度。
+PMC11732509,10.1016/j.fochx.2024.102104,https://pmc.ncbi.nlm.nih.gov/articles/PMC11732509/,EuropePMC,3,8.0|9|9.0,screen_only,仅初筛原文表头及碱性关键词，未进入数值复核，不推断无梯度。
+PMC11751715,10.1002/fsn3.4760,https://pmc.ncbi.nlm.nih.gov/articles/PMC11751715/,EuropePMC,1,10|10.0|9|9.0,screen_only,仅初筛原文表头及碱性关键词，未进入数值复核，不推断无梯度。
+PMC11840538,10.1016/j.psj.2025.104816,https://pmc.ncbi.nlm.nih.gov/articles/PMC11840538/,EuropePMC,2,10|8,screen_only,仅初筛原文表头及碱性关键词，未进入数值复核，不推断无梯度。
+PMC11898708,10.3390/foods14050905,https://pmc.ncbi.nlm.nih.gov/articles/PMC11898708/,EuropePMC,3,8|8.09|9,screen_only,仅初筛原文表头及碱性关键词，未进入数值复核，不推断无梯度。
+PMC11899687,10.3390/foods14050853,https://pmc.ncbi.nlm.nih.gov/articles/PMC11899687/,EuropePMC,1,12,screen_only,仅初筛原文表头及碱性关键词，未进入数值复核，不推断无梯度。
+PMC11933183,10.1007/s00253-025-13458-6,https://pmc.ncbi.nlm.nih.gov/articles/PMC11933183/,EuropePMC,2,11|12,estimate_or_buffer,图 3、4，纯化色素蛋白只核到约数或曲线，缓冲液 pH 与样品终值须核，脱色不代表主链断裂。
+PMC11946505,10.1016/j.psj.2025.104975,https://pmc.ncbi.nlm.nih.gov/articles/PMC11946505/,EuropePMC,1,10|8,screen_only,仅初筛原文表头及碱性关键词，未进入数值复核，不推断无梯度。
+PMC12005301,10.1016/j.ultsonch.2025.107342,https://pmc.ncbi.nlm.nih.gov/articles/PMC12005301/,EuropePMC,2,10|10.5,screen_only,仅初筛原文表头及碱性关键词，未进入数值复核，不推断无梯度。
+PMC12154270,10.3390/foods14111952,https://pmc.ncbi.nlm.nih.gov/articles/PMC12154270/,EuropePMC,1,10.0|8.0|9.0,screen_only,仅初筛原文表头及碱性关键词，未进入数值复核，不推断无梯度。
+PMC12271623,10.1016/j.ultsonch.2025.107436,https://pmc.ncbi.nlm.nih.gov/articles/PMC12271623/,EuropePMC,1,10|11|12|8|8.0,screen_only,仅初筛原文表头及碱性关键词，未进入数值复核，不推断无梯度。
+PMC12368733,10.1021/acsomega.5c02637,https://pmc.ncbi.nlm.nih.gov/articles/PMC12368733/,EuropePMC,4,12,screen_only,仅初筛原文表头及碱性关键词，未进入数值复核，不推断无梯度。
+PMC12385976,10.3390/foods14162887,https://pmc.ncbi.nlm.nih.gov/articles/PMC12385976/,EuropePMC,2,10|12|8.3,screen_only,仅初筛原文表头及碱性关键词，未进入数值复核，不推断无梯度。
+PMC12428537,10.3390/foods14173069,https://pmc.ncbi.nlm.nih.gov/articles/PMC12428537/,EuropePMC,1,12,acid_only,表 1 稻米白蛋白是 pH 2 和 7，表首数字为加热时长。
+PMC12489620,10.1021/acsomega.4c10144,https://pmc.ncbi.nlm.nih.gov/articles/PMC12489620/,EuropePMC,1,11|11.0|9|9.0,single_base,表 1，实际乳球蛋白对比为 7.4 与 11，其他处理含纳米颗粒。
+PMC12514543,10.1016/j.fochx.2025.103078,https://pmc.ncbi.nlm.nih.gov/articles/PMC12514543/,EuropePMC,3,8|8.0|9|9.0,screen_only,仅初筛原文表头及碱性关键词，未进入数值复核，不推断无梯度。
+PMC12516567,10.1016/j.ultsonch.2025.107592,https://pmc.ncbi.nlm.nih.gov/articles/PMC12516567/,EuropePMC,1,12,screen_only,仅初筛原文表头及碱性关键词，未进入数值复核，不推断无梯度。
+PMC12767791,10.1016/j.ultsonch.2025.107718,https://pmc.ncbi.nlm.nih.gov/articles/PMC12767791/,EuropePMC,6,10|12|8,screen_only,仅初筛原文表头及碱性关键词，未进入数值复核，不推断无梯度。
+PMC12785756,10.3390/foods15010044,https://pmc.ncbi.nlm.nih.gov/articles/PMC12785756/,EuropePMC,5,10|10.2|12,screen_only,仅初筛原文表头及碱性关键词，未进入数值复核，不推断无梯度。
+PMC12842685,10.3390/md24010028,https://pmc.ncbi.nlm.nih.gov/articles/PMC12842685/,EuropePMC,3,,screen_only,仅初筛原文表头及碱性关键词，未进入数值复核，不推断无梯度。
+PMC12843633,10.3390/molecules31020381,https://pmc.ncbi.nlm.nih.gov/articles/PMC12843633/,EuropePMC,0,9,screen_only,仅初筛原文表头及碱性关键词，未进入数值复核，不推断无梯度。
+PMC12897223,10.3390/foods15030593,https://pmc.ncbi.nlm.nih.gov/articles/PMC12897223/,EuropePMC,3,11,screen_only,仅初筛原文表头及碱性关键词，未进入数值复核，不推断无梯度。
+PMC12992074,10.1016/j.ultsonch.2026.107805,https://pmc.ncbi.nlm.nih.gov/articles/PMC12992074/,EuropePMC,0,11|8|8.0|9.0,screen_only,仅初筛原文表头及碱性关键词，未进入数值复核，不推断无梯度。
+PMC13298252,10.3390/foods15122144,https://pmc.ncbi.nlm.nih.gov/articles/PMC13298252/,EuropePMC,1,9.0,screen_only,仅初筛原文表头及碱性关键词，未进入数值复核，不推断无梯度。
+PMC13341045,10.1002/jsfa.70675,https://pmc.ncbi.nlm.nih.gov/articles/PMC13341045/,EuropePMC,8,11|12|9,changing_formula,表 1、3、5，榛子分离蛋白的压力随 pH 变化，需匹配同压力再核时长。
+PMC13485609,10.1016/j.ultsonch.2026.107998,https://pmc.ncbi.nlm.nih.gov/articles/PMC13485609/,EuropePMC,0,11|12,screen_only,仅初筛原文表头及碱性关键词，未进入数值复核，不推断无梯度。
+PMC13664372,10.3390/foods15193501,https://pmc.ncbi.nlm.nih.gov/articles/PMC13664372/,EuropePMC,1,10|11|8|9,screen_only,仅初筛原文表头及碱性关键词，未进入数值复核，不推断无梯度。
+PMC13762939,10.3390/foods15213840,https://pmc.ncbi.nlm.nih.gov/articles/PMC13762939/,EuropePMC,5,8.0,screen_only,仅初筛原文表头及碱性关键词，未进入数值复核，不推断无梯度。
+PMC2192414,10.1084/jem.183.1.119,https://pmc.ncbi.nlm.nih.gov/articles/PMC2192414/,F_transfer,0,,acid_only,"PDF pp.120–123, SDS-PAGE, ANS, CD。原文研究中性转弱酸，XML 无正文，另核 PDF，无双碱侧。"
+PMC2238015,10.1085/jgp.27.4.355,https://pmc.ncbi.nlm.nih.gov/articles/PMC2238015/,EuropePMC,0,,screen_only,仅初筛原文表头及碱性关键词，未进入数值复核，不推断无梯度。
+PMC5355576,10.5851/kosfa.2017.37.1.123,https://pmc.ncbi.nlm.nih.gov/articles/PMC5355576/,EuropePMC,0,11|9.0|9.5,screen_only,仅初筛原文表头及碱性关键词，未进入数值复核，不推断无梯度。
+PMC6337652,10.3390/ijms20010058,https://pmc.ncbi.nlm.nih.gov/articles/PMC6337652/,EuropePMC,1,10,screen_only,仅初筛原文表头及碱性关键词，未进入数值复核，不推断无梯度。
+PMC6641891,10.1021/acsomega.7b00366,https://pmc.ncbi.nlm.nih.gov/articles/PMC6641891/,EuropePMC,5,9|9.0,screen_only,仅初筛原文表头及碱性关键词，未进入数值复核，不推断无梯度。
+PMC6905150,10.1016/j.bbapap.2019.140281,https://pmc.ncbi.nlm.nih.gov/articles/PMC6905150/,F_transfer,0,8.0,acid_only,图 4 的 CD 从 pH 8 到 3，只有一个碱侧端点。抑制活性与结合信号未当作结构量。
+PMC7466219,10.3390/foods9081055,https://pmc.ncbi.nlm.nih.gov/articles/PMC7466219/,EuropePMC,1,10|12|8|9,screen_only,仅初筛原文表头及碱性关键词，未进入数值复核，不推断无梯度。
+PMC8152521,10.1039/c9sc05050g,https://pmc.ncbi.nlm.nih.gov/articles/PMC8152521/,EuropePMC,0,8.0|8.5,screen_only,仅初筛原文表头及碱性关键词，未进入数值复核，不推断无梯度。
+PMC8158727,10.3390/molecules26103015,https://pmc.ncbi.nlm.nih.gov/articles/PMC8158727/,EuropePMC,2,11|12|9|9.0,screen_only,仅初筛原文表头及碱性关键词，未进入数值复核，不推断无梯度。
+PMC8387769,10.1016/j.heliyon.2021.e07824,https://pmc.ncbi.nlm.nih.gov/articles/PMC8387769/,EuropePMC,1,8.8|9,single_base,二级结构热处理表中只有单一 pH 9，其他数字为温度。
+PMC8471907,10.3390/membranes11090694,https://pmc.ncbi.nlm.nih.gov/articles/PMC8471907/,EuropePMC,5,10|8|9,single_base,不同分离法不能补成同一组分的两级碱侧，二级结构表仅见 pH 9。
+PMC8840737,10.3390/molecules27031059,https://pmc.ncbi.nlm.nih.gov/articles/PMC8840737/,EuropePMC,7,10.0|8.0|9.0,single_base,表中 2S/7S/11S 是组分，CD 只有单个碱侧 pH。
+PMC9102789,10.3390/foods11091296,https://pmc.ncbi.nlm.nih.gov/articles/PMC9102789/,EuropePMC,2,11|8|9,screen_only,仅初筛原文表头及碱性关键词，未进入数值复核，不推断无梯度。
+PMC9180759,10.3390/foods11111637,https://pmc.ncbi.nlm.nih.gov/articles/PMC9180759/,EuropePMC,2,10|9|9.6,single_base,鸡血清白蛋白主要对比酸、中性、一个碱侧。检测缓冲液不是额外暴露。
+PMC9364021,10.1016/j.ultsonch.2022.106108,https://pmc.ncbi.nlm.nih.gov/articles/PMC9364021/,EuropePMC,1,12|12.5,mixture,表 1，仅取无超声紫苏分离蛋白的回调粒径与电位。配对时间明确，复测延迟未知，使用范围受限。
+PMC9535325,10.1016/j.ultsonch.2022.106186,https://pmc.ncbi.nlm.nih.gov/articles/PMC9535325/,EuropePMC,0,,screen_only,仅初筛原文表头及碱性关键词，未进入数值复核，不推断无梯度。
+PMC9777772,10.3390/foods11243960,https://pmc.ncbi.nlm.nih.gov/articles/PMC9777772/,EuropePMC,4,11|9,screen_only,仅初筛原文表头及碱性关键词，未进入数值复核，不推断无梯度。
+PMC9857781,10.3390/foods12020368,https://pmc.ncbi.nlm.nih.gov/articles/PMC9857781/,EuropePMC,1,9.0,screen_only,仅初筛原文表头及碱性关键词，未进入数值复核，不推断无梯度。
+PMC9958788,10.3390/jfb14020087,https://pmc.ncbi.nlm.nih.gov/articles/PMC9958788/,EuropePMC,4,10.0|11.0|9.0,temperature_missing,图 7，梭鱼胶原有多点溶解曲线。萃取温度与独立溶解试验温度未明确绑定，图值不作原表。
+PMC9967780,10.3390/ijms24043889,https://pmc.ncbi.nlm.nih.gov/articles/PMC9967780/,EuropePMC,0,10|11|12|8|9,figure_only,图 1b，I 型胶原，混合后仪表定 pH，时温可对齐。图读浊度表征组装，不能换算整链存留。
+,10.1002/jms.1019,https://doi.org/10.1002/jms.1019,C_recheck,,,existing,牛乳球蛋白 B 六条，原液 pH 与实测暴露 pH 分开。
+,10.1271/bbb.67.830,https://doi.org/10.1271/bbb.67.830,C_recheck,,,existing,三初态和各自参照，按本地原图转录复核。
+PMC6155906,10.3390/molecules22010034,https://doi.org/10.3390/molecules22010034,C_recheck,,,existing,表 3 原文 XML，牛与人各一个处理和一个参照。

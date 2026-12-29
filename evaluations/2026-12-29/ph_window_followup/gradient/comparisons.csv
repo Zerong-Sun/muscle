@@ -1,0 +1,29 @@
+﻿study,material,method,endpoint,stage,context_id,record_ids,ph_count,points,matched,entity,exact,scope,admitted,reason
+10.1002/jms.1019,BLG-B,far-UV CD with CDSSTR,unordered secondary structure,during,isolated_GR0001,GR0001,0,1,0,0,0,single_or_incomplete,0,加样前 pH，离子强度可变，缺停留时间。CD 测温不填处理温度。
+10.1002/jms.1019,BLG-B,far-UV CD with CDSSTR,unordered secondary structure,during,isolated_GR0002,GR0002,0,1,0,0,0,single_or_incomplete,0,加样前 pH，离子强度可变，缺停留时间。CD 测温不填处理温度。
+10.1002/jms.1019,BLG-B,far-UV CD with CDSSTR,unordered secondary structure,during,isolated_GR0003,GR0003,0,1,0,0,0,single_or_incomplete,0,加样前 pH，离子强度可变，缺停留时间。CD 测温不填处理温度。
+10.1002/jms.1019,BLG-B,nano-ESI-MS,apparent denatured signal,during,isolated_GR0004,GR0004,0,1,0,0,0,single_or_incomplete,0,加样前 pH，离子强度可变，缺停留时间。CD 测温不填处理温度。
+10.1002/jms.1019,BLG-B,nano-ESI-MS,apparent denatured signal,during,isolated_GR0005,GR0005,0,1,0,0,0,single_or_incomplete,0,加样前 pH，离子强度可变，缺停留时间。CD 测温不填处理温度。
+10.1002/jms.1019,BLG-B,nano-ESI-MS,apparent native-like folded monomer signal,during,isolated_GR0006,GR0006,0,1,0,0,0,single_or_incomplete,0,加样前 pH，离子强度可变，缺停留时间。CD 测温不填处理温度。
+10.1271/bbb.67.830,intact starting material,DSC,DSC thermal transition,other,isolated_GR0008,GR0008,1,1,0,0,0,single_or_incomplete,0,三个前处理初态共享参考亲本，每一初态仅有单个碱侧点。
+10.1271/bbb.67.830,protease pre-nicked starting material,DSC,DSC thermal transition,other,isolated_GR0010,GR0010,1,1,0,0,0,single_or_incomplete,0,三个前处理初态共享参考亲本，每一初态仅有单个碱侧点。
+10.1271/bbb.67.830,protease pre-gapped starting material,DSC,DSC thermal transition,other,isolated_GR0012,GR0012,1,1,0,0,0,single_or_incomplete,0,三个前处理初态共享参考亲本，每一初态仅有单个碱侧点。
+10.3390/molecules22010034,HSA,CD,α-helix,returned,isolated_GR0014,GR0014,1,1,0,0,0,single_or_incomplete,0,各物种只有一次碱侧储藏。圆二色谱在另一 pH 下复测，延迟未核。
+10.3390/molecules22010034,BSA,CD,α-helix,returned,isolated_GR0016,GR0016,1,1,0,0,0,single_or_incomplete,0,各物种只有一次碱侧储藏。圆二色谱在另一 pH 下复测，延迟未核。
+10.1016/j.psj.2024.104515,ovalbumin 5% in water,sedimentation,sedimentation,other,isolated_GR0017,GR0017,1,1,0,0,0,single_or_incomplete,0,表 1，5% 水相卵清蛋白。预试时温组合未逐行关联，沉降分母定义不足。不借用巴氏条件。
+10.1016/j.psj.2024.104515,ovalbumin 5% in water,sedimentation,sedimentation,other,isolated_GR0018,GR0018,1,1,0,0,0,single_or_incomplete,0,表 1，5% 水相卵清蛋白。预试时温组合未逐行关联，沉降分母定义不足。不借用巴氏条件。
+10.1016/j.psj.2024.104515,ovalbumin 5% in water,sedimentation,sedimentation,other,isolated_GR0019,GR0019,1,1,0,0,0,single_or_incomplete,0,表 1，5% 水相卵清蛋白。预试时温组合未逐行关联，沉降分母定义不足。不借用巴氏条件。
+10.1016/j.psj.2024.104515,ovalbumin 5% in water,sedimentation,sedimentation,other,isolated_GR0020,GR0020,1,1,0,0,0,single_or_incomplete,0,表 1，5% 水相卵清蛋白。预试时温组合未逐行关联，沉降分母定义不足。不借用巴氏条件。
+10.3390/ijms25031743,human αS1-casein,CD,CD_minimum_wavelength,during,isolated_GR0021,GR0021,1,1,0,0,0,single_or_incomplete,0,图 7E 结果段。αS1 酪蛋白 CD 谷位及对应椭圆率，缺停留时间、配方与温度，7F 另测。
+10.3390/ijms25031743,human αS1-casein,CD,molar_ellipticity_at_minimum,during,isolated_GR0022,GR0022,1,1,0,0,0,single_or_incomplete,0,图 7E 结果段。αS1 酪蛋白 CD 谷位及对应椭圆率，缺停留时间、配方与温度，7F 另测。
+10.3390/ijms25031743,human αS1-casein,CD,CD_minimum_wavelength,during,isolated_GR0023,GR0023,1,1,0,0,0,single_or_incomplete,0,图 7E 结果段。αS1 酪蛋白 CD 谷位及对应椭圆率，缺停留时间、配方与温度，7F 另测。
+10.3390/ijms25031743,human αS1-casein,CD,molar_ellipticity_at_minimum,during,isolated_GR0024,GR0024,1,1,0,0,0,single_or_incomplete,0,图 7E 结果段。αS1 酪蛋白 CD 谷位及对应椭圆率，缺停留时间、配方与温度，7F 另测。
+10.3390/foods13131988,pork myofibrillar fraction,DSC,T1,other,GR-MP-no-field,GR0029|GR0033|GR0037,3,3,1,0,1,mixture_only,0,表 1，无磁场，猪肉先处理后分离肌原纤维组分，热转变有选择性。另臂磁场和温度未匹配，排除。
+10.3390/foods13131988,pork myofibrillar fraction,DSC,T2,other,GR-MP-no-field,GR0030|GR0034|GR0038,3,3,1,0,1,mixture_only,0,表 1，无磁场，猪肉先处理后分离肌原纤维组分，热转变有选择性。另臂磁场和温度未匹配，排除。
+10.3390/foods13131988,pork myofibrillar fraction,DSC,dH1,other,GR-MP-no-field,GR0031|GR0035|GR0039,3,3,1,0,1,mixture_only,0,表 1，无磁场，猪肉先处理后分离肌原纤维组分，热转变有选择性。另臂磁场和温度未匹配，排除。
+10.3390/foods13131988,pork myofibrillar fraction,DSC,dH2,other,GR-MP-no-field,GR0032|GR0036|GR0040,3,3,1,0,1,mixture_only,0,表 1，无磁场，猪肉先处理后分离肌原纤维组分，热转变有选择性。另臂磁场和温度未匹配，排除。
+10.1016/j.ultsonch.2022.106108,perilla protein isolate,ZetaSizer,particle_size,returned,GR-PPI-no-US,GR0043|GR0045,2,2,1,0,1,mixture_only,0,表 1，仅取无超声紫苏分离蛋白的回调粒径与电位。配对时间明确，复测延迟未知，使用范围受限。
+10.1016/j.ultsonch.2022.106108,perilla protein isolate,ZetaSizer,zeta_potential,returned,GR-PPI-no-US,GR0044|GR0046,2,2,1,0,1,mixture_only,0,表 1，仅取无超声紫苏分离蛋白的回调粒径与电位。配对时间明确，复测延迟未知，使用范围受限。
+10.3390/ijms24043889,rat tail type-I collagen,TB300 IR turbidimetry,turbidity,during,GR-collagen-MEM,GR0047|GR0048|GR0049,3,3,1,1,0,figure_only,0,图 1b，I 型胶原，混合后仪表定 pH，时温可对齐。图读浊度表征组装，不能换算整链存留。
+10.3390/ijms24043889,rat tail type-I collagen,TB300 IR turbidimetry,turbidity,during,GR-collagen-MEM,GR0050|GR0051,2,2,1,1,0,figure_only,0,图 1b，I 型胶原，混合后仪表定 pH，时温可对齐。图读浊度表征组装，不能换算整链存留。
+10.3390/ijms24043889,rat tail type-I collagen,TB300 IR turbidimetry,turbidity,during,GR-collagen-MEM,GR0052|GR0053,2,2,1,1,0,figure_only,0,图 1b，I 型胶原，混合后仪表定 pH，时温可对齐。图读浊度表征组装，不能换算整链存留。

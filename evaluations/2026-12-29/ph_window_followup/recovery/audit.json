@@ -1,0 +1,31 @@
+{
+  "studies_reviewed": 14,
+  "exchange_rows": 149,
+  "contexts": 27,
+  "old": 95,
+  "new": 54,
+  "new_quality": {
+    "exact": 13,
+    "qualitative": 2,
+    "bound": 4,
+    "estimate": 35
+  },
+  "new_stage": {
+    "during": 9,
+    "returned": 39,
+    "baseline": 4,
+    "other": 2
+  },
+  "new_studies": {
+    "10.1039/d4ob01289e": 4,
+    "10.3390/ijms12074625": 31,
+    "10.1021/bi802027g": 4,
+    "10.1371/journal.pone.0044992": 6,
+    "10.5194/acp-20-3291-2020": 4,
+    "10.1038/s41598-019-53943-3": 5
+  },
+  "eligible": 0,
+  "aux_profiles": 687,
+  "nonmonotone_means": 4,
+  "skamris_unresolved": 18
+}

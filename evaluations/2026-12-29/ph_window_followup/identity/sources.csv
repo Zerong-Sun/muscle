@@ -1,0 +1,21 @@
+study,source_url,attachment,evidence,scope,reason
+10.1002/pro.398,https://pmc.ncbi.nlm.nih.gov/articles/PMC2895244/,,"Table I + RNA extraction, cloning and vector construction",reported_construct,实测重组野生型与替换体对应表 I。可注释亲本与变化，缺受测表达产物的全部端点加工证据。
+10.1007/s11095-025-03825-3,https://pmc.ncbi.nlm.nih.gov/articles/PMC11880144/,,Methods + Table I,named_product,商业制剂经实测，旧表只取其中四项。商品名称与外部链参考不足以核对每个制剂的完整链。
+10.1016/j.ijbiomac.2026.152614,https://doi.org/10.1016/j.ijbiomac.2026.152614,https://ars.els-cdn.com/content/image/1-s2.0-S0141813026025419-mmc1.docx,§4.1 + Figure S19 + mmc5,complete_product_backbone,正文指定唯一受测商品，S19 标明该商品轻重链，逐格复核全长与旧参考一致。未核批次加工、末端异质性和糖型。
+10.1016/j.jpba.2026.117716,https://doi.org/10.1016/j.jpba.2026.117716,,§§2.1–2.2 + Table 4,study_sample,研究给出实测分子的内部代号与制剂组。不同配方沿用同一蛋白，未核完整链。
+10.1021/acsomega.1c06305,https://pmc.ncbi.nlm.nih.gov/articles/PMC8811765/,,Materials and methods + Table S1,study_sample,作者明确描述重组双抗样本与补充表代号。未核完整链。
+10.1039/d4ob01289e,https://doi.org/10.1039/d4ob01289e,https://iris.uniroma1.it/bitstream/11573/1722304/1/DelGiudice_supplementare_An-albumin_2024.pdf,Sample preparation + supplement S2 + Zenodo 13169259,named_product,作者给出品种、脂质状态和产品号。同货号不同起始浓度分开，保留同亲本关联，未核完整制备链。
+10.1074/jbc.M305926200,https://doi.org/10.1074/jbc.M305926200,,Fig. 1a/c + pp. 35525–35526,prepared_protein,原文定位鸡蛋蛋白 A1 制备物。旧成熟链按参考重建，后选晶体不能独立证明整个起始溶液的完整链。
+10.1080/19420862.2018.1478646,https://pmc.ncbi.nlm.nih.gov/articles/PMC6152450/,,Antibody panel + Tables S2/S4,study_sample,实测面板中的研究内抗体代号可追溯。个别 Fab 结构不能作为全抗体两条完整链。
+10.1080/19420862.2018.1504726,https://pmc.ncbi.nlm.nih.gov/articles/PMC6204805/,,Selected variants + Table 4,reported_construct,表中编号回连作者复测的五个候选，未核完整链。
+10.1080/19420862.2018.1548233,https://pmc.ncbi.nlm.nih.gov/articles/PMC6343770/,,Expression + sequence workbook + S1/S2/S5A/S5B,paired_variable_domains,按名称、原表、读数回连实测重表达 IgG1，再双向核对两条可变区。药名只对应可变区，未给出完整恒定区与连接边界。
+10.1080/19420862.2024.2374607,https://pmc.ncbi.nlm.nih.gov/articles/PMC11225922/,,Materials and methods + supplementary presentation,study_sample,作者区分四个抗体样品，补充表按样品报告。代号仅在本研究内有效。
+10.1093/jb/mvag023,https://pmc.ncbi.nlm.nih.gov/articles/PMC13112020/,,Expression and purification + Protein concentration assay + Table S3,reported_construct,原表区分两种实测构建。浓度试验保留含标签制备，SPR 专用追加标签和模拟输入均不能证明其完整实验链。
+10.1186/s40643-024-00796-y,https://pmc.ncbi.nlm.nih.gov/articles/PMC11343937/,,Materials and methods + Figure 7A,reported_construct,原文明确双抗构型与制备，组成结构域的商品亲本不能直接代表整个受测双抗。
+10.1271/bbb.67.830,https://doi.org/10.1271/bbb.67.830,https://www.jstage.jst.go.jp/article/bbb/67/4/67_4_830/_pdf,pp. 831–832 + Fig. 1,prepared_protein,三种起始制备同源，完整、预切与预去段分别保留，制备状态不可互换，未核各链段完整性。
+10.1371/journal.pone.0030295,https://pmc.ncbi.nlm.nih.gov/articles/PMC3260267/,,Materials and methods + Table 2,study_sample,两种实测重组抗体按研究代号区分，靶点名称不能等同特定商品。
+10.3390/molecules22010034,https://pmc.ncbi.nlm.nih.gov/articles/PMC6155906/,,§§3.1–3.2 + Table 3,product_lot_panel,实验部分区分人源和牛源制剂、供应方与批号，未披露对应批次的完整链。
+FDA-BLA-761072,https://www.accessdata.fda.gov/drugsatfda_docs/nda/2017/761072Orig1s000ChemR.pdf,,"§3.2.R.3.2.3.1 and §3.2.R.3.3.3, printed pp. 97 and 108",product_lot_panel,评审确认三产品主序列一致且分别有应力数据。未将每个应力批次逐一关联到完整链与末端异质性结果。
+Hong_2025,https://pmc.ncbi.nlm.nih.gov/articles/PMC12736099/,,Materials + Table 1,reported_material,原文区分购入产品和内部制备材料，未提供逐样本的完整重轻链。
+Siegmund_2025,https://pmc.ncbi.nlm.nih.gov/articles/PMC12407640/,https://pmc-oa-opendata.s3.amazonaws.com/PMC12407640.1/KMAB_A_2553622_SM1025.docx,Protein expression + Table 3 + SM1025 ¶27 + SM1024,complete_construct,正文明确处理这些构型，补充说明将所有构型的完整序列明确指向另一附件，逐一复核链集合。共享 Fc，未核每批末端加工与糖型。
+WO2021126657A1,https://patents.google.com/patent/WO2021126657A1/en,,"§5.2.2 + Tables 9, 10, 12",product_lot_panel,原文指定实际原液批次。一般性序列表述含可选形式，无法唯一确定该样本的完整末端。

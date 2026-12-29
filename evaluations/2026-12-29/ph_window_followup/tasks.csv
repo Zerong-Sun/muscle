@@ -1,0 +1,9 @@
+task,owner,as_of,status,objective,deliverable,actual,remaining
+B2,恢复复核组,2026-12-30,reviewed,查找可定时回调的同源三阶段观测,recovery/README.md,14 项来源复查并归并为 51 条新增证据,18 个图注位置无读数且定量三联缺失
+C2,碱侧复核组,2026-12-30,reviewed,按相同处理背景匹配 pH 梯度,gradient/README.md,新增 37 项含 3 组单实体图读比较,缺胶原原始读数和监测起点
+D2,流程复核组,2026-12-30,reviewed,核回调时钟和旧表冲突,review/README.md,新增 25 项含 7 项参照且隔离 20 个旧位置,未获得冲突勘误和回调到复测时间
+F2,分流复核组,2026-12-30,reviewed,逐项核对上一轮八条转交和食品优先清单,results/routed.csv,转交 8 项均有原文处置并补审 25 项食品线索,混合物只作材料内比较
+I2,身份复核组,2026-12-30,reviewed,核对作者所指实验实体及完整链,identity/README.md,旧 102 项中 16 项有完整作者链且另审 9 项配置,批次链及修饰组成均未确证
+A2,联合核验组,2026-12-30,reviewed,检查原库和各层重录及共用对照,results/dedup_sources.csv,254 个位置中 138 项旧且净增 113 条证据,缺少可核标识的跨文同源性仍不明确
+H2,独立性复核组,2026-12-30,reviewed,按任务检查隔离和可用范围,results/independence.csv,76 个指标各至多 1 个可用组,不能评估迁移或计算独立测试性能
+DB2,归档组,2026-12-30,reviewed,校验两种本地查询库和精简 SQLite,archive/verification.json,分层入库并保留上一版,原件和受限明细限本地

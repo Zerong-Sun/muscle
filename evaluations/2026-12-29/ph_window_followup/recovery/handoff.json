@@ -1,0 +1,58 @@
+{
+  "task": "recovery",
+  "as_of": "2026-12-30",
+  "status": "ready",
+  "files": [
+    "README.md",
+    "albumin_audit.csv",
+    "audit.json",
+    "aux_profiles.csv",
+    "build.py",
+    "digitization.csv",
+    "groups.csv",
+    "harvest.py",
+    "manual.csv",
+    "observations.csv",
+    "queries.csv",
+    "skamris_review.csv",
+    "source_files.csv",
+    "source_overlap.csv",
+    "sources.csv"
+  ],
+  "local_only": [
+    "observations.csv",
+    "manual.csv",
+    "digitization.csv",
+    "albumin_audit.csv",
+    "aux_profiles.csv",
+    "groups.csv",
+    "skamris_review.csv"
+  ],
+  "sha256": {
+    "README.md": "16ddcc4ff1bed80505225d27e41e1a22e789d3aed33a1d311990e269a49addf7",
+    "albumin_audit.csv": "a6eb4b41dc0bd453f4754b2e4c89bb63ae2a915771214d40184fa6114467095d",
+    "audit.json": "0e498cff5bae16b4ceaf0a1414453a9e6877756820807714f18be5fa59385d57",
+    "aux_profiles.csv": "028ee55fc78c4c201de1f84e4ce648b2279976b35f341ed08845615d17361faa",
+    "build.py": "52cc911d6d63bf9bfc3a525b224fbcc979c84d4589871f80fcf76b985f7ea7be",
+    "digitization.csv": "1c365d8ba4848ce7bb1eab20c25e8768dc1f141dc86ba6ed1d990d655edf50c9",
+    "groups.csv": "ef62872536448eb21c4500ca67687812749f84a35143e483219c2b4a3305893e",
+    "harvest.py": "b8cfc54c7a1d343ccbfbece30ed48cf80d05cc46166973fc9eaff1f6d135c8f2",
+    "manual.csv": "0dde4e560d1718e188bf109e02a641480d44fad3cb102757497e7b7c3b29f9fd",
+    "observations.csv": "81aa043f6c85d498e8b82c3f58e0d53226f4bc35210740877275cc64bee1bc85",
+    "queries.csv": "f74d1d90994f8fd8a1b9ab2eaf19d4a21f29c0f5286210253f901dd04c430e51",
+    "skamris_review.csv": "52ee2fb99fe170f6a82a02b739d1788a40c26199e274606a36152275436b43ed",
+    "source_files.csv": "eeb1a8ad73bdda7c890d035fdb18adc222dee4bd77b419b7da0d5e11ac2ca1c8",
+    "source_overlap.csv": "5ea812fe4abebb5394c68ca40dd35e07e5a537a684cd8730bf9db988ef765d77",
+    "sources.csv": "cbbff35e58c318c482d3117aa99326fe33aec24f4282b929f53fa4e7e9591f28"
+  },
+  "checks": [
+    "14 篇来源逐一处置。核对 18 项 Skamris、95 项旧 Rg 和 F 转交的预聚集体。",
+    "149 行中 95 旧、54 新。13 条作者数值、35 估读、4 同一陈述界限、2 定性。无严格三联。",
+    "归档 5 文件重新提取，19 个来源文件及所有交接文件校验一致。687 个辅助坐标不计新增。",
+    "三库只读重查。Ruff 通过。"
+  ],
+  "open_items": [
+    "Skamris 18 项原值未核。白蛋白零酸参照有 pH 冲突。",
+    "没有固定回调同法同分母且同一谱系的完整三联。空壳材料、预聚集体和功能曲线不代表单链恢复。"
+  ]
+}

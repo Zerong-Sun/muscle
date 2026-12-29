@@ -1,5 +1,7 @@
 # Muscle Properties · 数据库与训练指南
 
+[2026-12-30 非酶蛋白耐受窗口第二批复核](../evaluations/2026-12-29/ph_window_followup/README.md) · [新增证据](../evaluations/2026-12-29/ph_window_followup/results/counts.csv) · [身份复核](../evaluations/2026-12-29/ph_window_followup/identity/README.md) · [任务验收](../evaluations/2026-12-29/ph_window_followup/checks.csv) · [共享查询库](../evaluations/2026-12-29/ph_window_followup/archive/ph_window.sqlite)
+
 [2026-12-29 非酶蛋白酸碱耐受窗口验收](../evaluations/2026-12-29/ph_window_runs/README.md) · [八项任务记录](../evaluations/2026-12-29/ph_window_runs/task_results.csv) · [逐条验收](../evaluations/2026-12-29/ph_window_runs/acceptance.csv) · [共享 SQLite 查询库](../evaluations/2026-12-29/ph_window_runs/archive/ph_window.sqlite)
 
 [蛋白质评分方法与复算 · 2026-12-21](../evaluations/retention/README.md) · 按实测差距复核已有排序，含方法与指标字典、跨库示例及 SQLite 和 DuckDB 查询库。

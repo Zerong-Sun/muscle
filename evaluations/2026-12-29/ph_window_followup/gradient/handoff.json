@@ -1,0 +1,53 @@
+{
+  "task": "gradient",
+  "status": "ready",
+  "as_of": "2026-12-30",
+  "files": [
+    "checks.py",
+    "README.md",
+    "audit.json",
+    "comparisons.csv",
+    "figure_centres.csv",
+    "gradient.py",
+    "observations.csv",
+    "overlap.csv",
+    "queries.csv",
+    "query_ids.csv",
+    "readout_detail.csv",
+    "source_review.csv",
+    "xml_manifest.csv"
+  ],
+  "local_only": [
+    "observations.csv",
+    "readout_detail.csv",
+    "figure_centres.csv"
+  ],
+  "sha256": {
+    "checks.py": "07a50ff5a3e19c777b763dc9f1973519a3315c5eec37b14d2500285706b07c0e",
+    "README.md": "5d5d256ef3dff712c2bd1a707fe574ff22251842ca6004ec546f5ed59dc8f1bc",
+    "audit.json": "52f824534da32941deb4262bb3af95871fc576ff33fc0baf6f130c984640f1da",
+    "comparisons.csv": "2d9ea861ff82637234c28f836eb65f0507652360040af5476d08ec3000c71698",
+    "figure_centres.csv": "45a2b05cc74b27ac7726c9c8210bd04f57f0c5cf0413ea8cab23f04cfe096308",
+    "gradient.py": "c9f24d137dc0dc44cdce59d62fde395a29e8720db287d01c4d6866707729c5d0",
+    "observations.csv": "6202b599b887dfb143be2f419d044f70444a1c640a52d7205e121522c5d2e618",
+    "overlap.csv": "42f6e572802f620abe7e7881300ba369c8feff48dbbca77ed9bc16219fa967f3",
+    "queries.csv": "80b7f1eec353eb8ba5785c78a3c27daff9cb02ac86980aa4aa491bfd87eb9f8d",
+    "query_ids.csv": "428a7ba3161a1ebe0add89c63f1080d03c697d52737353ed17bec70b06c8ac0a",
+    "readout_detail.csv": "f3e41a211d2ff7ee3ca5efea8d698de51e00a2b8c838dbebc4b3992213c4bfc0",
+    "source_review.csv": "473aa86681d93c329f01d75b7e4c6291c3c57b3a3e3fa939982e943102d60a5f",
+    "xml_manifest.csv": "cdeeb3c61fff1fa63af0af5a4376a4d479fc31c522ffcc7cc64e1d6fe21cf324"
+  },
+  "checks": [
+    "21 Europe PMC queries, 760 index rows, 623 unique PMCID",
+    "60 candidate XML plus 2 routed",
+    "16 prior C readings including 5 condition candidates",
+    "53 rows, 37 additions including 6 controls",
+    "3 matched figure-only groups; 6 mixture endpoint groups; 0 strict",
+    "A-F manifest digests and original read-only SQLite identifiers cross-checked"
+  ],
+  "open_items": [
+    "Collagen is a figure estimate. Time starts at monitoring.",
+    "No full assayed chain. Stock pH and unresolved contexts are excluded.",
+    "BY-NC-ND and source-specific restrictions retained. Review not exhaustive."
+  ]
+}

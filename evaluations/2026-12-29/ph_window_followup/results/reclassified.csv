@@ -1,0 +1,7 @@
+study,scope,entities,groups,usable_readouts,joint_pairs,recovery_usable,composition_usable,multi_site_channels,new_observations,use
+Siegmund_2025,acid,15,15,28,13,14,14,0,0,nc_fixed_process
+Siegmund_2025,base,15,15,29,14,15,14,0,0,nc_fixed_process
+Siegmund_2025,both,15,30,57,27,29,28,0,0,nc_fixed_process
+10.1016/j.ijbiomac.2026.152614,acid,1,32,2368,0,0,0,672,0,same_product_panel
+10.1016/j.ijbiomac.2026.152614,base,1,16,1184,0,0,0,336,0,same_product_panel
+10.1016/j.ijbiomac.2026.152614,both,1,48,3552,0,0,0,1008,0,same_product_panel

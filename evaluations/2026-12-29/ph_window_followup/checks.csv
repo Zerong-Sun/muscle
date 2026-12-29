@@ -1,0 +1,19 @@
+task,criterion,observed,source,verdict
+B2,逐一对应旧 B 的原值及阶段,95 个旧编号一一对应,recovery/audit.json,pass
+B2,合并同一句覆盖的多个材料,54 条关联中 4 个共用界限只记 1 条,results/dedup_sources.csv,pass
+B2,不补齐缺失图值,18 个 Skamris 位置未纳入,recovery/sources.csv,pass
+C2,同时间配方和终点下至少两个实际碱侧 pH,3 组胶原估读与 6 组混合材料分列,gradient/comparisons.csv,pass
+C2,复核前一批旧证据和图读,旧 C 16 个键均已匹配且 7 个溶血液位置复读落在原区间,review/audit.json,pass
+D2,防止流程共享起点重复,3 个处理臂对应 7 个原位置,review/audit.json,pass
+D2,保留表文冲突,2 个冲突值涉及的 20 个位置均隔离,review/audit.json,pass
+F2,前批转交逐个回填,8 个不同 PMCID 对齐,results/routed.csv,pass
+F2,核验食品方向的优先项,25 项按原编号核对且不重复计数,results/f_triage.csv,pass
+I2,原身份键和记录键均完整,102 项对应 3977 个旧记录,identity/audit.json,pass
+I2,不把商品和链证据泛化到批次,16 项完整作者链与 86 项仅确认实体且 0 项批次确认,identity/README.md,pass
+A2,历史位置与新增分开,254 减 138 再减 3 得 113,results/counts.csv,pass
+A2,剔除参照和估读后复核时温,52 个非参照作者数值中 16 个具正时长与温度且均为混合材料,merge.py,pass
+A2,旧资格升级不记为新测量,两项研究分别保留 3552 和 57 个可用旧读数,results/reclassified.csv,pass
+H2,检测共源和间接关联,14 项人工边界检查结果符合预期,results/artificial_checks.csv,pass
+H2,新亲本和新研究两个留出方案分别核算,每个可比指标的整组上限为 1 且均不可评价,results/independence.csv,pass
+DB2,核验交接摘要及字段,按原始表和本轮 CSV 逐字段核对两种查询库,database_followup.py,pass
+DB2,区分可共享与本地条目,共享库不含本地明细并核对表白名单,archive/verification.json,pass

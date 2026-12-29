@@ -1,0 +1,9 @@
+pmcid,study,target,source,outcome,strict_training
+PMC2192414,10.1084/jem.183.1.119,C,https://pmc.ncbi.nlm.nih.gov/articles/PMC2192414/,"PDF pp.120–123, SDS-PAGE, ANS, CD。原文研究中性转弱酸，XML 无正文，另核 PDF，无双碱侧。",0
+PMC2835945,10.1021/bi900853v,D,https://pmc.ncbi.nlm.nih.gov/articles/PMC2835945/,两个 pH 为 6 和 7.5。DSC 扫描速率与转变温度不是恒温暴露后回调,0
+PMC3399096,10.1007/s11095-012-0749-x,D,https://pmc.ncbi.nlm.nih.gov/articles/PMC3399096/,5 个循环。稀释前的冷藏时长未核。0 和 24 小时从稀释起算。荧光标记样品与未标记样品不可混用,0
+PMC3440338,10.1371/journal.pone.0044992,B,https://pmc.ncbi.nlm.nih.gov/articles/PMC3440338/,预聚集体解聚。高度的颗粒群和统计量改变,0
+PMC3502241,10.4161/mabs.22066,D,https://pmc.ncbi.nlm.nih.gov/articles/PMC3502241/,3 个循环后整体测量。回收和单体同表但无暴露中定量值。不可与另一篇 5 次循环的荧光样品合并,0
+PMC5006049,10.1038/srep32201,D,https://pmc.ncbi.nlm.nih.gov/articles/PMC5006049/,NMR 化学位移及同类制剂比较不等于结构受损与回调。没有同一条件三联,0
+PMC5627599,10.1080/19420862.2017.1338222,D,https://pmc.ncbi.nlm.nih.gov/articles/PMC5627599/,只有 pH 9 达碱侧。浓度和辅料须分开，图形不能补出第二个碱侧条件,0
+PMC6905150,10.1016/j.bbapap.2019.140281,C,https://pmc.ncbi.nlm.nih.gov/articles/PMC6905150/,图 4 的 CD 从 pH 8 到 3，只有一个碱侧端点。抑制活性与结合信号未当作结构量。,0

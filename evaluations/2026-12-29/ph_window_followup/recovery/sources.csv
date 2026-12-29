@@ -1,0 +1,15 @@
+code,study,pmcid,pmid,rights,reading,locator,decision,url
+SK,10.1007/s11095-015-1821-0,,26563206,restricted,Skamris 出版预览和图注,图2和3,未取到可读峰面积。18 个安排均保留在 B 且不生成新观测,https://researchprofiles.ku.dk/en/publications/monoclonal-antibodies-follow-distinct-aggregation-pathways-during/
+DEL,10.1039/d4ob01289e,,39359130,open,Del Giudice 图表归档 CC BY 4.0,表 S2 图 S3 S4及 SelectedData,核对 Rg 与 Dmax。HCl 支路单列。动态未经固定回调,https://doi.org/10.5281/zenodo.13169259
+TTR,10.1371/journal.pone.0044992,PMC3440338,22984597,open,Pires 全文 CC BY,图 S2 图3A 图4A至E,预聚集体解聚。高度的颗粒群和统计量改变,https://pmc.ncbi.nlm.nih.gov/articles/PMC3440338/#pone-0044992-g004
+GFP,10.3390/ijms12074625,PMC3155373,21845100,open,Mares 全文及原图 CC BY 3.0,图1及方法,仅无伴侣的 GFP 对照。酸中定性及回调后的增量。无基线,https://pmc.ncbi.nlm.nih.gov/articles/PMC3155373/#f1-ijms-12-04625
+HUA,10.1021/bi802027g,PMC4651016,19140681,restricted,Huang 作者稿 XML 仅内部文本核查,图8说明与正文。图9排除,四种材料同一陈述只有界限。图9时长浓度不同。图像链接不可复核,https://pmc.ncbi.nlm.nih.gov/articles/PMC4651016/#F8
+AFM,10.1038/s41598-019-53943-3,PMC6883049,31780685,open,Stühn 全文及原图 CC BY 4.0,图3f,空壳颗粒群统计。中间过渡两步。无分步时长或同粒追踪,https://pmc.ncbi.nlm.nih.gov/articles/PMC6883049/#Fig3
+ACP,10.5194/acp-20-3291-2020,,,open,Cascajo-Castresana 全文 CC BY 4.0 与 Marcolli 数据 CC BY-SA 4.0,第2.5和3.2.5节 图9与10,仅去铁壳体。DLS 无回调后。冻滴为并行功能试验不混用,https://acp.copernicus.org/articles/20/3291/2020/
+SANS,10.22146/ijc.50630,,,unknown,Patriati 刊方 PDF,页1180至1182,平衡态两种 pH 对照。回调未经实际观察。无谱系,https://journal.ugm.ac.id/ijc/article/download/50630/27102
+DAI,10.3389/fnut.2023.1135048,PMC9950265,36845052,open,Dai 原文,图5与7及制备节,核桃大豆混合物且终点有分离。无同配比原样,https://pmc.ncbi.nlm.nih.gov/articles/PMC9950265/
+XING,10.3390/molecules30092080,PMC12073890,40363885,open,Xing 原文,装载与表征节,提取和装载有额外变量。无原样同法回调,https://pmc.ncbi.nlm.nih.gov/articles/PMC12073890/
+XU,10.3390/molecules30071623,PMC11990504,40286219,open,Xu 原文,结构与光谱,不同状态结构。未确认时间序列三阶段,https://pmc.ncbi.nlm.nih.gov/articles/PMC11990504/
+LIU,10.1038/s41467-021-21666-7,PMC7930027,33658493,open,Liu 原文,反复照明与成像,照明循环不可当固定的溶液回调,https://pmc.ncbi.nlm.nih.gov/articles/PMC7930027/
+SIM,10.3390/ijms232112907,PMC9658282,36361706,open,Simonyan 原文,pH 校准曲线,测量 pH 的响应未确认损伤恢复三联,https://pmc.ncbi.nlm.nih.gov/articles/PMC9658282/
+CLAMP,10.1038/s41598-017-15711-z,PMC5701241,29176615,open,全文及图注,SPR regeneration,芯片再生且 GFP 多次加入。无同一份蛋白恢复证据,https://pmc.ncbi.nlm.nih.gov/articles/PMC5701241/

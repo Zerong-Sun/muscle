@@ -1,0 +1,11 @@
+﻿study,pmcid,observations,frozen_observations,source_review_registry,sources,layers,old_rows,new_rows
+10.1002/jms.1019,,0,0,0,0,C/alkaline_gaps.csv|C/alkaline_readouts.csv|C/source_review.csv|E/reference_sources.csv,6,0
+10.1016/j.bbapap.2019.140281,PMC6905150,0,0,0,0,F/abstracts.csv|F/screening_log.csv,0,0
+10.1016/j.psj.2024.104515,PMC11617681,0,0,0,0,,0,4
+10.1016/j.ultsonch.2022.106108,PMC9364021,0,0,0,0,F/abstracts.csv|F/screening_log.csv,0,6
+10.1084/jem.183.1.119,PMC2192414,0,0,0,0,F/abstracts.csv|F/screening_log.csv,0,0
+10.1271/bbb.67.830,,0,0,0,0,C/alkaline_gaps.csv|C/alkaline_readouts.csv|C/source_review.csv|E/reference_sources.csv,6,0
+10.3390/foods13131988,PMC11241723,0,0,0,0,F/abstracts.csv|F/screening_log.csv,0,16
+10.3390/ijms24043889,PMC9967780,0,0,0,0,,0,7
+10.3390/ijms25031743,PMC10855866,0,0,0,0,,0,4
+10.3390/molecules22010034,PMC6155906,0,0,0,0,C/alkaline_gaps.csv|C/alkaline_readouts.csv|C/source_review.csv|E/reference_sources.csv,4,0

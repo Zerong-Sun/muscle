@@ -1,0 +1,12 @@
+﻿database,table,source,matched_keys
+old_AF,b_recovery_pairs,DEL,1
+old_AF,b_recovery_pairs,SK,1
+old_AF,b_recovery_stages,DEL,1
+old_AF,b_recovery_stages,SK,1
+old_AF,b_screening_log,DEL,1
+old_AF,b_screening_log,SK,1
+old_AF,e_reference_sources,DEL,1
+old_AF,e_reference_sources,SK,1
+old_AF,f_abstracts,TTR,1
+old_AF,f_decisions,TTR,1
+old_AF,f_screening_log,TTR,1

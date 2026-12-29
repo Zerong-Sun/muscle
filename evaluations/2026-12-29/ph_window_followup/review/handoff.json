@@ -1,0 +1,50 @@
+{
+  "task": "review",
+  "status": "ready",
+  "files": [
+    "README.md",
+    "audit.json",
+    "checked_sources.csv",
+    "conflicts.csv",
+    "graph_qc.csv",
+    "notes_local.csv",
+    "observations.csv",
+    "post_dilution.csv",
+    "review.py",
+    "sources.csv",
+    "stages.csv",
+    "thermal.csv"
+  ],
+  "local_only": [
+    "notes_local.csv",
+    "post_dilution.csv",
+    "observations.csv",
+    "conflicts.csv",
+    "graph_qc.csv",
+    "stages.csv"
+  ],
+  "checks": [
+    "5/5 D routes; 2/2 disputed papers",
+    "27 prior cells and 25 additional numeric locations",
+    "7/7 repeat digitizations within earlier intervals",
+    "2 V10 thermal sources already represented"
+  ],
+  "open_items": [
+    "No author correction for conflicting losses",
+    "Missing direct return-to-readout clocks; no new strict triplets"
+  ],
+  "sha256": {
+    "README.md": "78a8a299333e97e39be3d0b8abbdcb6b8594f61f1dd9e57aa9c3bdeef7aa4928",
+    "audit.json": "7262b47b143bcf755f93e488d378c9c600d6be0def1f489667f5f8ce85cd96ac",
+    "checked_sources.csv": "a0bab429df9fa3e1d5d3539aa9abb57010fa57f45cb96bb6b0ef27d597031566",
+    "conflicts.csv": "26e5df3b523b94297ab5a3fd68966b186d55acaf8ed74c01d38b320ba0c43d75",
+    "graph_qc.csv": "032d272c4a41cf5be90e085a12a04066b359abfdbcbe8dcca0e33c96c05d805c",
+    "notes_local.csv": "06a7cb8c7520fc468496b32fa24fa42cbc5ca2fbeae536bdfc3c2f9c6af750c1",
+    "observations.csv": "5c1c9f27dcfd49537ef2db53008dcab21cb0819a6e8ef087bb7b4292147c7edc",
+    "post_dilution.csv": "b9d6815f562ef34a9baf38e0bc74b50f835fce48128daee75f861c48d6f979c2",
+    "review.py": "199dc40840a9b2bc32e548ed34f6049f693afc3d223b4f251cd24aa6ce96c692",
+    "sources.csv": "ca55e8a11fe62bea87a1f252fdd540a47e62c28117eddbfb8e831fdfad4efdfd",
+    "stages.csv": "a643aa8787b6d2dbd5e0d326c243a7aaa3b6384de89cba1e048df397430e410f",
+    "thermal.csv": "455938d07b75a7926c148363801c3cddfe00b831333324dca63324ad460a31bb"
+  }
+}

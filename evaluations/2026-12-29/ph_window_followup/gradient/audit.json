@@ -1,0 +1,37 @@
+{
+  "index_hits": 760,
+  "unique_pmcids": 623,
+  "other_index_rows": 1,
+  "xml_checked": 62,
+  "source_review": 65,
+  "manual_reviews": 21,
+  "prior_layers": 37,
+  "db_tables": {
+    "observations": 3942,
+    "frozen_observations": 3942,
+    "source_review_registry": 129,
+    "sources": 88
+  },
+  "exchange": 53,
+  "old_rows": 16,
+  "new_rows": 37,
+  "new_baseline": 6,
+  "new_nonbaseline": 31,
+  "new_quality": {
+    "exact": 30,
+    "estimate": 7
+  },
+  "new_rights": {
+    "restricted": 10,
+    "open": 27
+  },
+  "group_scope": {
+    "single_or_incomplete": 19,
+    "mixture_only": 6,
+    "figure_only": 3
+  },
+  "strict_gradients": 0,
+  "figure_url": "https://mdpi-res.com/d_attachment/ijms/ijms-24-03889/article_deploy/html/images/ijms-24-03889-g001.png",
+  "figure_sha256": "227721c756d7b7adffc353140d2f7ed0545b16b56e7de0245250ae5920a67a0a",
+  "table_key": "study+locator+material+arm+endpoint"
+}

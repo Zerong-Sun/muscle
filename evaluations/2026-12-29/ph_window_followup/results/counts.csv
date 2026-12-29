@@ -1,0 +1,5 @@
+stream,records,previous,new_links,new_facts,studies_with_new_facts,exact,exact_baselines,exact_non_baseline,estimates,bounds,qualitative
+gradient,53,16,37,37,5,30,6,24,7,0,0
+recovery,149,95,54,51,6,13,3,10,35,1,2
+review,52,27,25,25,2,25,7,18,0,0,0
+total,254,138,116,113,13,68,16,52,42,1,2

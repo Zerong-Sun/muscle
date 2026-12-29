@@ -1,0 +1,5 @@
+# Keep signed source CSV byte order marks and original line endings intact.
+*.csv -text whitespace=cr-at-eol
+*.json text eol=lf
+*.py text eol=lf
+*.md text eol=lf

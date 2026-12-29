@@ -1,0 +1,83 @@
+{
+  "checks": {
+    "H_by_new_identity": {
+      "chain": 16,
+      "entity": 86
+    },
+    "H_by_old_identity": {
+      "header_link": 15,
+      "named_construct": 2,
+      "named_product": 6,
+      "panel_alias": 2,
+      "reference_only": 59,
+      "study_label": 14,
+      "unknown": 3,
+      "verified_reconstructed": 1
+    },
+    "H_key_count": 102,
+    "H_key_duplicates": 0,
+    "H_old_keys": {
+      "A_chain": 3552,
+      "A_entity": 385,
+      "D_chain": 30,
+      "D_entity": 10
+    },
+    "H_parent_group": {
+      "Fc_gamma_RIIIa_PT": 2,
+      "IgG_related": 92,
+      "P01012": 8
+    },
+    "H_unlinked_manifest_ids": 0,
+    "Kronsbein_mmc5_cells": 3552,
+    "Kronsbein_mmc5_runs": 48,
+    "Lu_matched_rows": 57,
+    "Lu_shared_name_only": 4,
+    "Lu_variable_pairs": 48,
+    "Okuda_S3_cells": 12,
+    "S19": {
+      "cells": 663,
+      "direct_boxes": 629,
+      "leave_cell_out_matches": {
+        "1": 663,
+        "3": 663,
+        "5": 663,
+        "7": 663
+      },
+      "ocr": "tesseract 5.5.3",
+      "raw_agreement": 628,
+      "unoccupied": 237
+    },
+    "Siegmund_compositions": 15,
+    "additional_by_layer": {
+      "B": 4,
+      "C": 5
+    },
+    "new_readouts": 0,
+    "record_units": {
+      "control": 5,
+      "exposure_group": 40,
+      "new_condition_candidate": 5,
+      "readout": 3937,
+      "stage": 230
+    }
+  },
+  "inputs": {
+    "evaluations/2026-12-29/ph_window_followup/protocol.md": "00a3bcb0b626086125d23f8732533692c573ddd4a1f71dfa8488f23742d5bb52",
+    "evaluations/2026-12-29/ph_window_runs/A/registry.csv": "ead0d810dfae3dd2fdbd1da1c6debdc15b065befcb53ce7969208c934188456d",
+    "evaluations/2026-12-29/ph_window_runs/B/recovery_stages.csv": "11af2b610142b711e1ec428f1ef3c84273bbeef77e171fe957691cbfd11bd108",
+    "evaluations/2026-12-29/ph_window_runs/C/alkaline_readouts.csv": "8fbda6e037d277d663b52d647ce7e05e13ebb7d6c8a84469ece54563d277aaba",
+    "evaluations/2026-12-29/ph_window_runs/D/return_review.csv": "b80db42d08efecfd5b7e634f7c8ae8f947a9738906a34fc7aedd04d4e3af27dd",
+    "evaluations/2026-12-29/ph_window_runs/H/identity.csv": "58acee8fc31a0d7476f58c5a3061405e848e7cbe0257c616e8e206613873f594",
+    "evaluations/2026-12-29/ph_window_runs/H/split_manifest.csv": "d36df6341aedf1478da46a3ed37420c334df31134f3eec3c7f4729d1d8f5acb1",
+    "outputs/alkali-mac-training/ephod-training/data/training.sqlite": "a8b3d7caef37c3c19af7038f94def160bb75e70af4d4c42510ab1b6a678b15f9",
+    "outputs/alkali-mac-training/optimization-v2/source-review/kronsbein-trastuzumab/risk_inputs.json": "4c7775f4dc83a5b48f2f85cc283416b5434e09bc31787d7da945bb029a98733d",
+    "outputs/alkali-mac-training/optimization-v2/source-review/kronsbein-trastuzumab/source_supplement1.docx": "52ebe752571542ad097521014be405d5f044103accb7950b628e68691087fe61",
+    "outputs/alkali-mac-training/optimization-v2/source-review/kronsbein-trastuzumab/source_supplement5.csv": "2ec17d5e406862570ef6ada1300cc94102b73e2637146e503c300d5b331959cd",
+    "outputs/alkali-mac-training/optimization-v2/source-review/okuda-fcgriia-p12/source_supplement.docx": "77f33d207c5081ad2e389421f5ad4ac5dffd03d686b8effdde39d7b61d471a60",
+    "outputs/alkaliprotein/mechanism-library/lu2019/jats.xml": "e7afb8c1f904ac32ffeae784be59409d15fea392ea6cb6edbb1388aeab17a745",
+    "outputs/alkaliprotein/mechanism-library/lu2019/supp.zip": "7d2095bf5512b120bcc541f2bbd0937067a7ebaa5a89878c741410ac65bbd00d",
+    "outputs/properties/v6/documents/20261218/open/PMC12407640/KMAB_A_2553622_SM1024.txt": "ad57137ccc0cfb592ac006d79d105b9184d13091fc626c12220b2eb6437cc414",
+    "outputs/properties/v6/documents/20261218/open/PMC12407640/KMAB_A_2553622_SM1025.docx": "8f7fc58a2915fcf3d8b56a46b118038c1701ce771081572d4634f53c86c0ca21",
+    "outputs/properties/v6/documents/20261218/open/PMC12407640/PMC12407640.1.xml": "0a28649a5337ee745d033169035c88c40fd8c77859952dfac884bc3756a1c15d"
+  }
+}

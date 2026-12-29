@@ -1,0 +1,9 @@
+pmcid,checked_at,api_status,metadata_source,license,retracted,doi,xml_url,local_sha256
+PMC2835945,2026-12-29T15:53:55.159769+00:00,evidence,https://pmc-oa-opendata.s3.amazonaws.com/metadata/PMC2835945.1.json,TDM,False,10.1021/bi900853v,https://pmc-oa-opendata.s3.amazonaws.com/PMC2835945.1/PMC2835945.1.xml,36dd13cf19c93c6f19a3ecb1349101ba33986320b55f736bfdeb493d7677d8e1
+PMC322738,2026-12-29T15:53:57.241385+00:00,checked,https://pmc-oa-opendata.s3.amazonaws.com,,,,,6dd0148cbdf5bf8715ec09f0846f58912206574cf50ebc9c2d09f59d1162c0a5
+PMC3399096,2026-12-29T15:53:55.421126+00:00,evidence,https://pmc-oa-opendata.s3.amazonaws.com/metadata/PMC3399096.1.json,CC BY,False,10.1007/s11095-012-0749-x,https://pmc-oa-opendata.s3.amazonaws.com/PMC3399096.1/PMC3399096.1.xml,4fc4dfb1448b7985d8a2a0b443d1f42575f27b5120bc0fdba63c8570b55f0ace
+PMC3502241,2026-12-29T15:53:55.830779+00:00,checked,https://pmc-oa-opendata.s3.amazonaws.com,,,,,
+PMC5006049,2026-12-29T15:53:57.278084+00:00,evidence,https://pmc-oa-opendata.s3.amazonaws.com/metadata/PMC5006049.1.json,CC BY,False,10.1038/srep32201,https://pmc-oa-opendata.s3.amazonaws.com/PMC5006049.1/PMC5006049.1.xml,fa050d097b0df98844ec893ae351e756a2df9b039e72d99a06b6aa831ab35e9a
+PMC5627599,2026-12-29T15:53:57.032886+00:00,evidence,https://pmc-oa-opendata.s3.amazonaws.com/metadata/PMC5627599.1.json,CC BY-NC-ND,False,10.1080/19420862.2017.1338222,https://pmc-oa-opendata.s3.amazonaws.com/PMC5627599.1/PMC5627599.1.xml,6d9fab2bebb5755379e57b2bc2e8d7412643072cb99467fdb9dd3e281ce5a219
+PMC6748598,2026-12-29T15:53:53.889949+00:00,checked,https://pmc-oa-opendata.s3.amazonaws.com,,,,,
+PMC6816434,2026-12-29T15:53:54.519218+00:00,checked,https://pmc-oa-opendata.s3.amazonaws.com,,,,,

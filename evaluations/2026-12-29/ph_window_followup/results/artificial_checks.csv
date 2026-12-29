@@ -1,0 +1,15 @@
+test,edge,detected,expected,passed
+unseen_parent,record_id,1,1,1
+unseen_parent,block,1,1,1
+unseen_parent,trajectory,1,1,1
+unseen_parent,control_id,1,1,1
+unseen_parent,physical_reading,1,1,1
+unseen_parent,doi,0,0,1
+unseen_parent,transitive,1,1,1
+unseen_study,record_id,1,1,1
+unseen_study,block,1,1,1
+unseen_study,trajectory,1,1,1
+unseen_study,control_id,1,1,1
+unseen_study,physical_reading,1,1,1
+unseen_study,doi,1,1,1
+unseen_study,transitive,1,1,1

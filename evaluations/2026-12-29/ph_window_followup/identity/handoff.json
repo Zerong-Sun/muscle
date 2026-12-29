@@ -1,0 +1,41 @@
+{
+  "checks": [
+    "102 unique H keys, 3977 legacy records reconciled",
+    "15 complete construct sets in SM1024 and one complete product in S19",
+    "48 paired variable domains, 57 matching readouts in Lu",
+    "12 matching S3 cells in Okuda and 3552 mmc5 cells in Kronsbein",
+    "Five C candidate/control pairs, four B configurations"
+  ],
+  "files": [
+    "build.py",
+    "check_evidence.py",
+    "README.md",
+    "identity.csv",
+    "additional.csv",
+    "record_links.csv",
+    "sources.csv",
+    "audit.json"
+  ],
+  "local_only": [
+    "identity.csv",
+    "additional.csv",
+    "record_links.csv"
+  ],
+  "open_items": [
+    "作者报告主链限构建层，批次加工与糖型未核。",
+    "同源关系未排除，同组禁止跨折。",
+    "身份不覆盖许可、观测资格或研究独立性。"
+  ],
+  "sha256": {
+    "README.md": "07796bafd2d64e7a7771dacea0d85dcd8085bfefd852f5910e837d82c4872937",
+    "additional.csv": "a6b3006b5c4566372cc2a3ed8400bd94210031023b2be414cec17144f9093a99",
+    "audit.json": "4e44ec1263e62f12822feeb567f38e636a69b6d8b9f63032e73064eae73bac11",
+    "build.py": "67cad3e7a25741024579d3404d9e8127a31cd14f6b2d189faf6a9da5e97e1bd0",
+    "check_evidence.py": "ec742037dc9ce22e76e9ee704f17c411cd227456324cdd9db616cbc80a086c9e",
+    "identity.csv": "8d552f5798df503cac95cb51bd91a5cd25b3165ba577823d6131f7391971068a",
+    "record_links.csv": "2c1c3c7018d80bfb02dde313758e57072d4b39e75620f379fc8428c5ff6821c9",
+    "sources.csv": "e8e38ccf731101fec774ae19f57913eb12c4f699ef11935a22c6a0b6a9c00aa2"
+  },
+  "status": "ready",
+  "task": "identity"
+}

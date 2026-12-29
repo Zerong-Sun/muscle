@@ -1,0 +1,9 @@
+pmcid,study,task,locator,depth,decision,limitation
+PMC2835945,10.1021/bi900853v,D,Tables 1–3,XML,thermal_only,两个 pH 为 6 和 7.5。DSC 扫描速率与转变温度不是恒温暴露后回调
+PMC3399096,10.1007/s11095-012-0749-x,D,Tab1; Preparation of stressed formulations,XML,post_dilution_only,5 个循环。稀释前的冷藏时长未核。0 和 24 小时从稀释起算。荧光标记样品与未标记样品不可混用
+PMC3502241,10.4161/mabs.22066,D,Table 1; Materials and Methods,public_sections,cycle_only,3 个循环后整体测量。回收和单体同表但无暴露中定量值。不可与另一篇 5 次循环的荧光样品合并
+PMC5006049,10.1038/srep32201,D,Fig 3b; Suppl Fig S4,XML,structure_proxy,NMR 化学位移及同类制剂比较不等于结构受损与回调。没有同一条件三联
+PMC5627599,10.1080/19420862.2017.1338222,D,Fig 1a–c; Methods,XML,one_alkaline_ph,只有 pH 9 达碱侧。浓度和辅料须分开，图形不能补出第二个碱侧条件
+PMC6816434,10.1080/19420862.2019.1658493,D-old,Table 1 footnotes a/b; Fig 1c–f,public_sections,process_triplets,3 条流程共用起点。规模和混合条件不同。表 1 无逐臂精确回调时钟及质量平衡。图 1d 是另一暴露条件
+PMC6748598,10.1080/19420862.2019.1631116,D-old,Table 3B; Results; Fig 4c; Table 4 discussion,public_sections,conflict,24 小时损失的两列和正文不一致，突变编号与图表标注冲突。不得静默取平均
+PMC322738,10.1172/jci106456,C-old,p2374 Fig 3 open circles,publisher_pdf,repeat_digitization,只核原七个空心圆。载体条件及混合来源使其不可作单链梯度

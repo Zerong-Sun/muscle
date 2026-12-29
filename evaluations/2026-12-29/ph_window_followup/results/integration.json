@@ -1,0 +1,16 @@
+{
+  "identity": {
+    "entity": 86,
+    "chain": 16
+  },
+  "exposure_controls": 17,
+  "audit_rows": 4090,
+  "prior": 3977,
+  "new_fact_count": 113,
+  "eligibility": {
+    "excluded": 508,
+    "same_product_panel": 3552,
+    "nc_fixed_process": 30
+  },
+  "sources_with_new_data": 13
+}
