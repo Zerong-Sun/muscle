@@ -1,0 +1,73 @@
+"""Pack original trials. Deduplicate only byte-identical coordinate files."""
+
+import json
+import sys
+from pathlib import Path
+from zipfile import ZIP_DEFLATED, ZipFile
+
+from batch import NAMES, digest, jobs
+
+import pack as legacy
+
+FORMAL = ("X01", "N02", "F01", "K02", "Y02", "X02", "X03", "X04", "R01")
+PHYSICS = ("L01", "L02")
+PRODUCTION = ("F01", "R01", "X01", "X02", "X03", "X04")
+
+
+def pack(src, root):
+    stage = src.name
+    dest = root / stage
+    if stage in ("X01", *PHYSICS):
+        legacy.pack(src, dest)
+        if stage in PHYSICS:
+            with ZipFile(dest / "raw.zip", "a", compression=ZIP_DEFLATED) as z:
+                z.write(src / "extension.json", "extension.json")
+        return
+    plan = json.loads((src / "plan.json").read_text())
+    assert stage == plan["stage"] and plan["jobs"] == list(jobs(stage))
+    ledger = [json.loads(r) for r in (src / "process.jsonl").read_text().splitlines()]
+    assert len(ledger) == len(plan["jobs"])
+    dest.mkdir(parents=True)
+    with ZipFile(dest / "raw.zip", "x", compression=ZIP_DEFLATED) as z:
+        seen = {}
+
+        def add(file, name):
+            h = digest(file)
+            if name in seen:
+                assert h == seen[name]
+            else:
+                seen[name] = h
+                z.write(file, name)
+
+        for f in ("plan.json", "process.jsonl", "load.jsonl"):
+            add(src / f, f)
+        for name in NAMES if stage == "F01" else ():
+            add(src / (name + ".npz"), name + ".npz")
+        for i, (job, row) in enumerate(zip(plan["jobs"], ledger, strict=True)):
+            assert row["slot"] == i and not row["rc"]
+            folder = src / f"{i:03d}"
+            add(folder / "log.txt", folder.name + "/log.txt")
+            if stage == "F01":
+                continue
+            add(folder / "meta.json", folder.name + "/meta.json")
+            meta = json.loads((folder / "meta.json").read_text())
+            assert [[r["domain"], r["seed"]] for r in meta["replicas"]] == job["tasks"]
+            for domain in job["group"]:
+                f = domain + "-constraints.npz"
+                add(folder / f, f)
+            for r in meta["replicas"]:
+                add(folder / f"{r['seed']}.npz", r["xyz_sha"] + ".npz")
+                add(folder / f"{r['seed']}.contacts.npy", r["contacts_sha"] + ".contacts.npy")
+
+
+if __name__ == "__main__":
+    source, root = [Path(p).resolve() for p in sys.argv[1:3]]
+    for stage in sys.argv[3:] or (*PRODUCTION, *PHYSICS):
+        if stage == "exclusive":
+            dest = root / stage
+            dest.mkdir(parents=True)
+            for k in FORMAL:
+                file = k + ".jsonl"
+                (dest / file).write_bytes((source / stage / file).read_bytes())
+        else:
+            pack(source / stage, root)

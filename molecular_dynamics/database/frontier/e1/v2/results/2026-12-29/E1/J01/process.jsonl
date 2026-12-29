@@ -1,0 +1,5 @@
+{"job": {"block": 1, "engine": "stock", "mode": "parallel", "group": ["1kloA01"], "tasks": [["1kloA01", 46106], ["1kloA01", 46105]]}, "wall_s": 3.7051849579438567, "rc": 0}
+{"job": {"block": 1, "engine": "stock", "mode": "gpu", "group": ["1kloA01"], "tasks": [["1kloA01", 46106], ["1kloA01", 46105]]}, "wall_s": 1.774531333008781, "rc": 0}
+{"job": {"block": 1, "engine": "stock", "mode": "resident", "group": ["villin"], "tasks": [["villin", 48103], ["villin", 48102], ["villin", 48101]]}, "wall_s": 5.2892832909710705, "rc": 0}
+{"job": {"block": 1, "engine": "v16", "mode": "resident", "group": ["villin"], "tasks": [["villin", 48103], ["villin", 48102], ["villin", 48101]]}, "wall_s": 4.5296525419689715, "rc": 0}
+{"job": {"block": 1, "engine": "loop", "mode": "resident", "group": ["villin"], "tasks": [["villin", 48103], ["villin", 48102], ["villin", 48101]]}, "wall_s": 4.715766667155549, "rc": 0}

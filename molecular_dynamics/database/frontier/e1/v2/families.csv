@@ -1,0 +1,6 @@
+root_id,topology,superfamily,source
+1ha8A00,1.10.10,1.10.10.190,https://www.ebi.ac.uk/pdbe/api/mappings/cath/1ha8
+1e8rA00,2.30.32,2.30.32.30,https://www.ebi.ac.uk/pdbe/api/mappings/cath/1e8r
+1kloA01,2.10.25,2.10.25.10,https://www.ebi.ac.uk/pdbe/api/mappings/cath/1klo
+1kwgA03,2.60.40,2.60.40.1180,https://www.ebi.ac.uk/pdbe/api/mappings/cath/1kwg
+1gcyA02,2.60.40,2.60.40.1180,https://www.ebi.ac.uk/pdbe/api/mappings/cath/1gcy
