@@ -1,0 +1,31 @@
+{
+  "version": "B1-v2-transfer-01",
+  "scope": "development replay only, no release of state or time labels",
+  "b2": {
+    "temperature_K": 320,
+    "frame_interval_ps": 0.04,
+    "exclude_terminal_residues": 3,
+    "min_sequence_separation": 4,
+    "cut_nm": 0.8,
+    "buffer_nm": 0.03,
+    "min_pairs": 2,
+    "min_sites": 4,
+    "max_rg_change": 0.12,
+    "tail_frames": 3,
+    "test": "Require the same signed pair subset from raw and placed through ALL saved points on each of the three separate paths, retaining shorter and duplicate cases. Never join clocks."
+  },
+  "a1_public_control": {
+    "necessary_pairs_only": 3,
+    "note": "No answer access, no target recovery or hit claim."
+  },
+  "c5": {
+    "temperature_K": 300,
+    "frame_interval_ps": 0.02,
+    "shell_nm": 0.45,
+    "frames": 10,
+    "draws_per_block": 12,
+    "bootstrap_blocks": 10000,
+    "seed": 129873,
+    "test": "Compare true paired water launches only. Check the C5 RMSD radius and a three-consecutive-frame proxy separately from the A1 necessary geometric criterion. Exclude exact replays."
+  }
+}

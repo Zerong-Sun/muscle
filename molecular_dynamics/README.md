@@ -6,6 +6,8 @@
 
 [A3 实验约束](database/frontier/a3/README.md)的留出观测不支持统一赋权。[A4 分层评测](database/frontier/a4/README.md)在两域复现高置信度下误差上升，另有 4 道盲题触发近邻复核。
 
+[B1 慢变量与状态边界](database/frontier/b1/README.md)复核 225 条轨迹，45 个条件均保留连续坐标。[实验过程与复算](database/frontier/b1/v2/RECORD.md)
+
 [对标主流引擎与建库决策](database/README.md) · [算法路线与创新假设](ALGORITHM.md) · [CPU 短程力](short_range/README.md) · [GPU 版本对照](gpu/diagnosis/README.md) · [完整复现](REPRODUCE.md) · [基线测量](#baseline) · [复现与来源](#links)
 
 | 想做什么 | 实现和结果 | 结论与限制 |

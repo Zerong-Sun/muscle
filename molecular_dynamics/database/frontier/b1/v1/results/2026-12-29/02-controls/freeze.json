@@ -1,0 +1,31 @@
+{
+  "start": "2026-12-29T22:12:37.551207+08:00",
+  "python": "3.11.5",
+  "numpy": "2.4.6",
+  "platform": "macOS-26.5.2-arm64-arm-64bit",
+  "hardware": "arm64",
+  "inputs": {
+    "b1/v1/protocol.json": "45d5732718fb9de47f215a0597370207dfafc811fdba4bb10d40760d28dac79a",
+    "b1/v1/run.py": "d3b24d100b540c26340ecfd2d9422d1a897730ab201a938198511c50ceae01dd",
+    "b1/v1/modes.py": "64fe26c12dbb192baac767da9114b81f60e14cbd8085ecad34e8977d9afb1caa",
+    "b1/v1/visits.py": "438a31ad14eb392ea273db1a31e0683120f0fbfabfaa63f4a27fad226352f6d6",
+    "b1/v1/experiment.py": "7b1973057df76837efc0338bf02ca38a4c436a29253290b55fa3bdb9c5ec8704",
+    "b1/v1/fixtures.py": "7be7208d8c891b685f0476448925dfe02b18cdf994a882663b18708f52c7ebca",
+    "synthetic_observations": "151e24400cc5504b9fc922d47058f2c1c823311ec21cf994a8b9e36af00c94aa"
+  },
+  "files": {
+    "costs.csv": "487625badeeaafb232cbfb6a77afe56c1eb116a100489be1e8f1f15cf5c42814",
+    "events.csv": "2998fa344b02fe58e6cf41d717f0b9154f3c62bfd56800927ea637b986465c93",
+    "lifetimes.csv": "4de8ddfd0d63bf281a0170f5a1df9d2cad8f8e84d3dd9812a36930f18178540b",
+    "projections.npz": "c143bb5a9564b39d9e2fa27f3eaa183e8e893264e29aeb14787ccc88e2d14d88",
+    "states.json": "105f7341227870353666940e2734b0e95d9a4849f505018c0f470a2829a80efc",
+    "summary.csv": "4a41e8a9125087d0c68e8a4feb72c5b5213633d65aa40eb46373c1346616150f",
+    "variants.csv": "7ceec167c58db3fc952e9f121a8b2979c06576cbd92c496ce267109ea76760ef"
+  },
+  "gpu_hours": 0,
+  "failed_retries": 0,
+  "cost_currency": null,
+  "bytes": 1737000,
+  "wall_s": 1.1781109168659896,
+  "cpu_s": 1.164826
+}

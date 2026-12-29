@@ -1,0 +1,21 @@
+{
+  "domain": "1rquA01",
+  "cath": "1.20.5.710",
+  "n": "52",
+  "axis": "topology",
+  "title": "NMR structure of L7 dimer from E.coli",
+  "bytes": "230615036",
+  "sha256": "8be1bd65e5d63aaf838dc7be3174a06a85bcef379c50f9d1f93e743ab85673e8",
+  "url": "https://huggingface.co/datasets/compsciencelab/mdCATH/resolve/5e3ed8aec62b689e01751db16275fdcdbc39e47f/data/mdcath_dataset_1rquA01.h5",
+  "plan": "8d5af816e0a9559370e67c689be324a32364fb0c6cbba2b38c357c712dc95916",
+  "extraction": "20cae805aa43645c09ec9af8b9772cb023e66f6214cb2089a66204cb7fa5ba83",
+  "archive_sha256": "f331da19febdd43c79d494373c2a366c1732c4971668888dacdf87967bc1c6bc",
+  "numpy": "1.24.3",
+  "mdtraj": "1.11.1.post2",
+  "h5py": "3.9.0",
+  "geometry": 96,
+  "contacts": 64,
+  "wall_s": 186.9618410828989,
+  "cpu_s": 62.2239,
+  "gpu_hours": 0
+}

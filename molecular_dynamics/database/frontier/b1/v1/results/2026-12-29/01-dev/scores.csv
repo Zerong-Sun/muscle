@@ -1,0 +1,9 @@
+case,kind,seed,positive,detected,correct,frame_accuracy,worst_replica,best_replica,true_median_0,estimated_0,interval_covers_0,true_median_1,estimated_1,interval_covers_1
+trace000,switch,1709,True,True,True,0.999375,0.9983333333333333,1.0,35,32.0,True,35,31.0,True
+trace001,shuffled,1709,False,False,True,,,,,,,,,
+trace002,asymmetric,1709,True,True,True,0.999375,0.9975,1.0,83,109.0,True,21,18.0,False
+trace003,continuous,1709,False,False,True,,,,,,,,,
+trace004,jitter,1709,False,False,True,,,,,,,,,
+trace005,one_way,1709,False,False,True,,,,,,,,,
+trace006,terminal,1709,False,False,True,,,,,,,,,
+trace007,duplicate,1709,False,False,True,,,,,,,,,

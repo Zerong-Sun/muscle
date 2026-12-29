@@ -1,0 +1,21 @@
+{
+  "domain": "1ng6A02",
+  "cath": "1.10.10.410",
+  "n": "57",
+  "axis": "family",
+  "title": "Structure of Cytosolic Protein of Unknown Function YqeY from Bacillus subtilis",
+  "bytes": "259819588",
+  "sha256": "4e79d0e9cf14950879022abf7f4c5d370c374a9dca9caf248098a734b7456bf0",
+  "url": "https://huggingface.co/datasets/compsciencelab/mdCATH/resolve/5e3ed8aec62b689e01751db16275fdcdbc39e47f/data/mdcath_dataset_1ng6A02.h5",
+  "plan": "8d5af816e0a9559370e67c689be324a32364fb0c6cbba2b38c357c712dc95916",
+  "extraction": "20cae805aa43645c09ec9af8b9772cb023e66f6214cb2089a66204cb7fa5ba83",
+  "archive_sha256": "2e916bc469a8c102668f753b0313fe0b30f030c5c629a902d650efdf70819460",
+  "numpy": "1.24.3",
+  "mdtraj": "1.11.1.post2",
+  "h5py": "3.9.0",
+  "geometry": 96,
+  "contacts": 203,
+  "wall_s": 123.87759949988686,
+  "cpu_s": 69.367826,
+  "gpu_hours": 0
+}

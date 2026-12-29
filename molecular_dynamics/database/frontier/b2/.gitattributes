@@ -1,0 +1,5 @@
+# Keep these small regression fixtures readable without Git LFS.
+v1/inputs/*.npz -filter -diff -merge -text
+v1/results/**/*.parquet -filter -diff -merge -text
+v2/**/*.npz -filter -diff -merge -text
+v2/**/*.parquet -filter -diff -merge -text

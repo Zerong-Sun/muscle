@@ -1,0 +1,13 @@
+{
+  "exploratory": true,
+  "code": "2f5ff57e857d6a9d4512039d9cd0d9ae40697b73f3ff45a5ac6deb0a3696cc24",
+  "source": "b576cffd289b8d233f3d7e90ec62c94a5d9af0550ec805bbe343e2efcf79b22f",
+  "files": {
+    "costs.csv": "698ae85e3ad473675fedce5b586530cb9e83bf747c7a0b4414067a3c588108d4",
+    "perturbations.csv": "7c7e58f0eda4bdb10d22e8d0dd09dd8931c4c6a9cb2f88d1ab9c784d44573f34",
+    "splits.csv": "ae19547c88af06c9e83961dc699d55d0c405f5f09504b5042e3ba22c13b27e1f"
+  },
+  "gpu_hours": 0,
+  "wall_s": 8.502304250141606,
+  "cpu_s": 8.402911
+}

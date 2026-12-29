@@ -1,0 +1,13 @@
+temp_K,window,replica,record_id,extra_frames,previous_censored_state,original_lower_ns,original_exit_seen,exit_ordinal,revised_duration_ns,confirmations,pending_backfills,switches,revisits,exits,last_censored_state,changed_vs_extended
+320,extended,2,sampling/1kwgA03/320/2,50,0,104.0,False,,154.0,0,0,0,0,0,0,0
+320,extended,3,sampling/1kwgA03/320/3,50,0,68.0,True,427,96.0,2,0,2,2,2,0,0
+320,extended,4,sampling/1kwgA03/320/4,50,1,63.0,True,404,68.0,2,0,0,0,2,1,0
+320,tail_sasa,2,sampling/1kwgA03/320/2,50,0,104.0,False,,154.0,0,0,0,0,0,0,0
+320,tail_sasa,3,sampling/1kwgA03/320/3,50,0,68.0,True,427,96.0,2,0,2,2,2,0,0
+320,tail_sasa,4,sampling/1kwgA03/320/4,50,1,63.0,True,404,68.0,2,0,0,0,2,1,0
+348,extended,2,sampling/1kwgA03/348/2,20,,,,,,1,1,0,0,0,1,0
+348,extended,3,sampling/1kwgA03/348/3,50,,,,,,1,0,1,1,0,1,0
+348,extended,4,sampling/1kwgA03/348/4,40,,,,,,2,0,0,0,1,1,0
+348,tail_sasa,2,sampling/1kwgA03/348/2,20,,,,,,1,1,0,0,0,1,0
+348,tail_sasa,3,sampling/1kwgA03/348/3,50,,,,,,1,0,1,1,0,1,0
+348,tail_sasa,4,sampling/1kwgA03/348/4,40,,,,,,2,0,0,0,1,1,0

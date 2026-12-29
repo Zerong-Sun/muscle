@@ -1,0 +1,39 @@
+{
+  "start": "2026-12-29T22:12:38.946652+08:00",
+  "python": "3.11.5",
+  "numpy": "2.4.6",
+  "platform": "macOS-26.5.2-arm64-arm-64bit",
+  "hardware": "arm64",
+  "inputs": {
+    "b1/v1/protocol.json": "45d5732718fb9de47f215a0597370207dfafc811fdba4bb10d40760d28dac79a",
+    "b1/v1/run.py": "d3b24d100b540c26340ecfd2d9422d1a897730ab201a938198511c50ceae01dd",
+    "b1/v1/modes.py": "64fe26c12dbb192baac767da9114b81f60e14cbd8085ecad34e8977d9afb1caa",
+    "b1/v1/visits.py": "438a31ad14eb392ea273db1a31e0683120f0fbfabfaa63f4a27fad226352f6d6",
+    "b1/v1/experiment.py": "7b1973057df76837efc0338bf02ca38a4c436a29253290b55fa3bdb9c5ec8704",
+    "b1/v1/features.py": "e3e0253d7af91ec2bb78bddad395f7d4d5a79b8974f137de55c0ecef28f57c35",
+    "b1/v1/inputs/audit.csv": "5d52ad5832d389a3a1e881f78256781673515c46e24a61d73c2a51dea25726fa",
+    "internal/results/conformations.npz": "d81dcdaf140ee65a32d0f769b4fee34e76a272971a47e36386075d72f6e052e7",
+    "sampling/observations.npz": "48bffe2f6045435698ff583063b9321c6068a9b3eaa689be23902300c8db047b",
+    "sampling/source.csv": "f806e615bf14af36b844d885bf22eb2edd99b98c22964f736bf69a826246c861",
+    "b1/v1/inputs/1e8rA00.npz": "c8456749dce411808fddf33ff5562794681fda72e7f29da2494a868536a948ab",
+    "b1/v1/inputs/1gcyA02.npz": "c1796da2b6a02bd657f279522e02ad96ab6b04bac624d5d1f07f7ca5f7c9dcd0",
+    "b1/v1/inputs/1ha8A00.npz": "99512d86798d1d10ab8548413e069c8335acfa19cd7f82886ad43f6d9ef0b008",
+    "b1/v1/inputs/1kloA01.npz": "6895212035b052dd035c27aa1140a55bddb5d0b822db6d4d63ea2a4ca3091923",
+    "b1/v1/inputs/1kwgA03.npz": "beb1ff59b04a6e4ca67fadff4d7830adb14d4b8340596e6495fe77862459c71b"
+  },
+  "files": {
+    "costs.csv": "c470ba07cf0ae2fdbae33e9c6442c23753bb9384c1e5f9fcdbff00789481dbe7",
+    "events.csv": "49b0d78e8850a173cdaefe23e1caca829d8fa5933bdaa17f66b40eddf9e5a380",
+    "lifetimes.csv": "f194c67bc062f11e3587595aee92f381a1d47db69c017f761af16eed1d843245",
+    "projections.npz": "7356799327c3f9c8a0f613c33cf373b6328cf3926d040b17678b6c07d3b1a25e",
+    "states.json": "4fdc34324e05d080f18f386a172750aed30abe1ef14f44f8a52e851c4ab50155",
+    "summary.csv": "4e6f1cb66d74f91a939905090cefea4e381bf509f64f5225ef60863e1cddd395",
+    "variants.csv": "07af1e7a64149cb32b5d53b0cf4dfad63d99e1c7e1bbe7bd2f5878ed884c250d"
+  },
+  "gpu_hours": 0,
+  "failed_retries": 0,
+  "cost_currency": null,
+  "bytes": 593029,
+  "wall_s": 1.1747047079261392,
+  "cpu_s": 1.1402670000000001
+}

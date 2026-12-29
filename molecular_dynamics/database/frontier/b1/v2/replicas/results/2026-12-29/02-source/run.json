@@ -1,0 +1,19 @@
+{
+  "start": "2026-12-29T23:18:26.519623+08:00",
+  "pyarrow": "21.0.0",
+  "code": "7e6fbc7e07962dcff8a3f175793fc3f8c8301ba593724105f4bb549db06e6906",
+  "inputs": {
+    "a2/v1/results/2026-12-29/run-01/records.parquet": "5bd72b8b4ac24e25e801338bfb03d8791030aa8d6562c434c387684ecfc1f5a4",
+    "b2/v1/results/2026-12-29_B2_001/segments.parquet": "32230837f086d6296f1b7b75a117b777fc2ecbda98833d8faa5d8dd2b4d3e5a5",
+    "a2/v1/results/2026-12-29/run-01/audit.json": "7f8c1172566b6068612a9c3702869888ca1a3824bd15cb728e5d282b7d575312",
+    "a2/v1/results/2026-12-29/b2-01/ingest.json": "314e0ff9f17c00098b185ffb7cf4a9146c65fa1b4f5dcd4102e3e88510875465",
+    "b1/v2/replicas/inputs/source.json": "912627309d23c0930ad55d2086c785bc396a1523699f7b98946e61025517e30c",
+    "b1/v2/replicas/followup.py": "4ddc8380e5ddd9f24b649af31226b71ff04e521e496766bfc630f9ec8959834a"
+  },
+  "rows": 726,
+  "additional_identified": 0,
+  "screen": "1cd3043a8e049b4bbea15718db5d484003943ab452059f54960012d45b590e33",
+  "gpu_hours": 0,
+  "wall_s": 0.3367479578591883,
+  "cpu_s": 0.14128999999999997
+}

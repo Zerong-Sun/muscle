@@ -1,0 +1,56 @@
+{
+  "started": "2026-12-29T22:42:09.265240+08:00",
+  "code": {
+    "common.py": "ed3aeb5294a7cbc8fc02284ef2865f7cf3778a9040f14818cfa144bdc2ee7dbe",
+    "physics.py": "afa646aaead44286efe69a4ddee403f45fae17724466c625a02c3a156b6ac8ee",
+    "simulate.py": "8aaa4c3e834a3fb795805180b8fe21082f6937ee2733f6440bb935ed7397d760",
+    "design.json": "9e2eba4781eca48cdd5d23c2d65f840272bdab7fda6a5fc555039168e49d2f04",
+    "PROTOCOL.md": "e4a10ab4019a2dae888d99b8ac25ddaa8938bb8ae037d2d188c2f7a7af1a1ebf"
+  },
+  "git_base": "36ae852f164afec9d1c0d54aa8d03f21d1ec8626",
+  "system": "macOS-26.5.2-arm64-arm-64bit-Mach-O",
+  "python": "3.13.5",
+  "numpy": "2.5.5",
+  "openmm": "8.6.1",
+  "input_checksums": "9914efb89bbb000107b2957556f8b0b3ea81a57d3dcb0fd2286ce2b854763828",
+  "protocol": {
+    "version": "C5-v1",
+    "system": "Villin N68H",
+    "root_seed": 202612295,
+    "n_dev": 32,
+    "blocks": 24,
+    "draws": 12,
+    "protocol_draws": 4,
+    "step_ps": 0.002,
+    "water_prep_steps": 200,
+    "ion_prep_steps": 50,
+    "sample_steps": 10,
+    "windows_ps": [
+      0.1,
+      0.2
+    ],
+    "temperature_K": 300.0,
+    "shell_nm": 0.45,
+    "bootstrap": 20000,
+    "practical_rms_pp": 10.0,
+    "mean_margin_pp": 10.0,
+    "support_gate": [
+      0.1,
+      0.9
+    ],
+    "models": {
+      "base": [
+        "amber99sb.xml",
+        "implicit/obc2.xml"
+      ],
+      "solvent": [
+        "amber99sb.xml",
+        "implicit/obc1.xml"
+      ],
+      "forcefield": [
+        "amber99sbildn.xml",
+        "implicit/obc2.xml"
+      ]
+    }
+  }
+}

@@ -1,0 +1,4334 @@
+{
+  "plan": {
+    "id": "B1-LOC-01",
+    "scope": "Within-residue chi1 switches only, no protein-wide labels.",
+    "domains": [
+      "1ha8A00",
+      "1e8rA00",
+      "1kloA01",
+      "1kwgA03",
+      "1gcyA02",
+      "1ng6A02",
+      "1pyvA00",
+      "1rquA01",
+      "2a28A00"
+    ],
+    "temperatures_K": [
+      320,
+      348
+    ],
+    "fit": [
+      0,
+      1
+    ],
+    "held_out": [
+      2,
+      3,
+      4
+    ],
+    "frames": 400,
+    "sites": "exclude first and last 3 residues, no Pro, require CG or OG/SG or CG1/OG1",
+    "primary": "sine and cosine of N-CA-CB-gamma torsion in original MD",
+    "alternate": "distances from gamma to CA of residues -2,-1,+1,+2, plus carbonyl O of -1 and 0 and N of +1, same trajectory",
+    "selection": "0 and 1 only, descending minimum within-replica autocorrelation at 4 ns times sqrt(minority_core_fraction), require both cores and at least one visit back via the other side per training replica, top two per domain-temperature",
+    "gate": "v1 criteria including shuffling and alternate distance features. Additionally require all three held replicas to show both-way revisits and consistency on >=8 of ten splits. No promotion of local switch to global state.",
+    "negative_control": "time permutation per held replica and circularly shifted pairing of distance and angular labels with common orientation matched per panel",
+    "shift_trials": 999,
+    "seed": 88019,
+    "multiple_testing": "Bonferroni alpha 0.05 over every nomination, one-sided overlap",
+    "valid_time": false,
+    "valid_population": false
+  },
+  "v1": {
+    "version": "B1-v1",
+    "dev_seed": 1709,
+    "check_seeds": [
+      8011,
+      8012,
+      8013,
+      8014,
+      8015
+    ],
+    "n_train": 2,
+    "n_check_mdcath": 3,
+    "n_check_synthetic": 4,
+    "min_frames_per_replica": 80,
+    "primary": {
+      "feature": "geometry",
+      "method": "tica",
+      "lag": 4,
+      "stride": 1,
+      "core": 0.6,
+      "buffer": 0.1,
+      "span": 2
+    },
+    "sensitivity": {
+      "inner": {
+        "core": 0.55
+      },
+      "outer": {
+        "core": 0.65
+      },
+      "exit_early": {
+        "buffer": 0.15
+      },
+      "exit_late": {
+        "buffer": 0.05
+      },
+      "longer": {
+        "span": 3
+      },
+      "thinned": {
+        "stride": 2
+      },
+      "lag2": {
+        "lag": 2
+      },
+      "lag8": {
+        "lag": 8
+      },
+      "contacts": {
+        "feature": "contacts"
+      }
+    },
+    "comparators": {
+      "pca": {
+        "method": "pca"
+      },
+      "vamp": {
+        "method": "vamp"
+      },
+      "shuffle": {
+        "shuffle": true
+      }
+    },
+    "rank": 12,
+    "ridge": 0.001,
+    "evaluation_lag": 4,
+    "limits": {
+      "min_correlation": 0.5,
+      "max_valley": 0.5,
+      "min_core_fraction": 0.05,
+      "min_exits": 4,
+      "min_return_replicas": 2,
+      "min_ratio_lower": 3,
+      "min_iou_boundary": 0.75,
+      "min_iou_other": 0.65
+    }
+  },
+  "role": "diagnostics_only",
+  "cases": [
+    {
+      "case": "1ha8A00_320K_PHE43",
+      "decision": "continuous_only",
+      "rho": 0.354760101063985,
+      "coverage": 0.9666666666666667,
+      "primary": false,
+      "original": false,
+      "passed_splits": 0,
+      "min_return_replicas": 1,
+      "failed": "primary|inner|outer|exit_early|exit_late|longer|thinned|lag2|lag8|contacts",
+      "unstable": "",
+      "observed_iou": 0.8586956521739131,
+      "null95": 0.693069306930693,
+      "shift_p": 0.004,
+      "familywise_p": 0.14400000000000002,
+      "site": {
+        "name": "1ha8A00_320K_PHE43",
+        "case": "1ha8A00_320K",
+        "score": 0.44341792805037766,
+        "site": "PHE43",
+        "ordinal": 43,
+        "gamma": "CG",
+        "atoms": [
+          511,
+          513,
+          515,
+          518
+        ],
+        "ref": [
+          489,
+          503,
+          533,
+          552,
+          510,
+          530,
+          531
+        ]
+      },
+      "feature_order": [
+        "chi1_sin",
+        "chi1_cos"
+      ],
+      "alternate": "gamma_to_backbone_distances_nm",
+      "nomination_lock": "7420020f70691d3258af1ae5ba6a9918b5473f5aeb524bfdb104ac8be62fee8f",
+      "model": {
+        "weight": [
+          -0.5839099648495475,
+          1.0934264610423612
+        ],
+        "offset": -0.037099326917733114
+      },
+      "lifetimes": [
+        {
+          "state": 0,
+          "n_events": 11,
+          "n_exits": 5,
+          "n_observed_exits": 8,
+          "n_left": 3,
+          "n_right": 3,
+          "n_revisits": 5,
+          "n_replicas": 3,
+          "n_exit_replicas": 2,
+          "n_return_replicas": 2,
+          "dwell": 54.0,
+          "dwell_low": null,
+          "dwell_high": null,
+          "dwell_valid_fraction": 0.9629629629629629,
+          "relaxation": 1.0,
+          "relaxation_low": 1.0,
+          "relaxation_high": 1.0,
+          "relaxation_valid_fraction": 1.0,
+          "ratio": 54.0,
+          "ratio_low": null,
+          "ratio_high": null,
+          "ratio_valid_fraction": 0.9629629629629629
+        },
+        {
+          "state": 1,
+          "n_events": 7,
+          "n_exits": 7,
+          "n_observed_exits": 7,
+          "n_left": 0,
+          "n_right": 0,
+          "n_revisits": 3,
+          "n_replicas": 2,
+          "n_exit_replicas": 2,
+          "n_return_replicas": 1,
+          "dwell": 10.0,
+          "dwell_low": null,
+          "dwell_high": null,
+          "dwell_valid_fraction": 0.9629629629629629,
+          "relaxation": 3.0,
+          "relaxation_low": null,
+          "relaxation_high": null,
+          "relaxation_valid_fraction": 0.7037037037037037,
+          "ratio": 3.3333333333333335,
+          "ratio_low": null,
+          "ratio_high": null,
+          "ratio_valid_fraction": 0.7037037037037037
+        }
+      ],
+      "fit": [
+        0,
+        1
+      ],
+      "held_out": [
+        2,
+        3,
+        4
+      ],
+      "unit": "ns",
+      "dt": 1,
+      "valid_time": false,
+      "valid_population": false,
+      "valid_structure": false,
+      "valid_force": false
+    },
+    {
+      "case": "1ha8A00_320K_LEU44",
+      "decision": "continuous_only",
+      "rho": 0.5140198147639478,
+      "coverage": 0.9225,
+      "primary": true,
+      "original": false,
+      "passed_splits": 0,
+      "min_return_replicas": 3,
+      "failed": "thinned",
+      "unstable": "",
+      "observed_iou": 0.9433962264150944,
+      "null95": 0.2261904761904762,
+      "shift_p": 0.001,
+      "familywise_p": 0.036000000000000004,
+      "site": {
+        "name": "1ha8A00_320K_LEU44",
+        "case": "1ha8A00_320K",
+        "score": 0.2344300621217205,
+        "site": "LEU44",
+        "ordinal": 44,
+        "gamma": "CG",
+        "atoms": [
+          531,
+          533,
+          535,
+          538
+        ],
+        "ref": [
+          503,
+          513,
+          552,
+          563,
+          530,
+          549,
+          550
+        ]
+      },
+      "feature_order": [
+        "chi1_sin",
+        "chi1_cos"
+      ],
+      "alternate": "gamma_to_backbone_distances_nm",
+      "nomination_lock": "7420020f70691d3258af1ae5ba6a9918b5473f5aeb524bfdb104ac8be62fee8f",
+      "model": {
+        "weight": [
+          -1.243090986398593,
+          0.7858056923950213
+        ],
+        "offset": -0.43626276858053975
+      },
+      "lifetimes": [
+        {
+          "state": 0,
+          "n_events": 23,
+          "n_exits": 23,
+          "n_observed_exits": 23,
+          "n_left": 0,
+          "n_right": 0,
+          "n_revisits": 11,
+          "n_replicas": 3,
+          "n_exit_replicas": 3,
+          "n_return_replicas": 3,
+          "dwell": 6.0,
+          "dwell_low": 4.0,
+          "dwell_high": 7.0,
+          "dwell_valid_fraction": 1.0,
+          "relaxation": 1.0,
+          "relaxation_low": 1.0,
+          "relaxation_high": 1.0,
+          "relaxation_valid_fraction": 1.0,
+          "ratio": 6.0,
+          "ratio_low": 4.0,
+          "ratio_high": 7.0,
+          "ratio_valid_fraction": 1.0
+        },
+        {
+          "state": 1,
+          "n_events": 38,
+          "n_exits": 33,
+          "n_observed_exits": 35,
+          "n_left": 2,
+          "n_right": 3,
+          "n_revisits": 14,
+          "n_replicas": 3,
+          "n_exit_replicas": 3,
+          "n_return_replicas": 3,
+          "dwell": 14.0,
+          "dwell_low": 11.0,
+          "dwell_high": 22.0,
+          "dwell_valid_fraction": 1.0,
+          "relaxation": 1.0,
+          "relaxation_low": 1.0,
+          "relaxation_high": 2.0,
+          "relaxation_valid_fraction": 1.0,
+          "ratio": 14.0,
+          "ratio_low": 5.5,
+          "ratio_high": 22.0,
+          "ratio_valid_fraction": 1.0
+        }
+      ],
+      "fit": [
+        0,
+        1
+      ],
+      "held_out": [
+        2,
+        3,
+        4
+      ],
+      "unit": "ns",
+      "dt": 1,
+      "valid_time": false,
+      "valid_population": false,
+      "valid_structure": false,
+      "valid_force": false
+    },
+    {
+      "case": "1ha8A00_348K_CYS27",
+      "decision": "continuous_only",
+      "rho": 0.38153340428458976,
+      "coverage": 0.9825,
+      "primary": false,
+      "original": false,
+      "passed_splits": 0,
+      "min_return_replicas": 1,
+      "failed": "primary|inner|outer|exit_early|exit_late|longer|thinned|lag2|lag8|contacts",
+      "unstable": "contacts",
+      "observed_iou": 0.0,
+      "null95": 0.0,
+      "shift_p": 1.0,
+      "familywise_p": 1.0,
+      "site": {
+        "name": "1ha8A00_348K_CYS27",
+        "case": "1ha8A00_348K",
+        "score": 0.3238181950516056,
+        "site": "CYS27",
+        "ordinal": 27,
+        "gamma": "SG",
+        "atoms": [
+          321,
+          323,
+          325,
+          328
+        ],
+        "ref": [
+          299,
+          309,
+          333,
+          352,
+          320,
+          330,
+          331
+        ]
+      },
+      "feature_order": [
+        "chi1_sin",
+        "chi1_cos"
+      ],
+      "alternate": "gamma_to_backbone_distances_nm",
+      "nomination_lock": "7420020f70691d3258af1ae5ba6a9918b5473f5aeb524bfdb104ac8be62fee8f",
+      "model": {
+        "weight": [
+          1.3087279027912642,
+          -0.36778334103374805
+        ],
+        "offset": 0.29727050709502273
+      },
+      "lifetimes": [
+        {
+          "state": 0,
+          "n_events": 19,
+          "n_exits": 14,
+          "n_observed_exits": 16,
+          "n_left": 2,
+          "n_right": 3,
+          "n_revisits": 7,
+          "n_replicas": 3,
+          "n_exit_replicas": 2,
+          "n_return_replicas": 2,
+          "dwell": 15.0,
+          "dwell_low": null,
+          "dwell_high": null,
+          "dwell_valid_fraction": 0.9629629629629629,
+          "relaxation": 1.0,
+          "relaxation_low": 1.0,
+          "relaxation_high": 1.0,
+          "relaxation_valid_fraction": 1.0,
+          "ratio": 15.0,
+          "ratio_low": null,
+          "ratio_high": null,
+          "ratio_valid_fraction": 0.9629629629629629
+        },
+        {
+          "state": 1,
+          "n_events": 8,
+          "n_exits": 8,
+          "n_observed_exits": 8,
+          "n_left": 0,
+          "n_right": 0,
+          "n_revisits": 5,
+          "n_replicas": 2,
+          "n_exit_replicas": 2,
+          "n_return_replicas": 1,
+          "dwell": 15.0,
+          "dwell_low": null,
+          "dwell_high": null,
+          "dwell_valid_fraction": 0.9629629629629629,
+          "relaxation": 1.0,
+          "relaxation_low": null,
+          "relaxation_high": null,
+          "relaxation_valid_fraction": 0.7037037037037037,
+          "ratio": 15.0,
+          "ratio_low": null,
+          "ratio_high": null,
+          "ratio_valid_fraction": 0.7037037037037037
+        }
+      ],
+      "fit": [
+        0,
+        1
+      ],
+      "held_out": [
+        2,
+        3,
+        4
+      ],
+      "unit": "ns",
+      "dt": 1,
+      "valid_time": false,
+      "valid_population": false,
+      "valid_structure": false,
+      "valid_force": false
+    },
+    {
+      "case": "1ha8A00_348K_CYS24",
+      "decision": "continuous_only",
+      "rho": 0.29449603510694855,
+      "coverage": 0.9583333333333334,
+      "primary": false,
+      "original": false,
+      "passed_splits": 0,
+      "min_return_replicas": 1,
+      "failed": "primary|inner|outer|exit_early|exit_late|longer|thinned|lag2|lag8|contacts",
+      "unstable": "lag2|contacts",
+      "observed_iou": 0.0,
+      "null95": 0.0,
+      "shift_p": 1.0,
+      "familywise_p": 1.0,
+      "site": {
+        "name": "1ha8A00_348K_CYS24",
+        "case": "1ha8A00_348K",
+        "score": 0.29505426857883615,
+        "site": "CYS24",
+        "ordinal": 24,
+        "gamma": "SG",
+        "atoms": [
+          287,
+          289,
+          291,
+          294
+        ],
+        "ref": [
+          268,
+          277,
+          299,
+          309,
+          286,
+          296,
+          297
+        ]
+      },
+      "feature_order": [
+        "chi1_sin",
+        "chi1_cos"
+      ],
+      "alternate": "gamma_to_backbone_distances_nm",
+      "nomination_lock": "7420020f70691d3258af1ae5ba6a9918b5473f5aeb524bfdb104ac8be62fee8f",
+      "model": {
+        "weight": [
+          -1.069256024965818,
+          1.11331557725267
+        ],
+        "offset": -0.4603090410684727
+      },
+      "lifetimes": [
+        {
+          "state": 0,
+          "n_events": 4,
+          "n_exits": 3,
+          "n_observed_exits": 4,
+          "n_left": 1,
+          "n_right": 0,
+          "n_revisits": 3,
+          "n_replicas": 1,
+          "n_exit_replicas": 1,
+          "n_return_replicas": 1,
+          "dwell": 3.0,
+          "dwell_low": null,
+          "dwell_high": null,
+          "dwell_valid_fraction": 0.7037037037037037,
+          "relaxation": 1.0,
+          "relaxation_low": null,
+          "relaxation_high": null,
+          "relaxation_valid_fraction": 0.7037037037037037,
+          "ratio": 3.0,
+          "ratio_low": null,
+          "ratio_high": null,
+          "ratio_valid_fraction": 0.7037037037037037
+        },
+        {
+          "state": 1,
+          "n_events": 16,
+          "n_exits": 13,
+          "n_observed_exits": 13,
+          "n_left": 0,
+          "n_right": 3,
+          "n_revisits": 3,
+          "n_replicas": 3,
+          "n_exit_replicas": 1,
+          "n_return_replicas": 1,
+          "dwell": 21.0,
+          "dwell_low": null,
+          "dwell_high": null,
+          "dwell_valid_fraction": 0.7037037037037037,
+          "relaxation": 1.0,
+          "relaxation_low": null,
+          "relaxation_high": null,
+          "relaxation_valid_fraction": 0.9259259259259259,
+          "ratio": 21.0,
+          "ratio_low": null,
+          "ratio_high": null,
+          "ratio_valid_fraction": 0.7037037037037037
+        }
+      ],
+      "fit": [
+        0,
+        1
+      ],
+      "held_out": [
+        2,
+        3,
+        4
+      ],
+      "unit": "ns",
+      "dt": 1,
+      "valid_time": false,
+      "valid_population": false,
+      "valid_structure": false,
+      "valid_force": false
+    },
+    {
+      "case": "1e8rA00_320K_TRP44",
+      "decision": "continuous_only",
+      "rho": 0.7236917262774837,
+      "coverage": 0.9683333333333334,
+      "primary": true,
+      "original": false,
+      "passed_splits": 0,
+      "min_return_replicas": 2,
+      "failed": "outer|longer|thinned|lag8|contacts",
+      "unstable": "contacts",
+      "observed_iou": 0.07213114754098361,
+      "null95": 0.04472843450479233,
+      "shift_p": 0.005,
+      "familywise_p": 0.18,
+      "site": {
+        "name": "1e8rA00_320K_TRP44",
+        "case": "1e8rA00_320K",
+        "score": 0.30476692633292385,
+        "site": "TRP44",
+        "ordinal": 25,
+        "gamma": "CG",
+        "atoms": [
+          361,
+          363,
+          365,
+          368
+        ],
+        "ref": [
+          332,
+          356,
+          387,
+          402,
+          360,
+          384,
+          385
+        ]
+      },
+      "feature_order": [
+        "chi1_sin",
+        "chi1_cos"
+      ],
+      "alternate": "gamma_to_backbone_distances_nm",
+      "nomination_lock": "7420020f70691d3258af1ae5ba6a9918b5473f5aeb524bfdb104ac8be62fee8f",
+      "model": {
+        "weight": [
+          0.04449682167240197,
+          1.424682141627355
+        ],
+        "offset": 0.391046850294993
+      },
+      "lifetimes": [
+        {
+          "state": 0,
+          "n_events": 22,
+          "n_exits": 17,
+          "n_observed_exits": 20,
+          "n_left": 3,
+          "n_right": 2,
+          "n_revisits": 9,
+          "n_replicas": 3,
+          "n_exit_replicas": 3,
+          "n_return_replicas": 3,
+          "dwell": 23.0,
+          "dwell_low": 9.0,
+          "dwell_high": 78.0,
+          "dwell_valid_fraction": 1.0,
+          "relaxation": 1.0,
+          "relaxation_low": 1.0,
+          "relaxation_high": 1.0,
+          "relaxation_valid_fraction": 1.0,
+          "ratio": 23.0,
+          "ratio_low": 9.0,
+          "ratio_high": 78.0,
+          "ratio_valid_fraction": 1.0
+        },
+        {
+          "state": 1,
+          "n_events": 13,
+          "n_exits": 12,
+          "n_observed_exits": 12,
+          "n_left": 0,
+          "n_right": 1,
+          "n_revisits": 7,
+          "n_replicas": 3,
+          "n_exit_replicas": 3,
+          "n_return_replicas": 2,
+          "dwell": 6.0,
+          "dwell_low": 5.0,
+          "dwell_high": 14.0,
+          "dwell_valid_fraction": 1.0,
+          "relaxation": 1.0,
+          "relaxation_low": 1.0,
+          "relaxation_high": 1.0,
+          "relaxation_valid_fraction": 1.0,
+          "ratio": 6.0,
+          "ratio_low": 5.0,
+          "ratio_high": 14.0,
+          "ratio_valid_fraction": 1.0
+        }
+      ],
+      "fit": [
+        0,
+        1
+      ],
+      "held_out": [
+        2,
+        3,
+        4
+      ],
+      "unit": "ns",
+      "dt": 1,
+      "valid_time": false,
+      "valid_population": false,
+      "valid_structure": false,
+      "valid_force": false
+    },
+    {
+      "case": "1e8rA00_320K_ARG48",
+      "decision": "continuous_only",
+      "rho": 0.6870030546314713,
+      "coverage": 0.9791666666666666,
+      "primary": true,
+      "original": false,
+      "passed_splits": 0,
+      "min_return_replicas": 3,
+      "failed": "thinned|contacts",
+      "unstable": "contacts",
+      "observed_iou": 0.13271028037383178,
+      "null95": 0.16091954022988506,
+      "shift_p": 0.23,
+      "familywise_p": 1.0,
+      "site": {
+        "name": "1e8rA00_320K_ARG48",
+        "case": "1e8rA00_320K",
+        "score": 0.26080201552802473,
+        "site": "ARG48",
+        "ordinal": 29,
+        "gamma": "CG",
+        "atoms": [
+          429,
+          431,
+          433,
+          436
+        ],
+        "ref": [
+          402,
+          414,
+          455,
+          466,
+          428,
+          452,
+          453
+        ]
+      },
+      "feature_order": [
+        "chi1_sin",
+        "chi1_cos"
+      ],
+      "alternate": "gamma_to_backbone_distances_nm",
+      "nomination_lock": "7420020f70691d3258af1ae5ba6a9918b5473f5aeb524bfdb104ac8be62fee8f",
+      "model": {
+        "weight": [
+          1.1707178572097443,
+          0.5470023315456071
+        ],
+        "offset": -0.26467662396668207
+      },
+      "lifetimes": [
+        {
+          "state": 0,
+          "n_events": 23,
+          "n_exits": 21,
+          "n_observed_exits": 21,
+          "n_left": 0,
+          "n_right": 2,
+          "n_revisits": 14,
+          "n_replicas": 3,
+          "n_exit_replicas": 3,
+          "n_return_replicas": 3,
+          "dwell": 13.0,
+          "dwell_low": 10.0,
+          "dwell_high": 14.0,
+          "dwell_valid_fraction": 1.0,
+          "relaxation": 1.0,
+          "relaxation_low": 1.0,
+          "relaxation_high": 1.0,
+          "relaxation_valid_fraction": 1.0,
+          "ratio": 13.0,
+          "ratio_low": 10.0,
+          "ratio_high": 14.0,
+          "ratio_valid_fraction": 1.0
+        },
+        {
+          "state": 1,
+          "n_events": 21,
+          "n_exits": 18,
+          "n_observed_exits": 21,
+          "n_left": 3,
+          "n_right": 0,
+          "n_revisits": 15,
+          "n_replicas": 3,
+          "n_exit_replicas": 3,
+          "n_return_replicas": 3,
+          "dwell": 12.0,
+          "dwell_low": 5.0,
+          "dwell_high": 24.0,
+          "dwell_valid_fraction": 1.0,
+          "relaxation": 1.0,
+          "relaxation_low": 1.0,
+          "relaxation_high": 1.0,
+          "relaxation_valid_fraction": 1.0,
+          "ratio": 12.0,
+          "ratio_low": 5.0,
+          "ratio_high": 24.0,
+          "ratio_valid_fraction": 1.0
+        }
+      ],
+      "fit": [
+        0,
+        1
+      ],
+      "held_out": [
+        2,
+        3,
+        4
+      ],
+      "unit": "ns",
+      "dt": 1,
+      "valid_time": false,
+      "valid_population": false,
+      "valid_structure": false,
+      "valid_force": false
+    },
+    {
+      "case": "1e8rA00_348K_ILE51",
+      "decision": "continuous_only",
+      "rho": 0.6988728820684447,
+      "coverage": 0.9883333333333333,
+      "primary": false,
+      "original": false,
+      "passed_splits": 0,
+      "min_return_replicas": 2,
+      "failed": "primary|inner|outer|exit_early|exit_late|longer|thinned|lag2|lag8|contacts",
+      "unstable": "",
+      "observed_iou": 0.8311444652908068,
+      "null95": 0.5895765472312704,
+      "shift_p": 0.001,
+      "familywise_p": 0.036000000000000004,
+      "site": {
+        "name": "1e8rA00_348K_ILE51",
+        "case": "1e8rA00_348K",
+        "score": 0.3557325961590286,
+        "site": "ILE51",
+        "ordinal": 32,
+        "gamma": "CG1",
+        "atoms": [
+          474,
+          476,
+          478,
+          484
+        ],
+        "ref": [
+          455,
+          466,
+          495,
+          505,
+          473,
+          492,
+          493
+        ]
+      },
+      "feature_order": [
+        "chi1_sin",
+        "chi1_cos"
+      ],
+      "alternate": "gamma_to_backbone_distances_nm",
+      "nomination_lock": "7420020f70691d3258af1ae5ba6a9918b5473f5aeb524bfdb104ac8be62fee8f",
+      "model": {
+        "weight": [
+          0.014364693252709825,
+          1.3101370500280332
+        ],
+        "offset": 0.24883721825327784
+      },
+      "lifetimes": [
+        {
+          "state": 0,
+          "n_events": 12,
+          "n_exits": 11,
+          "n_observed_exits": 11,
+          "n_left": 0,
+          "n_right": 1,
+          "n_revisits": 5,
+          "n_replicas": 3,
+          "n_exit_replicas": 2,
+          "n_return_replicas": 2,
+          "dwell": 13.0,
+          "dwell_low": null,
+          "dwell_high": null,
+          "dwell_valid_fraction": 0.9629629629629629,
+          "relaxation": 1.0,
+          "relaxation_low": null,
+          "relaxation_high": null,
+          "relaxation_valid_fraction": 0.9259259259259259,
+          "ratio": 13.0,
+          "ratio_low": null,
+          "ratio_high": null,
+          "ratio_valid_fraction": 0.9259259259259259
+        },
+        {
+          "state": 1,
+          "n_events": 14,
+          "n_exits": 9,
+          "n_observed_exits": 12,
+          "n_left": 3,
+          "n_right": 2,
+          "n_revisits": 7,
+          "n_replicas": 3,
+          "n_exit_replicas": 2,
+          "n_return_replicas": 2,
+          "dwell": 24.0,
+          "dwell_low": null,
+          "dwell_high": null,
+          "dwell_valid_fraction": 0.9629629629629629,
+          "relaxation": 1.0,
+          "relaxation_low": null,
+          "relaxation_high": null,
+          "relaxation_valid_fraction": 0.9629629629629629,
+          "ratio": 24.0,
+          "ratio_low": null,
+          "ratio_high": null,
+          "ratio_valid_fraction": 0.9629629629629629
+        }
+      ],
+      "fit": [
+        0,
+        1
+      ],
+      "held_out": [
+        2,
+        3,
+        4
+      ],
+      "unit": "ns",
+      "dt": 1,
+      "valid_time": false,
+      "valid_population": false,
+      "valid_structure": false,
+      "valid_force": false
+    },
+    {
+      "case": "1e8rA00_348K_THR37",
+      "decision": "continuous_only",
+      "rho": 0.109923818097592,
+      "coverage": 0.9816666666666667,
+      "primary": false,
+      "original": false,
+      "passed_splits": 0,
+      "min_return_replicas": 2,
+      "failed": "primary|inner|outer|exit_early|exit_late|longer|thinned|lag2|lag8|contacts",
+      "unstable": "longer|contacts",
+      "observed_iou": 0.13513513513513514,
+      "null95": 0.2,
+      "shift_p": 0.119,
+      "familywise_p": 1.0,
+      "site": {
+        "name": "1e8rA00_348K_THR37",
+        "case": "1e8rA00_348K",
+        "score": 0.3294636340107121,
+        "site": "THR37",
+        "ordinal": 18,
+        "gamma": "OG1",
+        "atoms": [
+          267,
+          269,
+          271,
+          273
+        ],
+        "ref": [
+          243,
+          253,
+          283,
+          297,
+          266,
+          280,
+          281
+        ]
+      },
+      "feature_order": [
+        "chi1_sin",
+        "chi1_cos"
+      ],
+      "alternate": "gamma_to_backbone_distances_nm",
+      "nomination_lock": "7420020f70691d3258af1ae5ba6a9918b5473f5aeb524bfdb104ac8be62fee8f",
+      "model": {
+        "weight": [
+          0.36690076177575426,
+          1.1410537687040816
+        ],
+        "offset": 0.15562088248867298
+      },
+      "lifetimes": [
+        {
+          "state": 0,
+          "n_events": 5,
+          "n_exits": 5,
+          "n_observed_exits": 5,
+          "n_left": 0,
+          "n_right": 0,
+          "n_revisits": 3,
+          "n_replicas": 2,
+          "n_exit_replicas": 2,
+          "n_return_replicas": 2,
+          "dwell": 3.0,
+          "dwell_low": null,
+          "dwell_high": null,
+          "dwell_valid_fraction": 0.9629629629629629,
+          "relaxation": null,
+          "relaxation_low": null,
+          "relaxation_high": null,
+          "relaxation_valid_fraction": 0.0,
+          "ratio": null,
+          "ratio_low": null,
+          "ratio_high": null,
+          "ratio_valid_fraction": 0.0
+        },
+        {
+          "state": 1,
+          "n_events": 12,
+          "n_exits": 6,
+          "n_observed_exits": 9,
+          "n_left": 3,
+          "n_right": 3,
+          "n_revisits": 5,
+          "n_replicas": 3,
+          "n_exit_replicas": 2,
+          "n_return_replicas": 2,
+          "dwell": 49.0,
+          "dwell_low": null,
+          "dwell_high": null,
+          "dwell_valid_fraction": 0.8518518518518519,
+          "relaxation": 1.0,
+          "relaxation_low": 1.0,
+          "relaxation_high": 1.0,
+          "relaxation_valid_fraction": 1.0,
+          "ratio": 49.0,
+          "ratio_low": null,
+          "ratio_high": null,
+          "ratio_valid_fraction": 0.8518518518518519
+        }
+      ],
+      "fit": [
+        0,
+        1
+      ],
+      "held_out": [
+        2,
+        3,
+        4
+      ],
+      "unit": "ns",
+      "dt": 1,
+      "valid_time": false,
+      "valid_population": false,
+      "valid_structure": false,
+      "valid_force": false
+    },
+    {
+      "case": "1kloA01_320K_VAL29",
+      "decision": "continuous_only",
+      "rho": 0.592237906884424,
+      "coverage": 0.9658333333333333,
+      "primary": true,
+      "original": false,
+      "passed_splits": 1,
+      "min_return_replicas": 3,
+      "failed": "thinned",
+      "unstable": "",
+      "observed_iou": 0.8586278586278586,
+      "null95": 0.35886941194431704,
+      "shift_p": 0.001,
+      "familywise_p": 0.036000000000000004,
+      "site": {
+        "name": "1kloA01_320K_VAL29",
+        "case": "1kloA01_320K",
+        "score": 0.3976351610719476,
+        "site": "VAL29",
+        "ordinal": 19,
+        "gamma": "CG1",
+        "atoms": [
+          248,
+          250,
+          252,
+          254
+        ],
+        "ref": [
+          219,
+          234,
+          266,
+          276,
+          247,
+          263,
+          264
+        ]
+      },
+      "feature_order": [
+        "chi1_sin",
+        "chi1_cos"
+      ],
+      "alternate": "gamma_to_backbone_distances_nm",
+      "nomination_lock": "7420020f70691d3258af1ae5ba6a9918b5473f5aeb524bfdb104ac8be62fee8f",
+      "model": {
+        "weight": [
+          1.262613883788819,
+          -0.5328947450592602
+        ],
+        "offset": 0.34817635863881974
+      },
+      "lifetimes": [
+        {
+          "state": 0,
+          "n_events": 29,
+          "n_exits": 25,
+          "n_observed_exits": 27,
+          "n_left": 2,
+          "n_right": 2,
+          "n_revisits": 23,
+          "n_replicas": 3,
+          "n_exit_replicas": 3,
+          "n_return_replicas": 3,
+          "dwell": 7.0,
+          "dwell_low": 5.0,
+          "dwell_high": 7.0,
+          "dwell_valid_fraction": 1.0,
+          "relaxation": 1.0,
+          "relaxation_low": 1.0,
+          "relaxation_high": 1.0,
+          "relaxation_valid_fraction": 1.0,
+          "ratio": 7.0,
+          "ratio_low": 5.0,
+          "ratio_high": 7.0,
+          "ratio_valid_fraction": 1.0
+        },
+        {
+          "state": 1,
+          "n_events": 34,
+          "n_exits": 33,
+          "n_observed_exits": 33,
+          "n_left": 0,
+          "n_right": 1,
+          "n_revisits": 22,
+          "n_replicas": 3,
+          "n_exit_replicas": 3,
+          "n_return_replicas": 3,
+          "dwell": 16.0,
+          "dwell_low": 13.0,
+          "dwell_high": 21.0,
+          "dwell_valid_fraction": 1.0,
+          "relaxation": 1.0,
+          "relaxation_low": 1.0,
+          "relaxation_high": 1.0,
+          "relaxation_valid_fraction": 1.0,
+          "ratio": 16.0,
+          "ratio_low": 13.0,
+          "ratio_high": 21.0,
+          "ratio_valid_fraction": 1.0
+        }
+      ],
+      "fit": [
+        0,
+        1
+      ],
+      "held_out": [
+        2,
+        3,
+        4
+      ],
+      "unit": "ns",
+      "dt": 1,
+      "valid_time": false,
+      "valid_population": false,
+      "valid_structure": false,
+      "valid_force": false
+    },
+    {
+      "case": "1kloA01_320K_CYS45",
+      "decision": "continuous_only",
+      "rho": 0.6757494246289832,
+      "coverage": 0.9483333333333334,
+      "primary": false,
+      "original": false,
+      "passed_splits": 0,
+      "min_return_replicas": 3,
+      "failed": "primary|inner|outer|exit_early|exit_late|longer|thinned|lag2",
+      "unstable": "",
+      "observed_iou": 0.9867947178871549,
+      "null95": 0.31835737468445674,
+      "shift_p": 0.001,
+      "familywise_p": 0.036000000000000004,
+      "site": {
+        "name": "1kloA01_320K_CYS45",
+        "case": "1kloA01_320K",
+        "score": 0.3789540750745914,
+        "site": "CYS45",
+        "ordinal": 35,
+        "gamma": "SG",
+        "atoms": [
+          472,
+          474,
+          476,
+          479
+        ],
+        "ref": [
+          440,
+          455,
+          484,
+          496,
+          471,
+          481,
+          482
+        ]
+      },
+      "feature_order": [
+        "chi1_sin",
+        "chi1_cos"
+      ],
+      "alternate": "gamma_to_backbone_distances_nm",
+      "nomination_lock": "7420020f70691d3258af1ae5ba6a9918b5473f5aeb524bfdb104ac8be62fee8f",
+      "model": {
+        "weight": [
+          0.06046243077819377,
+          1.444945377316344
+        ],
+        "offset": 0.390221662215039
+      },
+      "lifetimes": [
+        {
+          "state": 0,
+          "n_events": 25,
+          "n_exits": 24,
+          "n_observed_exits": 24,
+          "n_left": 0,
+          "n_right": 1,
+          "n_revisits": 13,
+          "n_replicas": 3,
+          "n_exit_replicas": 3,
+          "n_return_replicas": 3,
+          "dwell": 7.0,
+          "dwell_low": 5.0,
+          "dwell_high": 10.0,
+          "dwell_valid_fraction": 1.0,
+          "relaxation": 1.0,
+          "relaxation_low": 1.0,
+          "relaxation_high": 1.0,
+          "relaxation_valid_fraction": 1.0,
+          "ratio": 7.0,
+          "ratio_low": 5.0,
+          "ratio_high": 10.0,
+          "ratio_valid_fraction": 1.0
+        },
+        {
+          "state": 1,
+          "n_events": 23,
+          "n_exits": 19,
+          "n_observed_exits": 21,
+          "n_left": 2,
+          "n_right": 2,
+          "n_revisits": 14,
+          "n_replicas": 3,
+          "n_exit_replicas": 3,
+          "n_return_replicas": 3,
+          "dwell": 19.0,
+          "dwell_low": 18.0,
+          "dwell_high": 292.0,
+          "dwell_valid_fraction": 1.0,
+          "relaxation": 8.0,
+          "relaxation_low": 1.0,
+          "relaxation_high": 26.0,
+          "relaxation_valid_fraction": 1.0,
+          "ratio": 2.375,
+          "ratio_low": 0.6923076923076923,
+          "ratio_high": 292.0,
+          "ratio_valid_fraction": 1.0
+        }
+      ],
+      "fit": [
+        0,
+        1
+      ],
+      "held_out": [
+        2,
+        3,
+        4
+      ],
+      "unit": "ns",
+      "dt": 1,
+      "valid_time": false,
+      "valid_population": false,
+      "valid_structure": false,
+      "valid_force": false
+    },
+    {
+      "case": "1kloA01_348K_ASP52",
+      "decision": "continuous_only",
+      "rho": 0.31320216528146094,
+      "coverage": 0.9241666666666667,
+      "primary": false,
+      "original": false,
+      "passed_splits": 0,
+      "min_return_replicas": 2,
+      "failed": "primary|inner|outer|exit_early|exit_late|longer|thinned|lag2|lag8|contacts",
+      "unstable": "contacts",
+      "observed_iou": 0.3385518590998043,
+      "null95": 0.2,
+      "shift_p": 0.001,
+      "familywise_p": 0.036000000000000004,
+      "site": {
+        "name": "1kloA01_348K_ASP52",
+        "case": "1kloA01_348K",
+        "score": 0.3671207545328232,
+        "site": "ASP52",
+        "ordinal": 42,
+        "gamma": "CG",
+        "atoms": [
+          561,
+          563,
+          565,
+          568
+        ],
+        "ref": [
+          536,
+          556,
+          577,
+          589,
+          560,
+          572,
+          573
+        ]
+      },
+      "feature_order": [
+        "chi1_sin",
+        "chi1_cos"
+      ],
+      "alternate": "gamma_to_backbone_distances_nm",
+      "nomination_lock": "7420020f70691d3258af1ae5ba6a9918b5473f5aeb524bfdb104ac8be62fee8f",
+      "model": {
+        "weight": [
+          -0.48164334840628653,
+          1.2091839671421116
+        ],
+        "offset": 0.08197230774579803
+      },
+      "lifetimes": [
+        {
+          "state": 0,
+          "n_events": 11,
+          "n_exits": 8,
+          "n_observed_exits": 11,
+          "n_left": 3,
+          "n_right": 0,
+          "n_revisits": 6,
+          "n_replicas": 3,
+          "n_exit_replicas": 2,
+          "n_return_replicas": 2,
+          "dwell": 4.0,
+          "dwell_low": null,
+          "dwell_high": null,
+          "dwell_valid_fraction": 0.9629629629629629,
+          "relaxation": 1.0,
+          "relaxation_low": null,
+          "relaxation_high": null,
+          "relaxation_valid_fraction": 0.9629629629629629,
+          "ratio": 4.0,
+          "ratio_low": null,
+          "ratio_high": null,
+          "ratio_valid_fraction": 0.9629629629629629
+        },
+        {
+          "state": 1,
+          "n_events": 43,
+          "n_exits": 41,
+          "n_observed_exits": 41,
+          "n_left": 0,
+          "n_right": 2,
+          "n_revisits": 6,
+          "n_replicas": 3,
+          "n_exit_replicas": 3,
+          "n_return_replicas": 2,
+          "dwell": 18.0,
+          "dwell_low": 14.0,
+          "dwell_high": 35.0,
+          "dwell_valid_fraction": 1.0,
+          "relaxation": 1.0,
+          "relaxation_low": 1.0,
+          "relaxation_high": 1.0,
+          "relaxation_valid_fraction": 1.0,
+          "ratio": 18.0,
+          "ratio_low": 14.0,
+          "ratio_high": 35.0,
+          "ratio_valid_fraction": 1.0
+        }
+      ],
+      "fit": [
+        0,
+        1
+      ],
+      "held_out": [
+        2,
+        3,
+        4
+      ],
+      "unit": "ns",
+      "dt": 1,
+      "valid_time": false,
+      "valid_population": false,
+      "valid_structure": false,
+      "valid_force": false
+    },
+    {
+      "case": "1kloA01_348K_CYS45",
+      "decision": "continuous_only",
+      "rho": 0.6868398106466914,
+      "coverage": 0.9216666666666666,
+      "primary": false,
+      "original": false,
+      "passed_splits": 0,
+      "min_return_replicas": 2,
+      "failed": "primary|inner|outer|exit_early|exit_late|longer|thinned|lag2|lag8|contacts",
+      "unstable": "contacts",
+      "observed_iou": 0.3992197659297789,
+      "null95": 0.37595907928388744,
+      "shift_p": 0.011,
+      "familywise_p": 0.39599999999999996,
+      "site": {
+        "name": "1kloA01_348K_CYS45",
+        "case": "1kloA01_348K",
+        "score": 0.33008469934120405,
+        "site": "CYS45",
+        "ordinal": 35,
+        "gamma": "SG",
+        "atoms": [
+          472,
+          474,
+          476,
+          479
+        ],
+        "ref": [
+          440,
+          455,
+          484,
+          496,
+          471,
+          481,
+          482
+        ]
+      },
+      "feature_order": [
+        "chi1_sin",
+        "chi1_cos"
+      ],
+      "alternate": "gamma_to_backbone_distances_nm",
+      "nomination_lock": "7420020f70691d3258af1ae5ba6a9918b5473f5aeb524bfdb104ac8be62fee8f",
+      "model": {
+        "weight": [
+          1.3738967140701428,
+          0.08044485319327224
+        ],
+        "offset": -0.1576425595374639
+      },
+      "lifetimes": [
+        {
+          "state": 0,
+          "n_events": 16,
+          "n_exits": 12,
+          "n_observed_exits": 15,
+          "n_left": 3,
+          "n_right": 1,
+          "n_revisits": 7,
+          "n_replicas": 3,
+          "n_exit_replicas": 3,
+          "n_return_replicas": 2,
+          "dwell": 23.0,
+          "dwell_low": 10.0,
+          "dwell_high": 25.0,
+          "dwell_valid_fraction": 1.0,
+          "relaxation": 5.0,
+          "relaxation_low": 1.0,
+          "relaxation_high": 10.0,
+          "relaxation_valid_fraction": 1.0,
+          "ratio": 4.6,
+          "ratio_low": 2.0,
+          "ratio_high": 23.0,
+          "ratio_valid_fraction": 1.0
+        },
+        {
+          "state": 1,
+          "n_events": 16,
+          "n_exits": 14,
+          "n_observed_exits": 14,
+          "n_left": 0,
+          "n_right": 2,
+          "n_revisits": 6,
+          "n_replicas": 3,
+          "n_exit_replicas": 3,
+          "n_return_replicas": 2,
+          "dwell": 16.0,
+          "dwell_low": 5.0,
+          "dwell_high": 54.0,
+          "dwell_valid_fraction": 1.0,
+          "relaxation": 1.0,
+          "relaxation_low": null,
+          "relaxation_high": null,
+          "relaxation_valid_fraction": 0.9629629629629629,
+          "ratio": 16.0,
+          "ratio_low": null,
+          "ratio_high": null,
+          "ratio_valid_fraction": 0.9629629629629629
+        }
+      ],
+      "fit": [
+        0,
+        1
+      ],
+      "held_out": [
+        2,
+        3,
+        4
+      ],
+      "unit": "ns",
+      "dt": 1,
+      "valid_time": false,
+      "valid_population": false,
+      "valid_structure": false,
+      "valid_force": false
+    },
+    {
+      "case": "1kwgA03_320K_ARG599",
+      "decision": "continuous_only",
+      "rho": 0.3150461504912092,
+      "coverage": 0.9408333333333333,
+      "primary": false,
+      "original": false,
+      "passed_splits": 0,
+      "min_return_replicas": 3,
+      "failed": "primary|inner|outer|exit_early|exit_late|longer|thinned|lag2|lag8|contacts",
+      "unstable": "",
+      "observed_iou": 0.9612141652613828,
+      "null95": 0.3823146944083225,
+      "shift_p": 0.001,
+      "familywise_p": 0.036000000000000004,
+      "site": {
+        "name": "1kwgA03_320K_ARG599",
+        "case": "1kwgA03_320K",
+        "score": 0.37420909044700645,
+        "site": "ARG599",
+        "ordinal": 5,
+        "gamma": "CG",
+        "atoms": [
+          61,
+          63,
+          65,
+          68
+        ],
+        "ref": [
+          37,
+          44,
+          87,
+          106,
+          60,
+          84,
+          85
+        ]
+      },
+      "feature_order": [
+        "chi1_sin",
+        "chi1_cos"
+      ],
+      "alternate": "gamma_to_backbone_distances_nm",
+      "nomination_lock": "7420020f70691d3258af1ae5ba6a9918b5473f5aeb524bfdb104ac8be62fee8f",
+      "model": {
+        "weight": [
+          -0.979221902056747,
+          0.9041607241101038
+        ],
+        "offset": -0.2747524999203352
+      },
+      "lifetimes": [
+        {
+          "state": 0,
+          "n_events": 52,
+          "n_exits": 51,
+          "n_observed_exits": 51,
+          "n_left": 0,
+          "n_right": 1,
+          "n_revisits": 39,
+          "n_replicas": 3,
+          "n_exit_replicas": 3,
+          "n_return_replicas": 3,
+          "dwell": 8.0,
+          "dwell_low": 6.0,
+          "dwell_high": 13.0,
+          "dwell_valid_fraction": 1.0,
+          "relaxation": 1.0,
+          "relaxation_low": 1.0,
+          "relaxation_high": 1.0,
+          "relaxation_valid_fraction": 1.0,
+          "ratio": 8.0,
+          "ratio_low": 6.0,
+          "ratio_high": 13.0,
+          "ratio_valid_fraction": 1.0
+        },
+        {
+          "state": 1,
+          "n_events": 56,
+          "n_exits": 54,
+          "n_observed_exits": 56,
+          "n_left": 2,
+          "n_right": 0,
+          "n_revisits": 38,
+          "n_replicas": 3,
+          "n_exit_replicas": 3,
+          "n_return_replicas": 3,
+          "dwell": 7.0,
+          "dwell_low": 6.0,
+          "dwell_high": 8.0,
+          "dwell_valid_fraction": 1.0,
+          "relaxation": 1.0,
+          "relaxation_low": 1.0,
+          "relaxation_high": 1.0,
+          "relaxation_valid_fraction": 1.0,
+          "ratio": 7.0,
+          "ratio_low": 6.0,
+          "ratio_high": 8.0,
+          "ratio_valid_fraction": 1.0
+        }
+      ],
+      "fit": [
+        0,
+        1
+      ],
+      "held_out": [
+        2,
+        3,
+        4
+      ],
+      "unit": "ns",
+      "dt": 1,
+      "valid_time": false,
+      "valid_population": false,
+      "valid_structure": false,
+      "valid_force": false
+    },
+    {
+      "case": "1kwgA03_320K_ARG626",
+      "decision": "continuous_only",
+      "rho": 0.47848541223420843,
+      "coverage": 0.9566666666666667,
+      "primary": false,
+      "original": false,
+      "passed_splits": 1,
+      "min_return_replicas": 3,
+      "failed": "primary|inner|outer|exit_early|exit_late|longer|thinned|lag2|lag8|contacts",
+      "unstable": "",
+      "observed_iou": 0.8677884615384616,
+      "null95": 0.28067691914458526,
+      "shift_p": 0.001,
+      "familywise_p": 0.036000000000000004,
+      "site": {
+        "name": "1kwgA03_320K_ARG626",
+        "case": "1kwgA03_320K",
+        "score": 0.3376796229153067,
+        "site": "ARG626",
+        "ordinal": 32,
+        "gamma": "CG",
+        "atoms": [
+          476,
+          478,
+          480,
+          483
+        ],
+        "ref": [
+          461,
+          468,
+          502,
+          522,
+          475,
+          499,
+          500
+        ]
+      },
+      "feature_order": [
+        "chi1_sin",
+        "chi1_cos"
+      ],
+      "alternate": "gamma_to_backbone_distances_nm",
+      "nomination_lock": "7420020f70691d3258af1ae5ba6a9918b5473f5aeb524bfdb104ac8be62fee8f",
+      "model": {
+        "weight": [
+          0.9518919836020127,
+          0.8113267431558702
+        ],
+        "offset": -0.19954128548011182
+      },
+      "lifetimes": [
+        {
+          "state": 0,
+          "n_events": 34,
+          "n_exits": 31,
+          "n_observed_exits": 32,
+          "n_left": 1,
+          "n_right": 2,
+          "n_revisits": 24,
+          "n_replicas": 3,
+          "n_exit_replicas": 3,
+          "n_return_replicas": 3,
+          "dwell": 23.0,
+          "dwell_low": 18.0,
+          "dwell_high": 31.0,
+          "dwell_valid_fraction": 1.0,
+          "relaxation": 1.0,
+          "relaxation_low": 1.0,
+          "relaxation_high": 2.0,
+          "relaxation_valid_fraction": 1.0,
+          "ratio": 23.0,
+          "ratio_low": 9.0,
+          "ratio_high": 31.0,
+          "ratio_valid_fraction": 1.0
+        },
+        {
+          "state": 1,
+          "n_events": 27,
+          "n_exits": 26,
+          "n_observed_exits": 26,
+          "n_left": 0,
+          "n_right": 1,
+          "n_revisits": 23,
+          "n_replicas": 3,
+          "n_exit_replicas": 3,
+          "n_return_replicas": 3,
+          "dwell": 9.0,
+          "dwell_low": 6.0,
+          "dwell_high": 9.0,
+          "dwell_valid_fraction": 1.0,
+          "relaxation": 1.0,
+          "relaxation_low": 1.0,
+          "relaxation_high": 1.0,
+          "relaxation_valid_fraction": 1.0,
+          "ratio": 9.0,
+          "ratio_low": 6.0,
+          "ratio_high": 9.0,
+          "ratio_valid_fraction": 1.0
+        }
+      ],
+      "fit": [
+        0,
+        1
+      ],
+      "held_out": [
+        2,
+        3,
+        4
+      ],
+      "unit": "ns",
+      "dt": 1,
+      "valid_time": false,
+      "valid_population": false,
+      "valid_structure": false,
+      "valid_force": false
+    },
+    {
+      "case": "1kwgA03_348K_ARG626",
+      "decision": "continuous_only",
+      "rho": 0.32696943243457466,
+      "coverage": 0.9241666666666667,
+      "primary": false,
+      "original": false,
+      "passed_splits": 0,
+      "min_return_replicas": 3,
+      "failed": "primary|inner|outer|exit_early|exit_late|longer|thinned|lag2|lag8|contacts",
+      "unstable": "contacts",
+      "observed_iou": 0.6387362637362637,
+      "null95": 0.26582278481012656,
+      "shift_p": 0.001,
+      "familywise_p": 0.036000000000000004,
+      "site": {
+        "name": "1kwgA03_348K_ARG626",
+        "case": "1kwgA03_348K",
+        "score": 0.1469734945739848,
+        "site": "ARG626",
+        "ordinal": 32,
+        "gamma": "CG",
+        "atoms": [
+          476,
+          478,
+          480,
+          483
+        ],
+        "ref": [
+          461,
+          468,
+          502,
+          522,
+          475,
+          499,
+          500
+        ]
+      },
+      "feature_order": [
+        "chi1_sin",
+        "chi1_cos"
+      ],
+      "alternate": "gamma_to_backbone_distances_nm",
+      "nomination_lock": "7420020f70691d3258af1ae5ba6a9918b5473f5aeb524bfdb104ac8be62fee8f",
+      "model": {
+        "weight": [
+          1.076507745976049,
+          0.7522619930300715
+        ],
+        "offset": -0.27947158204785333
+      },
+      "lifetimes": [
+        {
+          "state": 0,
+          "n_events": 58,
+          "n_exits": 53,
+          "n_observed_exits": 56,
+          "n_left": 3,
+          "n_right": 2,
+          "n_revisits": 36,
+          "n_replicas": 3,
+          "n_exit_replicas": 3,
+          "n_return_replicas": 3,
+          "dwell": 10.0,
+          "dwell_low": 8.0,
+          "dwell_high": 13.0,
+          "dwell_valid_fraction": 1.0,
+          "relaxation": 1.0,
+          "relaxation_low": 1.0,
+          "relaxation_high": 1.0,
+          "relaxation_valid_fraction": 1.0,
+          "ratio": 10.0,
+          "ratio_low": 8.0,
+          "ratio_high": 13.0,
+          "ratio_valid_fraction": 1.0
+        },
+        {
+          "state": 1,
+          "n_events": 48,
+          "n_exits": 47,
+          "n_observed_exits": 47,
+          "n_left": 0,
+          "n_right": 1,
+          "n_revisits": 34,
+          "n_replicas": 3,
+          "n_exit_replicas": 3,
+          "n_return_replicas": 3,
+          "dwell": 6.0,
+          "dwell_low": 5.0,
+          "dwell_high": 7.0,
+          "dwell_valid_fraction": 1.0,
+          "relaxation": 1.0,
+          "relaxation_low": 1.0,
+          "relaxation_high": 1.0,
+          "relaxation_valid_fraction": 1.0,
+          "ratio": 6.0,
+          "ratio_low": 5.0,
+          "ratio_high": 7.0,
+          "ratio_valid_fraction": 1.0
+        }
+      ],
+      "fit": [
+        0,
+        1
+      ],
+      "held_out": [
+        2,
+        3,
+        4
+      ],
+      "unit": "ns",
+      "dt": 1,
+      "valid_time": false,
+      "valid_population": false,
+      "valid_structure": false,
+      "valid_force": false
+    },
+    {
+      "case": "1kwgA03_348K_ARG602",
+      "decision": "continuous_only",
+      "rho": 0.2464509126543657,
+      "coverage": 0.8208333333333333,
+      "primary": false,
+      "original": false,
+      "passed_splits": 0,
+      "min_return_replicas": 3,
+      "failed": "primary|inner|outer|exit_early|exit_late|longer|thinned|lag2|lag8|contacts",
+      "unstable": "thinned|contacts",
+      "observed_iou": 0.38557993730407525,
+      "null95": 0.1823671497584541,
+      "shift_p": 0.001,
+      "familywise_p": 0.036000000000000004,
+      "site": {
+        "name": "1kwgA03_348K_ARG602",
+        "case": "1kwgA03_348K",
+        "score": 0.11855589154445002,
+        "site": "ARG602",
+        "ordinal": 8,
+        "gamma": "CG",
+        "atoms": [
+          128,
+          130,
+          132,
+          135
+        ],
+        "ref": [
+          87,
+          106,
+          154,
+          178,
+          127,
+          151,
+          152
+        ]
+      },
+      "feature_order": [
+        "chi1_sin",
+        "chi1_cos"
+      ],
+      "alternate": "gamma_to_backbone_distances_nm",
+      "nomination_lock": "7420020f70691d3258af1ae5ba6a9918b5473f5aeb524bfdb104ac8be62fee8f",
+      "model": {
+        "weight": [
+          1.3868487318144014,
+          2.126750956412551
+        ],
+        "offset": 1.1913709973280013
+      },
+      "lifetimes": [
+        {
+          "state": 0,
+          "n_events": 59,
+          "n_exits": 57,
+          "n_observed_exits": 57,
+          "n_left": 0,
+          "n_right": 2,
+          "n_revisits": 28,
+          "n_replicas": 3,
+          "n_exit_replicas": 3,
+          "n_return_replicas": 3,
+          "dwell": 9.0,
+          "dwell_low": 8.0,
+          "dwell_high": 14.0,
+          "dwell_valid_fraction": 1.0,
+          "relaxation": 1.0,
+          "relaxation_low": 1.0,
+          "relaxation_high": 1.0,
+          "relaxation_valid_fraction": 1.0,
+          "ratio": 9.0,
+          "ratio_low": 8.0,
+          "ratio_high": 14.0,
+          "ratio_valid_fraction": 1.0
+        },
+        {
+          "state": 1,
+          "n_events": 34,
+          "n_exits": 34,
+          "n_observed_exits": 34,
+          "n_left": 0,
+          "n_right": 0,
+          "n_revisits": 26,
+          "n_replicas": 3,
+          "n_exit_replicas": 3,
+          "n_return_replicas": 3,
+          "dwell": 5.0,
+          "dwell_low": 4.0,
+          "dwell_high": 5.0,
+          "dwell_valid_fraction": 1.0,
+          "relaxation": null,
+          "relaxation_low": null,
+          "relaxation_high": null,
+          "relaxation_valid_fraction": 0.37037037037037035,
+          "ratio": null,
+          "ratio_low": null,
+          "ratio_high": null,
+          "ratio_valid_fraction": 0.37037037037037035
+        }
+      ],
+      "fit": [
+        0,
+        1
+      ],
+      "held_out": [
+        2,
+        3,
+        4
+      ],
+      "unit": "ns",
+      "dt": 1,
+      "valid_time": false,
+      "valid_population": false,
+      "valid_structure": false,
+      "valid_force": false
+    },
+    {
+      "case": "1gcyA02_320K_THR375",
+      "decision": "continuous_only",
+      "rho": 0.5081036194906211,
+      "coverage": 0.9925,
+      "primary": false,
+      "original": false,
+      "passed_splits": 1,
+      "min_return_replicas": 2,
+      "failed": "primary|inner|outer|exit_early|exit_late|longer|thinned|lag2|lag8|contacts",
+      "unstable": "",
+      "observed_iou": 0.971764705882353,
+      "null95": 0.4845814977973568,
+      "shift_p": 0.001,
+      "familywise_p": 0.036000000000000004,
+      "site": {
+        "name": "1gcyA02_320K_THR375",
+        "case": "1gcyA02_320K",
+        "score": 0.31743560247588,
+        "site": "THR375",
+        "ordinal": 14,
+        "gamma": "OG1",
+        "atoms": [
+          185,
+          187,
+          189,
+          191
+        ],
+        "ref": [
+          161,
+          177,
+          201,
+          217,
+          184,
+          198,
+          199
+        ]
+      },
+      "feature_order": [
+        "chi1_sin",
+        "chi1_cos"
+      ],
+      "alternate": "gamma_to_backbone_distances_nm",
+      "nomination_lock": "7420020f70691d3258af1ae5ba6a9918b5473f5aeb524bfdb104ac8be62fee8f",
+      "model": {
+        "weight": [
+          -0.213436903325724,
+          1.269790270930455
+        ],
+        "offset": 0.2082836277999985
+      },
+      "lifetimes": [
+        {
+          "state": 0,
+          "n_events": 11,
+          "n_exits": 10,
+          "n_observed_exits": 10,
+          "n_left": 0,
+          "n_right": 1,
+          "n_revisits": 9,
+          "n_replicas": 2,
+          "n_exit_replicas": 2,
+          "n_return_replicas": 2,
+          "dwell": 27.0,
+          "dwell_low": null,
+          "dwell_high": null,
+          "dwell_valid_fraction": 0.9629629629629629,
+          "relaxation": 1.0,
+          "relaxation_low": null,
+          "relaxation_high": null,
+          "relaxation_valid_fraction": 0.9629629629629629,
+          "ratio": 27.0,
+          "ratio_low": null,
+          "ratio_high": null,
+          "ratio_valid_fraction": 0.9629629629629629
+        },
+        {
+          "state": 1,
+          "n_events": 15,
+          "n_exits": 11,
+          "n_observed_exits": 13,
+          "n_left": 3,
+          "n_right": 2,
+          "n_revisits": 10,
+          "n_replicas": 3,
+          "n_exit_replicas": 2,
+          "n_return_replicas": 2,
+          "dwell": 13.0,
+          "dwell_low": null,
+          "dwell_high": null,
+          "dwell_valid_fraction": 0.9629629629629629,
+          "relaxation": 1.0,
+          "relaxation_low": null,
+          "relaxation_high": null,
+          "relaxation_valid_fraction": 0.9629629629629629,
+          "ratio": 13.0,
+          "ratio_low": null,
+          "ratio_high": null,
+          "ratio_valid_fraction": 0.9629629629629629
+        }
+      ],
+      "fit": [
+        0,
+        1
+      ],
+      "held_out": [
+        2,
+        3,
+        4
+      ],
+      "unit": "ns",
+      "dt": 1,
+      "valid_time": false,
+      "valid_population": false,
+      "valid_structure": false,
+      "valid_force": false
+    },
+    {
+      "case": "1gcyA02_320K_VAL385",
+      "decision": "continuous_only",
+      "rho": 0.4666024913217568,
+      "coverage": 0.9666666666666667,
+      "primary": false,
+      "original": false,
+      "passed_splits": 0,
+      "min_return_replicas": 3,
+      "failed": "primary|inner|outer|exit_early|exit_late|longer|thinned|lag2|lag8|contacts",
+      "unstable": "",
+      "observed_iou": 0.8798411122144985,
+      "null95": 0.19066147859922178,
+      "shift_p": 0.001,
+      "familywise_p": 0.036000000000000004,
+      "site": {
+        "name": "1gcyA02_320K_VAL385",
+        "case": "1gcyA02_320K",
+        "score": 0.3038515316234786,
+        "site": "VAL385",
+        "ordinal": 24,
+        "gamma": "CG1",
+        "atoms": [
+          327,
+          329,
+          331,
+          333
+        ],
+        "ref": [
+          294,
+          313,
+          345,
+          355,
+          326,
+          342,
+          343
+        ]
+      },
+      "feature_order": [
+        "chi1_sin",
+        "chi1_cos"
+      ],
+      "alternate": "gamma_to_backbone_distances_nm",
+      "nomination_lock": "7420020f70691d3258af1ae5ba6a9918b5473f5aeb524bfdb104ac8be62fee8f",
+      "model": {
+        "weight": [
+          0.9223195495429739,
+          0.8289189871909791
+        ],
+        "offset": -0.1911584328967464
+      },
+      "lifetimes": [
+        {
+          "state": 0,
+          "n_events": 25,
+          "n_exits": 19,
+          "n_observed_exits": 22,
+          "n_left": 3,
+          "n_right": 3,
+          "n_revisits": 17,
+          "n_replicas": 3,
+          "n_exit_replicas": 3,
+          "n_return_replicas": 3,
+          "dwell": 36.0,
+          "dwell_low": 30.0,
+          "dwell_high": 54.0,
+          "dwell_valid_fraction": 1.0,
+          "relaxation": 2.0,
+          "relaxation_low": 1.0,
+          "relaxation_high": 5.0,
+          "relaxation_valid_fraction": 1.0,
+          "ratio": 18.0,
+          "ratio_low": 6.0,
+          "ratio_high": 34.0,
+          "ratio_valid_fraction": 1.0
+        },
+        {
+          "state": 1,
+          "n_events": 17,
+          "n_exits": 17,
+          "n_observed_exits": 17,
+          "n_left": 0,
+          "n_right": 0,
+          "n_revisits": 14,
+          "n_replicas": 3,
+          "n_exit_replicas": 3,
+          "n_return_replicas": 3,
+          "dwell": 7.0,
+          "dwell_low": 5.0,
+          "dwell_high": 7.0,
+          "dwell_valid_fraction": 1.0,
+          "relaxation": 1.0,
+          "relaxation_low": 1.0,
+          "relaxation_high": 1.0,
+          "relaxation_valid_fraction": 1.0,
+          "ratio": 7.0,
+          "ratio_low": 5.0,
+          "ratio_high": 7.0,
+          "ratio_valid_fraction": 1.0
+        }
+      ],
+      "fit": [
+        0,
+        1
+      ],
+      "held_out": [
+        2,
+        3,
+        4
+      ],
+      "unit": "ns",
+      "dt": 1,
+      "valid_time": false,
+      "valid_population": false,
+      "valid_structure": false,
+      "valid_force": false
+    },
+    {
+      "case": "1gcyA02_348K_SER389",
+      "decision": "continuous_only",
+      "rho": 0.2379443525816011,
+      "coverage": 0.7591666666666667,
+      "primary": false,
+      "original": false,
+      "passed_splits": 0,
+      "min_return_replicas": 3,
+      "failed": "primary|inner|outer|exit_early|exit_late|longer|thinned|lag2|lag8|contacts",
+      "unstable": "contacts",
+      "observed_iou": 0.5812395309882747,
+      "null95": 0.43134087237479807,
+      "shift_p": 0.001,
+      "familywise_p": 0.036000000000000004,
+      "site": {
+        "name": "1gcyA02_348K_SER389",
+        "case": "1gcyA02_348K",
+        "score": 0.29195284244736236,
+        "site": "SER389",
+        "ordinal": 28,
+        "gamma": "OG",
+        "atoms": [
+          386,
+          388,
+          390,
+          393
+        ],
+        "ref": [
+          355,
+          374,
+          399,
+          411,
+          385,
+          396,
+          397
+        ]
+      },
+      "feature_order": [
+        "chi1_sin",
+        "chi1_cos"
+      ],
+      "alternate": "gamma_to_backbone_distances_nm",
+      "nomination_lock": "7420020f70691d3258af1ae5ba6a9918b5473f5aeb524bfdb104ac8be62fee8f",
+      "model": {
+        "weight": [
+          -0.07894249509489068,
+          1.3525940319973433
+        ],
+        "offset": 0.2947701495973066
+      },
+      "lifetimes": [
+        {
+          "state": 0,
+          "n_events": 56,
+          "n_exits": 53,
+          "n_observed_exits": 56,
+          "n_left": 3,
+          "n_right": 0,
+          "n_revisits": 17,
+          "n_replicas": 3,
+          "n_exit_replicas": 3,
+          "n_return_replicas": 3,
+          "dwell": 6.0,
+          "dwell_low": 3.0,
+          "dwell_high": 8.0,
+          "dwell_valid_fraction": 1.0,
+          "relaxation": 1.0,
+          "relaxation_low": null,
+          "relaxation_high": null,
+          "relaxation_valid_fraction": 0.9629629629629629,
+          "ratio": 6.0,
+          "ratio_low": null,
+          "ratio_high": null,
+          "ratio_valid_fraction": 0.9629629629629629
+        },
+        {
+          "state": 1,
+          "n_events": 63,
+          "n_exits": 63,
+          "n_observed_exits": 63,
+          "n_left": 0,
+          "n_right": 0,
+          "n_revisits": 15,
+          "n_replicas": 3,
+          "n_exit_replicas": 3,
+          "n_return_replicas": 3,
+          "dwell": 5.0,
+          "dwell_low": 4.0,
+          "dwell_high": 6.0,
+          "dwell_valid_fraction": 1.0,
+          "relaxation": 1.0,
+          "relaxation_low": 1.0,
+          "relaxation_high": 1.0,
+          "relaxation_valid_fraction": 1.0,
+          "ratio": 5.0,
+          "ratio_low": 4.0,
+          "ratio_high": 6.0,
+          "ratio_valid_fraction": 1.0
+        }
+      ],
+      "fit": [
+        0,
+        1
+      ],
+      "held_out": [
+        2,
+        3,
+        4
+      ],
+      "unit": "ns",
+      "dt": 1,
+      "valid_time": false,
+      "valid_population": false,
+      "valid_structure": false,
+      "valid_force": false
+    },
+    {
+      "case": "1gcyA02_348K_ARG414",
+      "decision": "continuous_only",
+      "rho": 0.29862825566606405,
+      "coverage": 0.8383333333333334,
+      "primary": false,
+      "original": false,
+      "passed_splits": 0,
+      "min_return_replicas": 3,
+      "failed": "primary|inner|outer|exit_early|exit_late|longer|thinned|lag2|lag8|contacts",
+      "unstable": "contacts",
+      "observed_iou": 0.33518776077885953,
+      "null95": 0.22448979591836735,
+      "shift_p": 0.001,
+      "familywise_p": 0.036000000000000004,
+      "site": {
+        "name": "1gcyA02_348K_ARG414",
+        "case": "1gcyA02_348K",
+        "score": 0.16849793108767255,
+        "site": "ARG414",
+        "ordinal": 53,
+        "gamma": "CG",
+        "atoms": [
+          703,
+          705,
+          707,
+          710
+        ],
+        "ref": [
+          672,
+          689,
+          729,
+          745,
+          702,
+          726,
+          727
+        ]
+      },
+      "feature_order": [
+        "chi1_sin",
+        "chi1_cos"
+      ],
+      "alternate": "gamma_to_backbone_distances_nm",
+      "nomination_lock": "7420020f70691d3258af1ae5ba6a9918b5473f5aeb524bfdb104ac8be62fee8f",
+      "model": {
+        "weight": [
+          -0.4523671282180565,
+          1.2269049603520672
+        ],
+        "offset": 0.06044596937383185
+      },
+      "lifetimes": [
+        {
+          "state": 0,
+          "n_events": 39,
+          "n_exits": 38,
+          "n_observed_exits": 38,
+          "n_left": 0,
+          "n_right": 1,
+          "n_revisits": 29,
+          "n_replicas": 3,
+          "n_exit_replicas": 3,
+          "n_return_replicas": 3,
+          "dwell": 7.0,
+          "dwell_low": 6.0,
+          "dwell_high": 8.0,
+          "dwell_valid_fraction": 1.0,
+          "relaxation": 1.0,
+          "relaxation_low": 1.0,
+          "relaxation_high": 1.0,
+          "relaxation_valid_fraction": 1.0,
+          "ratio": 7.0,
+          "ratio_low": 6.0,
+          "ratio_high": 8.0,
+          "ratio_valid_fraction": 1.0
+        },
+        {
+          "state": 1,
+          "n_events": 66,
+          "n_exits": 63,
+          "n_observed_exits": 65,
+          "n_left": 2,
+          "n_right": 1,
+          "n_revisits": 30,
+          "n_replicas": 3,
+          "n_exit_replicas": 3,
+          "n_return_replicas": 3,
+          "dwell": 8.0,
+          "dwell_low": 8.0,
+          "dwell_high": 10.0,
+          "dwell_valid_fraction": 1.0,
+          "relaxation": 1.0,
+          "relaxation_low": 1.0,
+          "relaxation_high": 1.0,
+          "relaxation_valid_fraction": 1.0,
+          "ratio": 8.0,
+          "ratio_low": 8.0,
+          "ratio_high": 10.0,
+          "ratio_valid_fraction": 1.0
+        }
+      ],
+      "fit": [
+        0,
+        1
+      ],
+      "held_out": [
+        2,
+        3,
+        4
+      ],
+      "unit": "ns",
+      "dt": 1,
+      "valid_time": false,
+      "valid_population": false,
+      "valid_structure": false,
+      "valid_force": false
+    },
+    {
+      "case": "1ng6A02_320K_VAL111",
+      "decision": "continuous_only",
+      "rho": 0.7691063302478905,
+      "coverage": 0.9933333333333333,
+      "primary": true,
+      "original": false,
+      "passed_splits": 4,
+      "min_return_replicas": 3,
+      "failed": "contacts",
+      "unstable": "",
+      "observed_iou": 0.9741379310344828,
+      "null95": 0.5307486631016043,
+      "shift_p": 0.001,
+      "familywise_p": 0.036000000000000004,
+      "site": {
+        "name": "1ng6A02_320K_VAL111",
+        "case": "1ng6A02_320K",
+        "score": 0.47356618977419235,
+        "site": "VAL111",
+        "ordinal": 20,
+        "gamma": "CG1",
+        "atoms": [
+          306,
+          308,
+          310,
+          312
+        ],
+        "ref": [
+          283,
+          293,
+          324,
+          331,
+          305,
+          321,
+          322
+        ]
+      },
+      "feature_order": [
+        "chi1_sin",
+        "chi1_cos"
+      ],
+      "alternate": "gamma_to_backbone_distances_nm",
+      "nomination_lock": "7420020f70691d3258af1ae5ba6a9918b5473f5aeb524bfdb104ac8be62fee8f",
+      "model": {
+        "weight": [
+          -0.9361108663129448,
+          0.7449962394892957
+        ],
+        "offset": -0.18061926002991915
+      },
+      "lifetimes": [
+        {
+          "state": 0,
+          "n_events": 15,
+          "n_exits": 13,
+          "n_observed_exits": 13,
+          "n_left": 0,
+          "n_right": 2,
+          "n_revisits": 11,
+          "n_replicas": 3,
+          "n_exit_replicas": 3,
+          "n_return_replicas": 3,
+          "dwell": 23.0,
+          "dwell_low": 23.0,
+          "dwell_high": 98.0,
+          "dwell_valid_fraction": 1.0,
+          "relaxation": 1.0,
+          "relaxation_low": 1.0,
+          "relaxation_high": 1.0,
+          "relaxation_valid_fraction": 1.0,
+          "ratio": 23.0,
+          "ratio_low": 23.0,
+          "ratio_high": 98.0,
+          "ratio_valid_fraction": 1.0
+        },
+        {
+          "state": 1,
+          "n_events": 16,
+          "n_exits": 12,
+          "n_observed_exits": 15,
+          "n_left": 3,
+          "n_right": 1,
+          "n_revisits": 12,
+          "n_replicas": 3,
+          "n_exit_replicas": 3,
+          "n_return_replicas": 3,
+          "dwell": 17.0,
+          "dwell_low": 7.0,
+          "dwell_high": 87.0,
+          "dwell_valid_fraction": 1.0,
+          "relaxation": 1.0,
+          "relaxation_low": 1.0,
+          "relaxation_high": 1.0,
+          "relaxation_valid_fraction": 1.0,
+          "ratio": 17.0,
+          "ratio_low": 7.0,
+          "ratio_high": 87.0,
+          "ratio_valid_fraction": 1.0
+        }
+      ],
+      "fit": [
+        0,
+        1
+      ],
+      "held_out": [
+        2,
+        3,
+        4
+      ],
+      "unit": "ns",
+      "dt": 1,
+      "valid_time": false,
+      "valid_population": false,
+      "valid_structure": false,
+      "valid_force": false
+    },
+    {
+      "case": "1ng6A02_320K_VAL130",
+      "decision": "continuous_only",
+      "rho": 0.6372062744979327,
+      "coverage": 0.985,
+      "primary": true,
+      "original": false,
+      "passed_splits": 0,
+      "min_return_replicas": 3,
+      "failed": "longer|thinned",
+      "unstable": "",
+      "observed_iou": 0.776,
+      "null95": 0.3144162522844148,
+      "shift_p": 0.001,
+      "familywise_p": 0.036000000000000004,
+      "site": {
+        "name": "1ng6A02_320K_VAL130",
+        "case": "1ng6A02_320K",
+        "score": 0.31521683148951446,
+        "site": "VAL130",
+        "ordinal": 39,
+        "gamma": "CG1",
+        "atoms": [
+          573,
+          575,
+          577,
+          579
+        ],
+        "ref": [
+          541,
+          553,
+          591,
+          613,
+          572,
+          588,
+          589
+        ]
+      },
+      "feature_order": [
+        "chi1_sin",
+        "chi1_cos"
+      ],
+      "alternate": "gamma_to_backbone_distances_nm",
+      "nomination_lock": "7420020f70691d3258af1ae5ba6a9918b5473f5aeb524bfdb104ac8be62fee8f",
+      "model": {
+        "weight": [
+          1.0524454543570831,
+          -0.7074786767402532
+        ],
+        "offset": 0.24392348126254682
+      },
+      "lifetimes": [
+        {
+          "state": 0,
+          "n_events": 27,
+          "n_exits": 26,
+          "n_observed_exits": 26,
+          "n_left": 0,
+          "n_right": 1,
+          "n_revisits": 18,
+          "n_replicas": 3,
+          "n_exit_replicas": 3,
+          "n_return_replicas": 3,
+          "dwell": 23.0,
+          "dwell_low": 22.0,
+          "dwell_high": 40.0,
+          "dwell_valid_fraction": 1.0,
+          "relaxation": 1.0,
+          "relaxation_low": 1.0,
+          "relaxation_high": 1.0,
+          "relaxation_valid_fraction": 1.0,
+          "ratio": 23.0,
+          "ratio_low": 22.0,
+          "ratio_high": 40.0,
+          "ratio_valid_fraction": 1.0
+        },
+        {
+          "state": 1,
+          "n_events": 26,
+          "n_exits": 22,
+          "n_observed_exits": 24,
+          "n_left": 2,
+          "n_right": 2,
+          "n_revisits": 20,
+          "n_replicas": 3,
+          "n_exit_replicas": 3,
+          "n_return_replicas": 3,
+          "dwell": 8.0,
+          "dwell_low": 4.0,
+          "dwell_high": 11.0,
+          "dwell_valid_fraction": 1.0,
+          "relaxation": 1.0,
+          "relaxation_low": 1.0,
+          "relaxation_high": 1.0,
+          "relaxation_valid_fraction": 1.0,
+          "ratio": 8.0,
+          "ratio_low": 4.0,
+          "ratio_high": 11.0,
+          "ratio_valid_fraction": 1.0
+        }
+      ],
+      "fit": [
+        0,
+        1
+      ],
+      "held_out": [
+        2,
+        3,
+        4
+      ],
+      "unit": "ns",
+      "dt": 1,
+      "valid_time": false,
+      "valid_population": false,
+      "valid_structure": false,
+      "valid_force": false
+    },
+    {
+      "case": "1ng6A02_348K_ILE108",
+      "decision": "continuous_only",
+      "rho": 0.8856224327183962,
+      "coverage": 0.9983333333333333,
+      "primary": false,
+      "original": false,
+      "passed_splits": 3,
+      "min_return_replicas": 2,
+      "failed": "primary|inner|outer|exit_early|exit_late|longer|thinned|lag2|lag8|contacts",
+      "unstable": "",
+      "observed_iou": 0.9911991199119912,
+      "null95": 0.4501139197245671,
+      "shift_p": 0.001,
+      "familywise_p": 0.036000000000000004,
+      "site": {
+        "name": "1ng6A02_348K_ILE108",
+        "case": "1ng6A02_348K",
+        "score": 0.44074244404609386,
+        "site": "ILE108",
+        "ordinal": 17,
+        "gamma": "CG1",
+        "atoms": [
+          262,
+          264,
+          266,
+          272
+        ],
+        "ref": [
+          235,
+          250,
+          283,
+          293,
+          261,
+          280,
+          281
+        ]
+      },
+      "feature_order": [
+        "chi1_sin",
+        "chi1_cos"
+      ],
+      "alternate": "gamma_to_backbone_distances_nm",
+      "nomination_lock": "7420020f70691d3258af1ae5ba6a9918b5473f5aeb524bfdb104ac8be62fee8f",
+      "model": {
+        "weight": [
+          1.1811615775501112,
+          0.18561894748763735
+        ],
+        "offset": -0.10340954294018684
+      },
+      "lifetimes": [
+        {
+          "state": 0,
+          "n_events": 7,
+          "n_exits": 2,
+          "n_observed_exits": 5,
+          "n_left": 3,
+          "n_right": 2,
+          "n_revisits": 4,
+          "n_replicas": 3,
+          "n_exit_replicas": 2,
+          "n_return_replicas": 3,
+          "dwell": 325.0,
+          "dwell_low": null,
+          "dwell_high": null,
+          "dwell_valid_fraction": 0.7407407407407407,
+          "relaxation": 1.0,
+          "relaxation_low": 1.0,
+          "relaxation_high": 1.0,
+          "relaxation_valid_fraction": 1.0,
+          "ratio": 325.0,
+          "ratio_low": null,
+          "ratio_high": null,
+          "ratio_valid_fraction": 0.7407407407407407
+        },
+        {
+          "state": 1,
+          "n_events": 5,
+          "n_exits": 4,
+          "n_observed_exits": 4,
+          "n_left": 0,
+          "n_right": 1,
+          "n_revisits": 2,
+          "n_replicas": 3,
+          "n_exit_replicas": 3,
+          "n_return_replicas": 2,
+          "dwell": 45.0,
+          "dwell_low": 28.0,
+          "dwell_high": 157.0,
+          "dwell_valid_fraction": 1.0,
+          "relaxation": 1.0,
+          "relaxation_low": null,
+          "relaxation_high": null,
+          "relaxation_valid_fraction": 0.9629629629629629,
+          "ratio": 45.0,
+          "ratio_low": null,
+          "ratio_high": null,
+          "ratio_valid_fraction": 0.9629629629629629
+        }
+      ],
+      "fit": [
+        0,
+        1
+      ],
+      "held_out": [
+        2,
+        3,
+        4
+      ],
+      "unit": "ns",
+      "dt": 1,
+      "valid_time": false,
+      "valid_population": false,
+      "valid_structure": false,
+      "valid_force": false
+    },
+    {
+      "case": "1ng6A02_348K_VAL111",
+      "decision": "continuous_only",
+      "rho": 0.6335725107159824,
+      "coverage": 0.9933333333333333,
+      "primary": true,
+      "original": false,
+      "passed_splits": 6,
+      "min_return_replicas": 3,
+      "failed": "contacts",
+      "unstable": "contacts",
+      "observed_iou": 0.0,
+      "null95": 0.0,
+      "shift_p": 1.0,
+      "familywise_p": 1.0,
+      "site": {
+        "name": "1ng6A02_348K_VAL111",
+        "case": "1ng6A02_348K",
+        "score": 0.31777620102680737,
+        "site": "VAL111",
+        "ordinal": 20,
+        "gamma": "CG1",
+        "atoms": [
+          306,
+          308,
+          310,
+          312
+        ],
+        "ref": [
+          283,
+          293,
+          324,
+          331,
+          305,
+          321,
+          322
+        ]
+      },
+      "feature_order": [
+        "chi1_sin",
+        "chi1_cos"
+      ],
+      "alternate": "gamma_to_backbone_distances_nm",
+      "nomination_lock": "7420020f70691d3258af1ae5ba6a9918b5473f5aeb524bfdb104ac8be62fee8f",
+      "model": {
+        "weight": [
+          -0.8751118539371725,
+          0.8243238552971381
+        ],
+        "offset": -0.1592274597408588
+      },
+      "lifetimes": [
+        {
+          "state": 0,
+          "n_events": 30,
+          "n_exits": 29,
+          "n_observed_exits": 29,
+          "n_left": 0,
+          "n_right": 1,
+          "n_revisits": 23,
+          "n_replicas": 3,
+          "n_exit_replicas": 3,
+          "n_return_replicas": 3,
+          "dwell": 10.0,
+          "dwell_low": 9.0,
+          "dwell_high": 14.0,
+          "dwell_valid_fraction": 1.0,
+          "relaxation": 1.0,
+          "relaxation_low": 1.0,
+          "relaxation_high": 1.0,
+          "relaxation_valid_fraction": 1.0,
+          "ratio": 10.0,
+          "ratio_low": 9.0,
+          "ratio_high": 14.0,
+          "ratio_valid_fraction": 1.0
+        },
+        {
+          "state": 1,
+          "n_events": 29,
+          "n_exits": 25,
+          "n_observed_exits": 28,
+          "n_left": 3,
+          "n_right": 1,
+          "n_revisits": 24,
+          "n_replicas": 3,
+          "n_exit_replicas": 3,
+          "n_return_replicas": 3,
+          "dwell": 13.0,
+          "dwell_low": 10.0,
+          "dwell_high": 18.0,
+          "dwell_valid_fraction": 1.0,
+          "relaxation": 1.0,
+          "relaxation_low": 1.0,
+          "relaxation_high": 1.0,
+          "relaxation_valid_fraction": 1.0,
+          "ratio": 13.0,
+          "ratio_low": 10.0,
+          "ratio_high": 18.0,
+          "ratio_valid_fraction": 1.0
+        }
+      ],
+      "fit": [
+        0,
+        1
+      ],
+      "held_out": [
+        2,
+        3,
+        4
+      ],
+      "unit": "ns",
+      "dt": 1,
+      "valid_time": false,
+      "valid_population": false,
+      "valid_structure": false,
+      "valid_force": false
+    },
+    {
+      "case": "1pyvA00_320K_ILE21",
+      "decision": "continuous_only",
+      "rho": 0.6635131265062926,
+      "coverage": 0.94,
+      "primary": false,
+      "original": false,
+      "passed_splits": 0,
+      "min_return_replicas": 3,
+      "failed": "primary|inner|outer|exit_early|exit_late|longer|thinned|lag2|lag8",
+      "unstable": "",
+      "observed_iou": 0.8252032520325203,
+      "null95": 0.3764705882352941,
+      "shift_p": 0.001,
+      "familywise_p": 0.036000000000000004,
+      "site": {
+        "name": "1pyvA00_320K_ILE21",
+        "case": "1pyvA00_320K",
+        "score": 0.43484405255011865,
+        "site": "ILE21",
+        "ordinal": 21,
+        "gamma": "CG1",
+        "atoms": [
+          315,
+          317,
+          319,
+          325
+        ],
+        "ref": [
+          291,
+          298,
+          336,
+          347,
+          314,
+          333,
+          334
+        ]
+      },
+      "feature_order": [
+        "chi1_sin",
+        "chi1_cos"
+      ],
+      "alternate": "gamma_to_backbone_distances_nm",
+      "nomination_lock": "7420020f70691d3258af1ae5ba6a9918b5473f5aeb524bfdb104ac8be62fee8f",
+      "model": {
+        "weight": [
+          0.6405234843084949,
+          1.4212671329638453
+        ],
+        "offset": 0.5036004591470122
+      },
+      "lifetimes": [
+        {
+          "state": 0,
+          "n_events": 26,
+          "n_exits": 26,
+          "n_observed_exits": 26,
+          "n_left": 0,
+          "n_right": 0,
+          "n_revisits": 18,
+          "n_replicas": 3,
+          "n_exit_replicas": 3,
+          "n_return_replicas": 3,
+          "dwell": 8.0,
+          "dwell_low": 6.0,
+          "dwell_high": 10.0,
+          "dwell_valid_fraction": 1.0,
+          "relaxation": 1.0,
+          "relaxation_low": 1.0,
+          "relaxation_high": 1.0,
+          "relaxation_valid_fraction": 1.0,
+          "ratio": 8.0,
+          "ratio_low": 6.0,
+          "ratio_high": 10.0,
+          "ratio_valid_fraction": 1.0
+        },
+        {
+          "state": 1,
+          "n_events": 27,
+          "n_exits": 24,
+          "n_observed_exits": 26,
+          "n_left": 2,
+          "n_right": 1,
+          "n_revisits": 21,
+          "n_replicas": 3,
+          "n_exit_replicas": 3,
+          "n_return_replicas": 3,
+          "dwell": 14.0,
+          "dwell_low": 8.0,
+          "dwell_high": 18.0,
+          "dwell_valid_fraction": 1.0,
+          "relaxation": 10.0,
+          "relaxation_low": null,
+          "relaxation_high": null,
+          "relaxation_valid_fraction": 0.8888888888888888,
+          "ratio": 1.4,
+          "ratio_low": null,
+          "ratio_high": null,
+          "ratio_valid_fraction": 0.8888888888888888
+        }
+      ],
+      "fit": [
+        0,
+        1
+      ],
+      "held_out": [
+        2,
+        3,
+        4
+      ],
+      "unit": "ns",
+      "dt": 1,
+      "valid_time": false,
+      "valid_population": false,
+      "valid_structure": false,
+      "valid_force": false
+    },
+    {
+      "case": "1pyvA00_320K_ASN48",
+      "decision": "continuous_only",
+      "rho": 0.19565073205800612,
+      "coverage": 0.9283333333333333,
+      "primary": false,
+      "original": false,
+      "passed_splits": 0,
+      "min_return_replicas": 1,
+      "failed": "primary|inner|outer|exit_early|exit_late|longer|thinned|lag2|lag8|contacts",
+      "unstable": "contacts",
+      "observed_iou": 0.5916666666666667,
+      "null95": 0.2905405405405405,
+      "shift_p": 0.001,
+      "familywise_p": 0.036000000000000004,
+      "site": {
+        "name": "1pyvA00_320K_ASN48",
+        "case": "1pyvA00_320K",
+        "score": 0.20418712759668253,
+        "site": "ASN48",
+        "ordinal": 48,
+        "gamma": "CG",
+        "atoms": [
+          720,
+          722,
+          724,
+          727
+        ],
+        "ref": [
+          684,
+          703,
+          736,
+          760,
+          719,
+          733,
+          734
+        ]
+      },
+      "feature_order": [
+        "chi1_sin",
+        "chi1_cos"
+      ],
+      "alternate": "gamma_to_backbone_distances_nm",
+      "nomination_lock": "7420020f70691d3258af1ae5ba6a9918b5473f5aeb524bfdb104ac8be62fee8f",
+      "model": {
+        "weight": [
+          -0.5541749063992336,
+          1.2248626551752502
+        ],
+        "offset": 0.06421319308395479
+      },
+      "lifetimes": [
+        {
+          "state": 0,
+          "n_events": 9,
+          "n_exits": 8,
+          "n_observed_exits": 9,
+          "n_left": 1,
+          "n_right": 0,
+          "n_revisits": 6,
+          "n_replicas": 3,
+          "n_exit_replicas": 3,
+          "n_return_replicas": 1,
+          "dwell": 5.0,
+          "dwell_low": 4.0,
+          "dwell_high": 6.0,
+          "dwell_valid_fraction": 1.0,
+          "relaxation": 1.0,
+          "relaxation_low": null,
+          "relaxation_high": null,
+          "relaxation_valid_fraction": 0.7037037037037037,
+          "ratio": 5.0,
+          "ratio_low": null,
+          "ratio_high": null,
+          "ratio_valid_fraction": 0.7037037037037037
+        },
+        {
+          "state": 1,
+          "n_events": 50,
+          "n_exits": 46,
+          "n_observed_exits": 47,
+          "n_left": 1,
+          "n_right": 3,
+          "n_revisits": 8,
+          "n_replicas": 3,
+          "n_exit_replicas": 3,
+          "n_return_replicas": 3,
+          "dwell": 12.0,
+          "dwell_low": 7.0,
+          "dwell_high": 18.0,
+          "dwell_valid_fraction": 1.0,
+          "relaxation": 1.0,
+          "relaxation_low": 1.0,
+          "relaxation_high": 1.0,
+          "relaxation_valid_fraction": 1.0,
+          "ratio": 12.0,
+          "ratio_low": 7.0,
+          "ratio_high": 18.0,
+          "ratio_valid_fraction": 1.0
+        }
+      ],
+      "fit": [
+        0,
+        1
+      ],
+      "held_out": [
+        2,
+        3,
+        4
+      ],
+      "unit": "ns",
+      "dt": 1,
+      "valid_time": false,
+      "valid_population": false,
+      "valid_structure": false,
+      "valid_force": false
+    },
+    {
+      "case": "1pyvA00_348K_SER41",
+      "decision": "continuous_only",
+      "rho": 0.24623298301162452,
+      "coverage": 0.6708333333333333,
+      "primary": false,
+      "original": false,
+      "passed_splits": 0,
+      "min_return_replicas": 3,
+      "failed": "primary|inner|outer|exit_early|exit_late|longer|thinned|lag2|lag8",
+      "unstable": "contacts",
+      "observed_iou": 0.5145089285714286,
+      "null95": 0.2762557077625571,
+      "shift_p": 0.001,
+      "familywise_p": 0.036000000000000004,
+      "site": {
+        "name": "1pyvA00_348K_SER41",
+        "case": "1pyvA00_348K",
+        "score": 0.176189610357873,
+        "site": "SER41",
+        "ordinal": 41,
+        "gamma": "OG",
+        "atoms": [
+          608,
+          610,
+          612,
+          615
+        ],
+        "ref": [
+          576,
+          600,
+          623,
+          635,
+          607,
+          618,
+          619
+        ]
+      },
+      "feature_order": [
+        "chi1_sin",
+        "chi1_cos"
+      ],
+      "alternate": "gamma_to_backbone_distances_nm",
+      "nomination_lock": "7420020f70691d3258af1ae5ba6a9918b5473f5aeb524bfdb104ac8be62fee8f",
+      "model": {
+        "weight": [
+          0.058689308857310704,
+          1.367122897008043
+        ],
+        "offset": 0.3366031105642587
+      },
+      "lifetimes": [
+        {
+          "state": 0,
+          "n_events": 45,
+          "n_exits": 44,
+          "n_observed_exits": 44,
+          "n_left": 0,
+          "n_right": 1,
+          "n_revisits": 14,
+          "n_replicas": 3,
+          "n_exit_replicas": 3,
+          "n_return_replicas": 3,
+          "dwell": 4.0,
+          "dwell_low": 4.0,
+          "dwell_high": 4.0,
+          "dwell_valid_fraction": 1.0,
+          "relaxation": 1.0,
+          "relaxation_low": 1.0,
+          "relaxation_high": 1.0,
+          "relaxation_valid_fraction": 1.0,
+          "ratio": 4.0,
+          "ratio_low": 4.0,
+          "ratio_high": 4.0,
+          "ratio_valid_fraction": 1.0
+        },
+        {
+          "state": 1,
+          "n_events": 79,
+          "n_exits": 76,
+          "n_observed_exits": 79,
+          "n_left": 3,
+          "n_right": 0,
+          "n_revisits": 14,
+          "n_replicas": 3,
+          "n_exit_replicas": 3,
+          "n_return_replicas": 3,
+          "dwell": 5.0,
+          "dwell_low": 4.0,
+          "dwell_high": 6.0,
+          "dwell_valid_fraction": 1.0,
+          "relaxation": 1.0,
+          "relaxation_low": 1.0,
+          "relaxation_high": 1.0,
+          "relaxation_valid_fraction": 1.0,
+          "ratio": 5.0,
+          "ratio_low": 4.0,
+          "ratio_high": 6.0,
+          "ratio_valid_fraction": 1.0
+        }
+      ],
+      "fit": [
+        0,
+        1
+      ],
+      "held_out": [
+        2,
+        3,
+        4
+      ],
+      "unit": "ns",
+      "dt": 1,
+      "valid_time": false,
+      "valid_population": false,
+      "valid_structure": false,
+      "valid_force": false
+    },
+    {
+      "case": "1pyvA00_348K_ILE21",
+      "decision": "continuous_only",
+      "rho": 0.29171789427922534,
+      "coverage": 0.9191666666666667,
+      "primary": false,
+      "original": false,
+      "passed_splits": 0,
+      "min_return_replicas": 3,
+      "failed": "primary|inner|outer|exit_early|exit_late|longer|thinned|lag2|lag8|contacts",
+      "unstable": "contacts",
+      "observed_iou": 0.23208191126279865,
+      "null95": 0.15879828326180256,
+      "shift_p": 0.002,
+      "familywise_p": 0.07200000000000001,
+      "site": {
+        "name": "1pyvA00_348K_ILE21",
+        "case": "1pyvA00_348K",
+        "score": 0.14317464156871368,
+        "site": "ILE21",
+        "ordinal": 21,
+        "gamma": "CG1",
+        "atoms": [
+          315,
+          317,
+          319,
+          325
+        ],
+        "ref": [
+          291,
+          298,
+          336,
+          347,
+          314,
+          333,
+          334
+        ]
+      },
+      "feature_order": [
+        "chi1_sin",
+        "chi1_cos"
+      ],
+      "alternate": "gamma_to_backbone_distances_nm",
+      "nomination_lock": "7420020f70691d3258af1ae5ba6a9918b5473f5aeb524bfdb104ac8be62fee8f",
+      "model": {
+        "weight": [
+          0.3372045353041147,
+          1.3627789714396297
+        ],
+        "offset": 0.3722209735904539
+      },
+      "lifetimes": [
+        {
+          "state": 0,
+          "n_events": 31,
+          "n_exits": 31,
+          "n_observed_exits": 31,
+          "n_left": 0,
+          "n_right": 0,
+          "n_revisits": 22,
+          "n_replicas": 3,
+          "n_exit_replicas": 3,
+          "n_return_replicas": 3,
+          "dwell": 5.0,
+          "dwell_low": 4.0,
+          "dwell_high": 6.0,
+          "dwell_valid_fraction": 1.0,
+          "relaxation": 1.0,
+          "relaxation_low": 1.0,
+          "relaxation_high": 1.0,
+          "relaxation_valid_fraction": 1.0,
+          "ratio": 5.0,
+          "ratio_low": 4.0,
+          "ratio_high": 6.0,
+          "ratio_valid_fraction": 1.0
+        },
+        {
+          "state": 1,
+          "n_events": 59,
+          "n_exits": 55,
+          "n_observed_exits": 57,
+          "n_left": 2,
+          "n_right": 2,
+          "n_revisits": 25,
+          "n_replicas": 3,
+          "n_exit_replicas": 3,
+          "n_return_replicas": 3,
+          "dwell": 10.0,
+          "dwell_low": 8.0,
+          "dwell_high": 15.0,
+          "dwell_valid_fraction": 1.0,
+          "relaxation": 2.0,
+          "relaxation_low": 1.0,
+          "relaxation_high": 2.0,
+          "relaxation_valid_fraction": 1.0,
+          "ratio": 5.0,
+          "ratio_low": 4.0,
+          "ratio_high": 12.0,
+          "ratio_valid_fraction": 1.0
+        }
+      ],
+      "fit": [
+        0,
+        1
+      ],
+      "held_out": [
+        2,
+        3,
+        4
+      ],
+      "unit": "ns",
+      "dt": 1,
+      "valid_time": false,
+      "valid_population": false,
+      "valid_structure": false,
+      "valid_force": false
+    },
+    {
+      "case": "1rquA01_320K_VAL19",
+      "decision": "continuous_only",
+      "rho": 0.411857993413445,
+      "coverage": 0.585,
+      "primary": false,
+      "original": false,
+      "passed_splits": 0,
+      "min_return_replicas": 3,
+      "failed": "primary|inner|outer|exit_early|exit_late|longer|thinned|lag2|lag8|contacts",
+      "unstable": "contacts",
+      "observed_iou": 0.10372771474878444,
+      "null95": 0.2922201138519924,
+      "shift_p": 0.996,
+      "familywise_p": 1.0,
+      "site": {
+        "name": "1rquA01_320K_VAL19",
+        "case": "1rquA01_320K",
+        "score": 0.34785911835676503,
+        "site": "VAL19",
+        "ordinal": 19,
+        "gamma": "CG1",
+        "atoms": [
+          273,
+          275,
+          277,
+          279
+        ],
+        "ref": [
+          246,
+          263,
+          291,
+          307,
+          272,
+          288,
+          289
+        ]
+      },
+      "feature_order": [
+        "chi1_sin",
+        "chi1_cos"
+      ],
+      "alternate": "gamma_to_backbone_distances_nm",
+      "nomination_lock": "7420020f70691d3258af1ae5ba6a9918b5473f5aeb524bfdb104ac8be62fee8f",
+      "model": {
+        "weight": [
+          1.4693082281763863,
+          -0.2337075125818204
+        ],
+        "offset": 0.3640481145426969
+      },
+      "lifetimes": [
+        {
+          "state": 0,
+          "n_events": 34,
+          "n_exits": 34,
+          "n_observed_exits": 34,
+          "n_left": 0,
+          "n_right": 0,
+          "n_revisits": 13,
+          "n_replicas": 3,
+          "n_exit_replicas": 3,
+          "n_return_replicas": 3,
+          "dwell": 6.0,
+          "dwell_low": 5.0,
+          "dwell_high": 6.0,
+          "dwell_valid_fraction": 1.0,
+          "relaxation": 1.0,
+          "relaxation_low": null,
+          "relaxation_high": null,
+          "relaxation_valid_fraction": 0.9629629629629629,
+          "ratio": 6.0,
+          "ratio_low": null,
+          "ratio_high": null,
+          "ratio_valid_fraction": 0.9629629629629629
+        },
+        {
+          "state": 1,
+          "n_events": 25,
+          "n_exits": 21,
+          "n_observed_exits": 24,
+          "n_left": 3,
+          "n_right": 1,
+          "n_revisits": 15,
+          "n_replicas": 3,
+          "n_exit_replicas": 3,
+          "n_return_replicas": 3,
+          "dwell": 11.0,
+          "dwell_low": 5.0,
+          "dwell_high": 16.0,
+          "dwell_valid_fraction": 1.0,
+          "relaxation": 3.0,
+          "relaxation_low": 2.0,
+          "relaxation_high": 8.0,
+          "relaxation_valid_fraction": 1.0,
+          "ratio": 3.6666666666666665,
+          "ratio_low": 1.5,
+          "ratio_high": 8.0,
+          "ratio_valid_fraction": 1.0
+        }
+      ],
+      "fit": [
+        0,
+        1
+      ],
+      "held_out": [
+        2,
+        3,
+        4
+      ],
+      "unit": "ns",
+      "dt": 1,
+      "valid_time": false,
+      "valid_population": false,
+      "valid_structure": false,
+      "valid_force": false
+    },
+    {
+      "case": "1rquA01_320K_ILE23",
+      "decision": "continuous_only",
+      "rho": 0.6136170442070656,
+      "coverage": 0.7558333333333334,
+      "primary": false,
+      "original": false,
+      "passed_splits": 0,
+      "min_return_replicas": 3,
+      "failed": "primary|inner|outer|exit_early|exit_late|longer|thinned|lag2|lag8",
+      "unstable": "lag2",
+      "observed_iou": 0.7496522948539638,
+      "null95": 0.30509750448296474,
+      "shift_p": 0.001,
+      "familywise_p": 0.036000000000000004,
+      "site": {
+        "name": "1rquA01_320K_ILE23",
+        "case": "1rquA01_320K",
+        "score": 0.32427713478339415,
+        "site": "ILE23",
+        "ordinal": 23,
+        "gamma": "CG1",
+        "atoms": [
+          339,
+          341,
+          343,
+          349
+        ],
+        "ref": [
+          307,
+          322,
+          360,
+          371,
+          338,
+          357,
+          358
+        ]
+      },
+      "feature_order": [
+        "chi1_sin",
+        "chi1_cos"
+      ],
+      "alternate": "gamma_to_backbone_distances_nm",
+      "nomination_lock": "7420020f70691d3258af1ae5ba6a9918b5473f5aeb524bfdb104ac8be62fee8f",
+      "model": {
+        "weight": [
+          0.9791512087936469,
+          1.397822936975985
+        ],
+        "offset": 0.49836045691962194
+      },
+      "lifetimes": [
+        {
+          "state": 0,
+          "n_events": 30,
+          "n_exits": 29,
+          "n_observed_exits": 30,
+          "n_left": 1,
+          "n_right": 0,
+          "n_revisits": 14,
+          "n_replicas": 3,
+          "n_exit_replicas": 3,
+          "n_return_replicas": 3,
+          "dwell": 6.0,
+          "dwell_low": 5.0,
+          "dwell_high": 11.0,
+          "dwell_valid_fraction": 1.0,
+          "relaxation": 1.0,
+          "relaxation_low": 1.0,
+          "relaxation_high": 1.0,
+          "relaxation_valid_fraction": 1.0,
+          "ratio": 6.0,
+          "ratio_low": 5.0,
+          "ratio_high": 11.0,
+          "ratio_valid_fraction": 1.0
+        },
+        {
+          "state": 1,
+          "n_events": 29,
+          "n_exits": 27,
+          "n_observed_exits": 27,
+          "n_left": 0,
+          "n_right": 2,
+          "n_revisits": 16,
+          "n_replicas": 3,
+          "n_exit_replicas": 3,
+          "n_return_replicas": 3,
+          "dwell": 19.0,
+          "dwell_low": 14.0,
+          "dwell_high": 19.0,
+          "dwell_valid_fraction": 1.0,
+          "relaxation": 14.0,
+          "relaxation_low": 2.0,
+          "relaxation_high": 16.0,
+          "relaxation_valid_fraction": 1.0,
+          "ratio": 1.3571428571428572,
+          "ratio_low": 1.125,
+          "ratio_high": 7.0,
+          "ratio_valid_fraction": 1.0
+        }
+      ],
+      "fit": [
+        0,
+        1
+      ],
+      "held_out": [
+        2,
+        3,
+        4
+      ],
+      "unit": "ns",
+      "dt": 1,
+      "valid_time": false,
+      "valid_population": false,
+      "valid_structure": false,
+      "valid_force": false
+    },
+    {
+      "case": "1rquA01_348K_ILE23",
+      "decision": "continuous_only",
+      "rho": 0.42367501279876546,
+      "coverage": 0.89,
+      "primary": false,
+      "original": false,
+      "passed_splits": 0,
+      "min_return_replicas": 3,
+      "failed": "primary|inner|outer|exit_early|exit_late|longer|thinned|lag2|lag8|contacts",
+      "unstable": "lag8|contacts",
+      "observed_iou": 0.5717391304347826,
+      "null95": 0.24886935863521406,
+      "shift_p": 0.001,
+      "familywise_p": 0.036000000000000004,
+      "site": {
+        "name": "1rquA01_348K_ILE23",
+        "case": "1rquA01_348K",
+        "score": 0.2427696912974758,
+        "site": "ILE23",
+        "ordinal": 23,
+        "gamma": "CG1",
+        "atoms": [
+          339,
+          341,
+          343,
+          349
+        ],
+        "ref": [
+          307,
+          322,
+          360,
+          371,
+          338,
+          357,
+          358
+        ]
+      },
+      "feature_order": [
+        "chi1_sin",
+        "chi1_cos"
+      ],
+      "alternate": "gamma_to_backbone_distances_nm",
+      "nomination_lock": "7420020f70691d3258af1ae5ba6a9918b5473f5aeb524bfdb104ac8be62fee8f",
+      "model": {
+        "weight": [
+          1.0613549773648692,
+          0.7920535941491672
+        ],
+        "offset": -0.2919881993675977
+      },
+      "lifetimes": [
+        {
+          "state": 0,
+          "n_events": 44,
+          "n_exits": 40,
+          "n_observed_exits": 42,
+          "n_left": 2,
+          "n_right": 2,
+          "n_revisits": 34,
+          "n_replicas": 3,
+          "n_exit_replicas": 3,
+          "n_return_replicas": 3,
+          "dwell": 9.0,
+          "dwell_low": 6.0,
+          "dwell_high": 10.0,
+          "dwell_valid_fraction": 1.0,
+          "relaxation": 4.0,
+          "relaxation_low": 1.0,
+          "relaxation_high": 39.0,
+          "relaxation_valid_fraction": 1.0,
+          "ratio": 2.25,
+          "ratio_low": 0.2564102564102564,
+          "ratio_high": 9.0,
+          "ratio_valid_fraction": 1.0
+        },
+        {
+          "state": 1,
+          "n_events": 48,
+          "n_exits": 47,
+          "n_observed_exits": 47,
+          "n_left": 0,
+          "n_right": 1,
+          "n_revisits": 32,
+          "n_replicas": 3,
+          "n_exit_replicas": 3,
+          "n_return_replicas": 3,
+          "dwell": 7.0,
+          "dwell_low": 5.0,
+          "dwell_high": 10.0,
+          "dwell_valid_fraction": 1.0,
+          "relaxation": 1.0,
+          "relaxation_low": 1.0,
+          "relaxation_high": 1.0,
+          "relaxation_valid_fraction": 1.0,
+          "ratio": 7.0,
+          "ratio_low": 5.0,
+          "ratio_high": 10.0,
+          "ratio_valid_fraction": 1.0
+        }
+      ],
+      "fit": [
+        0,
+        1
+      ],
+      "held_out": [
+        2,
+        3,
+        4
+      ],
+      "unit": "ns",
+      "dt": 1,
+      "valid_time": false,
+      "valid_population": false,
+      "valid_structure": false,
+      "valid_force": false
+    },
+    {
+      "case": "1rquA01_348K_SER15",
+      "decision": "continuous_only",
+      "rho": 0.18906491816542215,
+      "coverage": 0.665,
+      "primary": false,
+      "original": false,
+      "passed_splits": 0,
+      "min_return_replicas": 3,
+      "failed": "primary|inner|outer|exit_early|exit_late|longer|thinned|lag2|lag8|contacts",
+      "unstable": "contacts",
+      "observed_iou": 0.47540983606557374,
+      "null95": 0.3158560959360426,
+      "shift_p": 0.001,
+      "familywise_p": 0.036000000000000004,
+      "site": {
+        "name": "1rquA01_348K_SER15",
+        "case": "1rquA01_348K",
+        "score": 0.14788629066130185,
+        "site": "SER15",
+        "ordinal": 15,
+        "gamma": "OG",
+        "atoms": [
+          217,
+          219,
+          221,
+          224
+        ],
+        "ref": [
+          192,
+          202,
+          230,
+          246,
+          216,
+          227,
+          228
+        ]
+      },
+      "feature_order": [
+        "chi1_sin",
+        "chi1_cos"
+      ],
+      "alternate": "gamma_to_backbone_distances_nm",
+      "nomination_lock": "7420020f70691d3258af1ae5ba6a9918b5473f5aeb524bfdb104ac8be62fee8f",
+      "model": {
+        "weight": [
+          -0.03363495196482305,
+          1.358726848343286
+        ],
+        "offset": 0.304465393379261
+      },
+      "lifetimes": [
+        {
+          "state": 0,
+          "n_events": 65,
+          "n_exits": 63,
+          "n_observed_exits": 65,
+          "n_left": 2,
+          "n_right": 0,
+          "n_revisits": 26,
+          "n_replicas": 3,
+          "n_exit_replicas": 3,
+          "n_return_replicas": 3,
+          "dwell": 5.0,
+          "dwell_low": 4.0,
+          "dwell_high": 6.0,
+          "dwell_valid_fraction": 1.0,
+          "relaxation": 1.0,
+          "relaxation_low": 1.0,
+          "relaxation_high": 1.0,
+          "relaxation_valid_fraction": 1.0,
+          "ratio": 5.0,
+          "ratio_low": 4.0,
+          "ratio_high": 6.0,
+          "ratio_valid_fraction": 1.0
+        },
+        {
+          "state": 1,
+          "n_events": 57,
+          "n_exits": 55,
+          "n_observed_exits": 55,
+          "n_left": 0,
+          "n_right": 2,
+          "n_revisits": 26,
+          "n_replicas": 3,
+          "n_exit_replicas": 3,
+          "n_return_replicas": 3,
+          "dwell": 4.0,
+          "dwell_low": 4.0,
+          "dwell_high": 4.0,
+          "dwell_valid_fraction": 1.0,
+          "relaxation": 1.0,
+          "relaxation_low": 1.0,
+          "relaxation_high": 1.0,
+          "relaxation_valid_fraction": 1.0,
+          "ratio": 4.0,
+          "ratio_low": 4.0,
+          "ratio_high": 4.0,
+          "ratio_valid_fraction": 1.0
+        }
+      ],
+      "fit": [
+        0,
+        1
+      ],
+      "held_out": [
+        2,
+        3,
+        4
+      ],
+      "unit": "ns",
+      "dt": 1,
+      "valid_time": false,
+      "valid_population": false,
+      "valid_structure": false,
+      "valid_force": false
+    },
+    {
+      "case": "2a28A00_320K_ILE24",
+      "decision": "continuous_only",
+      "rho": 0.427747535319476,
+      "coverage": 0.9716666666666667,
+      "primary": false,
+      "original": false,
+      "passed_splits": 0,
+      "min_return_replicas": 3,
+      "failed": "primary|inner|outer|exit_early|exit_late|longer|thinned|lag2|lag8|contacts",
+      "unstable": "",
+      "observed_iou": 0.9858585858585859,
+      "null95": 0.1926910709868906,
+      "shift_p": 0.001,
+      "familywise_p": 0.036000000000000004,
+      "site": {
+        "name": "2a28A00_320K_ILE24",
+        "case": "2a28A00_320K",
+        "score": 0.21401689092616275,
+        "site": "ILE24",
+        "ordinal": 24,
+        "gamma": "CG1",
+        "atoms": [
+          318,
+          320,
+          322,
+          328
+        ],
+        "ref": [
+          301,
+          308,
+          339,
+          358,
+          317,
+          336,
+          337
+        ]
+      },
+      "feature_order": [
+        "chi1_sin",
+        "chi1_cos"
+      ],
+      "alternate": "gamma_to_backbone_distances_nm",
+      "nomination_lock": "7420020f70691d3258af1ae5ba6a9918b5473f5aeb524bfdb104ac8be62fee8f",
+      "model": {
+        "weight": [
+          -0.035008907226894107,
+          1.2717475985125115
+        ],
+        "offset": 0.23930814622190003
+      },
+      "lifetimes": [
+        {
+          "state": 0,
+          "n_events": 23,
+          "n_exits": 21,
+          "n_observed_exits": 21,
+          "n_left": 0,
+          "n_right": 2,
+          "n_revisits": 19,
+          "n_replicas": 3,
+          "n_exit_replicas": 3,
+          "n_return_replicas": 3,
+          "dwell": 7.0,
+          "dwell_low": 4.0,
+          "dwell_high": 7.0,
+          "dwell_valid_fraction": 1.0,
+          "relaxation": 1.0,
+          "relaxation_low": 1.0,
+          "relaxation_high": 1.0,
+          "relaxation_valid_fraction": 1.0,
+          "ratio": 7.0,
+          "ratio_low": 4.0,
+          "ratio_high": 7.0,
+          "ratio_valid_fraction": 1.0
+        },
+        {
+          "state": 1,
+          "n_events": 30,
+          "n_exits": 26,
+          "n_observed_exits": 29,
+          "n_left": 3,
+          "n_right": 1,
+          "n_revisits": 20,
+          "n_replicas": 3,
+          "n_exit_replicas": 3,
+          "n_return_replicas": 3,
+          "dwell": 27.0,
+          "dwell_low": 24.0,
+          "dwell_high": 33.0,
+          "dwell_valid_fraction": 1.0,
+          "relaxation": 1.0,
+          "relaxation_low": 1.0,
+          "relaxation_high": 1.0,
+          "relaxation_valid_fraction": 1.0,
+          "ratio": 27.0,
+          "ratio_low": 24.0,
+          "ratio_high": 33.0,
+          "ratio_valid_fraction": 1.0
+        }
+      ],
+      "fit": [
+        0,
+        1
+      ],
+      "held_out": [
+        2,
+        3,
+        4
+      ],
+      "unit": "ns",
+      "dt": 1,
+      "valid_time": false,
+      "valid_population": false,
+      "valid_structure": false,
+      "valid_force": false
+    },
+    {
+      "case": "2a28A00_320K_SER34",
+      "decision": "continuous_only",
+      "rho": 0.25689527302789655,
+      "coverage": 0.8541666666666666,
+      "primary": false,
+      "original": false,
+      "passed_splits": 0,
+      "min_return_replicas": 3,
+      "failed": "primary|inner|outer|exit_early|exit_late|longer|thinned|lag2|lag8|contacts",
+      "unstable": "contacts",
+      "observed_iou": 0.40358744394618834,
+      "null95": 0.21762988326848245,
+      "shift_p": 0.001,
+      "familywise_p": 0.036000000000000004,
+      "site": {
+        "name": "2a28A00_320K_SER34",
+        "case": "2a28A00_320K",
+        "score": 0.2046817601940032,
+        "site": "SER34",
+        "ordinal": 34,
+        "gamma": "OG",
+        "atoms": [
+          467,
+          469,
+          471,
+          474
+        ],
+        "ref": [
+          450,
+          462,
+          480,
+          487,
+          466,
+          477,
+          478
+        ]
+      },
+      "feature_order": [
+        "chi1_sin",
+        "chi1_cos"
+      ],
+      "alternate": "gamma_to_backbone_distances_nm",
+      "nomination_lock": "7420020f70691d3258af1ae5ba6a9918b5473f5aeb524bfdb104ac8be62fee8f",
+      "model": {
+        "weight": [
+          1.1624034437777022,
+          0.5382656424583571
+        ],
+        "offset": -0.2513007860794542
+      },
+      "lifetimes": [
+        {
+          "state": 0,
+          "n_events": 69,
+          "n_exits": 67,
+          "n_observed_exits": 67,
+          "n_left": 0,
+          "n_right": 2,
+          "n_revisits": 42,
+          "n_replicas": 3,
+          "n_exit_replicas": 3,
+          "n_return_replicas": 3,
+          "dwell": 6.0,
+          "dwell_low": 6.0,
+          "dwell_high": 7.0,
+          "dwell_valid_fraction": 1.0,
+          "relaxation": 1.0,
+          "relaxation_low": 1.0,
+          "relaxation_high": 1.0,
+          "relaxation_valid_fraction": 1.0,
+          "ratio": 6.0,
+          "ratio_low": 6.0,
+          "ratio_high": 7.0,
+          "ratio_valid_fraction": 1.0
+        },
+        {
+          "state": 1,
+          "n_events": 58,
+          "n_exits": 57,
+          "n_observed_exits": 58,
+          "n_left": 1,
+          "n_right": 0,
+          "n_revisits": 41,
+          "n_replicas": 3,
+          "n_exit_replicas": 3,
+          "n_return_replicas": 3,
+          "dwell": 5.0,
+          "dwell_low": 4.0,
+          "dwell_high": 7.0,
+          "dwell_valid_fraction": 1.0,
+          "relaxation": 1.0,
+          "relaxation_low": 1.0,
+          "relaxation_high": 1.0,
+          "relaxation_valid_fraction": 1.0,
+          "ratio": 5.0,
+          "ratio_low": 4.0,
+          "ratio_high": 7.0,
+          "ratio_valid_fraction": 1.0
+        }
+      ],
+      "fit": [
+        0,
+        1
+      ],
+      "held_out": [
+        2,
+        3,
+        4
+      ],
+      "unit": "ns",
+      "dt": 1,
+      "valid_time": false,
+      "valid_population": false,
+      "valid_structure": false,
+      "valid_force": false
+    },
+    {
+      "case": "2a28A00_348K_ASP31",
+      "decision": "continuous_only",
+      "rho": 0.5642986453621112,
+      "coverage": 0.9991666666666666,
+      "primary": false,
+      "original": false,
+      "passed_splits": 0,
+      "min_return_replicas": 0,
+      "failed": "primary|inner|outer|exit_early|exit_late|longer|thinned|lag2|lag8|contacts",
+      "unstable": "contacts",
+      "observed_iou": 0.09302325581395349,
+      "null95": 0.07428571428571429,
+      "shift_p": 0.018,
+      "familywise_p": 0.6479999999999999,
+      "site": {
+        "name": "2a28A00_348K_ASP31",
+        "case": "2a28A00_348K",
+        "score": 0.2979002868362464,
+        "site": "ASP31",
+        "ordinal": 31,
+        "gamma": "CG",
+        "atoms": [
+          436,
+          438,
+          440,
+          443
+        ],
+        "ref": [
+          407,
+          431,
+          450,
+          462,
+          435,
+          447,
+          448
+        ]
+      },
+      "feature_order": [
+        "chi1_sin",
+        "chi1_cos"
+      ],
+      "alternate": "gamma_to_backbone_distances_nm",
+      "nomination_lock": "7420020f70691d3258af1ae5ba6a9918b5473f5aeb524bfdb104ac8be62fee8f",
+      "model": {
+        "weight": [
+          -0.009747507076106375,
+          1.397640432549716
+        ],
+        "offset": 0.3593157175499723
+      },
+      "lifetimes": [
+        {
+          "state": 0,
+          "n_events": 4,
+          "n_exits": 0,
+          "n_observed_exits": 2,
+          "n_left": 3,
+          "n_right": 2,
+          "n_revisits": 1,
+          "n_replicas": 3,
+          "n_exit_replicas": 0,
+          "n_return_replicas": 1,
+          "dwell": null,
+          "dwell_low": null,
+          "dwell_high": null,
+          "dwell_valid_fraction": 0.0,
+          "relaxation": 1.0,
+          "relaxation_low": null,
+          "relaxation_high": null,
+          "relaxation_valid_fraction": 0.9259259259259259,
+          "ratio": null,
+          "ratio_low": null,
+          "ratio_high": null,
+          "ratio_valid_fraction": 0.0
+        },
+        {
+          "state": 1,
+          "n_events": 3,
+          "n_exits": 2,
+          "n_observed_exits": 2,
+          "n_left": 0,
+          "n_right": 1,
+          "n_revisits": 0,
+          "n_replicas": 2,
+          "n_exit_replicas": 2,
+          "n_return_replicas": 0,
+          "dwell": 18.0,
+          "dwell_low": null,
+          "dwell_high": null,
+          "dwell_valid_fraction": 0.9629629629629629,
+          "relaxation": 1.0,
+          "relaxation_low": null,
+          "relaxation_high": null,
+          "relaxation_valid_fraction": 0.7037037037037037,
+          "ratio": 18.0,
+          "ratio_low": null,
+          "ratio_high": null,
+          "ratio_valid_fraction": 0.7037037037037037
+        }
+      ],
+      "fit": [
+        0,
+        1
+      ],
+      "held_out": [
+        2,
+        3,
+        4
+      ],
+      "unit": "ns",
+      "dt": 1,
+      "valid_time": false,
+      "valid_population": false,
+      "valid_structure": false,
+      "valid_force": false
+    },
+    {
+      "case": "2a28A00_348K_ILE6",
+      "decision": "continuous_only",
+      "rho": 0.6716699521874969,
+      "coverage": 0.9833333333333333,
+      "primary": false,
+      "original": false,
+      "passed_splits": 1,
+      "min_return_replicas": 2,
+      "failed": "primary|inner|outer|exit_early|exit_late|longer|thinned|lag2|lag8|contacts",
+      "unstable": "",
+      "observed_iou": 0.9851042701092354,
+      "null95": 0.225338811995386,
+      "shift_p": 0.001,
+      "familywise_p": 0.036000000000000004,
+      "site": {
+        "name": "2a28A00_348K_ILE6",
+        "case": "2a28A00_348K",
+        "score": 0.2744691167914075,
+        "site": "ILE6",
+        "ordinal": 6,
+        "gamma": "CG1",
+        "atoms": [
+          65,
+          67,
+          69,
+          75
+        ],
+        "ref": [
+          42,
+          57,
+          86,
+          107,
+          64,
+          83,
+          84
+        ]
+      },
+      "feature_order": [
+        "chi1_sin",
+        "chi1_cos"
+      ],
+      "alternate": "gamma_to_backbone_distances_nm",
+      "nomination_lock": "7420020f70691d3258af1ae5ba6a9918b5473f5aeb524bfdb104ac8be62fee8f",
+      "model": {
+        "weight": [
+          0.1636989409390442,
+          1.232730708440002
+        ],
+        "offset": 0.2202042899326628
+      },
+      "lifetimes": [
+        {
+          "state": 0,
+          "n_events": 11,
+          "n_exits": 11,
+          "n_observed_exits": 11,
+          "n_left": 0,
+          "n_right": 0,
+          "n_revisits": 8,
+          "n_replicas": 3,
+          "n_exit_replicas": 3,
+          "n_return_replicas": 2,
+          "dwell": 12.0,
+          "dwell_low": 9.0,
+          "dwell_high": 41.0,
+          "dwell_valid_fraction": 1.0,
+          "relaxation": 1.0,
+          "relaxation_low": null,
+          "relaxation_high": null,
+          "relaxation_valid_fraction": 0.9629629629629629,
+          "ratio": 12.0,
+          "ratio_low": null,
+          "ratio_high": null,
+          "ratio_valid_fraction": 0.9629629629629629
+        },
+        {
+          "state": 1,
+          "n_events": 17,
+          "n_exits": 12,
+          "n_observed_exits": 15,
+          "n_left": 3,
+          "n_right": 2,
+          "n_revisits": 10,
+          "n_replicas": 3,
+          "n_exit_replicas": 2,
+          "n_return_replicas": 3,
+          "dwell": 28.0,
+          "dwell_low": null,
+          "dwell_high": null,
+          "dwell_valid_fraction": 0.9629629629629629,
+          "relaxation": 1.0,
+          "relaxation_low": 1.0,
+          "relaxation_high": 1.0,
+          "relaxation_valid_fraction": 1.0,
+          "ratio": 28.0,
+          "ratio_low": null,
+          "ratio_high": null,
+          "ratio_valid_fraction": 0.9629629629629629
+        }
+      ],
+      "fit": [
+        0,
+        1
+      ],
+      "held_out": [
+        2,
+        3,
+        4
+      ],
+      "unit": "ns",
+      "dt": 1,
+      "valid_time": false,
+      "valid_population": false,
+      "valid_structure": false,
+      "valid_force": false
+    }
+  ]
+}

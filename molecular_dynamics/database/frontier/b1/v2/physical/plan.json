@@ -1,0 +1,11 @@
+{
+ "id":"B1-PHY-01","domain":"1kwgA03", "temperatures_K":[320,348], "held":[2,3,4],
+ "start":"per original v1 held replica and side, first confirmed frame also in its core; no substitution",
+ "arms":[0,1], "seed_base":91200, "seed_rule":"base + 1000*t_index + 100*replica + 10*side + arm",
+ "solvent":"explicit TIP3P, random rigid rotation per arm before cubic re-solvation, neutralized",
+ "protocol":"Amber ff14SB, OpenMM 8.6.1 CPU, LangevinMiddle, 1/ps, constraints HBonds, PME 0.9 nm",
+ "padding_nm":1.0,"dt_fs":2,"settle_steps":100,"observe_steps":500,"sample_steps":50,
+ "selection":"No force bias or restraint after minimization. Include initial loss at preparation. For every snapshot apply the unchanged v1 model. Report uninterrupted retention and terminal return separately. Count a start only when both arms stay on the original side of the exit buffer throughout the observed saved frames. Never claim nanosecond evidence from these starts.",
+ "water":"count distinct waters whose oxygen is within 0.35 nm of any protein heavy atom (minimum image) at the first and last saved frame",
+ "valid_population":false,"valid_time":false,"valid_force":false
+}

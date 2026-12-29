@@ -1,0 +1,9 @@
+file,sha256
+b1/v1/results/2026-12-29/03-md/events.csv,49b0d78e8850a173cdaefe23e1caca829d8fa5933bdaa17f66b40eddf9e5a380
+b1/v1/results/2026-12-29/03-md/summary.csv,4e6f1cb66d74f91a939905090cefea4e381bf509f64f5225ef60863e1cddd395
+b3/v1/synthetic/results/2026-12-29/r01/scores/discoveries.csv,2a468ac8f97cc0feace2cc1b5ab025060d941ca4f849559d92aa951d65e659d2
+c3/v1/results/2026-12-29/c3-001/protocol.json,74d2d201d30dcf870cf1e11122ae25ff295c378647c54a2843e1a41b76ff4cf0
+c3/v1/results/2026-12-29/c3-001/survival.csv,87aa4f33fef6c6379f1b5da963dfa12956719f00dfaf6b8ee5c1aebf79278b24
+c3/v1/results/2026-12-29/c3-001/double_heldout.npz,59cd4cf84b403f9bdbdb40401dee7bf679e94d4a0c0661b8d605342f63dac52b
+c3/v1/results/2026-12-29/c3-001/triple_heldout.npz,deec4961c2968450839d69c06519b35d6111cfa093700c9ea9781353c26def5e
+c3/v1/results/2026-12-29/c3-001/memory_heldout.npz,9a30f839f7df09089e1681ca2e399d0a41289be1513f94ce96c006ef2f2d75a7

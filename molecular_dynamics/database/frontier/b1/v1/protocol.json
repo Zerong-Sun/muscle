@@ -1,0 +1,25 @@
+{
+  "version": "B1-v1",
+  "dev_seed": 1709, "check_seeds": [8011, 8012, 8013, 8014, 8015],
+  "n_train": 2, "n_check_mdcath": 3, "n_check_synthetic": 4,
+  "min_frames_per_replica": 80,
+  "primary": {"feature": "geometry", "method": "tica", "lag": 4, "stride": 1, "core": 0.6, "buffer": 0.1, "span": 2},
+  "sensitivity": {
+    "inner": {"core": 0.55},
+    "outer": {"core": 0.65},
+    "exit_early": {"buffer": 0.15},
+    "exit_late": {"buffer": 0.05},
+    "longer": {"span": 3},
+    "thinned": {"stride": 2},
+    "lag2": {"lag": 2},
+    "lag8": {"lag": 8},
+    "contacts": {"feature": "contacts"}
+  },
+  "comparators": {"pca": {"method": "pca"}, "vamp": {"method": "vamp"}, "shuffle": {"shuffle": true}},
+  "rank": 12, "ridge": 0.001, "evaluation_lag": 4,
+  "limits": {
+    "min_correlation": 0.5, "max_valley": 0.5, "min_core_fraction": 0.05,
+    "min_exits": 4, "min_return_replicas": 2, "min_ratio_lower": 3,
+    "min_iou_boundary": 0.75, "min_iou_other": 0.65
+  }
+}

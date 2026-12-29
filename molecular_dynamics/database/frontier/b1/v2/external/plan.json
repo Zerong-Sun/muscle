@@ -1,0 +1,9 @@
+{
+  "run":"B1-EXT-01", "scope":"B1 out-of-panel local regression, never a new 1kwgA03 replica",
+  "domains":["1ng6A02","1pyvA00","1rquA01","2a28A00"],
+  "temperature_K":[320,348,379,413,450], "frames":400,"dt_ns":1,
+  "fit":[0,1],"held_out":[2,3,4],"rules":"v1/LOCK.sha256",
+  "primary":"all v1 checks including feature, lag and thinning; do not pool temperatures",
+  "audit":"Recompute with every pair of training replicas and all others withheld. No selection. Candidate must pass the original split and at least eight of ten splits to request independent replication.",
+  "fallback":"continuous_only", "valid_time":false, "valid_population":false
+}

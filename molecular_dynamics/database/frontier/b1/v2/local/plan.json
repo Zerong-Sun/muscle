@@ -1,0 +1,15 @@
+{
+  "id":"B1-LOC-01",
+  "scope":"Within-residue chi1 switches only, no protein-wide labels.",
+  "domains":["1ha8A00","1e8rA00","1kloA01","1kwgA03","1gcyA02","1ng6A02","1pyvA00","1rquA01","2a28A00"],
+  "temperatures_K":[320,348],"fit":[0,1],"held_out":[2,3,4],"frames":400,
+  "sites":"exclude first and last 3 residues, no Pro, require CG or OG/SG or CG1/OG1",
+  "primary":"sine and cosine of N-CA-CB-gamma torsion in original MD",
+  "alternate":"distances from gamma to CA of residues -2,-1,+1,+2, plus carbonyl O of -1 and 0 and N of +1, same trajectory",
+  "selection":"0 and 1 only, descending minimum within-replica autocorrelation at 4 ns times sqrt(minority_core_fraction), require both cores and at least one visit back via the other side per training replica, top two per domain-temperature",
+  "gate":"v1 criteria including shuffling and alternate distance features. Additionally require all three held replicas to show both-way revisits and consistency on >=8 of ten splits. No promotion of local switch to global state.",
+  "negative_control":"time permutation per held replica and circularly shifted pairing of distance and angular labels with common orientation matched per panel",
+  "shift_trials":999,"seed":88019,
+  "multiple_testing":"Bonferroni alpha 0.05 over every nomination, one-sided overlap",
+  "valid_time":false,"valid_population":false
+}

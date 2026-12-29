@@ -226,9 +226,11 @@ $$
 <a id="b1"></a>
 ### B1　怎样判断真的到了另一个稳态
 
-**2026-12-29，B1 v1 完成首轮，25 个真实条件均未确认离散状态对。** 合成检验（工作区文件）识别 10/10 组双态，30 组反例零误报，20 个驻留区间覆盖 16 个理论中位数。125 条 mdCATH 轨迹（工作区文件）中，1kwgA03 在 320 K 下初筛通过，但延长拟合滞后和改用接触特征时均未通过。Villin 短窗另行拒判。保留连续坐标给 C4，不提供平衡占比或物理时钟。下一轮固定模型和阈值，只增加独立副本。
+**2026-12-29，B1 v2 完成扩展复核。** [9 个结构域的 225 条轨迹](../molecular_dynamics/database/frontier/b1/README.md)覆盖 45 个条件，只有 1kwgA03 在 320 K 通过初筛，全部复核后确认 0/45。[36 个局部侧链候选](../molecular_dynamics/database/frontier/b1/v2/RECORD.md#local)也未通过。Villin 短窗另行拒判。保留连续坐标供 C4 使用，不提供真实占比或物理时钟。
 
-states.json（工作区文件） · 状态寿命及区间（工作区文件） · 逐条事件（工作区文件） · 连续坐标（工作区文件） · 过程、开销与复算（工作区文件）
+[延长原轨迹](../molecular_dynamics/database/frontier/b1/v2/replicas/README.md)补全两次停留，但接触特征仍未通过。三帧确认改为单帧后，320 K 两侧中位数从 45、25 ns 降至 12、8 ns。[24 次换水短模拟](../molecular_dynamics/database/frontier/b1/v2/physical/README.md)只支持 1 ps 内的局部可行性。下一轮固定模型和阈值，只增加[同协议独立长副本](../molecular_dynamics/database/frontier/b1/v2/intake/README.md)。
+
+[states.json](../molecular_dynamics/database/frontier/b1/v2/results/2026-12-29/B1-v2/states.json) · [驻留、松弛及比值区间](../molecular_dynamics/database/frontier/b1/v2/results/2026-12-29/B1-v2/lifetimes.csv) · [逐段访问](../molecular_dynamics/database/frontier/b1/v2/results/2026-12-29/B1-v2/events.csv) · [连续坐标](../molecular_dynamics/database/frontier/b1/v2/results/2026-12-29/B1-v2/continuous.npz) · [过程、开销与复算](../molecular_dynamics/database/frontier/b1/v2/RECORD.md) · [首轮原件](../molecular_dynamics/database/frontier/b1/V1.md)
 
 **先定义目标时间尺度上的亚稳态。** 分子在其中会先完成局部松弛，再经过更长等待才离开。用内部距离、主链扭转角、域间朝向、溶剂暴露和可用的水占位作特征，对比主成分、时间滞后独立成分和基于变分原则的慢模态。大位移未必慢，局部开关也可能决定整体跃迁。
 
