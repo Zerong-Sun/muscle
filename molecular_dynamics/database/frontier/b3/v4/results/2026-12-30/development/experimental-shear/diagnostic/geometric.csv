@@ -1,0 +1,4 @@
+run,node,root,source,hit_frames,best_nm,hit_last3,exit_nm,gate,nominated
+e06_31901_direct,10,2,continue,4,0.10974961616786552,1,0.16008696198868824,pass,1
+e06_31901_hybrid,8,8,proposal,3,0.10710245582266284,1,0.13834663944725914,near_A,0
+e06_31903_direct,11,3,continue,1,0.12445652905840732,0,0.13690919765967902,near_A,0

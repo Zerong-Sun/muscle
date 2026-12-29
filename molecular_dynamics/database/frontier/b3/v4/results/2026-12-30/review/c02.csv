@@ -1,0 +1,13 @@
+split,panel,method,case,run,status,node,role,id,step,file,trace_index,frame_index
+blind,crystal,shear,c02,c02_31905_hybrid,missing_independent_root,1,nominee,1,96,predictions/c02_31905_hybrid_1.npz,1,2
+blind,crystal,shear,c02,c02_31905_hybrid,missing_independent_root,1,nominee,1,128,predictions/c02_31905_hybrid_1.npz,1,3
+blind,crystal,shear,c02,c02_31905_hybrid,missing_independent_root,1,nominee,1,160,predictions/c02_31905_hybrid_1.npz,1,4
+blind,crystal,shear,c02,c02_31905_hybrid,missing_independent_root,1,check1,6,96,predictions/c02_31905_hybrid_1.npz,6,2
+blind,crystal,shear,c02,c02_31905_hybrid,missing_independent_root,1,check1,6,128,predictions/c02_31905_hybrid_1.npz,6,3
+blind,crystal,shear,c02,c02_31905_hybrid,missing_independent_root,1,check1,6,160,predictions/c02_31905_hybrid_1.npz,6,4
+blind,crystal,shear,c02,c02_31905_hybrid,missing_independent_root,1,check2,7,96,predictions/c02_31905_hybrid_1.npz,7,2
+blind,crystal,shear,c02,c02_31905_hybrid,missing_independent_root,1,check2,7,128,predictions/c02_31905_hybrid_1.npz,7,3
+blind,crystal,shear,c02,c02_31905_hybrid,missing_independent_root,1,check2,7,160,predictions/c02_31905_hybrid_1.npz,7,4
+blind,crystal,shear,c02,c02_31905_hybrid,missing_independent_root,1,other,17,96,predictions/c02_31905_hybrid_3.npz,1,2
+blind,crystal,shear,c02,c02_31905_hybrid,missing_independent_root,1,other,17,128,predictions/c02_31905_hybrid_3.npz,1,3
+blind,crystal,shear,c02,c02_31905_hybrid,missing_independent_root,1,other,17,160,predictions/c02_31905_hybrid_3.npz,1,4

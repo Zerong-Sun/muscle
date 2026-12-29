@@ -1,0 +1,6 @@
+case,kind,domain,n_ca,K,a_rep,a_frame,b_rep,b_frame,ab_nm,rank_domain
+r01,control,1ng6A02,57,320,0,1,0,2,0.02500373,1
+r02,positive,1ng6A02,57,320,2,4,4,8,0.17716563,533
+r03,positive,1ng6A02,57,320,2,5,1,5,0.25383397,1296
+r04,control,2a28A00,54,320,0,3,0,4,0.02843794,1
+r05,positive,2a28A00,54,320,4,1,2,37,0.25980779,602
