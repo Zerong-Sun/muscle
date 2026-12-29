@@ -5,3 +5,6 @@ a1/v1/results/**/answers.fernet -filter -diff -merge -text
 # PDB columns are fixed width. Preserve padding and checksums.
 generation/villin_four_19001.pdb -text whitespace=-blank-at-eol
 internal/data/*.pdb -text whitespace=-blank-at-eol
+
+# Preserve the original CRLF bytes in the hashed public C3 handoff fixture.
+b3/v2/atomic/results/2026-12-29/scores/handoff.csv -text whitespace=cr-at-eol

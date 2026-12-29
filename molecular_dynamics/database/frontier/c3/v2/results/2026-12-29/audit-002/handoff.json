@@ -1,0 +1,14 @@
+{
+  "source_sha256": {
+    "a2/v1/results/2026-12-29/run-01/records.parquet": "5bd72b8b4ac24e25e801338bfb03d8791030aa8d6562c434c387684ecfc1f5a4",
+    "b1/v1/results/2026-12-29/05-handoff/release.json": "6e75322b635c1381f7979e0fe01ffde8c3ff3b6f4a89bc8a95f52b15874267fe",
+    "b1/v1/results/2026-12-29/05-handoff/crosswalk.csv": "df1f16f740bb6d4488d00ec532d9b6be96d62ea7270a5f1fb208255d9c5ef276",
+    "b3/v1/results/2026-12-29/combined/handoff.csv": "88b198c9d7cd6552d281375f7e7bb99ec907a036d328c3dba6a79e7e7c923130"
+  },
+  "b1_conditions": 26,
+  "b1_eligible": 0,
+  "b3_cases": 12,
+  "b3_nominations": 676,
+  "b3_eligible": 0,
+  "valid_physical_time": false
+}

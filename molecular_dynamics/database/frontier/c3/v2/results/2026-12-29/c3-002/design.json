@@ -1,0 +1,71 @@
+{
+  "schema": "c3.2",
+  "seed": 20261229032,
+  "unit": "synthetic_time",
+  "train": 1536,
+  "extra": 128,
+  "sim": 2048,
+  "test": 2048,
+  "reps": 24,
+  "limits": {
+    "exit_tv": 0.06,
+    "history_gap": 0.1,
+    "survival": 0.08,
+    "tail": 0.05,
+    "joint": 0.06,
+    "corr": 0.12,
+    "lag_tv": 0.08,
+    "mfpt_log": 0.16,
+    "compose_tv": 0.07,
+    "ck_tv": 0.07,
+    "coverage_error": 0.035,
+    "cif": 0.06,
+    "survival_sup": 0.08
+  },
+  "times": [
+    0,
+    0.5,
+    1,
+    1.5,
+    2,
+    2.5,
+    3,
+    4,
+    5,
+    6,
+    8,
+    10,
+    12,
+    16,
+    20,
+    24
+  ],
+  "lags": [
+    1,
+    2,
+    4,
+    8,
+    16
+  ],
+  "cuts": [
+    0.1,
+    9.9,
+    981
+  ],
+  "minimum": 20,
+  "bootstrap": 5000,
+  "sources": {
+    "archive.py": "e9427dff467a51378161f484296bf74d071b019f13cf86d4aeb1234f474f398c",
+    "design.py": "d8c47ac048dd703c535d279bec0fa74dc1c62f4ebe582c453c442b2eadebc40f",
+    "estimate.py": "532e655ad85482656aff857a44dd95a35d92a05d9b227e947b49ca4d62e14841",
+    "process.py": "a346580350b51e5aead7eec38a50d063411fc7053eecaf4ca291f13460e32012",
+    "blind.py": "26f987b35c4aef73b12bf3902f1c7fbf1454bfa3e733e45b5b2f9ced4c9e044c",
+    "panel.py": "00f40a78da20fd49b37b249e23b4063db6a8cd6a90730b2f2cd87247d89624d8",
+    "reference.py": "a1a681953a1a202416fa9d7eda1bd9ddae2fea6c0ebf9a97edae7d1f37cc8434",
+    "measure.py": "3e8ae347d2070aca08bfa0e79f51ae21cf906f7bdab3515e65157ad5f4e6a86c",
+    "judge.py": "c944f4d34778aa38fe1edd42ba75fcf37e619300a663581a667261d858927951",
+    "PROTOCOL.md": "0e25868096f050025da350fdc51313149921cd04a4cc6c0521ee4a1c1a68ddca",
+    "../v1/benchmark.py": "41f5396798dda66338b704d094cd3b08687a8b005365186737589e61c6d799cb",
+    "../v1/storage.py": "dc825803df40c6b930d8540e2043ffaeb0a581b0f4d285bb773271a649c69d2f"
+  }
+}

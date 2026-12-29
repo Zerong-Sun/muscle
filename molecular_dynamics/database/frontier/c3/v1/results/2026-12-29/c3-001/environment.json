@@ -1,0 +1,7 @@
+{
+  "python": "3.11.5",
+  "numpy": "2.4.6",
+  "machine": "arm64",
+  "platform": "macOS-26.5.2-arm64-arm-64bit",
+  "git_base": "36ae852f164afec9d1c0d54aa8d03f21d1ec8626"
+}
