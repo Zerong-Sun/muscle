@@ -4,6 +4,7 @@ import csv
 from hashlib import sha256
 from itertools import product
 import json
+from math import fsum
 from pathlib import Path
 
 
@@ -47,7 +48,7 @@ def main():
                 assert int(r["extra"]) == e*(2*n-e-1)//2 and r["misses"] == "0"
                 assert 0 <= int(r["unguarded_misses"]) <= int(r["extra"])
                 assert int(r["hits"]) <= int(r["base"]) + int(r["extra"])
-        oracle = sum(float(r["oracle_s"]) for r in batch if r["arm"] == "v13")
+        oracle = fsum(float(r["oracle_s"]) for r in batch if r["arm"] == "v13")
         assert oracle == float(cost["oracle_s"])
         assert oracle + sum(float(r[k]) for r in batch for k in ("build_s", "main_s", "extra_s")) <= float(cost["replay_s"])
         for j, arm in enumerate(arms):

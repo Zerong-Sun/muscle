@@ -5,7 +5,7 @@
 [重建与核对](#run) · [版本与许可](#source)
 
 <a id="run"></a>
-## 怎样重建 S02 的两个插件
+## 怎样重建 Villin 测试的两个插件
 
 从仓库根目录执行。使用 macOS arm64、Apple Clang 17、Python 3.13.5 及 [requirements.txt](../../../../../requirements.txt) 中的 OpenMM 8.6.1 和 NumPy 2.5.5。目标目录必须尚不存在。脚本使用一个编译进程，不启动 GPU 模拟。
 

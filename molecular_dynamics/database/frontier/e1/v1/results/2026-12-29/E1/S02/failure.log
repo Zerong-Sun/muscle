@@ -1,0 +1,12 @@
+V16 2,7,8,9,0,256 0
+V14 5 42 40 36 55926.1 000 10 32
+Traceback (most recent call last):
+  File "worker.py", line 220, in <module>
+    run(Path(sys.argv[1]).resolve(), sys.argv[2], sys.argv[3], list(map(int, sys.argv[4:])))
+    ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "worker.py", line 174, in run
+    checkpoint = ctx.createCheckpoint()
+  File "openmm.py", line 6062, in createCheckpoint
+    return _openmm.Context_createCheckpoint(self)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+openmm.OpenMMException: Writeback experiment does not support checkpoints

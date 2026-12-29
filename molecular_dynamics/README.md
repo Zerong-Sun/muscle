@@ -4,6 +4,8 @@
 
 [对标主流引擎与建库决策](database/README.md) · [算法路线与创新假设](ALGORITHM.md) · [CPU 短程力](short_range/README.md) · [GPU 版本对照](gpu/diagnosis/README.md) · [完整复现](REPRODUCE.md) · [基线测量](#baseline) · [复现与来源](#links)
 
+[E1 GPU 单步与短任务](database/frontier/e1/README.md)复核了五个结构域和显式水 Villin。固定起点后批处理可复现坐标，尚未证明合格标签成本下降，连续运行保留 V16。
+
 | 想做什么 | 实现和结果 | 结论与限制 |
 |---|---|---|
 | 复现 GROMACS 与 OpenMM CPU 基线 | [输入](data/v1/) · [测量程序](src/) · [原始结果](results/v1/) | 比较相同体系的耗时、内存和能量漂移 |

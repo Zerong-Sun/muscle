@@ -6,6 +6,8 @@
 
 [1 已证实的优势](#evidence) · [2 同行对标](#frontier) · [3 数学与实测](#math) · [4 数据质量](#labels) · [5 建库与成本](#scale) · [6 实验顺序](#plan) · [7 复核与来源](#sources)
 
+[E1 GPU 单步与短任务](frontier/e1/README.md)复核了五个结构域和显式水 Villin。固定起点后批处理可复现坐标，尚未证明合格标签成本下降，连续运行保留 V16。
+
 <a id="evidence"></a>
 ## 1　哪些优势有实测支持
 
