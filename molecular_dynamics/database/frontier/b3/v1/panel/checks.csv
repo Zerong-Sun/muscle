@@ -1,0 +1,6 @@
+case,label,n_ca,ab_nm,moving_count,moving_ab_nm,a_match,b_match,terminal_a_match,mirror_b_match
+q01,positive,288,0.119353,58,0.191187,0,1,0,0
+q02,control,76,0.009161,0,,1,1,1,0
+q03,positive,247,0.099394,11,0.410245,0,1,0,0
+q04,positive,271,0.157211,123,0.205028,0,1,0,0
+q05,control,46,0.006135,0,,1,1,1,0

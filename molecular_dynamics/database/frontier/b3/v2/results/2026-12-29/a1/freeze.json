@@ -1,0 +1,43 @@
+{
+  "inputs": {
+    "q0000.npy": "5693ab1d1643ab790de6fc6183f5dfc0c6a1c97d977a712ba4dd4c0b91e4cb25",
+    "q0001.npy": "a83a0cd084a894591dcfee32091640b2ff8f4d04c4132afa4d835b321eaec0fd",
+    "q0002.npy": "ad5f064d93ccfccc4db98254a91072402ae140c6cdc4c45424a3629f650f8d24",
+    "q0003.npy": "a4e7ce41d018cbf37a6f952336d0628ab750ae5cafd6ffedbe9933b329c52aac",
+    "q0004.npy": "68052e3b01887624436496bc51a4edb0d7daa5aa9642a0678fa41f2473765652",
+    "q0005.npy": "79aab59206c469a7f048e73feee777a7211bdceb903509fe192c290ca297bb5e",
+    "q0007.npy": "494a637c305367dcd8b22f8833c6f2e22e6d82a5efcb7c004a35f42b51fce6f9",
+    "q0008.npy": "21ef8061dbb15acd5fdc203b40b4ba6769e15a84a64dc7faa0b779727ae5fd4d",
+    "q0009.npy": "1a6cae2780a1128dfb0162dd081d7f501bf2fa8b33999c86bc6c3f386954ba32",
+    "q0010.npy": "6f6b185733a89aacacc8a81b6b1914893d947cf08b6b6e199e6d693f90eabccb",
+    "q0011.npy": "654cc88ec2eea1d6d79ec6f33061d3fb30286ded32a28ce688974e5c99ccf733"
+  },
+  "code": {
+    "search.py": "d71bd6b6b27a6a42f326d670c0fa2ddcfa75993581c8376cd47bc94a8a385a89",
+    "model.py": "0a6933b4d5dc40cabec84a0aaf72bf0f00ed50a97aa909346d3abce1af13fe49",
+    "policy.py": "8a148d0f5fe36214ce100804bfdc86b58cc8d8500b09b5b344eef98503f1cbaf",
+    "propagate.cpp": "8f271a8049471bd39b3e53922a4e37cd2dc22024bf9a90b5d4bbb056a36b06ec",
+    "PROTOCOL.md": "16189dbc1a4be0c132b0e7e4f37293da025312a93172fc238ae145874b4b210f"
+  },
+  "python": "3.9.6 (default, Jan  9 2026, 11:03:41) \n[Clang 17.0.0 (clang-1700.6.4.2)]",
+  "numpy": "1.26.2",
+  "platform": "macOS-26.5.2-arm64-arm-64bit",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.6.4.2)",
+  "flags": [
+    "c++",
+    "-std=c++17",
+    "-O3",
+    "-ffp-contract=off",
+    "-shared",
+    "-fPIC"
+  ],
+  "started": "2026-12-29T22:47:36+0800",
+  "compile_setup_wall_s": 0.850473542,
+  "wall_s": 400.878461125,
+  "ended": "2026-12-29T22:54:17+0800",
+  "tables": {
+    "costs.csv": "daadd50579e15faa3a3b396490c368a33f1c095e6fb841e2c14ed0d8f9f3fe46",
+    "rounds.csv": "d4f47225b0a4da0b0f9c3338dd69b0a585446e72d5549ac07ab0183cd91aa6a0",
+    "segments.csv": "bea08f7089782880ce0008792954217bdb544339150fade6be4e54564b13fd01"
+  }
+}

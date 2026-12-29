@@ -1,0 +1,10 @@
+{
+  "search": "b31a8ab583005eab22a21c93af17ea3f5ee84b369c4e2377a3054d58ba7ccbaf",
+  "code": "ee9bf36a4a8179fe0ed4b9ec98c65d6175ecac6b37b122e1531dd5057eb4d4f1",
+  "files": {
+    "chosen.csv": "0afffb16b83948cb6a307c27bcc339dfaf9852e332ce5a03973280c97314547e",
+    "extension.csv": "d48c00e00d453e90a6038ba8cd537bc53f2426c6600108c6a828d8aec4587423",
+    "nominations.csv": "71dff20b647291bc9257c7e8d2c65a24aa8bb796f65eabc39f77b269d398dabb",
+    "trials.csv": "cd5551f53620a4a0aa57a0ed0819e07f0eefbd962b45ea149aa6bbadde636282"
+  }
+}

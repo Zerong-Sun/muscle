@@ -1,0 +1,23 @@
+{
+  "id": 0,
+  "noise": 811091,
+  "velocity": 811093,
+  "start": "2026-12-29T22:44:24+0800",
+  "finish": "2026-12-29T22:45:03+0800",
+  "pid": 2612,
+  "python": "3.13.5",
+  "numpy": "2.5.5",
+  "openmm": "8.6.1.dev-b399af4",
+  "platform": "macOS-26.5.2-arm64-arm-64bit-Mach-O",
+  "cpu_threads": "1",
+  "steps": 1000,
+  "saved": 11,
+  "ps": 2.0,
+  "setup_s": 0.10869987518526614,
+  "dynamics_s": 39.432790791848674,
+  "wall_s": 39.60822141706012,
+  "cpu_s": 32.984287,
+  "protocol_sha256": "272a3b5b3279de7b2be351c4a8b57315e3d5f2694345445fae488b1624e66803",
+  "simulation_sha256": "6761e05f8505748436541cfac0426b4437f40b078a628552393f0a6ff6718565",
+  "system_sha256": "052fdca945ff54186a4a77b1590872dac0c26e7747b75d804aa12c352e7ceb42"
+}

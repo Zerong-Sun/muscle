@@ -1,0 +1,4 @@
+# Keep B3's small standalone replay fixtures readable in a regular checkout.
+**/*.npz -filter -diff -merge -text
+**/*.npy -filter -diff -merge -text
+**/*.gz -filter -diff -merge -text

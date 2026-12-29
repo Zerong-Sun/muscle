@@ -1,0 +1,16 @@
+{
+  "code": "219f944540a006a7775ee9a0ac99c5dc406431f57848a0702c59e638aa8d7984",
+  "selection": "3303ceb887f78a4576ea28e88db5e0dbc4453bd85aa5c4f8d50d3ec120aaf743",
+  "trajectories": "ef6be59d317890be6ceb6f860a1aa64f7a18746e2bd8455fb7c38f2e89a7a41a",
+  "reference": "1b41275e343109a78056d6a9955f51e6788b91cf70c9b10be20904bfd1e54b68",
+  "input_steps": 90000,
+  "input_cpu_s": 391.779098,
+  "shot_steps": 20000,
+  "shot_cpu_s": 113.014691,
+  "elapsed_s": 46.22350720898248,
+  "files": {
+    "reference.csv": "b883d60b107e1b079d2240511aca96d810b053107c9f598d6c4d2aa8d8df847c",
+    "shots.csv": "ac07f73cf8249874840d21bffd3f64a0cc861045f874206f085469c44737bb2b",
+    "summary.csv": "8864c1a50debaa9273fa452df9134614909a059a2da16f000e68611e950b7f95"
+  }
+}

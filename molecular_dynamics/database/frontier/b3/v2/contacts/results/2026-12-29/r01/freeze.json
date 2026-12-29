@@ -1,0 +1,12 @@
+{
+  "protocol": "401ae30a07a3d2d9b5a196be5a978f1710b5a13c94d40cce130b10a60dc6d1ee",
+  "production": "b31a8ab583005eab22a21c93af17ea3f5ee84b369c4e2377a3054d58ba7ccbaf",
+  "explore": "fa5e0d5f1f2fbe637d76c7120d762bc41de6aa1badeb5cf24a7f0173124dfded",
+  "files": {
+    "groups.csv": "1c035fa013e76b1ec9ca7744ce8bb101594ad3bf32721499a383939f998f60d0",
+    "methods.csv": "5872077424e075220d220d721be9f4fb1bb9c63a1171940e2c03008adb5d1213",
+    "pairs.csv": "6c713fd53d10d8465510607cd7b6bcaede5458d9d43880dd7d3892d48d27fa08",
+    "segments.csv": "46fdcdd4c327a13c57322fec06ec126d87f8b1715bdf777f79a1122ca78669e7",
+    "trials.csv": "2cc75a75783a59c17c3e0233dce65d749a83ed5564cd8fa144a6d844a16f9836"
+  }
+}

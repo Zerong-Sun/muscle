@@ -1,0 +1,30 @@
+"""Formal reference with the predeclared OBC2 speed amendment. See amendment.json."""
+
+import json
+import sys
+from pathlib import Path
+
+from compare import native
+from simulate import CONFIG, HERE, app, sha, simulate
+
+custom_create = app.ForceField.createSystem
+
+
+def optimized_create(self, *args, **kwargs):
+    system = custom_create(self, *args, **kwargs)
+    native(system)
+    return system
+
+
+if __name__ == "__main__":
+    out = Path(sys.argv[1])
+    rep = int(sys.argv[2])
+    assert rep in range(1, 5)
+    spec = dict(CONFIG["replicas"][rep - 1])
+    spec.update(
+        production_sha256=sha(HERE / "production.py"), compare_sha256=sha(HERE / "compare.py")
+    )
+    config = json.loads((HERE / "amendment.json").read_text())
+    out.mkdir(exist_ok=True, parents=True)
+    app.ForceField.createSystem = optimized_create
+    simulate(out, spec, config["steps"])

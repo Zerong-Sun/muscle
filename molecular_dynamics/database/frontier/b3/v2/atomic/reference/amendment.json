@@ -1,0 +1,9 @@
+{
+  "reason": "CustomGBForce pilot 39.43s per 1000 steps, native OBC2 8.94s. Switched before reference sampling by agreement with the search side. All four protein runs and the reference now use identical native OBC2 settings.",
+  "kernel": "OpenMM GBSAOBCForce via compare.py native(system) at solvent dielectric 78.5 and solute dielectric 1, NoCutoff, no ions, OBC2 parameters from implicit/obc2.xml",
+  "steps": 50000,
+  "replicas": 4,
+  "threads_per_process": 1,
+  "launch": "four independent concurrent CPU processes",
+  "changes_to_target_definition": "none"
+}

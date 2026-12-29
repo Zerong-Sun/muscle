@@ -1,0 +1,11 @@
+case,pdb,start,target,expected,stratum
+t01,2GZW,C1,D1,positive,crystal_matched
+t02,1FKR,A1,A2,positive,nmr_models
+t03,1HL5,A1,B1,control,crystal_near
+t04,5ENV,A1,B1,positive,crystal_occupancy
+t05,1TE6,B1,A1,positive,crystal_different
+t06,7ENY,A1,E1,control,crystal_near
+t07,1NTI,A1,A2,positive,nmr_models
+t08,1F1B,B1,D1,positive,crystal_matched
+t09,2HHB,A1,C1,control,crystal_near
+t10,1J49,A1,B1,positive,crystal_different

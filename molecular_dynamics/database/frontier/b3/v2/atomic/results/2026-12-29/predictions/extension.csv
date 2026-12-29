@@ -1,0 +1,7 @@
+site,state,seeds,trial,center
+4,60,2,direct_6732,12
+14,180,2,direct_6732,6
+23,180,2,hybrid_6731,12
+4,180,1,direct_6734,12
+5,-60,1,hybrid_6734,6
+9,180,1,direct_6733,12

@@ -1,0 +1,16 @@
+domain,ps,raw,ca_proxy,ca_but_rejected,eligible,selected,b3_first,challenged,placements,same_rows,same_unique,all_saved_unique,contact_overlap_unique,contact_and_close_unique,local_and_two_unique,with_other_unique,from_outside_unique,b1_external,b1_time,max_b2_frames,b1_min_frames,b1_length_eligible,challenge_wall_s
+1ha8A00,0.20000000,128,125,46,79,26,0,4,4,4,4,4,2,2,0,0,0,continuous_only,False,25,80,False,15.01830037
+1ha8A00,0.40000000,128,125,46,79,26,0,4,4,2,2,2,2,2,0,0,0,continuous_only,False,25,80,False,15.01830037
+1ha8A00,1.00000000,128,125,46,79,26,0,4,4,1,1,1,0,0,0,0,0,continuous_only,False,25,80,False,15.01830037
+1kloA01,0.20000000,128,120,41,79,22,1,7,6,4,3,3,0,0,1,0,0,continuous_only,False,25,80,False,26.16313979
+1kloA01,0.40000000,128,120,41,79,22,1,7,6,2,2,2,0,0,1,0,0,continuous_only,False,25,80,False,26.16313979
+1kloA01,1.00000000,128,120,41,79,22,1,7,6,0,0,0,0,0,0,0,0,continuous_only,False,25,80,False,26.16313979
+1kwgA03,0.20000000,128,108,68,40,23,3,3,3,3,3,3,2,2,2,2,0,continuous_only,False,25,80,False,10.34201175
+1kwgA03,0.40000000,128,108,68,40,23,3,3,3,3,3,3,2,2,2,2,0,continuous_only,False,25,80,False,10.34201175
+1kwgA03,1.00000000,128,108,68,40,23,3,3,3,3,3,3,2,2,2,2,0,continuous_only,False,25,80,False,10.34201175
+1e8rA00,0.20000000,128,116,48,68,26,3,10,10,8,8,8,6,3,2,0,0,continuous_only,False,25,80,False,41.44270612
+1e8rA00,0.40000000,128,116,48,68,26,3,10,10,7,7,7,6,3,3,0,0,continuous_only,False,25,80,False,41.44270612
+1e8rA00,1.00000000,128,116,48,68,26,3,10,10,7,7,6,6,3,1,0,0,continuous_only,False,25,80,False,41.44270612
+1gcyA02,0.20000000,128,102,54,48,28,6,10,10,7,7,7,7,3,6,0,0,continuous_only,False,25,80,False,37.42295108
+1gcyA02,0.40000000,128,102,54,48,28,6,10,10,7,7,7,7,3,6,0,0,continuous_only,False,25,80,False,37.42295108
+1gcyA02,1.00000000,128,102,54,48,28,6,10,10,6,6,5,6,3,2,0,0,continuous_only,False,25,80,False,37.42295108

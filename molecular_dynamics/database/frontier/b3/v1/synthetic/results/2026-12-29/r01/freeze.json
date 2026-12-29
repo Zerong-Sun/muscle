@@ -1,0 +1,20 @@
+{
+  "source": {
+    "field.py": "20b0a4a444f605b4a4b223e0af4197f67f7d16813549877b8d82526d999c6108",
+    "search.py": "131122aa1033ae5b2751dc165f5f36f835dea29ccf5803173167b3ab1db72bcf",
+    "run.py": "6012c020d8b16cb73759dbad8bf49f561eb67249af896394daab24d9fdabfe06",
+    "judge.py": "67551831444c0ae7adac99e8275751ff8c55cdeba3522817d9777fcf62704fb9",
+    "verify.py": "4f8770befc66af4d0a38d540f39b389f313ce3738bcfd10ff24c2ebdc5d21131"
+  },
+  "files": {
+    "predictions.csv": "203a23fdd1dbfaae83ec3905a29cf857a59d8336c1c5aacdf69cf6f8e980ecde",
+    "costs.csv": "15470a61c2ffb582d305a40ed5ce298245c7851526f3995f2573ad4864ceeb41",
+    "paths.npz": "fece7dedc17d2daa85f568f654b173738a2f222a6244b269ea01c9b32e205d5a"
+  },
+  "python": "3.11.5",
+  "numpy": "2.4.6",
+  "machine": "arm64",
+  "system": "macOS-26.5.2-arm64-arm-64bit",
+  "wall_s": 9.618617333006114,
+  "frozen": "2026-12-29T22:07:14+0800"
+}

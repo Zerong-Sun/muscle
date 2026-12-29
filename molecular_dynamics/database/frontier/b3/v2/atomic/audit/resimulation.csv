@@ -1,0 +1,3 @@
+trial,frames_exact,frames_max_abs,initial_exact,initial_max_abs,energy_exact,energy_max_abs,final_v_exact,final_v_max_abs,pool.csv_exact,segments.csv_exact,challenges.csv_exact,cpu_s,wall_s
+direct_6734,1,0.0,1,0.0,1,0.0,1,0.0,1,1,1,34.97605,35.575952291022986
+hybrid_6734,1,0.0,1,0.0,1,0.0,1,0.0,1,1,1,34.967316999999994,35.57897975016385
