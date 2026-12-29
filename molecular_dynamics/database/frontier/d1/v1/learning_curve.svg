@@ -1,0 +1,56 @@
+<svg viewBox="0 0 768 355" width="768" height="355" xmlns="http://www.w3.org/2000/svg"
+ role="img" aria-labelledby="title desc">
+<title id="title">每域增加训练分支后，两项留出误差的变化</title>
+<desc id="desc">第二批改用校正候选后，波动误差下降，新接触误差上升。</desc>
+<rect width="768" height="355" fill="#F5F6F9"/>
+<g font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="15">
+<text x="169" y="36" text-anchor="middle" font-size="19" fill="#242633">逐位波动误差（nm）</text>
+<text x="48" y="271.0" text-anchor="end" font-size="15" fill="#565E72">0.00</text>
+<path d="M62,266.0 L288,266.0" stroke="#BDC1CD" stroke-width="1"/>
+<text x="48" y="222.5" text-anchor="end" font-size="15" fill="#565E72">0.02</text>
+<path d="M62,217.5 L288,217.5" stroke="#BDC1CD" stroke-width="1"/>
+<text x="48" y="174.0" text-anchor="end" font-size="15" fill="#565E72">0.04</text>
+<path d="M62,169.0 L288,169.0" stroke="#BDC1CD" stroke-width="1"/>
+<text x="48" y="125.5" text-anchor="end" font-size="15" fill="#565E72">0.06</text>
+<path d="M62,120.5 L288,120.5" stroke="#BDC1CD" stroke-width="1"/>
+<text x="48" y="77.0" text-anchor="end" font-size="15" fill="#565E72">0.08</text>
+<path d="M62,72.0 L288,72.0" stroke="#BDC1CD" stroke-width="1"/>
+<path d="M62,72 L62,266" stroke="#565E72" stroke-width="1"/>
+<text x="62" y="293" text-anchor="middle" font-size="15" fill="#565E72">0</text>
+<text x="173" y="293" text-anchor="middle" font-size="15" fill="#565E72">4</text>
+<text x="284" y="293" text-anchor="middle" font-size="15" fill="#565E72">8</text>
+<path d="M62,97.14 L173,204.98" stroke="#242633" stroke-width="2.5"/>
+<path d="M173,204.98 L284,204.62" stroke="#242633" stroke-width="2.5"/>
+<path d="M173,204.98 L284,212.36" stroke="#A6473B" stroke-width="2.5" stroke-dasharray="6 4"/>
+<circle cx="62" cy="97.14" r="3.7" fill="#242633"/>
+<circle cx="173" cy="204.98" r="3.7" fill="#242633"/>
+<circle cx="284" cy="204.62" r="3.7" fill="#242633"/>
+<rect x="280" y="208.36" width="8" height="8" fill="#A6473B"/>
+<text x="296" y="195.62" text-anchor="start" font-size="15" fill="#242633">G1  0.0253</text>
+<text x="296" y="231.36" text-anchor="start" font-size="15" fill="#A6473B">G2  0.0221</text>
+<text x="557" y="36" text-anchor="middle" font-size="19" fill="#242633">近邻新接触误差（百分点）</text>
+<text x="436" y="271.0" text-anchor="end" font-size="15" fill="#565E72">10.0</text>
+<path d="M450,266.0 L676,266.0" stroke="#BDC1CD" stroke-width="1"/>
+<text x="436" y="222.5" text-anchor="end" font-size="15" fill="#565E72">10.2</text>
+<path d="M450,217.5 L676,217.5" stroke="#BDC1CD" stroke-width="1"/>
+<text x="436" y="174.0" text-anchor="end" font-size="15" fill="#565E72">10.4</text>
+<path d="M450,169.0 L676,169.0" stroke="#BDC1CD" stroke-width="1"/>
+<text x="436" y="125.5" text-anchor="end" font-size="15" fill="#565E72">10.6</text>
+<path d="M450,120.5 L676,120.5" stroke="#BDC1CD" stroke-width="1"/>
+<text x="436" y="77.0" text-anchor="end" font-size="15" fill="#565E72">10.8</text>
+<path d="M450,72.0 L676,72.0" stroke="#BDC1CD" stroke-width="1"/>
+<path d="M450,72 L450,266" stroke="#565E72" stroke-width="1"/>
+<text x="450" y="293" text-anchor="middle" font-size="15" fill="#565E72">0</text>
+<text x="561" y="293" text-anchor="middle" font-size="15" fill="#565E72">4</text>
+<text x="672" y="293" text-anchor="middle" font-size="15" fill="#565E72">8</text>
+<path d="M450,232.97 L561,187.76" stroke="#242633" stroke-width="2.5"/>
+<path d="M561,187.76 L672,197.9" stroke="#242633" stroke-width="2.5"/>
+<path d="M561,187.76 L672,128.72" stroke="#A6473B" stroke-width="2.5" stroke-dasharray="6 4"/>
+<circle cx="450" cy="232.97" r="3.7" fill="#242633"/>
+<circle cx="561" cy="187.76" r="3.7" fill="#242633"/>
+<circle cx="672" cy="197.9" r="3.7" fill="#242633"/>
+<rect x="668" y="124.72" width="8" height="8" fill="#A6473B"/>
+<text x="684" y="216.9" text-anchor="start" font-size="15" fill="#242633">G1  10.28</text>
+<text x="684" y="119.72" text-anchor="start" font-size="15" fill="#A6473B">G2  10.57</text>
+<text x="384" y="332" text-anchor="middle" font-size="16" fill="#242633">每个训练域新增的分支数　·　G1 续加常规短轨迹，G2 第二批改用校正候选</text>
+</g></svg>

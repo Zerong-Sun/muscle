@@ -1,0 +1,33 @@
+--- a/prd/dynamic_protein_generation.md
++++ b/prd/dynamic_protein_generation.md
+@@ -29 +29 @@
+-| [D1 条件构象生成](#d1) | 让新增数据改善未见体系生成 | 先学静态集合和不确定性 | P0 · 生成模型 · 2 周 |
++| [D1 条件构象生成](#d1) · [首轮完成，暂停扩库](../molecular_dynamics/database/frontier/d1/README.md) | 让新增数据改善未见体系生成 | 先学静态集合和不确定性 | P0 · 生成模型 · 2 周 |
+@@ -310,0 +311,4 @@
++**2026-12-29，D1 v1 首轮完成，四项联合验收未通过，暂停扩库。** [五域四组回顾性留出](../molecular_dynamics/database/frontier/d1/README.md)中，G2 将 G1 的一半常规短轨迹换成经短程校正的候选。相同例数下，逐位波动误差下降 12.6%，邻近新接触误差上升 0.285 个百分点。匹配预期数据生成费用后，分别下降 10.7% 和上升 0.284 个百分点。家族与拓扑分组重合。[全原子复核](../molecular_dynamics/database/frontier/d1/v1/rebuild/README.md)的 60 个起点中，5 个积分失败，2 个严重形变。真实蛋白只验证了片段内短时响应，占比与等待时间仅做合成检验。
++
++[模型卡与证据范围](../molecular_dynamics/database/frontier/d1/v1/model_card.md) · [消融结果](../molecular_dynamics/database/frontier/d1/v1/runs/2026-12-29-D1-001/results/ablation.csv) · [学习曲线](../molecular_dynamics/database/frontier/d1/v1/learning_curve.svg) · [过程、费用与复算](../molecular_dynamics/database/frontier/d1/v1/RECORD.md)
++
+@@ -395 +399 @@
+-| 丁，训练和系统 | D1 先搭建 G0、G1，E1 独立复测准备和积分 | 2 周交固定训练脚本、首条学习曲线、单体系与批量成本表 | 在同样本预算下能否测出有效增量，计时对照是否可复现 |
++| 丁，训练和系统 | [D1 已交首轮训练与消融](#d1)，E1 独立复测准备和积分 | 2 周内交接[训练脚本](../molecular_dynamics/database/frontier/d1/v1/train.py)、[学习曲线](../molecular_dynamics/database/frontier/d1/v1/runs/2026-12-29-D1-001/results/learning_curve.csv)和[单体系与批量成本](../molecular_dynamics/database/frontier/d1/v1/runs/2026-12-29-D1-001/review/batch.csv) | 在同样本预算下能否测出有效增量，计时对照是否可复现 |
+--- a/prd/dynamic_protein_tracks.csv
++++ b/prd/dynamic_protein_tracks.csv
+@@ -15 +15 @@
+-"D1","条件构象生成","P0","生成模型","2 周","A1 A2 A4","让新增数据改善未见体系生成","先学静态集合和不确定性","model_card.md，消融结果","未见家族无增益就暂停扩库","dynamic_protein_generation.md#d1","待认领"
++"D1","条件构象生成","P0","生成模型","2 周","A1 A2 A4","让新增数据改善未见体系生成","先学静态集合和不确定性","model_card.md，消融结果","未见家族无增益就暂停扩库","dynamic_protein_generation.md#d1","v1 首轮完成，四项联合验收未通过，暂停扩库"
+--- a/README.md
++++ b/README.md
+@@ -7 +7 @@
+-[动态蛋白质生成研究总计划](prd/dynamic_protein_generation.md) 从未见蛋白的生成目标倒推跨态采样、训练数据与 GPU 计算，附 [21 个方向的分工表](prd/dynamic_protein_tracks.csv)。[C3 事件驱动模拟](molecular_dynamics/database/frontier/c3/README.md)已通过三组合成检验，真实蛋白暂不计时。[C4 直接求解](molecular_dynamics/database/frontier/c4/README.md)已完成到达概率、平均首达时间和定向补样的合成验证。
++[动态蛋白质生成研究总计划](prd/dynamic_protein_generation.md) 从未见蛋白的生成目标倒推跨态采样、训练数据与 GPU 计算，附 [21 个方向的分工表](prd/dynamic_protein_tracks.csv)。[D1 条件构象生成](molecular_dynamics/database/frontier/d1/README.md)首轮改善了短时柔性预测，但新接触误差上升，暂停扩库。[C3 事件驱动模拟](molecular_dynamics/database/frontier/c3/README.md)已通过三组合成检验，真实蛋白暂不计时。[C4 直接求解](molecular_dynamics/database/frontier/c4/README.md)已完成到达概率、平均首达时间和定向补样的合成验证。
+--- a/molecular_dynamics/README.md
++++ b/molecular_dynamics/README.md
+@@ -3 +3 @@
+-[动态蛋白质生成研究总计划](../prd/dynamic_protein_generation.md) · [跨态搜索](../prd/dynamic_protein_generation.md#b) · [事件驱动模拟](../prd/dynamic_protein_generation.md#event) · [C3 合成验收与复算](database/frontier/c3/README.md) · [C4 直接求解与补样复核](database/frontier/c4/README.md) · [并行分工](../prd/dynamic_protein_tracks.csv)
++[动态蛋白质生成研究总计划](../prd/dynamic_protein_generation.md) · [跨态搜索](../prd/dynamic_protein_generation.md#b) · [事件驱动模拟](../prd/dynamic_protein_generation.md#event) · [C3 合成验收与复算](database/frontier/c3/README.md) · [C4 直接求解与补样复核](database/frontier/c4/README.md) · [D1 生成模型与消融](database/frontier/d1/README.md) · [并行分工](../prd/dynamic_protein_tracks.csv)
+--- a/molecular_dynamics/database/frontier/README.md
++++ b/molecular_dynamics/database/frontier/README.md
+@@ -5 +5 @@
+-[C3 事件模拟与时钟检验](c3/README.md) · [C4 到达概率、首达时间和补样](c4/README.md) · [内坐标多状态生成](internal/README.md) · [第二轮双网格优化](gpu/gather2/README.md) · [直接生成与 GPU 校正](generation/README.md) · [力回传筛查](gpu/gather/README.md) · [GPU 实测与复现](gpu/README.md) · [125 条轨迹回放](sampling/README.md) · [代表构象](sampling/CORESET.md) · [无偏校正](sampling/CONTROL.md) · [上游算法](#basis) · [双网格](#mesh) · [精度复核](#check) · [邻居表](#pairs) · [动态结构](#contacts) · [下一步](#next) · [复现与来源](#source)
++[C3 事件模拟与时钟检验](c3/README.md) · [C4 到达概率、首达时间和补样](c4/README.md) · [D1 条件构象生成与学习曲线](d1/README.md) · [内坐标多状态生成](internal/README.md) · [第二轮双网格优化](gpu/gather2/README.md) · [直接生成与 GPU 校正](generation/README.md) · [力回传筛查](gpu/gather/README.md) · [GPU 实测与复现](gpu/README.md) · [125 条轨迹回放](sampling/README.md) · [代表构象](sampling/CORESET.md) · [无偏校正](sampling/CONTROL.md) · [上游算法](#basis) · [双网格](#mesh) · [精度复核](#check) · [邻居表](#pairs) · [动态结构](#contacts) · [下一步](#next) · [复现与来源](#source)

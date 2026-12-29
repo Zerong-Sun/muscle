@@ -1,0 +1,12 @@
+{
+  "source": "8487a4bd9477c634fb55c9cbd0fbeb06e01685d95bc36baf6f1a30865b6f8b5f",
+  "program": "c98a6cd4888ff5edec38e4ac14c009529b5ab2c1ee4d63a9320bf314ac458d54",
+  "files": {
+    "batch.csv": "e0ffa48c4cc75627b895f229fbb228cd21d00ff723413253538e528b4dd90a01",
+    "budgets.csv": "a4833065226c61daa8ba646c9e72cc6e3df6d5c9147eca06ecda1ee957a2bff4",
+    "shared_seeds.csv": "1c6e400b05fd744e0afd331c4c3f20b296014a3ff875f9d130c9755c10b5a219",
+    "temperatures.csv": "a28854621fc313c2f543ed8a3ee71383f516fced998e77d86962c114ec5c7a12"
+  },
+  "wall_s": 0.1082672078628093,
+  "cpu_s": 0.09343800000000002
+}

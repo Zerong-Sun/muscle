@@ -1,0 +1,70 @@
+{
+  "model": "facebook/esm2_t6_8M_UR50D",
+  "revision": "c731040fcd8d73dceaa04b0a8e6329b345b0f5df",
+  "source": "https://huggingface.co/facebook/esm2_t6_8M_UR50D/tree/c731040fcd8d73dceaa04b0a8e6329b345b0f5df",
+  "snapshot_sha256": {
+    "model.safetensors": "24c5fa474c48f3b754b86efe752d5f189d2bcd88190fa2270fc92b2ef3034189",
+    "config.json": "facb9355e8252149f6f99dff5fd1e32e890c3c655362b261d0c81cd6b5839c85",
+    "special_tokens_map.json": "3aedcd4211c0d43aec4e607ff60a63255f3174ead795e997350f09a5f8cd9ee1",
+    "tokenizer_config.json": "7e9161ecdb548ec45a41cbc6b24aa4476fdd418461f491c4207baa99419a29ad",
+    "vocab.txt": "0b82cc0a7c7cf9e567b1e5892d793285b9fbae822c964ca48696f7db44598e03"
+  },
+  "snapshot_bytes": 31385380,
+  "embed_py_sha256": "29fb964af727c629382efd0d9fcaa5206fa6bda134900eab8b50b6a6bdab0446",
+  "sequence_hashes": {
+    "1ha8A00": "0fc1daf14568add10d729f31c5b5f570378a93f162cc3d92d8253d1a1281d311",
+    "1e8rA00": "452ae17354aadcf3d5e4672010ff2305a8d10a154e7ed9aa148ee90ee6ff11b0",
+    "1kloA01": "e9bb327e7ff0becc6a4b30ef47294241fbbc5fc8a025b32d8b929f7a1f24d423",
+    "1kwgA03": "f030f459bfbf8f2afe4bcb20b6e7f4197adf420054f600519cf06280a425ec21",
+    "1gcyA02": "df2504bdb2cf624e832ee7f0650086d61a14c62503a40fe933e286561f35e8c2"
+  },
+  "shapes": {
+    "1ha8A00": [
+      51,
+      320
+    ],
+    "1e8rA00": [
+      50,
+      320
+    ],
+    "1kloA01": [
+      53,
+      320
+    ],
+    "1kwgA03": [
+      50,
+      320
+    ],
+    "1gcyA02": [
+      56,
+      320
+    ]
+  },
+  "layer": 6,
+  "representation": "last_hidden_state[0,1:-1], float32, no pooling",
+  "pretraining_exposure": "unknown",
+  "features_sha256": "08b829d632cd9885303a4f68ce9fb08e42b3ded0edae1d839d36b72ac6eab3f1",
+  "features_bytes": 309370,
+  "started": "2026-12-29T22:08:05.376158+08:00",
+  "python": "3.11.5",
+  "platform": "macOS-26.5.2-arm64-arm-64bit",
+  "packages": {
+    "torch": "2.7.1",
+    "numpy": "1.24.3",
+    "transformers": "4.32.1",
+    "safetensors": "0.3.2",
+    "tokenizers": "0.13.2",
+    "huggingface-hub": "0.15.1"
+  },
+  "device": "cpu",
+  "threads": 1,
+  "per_sequence_wall_s": {
+    "1ha8A00": 0.04871712485328317,
+    "1e8rA00": 0.02775279199704528,
+    "1kloA01": 0.015385458013042808,
+    "1kwgA03": 0.011127416044473648,
+    "1gcyA02": 0.013008958892896771
+  },
+  "wall_s": 2.94611299992539,
+  "cpu_s": 2.9832840000000003
+}
