@@ -4,6 +4,8 @@ Muscle 研究环境变化如何影响蛋白质功能、评分能否改善设计�
 
 [动态蛋白质生成研究总计划](prd/dynamic_protein_generation.md) · [分工表](prd/dynamic_protein_tracks.csv)
 
+[B1 慢变量与状态边界](molecular_dynamics/database/frontier/b1/README.md)复核 225 条轨迹，45 个条件均保留连续坐标。[实验过程与复算](molecular_dynamics/database/frontier/b1/v2/RECORD.md)
+
 [A1 盲测与反例](molecular_dynamics/database/frontier/a1/README.md)已封存 8 道隐藏构象题、4 道对照题和 6 道路径题。[A2 数据与物理标签](molecular_dynamics/database/frontier/a2/README.md)已核验 5,128 条记录，仅 735 个连续片段可使用段内时差。
 
 | 研究方向 | 目前能做什么 | 从哪里开始 |
