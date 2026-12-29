@@ -1,0 +1,9 @@
+{
+  "scope": "Additional descriptive check, defined after implicit scoring and before inspecting water outcomes. Not a model selection endpoint.",
+  "population": "All 17 distinct entries of B2 v1 review.csv",
+  "match": ["domain", "seed", "id", "placed_sha256"],
+  "prefix": 100, "restart_steps": 500,
+  "gate": "Exact common pair IDs across v1, the corresponding v2 eight-slot branch and the water follow-up; same direction from A, two pairs on four sites. Each individual screen must pass. Veto if that domain's A controls show a group on the v1 pair set.",
+  "large": "Require the large test separately in all three checks.",
+  "transfer": "Structural review only. No independent discovery, state, probability, path, force or time labels."
+}

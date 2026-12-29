@@ -239,12 +239,14 @@ $$
 <a id="b2"></a>
 ### B2　把局部扭转扩展到协同开合
 
-**2026-12-29，B2 v1 已完成五域开发实验，保留 17 个可复核起点，未确认第二稳态。** 两批共 1,280 个候选（工作区文件）按 4 或 8 个名额校正，实际共用 265 条短程分支。只看 A 的新池按 6 个代表加 2 个探索选取，固定步数时有 25/80 个名额保留成组变化，全代表为 21/80。同池等费回放两者均为 19 个，4 加 4 为 24 个。八槽方案合并去重后，新池 33 个起点中，17 个在两套独立初速下到 1 ps 末段仍复现同组变化，其中 15 个保持大幅位移。各方案均未通过四项集合精度联合检查。下一轮只改碰撞前的转角缩幅规则。一页结论（工作区文件） · 逐层损失（工作区文件） · 拒绝记录（工作区文件） · 逐次成本（工作区文件） · 复核名单（工作区文件） · 过程与复算（工作区文件）
+**2026 年 12 月 29 日，B2 已完成两轮开发实验和显式水复验。** 首轮[17 个起点](../molecular_dynamics/database/frontier/b2/v1/results/2026-12-29_B2_001/review.csv)中，15 个在两次独立补水后到 1 ps 末段仍保留指定变化。与两轮隐式溶剂结果逐对求交，得到[12 个可复核起点](../molecular_dynamics/database/frontier/b2/v2/results/2026-12-29_B2_002/supported.csv)，其中 11 个均保持大幅位移。共同保留的变化都是原有接触打开，未确认第二稳态。这批结构仅供后续复核，不能用于占比、跃迁时间或力标签。[结论和完整名单](../molecular_dynamics/database/frontier/b2/README.md) · [水中复验](../molecular_dynamics/database/frontier/b2/v2/water/README.md)
 
-**原定方案。** 现有主链提案（工作区文件）在最大位移超过 0.30 nm 时收缩，闭环投影（工作区文件）用于保留二硫键几何。这个尺度适合作为局部对照。并排保留三种新选择。
+五个开发域各两个种子。首轮[两池 1,280 个候选](../molecular_dynamics/database/frontier/b2/v1/results/2026-12-29_B2_001/proposals.parquet)共用 265 条短跑。第二轮只改碰撞后的转角幅度。640 个提案的几何合格数由 314 增至 571。6 个代表加 2 个探索，每域每种子 20 秒，固定组有 10 个大幅起点通过两次复验，缩幅组有 9 个，跑满配额均为 11 个。两套参考下均无方案同时通过四项集合精度检查。保留固定方案，暂停沿缩幅方向扩量。[逐层损失](../molecular_dynamics/database/frontier/b2/v2/results/2026-12-29_B2_002/funnel.csv) · [等费比较](../molecular_dynamics/database/frontier/b2/v2/results/2026-12-29_B2_002/comparison.csv) · [提案](../molecular_dynamics/database/frontier/b2/v2/results/2026-12-29_B2_002/proposals.parquet) · [拒绝记录](../molecular_dynamics/database/frontier/b2/v2/results/2026-12-29_B2_002/rejections.csv) · [过程](../molecular_dynamics/database/frontier/b2/v2/LOG.md) · [复算](../molecular_dynamics/database/frontier/b2/v2/METHODS.md)
+
+**原定方案。** 现有[主链提案](../molecular_dynamics/database/frontier/internal/TORSIONS.md)在最大位移超过 0.30 nm 时收缩，[闭环投影](../molecular_dynamics/database/frontier/internal/CLOSURE.md)用于保留二硫键几何。这个尺度适合作为局部对照。并排保留三种新选择。
 
 1. **机器人运动学。** 把稳定片段作为刚体，按铰链轴转动，用逆运动学闭合环区，随后补侧链与溶剂。允许整体大幅开合，限制局部键长、手性和穿链。
-2. **弹性与接触拓扑。** 沿低频集体模态分段走，每段重新估计约束。主动提出成组旧接触断开、新接触形成的候选。对比只跨单个 0.8 nm 阈值的接触定向提案（工作区文件），核验是否只是阈值抖动。
+2. **弹性与接触拓扑。** 沿低频集体模态分段走，每段重新估计约束。主动提出成组旧接触断开、新接触形成的候选。对比只跨单个 0.8 nm 阈值的[接触定向提案](../molecular_dynamics/database/frontier/internal/crossing.py)，核验是否只是阈值抖动。
 3. **多尺度生成。** 对域间姿态、局部环和侧链分别采样，再恢复全原子。保留一支全随机或纯几何提案，测生成先验遗漏了哪些状态。
 
 首轮固定 64 个原始候选和 4/8 个物理校正名额，再做同总成本比较。对 8 个名额，比较全部按代表性选、全部按缺口选、6 个代表加 2 个探索、4 个代表加 4 个探索。对探索槽只奖励短跑后仍存留的变化，不能用入选比例估计占比。逐层报告生成、筛选、准备、短程模拟后分别丢失多少状态。若原池缺 B，改生成。若筛后丢 B，改筛选。若补水或松弛后消失，查物理失配。不要仅为降低能量把大幅开合全部筛掉。

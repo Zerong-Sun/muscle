@@ -1,0 +1,690 @@
+{
+  "branches": [
+    {
+      "domain": "1e8rA00",
+      "pool": "paired",
+      "seed": 22001,
+      "id": 22,
+      "policies": [
+        "fixed/8E",
+        "fixed/6R2E",
+        "fixed/4R4E",
+        "fixed/3R1E",
+        "scaled/6R2E",
+        "scaled/4R4E",
+        "scaled/3R1E"
+      ]
+    },
+    {
+      "domain": "1e8rA00",
+      "pool": "paired",
+      "seed": 22001,
+      "id": 26,
+      "policies": [
+        "fixed/8R",
+        "fixed/6R2E",
+        "fixed/4R4E",
+        "fixed/4R",
+        "fixed/3R1E",
+        "scaled/8R",
+        "scaled/6R2E",
+        "scaled/4R4E",
+        "scaled/4R",
+        "scaled/3R1E"
+      ]
+    },
+    {
+      "domain": "1e8rA00",
+      "pool": "paired",
+      "seed": 22001,
+      "id": 34,
+      "policies": [
+        "fixed/8E",
+        "scaled/8E"
+      ]
+    },
+    {
+      "domain": "1e8rA00",
+      "pool": "paired",
+      "seed": 22001,
+      "id": 37,
+      "policies": [
+        "fixed/8E",
+        "fixed/4R4E"
+      ]
+    },
+    {
+      "domain": "1e8rA00",
+      "pool": "paired",
+      "seed": 22001,
+      "id": 39,
+      "policies": [
+        "fixed/8R",
+        "fixed/6R2E",
+        "fixed/4R4E",
+        "scaled/8R",
+        "scaled/6R2E",
+        "scaled/4R4E"
+      ]
+    },
+    {
+      "domain": "1e8rA00",
+      "pool": "paired",
+      "seed": 22001,
+      "id": 41,
+      "policies": [
+        "fixed/8E",
+        "scaled/8E"
+      ]
+    },
+    {
+      "domain": "1e8rA00",
+      "pool": "paired",
+      "seed": 22001,
+      "id": 47,
+      "policies": [
+        "fixed/8R",
+        "fixed/6R2E",
+        "fixed/4R4E",
+        "fixed/4R",
+        "fixed/3R1E",
+        "scaled/8R",
+        "scaled/6R2E",
+        "scaled/4R4E",
+        "scaled/4R",
+        "scaled/3R1E"
+      ]
+    },
+    {
+      "domain": "1e8rA00",
+      "pool": "paired",
+      "seed": 22001,
+      "id": 63,
+      "policies": [
+        "fixed/8E",
+        "scaled/8E"
+      ]
+    },
+    {
+      "domain": "1e8rA00",
+      "pool": "paired",
+      "seed": 22002,
+      "id": 20,
+      "policies": [
+        "fixed/8E",
+        "fixed/6R2E",
+        "fixed/4R4E",
+        "scaled/8E",
+        "scaled/6R2E",
+        "scaled/4R4E"
+      ]
+    },
+    {
+      "domain": "1e8rA00",
+      "pool": "paired",
+      "seed": 22002,
+      "id": 26,
+      "policies": [
+        "fixed/8R",
+        "fixed/8E",
+        "fixed/6R2E",
+        "fixed/4R4E",
+        "fixed/4R",
+        "fixed/3R1E",
+        "scaled/8R",
+        "scaled/8E",
+        "scaled/6R2E",
+        "scaled/4R4E",
+        "scaled/4R",
+        "scaled/3R1E"
+      ]
+    },
+    {
+      "domain": "1e8rA00",
+      "pool": "paired",
+      "seed": 22002,
+      "id": 58,
+      "policies": [
+        "fixed/8R",
+        "fixed/8E",
+        "fixed/6R2E",
+        "fixed/4R4E",
+        "scaled/8E",
+        "scaled/6R2E",
+        "scaled/4R4E"
+      ]
+    },
+    {
+      "domain": "1gcyA02",
+      "pool": "paired",
+      "seed": 22001,
+      "id": 25,
+      "policies": [
+        "fixed/8R",
+        "fixed/6R2E",
+        "fixed/4R4E",
+        "fixed/4R"
+      ]
+    },
+    {
+      "domain": "1gcyA02",
+      "pool": "paired",
+      "seed": 22001,
+      "id": 30,
+      "policies": [
+        "fixed/8R",
+        "fixed/6R2E",
+        "fixed/4R4E",
+        "fixed/4R",
+        "fixed/3R1E"
+      ]
+    },
+    {
+      "domain": "1gcyA02",
+      "pool": "paired",
+      "seed": 22001,
+      "id": 34,
+      "policies": [
+        "fixed/6R2E",
+        "fixed/4R4E",
+        "fixed/3R1E"
+      ]
+    },
+    {
+      "domain": "1gcyA02",
+      "pool": "paired",
+      "seed": 22001,
+      "id": 43,
+      "policies": [
+        "fixed/8E",
+        "scaled/8R",
+        "scaled/8E",
+        "scaled/6R2E",
+        "scaled/4R4E",
+        "scaled/4R",
+        "scaled/3R1E"
+      ]
+    },
+    {
+      "domain": "1gcyA02",
+      "pool": "paired",
+      "seed": 22001,
+      "id": 55,
+      "policies": [
+        "scaled/8E"
+      ]
+    },
+    {
+      "domain": "1gcyA02",
+      "pool": "paired",
+      "seed": 22001,
+      "id": 56,
+      "policies": [
+        "scaled/8R",
+        "scaled/6R2E",
+        "scaled/4R4E",
+        "scaled/4R"
+      ]
+    },
+    {
+      "domain": "1gcyA02",
+      "pool": "paired",
+      "seed": 22002,
+      "id": 16,
+      "policies": [
+        "fixed/3R1E"
+      ]
+    },
+    {
+      "domain": "1gcyA02",
+      "pool": "paired",
+      "seed": 22002,
+      "id": 26,
+      "policies": [
+        "fixed/8E",
+        "scaled/8E",
+        "scaled/6R2E",
+        "scaled/4R4E"
+      ]
+    },
+    {
+      "domain": "1gcyA02",
+      "pool": "paired",
+      "seed": 22002,
+      "id": 27,
+      "policies": [
+        "fixed/8R"
+      ]
+    },
+    {
+      "domain": "1gcyA02",
+      "pool": "paired",
+      "seed": 22002,
+      "id": 28,
+      "policies": [
+        "fixed/8R",
+        "fixed/6R2E",
+        "fixed/4R4E",
+        "fixed/4R",
+        "fixed/3R1E"
+      ]
+    },
+    {
+      "domain": "1gcyA02",
+      "pool": "paired",
+      "seed": 22002,
+      "id": 41,
+      "policies": [
+        "scaled/8R",
+        "scaled/6R2E",
+        "scaled/4R4E",
+        "scaled/4R",
+        "scaled/3R1E"
+      ]
+    },
+    {
+      "domain": "1gcyA02",
+      "pool": "paired",
+      "seed": 22002,
+      "id": 50,
+      "policies": [
+        "scaled/8R",
+        "scaled/8E",
+        "scaled/6R2E",
+        "scaled/4R4E",
+        "scaled/4R",
+        "scaled/3R1E"
+      ]
+    },
+    {
+      "domain": "1gcyA02",
+      "pool": "paired",
+      "seed": 22002,
+      "id": 53,
+      "policies": [
+        "fixed/8R",
+        "fixed/8E",
+        "fixed/6R2E",
+        "fixed/4R4E"
+      ]
+    },
+    {
+      "domain": "1gcyA02",
+      "pool": "paired",
+      "seed": 22002,
+      "id": 55,
+      "policies": [
+        "scaled/8R",
+        "scaled/8E",
+        "scaled/6R2E",
+        "scaled/4R4E",
+        "scaled/4R"
+      ]
+    },
+    {
+      "domain": "1gcyA02",
+      "pool": "paired",
+      "seed": 22002,
+      "id": 63,
+      "policies": [
+        "fixed/8E",
+        "fixed/6R2E",
+        "fixed/4R4E"
+      ]
+    },
+    {
+      "domain": "1ha8A00",
+      "pool": "paired",
+      "seed": 22001,
+      "id": 21,
+      "policies": [
+        "fixed/8R",
+        "fixed/8E",
+        "fixed/6R2E",
+        "fixed/4R4E",
+        "fixed/4R",
+        "fixed/3R1E",
+        "scaled/8R",
+        "scaled/8E",
+        "scaled/6R2E",
+        "scaled/4R4E",
+        "scaled/3R1E"
+      ]
+    },
+    {
+      "domain": "1ha8A00",
+      "pool": "paired",
+      "seed": 22001,
+      "id": 47,
+      "policies": [
+        "fixed/8E",
+        "fixed/6R2E",
+        "fixed/4R4E",
+        "scaled/8R",
+        "scaled/8E",
+        "scaled/6R2E",
+        "scaled/4R4E"
+      ]
+    },
+    {
+      "domain": "1ha8A00",
+      "pool": "paired",
+      "seed": 22002,
+      "id": 43,
+      "policies": [
+        "fixed/8R",
+        "fixed/6R2E",
+        "fixed/4R4E",
+        "fixed/4R",
+        "fixed/3R1E"
+      ]
+    },
+    {
+      "domain": "1ha8A00",
+      "pool": "paired",
+      "seed": 22002,
+      "id": 49,
+      "policies": [
+        "scaled/8E",
+        "scaled/6R2E",
+        "scaled/4R4E"
+      ]
+    },
+    {
+      "domain": "1ha8A00",
+      "pool": "paired",
+      "seed": 22002,
+      "id": 50,
+      "policies": [
+        "fixed/8R",
+        "fixed/8E",
+        "fixed/6R2E",
+        "fixed/4R4E",
+        "fixed/4R",
+        "fixed/3R1E",
+        "scaled/8R",
+        "scaled/8E",
+        "scaled/6R2E",
+        "scaled/4R4E",
+        "scaled/4R",
+        "scaled/3R1E"
+      ]
+    },
+    {
+      "domain": "1ha8A00",
+      "pool": "paired",
+      "seed": 22002,
+      "id": 61,
+      "policies": [
+        "scaled/8E"
+      ]
+    },
+    {
+      "domain": "1kloA01",
+      "pool": "paired",
+      "seed": 22001,
+      "id": 25,
+      "policies": [
+        "fixed/8R",
+        "fixed/8E",
+        "fixed/6R2E",
+        "fixed/4R4E",
+        "fixed/3R1E",
+        "scaled/8R",
+        "scaled/8E",
+        "scaled/6R2E",
+        "scaled/4R4E",
+        "scaled/3R1E"
+      ]
+    },
+    {
+      "domain": "1kloA01",
+      "pool": "paired",
+      "seed": 22001,
+      "id": 31,
+      "policies": [
+        "fixed/8R",
+        "fixed/8E",
+        "fixed/6R2E",
+        "fixed/4R4E",
+        "scaled/8R",
+        "scaled/8E",
+        "scaled/6R2E",
+        "scaled/4R4E"
+      ]
+    },
+    {
+      "domain": "1kloA01",
+      "pool": "paired",
+      "seed": 22001,
+      "id": 35,
+      "policies": [
+        "fixed/4R"
+      ]
+    },
+    {
+      "domain": "1kloA01",
+      "pool": "paired",
+      "seed": 22001,
+      "id": 49,
+      "policies": [
+        "scaled/8E",
+        "scaled/4R4E"
+      ]
+    },
+    {
+      "domain": "1kloA01",
+      "pool": "paired",
+      "seed": 22001,
+      "id": 53,
+      "policies": [
+        "fixed/8E",
+        "fixed/6R2E",
+        "fixed/4R4E"
+      ]
+    },
+    {
+      "domain": "1kloA01",
+      "pool": "paired",
+      "seed": 22001,
+      "id": 59,
+      "policies": [
+        "fixed/8R",
+        "fixed/8E",
+        "fixed/6R2E",
+        "fixed/4R4E",
+        "fixed/4R",
+        "fixed/3R1E",
+        "scaled/8R",
+        "scaled/6R2E",
+        "scaled/4R4E",
+        "scaled/4R",
+        "scaled/3R1E"
+      ]
+    },
+    {
+      "domain": "1kloA01",
+      "pool": "paired",
+      "seed": 22002,
+      "id": 35,
+      "policies": [
+        "scaled/8E"
+      ]
+    },
+    {
+      "domain": "1kloA01",
+      "pool": "paired",
+      "seed": 22002,
+      "id": 43,
+      "policies": [
+        "fixed/8R",
+        "fixed/8E",
+        "fixed/6R2E",
+        "fixed/4R4E",
+        "scaled/8R",
+        "scaled/8E",
+        "scaled/6R2E",
+        "scaled/4R4E"
+      ]
+    },
+    {
+      "domain": "1kloA01",
+      "pool": "paired",
+      "seed": 22002,
+      "id": 49,
+      "policies": [
+        "scaled/8R",
+        "scaled/8E",
+        "scaled/6R2E",
+        "scaled/4R4E",
+        "scaled/4R",
+        "scaled/3R1E"
+      ]
+    },
+    {
+      "domain": "1kloA01",
+      "pool": "paired",
+      "seed": 22002,
+      "id": 53,
+      "policies": [
+        "fixed/8R",
+        "fixed/8E",
+        "fixed/6R2E",
+        "fixed/4R4E"
+      ]
+    },
+    {
+      "domain": "1kloA01",
+      "pool": "paired",
+      "seed": 22002,
+      "id": 55,
+      "policies": [
+        "fixed/8E",
+        "fixed/4R4E",
+        "scaled/8E",
+        "scaled/4R4E"
+      ]
+    },
+    {
+      "domain": "1kloA01",
+      "pool": "paired",
+      "seed": 22002,
+      "id": 56,
+      "policies": [
+        "fixed/8E",
+        "fixed/4R4E"
+      ]
+    },
+    {
+      "domain": "1kwgA03",
+      "pool": "paired",
+      "seed": 22001,
+      "id": 22,
+      "policies": [
+        "scaled/8E"
+      ]
+    },
+    {
+      "domain": "1kwgA03",
+      "pool": "paired",
+      "seed": 22001,
+      "id": 33,
+      "policies": [
+        "fixed/8R",
+        "fixed/8E",
+        "fixed/6R2E",
+        "fixed/4R4E",
+        "fixed/4R",
+        "fixed/3R1E",
+        "scaled/8E",
+        "scaled/6R2E",
+        "scaled/4R4E"
+      ]
+    },
+    {
+      "domain": "1kwgA03",
+      "pool": "paired",
+      "seed": 22001,
+      "id": 39,
+      "policies": [
+        "scaled/8R",
+        "scaled/6R2E",
+        "scaled/4R4E",
+        "scaled/4R",
+        "scaled/3R1E"
+      ]
+    },
+    {
+      "domain": "1kwgA03",
+      "pool": "paired",
+      "seed": 22001,
+      "id": 47,
+      "policies": [
+        "scaled/8R",
+        "scaled/8E",
+        "scaled/6R2E",
+        "scaled/4R4E",
+        "scaled/4R",
+        "scaled/3R1E"
+      ]
+    },
+    {
+      "domain": "1kwgA03",
+      "pool": "paired",
+      "seed": 22002,
+      "id": 23,
+      "policies": [
+        "fixed/8R",
+        "fixed/8E",
+        "fixed/6R2E",
+        "fixed/4R4E",
+        "fixed/4R",
+        "fixed/3R1E",
+        "scaled/8E",
+        "scaled/6R2E",
+        "scaled/4R4E"
+      ]
+    },
+    {
+      "domain": "1kwgA03",
+      "pool": "paired",
+      "seed": 22002,
+      "id": 34,
+      "policies": [
+        "fixed/8R",
+        "fixed/8E",
+        "fixed/6R2E",
+        "fixed/4R4E",
+        "fixed/4R",
+        "fixed/3R1E",
+        "scaled/8E",
+        "scaled/6R2E",
+        "scaled/4R4E",
+        "scaled/3R1E"
+      ]
+    },
+    {
+      "domain": "1kwgA03",
+      "pool": "paired",
+      "seed": 22002,
+      "id": 45,
+      "policies": [
+        "scaled/8R",
+        "scaled/8E",
+        "scaled/4R4E"
+      ]
+    }
+  ],
+  "replicas": 2,
+  "steps": 500,
+  "stride": 20,
+  "dt_ps": 0.002,
+  "source": "372560bda4b7dd0f997ad46ebb2819a3fa6e45ae3eedcd1a4c0e1219d4f3a75e",
+  "windows": [
+    100,
+    200,
+    500
+  ],
+  "gate": "Same buffered group on original path and last three samples of both launches",
+  "version": "8.6.1"
+}

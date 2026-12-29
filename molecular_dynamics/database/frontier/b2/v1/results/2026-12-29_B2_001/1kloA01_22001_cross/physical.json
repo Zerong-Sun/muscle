@@ -1,0 +1,34 @@
+{
+  "setup_s": 0.838446875102818,
+  "total_s": 8.263867708155885,
+  "cpu_s": 0.5995699999999999,
+  "properties": {
+    "DeviceIndex": "0",
+    "DeviceName": "Apple M2 Pro",
+    "OpenCLPlatformIndex": "0",
+    "OpenCLPlatformName": "Apple",
+    "Precision": "single",
+    "UseCpuPme": "false",
+    "DisablePmeStream": "false"
+  },
+  "version": "8.6.1",
+  "numpy": "2.5.5",
+  "kind": "single OpenCL context, sorted id",
+  "stream_seed": 2200102,
+  "ids": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    12,
+    16,
+    21,
+    31,
+    33,
+    39,
+    47,
+    51,
+    61
+  ]
+}

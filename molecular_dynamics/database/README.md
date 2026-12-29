@@ -8,6 +8,8 @@
 
 [B1 慢变量与状态边界](frontier/b1/README.md)复核 225 条轨迹，45 个条件均保留连续坐标。[实验过程与复算](frontier/b1/v2/RECORD.md)
 
+[B2 协同开合与显式水复验](frontier/b2/README.md)保留 [12 个结构起点](frontier/b2/v2/results/2026-12-29_B2_002/supported.csv)。两轮模拟和显式水复验均观察到同组接触打开，尚未确认第二稳态。
+
 本次对[既有 GPU 数据](../gpu/diagnosis/PRECISION.md)重新分析，并在 OpenMM Reference 上用九帧归档坐标做了静电与坐标量化试验。关键发现是同一套粒子网格 Ewald（PME）参数会掩盖共同误差，低精度坐标还可能让力标签失配。另在 M2 Pro 上新增 36 次正式 GPU 短测和 3 次预热，未新增长轨迹。下文的外部倍数均为原作者报告，不能移作本项目收益。
 
 [1 已证实的优势](#evidence) · [2 同行对标](#frontier) · [3 数学与实测](#math) · [4 数据质量](#labels) · [5 建库与成本](#scale) · [6 实验顺序](#plan) · [7 复核与来源](#sources)

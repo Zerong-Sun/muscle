@@ -1,0 +1,43 @@
+{
+  "name": "2026-12-29_B2_002",
+  "split": "development",
+  "source": "2026-12-29_B2_001",
+  "source_pool": "mixed",
+  "arms": [
+    "fixed",
+    "scaled"
+  ],
+  "shrink_only": [
+    "hinge",
+    "modal",
+    "multiscale",
+    "random"
+  ],
+  "amplitudes": [
+    0.85,
+    0.7,
+    0.55,
+    0.4,
+    0.25
+  ],
+  "preparation": "same implicit solvent and relaxation as B2 v1",
+  "primary_policy": "6R2E",
+  "main_budget_s": 20,
+  "other_budgets_s": [
+    10,
+    15,
+    25,
+    30,
+    45,
+    60
+  ],
+  "primary": "Unique placed starts keeping the same group and large displacement in the original and both 1 ps checks within the total time cap per domain and seed",
+  "decision": "Adopt only if primary improves with positive lower endpoint of the paired family bootstrap, without loss of qualifying families. Otherwise retain fixed and separate local support from state discovery.",
+  "replicas": 2,
+  "restart_steps": 500,
+  "stride": 20,
+  "dt_ps": 0.002,
+  "bootstrap_seed": 43102,
+  "bootstrap_repeats": 10000,
+  "exclusions": "No hidden endpoints, weights, force labels or transition clocks. No cross-family generalization claim."
+}

@@ -1,0 +1,644 @@
+{
+  "selected": [
+    {
+      "policy": "8R",
+      "id": 31,
+      "rank": 1,
+      "role": "R",
+      "steps": 100,
+      "arm": "fixed"
+    },
+    {
+      "policy": "8R",
+      "id": 59,
+      "rank": 2,
+      "role": "R",
+      "steps": 100,
+      "arm": "fixed"
+    },
+    {
+      "policy": "8R",
+      "id": 3,
+      "rank": 3,
+      "role": "R",
+      "steps": 100,
+      "arm": "fixed"
+    },
+    {
+      "policy": "8R",
+      "id": 35,
+      "rank": 4,
+      "role": "R",
+      "steps": 100,
+      "arm": "fixed"
+    },
+    {
+      "policy": "8R",
+      "id": 25,
+      "rank": 5,
+      "role": "R",
+      "steps": 100,
+      "arm": "fixed"
+    },
+    {
+      "policy": "8R",
+      "id": 22,
+      "rank": 6,
+      "role": "R",
+      "steps": 100,
+      "arm": "fixed"
+    },
+    {
+      "policy": "8R",
+      "id": 28,
+      "rank": 7,
+      "role": "R",
+      "steps": 100,
+      "arm": "fixed"
+    },
+    {
+      "policy": "8R",
+      "id": 6,
+      "rank": 8,
+      "role": "R",
+      "steps": 100,
+      "arm": "fixed"
+    },
+    {
+      "policy": "8E",
+      "id": 25,
+      "rank": 1,
+      "role": "E",
+      "steps": 100,
+      "arm": "fixed"
+    },
+    {
+      "policy": "8E",
+      "id": 31,
+      "rank": 2,
+      "role": "E",
+      "steps": 100,
+      "arm": "fixed"
+    },
+    {
+      "policy": "8E",
+      "id": 35,
+      "rank": 3,
+      "role": "E",
+      "steps": 100,
+      "arm": "fixed"
+    },
+    {
+      "policy": "8E",
+      "id": 53,
+      "rank": 4,
+      "role": "E",
+      "steps": 100,
+      "arm": "fixed"
+    },
+    {
+      "policy": "8E",
+      "id": 22,
+      "rank": 5,
+      "role": "E",
+      "steps": 100,
+      "arm": "fixed"
+    },
+    {
+      "policy": "8E",
+      "id": 28,
+      "rank": 6,
+      "role": "E",
+      "steps": 100,
+      "arm": "fixed"
+    },
+    {
+      "policy": "8E",
+      "id": 59,
+      "rank": 7,
+      "role": "E",
+      "steps": 100,
+      "arm": "fixed"
+    },
+    {
+      "policy": "8E",
+      "id": 61,
+      "rank": 8,
+      "role": "E",
+      "steps": 100,
+      "arm": "fixed"
+    },
+    {
+      "policy": "6R2E",
+      "id": 31,
+      "rank": 1,
+      "role": "R",
+      "steps": 100,
+      "arm": "fixed"
+    },
+    {
+      "policy": "6R2E",
+      "id": 59,
+      "rank": 2,
+      "role": "R",
+      "steps": 100,
+      "arm": "fixed"
+    },
+    {
+      "policy": "6R2E",
+      "id": 3,
+      "rank": 3,
+      "role": "R",
+      "steps": 100,
+      "arm": "fixed"
+    },
+    {
+      "policy": "6R2E",
+      "id": 35,
+      "rank": 4,
+      "role": "R",
+      "steps": 100,
+      "arm": "fixed"
+    },
+    {
+      "policy": "6R2E",
+      "id": 25,
+      "rank": 5,
+      "role": "R",
+      "steps": 100,
+      "arm": "fixed"
+    },
+    {
+      "policy": "6R2E",
+      "id": 22,
+      "rank": 6,
+      "role": "R",
+      "steps": 100,
+      "arm": "fixed"
+    },
+    {
+      "policy": "6R2E",
+      "id": 53,
+      "rank": 7,
+      "role": "E",
+      "steps": 100,
+      "arm": "fixed"
+    },
+    {
+      "policy": "6R2E",
+      "id": 28,
+      "rank": 8,
+      "role": "E",
+      "steps": 100,
+      "arm": "fixed"
+    },
+    {
+      "policy": "4R4E",
+      "id": 31,
+      "rank": 1,
+      "role": "R",
+      "steps": 100,
+      "arm": "fixed"
+    },
+    {
+      "policy": "4R4E",
+      "id": 59,
+      "rank": 2,
+      "role": "R",
+      "steps": 100,
+      "arm": "fixed"
+    },
+    {
+      "policy": "4R4E",
+      "id": 3,
+      "rank": 3,
+      "role": "R",
+      "steps": 100,
+      "arm": "fixed"
+    },
+    {
+      "policy": "4R4E",
+      "id": 35,
+      "rank": 4,
+      "role": "R",
+      "steps": 100,
+      "arm": "fixed"
+    },
+    {
+      "policy": "4R4E",
+      "id": 25,
+      "rank": 5,
+      "role": "E",
+      "steps": 100,
+      "arm": "fixed"
+    },
+    {
+      "policy": "4R4E",
+      "id": 53,
+      "rank": 6,
+      "role": "E",
+      "steps": 100,
+      "arm": "fixed"
+    },
+    {
+      "policy": "4R4E",
+      "id": 22,
+      "rank": 7,
+      "role": "E",
+      "steps": 100,
+      "arm": "fixed"
+    },
+    {
+      "policy": "4R4E",
+      "id": 28,
+      "rank": 8,
+      "role": "E",
+      "steps": 100,
+      "arm": "fixed"
+    },
+    {
+      "policy": "4R",
+      "id": 31,
+      "rank": 1,
+      "role": "R",
+      "steps": 200,
+      "arm": "fixed"
+    },
+    {
+      "policy": "4R",
+      "id": 59,
+      "rank": 2,
+      "role": "R",
+      "steps": 200,
+      "arm": "fixed"
+    },
+    {
+      "policy": "4R",
+      "id": 3,
+      "rank": 3,
+      "role": "R",
+      "steps": 200,
+      "arm": "fixed"
+    },
+    {
+      "policy": "4R",
+      "id": 35,
+      "rank": 4,
+      "role": "R",
+      "steps": 200,
+      "arm": "fixed"
+    },
+    {
+      "policy": "3R1E",
+      "id": 31,
+      "rank": 1,
+      "role": "R",
+      "steps": 200,
+      "arm": "fixed"
+    },
+    {
+      "policy": "3R1E",
+      "id": 59,
+      "rank": 2,
+      "role": "R",
+      "steps": 200,
+      "arm": "fixed"
+    },
+    {
+      "policy": "3R1E",
+      "id": 3,
+      "rank": 3,
+      "role": "R",
+      "steps": 200,
+      "arm": "fixed"
+    },
+    {
+      "policy": "3R1E",
+      "id": 25,
+      "rank": 4,
+      "role": "E",
+      "steps": 200,
+      "arm": "fixed"
+    },
+    {
+      "policy": "8R",
+      "id": 44,
+      "rank": 1,
+      "role": "R",
+      "steps": 100,
+      "arm": "scaled"
+    },
+    {
+      "policy": "8R",
+      "id": 59,
+      "rank": 2,
+      "role": "R",
+      "steps": 100,
+      "arm": "scaled"
+    },
+    {
+      "policy": "8R",
+      "id": 36,
+      "rank": 3,
+      "role": "R",
+      "steps": 100,
+      "arm": "scaled"
+    },
+    {
+      "policy": "8R",
+      "id": 3,
+      "rank": 4,
+      "role": "R",
+      "steps": 100,
+      "arm": "scaled"
+    },
+    {
+      "policy": "8R",
+      "id": 22,
+      "rank": 5,
+      "role": "R",
+      "steps": 100,
+      "arm": "scaled"
+    },
+    {
+      "policy": "8R",
+      "id": 31,
+      "rank": 6,
+      "role": "R",
+      "steps": 100,
+      "arm": "scaled"
+    },
+    {
+      "policy": "8R",
+      "id": 35,
+      "rank": 7,
+      "role": "R",
+      "steps": 100,
+      "arm": "scaled"
+    },
+    {
+      "policy": "8R",
+      "id": 25,
+      "rank": 8,
+      "role": "R",
+      "steps": 100,
+      "arm": "scaled"
+    },
+    {
+      "policy": "8E",
+      "id": 25,
+      "rank": 1,
+      "role": "E",
+      "steps": 100,
+      "arm": "scaled"
+    },
+    {
+      "policy": "8E",
+      "id": 31,
+      "rank": 2,
+      "role": "E",
+      "steps": 100,
+      "arm": "scaled"
+    },
+    {
+      "policy": "8E",
+      "id": 35,
+      "rank": 3,
+      "role": "E",
+      "steps": 100,
+      "arm": "scaled"
+    },
+    {
+      "policy": "8E",
+      "id": 44,
+      "rank": 4,
+      "role": "E",
+      "steps": 100,
+      "arm": "scaled"
+    },
+    {
+      "policy": "8E",
+      "id": 36,
+      "rank": 5,
+      "role": "E",
+      "steps": 100,
+      "arm": "scaled"
+    },
+    {
+      "policy": "8E",
+      "id": 49,
+      "rank": 6,
+      "role": "E",
+      "steps": 100,
+      "arm": "scaled"
+    },
+    {
+      "policy": "8E",
+      "id": 51,
+      "rank": 7,
+      "role": "E",
+      "steps": 100,
+      "arm": "scaled"
+    },
+    {
+      "policy": "8E",
+      "id": 24,
+      "rank": 8,
+      "role": "E",
+      "steps": 100,
+      "arm": "scaled"
+    },
+    {
+      "policy": "6R2E",
+      "id": 44,
+      "rank": 1,
+      "role": "R",
+      "steps": 100,
+      "arm": "scaled"
+    },
+    {
+      "policy": "6R2E",
+      "id": 59,
+      "rank": 2,
+      "role": "R",
+      "steps": 100,
+      "arm": "scaled"
+    },
+    {
+      "policy": "6R2E",
+      "id": 36,
+      "rank": 3,
+      "role": "R",
+      "steps": 100,
+      "arm": "scaled"
+    },
+    {
+      "policy": "6R2E",
+      "id": 3,
+      "rank": 4,
+      "role": "R",
+      "steps": 100,
+      "arm": "scaled"
+    },
+    {
+      "policy": "6R2E",
+      "id": 22,
+      "rank": 5,
+      "role": "R",
+      "steps": 100,
+      "arm": "scaled"
+    },
+    {
+      "policy": "6R2E",
+      "id": 31,
+      "rank": 6,
+      "role": "R",
+      "steps": 100,
+      "arm": "scaled"
+    },
+    {
+      "policy": "6R2E",
+      "id": 25,
+      "rank": 7,
+      "role": "E",
+      "steps": 100,
+      "arm": "scaled"
+    },
+    {
+      "policy": "6R2E",
+      "id": 35,
+      "rank": 8,
+      "role": "E",
+      "steps": 100,
+      "arm": "scaled"
+    },
+    {
+      "policy": "4R4E",
+      "id": 44,
+      "rank": 1,
+      "role": "R",
+      "steps": 100,
+      "arm": "scaled"
+    },
+    {
+      "policy": "4R4E",
+      "id": 59,
+      "rank": 2,
+      "role": "R",
+      "steps": 100,
+      "arm": "scaled"
+    },
+    {
+      "policy": "4R4E",
+      "id": 36,
+      "rank": 3,
+      "role": "R",
+      "steps": 100,
+      "arm": "scaled"
+    },
+    {
+      "policy": "4R4E",
+      "id": 3,
+      "rank": 4,
+      "role": "R",
+      "steps": 100,
+      "arm": "scaled"
+    },
+    {
+      "policy": "4R4E",
+      "id": 25,
+      "rank": 5,
+      "role": "E",
+      "steps": 100,
+      "arm": "scaled"
+    },
+    {
+      "policy": "4R4E",
+      "id": 31,
+      "rank": 6,
+      "role": "E",
+      "steps": 100,
+      "arm": "scaled"
+    },
+    {
+      "policy": "4R4E",
+      "id": 35,
+      "rank": 7,
+      "role": "E",
+      "steps": 100,
+      "arm": "scaled"
+    },
+    {
+      "policy": "4R4E",
+      "id": 49,
+      "rank": 8,
+      "role": "E",
+      "steps": 100,
+      "arm": "scaled"
+    },
+    {
+      "policy": "4R",
+      "id": 44,
+      "rank": 1,
+      "role": "R",
+      "steps": 200,
+      "arm": "scaled"
+    },
+    {
+      "policy": "4R",
+      "id": 59,
+      "rank": 2,
+      "role": "R",
+      "steps": 200,
+      "arm": "scaled"
+    },
+    {
+      "policy": "4R",
+      "id": 36,
+      "rank": 3,
+      "role": "R",
+      "steps": 200,
+      "arm": "scaled"
+    },
+    {
+      "policy": "4R",
+      "id": 3,
+      "rank": 4,
+      "role": "R",
+      "steps": 200,
+      "arm": "scaled"
+    },
+    {
+      "policy": "3R1E",
+      "id": 44,
+      "rank": 1,
+      "role": "R",
+      "steps": 200,
+      "arm": "scaled"
+    },
+    {
+      "policy": "3R1E",
+      "id": 59,
+      "rank": 2,
+      "role": "R",
+      "steps": 200,
+      "arm": "scaled"
+    },
+    {
+      "policy": "3R1E",
+      "id": 36,
+      "rank": 3,
+      "role": "R",
+      "steps": 200,
+      "arm": "scaled"
+    },
+    {
+      "policy": "3R1E",
+      "id": 25,
+      "rank": 4,
+      "role": "E",
+      "steps": 200,
+      "arm": "scaled"
+    }
+  ]
+}
