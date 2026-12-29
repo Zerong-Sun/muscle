@@ -1,0 +1,2 @@
+# Fixed-column PDB records include significant blank fields. Keep the original bytes.
+inputs/*.pdb -text whitespace=-blank-at-eol

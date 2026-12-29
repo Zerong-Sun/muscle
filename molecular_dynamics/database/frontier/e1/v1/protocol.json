@@ -1,0 +1,15 @@
+{
+  "project":"E1", "base":"36ae852f164afec9d1c0d54aa8d03f21d1ec8626",
+  "platform":"OpenCL", "device":"Apple M2 Pro", "precision":"single", "openmm":"8.6.1",
+  "domains":{"1ha8A00":639,"1e8rA00":730,"1kloA01":734,"1gcyA02":797,"1kwgA03":799},
+  "S01":{"rounds":2,"arms":["cold","cache"],"replicas":2,"first_seed":30101,
+         "integrator":"LangevinMiddle","temperature_K":320,"thermal_steps":200,
+         "friction_per_ps":[10,1],"production_steps":200,"stride":40},
+  "S02":{"rounds":3,"arms":["stock","v16","loop"],"replicas":2,"first_seed":31101,
+         "integrator":"Verlet","velocity_K":300,"thermal_steps":100,
+         "production_steps":250,"stride":50},
+  "dt_fs":2,"max_constraint_nm":0.00001,
+  "gates":{"schedule":"all initial, warm and output hashes match cold, distinct streams, lower whole-batch time in every block",
+           "label":"both contact MAEs, RMSF and Rg MAE at or below reference discrepancies (1e-12 tolerance)",
+           "default":"require qualified labels, independent long validation and exclusive paired process costs"}
+}

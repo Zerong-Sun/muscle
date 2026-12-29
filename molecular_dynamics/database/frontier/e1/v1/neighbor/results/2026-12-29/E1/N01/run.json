@@ -1,0 +1,13 @@
+{
+  "python": "3.13.5",
+  "numpy": "2.5.5",
+  "openmm": "8.6.1",
+  "revision": "b399af4725573963b46d6c1083fdcf7a37615857",
+  "platform": "macOS-26.5.2-arm64-arm-64bit-Mach-O",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.6.4.2)",
+  "wall_s": 59.30504149990156,
+  "source_sha256": {
+    "audit.cpp": "15aa6e2cf3742ba28910245c224fe640349156052b4a8edff5bdfb7926c39a3a",
+    "audit.py": "b10f269bfefd757cb4862eb6f0a8b524609052dd8b220d16fe7be351530294a8"
+  }
+}
