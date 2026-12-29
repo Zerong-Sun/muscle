@@ -1,0 +1,13 @@
+{
+  "setup_s": 0.10633737500756979,
+  "total_s": 20.83444904186763,
+  "properties": {
+    "DeviceIndex": "0",
+    "DeviceName": "Apple M2 Pro",
+    "OpenCLPlatformIndex": "0",
+    "OpenCLPlatformName": "Apple",
+    "Precision": "single",
+    "UseCpuPme": "false",
+    "DisablePmeStream": "false"
+  }
+}
