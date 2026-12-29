@@ -1,0 +1,102 @@
+{
+  "radius_nm": 0.03627127719096826,
+  "arm_counts": {
+    "dev": 32,
+    "water0": 288,
+    "water1": 288,
+    "ion0": 288,
+    "ion1": 288,
+    "repeat": 24,
+    "explicit": 96,
+    "base": 96,
+    "solvent": 96,
+    "forcefield": 96
+  },
+  "trajectories": 1592,
+  "frames": 15920,
+  "pairs": 984,
+  "same_start": {
+    "water": {
+      "same_protein_x": 288,
+      "same_protein_v": 288
+    },
+    "ion": {
+      "same_protein_x": 288,
+      "same_protein_v": 288
+    },
+    "repeat": {
+      "same_protein_x": 24,
+      "same_protein_v": 24
+    },
+    "solvent": {
+      "same_protein_x": 96,
+      "same_protein_v": 96
+    },
+    "forcefield": {
+      "same_protein_x": 96,
+      "same_protein_v": 96
+    },
+    "window": {
+      "same_protein_x": 96,
+      "same_protein_v": 96
+    },
+    "protocol_bundle": {
+      "same_protein_x": 0,
+      "same_protein_v": 0
+    }
+  },
+  "repeat_mismatch": 0,
+  "repeat_max_delta_nm": 2.1296396834902254e-07,
+  "max_dx_nm": 0.0,
+  "max_dv_nm_ps": 0.0,
+  "min_abs_margin_nm": 3.3987574753896466e-07,
+  "max_abs_energy_change_kj_mol_atom": {
+    "base": 0.01781592090514927,
+    "dev": 0.0017259175524416376,
+    "explicit": 0.001932970388801173,
+    "forcefield": 0.017816510806788283,
+    "ion0": 0.0020100645299988723,
+    "ion1": 0.002005769284989286,
+    "repeat": 0.0015612664937408368,
+    "solvent": 0.01855117430801654,
+    "water0": 0.0016700793673170183,
+    "water1": 0.0022819865794519003
+  },
+  "phases": {
+    "dev": {
+      "count": 32,
+      "steps": 3200,
+      "wall_s": 27.095961496932432,
+      "cpu_s": 1.8755540000000013
+    },
+    "prepare": {
+      "count": 96,
+      "steps": 12000,
+      "wall_s": 51.47596891387366,
+      "cpu_s": 8.59404899999997
+    },
+    "save": {
+      "count": 1,
+      "steps": 0,
+      "wall_s": 1.4628395419567823,
+      "cpu_s": 0.8783000000000101
+    },
+    "setup": {
+      "count": 6,
+      "steps": 0,
+      "wall_s": 1.2633194187656045,
+      "cpu_s": 1.27705
+    },
+    "shoot": {
+      "count": 1560,
+      "steps": 156000,
+      "wall_s": 629.3712324358057,
+      "cpu_s": 107.7406410000003
+    }
+  },
+  "train": false,
+  "valid_state_clock": false,
+  "physical_time_labels": 0,
+  "predictive_weights": false,
+  "external_validation": false
+}

@@ -1,0 +1,21 @@
+{
+  "sha256": {
+    "blocks.csv": "e088a4702828646ba74239ace108e4f219cba9944ca759adabbe33fd7049bf2f",
+    "decision.json": "c8bc58e36b05270b7ec36bb4807eb7dd8a0ad89402770c4be20b38af59968e57",
+    "environment.csv": "8afe6060de771616e2881b547133f0899f44f67fd2fda192691b0578e4cadd77",
+    "influence.csv": "6885723cf9ea5cf79d91b5db3aa2f4ded1cf239d0cf3e30e913cd17c877d767c",
+    "observables.csv": "0f5ddac9a87a92a2c98d56f058bfe7711d79d8d6853af647d75da1d77e57d078",
+    "paired.csv": "69607f7c3724fb3ebf0b08c528b23e7011b4eeb86b212950464b3b80e9556820"
+  },
+  "code": "b6c9984aabe56d0e2489314aec707e7110afac6d037bac9d934787c1d44372d0",
+  "raw": "bfdd42b853e58b7427a93f8395d9b5c1cea308d859a0ecf49c27370e2951356a",
+  "first": "3b87b3298507196c31e6df3cfb4b230e70e40f3de58c2b4ace15196742f9e3a5",
+  "previous_scorer": "d74717c0cb752ff4b889bb87af44383bf551c99e365ada981323fec01d2e1e3c",
+  "scored": "2026-12-29T23:00:42.826737+08:00",
+  "python": "3.11.5",
+  "numpy": "2.4.6",
+  "wall_s": 5.7605443329084665,
+  "cpu_s": 5.250954,
+  "gpu_count": 0,
+  "failures": []
+}

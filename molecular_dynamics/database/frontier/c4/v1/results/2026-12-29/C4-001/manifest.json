@@ -1,0 +1,25 @@
+{
+  "finished": "2026-12-29T22:12:03.134768+08:00",
+  "wall_s": 16.5793390001636,
+  "cpu_s": 16.201645,
+  "gpu_s": 0,
+  "fee": "unknown",
+  "bytes_before_manifest": 1645159,
+  "sha256": {
+    "calibration.npz": "1771acd5143c8a36ebf8ab5d996fcbb03c15980972f27d1933b57cab49151db9",
+    "costs.csv": "4ee26d7fa73c549756672cc09680177fd94a6f7cdc9fe580f843f3b1d05e86f8",
+    "frozen.json": "567a86cb944b790aeece6df293162b49e8234151ff4a53fb82f45d00a329ce32",
+    "gaps.csv": "9d414642dd1bb9939980bd8d31f08fca25bd1653bc7ab79e81fd9eb3a4c5fe2e",
+    "grid.csv": "b2b1f5ae6781c67d9c7876fad01a134118196cea3d1bcafb9da6022f81e40101",
+    "inputs.json": "4bb9dfc81ab861b1e4efa5a9a45867c5d8b58242d0f9915ad3b15738c833552b",
+    "intervals.csv": "c34a19c2c78b9692c57b17e234f8166660130803a5d325b450c29ae7fd2dcc47",
+    "navigation.csv": "23cd6bf725a9c5907c024f2bcae84406f40190c0dd9458ac35ddedf771e6cf1d",
+    "operator.npz": "787d2d76814b4f52ba10c6ddc685f449084efd1a6c10411cbf9e94ca0dcd40f4",
+    "residuals.csv": "d5b399936450920885853777fb5f5f7f860159f11b662040c7262e14b20e8a51",
+    "seeds.csv": "28c323a02f34698b8698ac80ac4211d28243cd62d35283da72714063715de2e4",
+    "shuffle.csv": "ddb6a251a92710662b33a6adae4c708fd07892a73c910e953b60a2ca184cee94",
+    "starts.csv": "3fc9505a69dce71478260382fd4d6bb80b1a84de43953966bcb27bfa807f7d59",
+    "validation.csv": "2be785ce795a7e57687d91439c1ef2643c9c470c4558a04ca1b2a1b69f19b6a4",
+    "validation.npz": "88967326b5a003bcc7aa4b4ff59a7accc37a5c9dd7a2b5e4c1ba62c0f2385c90"
+  }
+}

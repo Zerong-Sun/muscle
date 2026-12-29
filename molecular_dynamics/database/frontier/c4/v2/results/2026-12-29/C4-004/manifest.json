@@ -1,0 +1,18 @@
+{
+  "finished": "2026-12-29T22:17:59.050585+08:00",
+  "wall_s": 58.93194808298722,
+  "cpu_s": 55.904649,
+  "gpu_s": 0,
+  "fee": "unknown",
+  "bytes_before_manifest": 2629100,
+  "sha256": {
+    "costs.csv": "6b2c54180a97ad064c991bf160431a5ec907ff1789ec9c165e74162ce4864993",
+    "inputs.json": "701d4b2ad2538f779126aa6fab8d9aeffb4774ffd27528d183606b3edc4d3991",
+    "intervals.csv": "aaabda6d96d37fe9d74a470b57f946ba0db62d1dc6e01eab05fe98e435e02795",
+    "references.csv": "7984299f0f3f53b69c528d7b20821a0ff1a42312ff56359b9cdc1fec4f448672",
+    "residuals.csv": "9d23a4651975f13fe1048dd6b4909060637c94d7bd42bf1b056564b167397bcb",
+    "seeds.csv": "1b45b4adee2c45120a5ac5a2a8a789531ae4dc7bfa49b75fced0a677721950b5",
+    "validation.csv": "fc2271a1b0058564cdc9865f8957fd156a0008c42eb38142068b6c9ee5c5b519",
+    "validation.npz": "2f8bf7e46f1e66c44468624661a8d86b3da7befb253a7cca1bb1fe90897d928c"
+  }
+}

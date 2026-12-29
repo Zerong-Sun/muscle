@@ -1,0 +1,26 @@
+{
+  "new_pairs": 48,
+  "new_trajectories": 1200,
+  "repeat_mismatch": 0,
+  "difference": "detected",
+  "magnitude": "above",
+  "valid_state_clock": false,
+  "sensitivity": [
+    {
+      "batch": "initial",
+      "detected": 17,
+      "exclusions": 24,
+      "rms_min_pp": 14.058038927888331,
+      "rms_max_pp": 19.881069312188604,
+      "max_adjusted_p": 0.013530156764318235
+    },
+    {
+      "batch": "repeat_batch",
+      "detected": 48,
+      "exclusions": 48,
+      "rms_min_pp": 15.857196378382652,
+      "rms_max_pp": 16.938467164722823,
+      "max_adjusted_p": 3.727857152825396e-07
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "C5-controls-001",
+  "seed": 202612295,
+  "blocks": 128,
+  "launch_pairs_per_block": 128,
+  "bootstrap_draws": 50000,
+  "family_alpha": 0.05,
+  "min_probability_gap_squared": 0.01,
+  "min_time_ratio": 1.15,
+  "abs_estimate_tolerance": {"U": 0.04, "q": 0.04, "time_relative": 0.08},
+  "cases": [
+    {"case": "irrelevant", "exit": [0.2, 0.2], "b": [0.5, 0.5], "switch": 0.0, "cap": null, "expected": "neither"},
+    {"case": "direction_only", "exit": [0.2, 0.2], "b": [0.2, 0.8], "switch": 0.0, "cap": null, "expected": "direction"},
+    {"case": "clock_only", "exit": [0.05, 0.25], "b": [0.6, 0.6], "switch": 0.0, "cap": null, "expected": "clock"},
+    {"case": "static_mixture", "exit": [0.05, 0.25], "b": [0.2, 0.8], "switch": 0.0, "cap": null, "expected": "both"},
+    {"case": "switching", "exit": [0.05, 0.25], "b": [0.2, 0.8], "switch": 0.1, "cap": null, "expected": "both"},
+    {"case": "deadline", "exit": [0.05, 0.25], "b": [0.6, 0.6], "switch": 0.0, "cap": 4, "expected": "unknown", "reuse": "clock_only"}
+  ]
+}

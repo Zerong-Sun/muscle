@@ -1,0 +1,49 @@
+{
+  "a2_rows": 5128,
+  "b1": {
+    "freeze_03": "b576cffd289b8d233f3d7e90ec62c94a5d9af0550ec805bbe343e2efcf79b22f",
+    "log_04": "a07117bddfbadeec4e503812e5e03f3bb2a8160d1c4986f247bc746f98b30fb8",
+    "splits": "ae19547c88af06c9e83961dc699d55d0c405f5f09504b5042e3ba22c13b27e1f",
+    "states": "4fdc34324e05d080f18f386a172750aed30abe1ef14f44f8a52e851c4ab50155"
+  },
+  "code_sha256": "94c20638dcb16bd39ac0c5101dea3e93d93e42205b88371f846adda62449662b",
+  "conditions": 26,
+  "cpu_s": 0.064153,
+  "exit_eligible_records": 0,
+  "experiment": {
+    "experiment_tables": {
+      "assays.parquet": {
+        "linked": 0,
+        "rows": 87,
+        "sha256": "002e31ea1d5713f41c0d86f173865e4297483492e0a43e7e9c3646ec8b7013d4"
+      },
+      "v11_md_observations.parquet": {
+        "linked": 0,
+        "rows": 14,
+        "sha256": "fa9997e71cc1d02a39bfeae1bdfeb11e86d55d0648a170282592d69a552153e0"
+      }
+    },
+    "experimental_manifest": "outputs/dynamic/a2/v1/2026-12-29/run-01/experiment_audit.json",
+    "experimental_sha256": "882d01a971d13d9141d475476b29fc83f65fde831657be19af764c3a358d28c1"
+  },
+  "exploratory_passes": 1,
+  "exploratory_splits": 250,
+  "fee": null,
+  "gpu_s": 0,
+  "joined_ids": 127,
+  "outputs": {
+    "cases.csv": "fa0826a617484427b2b4a3c97363b31552f714287e745c2a4178117907840782",
+    "protocols.csv": "024d0cc86097b4b678774173ac380cc2b1f94a82c786be4145a16ca3a028da5b"
+  },
+  "pyarrow": "21.0.0",
+  "python": "3.11.5",
+  "sources": {
+    "audit_sha256": "7f8c1172566b6068612a9c3702869888ca1a3824bd15cb728e5d282b7d575312",
+    "path": "molecular_dynamics/database/frontier/a2/v1/results/2026-12-29/run-01",
+    "records_sha256": "5bd72b8b4ac24e25e801338bfb03d8791030aa8d6562c434c387684ecfc1f5a4"
+  },
+  "start": "2026-12-29T22:39:05.903578+08:00",
+  "table_bytes": 6053,
+  "wall_s": 0.0593684168998152,
+  "within_segment": 735
+}

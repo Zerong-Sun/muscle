@@ -1,0 +1,23 @@
+source,kind,solvent,force_field,temperature_K,temperature_role,protocol,representation,rows,within_segment,complete_conditions,all_atom_records,labelled_exits
+generation,candidate,TIP3P,amber99sb,300.0,initial_velocity,NVE;300K_initial_velocity,CA,132,0,0,0,0
+generation,placed,TIP3P,amber99sb,300.0,initial_velocity,NVE;300K_initial_velocity,CA,147,0,0,0,0
+generation,run,TIP3P,amber99sb,300.0,initial_velocity,NVE;300K_initial_velocity,accounting,36,0,0,0,0
+generation,segment,TIP3P,amber99sb,300.0,initial_velocity,NVE;300K_initial_velocity,CA,147,147,0,0,0
+internal,candidate,OBC2,ff14SB,320.0,target,friction_1/ps,CA,2304,0,0,0,0
+internal,candidate,TIP3P,amber99sb,300.0,initial_velocity,NVE;300K_initial_velocity,CA,384,0,0,0,0
+internal,pilot,OBC2,ff14SB,320.0,target,friction_1/ps,CA,464,0,0,0,0
+internal,pilot,TIP3P,amber99sb,300.0,initial_velocity,NVE;300K_initial_velocity,CA,112,0,0,0,0
+internal,placed,OBC2,ff14SB,320.0,target,friction_1/ps,CA,464,0,0,0,0
+internal,placed,TIP3P,amber99sb,300.0,initial_velocity,NVE;300K_initial_velocity,CA,112,0,0,0,0
+internal,preparation,OBC2,ff14SB,320.0,target,friction_10/ps,CA,5,0,0,0,0
+internal,reference,OBC2,ff14SB,320.0,target,friction_1/ps,CA,10,10,0,0,0
+internal,reference,TIP3P,amber99sb,300.0,initial_velocity,NVE;300K_initial_velocity,CA,2,2,0,0,0
+internal,run,OBC2,ff14SB,320.0,target,friction_1/ps,accounting,86,0,0,0,0
+internal,run,TIP3P,amber99sb,300.0,initial_velocity,NVE;300K_initial_velocity,accounting,22,0,0,0,0
+internal,segment,OBC2,ff14SB,320.0,target,friction_1/ps,CA,464,464,0,0,0
+internal,segment,TIP3P,amber99sb,300.0,initial_velocity,NVE;300K_initial_velocity,CA,112,112,0,0,0
+sampling,contacts,TIP3P,CHARMM22*,320.0,target,ACEMD NVT; Langevin thermostat; no restraints,contact_bits,25,0,0,0,0
+sampling,contacts,TIP3P,CHARMM22*,348.0,target,ACEMD NVT; Langevin thermostat; no restraints,contact_bits,25,0,0,0,0
+sampling,contacts,TIP3P,CHARMM22*,379.0,target,ACEMD NVT; Langevin thermostat; no restraints,contact_bits,25,0,0,0,0
+sampling,contacts,TIP3P,CHARMM22*,413.0,target,ACEMD NVT; Langevin thermostat; no restraints,contact_bits,25,0,0,0,0
+sampling,contacts,TIP3P,CHARMM22*,450.0,target,ACEMD NVT; Langevin thermostat; no restraints,contact_bits,25,0,0,0,0

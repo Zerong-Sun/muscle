@@ -1,0 +1,13 @@
+{
+  "ranking": "23cd6bf725a9c5907c024f2bcae84406f40190c0dd9458ac35ddedf771e6cf1d",
+  "targets": [
+    15,
+    11,
+    9
+  ],
+  "v1_inputs": "4bb9dfc81ab861b1e4efa5a9a45867c5d8b58242d0f9915ad3b15738c833552b",
+  "script": "95a2d418c989a466f31e0d4c891a5a12b3efb32e5077b2adeb1a65e681c13da2",
+  "protocol": "aa7ee8cf84a84f5a29a91501a7d189bee5f7077bbb5acf98a66751124cb2ea96",
+  "extra": 18432,
+  "repeats": 32
+}

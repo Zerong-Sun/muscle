@@ -1,0 +1,22 @@
+{
+  "version": "C4-v1",
+  "systems": ["double", "triple", "persistent"],
+  "intervals": 24,
+  "a_last": 6,
+  "b_first": 18,
+  "withheld_origins": [3, 9, 15],
+  "fit_seeds": 32,
+  "train_per_origin": 4096,
+  "train_lag": 8,
+  "check_lags": [4, 8, 16],
+  "short_per_origin": 8192,
+  "calibration_per_origin": 512,
+  "test_per_origin": 8192,
+  "seed": 2026122904,
+  "persistence": 0.9,
+  "bootstrap_draws": 20000,
+  "primary": {"q_worst": 0.08, "m_worst_log": 0.20, "start_log": 0.15},
+  "delta_vs_bins": {"q_worst": 0.02, "m_worst_log": 0.05, "start_log": 0.05},
+  "veto": {"q_residual": 0.04, "m_scaled_residual": 0.04, "q_shoot": 0.08, "m_shoot_log": 0.20},
+  "reference_limits": {"q_abs": 0.04, "m_log": 0.08}
+}

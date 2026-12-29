@@ -310,7 +310,7 @@ $$
 <a id="c4"></a>
 ### C4　直接解到达概率和等待时间，能否跳过路径生成
 
-**2026-12-29，C4 已完成合成验收和 B1 交接核查。** 首轮 10 组比较（工作区文件）中，双阱两种方法、三阱条件转移、带方向记忆的游走加历史后通过。三阱伽辽金近似在留出位置失准，按残差和独立校准误差选择起点。相同新增步数下，定向补样（工作区文件）比均匀补样将最坏概率误差从 4.09 降至 3.04 个百分点，最坏时间对数误差从 0.103 增至 0.125。扩大独立验证后通过本次容差。B1 的 26 项输入（工作区文件）均未确认可用状态边界，不报真实蛋白的到达概率或时间。首轮算子（工作区文件） · 残差（工作区文件） · 复核判定（工作区文件） · 过程、失败与复算（工作区文件）
+**2026-12-29，C4 已完成合成验收和 B1 交接核查。** [首轮 10 组比较](../molecular_dynamics/database/frontier/c4/README.md#results)中，双阱两种方法、三阱条件转移、带方向记忆的游走加历史后通过。三阱伽辽金近似在留出位置失准，按残差和独立校准误差选择起点。相同新增步数下，[定向补样](../molecular_dynamics/database/frontier/c4/README.md#follow)比均匀补样将最坏概率误差从 4.09 降至 3.04 个百分点，最坏时间对数误差从 0.103 增至 0.125。扩大独立验证后通过本次容差。[B1 的 26 项输入](../molecular_dynamics/database/frontier/c4/METHODS.md#handoff)均未确认可用状态边界，不报真实蛋白的到达概率或时间。[首轮算子](../molecular_dynamics/database/frontier/c4/v1/results/2026-12-29/C4-001/operator.npz) · [残差](../molecular_dynamics/database/frontier/c4/v1/results/2026-12-29/C4-001/residuals.csv) · [复核判定](../molecular_dynamics/database/frontier/c4/v2/results/2026-12-29/C4-004/validation.csv) · [过程、失败与复算](../molecular_dynamics/database/frontier/c4/METHODS.md)
 
 对满足马尔可夫条件、边界和目标动力学已知的过程，用生成算子 L 表示可观测量的瞬时变化。可解两个边值问题。
 
@@ -321,6 +321,8 @@ $$
 
 <a id="c5"></a>
 ### C5　哪些环境自由度可以消去，哪些必须保留
+
+**2026-12-29，C5 完成首轮协议拆分和水环境独立复验。** [六体系 15 组同窗配对](../molecular_dynamics/database/frontier/c5/v1/archive/README.md)显示，校正帧赋权会改变柔性误差。固定 Villin 同一出发构象与 0.2 ps 窗口，[48 对新水环境](../molecular_dynamics/database/frontier/c5/README.md#water)的局部越界概率差均方根为 16.67 个百分点，校正区间为 10.95–21.39，超过 10 个百分点容差。氯离子组只有 3 / 288 次判定不同，无法确认可忽略。单独改变隐式溶剂项或扭转项，96 对判定各自一致。观察期减半，越界率下降 54.17 个百分点。跨协议结果只供候选提案，不提供状态出口和时间标签。[首轮配对](../molecular_dynamics/database/frontier/c5/v1/results/2026-12-29/C5-001/paired.csv) · [复验配对](../molecular_dynamics/database/frontier/c5/v1/replication/results/2026-12-29/C5-check-002/paired.csv) · [协议偏差](../molecular_dynamics/database/frontier/c5/v1/results/2026-12-29/C5-001/protocol_bias.csv) · [研究过程、成本与复算](../molecular_dynamics/database/frontier/c5/v1/RECORD.md)
 
 **优先拆开力场、溶剂与时间窗的影响。** 先固定同一体系、同一协议和同一观察窗口，比较短轨迹与生成校正。再分别改变溶剂表示、力场和窗口。每次只解释被单独改变的因素。对同一蛋白坐标采用不同水占位与离子微观状态，检验出口概率随环境变化是否大于统计误差。
 

@@ -1,0 +1,7 @@
+{
+  "parent_manifest": "ba678581e4d536f680b4ac56354996197e94a77aca401c1d0d67bc52c815c25e",
+  "script": "d4ea17f32238265bad096e5c1a4616cd7ebe3b54bcc990af0d2cf1b491c40c27",
+  "protocol": "0fc282148d5948d50168dc84aa5194445e89add10936688c676885bb0aa716d9",
+  "batches": 8,
+  "per_batch": 8192
+}
