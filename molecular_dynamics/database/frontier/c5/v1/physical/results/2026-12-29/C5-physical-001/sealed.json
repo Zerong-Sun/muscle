@@ -1,0 +1,19 @@
+{
+  "finished": "2026-12-29T22:54:01.039539+08:00",
+  "wall_s": 711.8135940828361,
+  "cpu_s": 121.35436399999999,
+  "gpu_count": 1,
+  "concurrent_load": "uncontrolled",
+  "fee": null,
+  "sha256": {
+    "baths.npz": "be6241b2e5d8616b487e03fe74bb30ce7e0b2cfaae97a026643cda03679add88",
+    "costs.csv": "6f3411edb39f9b9a9934d86567c23f0970bb4bf9eab0fcc1960cfddf012cacf5",
+    "environments.csv": "43e7431bd6a15f151b84c120fade6ef85bc395b1fac8b8d701da3ca8a23b0b92",
+    "frames.npz": "936178eb8156f543134c59ac67e2f1d714379f176b81642bbbb272baee9c8883",
+    "freeze.json": "296b0a0e6a61e85b5e4bf39e84f546b491d9981d35b00e1a097ea9707e1d1882",
+    "inputs.json": "e16d8013f86524d192f1507f63c969d1a00fe33256b28439ff96b0b63e6f813e",
+    "models.json": "654fee1ecfd584234d63cc04dd506e12d25acfda21c73dd4256fbd5c49b6031a",
+    "runs.csv": "b5e6cdbb10e388ca78e01483790e9d188dad4acf3ec77d0062eb701ef07a0e55",
+    "start.npz": "c63d9a7c5c013afecaaa174561bb8192fd7c8949f1c42cea40c9ec3493426f96"
+  }
+}
