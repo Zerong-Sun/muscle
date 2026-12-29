@@ -1,0 +1,100 @@
+{
+  "checks": {
+    "abstain_in_denominator": true,
+    "all_copy": true,
+    "all_near": true,
+    "collision": true,
+    "copy_A": true,
+    "known_B": true,
+    "nearest_A": true,
+    "no_false_positive": true,
+    "path_separate": true,
+    "positive_recovery": true,
+    "positive_revisit": true,
+    "public_rebuilt": true,
+    "receipt": true,
+    "repeated": true,
+    "smooth_passage": true,
+    "tail_only": true,
+    "threshold_jitter": true,
+    "training_leakage": true,
+    "wrong_condition": true,
+    "wrong_scale": true
+  },
+  "controls": {
+    "passed": true,
+    "replay_groups": 52,
+    "replay_passed": 52,
+    "synthetic_cases": 14,
+    "synthetic_passed": 14
+  },
+  "copy_a": {
+    "discovery": {
+      "abstentions": 0,
+      "confirmed_recall": null,
+      "control_n": 4,
+      "false_positive_rate": 1.0,
+      "false_positives": 4,
+      "first_confirmed_cost": null,
+      "geometry_hits": 0,
+      "geometry_recall": 0.0,
+      "positive_n": 8,
+      "within_fp_cap": false
+    },
+    "exposure": "no_declared_exact_overlap",
+    "path": {
+      "interior_mae_nm": {
+        "path_1e8rA00": 0.1065156711862749,
+        "path_1gcyA02": 0.05332350520912107,
+        "path_1ha8A00": 0.0777859409431716,
+        "path_1kloA01": 0.05485303698326371,
+        "path_1kwgA03": 0.04588018482005655,
+        "path_villin": 0.07190943086951167
+      },
+      "n": 6,
+      "scored": 6
+    }
+  },
+  "cpu_s": 0.838785,
+  "files": {
+    "answers.fernet": "2e816b15215e16dc692f6cc82bb2ef5422b8c332df8fbc7f0139eb802bb28508",
+    "copy_a.frozen.json": "1fbb36edc765a23aef97fd7cb3777b8604b80548d121717933cb9459078f2ddc",
+    "public/split.json": "f37f9402d26c738a6c58725993e25a99c4af2778e22f34d915dba08a0504ccdd",
+    "public/template.json": "6af93ec990b46f45c8d2ded50ef303f59d4d04525d7fc484ed87c5e0608bdeb9",
+    "replay.csv": "71afb6fbb0206bc8975a2cb7a58175cddd3faaa6506649baebad4774c5115cc7",
+    "replicas.csv": "378e15eace254ca4e70ea4075c1fa1544d845676f6f877cf3a17c43b41faa1de",
+    "synthetic.csv": "63569171e5f34162de262e935e186cef8be1df2d6472bd5dc787645465c344cf"
+  },
+  "inputs": {
+    "molecular_dynamics/data/v1/warm.gro": "adc88c4f2ca5e75d928d5fb52eb3cc87b8aa79c4dd6f849b1fde6b1768bb3b20",
+    "molecular_dynamics/database/frontier/a1/v1/benchmark.py": "be3ad9ff04934a9d4c1b119a057f3f72d34bc9866e939d0c40df686ba8d8fc88",
+    "molecular_dynamics/database/frontier/a1/v1/controls.py": "b8dd36d7fd1386a6845d41e2cbff83f96dc3386ca34f54508cdb858267184c39",
+    "molecular_dynamics/database/frontier/a1/v1/copy_start.py": "a1e64a5be260f9416143a93b29e33c63af974dad743a15249d0ea2b9e782ac85",
+    "molecular_dynamics/database/frontier/a1/v1/exclusions.csv": "d16ee6bf9c515aad28574ceaf0eefeb1bf23016c922f6673b9417a2cef7a6470",
+    "molecular_dynamics/database/frontier/a1/v1/panel.py": "15a26cab513f193d29b8fedd46c1c24251ce16a8878e714b352bcabfb42771a4",
+    "molecular_dynamics/database/frontier/a1/v1/run.py": "f0e1d1e8043c765f8a6452ad2a3b74c8c6932ea0ce522c987e95ba518fec7ee8",
+    "molecular_dynamics/database/frontier/a1/v1/scoring.py": "22c672daabf90e74d2f4776770147484ee178864ae8574bb6845100427f04ee9",
+    "molecular_dynamics/database/frontier/a2/v1/classification.csv": "c266e29dad33cda10e2b5f4b847a006c5a29c1447405f3829c16dab7aca49215",
+    "molecular_dynamics/database/frontier/a2/v1/sources.py": "7ade9c811efbb8f1606b1f2b899d8f47484e183f744d394108931e7e237a48f5",
+    "molecular_dynamics/database/frontier/generation/metrics.py": "c6a89ea9b0a8800a3dbcadc480c0e78e2b2239797bd3cb8e1b6e294dee8697e8",
+    "molecular_dynamics/database/frontier/generation/villin_four_19001.pdb": "510079686f65c7ac50004d05340f9182372c7816c9c805be8af2277bd7a846d9",
+    "molecular_dynamics/database/frontier/internal/data/1e8rA00.pdb": "c106a8e059199d8a03097b3bcce0b9593a9d6363dd4064500a5c8f7840b1ef53",
+    "molecular_dynamics/database/frontier/internal/data/1gcyA02.pdb": "1a367797c91ec58e90e369c893f43600acffa0ed4eb82de02485b81ac2cd8f2a",
+    "molecular_dynamics/database/frontier/internal/data/1ha8A00.pdb": "91f1d7f5744731ffd1acbf24f834d88ab96574ef1c376dead218d8aaab173e90",
+    "molecular_dynamics/database/frontier/internal/data/1kloA01.pdb": "7536d492f8c81a7a8f705ac96828d16aba1817fd069c53a920e09289671c6199",
+    "molecular_dynamics/database/frontier/internal/data/1kwgA03.pdb": "fc677af6f3cfd97eafe2e8a7395e2054b5c51e380ad6e7a337cca6901e802893",
+    "molecular_dynamics/database/frontier/internal/results/conformations.npz": "d81dcdaf140ee65a32d0f769b4fee34e76a272971a47e36386075d72f6e052e7",
+    "molecular_dynamics/database/frontier/sampling/observations.npz": "48bffe2f6045435698ff583063b9321c6068a9b3eaa689be23902300c8db047b",
+    "molecular_dynamics/database/frontier/sampling/replay.py": "7f5ef32f28ea93416324a4c0003a72ed4da4265b94dd4072ae473c925c9d4274",
+    "molecular_dynamics/database/frontier/sampling/source.csv": "f806e615bf14af36b844d885bf22eb2edd99b98c22964f736bf69a826246c861",
+    "molecular_dynamics/gpu/results/v1/ns_stock_101.csv": "d6e7e2ec1aff42ab52bfaa4de216e79aa79f373af928af3e398d909dd22e347f",
+    "molecular_dynamics/gpu/results/v1/ns_stock_101.frames.npz": "a891aeb4eadd27ba16c53f97b70672805cb0ca9d51e78d1f561f95688f4b4be8",
+    "molecular_dynamics/gpu/results/v1/ns_stock_202.csv": "eb301e8d232904369458d23eb9ee184c7aecbd2fd58408028afd6fbe87ef97a0",
+    "molecular_dynamics/gpu/results/v1/ns_stock_202.frames.npz": "991a2c8e5e74210ca9682d8f162e2d99c38d359be73e0125b65d87be811a4170",
+    "molecular_dynamics/gpu/results/v1/system.json": "4dfcfb8f2a0df65393a7c94b02c3b2cafedb480d50c9e00f9dac5127d640bf98"
+  },
+  "numpy": "2.4.6",
+  "python": "3.11.5",
+  "receipt": "1fbb36edc765a23aef97fd7cb3777b8604b80548d121717933cb9459078f2ddc",
+  "wall_s": 0.9363973340950906
+}

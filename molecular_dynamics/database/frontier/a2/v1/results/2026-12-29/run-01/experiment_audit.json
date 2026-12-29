@@ -1,0 +1,16 @@
+{
+  "assays": 87,
+  "groups": 6,
+  "input_sha256": "2e2803d762c2c7f71e93cae13d2196789ff23831de3e560e138a21f45c4545e4",
+  "literature_observations": 14,
+  "md_contact_fractions": 0,
+  "md_run_ids": 0,
+  "not_run_linked": 14,
+  "papers": 4,
+  "parquet_sha256": {
+    "assays.parquet": "002e31ea1d5713f41c0d86f173865e4297483492e0a43e7e9c3646ec8b7013d4",
+    "v11_md_observations.parquet": "fa9997e71cc1d02a39bfeae1bdfeb11e86d55d0648a170282592d69a552153e0"
+  },
+  "sequence_hashes": 39,
+  "unresolved_rights": 59
+}

@@ -1,0 +1,7 @@
+# Small release fixtures for verification in a plain Git checkout.
+sampling/observations.npz -filter -diff -merge -text
+a2/v1/results/**/records.parquet -filter -diff -merge -text
+a1/v1/results/**/answers.fernet -filter -diff -merge -text
+# PDB columns are fixed width. Preserve padding and checksums.
+generation/villin_four_19001.pdb -text whitespace=-blank-at-eol
+internal/data/*.pdb -text whitespace=-blank-at-eol

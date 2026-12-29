@@ -1,0 +1,7 @@
+root_id,cath_domain,topology,superfamily,source,chain,seq_start,seq_end,author_start,author_end,sequence_sha256,crosscheck
+1ha8A00,1ha8A00,1.10.10,1.10.10.190,https://www.ebi.ac.uk/pdbe/api/mappings/cath/1ha8,A,1,51,1,51,0fc1daf14568add10d729f31c5b5f570378a93f162cc3d92d8253d1a1281d311,https://download.cathdb.info/cath/releases/all-releases/v4_3_0/cath-classification-data/cath-domain-list-v4_3_0.txt
+1e8rA00,1e8rA00,2.30.32,2.30.32.30,https://www.ebi.ac.uk/pdbe/api/mappings/cath/1e8r,A,1,50,20,69,452ae17354aadcf3d5e4672010ff2305a8d10a154e7ed9aa148ee90ee6ff11b0,https://www.rcsb.org/annotations/1E8R
+1kloA01,1kloA01,2.10.25,2.10.25.10,https://www.ebi.ac.uk/pdbe/api/mappings/cath/1klo,A,1,53,11,63,e9bb327e7ff0becc6a4b30ef47294241fbbc5fc8a025b32d8b929f7a1f24d423,https://www.rcsb.org/annotations/1KLO
+1kwgA03,1kwgA03,2.60.40,2.60.40.1180,https://www.ebi.ac.uk/pdbe/api/mappings/cath/1kwg,A,595,644,595,644,f030f459bfbf8f2afe4bcb20b6e7f4197adf420054f600519cf06280a425ec21,https://www.rcsb.org/annotations/1KWG
+1gcyA02,1gcyA02,2.60.40,2.60.40.1180,https://www.ebi.ac.uk/pdbe/api/mappings/cath/1gcy,A,362,417,362,417,df2504bdb2cf624e832ee7f0650086d61a14c62503a40fe933e286561f35e8c2,https://www.rcsb.org/annotations/1GCY
+villin,,,,https://www.rcsb.org/structure/1YRF,A,1,35,42,76,5ba6ada7a80f669bdc6a5975db8c3d7c4ffa2b776540fb488c5655117ded7820,https://www.rcsb.org/annotations/1YRF
