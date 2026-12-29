@@ -1,0 +1,14 @@
+{
+  "files": {
+    "costs.csv": "fa6f61cebf675ccfd9955b91ff22ca441555c717f07fa83fed88fcac75156177",
+    "freeze.json": "7b7b8874e346b859988ccc69f47f1668c6435c76fe3b84ae0131ae532df51c3f",
+    "lock.json": "cf4d7b89de7dfcab156802aeb76c8d26f90495149861dacef631f4555e0384a3",
+    "md.csv": "72785624631da4ce40332f7baa9d0e9ce2313fe6a6767c5784f7bb4acfb539d1",
+    "predictions.csv": "d0ea362ac046aee195bbdc458b06e2b8e9534b8fc3e22c864a0ad85147913ae7",
+    "summary.csv": "d31dd33fe67b937b716d61e037ec7e43690cae301db50df9ad1d9d9a8d23c6b6"
+  },
+  "md_source": "b576cffd289b8d233f3d7e90ec62c94a5d9af0550ec805bbe343e2efcf79b22f",
+  "gpu_hours": 0,
+  "wall_s": 23.374371082987636,
+  "cpu_s": 8.046889
+}

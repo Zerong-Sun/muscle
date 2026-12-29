@@ -1,0 +1,18 @@
+{
+  "start": "2026-12-29T23:16:23.085401+08:00",
+  "version": "3.11.5",
+  "numpy": "2.4.6",
+  "gpu_hours": 0,
+  "files": {
+    "costs.csv": "6974292f918c37885ba51074b294e6933f486e28cfb1b66562c48b37dc988138",
+    "development.csv": "2b5c3573c1c1ae20523d5c6729a1868dcaaf5c395f9d2b3b745c830427fcd70a",
+    "development.jsonl": "e546150dfbd31b900822b17ad57258f89786da104cba204a1c2f84ef5a0fa9f6",
+    "freeze.json": "ea13cbc321801b68239877bd142689b1e4a6f3b4315b36c40ae1308daa7f1113",
+    "lock.json": "43852c2960ec84b664c0f7ae8a525000018a68b737a55e53f5b650b6d6568172",
+    "panels.csv": "159ad7032c335548d28d64ea24765485eaa5e896acfddf60712cdbce4e76a170",
+    "states.csv": "a272eec96f73fb124ac5b761ea6fc2d5d3ed646fa2be18ba1b286e01d07fd5a3",
+    "test.jsonl": "84a0e66fdec20bff49410cae63fb458ad9c23c5cb382ef0160b80d6265cfbc0e"
+  },
+  "wall_s": 22.998858999926597,
+  "cpu_s": 8.927748
+}

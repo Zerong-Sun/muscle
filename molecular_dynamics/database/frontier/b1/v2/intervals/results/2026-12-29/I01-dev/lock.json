@@ -1,0 +1,19 @@
+{
+  "versions": {
+    "v2/intervals/protocol.json": "0bc175a5725e42968d242b536b752ac0af3f4e2458a9bdfa699f3c98835c1f98",
+    "v2/intervals/run_ci.py": "2657d68c6da39dc585f78a0b85ceeb16943fcedfbd6954b723d573728c6cd714",
+    "v2/intervals/fixtures_ci.py": "29debe2595cf59dea7b6b5024f22b78301407437de29ffaaa4b6bdb5244c1e2e",
+    "v2/intervals/estimate.py": "b331a80102f9130f051b39fe2fc69551a088d7479d11a16a6b82f2e5d16c59bd",
+    "v2/intervals/stats_ci.py": "376852607094fef6dc532c1ec378466b8a0f5428e353ceea52d21a2e44f68a24",
+    "v1/experiment.py": "7b1973057df76837efc0338bf02ca38a4c436a29253290b55fa3bdb9c5ec8704",
+    "v1/protocol.json": "45d5732718fb9de47f215a0597370207dfafc811fdba4bb10d40760d28dac79a",
+    "v1/modes.py": "64fe26c12dbb192baac767da9114b81f60e14cbd8085ecad34e8977d9afb1caa",
+    "v1/visits.py": "438a31ad14eb392ea273db1a31e0683120f0fbfabfaa63f4a27fad226352f6d6"
+  },
+  "settings": {
+    "1200": 6,
+    "400": 3,
+    "100": 3
+  },
+  "development": "355f39af8771dcb948496ec5cb3475c3c9dacade7c9b3e2b89251731c7d8c156"
+}
