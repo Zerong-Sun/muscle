@@ -1,0 +1,106 @@
+Running ../v1/verify.py
+01-dev 8 panels 2 passed
+decisions correct 8 / 8
+02-controls 40 panels 10 passed
+decisions correct 40 / 40
+03-md 26 panels 0 passed
+Archive OK: 40 controls, 25 conditions, 463 visits, Villin exclusion, 250 splits
+split sensitivity 1 / 250
+Fresh replay OK: all decisions, fitted projections, labels, events, intervals and scores
+Running ../v1/handoff.py <temporary>/handoff
+26 cases matched, 463 diagnostic visits, no clock released
+Running ../v1/check_release.py
+{
+  "start": "2026-12-29T23:34:28.357938+08:00",
+  "code_sha256": "9f51df0118bdaaac6e38449278b2305a640ed70db04447ce477bbb7c2912788b",
+  "manifest_id": "5dfcb183c19b04ad6096c2211a6ae4fd53af101b8a19e6d265374bec603e4f9d",
+  "records_sha256": "5bd72b8b4ac24e25e801338bfb03d8791030aa8d6562c434c387684ecfc1f5a4",
+  "states_sha256": "4fdc34324e05d080f18f386a172750aed30abe1ef14f44f8a52e851c4ab50155",
+  "source_hashes": {
+    "molecular_dynamics/database/frontier/sampling/observations.npz": "48bffe2f6045435698ff583063b9321c6068a9b3eaa689be23902300c8db047b",
+    "molecular_dynamics/database/frontier/internal/results/conformations.npz": "d81dcdaf140ee65a32d0f769b4fee34e76a272971a47e36386075d72f6e052e7"
+  },
+  "split": {
+    "regression": 127
+  },
+  "matched_cases": 26,
+  "wall_s": 0.2956027081236243,
+  "cpu_s": 0.26389799999999997,
+  "gpu_hours": 0
+}
+Running -m unittest discover -s ../v1 -p test*.py
+.............
+----------------------------------------------------------------------
+Ran 13 tests in 0.156s
+
+OK
+Running intervals/verify_ci.py --replay
+Frozen {'1200': 6, '400': 3, '100': 3}
+Audit OK: 512 development, 3200 test, 1600 independent guard panels, 25 MD groups
+Frozen {'1200': 24, '400': 7, '100': 7}
+Replay OK: all predictions, keys, per-scenario tables and MD diagnostics reproduced
+Running intervals/test_interval.py
+.....
+----------------------------------------------------------------------
+Ran 5 tests in 0.000s
+
+OK
+Running replicas/test_replica.py
+.....
+----------------------------------------------------------------------
+Ran 5 tests in 0.303s
+
+OK
+6 continuations 260 frames
+726 reviewed, 0 additional
+Running intake/test_intake.py
+......
+----------------------------------------------------------------------
+Ran 6 tests in 0.256s
+
+OK
+Running transfer/test_transfer.py
+......
+----------------------------------------------------------------------
+Ran 6 tests in 1.578s
+
+OK
+Running test_release.py
+.....
+----------------------------------------------------------------------
+Ran 5 tests in 0.017s
+
+OK
+Running panels.py <temporary>/external
+B1-EXT-01 20 panels 0 pass initial joint 0 retained
+Running local/evaluate.py <temporary>/site
+B1-LOC-01 36 panels 0 pass initial joint 0 retained
+Running release.py <temporary>/index
+45 panels 1 primary 10 stable 0 both
+36 panels 7 primary 17 stable 4 both
+90 side records 1119 events
+Running physical/test_score.py
+...
+----------------------------------------------------------------------
+Ran 3 tests in 0.001s
+
+OK
+Running physical/score.py molecular_dynamics/database/frontier/b1/v2/physical/results/2026-12-29/B1-PHY-01 <temporary>/short
+[{'temp': 320, 'side': 0, 'n_parent': 3, 'n_both_stayed': 3, 'fraction': 1.0, 'cp95_low': 0.2924017738212867, 'cp95_high': 1.0, 'n_both_terminal_core': 3}, {'temp': 320, 'side': 1, 'n_parent': 3, 'n_both_stayed': 3, 'fraction': 1.0, 'cp95_low': 0.2924017738212867, 'cp95_high': 1.0, 'n_both_terminal_core': 2}, {'temp': 348, 'side': 0, 'n_parent': 3, 'n_both_stayed': 3, 'fraction': 1.0, 'cp95_low': 0.2924017738212867, 'cp95_high': 1.0, 'n_both_terminal_core': 3}, {'temp': 348, 'side': 1, 'n_parent': 3, 'n_both_stayed': 3, 'fraction': 1.0, 'cp95_low': 0.2924017738212867, 'cp95_high': 1.0, 'n_both_terminal_core': 2}] 0.06273094673686463
+Running physical/rotation/check.py <temporary>/rotate
+0 0.0 0.013633660152821747 12 10
+1 0.07121014180391816 0.014240914045067221 12 10
+2 0.06828778241545841 0.013054738404894461 12 10
+3 0.07835602251141616 0.013750835414620077 12 10
+4 0.07021093276530088 0.013054738404894017 12 10
+5 0.06536855651310258 0.013619812365426753 12 9
+6 0.05894950235026464 0.013454847792565339 12 10
+7 0.062409578729206494 0.01305473840489313 12 10
+8 0.08265820383329814 0.013331682125501843 12 10
+Running physical/rotation/test_rotation.py
+...
+----------------------------------------------------------------------
+Ran 3 tests in 0.013s
+
+OK
+PASS including physical replay 57.832 s
