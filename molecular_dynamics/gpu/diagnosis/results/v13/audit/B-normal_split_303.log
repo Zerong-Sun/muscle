@@ -1,0 +1,7 @@
+LIST,251,4780,468,4579,1439975,1428506,0,0,0
+LIST,252,4780,468,4579,1439893,1428424,0,0,0
+LIST,300,4652,468,4303,1439734,1428265,0,0,0
+LIST,502,4766,468,4287,1439296,1427827,0,0,0
+LIST,755,4760,468,4382,1439938,1428469,0,0,0
+LIST,1000,4812,468,4390,1439190,1427721,0,0,0
+{'seed': 303, 'steps': 1000, 'interval': 250, 'loop_s': 3.0796204160433263, 'init_s': 0.27301574987359345, 'openmm': 'b399af4725573963b46d6c1083fdcf7a37615857', 'version': '8.6.1', 'props': {'DeviceIndex': '0', 'DeviceName': 'Apple M2 Pro', 'OpenCLPlatformIndex': '0', 'OpenCLPlatformName': 'Apple', 'Precision': 'single', 'UseCpuPme': 'false', 'DisablePmeStream': 'false'}, 'variant': 'B-normal_split'}

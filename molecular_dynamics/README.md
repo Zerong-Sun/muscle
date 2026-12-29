@@ -1,8 +1,8 @@
 # 分子动力学｜CPU、GPU 加速与数值稳定性
 
-本目录独立保存经典分子动力学（MD）的输入、代码、实验记录和研发文档。CPU 推荐保序裁剪。M2 Pro 单精度 Villin 连续运行优先用 [V12](gpu/diagnosis/PRECISION.md)，需要检查点时沿用 [V10F](gpu/diagnosis/ENERGY.md)。14 组 1 ns 配对的平均绝对能量漂移较 V11 下降 85.58%。20 ps 进程耗时比 V2 低 4.28%，与 V11 接近。
+本目录独立保存经典分子动力学（MD）的输入、代码、实验记录和研发文档。CPU 推荐保序裁剪。M2 Pro 单精度 Villin 的 [V13 实测](gpu/diagnosis/V13.md)中，水分子重新分组后，20 ps 完整进程比 V12 少用 17.45% 的时间。[五组 1 ns 对照](gpu/diagnosis/V13.md#drift)中，V13 有三组绝对漂移下降，尚未证实稳定改善。需要检查点时沿用 [V10F](gpu/diagnosis/ENERGY.md)。[V12](gpu/diagnosis/PRECISION.md) 的 14 组 1 ns 配对平均绝对能量漂移较 V11 下降 85.58%。[新增 12 组 10 ps 对照](database/README.md#evidence)中，V12 比原生 OpenMM 单精度少用 14.40% 的进程时间。
 
-[算法路线与创新假设](ALGORITHM.md) · [CPU 短程力](short_range/README.md) · [GPU 版本对照](gpu/diagnosis/README.md) · [完整复现](REPRODUCE.md) · [基线测量](#baseline) · [复现与来源](#links)
+[对标主流引擎与建库决策](database/README.md) · [算法路线与创新假设](ALGORITHM.md) · [CPU 短程力](short_range/README.md) · [GPU 版本对照](gpu/diagnosis/README.md) · [完整复现](REPRODUCE.md) · [基线测量](#baseline) · [复现与来源](#links)
 
 | 想做什么 | 实现和结果 | 结论与限制 |
 |---|---|---|
@@ -18,8 +18,9 @@
 | 定位长期漂移并验证加速 | [V10 分项实验](gpu/diagnosis/ENERGY.md#factor) · [V10F 独立计时](gpu/diagnosis/ENERGY.md#speed) · [全部原件](gpu/diagnosis/results/v10/) | 八组漂移都降低。首版失去加速，优化回写并合并约束后，20 ps 测试 12 组全部快于 V2 |
 | 区分坐标舍入和质心操作的影响 | [V11 分项对照](gpu/diagnosis/ORIGIN.md#factor) · [计时](gpu/diagnosis/ORIGIN.md#speed) · [原件](gpu/diagnosis/results/v11/) | 写回补偿和约束修正使平均斜率从 +17.01 变为 −7.73 kJ/(mol·ns)。每 100 步处理质心主要节省耗时 |
 | 检验力读取精度与积分误差 | [V12 做功分解](gpu/diagnosis/PRECISION.md#work) · [计时](gpu/diagnosis/PRECISION.md#speed) · [原件](gpu/diagnosis/results/v12/) | 只改力坐标未能稳定降低漂移。同步推进并修正约束后，平均绝对漂移从 7.74 降到 1.12 kJ/(mol·ns)，12 条轨迹转为正漂移 |
+| 测试水分子排列与双截断 | [V13 分项实测](gpu/diagnosis/V13.md) · [程序](gpu/diagnosis/v13/) · [建库调度](gpu/diagnosis/V13.md#batch) · [原件](gpu/diagnosis/results/v13/) | V13 和 V13Q 在 10 ps 配对中比原生 OpenMM 单精度分别少用 28.81% 和 23.91% 的时间，均不支持检查点 |
 
-以上数据限于 2026 年 12 月 27–29 日 Apple M2 Pro 上的 8,867 原子 Villin 测试。各行使用各自基线。使用 Python、NumPy、C++17 编译器和 shasum，在本目录运行以下命令即可离线复核已有 CPU、GPU 实验及 V5 至 V12 归档。
+以上数据限于 2026 年 12 月 27–29 日 Apple M2 Pro 上的 8,867 原子 Villin 测试。各行使用各自基线。使用 Python、NumPy、C++17 编译器和 shasum，在本目录运行以下命令即可离线复核已有 CPU、GPU 实验及 V5 至 V13 归档。
 
 ```sh
 sh tests/verify_archives.sh
@@ -34,7 +35,7 @@ sh tests/verify_archives.sh
 
 **优化时先检查邻居表与能量漂移，再提高力计算吞吐。** 本机对照显示，修改邻居表策略对短时能量斜率的影响大于加密 PME 网格。本节基线每条轨迹只有 10 ps，无法据此预测纳秒或微秒的误差。长期风险判断另用论文中的独立重复和长时间对照。
 
-[自研 MD 算法路线与数学问题](ALGORITHM.md)区分物理模型和数值求解方法，整理与现有工作的差异。当前 GPU 推荐 V2，下一步建议用更多匹配初态区分力近似、时间步长与约束精度对漂移的影响。
+[自研 MD 算法路线与数学问题](ALGORITHM.md)区分物理模型和数值求解方法，整理与现有工作的差异。V2 是历史速度基线。V12 的适用范围、静电误差复核与大规模生产前的验收方案见[建库评估](database/README.md)。
 
 [独立 GPU 优化与数值稳定性实验](gpu/README.md)以原始 OpenMM OpenCL 单精度版为基线。短程性能组合加刚性水约束修正后，10 ps 端到端耗时下降 5.68%。两组种子 1 ns 的平均能量漂移降低 82.46%，仍为正值。
 

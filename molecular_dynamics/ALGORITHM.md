@@ -1,8 +1,8 @@
 # 自研经典分子动力学算法｜先减少每步力计算，再验证能否降低更新频率
 
-建议先研发一套在 OpenMM 上运行的经典分子动力学（MD）求解算法。保留现有力场和 2 fs 时间步，让每次计算力时用更少的运算得到可核验的结果。在本项目固定的 M2 Pro 单精度 Villin 体系上，连续运行优先采用 [V12](gpu/diagnosis/PRECISION.md)，需要检查点时沿用 [V10F](gpu/diagnosis/ENERGY.md)。V10F 沿用 [V2 运动预测与按需排序](gpu/diagnosis/MOTION.md)和 V9 静电，修正每步约束及速度更新。[V7 建表时选择整轮静电公式](gpu/diagnosis/ROUND_MASK.md)能提前确定 61.79% 的非空普通轮次全在远区。两种实现各测 20 个种子，均慢于 V2。[V8 全区间联合拟合](gpu/diagnosis/JOINT.md)在 30 个种子中有 28 个比 V2 快，耗时降低约 2%。最初两条 1 ns 的平均漂移增加 1.73%。[V9 按设备读数优化系数](gpu/diagnosis/FINITE.md)降低了力因子均方根误差，保留约 2% 的加速，五种子漂移未稳定下降。
+本项目在 OpenMM 上研发经典分子动力学（MD）求解算法。[主流引擎对标与建库评估](database/README.md)汇总 V12 的适用范围和下一轮实验。保留现有力场和 2 fs 时间步，让每次计算力时用更少的运算得到可核验的结果。在本项目固定的 M2 Pro 单精度 Villin 体系上，[V13](gpu/diagnosis/V13.md)沿用 V12 积分与约束，调整水分子排列后减少 17.45% 的 20 ps 进程时间。需要检查点时沿用 [V10F](gpu/diagnosis/ENERGY.md)。V10F 沿用 [V2 运动预测与按需排序](gpu/diagnosis/MOTION.md)和 V9 静电，修正每步约束及速度更新。[V7 建表时选择整轮静电公式](gpu/diagnosis/ROUND_MASK.md)能提前确定 61.79% 的非空普通轮次全在远区。两种实现各测 20 个种子，均慢于 V2。[V8 全区间联合拟合](gpu/diagnosis/JOINT.md)在 30 个种子中有 28 个比 V2 快，耗时降低约 2%。最初两条 1 ns 的平均漂移增加 1.73%。[V9 按设备读数优化系数](gpu/diagnosis/FINITE.md)降低了力因子均方根误差，保留约 2% 的加速，五种子漂移未稳定下降。
 
-截至 2026 年 12 月 28 日（UTC+8），[V5 的 8 次公式](gpu/diagnosis/STEP_MATH.md)已经接入 M2 Pro 的完整模拟。**逐对分段未能稳定提速，保留 V2。** 两条 1 ns 的平均能量漂移从 +110.04 变为 +111.01 kJ/(mol·ns)，两个种子的变化方向相反。[V6 对照与原始数据](gpu/diagnosis/SPLIT.md)
+截至 2026 年 12 月 28 日（UTC+8），[V5 的 8 次公式](gpu/diagnosis/STEP_MATH.md)已经接入 M2 Pro 的完整模拟。**逐对分段未能稳定提速，当时保留 V2 作为对照。** 两条 1 ns 的平均能量漂移从 +110.04 变为 +111.01 kJ/(mol·ns)，两个种子的变化方向相反。[V6 对照与原始数据](gpu/diagnosis/SPLIT.md)
 
 [研发边界](#scope) · [与现有方法比较](#compare) · [每步算什么](#step) · [数学问题](#questions) · [实验决策](#test) · [来源](#sources)
 

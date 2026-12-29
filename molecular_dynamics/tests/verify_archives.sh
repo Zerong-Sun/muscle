@@ -23,10 +23,15 @@ for script in \
     gpu/diagnosis/src/check_fp.py \
     gpu/diagnosis/src/check_energy.py \
     gpu/diagnosis/src/check_origin.py \
-    gpu/diagnosis/src/check_precision.py
+    gpu/diagnosis/src/check_precision.py \
+    gpu/diagnosis/v13/check.py
 do
     printf '\n%s\n' "$script"
     python3 "$script"
 done
 printf '\nV5 archive checksums\n'
 (cd gpu/diagnosis/results/v5 && shasum -a 256 -c SHA256SUMS)
+printf '\nV12 database screens and GPU runs\n'
+(cd database/v12 && shasum -a 256 -c SHA256SUMS)
+python3 database/v12/check.py
+python3 database/v12/timing.py | diff - database/v12/timing.csv

@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1020" height="834" viewBox="0 0 1020 834" role="img" aria-labelledby="title desc">
+<title id="title">五组初速下的能量漂移</title>
+<desc id="desc">每个种子各比较三个版本。横坐标是带符号斜率，距离零点越近，绝对漂移越小。</desc>
+<rect width="1020" height="834" fill="#F5F6F9"/>
+<g font-family="PingFang SC,Noto Sans CJK SC,sans-serif" font-size="18" fill="#242633">
+<text x="32" y="43" font-family="Songti SC,Noto Serif CJK SC,serif" font-size="26" font-weight="600">同一初态下，哪一版的能量斜率更接近零</text>
+<text x="32" y="79" fill="#565E72">Villin · 2 fs · 每条轨迹 1 ns · 单位 kJ/(mol·ns)</text>
+<path d="M230.0 126V781" stroke="#BDC1CD" stroke-width="1"/>
+<text x="230.0" y="116" text-anchor="middle">-3</text>
+<path d="M368.0 126V781" stroke="#BDC1CD" stroke-width="1"/>
+<text x="368.0" y="116" text-anchor="middle">-1.5</text>
+<path d="M506.0 126V781" stroke="#565E72" stroke-width="1"/>
+<text x="506.0" y="116" text-anchor="middle">0</text>
+<path d="M644.0 126V781" stroke="#BDC1CD" stroke-width="1"/>
+<text x="644.0" y="116" text-anchor="middle">1.5</text>
+<path d="M782.0 126V781" stroke="#BDC1CD" stroke-width="1"/>
+<text x="782.0" y="116" text-anchor="middle">3</text>
+<text x="32" y="195" font-weight="600">101</text>
+<text x="106" y="160">V12</text>
+<path d="M506 154H432.345" stroke="#565E72" stroke-width="3"/>
+<circle cx="432.34483943662735" cy="154" r="6" fill="#565E72"/>
+<text x="946" y="160" fill="#565E72" text-anchor="end">-0.801</text>
+<text x="106" y="195">V13</text>
+<path d="M506 189H573.294" stroke="#242633" stroke-width="3"/>
+<rect x="567.2940529357721" y="183" width="12" height="12" fill="#242633"/>
+<text x="946" y="195" fill="#242633" text-anchor="end">+0.731</text>
+<text x="106" y="230">V13Q</text>
+<path d="M506 224H638.203" stroke="#A6473B" stroke-width="3"/>
+<path d="M638.2034291206353 216l8 8-8 8-8-8Z" fill="#A6473B"/>
+<text x="946" y="230" fill="#A6473B" text-anchor="end">+1.437</text>
+<path d="M30 255H990" stroke="#BDC1CD"/>
+<text x="32" y="327" font-weight="600">202</text>
+<text x="106" y="292">V12</text>
+<path d="M506 286H698.709" stroke="#565E72" stroke-width="3"/>
+<circle cx="698.7090665395908" cy="286" r="6" fill="#565E72"/>
+<text x="946" y="292" fill="#565E72" text-anchor="end">+2.095</text>
+<text x="106" y="327">V13</text>
+<path d="M506 321H501.476" stroke="#242633" stroke-width="3"/>
+<rect x="495.4758767724969" y="315" width="12" height="12" fill="#242633"/>
+<text x="946" y="327" fill="#242633" text-anchor="end">-0.049</text>
+<text x="106" y="362">V13Q</text>
+<path d="M506 356H641.917" stroke="#A6473B" stroke-width="3"/>
+<path d="M641.9168143349679 348l8 8-8 8-8-8Z" fill="#A6473B"/>
+<text x="946" y="362" fill="#A6473B" text-anchor="end">+1.477</text>
+<path d="M30 387H990" stroke="#BDC1CD"/>
+<text x="32" y="459" font-weight="600">303</text>
+<text x="106" y="424">V12</text>
+<path d="M506 418H650.601" stroke="#565E72" stroke-width="3"/>
+<circle cx="650.600881621647" cy="418" r="6" fill="#565E72"/>
+<text x="946" y="424" fill="#565E72" text-anchor="end">+1.572</text>
+<text x="106" y="459">V13</text>
+<path d="M506 453H568.883" stroke="#242633" stroke-width="3"/>
+<rect x="562.8827742951459" y="447" width="12" height="12" fill="#242633"/>
+<text x="946" y="459" fill="#242633" text-anchor="end">+0.684</text>
+<text x="106" y="494">V13Q</text>
+<path d="M506 488H510.748" stroke="#A6473B" stroke-width="3"/>
+<path d="M510.74799070243876 480l8 8-8 8-8-8Z" fill="#A6473B"/>
+<text x="946" y="494" fill="#A6473B" text-anchor="end">+0.052</text>
+<path d="M30 519H990" stroke="#BDC1CD"/>
+<text x="32" y="591" font-weight="600">404</text>
+<text x="106" y="556">V12</text>
+<path d="M506 550H644.880" stroke="#565E72" stroke-width="3"/>
+<circle cx="644.8804533394335" cy="550" r="6" fill="#565E72"/>
+<text x="946" y="556" fill="#565E72" text-anchor="end">+1.510</text>
+<text x="106" y="591">V13</text>
+<path d="M506 585H713.623" stroke="#242633" stroke-width="3"/>
+<rect x="707.6231680588253" y="579" width="12" height="12" fill="#242633"/>
+<text x="946" y="591" fill="#242633" text-anchor="end">+2.257</text>
+<text x="106" y="626">V13Q</text>
+<path d="M506 620H668.235" stroke="#A6473B" stroke-width="3"/>
+<path d="M668.235357863606 612l8 8-8 8-8-8Z" fill="#A6473B"/>
+<text x="946" y="626" fill="#A6473B" text-anchor="end">+1.763</text>
+<path d="M30 651H990" stroke="#BDC1CD"/>
+<text x="32" y="723" font-weight="600">505</text>
+<text x="106" y="688">V12</text>
+<path d="M506 682H572.191" stroke="#565E72" stroke-width="3"/>
+<circle cx="572.1914752872473" cy="682" r="6" fill="#565E72"/>
+<text x="946" y="688" fill="#565E72" text-anchor="end">+0.719</text>
+<text x="106" y="723">V13</text>
+<path d="M506 717H613.892" stroke="#242633" stroke-width="3"/>
+<rect x="607.8918971722513" y="711" width="12" height="12" fill="#242633"/>
+<text x="946" y="723" fill="#242633" text-anchor="end">+1.173</text>
+<text x="106" y="758">V13Q</text>
+<path d="M506 752H492.575" stroke="#A6473B" stroke-width="3"/>
+<path d="M492.574700634367 744l8 8-8 8-8-8Z" fill="#A6473B"/>
+<text x="946" y="758" fill="#A6473B" text-anchor="end">-0.146</text>
+<text x="32" y="814" fill="#565E72" font-size="16">数据来自 drift.csv。每行对应一个初速种子的一条轨迹，正负号表示总能量的变化方向。</text></g></svg>
