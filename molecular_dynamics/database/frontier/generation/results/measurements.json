@@ -1,0 +1,2963 @@
+{
+  "short_19001": {
+    "arm": "short",
+    "seed": 19001,
+    "props": {
+      "DeviceIndex": "0",
+      "DeviceName": "Apple M2 Pro",
+      "OpenCLPlatformIndex": "0",
+      "OpenCLPlatformName": "Apple",
+      "Precision": "single",
+      "UseCpuPme": "false",
+      "DisablePmeStream": "false"
+    },
+    "openmm": "8.6.1",
+    "initial_u": -115272.25160841667,
+    "initial_peak": 4521.754366762401,
+    "n": 64,
+    "k": 4,
+    "steps_per_start": 250,
+    "steps": 1000,
+    "total_ps": 2.0,
+    "imports_s": 0.0935248751193285,
+    "init_s": 0.3271183748729527,
+    "generation_s": 0.04277187492698431,
+    "selection_s": 0.1325150839984417,
+    "prepare_s": 0.2813959999475628,
+    "md_s": 6.2985419179312885,
+    "audit_s": 0.005918167531490326,
+    "write_s": 0.3806814581621438,
+    "process_inner_s": 7.563681834144518,
+    "proposal": {
+      "n": 64,
+      "k": 4,
+      "seed": 19001,
+      "selected_ids": [
+        49,
+        22,
+        11,
+        34
+      ],
+      "selected": [
+        {
+          "id": 49,
+          "weight": 0.484375,
+          "ca_rms_nm": 0.03434859990328824,
+          "ca_max_nm": 0.08181036977256892,
+          "max_bond_change_nm": 0.0014911400691825505,
+          "contact_flips": 0,
+          "clash_count": 0,
+          "clash_score": 4.727852112109753
+        },
+        {
+          "id": 22,
+          "weight": 0.203125,
+          "ca_rms_nm": 0.0325314901585789,
+          "ca_max_nm": 0.07447187225365806,
+          "max_bond_change_nm": 0.0007706968963742122,
+          "contact_flips": 1,
+          "clash_count": 0,
+          "clash_score": 2.9299220107955923
+        },
+        {
+          "id": 11,
+          "weight": 0.234375,
+          "ca_rms_nm": 0.03408396089050396,
+          "ca_max_nm": 0.06767318055882139,
+          "max_bond_change_nm": 0.0013601549560470494,
+          "contact_flips": 1,
+          "clash_count": 1,
+          "clash_score": 5.405035723483402
+        },
+        {
+          "id": 34,
+          "weight": 0.078125,
+          "ca_rms_nm": 0.0383838892151089,
+          "ca_max_nm": 0.0803561733376883,
+          "max_bond_change_nm": 0.0010404878936385031,
+          "contact_flips": 1,
+          "clash_count": 0,
+          "clash_score": 4.044811780834964
+        }
+      ],
+      "generation_s": 0.04277187492698431,
+      "selection_s": 0.1325150839984417,
+      "max_shift_nm": 0.17000000000000004,
+      "mean_contact_distance": 0.4703210895897121,
+      "proposal_weights": "nearest-representative mass, not equilibrium"
+    },
+    "wall_s": 7.639727459056303
+  },
+  "single_19001": {
+    "arm": "single",
+    "seed": 19001,
+    "props": {
+      "DeviceIndex": "0",
+      "DeviceName": "Apple M2 Pro",
+      "OpenCLPlatformIndex": "0",
+      "OpenCLPlatformName": "Apple",
+      "Precision": "single",
+      "UseCpuPme": "false",
+      "DisablePmeStream": "false"
+    },
+    "openmm": "8.6.1",
+    "initial_u": -115272.24965529167,
+    "initial_peak": 4521.754366762401,
+    "n": 1,
+    "k": 1,
+    "steps_per_start": 4000,
+    "steps": 4000,
+    "total_ps": 8.0,
+    "imports_s": 0.10679870820604265,
+    "init_s": 0.34084958280436695,
+    "generation_s": 0.0,
+    "selection_s": 0.0,
+    "prepare_s": 0.023734707850962877,
+    "md_s": 23.5547092508059,
+    "audit_s": 0.006508539197966456,
+    "write_s": 0.29392779199406505,
+    "process_inner_s": 24.32706525013782,
+    "proposal": {
+      "generation_s": 0.0,
+      "selection_s": 0.0,
+      "selected_ids": [
+        0
+      ]
+    },
+    "wall_s": 24.380734541919082
+  },
+  "four_19001": {
+    "arm": "four",
+    "seed": 19001,
+    "props": {
+      "DeviceIndex": "0",
+      "DeviceName": "Apple M2 Pro",
+      "OpenCLPlatformIndex": "0",
+      "OpenCLPlatformName": "Apple",
+      "Precision": "single",
+      "UseCpuPme": "false",
+      "DisablePmeStream": "false"
+    },
+    "openmm": "8.6.1",
+    "initial_u": -115272.24477247917,
+    "initial_peak": 4521.754366762401,
+    "n": 64,
+    "k": 4,
+    "steps_per_start": 1000,
+    "steps": 4000,
+    "total_ps": 8.0,
+    "imports_s": 0.10728141688741744,
+    "init_s": 0.3454036668408662,
+    "generation_s": 0.04267495800741017,
+    "selection_s": 0.13962345896288753,
+    "prepare_s": 0.2818106252234429,
+    "md_s": 24.400513622909784,
+    "audit_s": 0.006262250477448106,
+    "write_s": 0.3342273330781609,
+    "process_inner_s": 25.659216083819047,
+    "proposal": {
+      "n": 64,
+      "k": 4,
+      "seed": 19001,
+      "selected_ids": [
+        49,
+        22,
+        11,
+        34
+      ],
+      "selected": [
+        {
+          "id": 49,
+          "weight": 0.484375,
+          "ca_rms_nm": 0.03434859990328824,
+          "ca_max_nm": 0.08181036977256892,
+          "max_bond_change_nm": 0.0014911400691825505,
+          "contact_flips": 0,
+          "clash_count": 0,
+          "clash_score": 4.727852112109753
+        },
+        {
+          "id": 22,
+          "weight": 0.203125,
+          "ca_rms_nm": 0.0325314901585789,
+          "ca_max_nm": 0.07447187225365806,
+          "max_bond_change_nm": 0.0007706968963742122,
+          "contact_flips": 1,
+          "clash_count": 0,
+          "clash_score": 2.9299220107955923
+        },
+        {
+          "id": 11,
+          "weight": 0.234375,
+          "ca_rms_nm": 0.03408396089050396,
+          "ca_max_nm": 0.06767318055882139,
+          "max_bond_change_nm": 0.0013601549560470494,
+          "contact_flips": 1,
+          "clash_count": 1,
+          "clash_score": 5.405035723483402
+        },
+        {
+          "id": 34,
+          "weight": 0.078125,
+          "ca_rms_nm": 0.0383838892151089,
+          "ca_max_nm": 0.0803561733376883,
+          "max_bond_change_nm": 0.0010404878936385031,
+          "contact_flips": 1,
+          "clash_count": 0,
+          "clash_score": 4.044811780834964
+        }
+      ],
+      "generation_s": 0.04267495800741017,
+      "selection_s": 0.13962345896288753,
+      "max_shift_nm": 0.17000000000000004,
+      "mean_contact_distance": 0.4703210895897121,
+      "proposal_weights": "nearest-representative mass, not equilibrium"
+    },
+    "wall_s": 25.710418542148545
+  },
+  "replica_19001": {
+    "arm": "replica",
+    "seed": 19001,
+    "props": {
+      "DeviceIndex": "0",
+      "DeviceName": "Apple M2 Pro",
+      "OpenCLPlatformIndex": "0",
+      "OpenCLPlatformName": "Apple",
+      "Precision": "single",
+      "UseCpuPme": "false",
+      "DisablePmeStream": "false"
+    },
+    "openmm": "8.6.1",
+    "initial_u": -115272.25942091667,
+    "initial_peak": 4521.754366762401,
+    "n": 4,
+    "k": 4,
+    "steps_per_start": 1000,
+    "steps": 4000,
+    "total_ps": 8.0,
+    "imports_s": 0.10179070802405477,
+    "init_s": 0.33602966694161296,
+    "generation_s": 0.0,
+    "selection_s": 0.0,
+    "prepare_s": 0.11436595767736435,
+    "md_s": 24.281906040851027,
+    "audit_s": 0.00719745852984488,
+    "write_s": 0.36381754209287465,
+    "process_inner_s": 25.206055625109002,
+    "proposal": {
+      "generation_s": 0.0,
+      "selection_s": 0.0,
+      "selected_ids": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    "wall_s": 25.255389166995883
+  },
+  "eight_19001": {
+    "arm": "eight",
+    "seed": 19001,
+    "props": {
+      "DeviceIndex": "0",
+      "DeviceName": "Apple M2 Pro",
+      "OpenCLPlatformIndex": "0",
+      "OpenCLPlatformName": "Apple",
+      "Precision": "single",
+      "UseCpuPme": "false",
+      "DisablePmeStream": "false"
+    },
+    "openmm": "8.6.1",
+    "initial_u": -115272.25160841667,
+    "initial_peak": 4521.754366762401,
+    "n": 64,
+    "k": 8,
+    "steps_per_start": 500,
+    "steps": 4000,
+    "total_ps": 8.0,
+    "imports_s": 0.1419886250514537,
+    "init_s": 0.364774625049904,
+    "generation_s": 0.050285666016861796,
+    "selection_s": 0.1350805840920657,
+    "prepare_s": 0.5830158318858594,
+    "md_s": 23.49341549980454,
+    "audit_s": 0.01199275185354054,
+    "write_s": 0.673383415909484,
+    "process_inner_s": 25.455633082892746,
+    "proposal": {
+      "n": 64,
+      "k": 8,
+      "seed": 19001,
+      "selected_ids": [
+        49,
+        22,
+        11,
+        34,
+        46,
+        45,
+        55,
+        58
+      ],
+      "selected": [
+        {
+          "id": 49,
+          "weight": 0.171875,
+          "ca_rms_nm": 0.03434859990328824,
+          "ca_max_nm": 0.08181036977256892,
+          "max_bond_change_nm": 0.0014911400691825505,
+          "contact_flips": 0,
+          "clash_count": 0,
+          "clash_score": 4.727852112109753
+        },
+        {
+          "id": 22,
+          "weight": 0.1875,
+          "ca_rms_nm": 0.0325314901585789,
+          "ca_max_nm": 0.07447187225365806,
+          "max_bond_change_nm": 0.0007706968963742122,
+          "contact_flips": 1,
+          "clash_count": 0,
+          "clash_score": 2.9299220107955923
+        },
+        {
+          "id": 11,
+          "weight": 0.203125,
+          "ca_rms_nm": 0.03408396089050396,
+          "ca_max_nm": 0.06767318055882139,
+          "max_bond_change_nm": 0.0013601549560470494,
+          "contact_flips": 1,
+          "clash_count": 1,
+          "clash_score": 5.405035723483402
+        },
+        {
+          "id": 34,
+          "weight": 0.0625,
+          "ca_rms_nm": 0.0383838892151089,
+          "ca_max_nm": 0.0803561733376883,
+          "max_bond_change_nm": 0.0010404878936385031,
+          "contact_flips": 1,
+          "clash_count": 0,
+          "clash_score": 4.044811780834964
+        },
+        {
+          "id": 46,
+          "weight": 0.125,
+          "ca_rms_nm": 0.04856565315376835,
+          "ca_max_nm": 0.08572498927011069,
+          "max_bond_change_nm": 0.0015311106660714224,
+          "contact_flips": 1,
+          "clash_count": 2,
+          "clash_score": 5.9365785056326
+        },
+        {
+          "id": 45,
+          "weight": 0.03125,
+          "ca_rms_nm": 0.04457550110003557,
+          "ca_max_nm": 0.10986333413177948,
+          "max_bond_change_nm": 0.0019143084526330456,
+          "contact_flips": 4,
+          "clash_count": 3,
+          "clash_score": 15.048077070847514
+        },
+        {
+          "id": 55,
+          "weight": 0.109375,
+          "ca_rms_nm": 0.03262715604470131,
+          "ca_max_nm": 0.0612683929716328,
+          "max_bond_change_nm": 0.0010540230255919325,
+          "contact_flips": 0,
+          "clash_count": 0,
+          "clash_score": 3.0736681385149804
+        },
+        {
+          "id": 58,
+          "weight": 0.109375,
+          "ca_rms_nm": 0.04204836147915266,
+          "ca_max_nm": 0.0804538516145916,
+          "max_bond_change_nm": 0.0016279875657739806,
+          "contact_flips": 0,
+          "clash_count": 0,
+          "clash_score": 4.875403871684186
+        }
+      ],
+      "generation_s": 0.050285666016861796,
+      "selection_s": 0.1350805840920657,
+      "max_shift_nm": 0.17000000000000004,
+      "mean_contact_distance": 0.40848825763968644,
+      "proposal_weights": "nearest-representative mass, not equilibrium"
+    },
+    "wall_s": 25.509597375057638
+  },
+  "eight_19002": {
+    "arm": "eight",
+    "seed": 19002,
+    "props": {
+      "DeviceIndex": "0",
+      "DeviceName": "Apple M2 Pro",
+      "OpenCLPlatformIndex": "0",
+      "OpenCLPlatformName": "Apple",
+      "Precision": "single",
+      "UseCpuPme": "false",
+      "DisablePmeStream": "false"
+    },
+    "openmm": "8.6.1",
+    "initial_u": -115272.24672560417,
+    "initial_peak": 4521.754366762401,
+    "n": 64,
+    "k": 8,
+    "steps_per_start": 500,
+    "steps": 4000,
+    "total_ps": 8.0,
+    "imports_s": 0.10329562495462596,
+    "init_s": 0.33027599984779954,
+    "generation_s": 0.041498041013255715,
+    "selection_s": 0.13607949996367097,
+    "prepare_s": 0.831340332981199,
+    "md_s": 24.284914455842227,
+    "audit_s": 0.012387500843033195,
+    "write_s": 0.666763833956793,
+    "process_inner_s": 26.40822199988179,
+    "proposal": {
+      "n": 64,
+      "k": 8,
+      "seed": 19002,
+      "selected_ids": [
+        34,
+        20,
+        42,
+        25,
+        12,
+        37,
+        5,
+        27
+      ],
+      "selected": [
+        {
+          "id": 34,
+          "weight": 0.171875,
+          "ca_rms_nm": 0.03686122026761214,
+          "ca_max_nm": 0.05808359672501679,
+          "max_bond_change_nm": 0.0008905908041180743,
+          "contact_flips": 0,
+          "clash_count": 1,
+          "clash_score": 4.067306752619179
+        },
+        {
+          "id": 20,
+          "weight": 0.3125,
+          "ca_rms_nm": 0.033116400548715924,
+          "ca_max_nm": 0.08546273947516453,
+          "max_bond_change_nm": 0.001754251653976413,
+          "contact_flips": 1,
+          "clash_count": 2,
+          "clash_score": 9.445534134007413
+        },
+        {
+          "id": 42,
+          "weight": 0.203125,
+          "ca_rms_nm": 0.03236145359463505,
+          "ca_max_nm": 0.07817334938189627,
+          "max_bond_change_nm": 0.0018146956313956075,
+          "contact_flips": 0,
+          "clash_count": 0,
+          "clash_score": 3.8055287016900006
+        },
+        {
+          "id": 25,
+          "weight": 0.09375,
+          "ca_rms_nm": 0.04682628288304521,
+          "ca_max_nm": 0.13879593655015615,
+          "max_bond_change_nm": 0.0039742878221376565,
+          "contact_flips": 2,
+          "clash_count": 3,
+          "clash_score": 19.179364110681256
+        },
+        {
+          "id": 12,
+          "weight": 0.125,
+          "ca_rms_nm": 0.03759150018689201,
+          "ca_max_nm": 0.07324763816309951,
+          "max_bond_change_nm": 0.0010760323617506617,
+          "contact_flips": 0,
+          "clash_count": 0,
+          "clash_score": 3.4288840947974744
+        },
+        {
+          "id": 37,
+          "weight": 0.0625,
+          "ca_rms_nm": 0.03968340628292659,
+          "ca_max_nm": 0.09268230279313742,
+          "max_bond_change_nm": 0.0014330204295364968,
+          "contact_flips": 2,
+          "clash_count": 1,
+          "clash_score": 7.910452140604789
+        },
+        {
+          "id": 5,
+          "weight": 0.015625,
+          "ca_rms_nm": 0.05681857088433,
+          "ca_max_nm": 0.12033725120015117,
+          "max_bond_change_nm": 0.006495404821704909,
+          "contact_flips": 4,
+          "clash_count": 21,
+          "clash_score": 80.92886943437094
+        },
+        {
+          "id": 27,
+          "weight": 0.015625,
+          "ca_rms_nm": 0.07189609666275071,
+          "ca_max_nm": 0.1034979502236543,
+          "max_bond_change_nm": 0.0036106202772590024,
+          "contact_flips": 4,
+          "clash_count": 4,
+          "clash_score": 24.742703993855894
+        }
+      ],
+      "generation_s": 0.041498041013255715,
+      "selection_s": 0.13607949996367097,
+      "max_shift_nm": 0.17000000000000004,
+      "mean_contact_distance": 0.4524604504703169,
+      "proposal_weights": "nearest-representative mass, not equilibrium"
+    },
+    "wall_s": 26.47022870904766
+  },
+  "replica_19002": {
+    "arm": "replica",
+    "seed": 19002,
+    "props": {
+      "DeviceIndex": "0",
+      "DeviceName": "Apple M2 Pro",
+      "OpenCLPlatformIndex": "0",
+      "OpenCLPlatformName": "Apple",
+      "Precision": "single",
+      "UseCpuPme": "false",
+      "DisablePmeStream": "false"
+    },
+    "openmm": "8.6.1",
+    "initial_u": -115272.24867872917,
+    "initial_peak": 4521.754366762401,
+    "n": 4,
+    "k": 4,
+    "steps_per_start": 1000,
+    "steps": 4000,
+    "total_ps": 8.0,
+    "imports_s": 0.10182904195971787,
+    "init_s": 0.36155733396299183,
+    "generation_s": 0.0,
+    "selection_s": 0.0,
+    "prepare_s": 0.12975020962767303,
+    "md_s": 24.464462792966515,
+    "audit_s": 0.0070097113493829966,
+    "write_s": 0.36355241597630084,
+    "process_inner_s": 25.428974458016455,
+    "proposal": {
+      "generation_s": 0.0,
+      "selection_s": 0.0,
+      "selected_ids": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    "wall_s": 25.480108791962266
+  },
+  "four_19002": {
+    "arm": "four",
+    "seed": 19002,
+    "props": {
+      "DeviceIndex": "0",
+      "DeviceName": "Apple M2 Pro",
+      "OpenCLPlatformIndex": "0",
+      "OpenCLPlatformName": "Apple",
+      "Precision": "single",
+      "UseCpuPme": "false",
+      "DisablePmeStream": "false"
+    },
+    "openmm": "8.6.1",
+    "initial_u": -115272.25746779167,
+    "initial_peak": 4521.754366762401,
+    "n": 64,
+    "k": 4,
+    "steps_per_start": 1000,
+    "steps": 4000,
+    "total_ps": 8.0,
+    "imports_s": 0.10150300012901425,
+    "init_s": 0.33391716703772545,
+    "generation_s": 0.04269308387301862,
+    "selection_s": 0.14251733315177262,
+    "prepare_s": 0.3873170001897961,
+    "md_s": 24.351119667990133,
+    "audit_s": 0.007382495561614633,
+    "write_s": 0.3365147919394076,
+    "process_inner_s": 25.70434237504378,
+    "proposal": {
+      "n": 64,
+      "k": 4,
+      "seed": 19002,
+      "selected_ids": [
+        34,
+        20,
+        42,
+        25
+      ],
+      "selected": [
+        {
+          "id": 34,
+          "weight": 0.25,
+          "ca_rms_nm": 0.03686122026761214,
+          "ca_max_nm": 0.05808359672501679,
+          "max_bond_change_nm": 0.0008905908041180743,
+          "contact_flips": 0,
+          "clash_count": 1,
+          "clash_score": 4.067306752619179
+        },
+        {
+          "id": 20,
+          "weight": 0.3125,
+          "ca_rms_nm": 0.033116400548715924,
+          "ca_max_nm": 0.08546273947516453,
+          "max_bond_change_nm": 0.001754251653976413,
+          "contact_flips": 1,
+          "clash_count": 2,
+          "clash_score": 9.445534134007413
+        },
+        {
+          "id": 42,
+          "weight": 0.265625,
+          "ca_rms_nm": 0.03236145359463505,
+          "ca_max_nm": 0.07817334938189627,
+          "max_bond_change_nm": 0.0018146956313956075,
+          "contact_flips": 0,
+          "clash_count": 0,
+          "clash_score": 3.8055287016900006
+        },
+        {
+          "id": 25,
+          "weight": 0.171875,
+          "ca_rms_nm": 0.04682628288304521,
+          "ca_max_nm": 0.13879593655015615,
+          "max_bond_change_nm": 0.0039742878221376565,
+          "contact_flips": 2,
+          "clash_count": 3,
+          "clash_score": 19.179364110681256
+        }
+      ],
+      "generation_s": 0.04269308387301862,
+      "selection_s": 0.14251733315177262,
+      "max_shift_nm": 0.17000000000000004,
+      "mean_contact_distance": 0.5165896767584993,
+      "proposal_weights": "nearest-representative mass, not equilibrium"
+    },
+    "wall_s": 25.7543514999561
+  },
+  "single_19002": {
+    "arm": "single",
+    "seed": 19002,
+    "props": {
+      "DeviceIndex": "0",
+      "DeviceName": "Apple M2 Pro",
+      "OpenCLPlatformIndex": "0",
+      "OpenCLPlatformName": "Apple",
+      "Precision": "single",
+      "UseCpuPme": "false",
+      "DisablePmeStream": "false"
+    },
+    "openmm": "8.6.1",
+    "initial_u": -115272.24672560417,
+    "initial_peak": 4521.754366762401,
+    "n": 1,
+    "k": 1,
+    "steps_per_start": 4000,
+    "steps": 4000,
+    "total_ps": 8.0,
+    "imports_s": 0.09988854103721678,
+    "init_s": 0.3355215420015156,
+    "generation_s": 0.0,
+    "selection_s": 0.0,
+    "prepare_s": 0.024944499833509326,
+    "md_s": 24.714956123847514,
+    "audit_s": 0.006114418152719736,
+    "write_s": 0.28662033402360976,
+    "process_inner_s": 25.46835379092954,
+    "proposal": {
+      "generation_s": 0.0,
+      "selection_s": 0.0,
+      "selected_ids": [
+        0
+      ]
+    },
+    "wall_s": 25.51671920903027
+  },
+  "short_19002": {
+    "arm": "short",
+    "seed": 19002,
+    "props": {
+      "DeviceIndex": "0",
+      "DeviceName": "Apple M2 Pro",
+      "OpenCLPlatformIndex": "0",
+      "OpenCLPlatformName": "Apple",
+      "Precision": "single",
+      "UseCpuPme": "false",
+      "DisablePmeStream": "false"
+    },
+    "openmm": "8.6.1",
+    "initial_u": -115272.25160841667,
+    "initial_peak": 4521.754366762401,
+    "n": 64,
+    "k": 4,
+    "steps_per_start": 250,
+    "steps": 1000,
+    "total_ps": 2.0,
+    "imports_s": 0.09596004104241729,
+    "init_s": 0.31776508316397667,
+    "generation_s": 0.04415275016799569,
+    "selection_s": 0.12899691588245332,
+    "prepare_s": 0.3172817083541304,
+    "md_s": 6.2154165408574045,
+    "audit_s": 0.005900749936699867,
+    "write_s": 0.3346656667999923,
+    "process_inner_s": 7.4614795001689345,
+    "proposal": {
+      "n": 64,
+      "k": 4,
+      "seed": 19002,
+      "selected_ids": [
+        34,
+        20,
+        42,
+        25
+      ],
+      "selected": [
+        {
+          "id": 34,
+          "weight": 0.25,
+          "ca_rms_nm": 0.03686122026761214,
+          "ca_max_nm": 0.05808359672501679,
+          "max_bond_change_nm": 0.0008905908041180743,
+          "contact_flips": 0,
+          "clash_count": 1,
+          "clash_score": 4.067306752619179
+        },
+        {
+          "id": 20,
+          "weight": 0.3125,
+          "ca_rms_nm": 0.033116400548715924,
+          "ca_max_nm": 0.08546273947516453,
+          "max_bond_change_nm": 0.001754251653976413,
+          "contact_flips": 1,
+          "clash_count": 2,
+          "clash_score": 9.445534134007413
+        },
+        {
+          "id": 42,
+          "weight": 0.265625,
+          "ca_rms_nm": 0.03236145359463505,
+          "ca_max_nm": 0.07817334938189627,
+          "max_bond_change_nm": 0.0018146956313956075,
+          "contact_flips": 0,
+          "clash_count": 0,
+          "clash_score": 3.8055287016900006
+        },
+        {
+          "id": 25,
+          "weight": 0.171875,
+          "ca_rms_nm": 0.04682628288304521,
+          "ca_max_nm": 0.13879593655015615,
+          "max_bond_change_nm": 0.0039742878221376565,
+          "contact_flips": 2,
+          "clash_count": 3,
+          "clash_score": 19.179364110681256
+        }
+      ],
+      "generation_s": 0.04415275016799569,
+      "selection_s": 0.12899691588245332,
+      "max_shift_nm": 0.17000000000000004,
+      "mean_contact_distance": 0.5165896767584993,
+      "proposal_weights": "nearest-representative mass, not equilibrium"
+    },
+    "wall_s": 7.512778999982402
+  },
+  "four_19003": {
+    "arm": "four",
+    "seed": 19003,
+    "props": {
+      "DeviceIndex": "0",
+      "DeviceName": "Apple M2 Pro",
+      "OpenCLPlatformIndex": "0",
+      "OpenCLPlatformName": "Apple",
+      "Precision": "single",
+      "UseCpuPme": "false",
+      "DisablePmeStream": "false"
+    },
+    "openmm": "8.6.1",
+    "initial_u": -115272.24086622917,
+    "initial_peak": 4521.754366762401,
+    "n": 64,
+    "k": 4,
+    "steps_per_start": 1000,
+    "steps": 4000,
+    "total_ps": 8.0,
+    "imports_s": 0.09749600011855364,
+    "init_s": 0.31370587507262826,
+    "generation_s": 0.04098458285443485,
+    "selection_s": 0.1276931669563055,
+    "prepare_s": 0.2512766260188073,
+    "md_s": 18.97428858326748,
+    "audit_s": 0.00682341936044395,
+    "write_s": 0.3659795420244336,
+    "process_inner_s": 20.179896333022043,
+    "proposal": {
+      "n": 64,
+      "k": 4,
+      "seed": 19003,
+      "selected_ids": [
+        61,
+        34,
+        18,
+        11
+      ],
+      "selected": [
+        {
+          "id": 61,
+          "weight": 0.25,
+          "ca_rms_nm": 0.03436679228408535,
+          "ca_max_nm": 0.08231556046383569,
+          "max_bond_change_nm": 0.0011453651141406784,
+          "contact_flips": 0,
+          "clash_count": 2,
+          "clash_score": 6.982576792439301
+        },
+        {
+          "id": 34,
+          "weight": 0.234375,
+          "ca_rms_nm": 0.03509998616109524,
+          "ca_max_nm": 0.08699335620689737,
+          "max_bond_change_nm": 0.0015764295026280128,
+          "contact_flips": 3,
+          "clash_count": 1,
+          "clash_score": 4.540797253643424
+        },
+        {
+          "id": 18,
+          "weight": 0.28125,
+          "ca_rms_nm": 0.032299132139114096,
+          "ca_max_nm": 0.07027922578224276,
+          "max_bond_change_nm": 0.0009937472466762798,
+          "contact_flips": 1,
+          "clash_count": 0,
+          "clash_score": 3.1589836068859434
+        },
+        {
+          "id": 11,
+          "weight": 0.234375,
+          "ca_rms_nm": 0.03307667383390482,
+          "ca_max_nm": 0.06931677468485202,
+          "max_bond_change_nm": 0.002316598514781637,
+          "contact_flips": 0,
+          "clash_count": 1,
+          "clash_score": 5.409184656501217
+        }
+      ],
+      "generation_s": 0.04098458285443485,
+      "selection_s": 0.1276931669563055,
+      "max_shift_nm": 0.17000000000000004,
+      "mean_contact_distance": 0.5394975298725699,
+      "proposal_weights": "nearest-representative mass, not equilibrium"
+    },
+    "wall_s": 20.24792354204692
+  },
+  "short_19003": {
+    "arm": "short",
+    "seed": 19003,
+    "props": {
+      "DeviceIndex": "0",
+      "DeviceName": "Apple M2 Pro",
+      "OpenCLPlatformIndex": "0",
+      "OpenCLPlatformName": "Apple",
+      "Precision": "single",
+      "UseCpuPme": "false",
+      "DisablePmeStream": "false"
+    },
+    "openmm": "8.6.1",
+    "initial_u": -115272.25942091667,
+    "initial_peak": 4521.754366762401,
+    "n": 64,
+    "k": 4,
+    "steps_per_start": 250,
+    "steps": 1000,
+    "total_ps": 2.0,
+    "imports_s": 0.1453474999871105,
+    "init_s": 0.26990445819683373,
+    "generation_s": 0.0456904589664191,
+    "selection_s": 0.15124141611158848,
+    "prepare_s": 0.06060491595417261,
+    "md_s": 1.5098824170418084,
+    "audit_s": 0.006011247867718339,
+    "write_s": 0.3582535421010107,
+    "process_inner_s": 2.5483437911607325,
+    "proposal": {
+      "n": 64,
+      "k": 4,
+      "seed": 19003,
+      "selected_ids": [
+        61,
+        34,
+        18,
+        11
+      ],
+      "selected": [
+        {
+          "id": 61,
+          "weight": 0.25,
+          "ca_rms_nm": 0.03436679228408535,
+          "ca_max_nm": 0.08231556046383569,
+          "max_bond_change_nm": 0.0011453651141406784,
+          "contact_flips": 0,
+          "clash_count": 2,
+          "clash_score": 6.982576792439301
+        },
+        {
+          "id": 34,
+          "weight": 0.234375,
+          "ca_rms_nm": 0.03509998616109524,
+          "ca_max_nm": 0.08699335620689737,
+          "max_bond_change_nm": 0.0015764295026280128,
+          "contact_flips": 3,
+          "clash_count": 1,
+          "clash_score": 4.540797253643424
+        },
+        {
+          "id": 18,
+          "weight": 0.28125,
+          "ca_rms_nm": 0.032299132139114096,
+          "ca_max_nm": 0.07027922578224276,
+          "max_bond_change_nm": 0.0009937472466762798,
+          "contact_flips": 1,
+          "clash_count": 0,
+          "clash_score": 3.1589836068859434
+        },
+        {
+          "id": 11,
+          "weight": 0.234375,
+          "ca_rms_nm": 0.03307667383390482,
+          "ca_max_nm": 0.06931677468485202,
+          "max_bond_change_nm": 0.002316598514781637,
+          "contact_flips": 0,
+          "clash_count": 1,
+          "clash_score": 5.409184656501217
+        }
+      ],
+      "generation_s": 0.0456904589664191,
+      "selection_s": 0.15124141611158848,
+      "max_shift_nm": 0.17000000000000004,
+      "mean_contact_distance": 0.5394975298725699,
+      "proposal_weights": "nearest-representative mass, not equilibrium"
+    },
+    "wall_s": 2.610529583878815
+  },
+  "eight_19003": {
+    "arm": "eight",
+    "seed": 19003,
+    "props": {
+      "DeviceIndex": "0",
+      "DeviceName": "Apple M2 Pro",
+      "OpenCLPlatformIndex": "0",
+      "OpenCLPlatformName": "Apple",
+      "Precision": "single",
+      "UseCpuPme": "false",
+      "DisablePmeStream": "false"
+    },
+    "openmm": "8.6.1",
+    "initial_u": -115272.25063185417,
+    "initial_peak": 4521.754366762401,
+    "n": 64,
+    "k": 8,
+    "steps_per_start": 500,
+    "steps": 4000,
+    "total_ps": 8.0,
+    "imports_s": 0.11730729113332927,
+    "init_s": 0.2635392500087619,
+    "generation_s": 0.04545408394187689,
+    "selection_s": 0.13930966588668525,
+    "prepare_s": 0.2945962059311569,
+    "md_s": 10.476051877252758,
+    "audit_s": 0.01347687328234315,
+    "write_s": 0.652298083063215,
+    "process_inner_s": 12.010075957980007,
+    "proposal": {
+      "n": 64,
+      "k": 8,
+      "seed": 19003,
+      "selected_ids": [
+        61,
+        34,
+        18,
+        11,
+        39,
+        16,
+        63,
+        5
+      ],
+      "selected": [
+        {
+          "id": 61,
+          "weight": 0.203125,
+          "ca_rms_nm": 0.03436679228408535,
+          "ca_max_nm": 0.08231556046383569,
+          "max_bond_change_nm": 0.0011453651141406784,
+          "contact_flips": 0,
+          "clash_count": 2,
+          "clash_score": 6.982576792439301
+        },
+        {
+          "id": 34,
+          "weight": 0.140625,
+          "ca_rms_nm": 0.03509998616109524,
+          "ca_max_nm": 0.08699335620689737,
+          "max_bond_change_nm": 0.0015764295026280128,
+          "contact_flips": 3,
+          "clash_count": 1,
+          "clash_score": 4.540797253643424
+        },
+        {
+          "id": 18,
+          "weight": 0.171875,
+          "ca_rms_nm": 0.032299132139114096,
+          "ca_max_nm": 0.07027922578224276,
+          "max_bond_change_nm": 0.0009937472466762798,
+          "contact_flips": 1,
+          "clash_count": 0,
+          "clash_score": 3.1589836068859434
+        },
+        {
+          "id": 11,
+          "weight": 0.171875,
+          "ca_rms_nm": 0.03307667383390482,
+          "ca_max_nm": 0.06931677468485202,
+          "max_bond_change_nm": 0.002316598514781637,
+          "contact_flips": 0,
+          "clash_count": 1,
+          "clash_score": 5.409184656501217
+        },
+        {
+          "id": 39,
+          "weight": 0.078125,
+          "ca_rms_nm": 0.05877005225327762,
+          "ca_max_nm": 0.10105402340176227,
+          "max_bond_change_nm": 0.0022573187139378337,
+          "contact_flips": 3,
+          "clash_count": 2,
+          "clash_score": 12.566066275538594
+        },
+        {
+          "id": 16,
+          "weight": 0.140625,
+          "ca_rms_nm": 0.05322596133497076,
+          "ca_max_nm": 0.10543877874784932,
+          "max_bond_change_nm": 0.0030750758626764962,
+          "contact_flips": 1,
+          "clash_count": 3,
+          "clash_score": 16.558826005549246
+        },
+        {
+          "id": 63,
+          "weight": 0.046875,
+          "ca_rms_nm": 0.05067837042130653,
+          "ca_max_nm": 0.09052007607875937,
+          "max_bond_change_nm": 0.0030168485065166784,
+          "contact_flips": 1,
+          "clash_count": 1,
+          "clash_score": 9.91740281626142
+        },
+        {
+          "id": 5,
+          "weight": 0.046875,
+          "ca_rms_nm": 0.04970749382559004,
+          "ca_max_nm": 0.09899499311007356,
+          "max_bond_change_nm": 0.005102930617464724,
+          "contact_flips": 3,
+          "clash_count": 9,
+          "clash_score": 25.727216445389594
+        }
+      ],
+      "generation_s": 0.04545408394187689,
+      "selection_s": 0.13930966588668525,
+      "max_shift_nm": 0.17000000000000004,
+      "mean_contact_distance": 0.46050792808491997,
+      "proposal_weights": "nearest-representative mass, not equilibrium"
+    },
+    "wall_s": 12.071029999991879
+  },
+  "single_19003": {
+    "arm": "single",
+    "seed": 19003,
+    "props": {
+      "DeviceIndex": "0",
+      "DeviceName": "Apple M2 Pro",
+      "OpenCLPlatformIndex": "0",
+      "OpenCLPlatformName": "Apple",
+      "Precision": "single",
+      "UseCpuPme": "false",
+      "DisablePmeStream": "false"
+    },
+    "openmm": "8.6.1",
+    "initial_u": -115272.24477247917,
+    "initial_peak": 4521.754366762401,
+    "n": 1,
+    "k": 1,
+    "steps_per_start": 4000,
+    "steps": 4000,
+    "total_ps": 8.0,
+    "imports_s": 0.11239050002768636,
+    "init_s": 0.35261641698889434,
+    "generation_s": 0.0,
+    "selection_s": 0.0,
+    "prepare_s": 0.012079583946615458,
+    "md_s": 23.607914122054353,
+    "audit_s": 0.007071417989209294,
+    "write_s": 0.28469637501984835,
+    "process_inner_s": 24.377091709058732,
+    "proposal": {
+      "generation_s": 0.0,
+      "selection_s": 0.0,
+      "selected_ids": [
+        0
+      ]
+    },
+    "wall_s": 24.42986458283849
+  },
+  "replica_19003": {
+    "arm": "replica",
+    "seed": 19003,
+    "props": {
+      "DeviceIndex": "0",
+      "DeviceName": "Apple M2 Pro",
+      "OpenCLPlatformIndex": "0",
+      "OpenCLPlatformName": "Apple",
+      "Precision": "single",
+      "UseCpuPme": "false",
+      "DisablePmeStream": "false"
+    },
+    "openmm": "8.6.1",
+    "initial_u": -115272.25356154167,
+    "initial_peak": 4521.754366762401,
+    "n": 4,
+    "k": 4,
+    "steps_per_start": 1000,
+    "steps": 4000,
+    "total_ps": 8.0,
+    "imports_s": 0.10376133397221565,
+    "init_s": 0.33650183281861246,
+    "generation_s": 0.0,
+    "selection_s": 0.0,
+    "prepare_s": 0.09188370802439749,
+    "md_s": 23.9416735409759,
+    "audit_s": 0.006408666493371129,
+    "write_s": 0.37053129193373024,
+    "process_inner_s": 24.852182584116235,
+    "proposal": {
+      "generation_s": 0.0,
+      "selection_s": 0.0,
+      "selected_ids": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    "wall_s": 24.908670833101496
+  },
+  "pulse_19101": {
+    "arm": "pulse",
+    "seed": 19101,
+    "props": {
+      "DeviceIndex": "0",
+      "DeviceName": "Apple M2 Pro",
+      "OpenCLPlatformIndex": "0",
+      "OpenCLPlatformName": "Apple",
+      "Precision": "single",
+      "UseCpuPme": "false",
+      "DisablePmeStream": "false"
+    },
+    "openmm": "8.6.1",
+    "initial_u": -115272.25844435417,
+    "initial_peak": 4521.754366762401,
+    "n": 64,
+    "k": 4,
+    "steps_per_start": 40,
+    "steps": 160,
+    "total_ps": 0.32,
+    "imports_s": 0.14973425003699958,
+    "init_s": 0.38331841700710356,
+    "generation_s": 0.05235174996778369,
+    "selection_s": 0.13980691693723202,
+    "prepare_s": 0.22515887580811977,
+    "md_s": 0.8298854166641831,
+    "audit_s": 0.005488538648933172,
+    "write_s": 0.3448293749243021,
+    "process_inner_s": 2.1319572089705616,
+    "proposal": {
+      "n": 64,
+      "k": 4,
+      "seed": 19101,
+      "selected_ids": [
+        58,
+        7,
+        42,
+        31
+      ],
+      "selected": [
+        {
+          "id": 58,
+          "weight": 0.34375,
+          "ca_rms_nm": 0.03558921826894727,
+          "ca_max_nm": 0.06561958021175716,
+          "max_bond_change_nm": 0.0025876072322061905,
+          "contact_flips": 0,
+          "clash_count": 0,
+          "clash_score": 4.210826201193612
+        },
+        {
+          "id": 7,
+          "weight": 0.28125,
+          "ca_rms_nm": 0.03315579221159618,
+          "ca_max_nm": 0.07463073268379007,
+          "max_bond_change_nm": 0.002329778815290229,
+          "contact_flips": 1,
+          "clash_count": 1,
+          "clash_score": 3.491374887525971
+        },
+        {
+          "id": 42,
+          "weight": 0.234375,
+          "ca_rms_nm": 0.03876029106900331,
+          "ca_max_nm": 0.0905978873762472,
+          "max_bond_change_nm": 0.0018061131485354043,
+          "contact_flips": 1,
+          "clash_count": 2,
+          "clash_score": 11.697342467321874
+        },
+        {
+          "id": 31,
+          "weight": 0.140625,
+          "ca_rms_nm": 0.03542850523471486,
+          "ca_max_nm": 0.12025516776693414,
+          "max_bond_change_nm": 0.0016663068641334933,
+          "contact_flips": 0,
+          "clash_count": 3,
+          "clash_score": 10.773730492426523
+        }
+      ],
+      "generation_s": 0.05235174996778369,
+      "selection_s": 0.13980691693723202,
+      "max_shift_nm": 0.17000000000000004,
+      "mean_contact_distance": 0.44373634738098533,
+      "proposal_weights": "nearest-representative mass, not equilibrium"
+    },
+    "wall_s": 2.1860050840768963
+  },
+  "opposite_19101": {
+    "arm": "opposite",
+    "seed": 19101,
+    "props": {
+      "DeviceIndex": "0",
+      "DeviceName": "Apple M2 Pro",
+      "OpenCLPlatformIndex": "0",
+      "OpenCLPlatformName": "Apple",
+      "Precision": "single",
+      "UseCpuPme": "false",
+      "DisablePmeStream": "false"
+    },
+    "openmm": "8.6.1",
+    "initial_u": -115272.24281935417,
+    "initial_peak": 4521.754366762401,
+    "n": 64,
+    "k": 4,
+    "steps_per_start": 40,
+    "steps": 160,
+    "total_ps": 0.32,
+    "imports_s": 0.09469470800831914,
+    "init_s": 0.34533412498421967,
+    "generation_s": 0.033876749919727445,
+    "selection_s": 0.23798512504436076,
+    "prepare_s": 1.3213474596850574,
+    "md_s": 1.1698767074849457,
+    "audit_s": 0.006060079205781221,
+    "write_s": 0.3393937910441309,
+    "process_inner_s": 3.550644291099161,
+    "proposal": {
+      "n": 64,
+      "k": 4,
+      "seed": 19101,
+      "selected_ids": [
+        7,
+        39,
+        17,
+        49
+      ],
+      "selected": [
+        {
+          "id": 7,
+          "weight": 0.25,
+          "ca_rms_nm": 0.09000000000000001,
+          "clash_count": 21,
+          "clash_score": 100.48041083797052
+        },
+        {
+          "id": 39,
+          "weight": 0.25,
+          "ca_rms_nm": 0.09000000000000001,
+          "clash_count": 19,
+          "clash_score": 101.35260094731541
+        },
+        {
+          "id": 17,
+          "weight": 0.25,
+          "ca_rms_nm": 0.09000000000000001,
+          "clash_count": 21,
+          "clash_score": 63.77128565939377
+        },
+        {
+          "id": 49,
+          "weight": 0.25,
+          "ca_rms_nm": 0.09000000000000001,
+          "clash_count": 22,
+          "clash_score": 174.45266328951254
+        }
+      ],
+      "max_shift_nm": 0.26500000000000007,
+      "proposal_weights": "two opposite pairs, uniform",
+      "generation_s": 0.033876749919727445,
+      "selection_s": 0.23798512504436076
+    },
+    "wall_s": 3.6079123748932034
+  },
+  "wide_19101": {
+    "arm": "wide",
+    "seed": 19101,
+    "props": {
+      "DeviceIndex": "0",
+      "DeviceName": "Apple M2 Pro",
+      "OpenCLPlatformIndex": "0",
+      "OpenCLPlatformName": "Apple",
+      "Precision": "single",
+      "UseCpuPme": "false",
+      "DisablePmeStream": "false"
+    },
+    "openmm": "8.6.1",
+    "initial_u": -115272.24379591667,
+    "initial_peak": 4521.754366762401,
+    "n": 64,
+    "k": 4,
+    "steps_per_start": 250,
+    "steps": 1000,
+    "total_ps": 2.0,
+    "imports_s": 0.10006175003945827,
+    "init_s": 0.32576979184523225,
+    "generation_s": 0.03129112510941923,
+    "selection_s": 0.23338358290493488,
+    "prepare_s": 1.3417688759509474,
+    "md_s": 6.259338628267869,
+    "audit_s": 0.006110709859058261,
+    "write_s": 0.3358631250448525,
+    "process_inner_s": 8.635179874952883,
+    "proposal": {
+      "n": 64,
+      "k": 4,
+      "seed": 19101,
+      "selected_ids": [
+        7,
+        39,
+        17,
+        49
+      ],
+      "selected": [
+        {
+          "id": 7,
+          "weight": 0.25,
+          "ca_rms_nm": 0.09000000000000001,
+          "clash_count": 21,
+          "clash_score": 100.48041083797052
+        },
+        {
+          "id": 39,
+          "weight": 0.25,
+          "ca_rms_nm": 0.09000000000000001,
+          "clash_count": 19,
+          "clash_score": 101.35260094731541
+        },
+        {
+          "id": 17,
+          "weight": 0.25,
+          "ca_rms_nm": 0.09000000000000001,
+          "clash_count": 21,
+          "clash_score": 63.77128565939377
+        },
+        {
+          "id": 49,
+          "weight": 0.25,
+          "ca_rms_nm": 0.09000000000000001,
+          "clash_count": 22,
+          "clash_score": 174.45266328951254
+        }
+      ],
+      "max_shift_nm": 0.26500000000000007,
+      "proposal_weights": "two opposite pairs, uniform",
+      "generation_s": 0.03129112510941923,
+      "selection_s": 0.23338358290493488
+    },
+    "wall_s": 8.695007333997637
+  },
+  "opposite_19102": {
+    "arm": "opposite",
+    "seed": 19102,
+    "props": {
+      "DeviceIndex": "0",
+      "DeviceName": "Apple M2 Pro",
+      "OpenCLPlatformIndex": "0",
+      "OpenCLPlatformName": "Apple",
+      "Precision": "single",
+      "UseCpuPme": "false",
+      "DisablePmeStream": "false"
+    },
+    "openmm": "8.6.1",
+    "initial_u": -115272.23891310417,
+    "initial_peak": 4521.754366762401,
+    "n": 64,
+    "k": 4,
+    "steps_per_start": 40,
+    "steps": 160,
+    "total_ps": 0.32,
+    "imports_s": 0.09745691693387926,
+    "init_s": 0.33560929191298783,
+    "generation_s": 0.03462700010277331,
+    "selection_s": 0.23443199996836483,
+    "prepare_s": 0.9677813332527876,
+    "md_s": 1.140022749779746,
+    "audit_s": 0.005929668201133609,
+    "write_s": 0.335788665805012,
+    "process_inner_s": 3.1530207078903913,
+    "proposal": {
+      "n": 64,
+      "k": 4,
+      "seed": 19102,
+      "selected_ids": [
+        3,
+        35,
+        16,
+        48
+      ],
+      "selected": [
+        {
+          "id": 3,
+          "weight": 0.25,
+          "ca_rms_nm": 0.09,
+          "clash_count": 21,
+          "clash_score": 80.30415662599994
+        },
+        {
+          "id": 35,
+          "weight": 0.25,
+          "ca_rms_nm": 0.09,
+          "clash_count": 30,
+          "clash_score": 100.13577828979871
+        },
+        {
+          "id": 16,
+          "weight": 0.25,
+          "ca_rms_nm": 0.08999999999999998,
+          "clash_count": 22,
+          "clash_score": 71.55547768432584
+        },
+        {
+          "id": 48,
+          "weight": 0.25,
+          "ca_rms_nm": 0.08999999999999998,
+          "clash_count": 17,
+          "clash_score": 58.841300213073275
+        }
+      ],
+      "max_shift_nm": 0.265,
+      "proposal_weights": "two opposite pairs, uniform",
+      "generation_s": 0.03462700010277331,
+      "selection_s": 0.23443199996836483
+    },
+    "wall_s": 3.20423512510024
+  },
+  "wide_19102": {
+    "arm": "wide",
+    "seed": 19102,
+    "props": {
+      "DeviceIndex": "0",
+      "DeviceName": "Apple M2 Pro",
+      "OpenCLPlatformIndex": "0",
+      "OpenCLPlatformName": "Apple",
+      "Precision": "single",
+      "UseCpuPme": "false",
+      "DisablePmeStream": "false"
+    },
+    "openmm": "8.6.1",
+    "initial_u": -115272.26039747917,
+    "initial_peak": 4521.754366762401,
+    "n": 64,
+    "k": 4,
+    "steps_per_start": 250,
+    "steps": 1000,
+    "total_ps": 2.0,
+    "imports_s": 0.09297504206188023,
+    "init_s": 0.3932767079677433,
+    "generation_s": 0.06879550009034574,
+    "selection_s": 0.26842183293774724,
+    "prepare_s": 0.892747791018337,
+    "md_s": 6.265764706302434,
+    "audit_s": 0.006312918849289417,
+    "write_s": 0.3406875832006335,
+    "process_inner_s": 8.331374750006944,
+    "proposal": {
+      "n": 64,
+      "k": 4,
+      "seed": 19102,
+      "selected_ids": [
+        3,
+        35,
+        16,
+        48
+      ],
+      "selected": [
+        {
+          "id": 3,
+          "weight": 0.25,
+          "ca_rms_nm": 0.09,
+          "clash_count": 21,
+          "clash_score": 80.30415662599994
+        },
+        {
+          "id": 35,
+          "weight": 0.25,
+          "ca_rms_nm": 0.09,
+          "clash_count": 30,
+          "clash_score": 100.13577828979871
+        },
+        {
+          "id": 16,
+          "weight": 0.25,
+          "ca_rms_nm": 0.08999999999999998,
+          "clash_count": 22,
+          "clash_score": 71.55547768432584
+        },
+        {
+          "id": 48,
+          "weight": 0.25,
+          "ca_rms_nm": 0.08999999999999998,
+          "clash_count": 17,
+          "clash_score": 58.841300213073275
+        }
+      ],
+      "max_shift_nm": 0.265,
+      "proposal_weights": "two opposite pairs, uniform",
+      "generation_s": 0.06879550009034574,
+      "selection_s": 0.26842183293774724
+    },
+    "wall_s": 8.383135791867971
+  },
+  "pulse_19102": {
+    "arm": "pulse",
+    "seed": 19102,
+    "props": {
+      "DeviceIndex": "0",
+      "DeviceName": "Apple M2 Pro",
+      "OpenCLPlatformIndex": "0",
+      "OpenCLPlatformName": "Apple",
+      "Precision": "single",
+      "UseCpuPme": "false",
+      "DisablePmeStream": "false"
+    },
+    "openmm": "8.6.1",
+    "initial_u": -115272.25356154167,
+    "initial_peak": 4521.754366762401,
+    "n": 64,
+    "k": 4,
+    "steps_per_start": 40,
+    "steps": 160,
+    "total_ps": 0.32,
+    "imports_s": 0.10193970799446106,
+    "init_s": 0.3518409999087453,
+    "generation_s": 0.043239915976300836,
+    "selection_s": 0.13615750009194016,
+    "prepare_s": 0.3530405831988901,
+    "md_s": 1.1720484620891511,
+    "audit_s": 0.006232959451153874,
+    "write_s": 0.3377573750913143,
+    "process_inner_s": 2.503574291942641,
+    "proposal": {
+      "n": 64,
+      "k": 4,
+      "seed": 19102,
+      "selected_ids": [
+        23,
+        62,
+        48,
+        40
+      ],
+      "selected": [
+        {
+          "id": 23,
+          "weight": 0.34375,
+          "ca_rms_nm": 0.032067394404506615,
+          "ca_max_nm": 0.0816804197269702,
+          "max_bond_change_nm": 0.001107767748231847,
+          "contact_flips": 1,
+          "clash_count": 0,
+          "clash_score": 4.301655403646005
+        },
+        {
+          "id": 62,
+          "weight": 0.328125,
+          "ca_rms_nm": 0.033028344303183466,
+          "ca_max_nm": 0.06938259692994929,
+          "max_bond_change_nm": 0.002484688956089276,
+          "contact_flips": 0,
+          "clash_count": 0,
+          "clash_score": 3.094277878962535
+        },
+        {
+          "id": 48,
+          "weight": 0.1875,
+          "ca_rms_nm": 0.04107784636997844,
+          "ca_max_nm": 0.07545807824868073,
+          "max_bond_change_nm": 0.0016579959997096716,
+          "contact_flips": 1,
+          "clash_count": 1,
+          "clash_score": 9.443010125425415
+        },
+        {
+          "id": 40,
+          "weight": 0.140625,
+          "ca_rms_nm": 0.03407884661342179,
+          "ca_max_nm": 0.07741179742269524,
+          "max_bond_change_nm": 0.0031699116360511537,
+          "contact_flips": 2,
+          "clash_count": 0,
+          "clash_score": 3.9425695840520945
+        }
+      ],
+      "generation_s": 0.043239915976300836,
+      "selection_s": 0.13615750009194016,
+      "max_shift_nm": 0.17000000000000004,
+      "mean_contact_distance": 0.480037556725371,
+      "proposal_weights": "nearest-representative mass, not equilibrium"
+    },
+    "wall_s": 2.5575036669615656
+  },
+  "wide_19103": {
+    "arm": "wide",
+    "seed": 19103,
+    "props": {
+      "DeviceIndex": "0",
+      "DeviceName": "Apple M2 Pro",
+      "OpenCLPlatformIndex": "0",
+      "OpenCLPlatformName": "Apple",
+      "Precision": "single",
+      "UseCpuPme": "false",
+      "DisablePmeStream": "false"
+    },
+    "openmm": "8.6.1",
+    "initial_u": -115272.24672560417,
+    "initial_peak": 4521.754366762401,
+    "n": 64,
+    "k": 4,
+    "steps_per_start": 250,
+    "steps": 1000,
+    "total_ps": 2.0,
+    "imports_s": 0.10090287495404482,
+    "init_s": 0.3244160420726985,
+    "generation_s": 0.03439483279362321,
+    "selection_s": 0.23978466703556478,
+    "prepare_s": 1.017215333180502,
+    "md_s": 5.866572415223345,
+    "audit_s": 0.007235873257741332,
+    "write_s": 0.33859591698274016,
+    "process_inner_s": 7.93121779197827,
+    "proposal": {
+      "n": 64,
+      "k": 4,
+      "seed": 19103,
+      "selected_ids": [
+        6,
+        38,
+        23,
+        55
+      ],
+      "selected": [
+        {
+          "id": 6,
+          "weight": 0.25,
+          "ca_rms_nm": 0.09000000000000001,
+          "clash_count": 28,
+          "clash_score": 133.91524341502378
+        },
+        {
+          "id": 38,
+          "weight": 0.25,
+          "ca_rms_nm": 0.09000000000000001,
+          "clash_count": 18,
+          "clash_score": 85.57009145572115
+        },
+        {
+          "id": 23,
+          "weight": 0.25,
+          "ca_rms_nm": 0.09000000000000001,
+          "clash_count": 16,
+          "clash_score": 51.54892114360954
+        },
+        {
+          "id": 55,
+          "weight": 0.25,
+          "ca_rms_nm": 0.09000000000000001,
+          "clash_count": 20,
+          "clash_score": 85.87691366352257
+        }
+      ],
+      "max_shift_nm": 0.26500000000000007,
+      "proposal_weights": "two opposite pairs, uniform",
+      "generation_s": 0.03439483279362321,
+      "selection_s": 0.23978466703556478
+    },
+    "wall_s": 7.982937666820362
+  },
+  "pulse_19103": {
+    "arm": "pulse",
+    "seed": 19103,
+    "props": {
+      "DeviceIndex": "0",
+      "DeviceName": "Apple M2 Pro",
+      "OpenCLPlatformIndex": "0",
+      "OpenCLPlatformName": "Apple",
+      "Precision": "single",
+      "UseCpuPme": "false",
+      "DisablePmeStream": "false"
+    },
+    "openmm": "8.6.1",
+    "initial_u": -115272.24477247917,
+    "initial_peak": 4521.754366762401,
+    "n": 64,
+    "k": 4,
+    "steps_per_start": 40,
+    "steps": 160,
+    "total_ps": 0.32,
+    "imports_s": 0.09952033287845552,
+    "init_s": 0.30597337521612644,
+    "generation_s": 0.04029254196211696,
+    "selection_s": 0.13009049999527633,
+    "prepare_s": 0.2586857092101127,
+    "md_s": 1.2013740015681833,
+    "audit_s": 0.0065817495342344046,
+    "write_s": 0.34393062512390316,
+    "process_inner_s": 2.3878204999491572,
+    "proposal": {
+      "n": 64,
+      "k": 4,
+      "seed": 19103,
+      "selected_ids": [
+        0,
+        35,
+        13,
+        55
+      ],
+      "selected": [
+        {
+          "id": 0,
+          "weight": 0.375,
+          "ca_rms_nm": 0.03273604877882673,
+          "ca_max_nm": 0.05726632011309248,
+          "max_bond_change_nm": 0.0009388873547236387,
+          "contact_flips": 0,
+          "clash_count": 0,
+          "clash_score": 2.857389555841081
+        },
+        {
+          "id": 35,
+          "weight": 0.34375,
+          "ca_rms_nm": 0.032323866755862594,
+          "ca_max_nm": 0.07745516913016774,
+          "max_bond_change_nm": 0.001974055585368062,
+          "contact_flips": 1,
+          "clash_count": 0,
+          "clash_score": 4.4505518058044045
+        },
+        {
+          "id": 13,
+          "weight": 0.125,
+          "ca_rms_nm": 0.041074138919984335,
+          "ca_max_nm": 0.08485424086770724,
+          "max_bond_change_nm": 0.0014869878229760713,
+          "contact_flips": 1,
+          "clash_count": 3,
+          "clash_score": 10.247219478448862
+        },
+        {
+          "id": 55,
+          "weight": 0.15625,
+          "ca_rms_nm": 0.033293716654450585,
+          "ca_max_nm": 0.06136702209439053,
+          "max_bond_change_nm": 0.0013299260520120149,
+          "contact_flips": 1,
+          "clash_count": 0,
+          "clash_score": 3.4937842197396183
+        }
+      ],
+      "generation_s": 0.04029254196211696,
+      "selection_s": 0.13009049999527633,
+      "max_shift_nm": 0.17000000000000004,
+      "mean_contact_distance": 0.49855038357512205,
+      "proposal_weights": "nearest-representative mass, not equilibrium"
+    },
+    "wall_s": 2.443646457977593
+  },
+  "opposite_19103": {
+    "arm": "opposite",
+    "seed": 19103,
+    "props": {
+      "DeviceIndex": "0",
+      "DeviceName": "Apple M2 Pro",
+      "OpenCLPlatformIndex": "0",
+      "OpenCLPlatformName": "Apple",
+      "Precision": "single",
+      "UseCpuPme": "false",
+      "DisablePmeStream": "false"
+    },
+    "openmm": "8.6.1",
+    "initial_u": -115272.25746779167,
+    "initial_peak": 4521.754366762401,
+    "n": 64,
+    "k": 4,
+    "steps_per_start": 40,
+    "steps": 160,
+    "total_ps": 0.32,
+    "imports_s": 0.09820104204118252,
+    "init_s": 0.32724512508139014,
+    "generation_s": 0.03400512505322695,
+    "selection_s": 0.24150012503378093,
+    "prepare_s": 1.0445217490196228,
+    "md_s": 1.2155844576191157,
+    "audit_s": 0.005563000682741404,
+    "write_s": 0.35165020800195634,
+    "process_inner_s": 3.3203038331121206,
+    "proposal": {
+      "n": 64,
+      "k": 4,
+      "seed": 19103,
+      "selected_ids": [
+        6,
+        38,
+        23,
+        55
+      ],
+      "selected": [
+        {
+          "id": 6,
+          "weight": 0.25,
+          "ca_rms_nm": 0.09000000000000001,
+          "clash_count": 28,
+          "clash_score": 133.91524341502378
+        },
+        {
+          "id": 38,
+          "weight": 0.25,
+          "ca_rms_nm": 0.09000000000000001,
+          "clash_count": 18,
+          "clash_score": 85.57009145572115
+        },
+        {
+          "id": 23,
+          "weight": 0.25,
+          "ca_rms_nm": 0.09000000000000001,
+          "clash_count": 16,
+          "clash_score": 51.54892114360954
+        },
+        {
+          "id": 55,
+          "weight": 0.25,
+          "ca_rms_nm": 0.09000000000000001,
+          "clash_count": 20,
+          "clash_score": 85.87691366352257
+        }
+      ],
+      "max_shift_nm": 0.26500000000000007,
+      "proposal_weights": "two opposite pairs, uniform",
+      "generation_s": 0.03400512505322695,
+      "selection_s": 0.24150012503378093
+    },
+    "wall_s": 3.3773048338480294
+  },
+  "stock_19201": {
+    "arm": "stock",
+    "seed": 19201,
+    "props": {
+      "DeviceIndex": "0",
+      "DeviceName": "Apple M2 Pro",
+      "OpenCLPlatformIndex": "0",
+      "OpenCLPlatformName": "Apple",
+      "Precision": "single",
+      "UseCpuPme": "false",
+      "DisablePmeStream": "false"
+    },
+    "openmm": "8.6.1",
+    "initial_u": -115272.24867872917,
+    "initial_peak": 4521.754366762401,
+    "n": 64,
+    "k": 4,
+    "steps_per_start": 250,
+    "steps": 1000,
+    "total_ps": 2.0,
+    "imports_s": 0.0933679158333689,
+    "init_s": 0.32485041581094265,
+    "generation_s": 0.04260049993172288,
+    "selection_s": 0.14406037493608892,
+    "prepare_s": 0.3192745829001069,
+    "md_s": 6.2556173333432525,
+    "audit_s": 0.005928416969254613,
+    "write_s": 0.3402560828253627,
+    "process_inner_s": 7.527203707955778,
+    "proposal": {
+      "n": 64,
+      "k": 4,
+      "seed": 19201,
+      "selected_ids": [
+        9,
+        57,
+        45,
+        50
+      ],
+      "selected": [
+        {
+          "id": 9,
+          "weight": 0.203125,
+          "ca_rms_nm": 0.032859460703867374,
+          "ca_max_nm": 0.06785523694139266,
+          "max_bond_change_nm": 0.0017724699248612419,
+          "contact_flips": 0,
+          "clash_count": 0,
+          "clash_score": 3.7046134206984687
+        },
+        {
+          "id": 57,
+          "weight": 0.296875,
+          "ca_rms_nm": 0.0337470189960207,
+          "ca_max_nm": 0.08289222805334742,
+          "max_bond_change_nm": 0.0025211134213575515,
+          "contact_flips": 1,
+          "clash_count": 2,
+          "clash_score": 5.103914011663336
+        },
+        {
+          "id": 45,
+          "weight": 0.3125,
+          "ca_rms_nm": 0.037368954129191036,
+          "ca_max_nm": 0.10097662824062544,
+          "max_bond_change_nm": 0.0023236546198777686,
+          "contact_flips": 0,
+          "clash_count": 1,
+          "clash_score": 7.5625349622957465
+        },
+        {
+          "id": 50,
+          "weight": 0.1875,
+          "ca_rms_nm": 0.034127698334650174,
+          "ca_max_nm": 0.07865634058609294,
+          "max_bond_change_nm": 0.0019422757592275908,
+          "contact_flips": 2,
+          "clash_count": 1,
+          "clash_score": 5.778534526331912
+        }
+      ],
+      "generation_s": 0.04260049993172288,
+      "selection_s": 0.14406037493608892,
+      "max_shift_nm": 0.17000000000000004,
+      "mean_contact_distance": 0.49959300908324467,
+      "proposal_weights": "nearest-representative mass, not equilibrium"
+    },
+    "wall_s": 7.587402416858822
+  },
+  "loop_19201": {
+    "arm": "loop",
+    "seed": 19201,
+    "props": {
+      "DeviceIndex": "0",
+      "DeviceName": "Apple M2 Pro",
+      "OpenCLPlatformIndex": "0",
+      "OpenCLPlatformName": "Apple",
+      "Precision": "single",
+      "UseCpuPme": "false",
+      "DisablePmeStream": "false"
+    },
+    "openmm": "8.6.1",
+    "initial_u": -115273.09581174713,
+    "initial_peak": 4521.844756245251,
+    "n": 64,
+    "k": 4,
+    "steps_per_start": 250,
+    "steps": 1000,
+    "total_ps": 2.0,
+    "imports_s": 1.0643652500584722,
+    "init_s": 0.8405987918376923,
+    "generation_s": 0.042676915880292654,
+    "selection_s": 0.14563808403909206,
+    "prepare_s": 0.3216334586031735,
+    "md_s": 4.961343499133363,
+    "audit_s": 0.006292457925155759,
+    "write_s": 0.34071541600860655,
+    "process_inner_s": 7.724586790893227,
+    "proposal": {
+      "n": 64,
+      "k": 4,
+      "seed": 19201,
+      "selected_ids": [
+        9,
+        57,
+        45,
+        50
+      ],
+      "selected": [
+        {
+          "id": 9,
+          "weight": 0.203125,
+          "ca_rms_nm": 0.032859460601366804,
+          "ca_max_nm": 0.06785522309213242,
+          "max_bond_change_nm": 0.0017724673729857532,
+          "contact_flips": 0,
+          "clash_count": 0,
+          "clash_score": 3.704604550107242
+        },
+        {
+          "id": 57,
+          "weight": 0.296875,
+          "ca_rms_nm": 0.03374701940706959,
+          "ca_max_nm": 0.08289241331349287,
+          "max_bond_change_nm": 0.0025211258448956386,
+          "contact_flips": 1,
+          "clash_count": 2,
+          "clash_score": 5.103916768004825
+        },
+        {
+          "id": 45,
+          "weight": 0.3125,
+          "ca_rms_nm": 0.03736895400672974,
+          "ca_max_nm": 0.10097661374404883,
+          "max_bond_change_nm": 0.0023236544744294763,
+          "contact_flips": 0,
+          "clash_count": 1,
+          "clash_score": 7.562535729906988
+        },
+        {
+          "id": 50,
+          "weight": 0.1875,
+          "ca_rms_nm": 0.034127699280722394,
+          "ca_max_nm": 0.07865632422160768,
+          "max_bond_change_nm": 0.0019422729422381158,
+          "contact_flips": 2,
+          "clash_count": 1,
+          "clash_score": 5.778537525888649
+        }
+      ],
+      "generation_s": 0.042676915880292654,
+      "selection_s": 0.14563808403909206,
+      "max_shift_nm": 0.17000000000000004,
+      "mean_contact_distance": 0.4995930004131086,
+      "proposal_weights": "nearest-representative mass, not equilibrium"
+    },
+    "wall_s": 7.784842458087951
+  },
+  "loop40_19201": {
+    "arm": "loop40",
+    "seed": 19201,
+    "props": {
+      "DeviceIndex": "0",
+      "DeviceName": "Apple M2 Pro",
+      "OpenCLPlatformIndex": "0",
+      "OpenCLPlatformName": "Apple",
+      "Precision": "single",
+      "UseCpuPme": "false",
+      "DisablePmeStream": "false"
+    },
+    "openmm": "8.6.1",
+    "initial_u": -115273.10167112213,
+    "initial_peak": 4521.844756245251,
+    "n": 64,
+    "k": 4,
+    "steps_per_start": 40,
+    "steps": 160,
+    "total_ps": 0.32,
+    "imports_s": 0.09463720791973174,
+    "init_s": 0.32265245891176164,
+    "generation_s": 0.04081779206171632,
+    "selection_s": 0.1382927920203656,
+    "prepare_s": 0.3094550829846412,
+    "md_s": 0.9384992928244174,
+    "audit_s": 0.0055368749890476465,
+    "write_s": 0.34190050000324845,
+    "process_inner_s": 2.1931779999285936,
+    "proposal": {
+      "n": 64,
+      "k": 4,
+      "seed": 19201,
+      "selected_ids": [
+        9,
+        57,
+        45,
+        50
+      ],
+      "selected": [
+        {
+          "id": 9,
+          "weight": 0.203125,
+          "ca_rms_nm": 0.032859460601366804,
+          "ca_max_nm": 0.06785522309213242,
+          "max_bond_change_nm": 0.0017724673729857532,
+          "contact_flips": 0,
+          "clash_count": 0,
+          "clash_score": 3.704604550107242
+        },
+        {
+          "id": 57,
+          "weight": 0.296875,
+          "ca_rms_nm": 0.03374701940706959,
+          "ca_max_nm": 0.08289241331349287,
+          "max_bond_change_nm": 0.0025211258448956386,
+          "contact_flips": 1,
+          "clash_count": 2,
+          "clash_score": 5.103916768004825
+        },
+        {
+          "id": 45,
+          "weight": 0.3125,
+          "ca_rms_nm": 0.03736895400672974,
+          "ca_max_nm": 0.10097661374404883,
+          "max_bond_change_nm": 0.0023236544744294763,
+          "contact_flips": 0,
+          "clash_count": 1,
+          "clash_score": 7.562535729906988
+        },
+        {
+          "id": 50,
+          "weight": 0.1875,
+          "ca_rms_nm": 0.034127699280722394,
+          "ca_max_nm": 0.07865632422160768,
+          "max_bond_change_nm": 0.0019422729422381158,
+          "contact_flips": 2,
+          "clash_count": 1,
+          "clash_score": 5.778537525888649
+        }
+      ],
+      "generation_s": 0.04081779206171632,
+      "selection_s": 0.1382927920203656,
+      "max_shift_nm": 0.17000000000000004,
+      "mean_contact_distance": 0.4995930004131086,
+      "proposal_weights": "nearest-representative mass, not equilibrium"
+    },
+    "wall_s": 2.2467638328671455
+  },
+  "stock40_19201": {
+    "arm": "stock40",
+    "seed": 19201,
+    "props": {
+      "DeviceIndex": "0",
+      "DeviceName": "Apple M2 Pro",
+      "OpenCLPlatformIndex": "0",
+      "OpenCLPlatformName": "Apple",
+      "Precision": "single",
+      "UseCpuPme": "false",
+      "DisablePmeStream": "false"
+    },
+    "openmm": "8.6.1",
+    "initial_u": -115272.25746779167,
+    "initial_peak": 4521.754366762401,
+    "n": 64,
+    "k": 4,
+    "steps_per_start": 40,
+    "steps": 160,
+    "total_ps": 0.32,
+    "imports_s": 0.09964420809410512,
+    "init_s": 0.32115537486970425,
+    "generation_s": 0.04192479094490409,
+    "selection_s": 0.14219362498261034,
+    "prepare_s": 0.35756641579791903,
+    "md_s": 1.1934168739244342,
+    "audit_s": 0.005679957568645477,
+    "write_s": 0.34147945791482925,
+    "process_inner_s": 2.5044450000859797,
+    "proposal": {
+      "n": 64,
+      "k": 4,
+      "seed": 19201,
+      "selected_ids": [
+        9,
+        57,
+        45,
+        50
+      ],
+      "selected": [
+        {
+          "id": 9,
+          "weight": 0.203125,
+          "ca_rms_nm": 0.032859460703867374,
+          "ca_max_nm": 0.06785523694139266,
+          "max_bond_change_nm": 0.0017724699248612419,
+          "contact_flips": 0,
+          "clash_count": 0,
+          "clash_score": 3.7046134206984687
+        },
+        {
+          "id": 57,
+          "weight": 0.296875,
+          "ca_rms_nm": 0.0337470189960207,
+          "ca_max_nm": 0.08289222805334742,
+          "max_bond_change_nm": 0.0025211134213575515,
+          "contact_flips": 1,
+          "clash_count": 2,
+          "clash_score": 5.103914011663336
+        },
+        {
+          "id": 45,
+          "weight": 0.3125,
+          "ca_rms_nm": 0.037368954129191036,
+          "ca_max_nm": 0.10097662824062544,
+          "max_bond_change_nm": 0.0023236546198777686,
+          "contact_flips": 0,
+          "clash_count": 1,
+          "clash_score": 7.5625349622957465
+        },
+        {
+          "id": 50,
+          "weight": 0.1875,
+          "ca_rms_nm": 0.034127698334650174,
+          "ca_max_nm": 0.07865634058609294,
+          "max_bond_change_nm": 0.0019422757592275908,
+          "contact_flips": 2,
+          "clash_count": 1,
+          "clash_score": 5.778534526331912
+        }
+      ],
+      "generation_s": 0.04192479094490409,
+      "selection_s": 0.14219362498261034,
+      "max_shift_nm": 0.17000000000000004,
+      "mean_contact_distance": 0.49959300908324467,
+      "proposal_weights": "nearest-representative mass, not equilibrium"
+    },
+    "wall_s": 2.5601688341703266
+  },
+  "stock40_19202": {
+    "arm": "stock40",
+    "seed": 19202,
+    "props": {
+      "DeviceIndex": "0",
+      "DeviceName": "Apple M2 Pro",
+      "OpenCLPlatformIndex": "0",
+      "OpenCLPlatformName": "Apple",
+      "Precision": "single",
+      "UseCpuPme": "false",
+      "DisablePmeStream": "false"
+    },
+    "openmm": "8.6.1",
+    "initial_u": -115272.25356154167,
+    "initial_peak": 4521.754366762401,
+    "n": 64,
+    "k": 4,
+    "steps_per_start": 40,
+    "steps": 160,
+    "total_ps": 0.32,
+    "imports_s": 0.10261066700331867,
+    "init_s": 0.32782058301381767,
+    "generation_s": 0.041348000057041645,
+    "selection_s": 0.14407187490724027,
+    "prepare_s": 0.3456196670886129,
+    "md_s": 1.1603880426846445,
+    "audit_s": 0.008491666056215763,
+    "write_s": 0.3527589999139309,
+    "process_inner_s": 2.4848200001288205,
+    "proposal": {
+      "n": 64,
+      "k": 4,
+      "seed": 19202,
+      "selected_ids": [
+        61,
+        22,
+        62,
+        63
+      ],
+      "selected": [
+        {
+          "id": 61,
+          "weight": 0.375,
+          "ca_rms_nm": 0.03496818991658621,
+          "ca_max_nm": 0.06189114501743786,
+          "max_bond_change_nm": 0.00127328919752695,
+          "contact_flips": 0,
+          "clash_count": 0,
+          "clash_score": 2.6989749002755588
+        },
+        {
+          "id": 22,
+          "weight": 0.328125,
+          "ca_rms_nm": 0.03653786886201256,
+          "ca_max_nm": 0.07283647229204414,
+          "max_bond_change_nm": 0.0011322537677050382,
+          "contact_flips": 1,
+          "clash_count": 2,
+          "clash_score": 8.470017913370967
+        },
+        {
+          "id": 62,
+          "weight": 0.203125,
+          "ca_rms_nm": 0.049546115938636504,
+          "ca_max_nm": 0.10157875104090207,
+          "max_bond_change_nm": 0.0025149315802132366,
+          "contact_flips": 1,
+          "clash_count": 2,
+          "clash_score": 11.382078516300966
+        },
+        {
+          "id": 63,
+          "weight": 0.09375,
+          "ca_rms_nm": 0.040797328549638946,
+          "ca_max_nm": 0.09406162074945333,
+          "max_bond_change_nm": 0.001842715680735213,
+          "contact_flips": 2,
+          "clash_count": 1,
+          "clash_score": 9.617193184597607
+        }
+      ],
+      "generation_s": 0.041348000057041645,
+      "selection_s": 0.14407187490724027,
+      "max_shift_nm": 0.17000000000000004,
+      "mean_contact_distance": 0.46363791209270055,
+      "proposal_weights": "nearest-representative mass, not equilibrium"
+    },
+    "wall_s": 2.544836041983217
+  },
+  "loop40_19202": {
+    "arm": "loop40",
+    "seed": 19202,
+    "props": {
+      "DeviceIndex": "0",
+      "DeviceName": "Apple M2 Pro",
+      "OpenCLPlatformIndex": "0",
+      "OpenCLPlatformName": "Apple",
+      "Precision": "single",
+      "UseCpuPme": "false",
+      "DisablePmeStream": "false"
+    },
+    "openmm": "8.6.1",
+    "initial_u": -115273.10362424713,
+    "initial_peak": 4521.844756245251,
+    "n": 64,
+    "k": 4,
+    "steps_per_start": 40,
+    "steps": 160,
+    "total_ps": 0.32,
+    "imports_s": 0.09838612517341971,
+    "init_s": 0.30466458294540644,
+    "generation_s": 0.04188137501478195,
+    "selection_s": 0.13624899997375906,
+    "prepare_s": 0.2754844587761909,
+    "md_s": 0.9666532929986715,
+    "audit_s": 0.006186498329043388,
+    "write_s": 0.3422193340957165,
+    "process_inner_s": 2.173214292153716,
+    "proposal": {
+      "n": 64,
+      "k": 4,
+      "seed": 19202,
+      "selected_ids": [
+        61,
+        22,
+        62,
+        63
+      ],
+      "selected": [
+        {
+          "id": 61,
+          "weight": 0.375,
+          "ca_rms_nm": 0.03496819004470669,
+          "ca_max_nm": 0.0618911588361804,
+          "max_bond_change_nm": 0.0012732915603576589,
+          "contact_flips": 0,
+          "clash_count": 0,
+          "clash_score": 2.6989745589879774
+        },
+        {
+          "id": 22,
+          "weight": 0.328125,
+          "ca_rms_nm": 0.03653786892943167,
+          "ca_max_nm": 0.07283648371620789,
+          "max_bond_change_nm": 0.001132255347378236,
+          "contact_flips": 1,
+          "clash_count": 2,
+          "clash_score": 8.470024676073711
+        },
+        {
+          "id": 62,
+          "weight": 0.203125,
+          "ca_rms_nm": 0.049546116132167035,
+          "ca_max_nm": 0.10157878822066511,
+          "max_bond_change_nm": 0.002514930611209998,
+          "contact_flips": 1,
+          "clash_count": 2,
+          "clash_score": 11.382085706805583
+        },
+        {
+          "id": 63,
+          "weight": 0.09375,
+          "ca_rms_nm": 0.040797328851121833,
+          "ca_max_nm": 0.09406164490833233,
+          "max_bond_change_nm": 0.0018427143988909434,
+          "contact_flips": 2,
+          "clash_count": 1,
+          "clash_score": 9.617196074987095
+        }
+      ],
+      "generation_s": 0.04188137501478195,
+      "selection_s": 0.13624899997375906,
+      "max_shift_nm": 0.17000000000000004,
+      "mean_contact_distance": 0.46363791821907074,
+      "proposal_weights": "nearest-representative mass, not equilibrium"
+    },
+    "wall_s": 2.231424167053774
+  },
+  "loop_19202": {
+    "arm": "loop",
+    "seed": 19202,
+    "props": {
+      "DeviceIndex": "0",
+      "DeviceName": "Apple M2 Pro",
+      "OpenCLPlatformIndex": "0",
+      "OpenCLPlatformName": "Apple",
+      "Precision": "single",
+      "UseCpuPme": "false",
+      "DisablePmeStream": "false"
+    },
+    "openmm": "8.6.1",
+    "initial_u": -115273.09776487213,
+    "initial_peak": 4521.844756245251,
+    "n": 64,
+    "k": 4,
+    "steps_per_start": 250,
+    "steps": 1000,
+    "total_ps": 2.0,
+    "imports_s": 0.09321049996651709,
+    "init_s": 0.3425259590148926,
+    "generation_s": 0.04028087481856346,
+    "selection_s": 0.14180587511509657,
+    "prepare_s": 0.27779379091225564,
+    "md_s": 4.59319245791994,
+    "audit_s": 0.006418374599888921,
+    "write_s": 0.3402552918996662,
+    "process_inner_s": 5.836925208102912,
+    "proposal": {
+      "n": 64,
+      "k": 4,
+      "seed": 19202,
+      "selected_ids": [
+        61,
+        22,
+        62,
+        63
+      ],
+      "selected": [
+        {
+          "id": 61,
+          "weight": 0.375,
+          "ca_rms_nm": 0.03496819004470669,
+          "ca_max_nm": 0.0618911588361804,
+          "max_bond_change_nm": 0.0012732915603576589,
+          "contact_flips": 0,
+          "clash_count": 0,
+          "clash_score": 2.6989745589879774
+        },
+        {
+          "id": 22,
+          "weight": 0.328125,
+          "ca_rms_nm": 0.03653786892943167,
+          "ca_max_nm": 0.07283648371620789,
+          "max_bond_change_nm": 0.001132255347378236,
+          "contact_flips": 1,
+          "clash_count": 2,
+          "clash_score": 8.470024676073711
+        },
+        {
+          "id": 62,
+          "weight": 0.203125,
+          "ca_rms_nm": 0.049546116132167035,
+          "ca_max_nm": 0.10157878822066511,
+          "max_bond_change_nm": 0.002514930611209998,
+          "contact_flips": 1,
+          "clash_count": 2,
+          "clash_score": 11.382085706805583
+        },
+        {
+          "id": 63,
+          "weight": 0.09375,
+          "ca_rms_nm": 0.040797328851121833,
+          "ca_max_nm": 0.09406164490833233,
+          "max_bond_change_nm": 0.0018427143988909434,
+          "contact_flips": 2,
+          "clash_count": 1,
+          "clash_score": 9.617196074987095
+        }
+      ],
+      "generation_s": 0.04028087481856346,
+      "selection_s": 0.14180587511509657,
+      "max_shift_nm": 0.17000000000000004,
+      "mean_contact_distance": 0.46363791821907074,
+      "proposal_weights": "nearest-representative mass, not equilibrium"
+    },
+    "wall_s": 5.892629750072956
+  },
+  "stock_19202": {
+    "arm": "stock",
+    "seed": 19202,
+    "props": {
+      "DeviceIndex": "0",
+      "DeviceName": "Apple M2 Pro",
+      "OpenCLPlatformIndex": "0",
+      "OpenCLPlatformName": "Apple",
+      "Precision": "single",
+      "UseCpuPme": "false",
+      "DisablePmeStream": "false"
+    },
+    "openmm": "8.6.1",
+    "initial_u": -115272.24574904167,
+    "initial_peak": 4521.754366762401,
+    "n": 64,
+    "k": 4,
+    "steps_per_start": 250,
+    "steps": 1000,
+    "total_ps": 2.0,
+    "imports_s": 0.09382908302359283,
+    "init_s": 0.3192990410607308,
+    "generation_s": 0.04324437491595745,
+    "selection_s": 0.1313264591153711,
+    "prepare_s": 0.3514525836799294,
+    "md_s": 6.236053792061284,
+    "audit_s": 0.006450833519920707,
+    "write_s": 0.33570620813407004,
+    "process_inner_s": 7.518737333128229,
+    "proposal": {
+      "n": 64,
+      "k": 4,
+      "seed": 19202,
+      "selected_ids": [
+        61,
+        22,
+        62,
+        63
+      ],
+      "selected": [
+        {
+          "id": 61,
+          "weight": 0.375,
+          "ca_rms_nm": 0.03496818991658621,
+          "ca_max_nm": 0.06189114501743786,
+          "max_bond_change_nm": 0.00127328919752695,
+          "contact_flips": 0,
+          "clash_count": 0,
+          "clash_score": 2.6989749002755588
+        },
+        {
+          "id": 22,
+          "weight": 0.328125,
+          "ca_rms_nm": 0.03653786886201256,
+          "ca_max_nm": 0.07283647229204414,
+          "max_bond_change_nm": 0.0011322537677050382,
+          "contact_flips": 1,
+          "clash_count": 2,
+          "clash_score": 8.470017913370967
+        },
+        {
+          "id": 62,
+          "weight": 0.203125,
+          "ca_rms_nm": 0.049546115938636504,
+          "ca_max_nm": 0.10157875104090207,
+          "max_bond_change_nm": 0.0025149315802132366,
+          "contact_flips": 1,
+          "clash_count": 2,
+          "clash_score": 11.382078516300966
+        },
+        {
+          "id": 63,
+          "weight": 0.09375,
+          "ca_rms_nm": 0.040797328549638946,
+          "ca_max_nm": 0.09406162074945333,
+          "max_bond_change_nm": 0.001842715680735213,
+          "contact_flips": 2,
+          "clash_count": 1,
+          "clash_score": 9.617193184597607
+        }
+      ],
+      "generation_s": 0.04324437491595745,
+      "selection_s": 0.1313264591153711,
+      "max_shift_nm": 0.17000000000000004,
+      "mean_contact_distance": 0.46363791209270055,
+      "proposal_weights": "nearest-representative mass, not equilibrium"
+    },
+    "wall_s": 7.577775707934052
+  },
+  "loop40_19203": {
+    "arm": "loop40",
+    "seed": 19203,
+    "props": {
+      "DeviceIndex": "0",
+      "DeviceName": "Apple M2 Pro",
+      "OpenCLPlatformIndex": "0",
+      "OpenCLPlatformName": "Apple",
+      "Precision": "single",
+      "UseCpuPme": "false",
+      "DisablePmeStream": "false"
+    },
+    "openmm": "8.6.1",
+    "initial_u": -115273.10167112213,
+    "initial_peak": 4521.844756245251,
+    "n": 64,
+    "k": 4,
+    "steps_per_start": 40,
+    "steps": 160,
+    "total_ps": 0.32,
+    "imports_s": 0.1013739169575274,
+    "init_s": 0.3417049590498209,
+    "generation_s": 0.040875667007640004,
+    "selection_s": 0.13340858300216496,
+    "prepare_s": 0.29583825008012354,
+    "md_s": 1.014435377670452,
+    "audit_s": 0.005310373147949576,
+    "write_s": 0.33404445787891746,
+    "process_inner_s": 2.2683101249858737,
+    "proposal": {
+      "n": 64,
+      "k": 4,
+      "seed": 19203,
+      "selected_ids": [
+        1,
+        59,
+        26,
+        23
+      ],
+      "selected": [
+        {
+          "id": 1,
+          "weight": 0.40625,
+          "ca_rms_nm": 0.037291649796583067,
+          "ca_max_nm": 0.06889936115426157,
+          "max_bond_change_nm": 0.0010431423806019635,
+          "contact_flips": 1,
+          "clash_count": 1,
+          "clash_score": 3.679108544507451
+        },
+        {
+          "id": 59,
+          "weight": 0.3125,
+          "ca_rms_nm": 0.03587096405749754,
+          "ca_max_nm": 0.06190506492111081,
+          "max_bond_change_nm": 0.0017732743867307499,
+          "contact_flips": 0,
+          "clash_count": 0,
+          "clash_score": 6.818281485343933
+        },
+        {
+          "id": 26,
+          "weight": 0.09375,
+          "ca_rms_nm": 0.057282532226612684,
+          "ca_max_nm": 0.0933741623298666,
+          "max_bond_change_nm": 0.001896390846276158,
+          "contact_flips": 3,
+          "clash_count": 0,
+          "clash_score": 9.72346542778285
+        },
+        {
+          "id": 23,
+          "weight": 0.1875,
+          "ca_rms_nm": 0.03792142274181449,
+          "ca_max_nm": 0.06703242965340449,
+          "max_bond_change_nm": 0.0018470530179160172,
+          "contact_flips": 0,
+          "clash_count": 0,
+          "clash_score": 5.536348750235429
+        }
+      ],
+      "generation_s": 0.040875667007640004,
+      "selection_s": 0.13340858300216496,
+      "max_shift_nm": 0.17000000000000004,
+      "mean_contact_distance": 0.4679581119684256,
+      "proposal_weights": "nearest-representative mass, not equilibrium"
+    },
+    "wall_s": 2.320384084014222
+  },
+  "stock40_19203": {
+    "arm": "stock40",
+    "seed": 19203,
+    "props": {
+      "DeviceIndex": "0",
+      "DeviceName": "Apple M2 Pro",
+      "OpenCLPlatformIndex": "0",
+      "OpenCLPlatformName": "Apple",
+      "Precision": "single",
+      "UseCpuPme": "false",
+      "DisablePmeStream": "false"
+    },
+    "openmm": "8.6.1",
+    "initial_u": -115272.26528029167,
+    "initial_peak": 4521.754366762401,
+    "n": 64,
+    "k": 4,
+    "steps_per_start": 40,
+    "steps": 160,
+    "total_ps": 0.32,
+    "imports_s": 0.09169562510214746,
+    "init_s": 0.32445250009186566,
+    "generation_s": 0.03972200001589954,
+    "selection_s": 0.12803345802240074,
+    "prepare_s": 0.36452153977006674,
+    "md_s": 1.1709887476172298,
+    "audit_s": 0.005385418422520161,
+    "write_s": 0.33830145793035626,
+    "process_inner_s": 2.464470334118232,
+    "proposal": {
+      "n": 64,
+      "k": 4,
+      "seed": 19203,
+      "selected_ids": [
+        1,
+        59,
+        26,
+        23
+      ],
+      "selected": [
+        {
+          "id": 1,
+          "weight": 0.40625,
+          "ca_rms_nm": 0.03729164978523988,
+          "ca_max_nm": 0.06889935534614401,
+          "max_bond_change_nm": 0.0010431417048686331,
+          "contact_flips": 1,
+          "clash_count": 1,
+          "clash_score": 3.679111822856514
+        },
+        {
+          "id": 59,
+          "weight": 0.3125,
+          "ca_rms_nm": 0.035870963849725546,
+          "ca_max_nm": 0.06190512795971315,
+          "max_bond_change_nm": 0.0017732720858057438,
+          "contact_flips": 0,
+          "clash_count": 0,
+          "clash_score": 6.818280639696746
+        },
+        {
+          "id": 26,
+          "weight": 0.09375,
+          "ca_rms_nm": 0.0572825322851095,
+          "ca_max_nm": 0.0933741762595109,
+          "max_bond_change_nm": 0.0018963901693180019,
+          "contact_flips": 3,
+          "clash_count": 0,
+          "clash_score": 9.723475315746281
+        },
+        {
+          "id": 23,
+          "weight": 0.1875,
+          "ca_rms_nm": 0.037921422634863554,
+          "ca_max_nm": 0.06703243951019819,
+          "max_bond_change_nm": 0.001847055845271478,
+          "contact_flips": 0,
+          "clash_count": 0,
+          "clash_score": 5.536349093042611
+        }
+      ],
+      "generation_s": 0.03972200001589954,
+      "selection_s": 0.12803345802240074,
+      "max_shift_nm": 0.17000000000000004,
+      "mean_contact_distance": 0.46795810551828365,
+      "proposal_weights": "nearest-representative mass, not equilibrium"
+    },
+    "wall_s": 2.514849750092253
+  },
+  "stock_19203": {
+    "arm": "stock",
+    "seed": 19203,
+    "props": {
+      "DeviceIndex": "0",
+      "DeviceName": "Apple M2 Pro",
+      "OpenCLPlatformIndex": "0",
+      "OpenCLPlatformName": "Apple",
+      "Precision": "single",
+      "UseCpuPme": "false",
+      "DisablePmeStream": "false"
+    },
+    "openmm": "8.6.1",
+    "initial_u": -115272.25551466667,
+    "initial_peak": 4521.754366762401,
+    "n": 64,
+    "k": 4,
+    "steps_per_start": 250,
+    "steps": 1000,
+    "total_ps": 2.0,
+    "imports_s": 0.09860049979761243,
+    "init_s": 0.33478283300064504,
+    "generation_s": 0.0399148331489414,
+    "selection_s": 0.12892424990423024,
+    "prepare_s": 0.2810568753629923,
+    "md_s": 6.136332124937326,
+    "audit_s": 0.005675752414390445,
+    "write_s": 0.3339911662042141,
+    "process_inner_s": 7.360608999850228,
+    "proposal": {
+      "n": 64,
+      "k": 4,
+      "seed": 19203,
+      "selected_ids": [
+        1,
+        59,
+        26,
+        23
+      ],
+      "selected": [
+        {
+          "id": 1,
+          "weight": 0.40625,
+          "ca_rms_nm": 0.03729164978523988,
+          "ca_max_nm": 0.06889935534614401,
+          "max_bond_change_nm": 0.0010431417048686331,
+          "contact_flips": 1,
+          "clash_count": 1,
+          "clash_score": 3.679111822856514
+        },
+        {
+          "id": 59,
+          "weight": 0.3125,
+          "ca_rms_nm": 0.035870963849725546,
+          "ca_max_nm": 0.06190512795971315,
+          "max_bond_change_nm": 0.0017732720858057438,
+          "contact_flips": 0,
+          "clash_count": 0,
+          "clash_score": 6.818280639696746
+        },
+        {
+          "id": 26,
+          "weight": 0.09375,
+          "ca_rms_nm": 0.0572825322851095,
+          "ca_max_nm": 0.0933741762595109,
+          "max_bond_change_nm": 0.0018963901693180019,
+          "contact_flips": 3,
+          "clash_count": 0,
+          "clash_score": 9.723475315746281
+        },
+        {
+          "id": 23,
+          "weight": 0.1875,
+          "ca_rms_nm": 0.037921422634863554,
+          "ca_max_nm": 0.06703243951019819,
+          "max_bond_change_nm": 0.001847055845271478,
+          "contact_flips": 0,
+          "clash_count": 0,
+          "clash_score": 5.536349093042611
+        }
+      ],
+      "generation_s": 0.0399148331489414,
+      "selection_s": 0.12892424990423024,
+      "max_shift_nm": 0.17000000000000004,
+      "mean_contact_distance": 0.46795810551828365,
+      "proposal_weights": "nearest-representative mass, not equilibrium"
+    },
+    "wall_s": 7.405835167039186
+  },
+  "loop_19203": {
+    "arm": "loop",
+    "seed": 19203,
+    "props": {
+      "DeviceIndex": "0",
+      "DeviceName": "Apple M2 Pro",
+      "OpenCLPlatformIndex": "0",
+      "OpenCLPlatformName": "Apple",
+      "Precision": "single",
+      "UseCpuPme": "false",
+      "DisablePmeStream": "false"
+    },
+    "openmm": "8.6.1",
+    "initial_u": -115273.08604612213,
+    "initial_peak": 4521.844756245251,
+    "n": 64,
+    "k": 4,
+    "steps_per_start": 250,
+    "steps": 1000,
+    "total_ps": 2.0,
+    "imports_s": 0.09226129110902548,
+    "init_s": 0.32087420811876655,
+    "generation_s": 0.03989916713908315,
+    "selection_s": 0.1321751249488443,
+    "prepare_s": 0.258921624859795,
+    "md_s": 5.000670333392918,
+    "audit_s": 0.006035252008587122,
+    "write_s": 0.33704274985939264,
+    "process_inner_s": 6.189228166127577,
+    "proposal": {
+      "n": 64,
+      "k": 4,
+      "seed": 19203,
+      "selected_ids": [
+        1,
+        59,
+        26,
+        23
+      ],
+      "selected": [
+        {
+          "id": 1,
+          "weight": 0.40625,
+          "ca_rms_nm": 0.037291649796583067,
+          "ca_max_nm": 0.06889936115426157,
+          "max_bond_change_nm": 0.0010431423806019635,
+          "contact_flips": 1,
+          "clash_count": 1,
+          "clash_score": 3.679108544507451
+        },
+        {
+          "id": 59,
+          "weight": 0.3125,
+          "ca_rms_nm": 0.03587096405749754,
+          "ca_max_nm": 0.06190506492111081,
+          "max_bond_change_nm": 0.0017732743867307499,
+          "contact_flips": 0,
+          "clash_count": 0,
+          "clash_score": 6.818281485343933
+        },
+        {
+          "id": 26,
+          "weight": 0.09375,
+          "ca_rms_nm": 0.057282532226612684,
+          "ca_max_nm": 0.0933741623298666,
+          "max_bond_change_nm": 0.001896390846276158,
+          "contact_flips": 3,
+          "clash_count": 0,
+          "clash_score": 9.72346542778285
+        },
+        {
+          "id": 23,
+          "weight": 0.1875,
+          "ca_rms_nm": 0.03792142274181449,
+          "ca_max_nm": 0.06703242965340449,
+          "max_bond_change_nm": 0.0018470530179160172,
+          "contact_flips": 0,
+          "clash_count": 0,
+          "clash_score": 5.536348750235429
+        }
+      ],
+      "generation_s": 0.03989916713908315,
+      "selection_s": 0.1321751249488443,
+      "max_shift_nm": 0.17000000000000004,
+      "mean_contact_distance": 0.4679581119684256,
+      "proposal_weights": "nearest-representative mass, not equilibrium"
+    },
+    "wall_s": 6.234859165968373
+  }
+}
