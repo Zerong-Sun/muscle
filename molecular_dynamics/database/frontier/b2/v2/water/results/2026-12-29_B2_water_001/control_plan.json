@@ -1,0 +1,32 @@
+{
+  "cases": [
+    {
+      "domain": "1kloA01",
+      "key": "1kloA01_A",
+      "kind": "A",
+      "source": ""
+    }
+  ],
+  "source": {
+    "../../../internal/data/1kloA01.pdb": "7536d492f8c81a7a8f705ac96828d16aba1817fd069c53a920e09289671c6199",
+    "../../../internal/data/1kloA01.bonds": "92066317cb8b311cbbeb907652423680717c63f37c6c51d17df20d6f2ab86e5e",
+    "../../v1/inputs/1kloA01.npz": "65956df0ca1b496f41ea4aef1f9ce915eb236f7aa131c3fd92b21b16e12cd221"
+  },
+  "code": "03d3000d32bb99cb669aa31619cc1f507c0f433fec2aa831bc7428bbe8f86200",
+  "runner": "2a89753e45e032d221ddf71dc142d73e278c03f1edf99d60d1e83de04acd7be3",
+  "workers": 1,
+  "threads": 2,
+  "started": "2026-12-29T23:16:53.336+08:00",
+  "jobs": [
+    [
+      "1kloA01_A",
+      1,
+      511210
+    ],
+    [
+      "1kloA01_A",
+      2,
+      512210
+    ]
+  ]
+}

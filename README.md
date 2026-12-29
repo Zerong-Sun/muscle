@@ -6,6 +6,8 @@ Muscle 研究环境变化如何影响蛋白质功能、评分能否改善设计�
 
 [A1 盲测与反例](molecular_dynamics/database/frontier/a1/README.md)已封存 8 道隐藏构象题、4 道对照题和 6 道路径题。[A2 数据与物理标签](molecular_dynamics/database/frontier/a2/README.md)已核验 5,128 条记录，仅 735 个连续片段可使用段内时差。
 
+[B2 协同开合与显式水复验](molecular_dynamics/database/frontier/b2/README.md)保留 [12 个结构起点](molecular_dynamics/database/frontier/b2/v2/results/2026-12-29_B2_002/supported.csv)。两轮模拟和显式水复验均观察到同组接触打开，尚未确认第二稳态。
+
 | 研究方向 | 目前能做什么 | 从哪里开始 |
 |---|---|---|
 | 多环境蛋白质性质 | 整理带工况的实测记录，训练残余活性模型，比较同条件下的变体 | [数据与训练](properties/README.md) · [离线示例](#三步运行) |

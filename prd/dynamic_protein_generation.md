@@ -4,7 +4,7 @@
 
 [方向与优先级](#map) · [静态模型的局限](#limits) · [本项目进展](#progress) · [目标与百倍口径](#goal) · [新模拟框架](#event) · [A 评测与数据](#a) · [B 跨态搜索](#b) · [C 数学与物理](#c) · [D 生成与学习](#d) · [E 计算与存储](#e) · [如何并行](#start) · [复算与来源](#refs)
 
-> 本分支提供 A1、A2 的公开交付和复算输入。盲测密钥、实验明细和 B2 整合表保留在本机。总计划同时保留其他方向的进度，尚未随分支发布的文件列在[工作区资料清单](#workspace-paths)。
+> 本分支提供 A1、A2 和 B2 的交付及复算输入。盲测密钥、实验明细和 A2 合并主表保留在本机。B2 的结构增量单独提供。总计划同时保留其他方向的进度，尚未随分支发布的文件列在[工作区资料清单](#workspace-paths)。
 
 <a id="map"></a>
 ## 1　哪些方向可以分开探索
@@ -20,7 +20,7 @@
 | [A3 实验与环境证据](#a3) | 用留出观测否定错误状态 | 只约束可辨识的状态范围 | P1 · 实验数据分析 · 2 周 |
 | [A4 未见折叠泛化](#a4) | 分离家族记忆与迁移能力 | 识别需要物理补算的样本 | P0 · 泛化评测 · 1 周 |
 | [B1 慢变量和状态边界](#b1) · 首轮完成，保留连续坐标（工作区文件） | 识别会停留的不同状态 | 给出连续慢变量 | P0 · 统计物理 · 1 周 |
-| [B2 大幅构象提案](#b2) · 首轮与双初速复验（工作区文件） | 从 A 提出远离原盆地的可行候选 | 改进局部构象支持范围 | P0 · 几何算法 · 1 周 |
+| [B2 大幅构象提案](#b2) · [两轮实验与显式水复验](../molecular_dynamics/database/frontier/b2/README.md) | 从 A 提出远离原盆地的可行候选 | 改进局部构象支持范围 | P0 · 几何算法 · 1 周 |
 | [B3 未知终态搜索](#b3) · 三批盲测（工作区文件） | 仅给 A 发现被隐藏的 B | 给出经验证的探索前沿 | P0 · 稀有事件采样 · 2 周 |
 | [B4 已知端点的路径](#b4) | 验证 A 与 B 间通道 | 筛出可能的过渡区域 | P1 · 路径采样 · 2 周 |
 | [C1 平衡权重校正](#c1) | 从偏置候选恢复状态占比 | 识别缺失的状态支持 | P1 · 统计计算 · 2 周 |
@@ -84,9 +84,9 @@ Villin 的三项最优相对误差从 1.026 降到 0.970。但加回柔性，允
 
 ### 新增筛选回放，刻意保留新接触是否更准
 
-逐阶段追踪表（工作区文件）记录五个结构域在外部长窗评价范围内，旧候选并集从未改变过接触状态的 560 对残基。定向提案使其中 31 对出现过另一侧，资格筛查后 28 对，挑选代表后 8 对，初始投影后 8 对，短试跑后 4 对，最后 3 对。最终 3 对中只有 2 对也在筛选后出现过。各阶段集合可能增减，接触变化没有一一保留。
+[逐阶段追踪表](../molecular_dynamics/database/frontier/internal/results/transfer.csv)记录五个结构域在外部长窗评价范围内，旧候选并集从未改变过接触状态的 560 对残基。定向提案使其中 31 对出现过另一侧，资格筛查后 28 对，挑选代表后 8 对，初始投影后 8 对，短试跑后 4 对，最后 3 对。最终 3 对中只有 2 对也在筛选后出现过。各阶段集合可能增减，接触变化没有一一保留。
 
-在同一批候选上做离线回放（工作区文件）。每域两个随机种子，每次从 64 个候选的合格子集中选 8 个。利用前三轮已知的覆盖缺口，每次挑能补最多尚未覆盖接触的候选，同分按输入顺序。选择过程不读参考占比。两种方案在相同的长窗参考上按八帧等权计分，先逐次算误差，再平均 10 次。逐域名单（工作区文件） · 逐次误差（工作区文件）
+在同一批候选上做[离线回放](../molecular_dynamics/database/frontier/selection_replay/check.py)。每域两个随机种子，每次从 64 个候选的合格子集中选 8 个。利用前三轮已知的覆盖缺口，每次挑能补最多尚未覆盖接触的候选，同分按输入顺序。选择过程不读参考占比。两种方案在相同的长窗参考上按八帧等权计分，先逐次算误差，再平均 10 次。[逐域名单](../molecular_dynamics/database/frontier/selection_replay/coverage.csv) · [逐次误差](../molecular_dynamics/database/frontier/selection_replay/pre_md.csv)
 
 | 校正前的筛选方案 | 补到的接触变化对数，跨域合计 | 初始接触误差，百分点 | 邻近新接触误差，百分点 | RMSF 误差，nm | Rg 误差，nm |
 |---|---:|---:|---:|---:|---:|
@@ -233,12 +233,14 @@ states.json（工作区文件） · 状态寿命及区间（工作区文件） �
 <a id="b2"></a>
 ### B2　把局部扭转扩展到协同开合
 
-**2026-12-29，B2 v1 已完成五域开发实验，保留 17 个可复核起点，未确认第二稳态。** 两批共 1,280 个候选（工作区文件）按 4 或 8 个名额校正，实际共用 265 条短程分支。只看 A 的新池按 6 个代表加 2 个探索选取，固定步数时有 25/80 个名额保留成组变化，全代表为 21/80。同池等费回放两者均为 19 个，4 加 4 为 24 个。八槽方案合并去重后，新池 33 个起点中，17 个在两套独立初速下到 1 ps 末段仍复现同组变化，其中 15 个保持大幅位移。各方案均未通过四项集合精度联合检查。下一轮只改碰撞前的转角缩幅规则。一页结论（工作区文件） · 逐层损失（工作区文件） · 拒绝记录（工作区文件） · 逐次成本（工作区文件） · 复核名单（工作区文件） · 过程与复算（工作区文件）
+**2026 年 12 月 29 日，B2 已完成两轮开发实验和显式水复验。** 首轮[17 个起点](../molecular_dynamics/database/frontier/b2/v1/results/2026-12-29_B2_001/review.csv)中，15 个在两次独立补水后到 1 ps 末段仍保留指定变化。与两轮隐式溶剂结果逐对求交，得到[12 个可复核起点](../molecular_dynamics/database/frontier/b2/v2/results/2026-12-29_B2_002/supported.csv)，其中 11 个均保持大幅位移。共同保留的变化都是原有接触打开，未确认第二稳态。这批结构仅供后续复核，不能用于占比、跃迁时间或力标签。[结论和完整名单](../molecular_dynamics/database/frontier/b2/README.md) · [水中复验](../molecular_dynamics/database/frontier/b2/v2/water/README.md)
 
-**原定方案。** 现有主链提案（工作区文件）在最大位移超过 0.30 nm 时收缩，闭环投影（工作区文件）用于保留二硫键几何。这个尺度适合作为局部对照。并排保留三种新选择。
+五个开发域各两个种子。首轮[两池 1,280 个候选](../molecular_dynamics/database/frontier/b2/v1/results/2026-12-29_B2_001/proposals.parquet)共用 265 条短跑。第二轮只改碰撞后的转角幅度。640 个提案的几何合格数由 314 增至 571。6 个代表加 2 个探索，每域每种子 20 秒，固定组有 10 个大幅起点通过两次复验，缩幅组有 9 个，跑满配额均为 11 个。两套参考下均无方案同时通过四项集合精度检查。保留固定方案，暂停沿缩幅方向扩量。[逐层损失](../molecular_dynamics/database/frontier/b2/v2/results/2026-12-29_B2_002/funnel.csv) · [等费比较](../molecular_dynamics/database/frontier/b2/v2/results/2026-12-29_B2_002/comparison.csv) · [提案](../molecular_dynamics/database/frontier/b2/v2/results/2026-12-29_B2_002/proposals.parquet) · [拒绝记录](../molecular_dynamics/database/frontier/b2/v2/results/2026-12-29_B2_002/rejections.csv) · [过程](../molecular_dynamics/database/frontier/b2/v2/LOG.md) · [复算](../molecular_dynamics/database/frontier/b2/v2/METHODS.md)
+
+**原定方案。** 现有[主链提案](../molecular_dynamics/database/frontier/internal/TORSIONS.md)在最大位移超过 0.30 nm 时收缩，[闭环投影](../molecular_dynamics/database/frontier/internal/CLOSURE.md)用于保留二硫键几何。这个尺度适合作为局部对照。并排保留三种新选择。
 
 1. **机器人运动学。** 把稳定片段作为刚体，按铰链轴转动，用逆运动学闭合环区，随后补侧链与溶剂。允许整体大幅开合，限制局部键长、手性和穿链。
-2. **弹性与接触拓扑。** 沿低频集体模态分段走，每段重新估计约束。主动提出成组旧接触断开、新接触形成的候选。对比只跨单个 0.8 nm 阈值的接触定向提案（工作区文件），核验是否只是阈值抖动。
+2. **弹性与接触拓扑。** 沿低频集体模态分段走，每段重新估计约束。主动提出成组旧接触断开、新接触形成的候选。对比只跨单个 0.8 nm 阈值的[接触定向提案](../molecular_dynamics/database/frontier/internal/crossing.py)，核验是否只是阈值抖动。
 3. **多尺度生成。** 对域间姿态、局部环和侧链分别采样，再恢复全原子。保留一支全随机或纯几何提案，测生成先验遗漏了哪些状态。
 
 首轮固定 64 个原始候选和 4/8 个物理校正名额，再做同总成本比较。对 8 个名额，比较全部按代表性选、全部按缺口选、6 个代表加 2 个探索、4 个代表加 4 个探索。对探索槽只奖励短跑后仍存留的变化，不能用入选比例估计占比。逐层报告生成、筛选、准备、短程模拟后分别丢失多少状态。若原池缺 B，改生成。若筛后丢 B，改筛选。若补水或松弛后消失，查物理失配。不要仅为降低能量把大幅开合全部筛掉。
@@ -410,7 +412,7 @@ $$
 | 工作路 | 可立刻开始的部分 | 第一次交接 | 决定是否继续 |
 |---|---|---|---|
 | 甲，数据和独立判分 | A1、A2 先造反例和数据校验，A4 做分组 | 48 小时交付输入清单、隐藏答案隔离、指标和成本模板，1 周内交暴露审计 | 评分应拒绝时间打乱、伪跨态和训练泄漏，否则暂停盲测 |
-| 乙，找新状态 | [B2 已交付 17 个开发集复核起点](#b2)，[B1 已交付连续坐标，未确认分态](#b1) | [B3 已完成三批比较](#b3)，下一轮单独复核提名条件 | 同误报上限下，确认隐藏状态的成本是否下降 |
+| 乙，找新状态 | [B2 已交付 12 个跨溶剂复核起点](#b2)，[B1 已交付连续坐标，未确认分态](#b1) | [B3 已完成三批比较](#b3)，下一轮单独复核提名条件 | 同误报上限下，确认隐藏状态的成本是否下降 |
 | 丙，数学与物理 | [C3 事件模拟](#c3)与 [C4 直接求解](#c4)已完成合成检验和交接核查，C2 先做重复和权重守恒 | 2 周交等待分布、通量、删失和无效时钟反例。通过后接入 B1、B3 | 能否在独立发射上正确估计等待和出口。按 C4 的独立验证决定能否报告首达时间，证据不足时只保留集合 |
 | 丁，训练和系统 | [D1 已交首轮训练与消融](#d1)，[E1 已复测准备和积分](#e1) | 2 周内交接训练脚本（工作区文件）、学习曲线（工作区文件）和单体系与批量成本（工作区文件） | 在同样本预算下能否测出有效增量，计时对照是否可复现 |
 
@@ -455,7 +457,8 @@ SELECT status, count(*) FROM v11_md_observations GROUP BY status;
 
 - 项目与训练接口见 workspace_review.md（工作区文件）、[conditioned_protein_properties.md](conditioned_protein_properties.md)、[properties/train.py](../properties/train.py)、[ledger.py](../src/muscle_p0/ledger.py)、[models.py](../src/muscle_p0/models.py) 和 [dynamic_protein_tracks.csv](dynamic_protein_tracks.csv)。
 - 生成与边界见 generation/README.md（工作区文件）、internal/README.md（工作区文件）、[METHODS.md](../molecular_dynamics/database/frontier/internal/METHODS.md)、ASSESS.md（工作区文件）、verify.py（工作区文件） 和 joint.csv（工作区文件）。
-- 离线回放见 [sampling/README.md](../molecular_dynamics/database/frontier/sampling/README.md)、CORESET.md（工作区文件）、CONTROL.md（工作区文件）、[time_order/check.py](../molecular_dynamics/database/frontier/time_order/check.py)、[conditions.csv](../molecular_dynamics/database/frontier/time_order/conditions.csv)、selection_replay/check.py（工作区文件）、coverage.csv（工作区文件） 和 pre_md.csv（工作区文件）。
+- B2 的[两轮研究记录](../molecular_dynamics/database/frontier/b2/README.md#files)、[交接字段](../molecular_dynamics/database/frontier/b2/v2/EXPORT.md)和[跨版本核对](../molecular_dynamics/database/frontier/b2/v2/results/2026-12-29_B2_002/concordance.csv)按批次归档。
+- 离线回放见 [sampling/README.md](../molecular_dynamics/database/frontier/sampling/README.md)、CORESET.md（工作区文件）、CONTROL.md（工作区文件）、[time_order/check.py](../molecular_dynamics/database/frontier/time_order/check.py)、[conditions.csv](../molecular_dynamics/database/frontier/time_order/conditions.csv)、[selection_replay/check.py](../molecular_dynamics/database/frontier/selection_replay/check.py)、[coverage.csv](../molecular_dynamics/database/frontier/selection_replay/coverage.csv) 和 [pre_md.csv](../molecular_dynamics/database/frontier/selection_replay/pre_md.csv)。
 - 系统开销与精度见 [database/README.md](../molecular_dynamics/database/README.md)、[V16.md](../molecular_dynamics/gpu/diagnosis/V16.md)、gpu/README.md（工作区文件）、gather2/README.md（工作区文件） 和 neighbor/README.md（工作区文件）。
 
 ### 外部论文与方法索引
@@ -482,13 +485,6 @@ SELECT status, count(*) FROM v11_md_observations GROUP BY status;
 - `../molecular_dynamics/database/frontier/b1/v1/results/2026-12-29/03-md/lifetimes.csv`
 - `../molecular_dynamics/database/frontier/b1/v1/results/2026-12-29/03-md/projections.npz`
 - `../molecular_dynamics/database/frontier/b1/v1/results/2026-12-29/03-md/states.json`
-- `../molecular_dynamics/database/frontier/b2/README.md`
-- `../molecular_dynamics/database/frontier/b2/v1/METHODS.md`
-- `../molecular_dynamics/database/frontier/b2/v1/results/2026-12-29_B2_001/costs.csv`
-- `../molecular_dynamics/database/frontier/b2/v1/results/2026-12-29_B2_001/funnel.csv`
-- `../molecular_dynamics/database/frontier/b2/v1/results/2026-12-29_B2_001/proposals.parquet`
-- `../molecular_dynamics/database/frontier/b2/v1/results/2026-12-29_B2_001/rejections.csv`
-- `../molecular_dynamics/database/frontier/b2/v1/results/2026-12-29_B2_001/review.csv`
 - `../molecular_dynamics/database/frontier/b3/README.md`
 - `../molecular_dynamics/database/frontier/b3/v1/RECORD.md`
 - `../molecular_dynamics/database/frontier/b3/v1/results/2026-12-29/combined/costs.csv`
@@ -521,20 +517,13 @@ SELECT status, count(*) FROM v11_md_observations GROUP BY status;
 - `../molecular_dynamics/database/frontier/gpu/README.md`
 - `../molecular_dynamics/database/frontier/gpu/gather2/README.md`
 - `../molecular_dynamics/database/frontier/internal/ASSESS.md`
-- `../molecular_dynamics/database/frontier/internal/CLOSURE.md`
 - `../molecular_dynamics/database/frontier/internal/README.md`
-- `../molecular_dynamics/database/frontier/internal/TORSIONS.md`
-- `../molecular_dynamics/database/frontier/internal/crossing.py`
 - `../molecular_dynamics/database/frontier/internal/results/joint.csv`
 - `../molecular_dynamics/database/frontier/internal/results/round3/support.csv`
 - `../molecular_dynamics/database/frontier/internal/results/summary.csv`
 - `../molecular_dynamics/database/frontier/internal/results/support.csv`
-- `../molecular_dynamics/database/frontier/internal/results/transfer.csv`
 - `../molecular_dynamics/database/frontier/internal/verify.py`
 - `../molecular_dynamics/database/frontier/neighbor/README.md`
 - `../molecular_dynamics/database/frontier/sampling/CONTROL.md`
 - `../molecular_dynamics/database/frontier/sampling/CORESET.md`
-- `../molecular_dynamics/database/frontier/selection_replay/check.py`
-- `../molecular_dynamics/database/frontier/selection_replay/coverage.csv`
-- `../molecular_dynamics/database/frontier/selection_replay/pre_md.csv`
 - `workspace_review.md`

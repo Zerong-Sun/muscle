@@ -4,6 +4,8 @@
 
 [A1 盲测与反例](database/frontier/a1/README.md)已封存 8 道隐藏构象题、4 道对照题和 6 道路径题。[A2 数据与物理标签](database/frontier/a2/README.md)已核验 5,128 条记录，仅 735 个连续片段可使用段内时差。
 
+[B2 协同开合与显式水复验](database/frontier/b2/README.md)保留 [12 个结构起点](database/frontier/b2/v2/results/2026-12-29_B2_002/supported.csv)。两轮模拟和显式水复验均观察到同组接触打开，尚未确认第二稳态。
+
 [对标主流引擎与建库决策](database/README.md) · [算法路线与创新假设](ALGORITHM.md) · [CPU 短程力](short_range/README.md) · [GPU 版本对照](gpu/diagnosis/README.md) · [完整复现](REPRODUCE.md) · [基线测量](#baseline) · [复现与来源](#links)
 
 | 想做什么 | 实现和结果 | 结论与限制 |
