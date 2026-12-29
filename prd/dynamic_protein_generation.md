@@ -336,9 +336,9 @@ $$
 <a id="d1"></a>
 ### D1　先证明新数据能改善未见蛋白的生成
 
-**2026-12-29，D1 v1 首轮完成，四项联合验收未通过，暂停扩库。** 五域四组回顾性留出（工作区文件）中，G2 将 G1 的一半常规短轨迹换成经短程校正的候选。相同例数下，逐位波动误差下降 12.6%，邻近新接触误差上升 0.285 个百分点。匹配预期数据生成费用后，分别下降 10.7% 和上升 0.284 个百分点。家族与拓扑分组重合。全原子复核（工作区文件）的 60 个起点中，5 个积分失败，2 个严重形变。真实蛋白只验证了片段内短时响应，占比与等待时间仅做合成检验。
+**2026-12-29，D1 v2 完成扩展验证，四项联合验收未通过，暂停扩库。** [四个新域的独立留出](../molecular_dynamics/database/frontier/d1/README.md)中，同例数 G2 相对 G1 的波动误差均值下降，邻近新接触误差在新家族、新拓扑和 348 K 分别升高 0.550、0.720、0.581 个百分点。相同预期费用下仍然升高。[A1 独立盲测](../molecular_dynamics/database/frontier/d1/v2/reviewer/README.md)中，两组各为 0/8 命中、3/4 误报。真实占比只支持特定核磁协议的表观估计，时间预测只覆盖局部距离变化，未确认新稳态或长期时钟。
 
-模型卡与证据范围（工作区文件） · 消融结果（工作区文件） · 学习曲线（工作区文件） · 过程、费用与复算（工作区文件）
+[模型卡](../molecular_dynamics/database/frontier/d1/v2/model_card.md) · [消融与新增预算收益](../molecular_dynamics/database/frontier/d1/v2/transfer/README.md#budget) · [全原子复核](../molecular_dynamics/database/frontier/d1/v2/physical/README.md) · [统一三输出合成检验](../molecular_dynamics/database/frontier/d1/v2/joint/README.md) · [过程、费用与复算](../molecular_dynamics/database/frontier/d1/v2/RECORD.md) · [首轮原件](../molecular_dynamics/database/frontier/d1/README_v1.md)
 
 **先训练一个足够小、容易比较的基线。** 给定序列、条件和可选起点，分成预测状态概率、生成状态内坐标、预测条件转移三个输出。以残基局部坐标系或内坐标处理刚体变换，先比较几何约束、轻量流匹配和条件转移模型。分开评价 Cα、重建全原子和短 MD 校正三个层级。加入蛋白语言模型嵌入做一次对照，参考[隐式转移算子研究](https://arxiv.org/abs/2602.11216)与[集合生成架构消融](https://arxiv.org/abs/2611.05055)。先验证数据贡献，再增加模型规模。
 

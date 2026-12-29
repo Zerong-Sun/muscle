@@ -1,0 +1,13 @@
+{
+  "python": "3.11.5 (main, Sep 11 2023, 08:31:25) [Clang 14.0.6 ]",
+  "numpy": "2.4.6",
+  "a2_source": "7ade9c811efbb8f1606b1f2b899d8f47484e183f744d394108931e7e237a48f5",
+  "code": "f2036a67dbec85caed7218dd47523d99282fef82a129ced7268200c6c6cee0e4",
+  "classification": "c266e29dad33cda10e2b5f4b847a006c5a29c1447405f3829c16dab7aca49215",
+  "allocation": "a2c60de67ced90227f907837e6b6b422b89dd68c434c8dc7d93491eabc223c93",
+  "frozen": {
+    "segments.csv": "fea129b6711783b43c5fd1dab738b6f7da4a0f2cee8e23e477dca9a06e990bf5",
+    "fits.csv": "748f0ad8e429b400da5da21a916e6ab5a3f2122b36006c2e81362538fee10077",
+    "predictions.npz": "172f2082d41e43fc451062b6da6ff111c8ef280a0e2088fad8be934baf816e91"
+  }
+}

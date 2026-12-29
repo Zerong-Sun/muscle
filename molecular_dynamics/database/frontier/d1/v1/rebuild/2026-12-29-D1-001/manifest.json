@@ -1,0 +1,46 @@
+{
+  "started": "2026-12-29T22:16:23.648813+08:00",
+  "run": "2026-12-29-D1-001",
+  "openmm": "8.3.1",
+  "numpy": "1.24.3",
+  "python": "3.11.5",
+  "platform": "macOS-26.5.2-arm64-arm-64bit",
+  "workers": 5,
+  "threads_per_context": 1,
+  "device": "CPU",
+  "coordinates": "nm",
+  "frozen_predictions_sha256": "f8e289570e2fb29138b8dfd509fe27874eb160d1a145dcb3e2807a1387873c49",
+  "reference_archive_sha256": "d81dcdaf140ee65a32d0f769b4fee34e76a272971a47e36386075d72f6e052e7",
+  "input_sha256": {
+    "replay.py": "62818cc9397fcc6d60361c3471bf56de591e48a98487cdf363c8c064ff6ade4c",
+    "system_md.py": "28570d02efbedf0edd1fd24abd673a0e3db10982dc99743693006d72f62159e1",
+    "assess.py": "c8384bf600d50f62976b993ef0991c40b4d6fd3604aa1632acdf536d82e64905",
+    "1ha8A00.pdb": "91f1d7f5744731ffd1acbf24f834d88ab96574ef1c376dead218d8aaab173e90",
+    "1ha8A00.bonds": "8d08b5c45979c00e0eeee28935705d79382981537f265fa0ef1af45fe2577f5a",
+    "1e8rA00.pdb": "c106a8e059199d8a03097b3bcce0b9593a9d6363dd4064500a5c8f7840b1ef53",
+    "1e8rA00.bonds": "3e6b7d083f3689178cf008680efe32f7c87fe03d21166fcf18e4fe18d767bf11",
+    "1kloA01.pdb": "7536d492f8c81a7a8f705ac96828d16aba1817fd069c53a920e09289671c6199",
+    "1kloA01.bonds": "92066317cb8b311cbbeb907652423680717c63f37c6c51d17df20d6f2ab86e5e",
+    "1kwgA03.pdb": "fc677af6f3cfd97eafe2e8a7395e2054b5c51e380ad6e7a337cca6901e802893",
+    "1kwgA03.bonds": "87ee1b3a3a0a769a8020d894633abf2abdf52fbf87adc69ad4c8249b2593871f",
+    "1gcyA02.pdb": "1a367797c91ec58e90e369c893f43600acffa0ed4eb82de02485b81ac2cd8f2a",
+    "1gcyA02.bonds": "fab70eba021291459384d9f9d168a984d747e0f110d53c86b825e34001a0bba0"
+  },
+  "files": {
+    "stages.csv": "ddbb869de5e3044e0b361ebf8ba601c21ef78390134f84d65d24fc56d74f7ae8",
+    "all_atom.npz": "f7f5d128dbab03b5b45d4ba90b4f0342715dee95280324badd0bce5602de88b6",
+    "scores.csv": "7149b8311607d56a0f67b8cb035c754efc30c78e0754023f543d2c7384149d07"
+  },
+  "failures": 5,
+  "md_completed": 55,
+  "worker_stage_cpu_s": 832.3332669999998,
+  "all_workers_cpu_s": 833.2157589999999,
+  "scoring": {
+    "wall_s": 0.2959077078849077,
+    "cpu_s": 0.279694
+  },
+  "parent": {
+    "wall_s": 195.6430512079969,
+    "cpu_s": 0.385553
+  }
+}

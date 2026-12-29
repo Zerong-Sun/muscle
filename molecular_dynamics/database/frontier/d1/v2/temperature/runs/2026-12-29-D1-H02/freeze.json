@@ -1,0 +1,28 @@
+{
+  "inputs": {
+    "protocol.md": "24d7f4e354ae2098d2116692b56d3a22b69d868279474072a2a2f403aeda154d",
+    "experiment.py": "488e377bbb5b2c1ef403dd569aaa313c35a4322b3549ef8ab215a33dfb10029a",
+    "external.csv": "7f463dc69ef402786ffd1f41867e37a59231d761fc6a594abfa0114b800a9324"
+  },
+  "files": {
+    "jobs.csv": "b0f8d34379e447de8b7058b065e8d44ff020a6c99e43980ae2307eb9450293e6",
+    "predictions.npz": "1d6299f680f245a38d7775af594a82eb6a2549632a6c0d70c24ef43946f07fe7",
+    "train.npz": "f0dbf35509f4d29b2f7607cd06a2997010d002f5a31f85c991cec8e36bc283fe",
+    "weights.npz": "f22633f68b4fb5ff785d23b9965be55f42ae5d636fa1fac6db042424cf1134fb"
+  },
+  "train": [
+    320,
+    348,
+    379
+  ],
+  "test": [
+    413,
+    450
+  ],
+  "frozen": "2026-12-29T22:53:21.352220+08:00",
+  "python": "3.11.5",
+  "numpy": "1.24.3",
+  "h5py": "3.9.0",
+  "wall_s": 3.8827483751811087,
+  "cpu_s": 2.3265
+}

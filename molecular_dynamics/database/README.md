@@ -12,6 +12,8 @@
 
 [C4 直接求解与定向补样](frontier/c4/README.md)已完成合成验证。[C5 环境对照与独立复验](frontier/c5/README.md)显示，水构型会影响 Villin 在 0.2 ps 内的局部越界概率。两项研究均未确认真实状态的首达时间。
 
+[D1 条件构象生成](frontier/d1/README.md)已完成独立留出与盲测。新接触误差升高，暂停扩库。[新增预算收益](frontier/d1/v2/transfer/README.md#budget)
+
 本次对[既有 GPU 数据](../gpu/diagnosis/PRECISION.md)重新分析，并在 OpenMM Reference 上用九帧归档坐标做了静电与坐标量化试验。关键发现是同一套粒子网格 Ewald（PME）参数会掩盖共同误差，低精度坐标还可能让力标签失配。另在 M2 Pro 上新增 36 次正式 GPU 短测和 3 次预热，未新增长轨迹。下文的外部倍数均为原作者报告，不能移作本项目收益。
 
 [1 已证实的优势](#evidence) · [2 同行对标](#frontier) · [3 数学与实测](#math) · [4 数据质量](#labels) · [5 建库与成本](#scale) · [6 实验顺序](#plan) · [7 复核与来源](#sources)

@@ -1,0 +1,6 @@
+pdb,record,download,metadata_retrieved_utc,sha256
+1OMP,https://data.rcsb.org/rest/v1/core/entry/1OMP,https://files.rcsb.org/download/1OMP.pdb,2026-12-29T14:27:19.710541+00:00,847028850318dae7726ef7e7c8b8100b434ed60efd0ac75063bb563bd6889f94
+1TTF,https://data.rcsb.org/rest/v1/core/entry/1TTF,https://files.rcsb.org/download/1TTF.pdb,2026-12-29T14:27:19.163191+00:00,fe659b10e3d52390c1ddc3a57421c27932c1dfd52436f72e920237639a67bf09
+4MBP,https://data.rcsb.org/rest/v1/core/entry/4MBP,https://files.rcsb.org/download/4MBP.pdb,2026-12-29T14:29:00.209360+00:00,3ca221e45cab4bd36f1f23dabffe023eb17cdd12d2b6831352bf7916296118d2
+5RSA,https://data.rcsb.org/rest/v1/core/entry/5RSA,https://files.rcsb.org/download/5RSA.pdb,2026-12-29T14:27:18.439162+00:00,be2095acc7239d9576af316053b0abd20d92dad613228828a5533666e7b8fa9c
+7RSA,https://data.rcsb.org/rest/v1/core/entry/7RSA,https://files.rcsb.org/download/7RSA.pdb,2026-12-29T14:27:18.658642+00:00,d8d8a22d3260fb1c72a805d9f8a6affcc496ec65c8aadcb4d7ea8dccf6c63b5f

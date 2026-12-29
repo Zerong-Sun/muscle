@@ -1,0 +1,4 @@
+# Small frozen predictions and fitted models must be verifiable in an offline checkout.
+*.npz -filter -diff -merge -text
+*.npy -filter -diff -merge -text
+*.pdb -text whitespace=-blank-at-eol

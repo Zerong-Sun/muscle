@@ -16,6 +16,8 @@ Muscle 研究环境变化如何影响蛋白质功能、评分能否改善设计�
 
 [C4 直接求解与定向补样](molecular_dynamics/database/frontier/c4/README.md)已完成合成验证。[C5 环境对照与独立复验](molecular_dynamics/database/frontier/c5/README.md)显示，水构型会影响 Villin 在 0.2 ps 内的局部越界概率。两项研究均未确认真实状态的首达时间。
 
+[D1 条件构象生成](molecular_dynamics/database/frontier/d1/README.md)已完成外部留出与独立盲测。新接触误差上升，暂停扩库。[总计划](prd/dynamic_protein_generation.md#d1) · [分工表](prd/dynamic_protein_tracks.csv)
+
 | 研究方向 | 目前能做什么 | 从哪里开始 |
 |---|---|---|
 | 多环境蛋白质性质 | 整理带工况的实测记录，训练残余活性模型，比较同条件下的变体 | [数据与训练](properties/README.md) · [离线示例](#三步运行) |

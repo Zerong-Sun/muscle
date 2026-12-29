@@ -1,0 +1,9 @@
+{
+  "code": "ec64739ba15ec12b567b8b11c3b4c21c2daf2d9b55895480f1df24d3a28045bd",
+  "root": "f465a2d927d4b5acb79055290956e056c8bf3a3d878a3ad66dc8492573ed2129",
+  "files": {
+    "jobs.csv": "44ec8f8794b4e29902bf614be5cf0fb70217b3ced3a24d583735c58aca5f4548",
+    "loss.csv": "0afa7800fbfeced0603561d1f2f01691f09c3a662a8c1cc2445b14175b7b4a2e",
+    "weights.npz": "dddf56d6b45763c940b605bf587c4dbb01d5e4df47bf56cd2c4c493c0cd6b8bd"
+  }
+}

@@ -1,0 +1,10 @@
+domain,role,first_release,sha256,source
+1e8rA00,train,2000-10-03,71101dd8f5e291631983f6ac06096cf292b0d32a1a885039951fd615bc0323c6,https://www.ebi.ac.uk/pdbe/api/pdb/entry/summary/1e8r
+1gcyA02,train,2000-08-30,b0956ac2446442027c8b12704c2382986ea9da72b56dc36da41466664fba545f,https://www.ebi.ac.uk/pdbe/api/pdb/entry/summary/1gcy
+1ha8A00,train,2001-11-27,f6f6b85bdd096208b83d45828d855fb056e0b4f9b01210c0d4143a54f8de0345,https://www.ebi.ac.uk/pdbe/api/pdb/entry/summary/1ha8
+1kloA01,train,1997-08-20,671e36bc94247eb46f25373bffab5e1b41a691f2d9da542e6fff64b023d7f8c4,https://www.ebi.ac.uk/pdbe/api/pdb/entry/summary/1klo
+1kwgA03,train,2002-09-18,75bc4fdf9c23255b9a5fb80034cb501a87c23cdb922e299c8e23372a397d87cb,https://www.ebi.ac.uk/pdbe/api/pdb/entry/summary/1kwg
+1ng6A02,test,2003-07-15,a2c5ecce63b91fb8fb919cc26d9614d83eaf8619dee0c9e9400060cadf9746e7,https://www.ebi.ac.uk/pdbe/api/pdb/entry/summary/1ng6
+1pyvA00,test,2004-04-06,df00dc4a1fadb821aa1024b123a118f1fe7bb7f0fc739cf498a3ec984a22c12f,https://www.ebi.ac.uk/pdbe/api/pdb/entry/summary/1pyv
+1rquA01,test,2004-03-02,dea4fdf6aa06a4e9187ce5a4d631e4d0e8a13a35605a0565d4a3352d0b8c025b,https://www.ebi.ac.uk/pdbe/api/pdb/entry/summary/1rqu
+2a28A00,test,2006-09-12,3f9aa533b4622f19a6935f9d78085553ff965bd29eaebf104231f089b494f18e,https://www.ebi.ac.uk/pdbe/api/pdb/entry/summary/2a28

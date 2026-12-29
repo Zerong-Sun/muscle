@@ -1,0 +1,25 @@
+{
+  "sources": {
+    "cached": "ca46233f65580f7421a10231efcf3834d808cc660a68bf95825a1510f4e1159c",
+    "raw": "fcb06955ead2270a0b013cb588767c61e61c3de6755d118cc3d451cf99c047d2",
+    "correlated": "a7a4365746a731ea6601bc92e24285075455acde2427039552a6b72ab81e26df",
+    "molecular_dynamics/database/frontier/d1/v2/physical/review.py": "182d318ead36f5274d07e417684df58888ed60f365a93abb3b912096500dc546",
+    "molecular_dynamics/database/frontier/d1/v2/physical/protocol.md": "9a1eab1c33229d4f1049ec55c4ed5087a521ce2338601157bfc82587a1220296",
+    "molecular_dynamics/database/frontier/internal/assess.py": "c8384bf600d50f62976b993ef0991c40b4d6fd3604aa1632acdf536d82e64905",
+    "molecular_dynamics/database/frontier/d1/v1/runs/2026-12-29-D1-001/freeze.json": "f465a2d927d4b5acb79055290956e056c8bf3a3d878a3ad66dc8492573ed2129",
+    "molecular_dynamics/database/frontier/d1/v2/runs/2026-12-29-D1-002/freeze.json": "60fc64e092657edf557dfbc3a8022b0bd81b0995a5c2a4729de4e4f08e69328b",
+    "references": "d81dcdaf140ee65a32d0f769b4fee34e76a272971a47e36386075d72f6e052e7"
+  },
+  "files": {
+    "intervals.csv": "50a2a50e54a1f9b7465848bdfdea28d2671333f893ca679cfec6050eba7cb057",
+    "paired_starts.csv": "c1b8404b6c9be908bb731d2067c58bbb91d28d427ed314dbdc16cf8eb2ab12fd",
+    "frames.csv": "a3b0472d84748cba0a07e8759349230973b91d8f7a16912723d72b2c2ba06ec4",
+    "costs.csv": "45b15516c0a174d903a306cb3a951b249c4105afa66c4ecfb0652604175e2744",
+    "domains.csv": "250bbe902e89adb3095e65c7711a63797f1056e5734333f608822c54708dc405"
+  },
+  "draws": 10000,
+  "seed": 173901,
+  "numpy": "2.4.6",
+  "wall_s": 0.7328664581291378,
+  "cpu_s": 0.731475
+}

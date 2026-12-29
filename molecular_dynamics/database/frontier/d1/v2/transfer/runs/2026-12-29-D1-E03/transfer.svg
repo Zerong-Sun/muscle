@@ -1,0 +1,71 @@
+<svg viewBox="0 0 1040 415" width="1040" height="415" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+<title id="title">相同训练例数下，三组的新接触误差都上升</title>
+<desc id="desc">G2 减 G1，左侧逐位波动误差下降，右侧邻近新接触误差上升。点为均值，线为双侧百分之九十五区间。</desc>
+<rect width="1040" height="415" fill="#F5F6F9"/>
+<style>text{font-family:"PingFang SC","Source Han Sans SC",sans-serif;font-variant-numeric:tabular-nums}.h{font-family:"Songti SC","Source Han Serif SC",serif;font-weight:600}</style>
+<text x="30" y="45" font-size="30" text-anchor="start" fill="#242633" class="h">三组的波动误差均值下降，新接触误差都上升</text>
+<text x="30" y="80" font-size="18" text-anchor="start" fill="#565E72" class="">同例数，G2 减 G1。负值表示误差下降。横线为双侧 95% 区间。</text>
+<path d="M 30 101 L 1010 101" stroke="#BDC1CD" stroke-width="1"/>
+<text x="30" y="184" font-size="21" text-anchor="start" fill="#242633" class="">新家族</text>
+<text x="30" y="209" font-size="16" text-anchor="start" fill="#565E72" class="">320 K · 2 域</text>
+<text x="30" y="257" font-size="21" text-anchor="start" fill="#242633" class="">新拓扑</text>
+<text x="30" y="282" font-size="16" text-anchor="start" fill="#565E72" class="">320 K · 2 域</text>
+<text x="30" y="330" font-size="21" text-anchor="start" fill="#242633" class="">新温度</text>
+<text x="30" y="355" font-size="16" text-anchor="start" fill="#565E72" class="">348 K · 4 域</text>
+<text x="191.0" y="137" font-size="21" text-anchor="start" fill="#242633" class="h">逐位波动误差（pm）</text>
+<path d="M 191.0 162 L 191.0 353" stroke="#BDC1CD" stroke-width="1"/>
+<text x="191.0" y="378" font-size="16" text-anchor="middle" fill="#565E72" class="">−8</text>
+<path d="M 250.0 162 L 250.0 353" stroke="#BDC1CD" stroke-width="1"/>
+<text x="250.0" y="378" font-size="16" text-anchor="middle" fill="#565E72" class="">−6</text>
+<path d="M 309.0 162 L 309.0 353" stroke="#BDC1CD" stroke-width="1"/>
+<text x="309.0" y="378" font-size="16" text-anchor="middle" fill="#565E72" class="">−4</text>
+<path d="M 368.0 162 L 368.0 353" stroke="#BDC1CD" stroke-width="1"/>
+<text x="368.0" y="378" font-size="16" text-anchor="middle" fill="#565E72" class="">−2</text>
+<path d="M 427.0 162 L 427.0 353" stroke="#565E72" stroke-width="1.7"/>
+<text x="427.0" y="378" font-size="16" text-anchor="middle" fill="#565E72" class="">0</text>
+<path d="M 486.0 162 L 486.0 353" stroke="#BDC1CD" stroke-width="1"/>
+<text x="486.0" y="378" font-size="16" text-anchor="middle" fill="#565E72" class="">2</text>
+<path d="M 280.91407747734877 191 L 446.00375302045603 191" stroke="#242633" stroke-width="3"/>
+<path d="M 280.91407747734877 185 L 280.91407747734877 197" stroke="#242633" stroke-width="2"/>
+<path d="M 446.00375302045603 185 L 446.00375302045603 197" stroke="#242633" stroke-width="2"/>
+<circle cx="354.3923115478319" cy="191" r="6.5" fill="#242633"/>
+<text x="573.0" y="198" font-size="19" text-anchor="end" fill="#242633" class="">−2.461</text>
+<path d="M 226.69811809306185 264 L 446.6198061792196 264" stroke="#242633" stroke-width="3"/>
+<path d="M 226.69811809306185 258 L 226.69811809306185 270" stroke="#242633" stroke-width="2"/>
+<path d="M 446.6198061792196 258 L 446.6198061792196 270" stroke="#242633" stroke-width="2"/>
+<circle cx="334.7889774276807" cy="264" r="6.5" fill="#242633"/>
+<text x="573.0" y="271" font-size="19" text-anchor="end" fill="#242633" class="">−3.126</text>
+<path d="M 250.50538920299667 337 L 391.82755224270255 337" stroke="#242633" stroke-width="3"/>
+<path d="M 250.50538920299667 331 L 250.50538920299667 343" stroke="#242633" stroke-width="2"/>
+<path d="M 391.82755224270255 331 L 391.82755224270255 343" stroke="#242633" stroke-width="2"/>
+<circle cx="321.97114573275144" cy="337" r="6.5" fill="#242633"/>
+<text x="573.0" y="344" font-size="19" text-anchor="end" fill="#242633" class="">−3.560</text>
+<text x="618.0" y="137" font-size="21" text-anchor="start" fill="#242633" class="h">邻近新接触误差（百分点）</text>
+<path d="M 618.0 162 L 618.0 353" stroke="#BDC1CD" stroke-width="1"/>
+<text x="618.0" y="378" font-size="16" text-anchor="middle" fill="#565E72" class="">−0.4</text>
+<path d="M 677.0 162 L 677.0 353" stroke="#565E72" stroke-width="1.7"/>
+<text x="677.0" y="378" font-size="16" text-anchor="middle" fill="#565E72" class="">0</text>
+<path d="M 736.0 162 L 736.0 353" stroke="#BDC1CD" stroke-width="1"/>
+<text x="736.0" y="378" font-size="16" text-anchor="middle" fill="#565E72" class="">0.4</text>
+<path d="M 795.0 162 L 795.0 353" stroke="#BDC1CD" stroke-width="1"/>
+<text x="795.0" y="378" font-size="16" text-anchor="middle" fill="#565E72" class="">0.8</text>
+<path d="M 854.0 162 L 854.0 353" stroke="#BDC1CD" stroke-width="1"/>
+<text x="854.0" y="378" font-size="16" text-anchor="middle" fill="#565E72" class="">1.2</text>
+<path d="M 913.0 162 L 913.0 353" stroke="#BDC1CD" stroke-width="1"/>
+<text x="913.0" y="378" font-size="16" text-anchor="middle" fill="#565E72" class="">1.6</text>
+<path d="M 667.3971354166669 191 L 799.6183252427184 191" stroke="#A6473B" stroke-width="3"/>
+<path d="M 667.3971354166669 185 L 667.3971354166669 197" stroke="#A6473B" stroke-width="2"/>
+<path d="M 799.6183252427184 185 L 799.6183252427184 197" stroke="#A6473B" stroke-width="2"/>
+<circle cx="748.2830893507281" cy="191" r="6.5" fill="#A6473B"/>
+<text x="1000.0" y="198" font-size="19" text-anchor="end" fill="#A6473B" class="">+0.483</text>
+<path d="M 716.120592948718 264 L 846.0104166666666 264" stroke="#A6473B" stroke-width="3"/>
+<path d="M 716.120592948718 258 L 716.120592948718 270" stroke="#A6473B" stroke-width="2"/>
+<path d="M 846.0104166666666 258 L 846.0104166666666 270" stroke="#A6473B" stroke-width="2"/>
+<circle cx="779.1193242521367" cy="264" r="6.5" fill="#A6473B"/>
+<text x="1000.0" y="271" font-size="19" text-anchor="end" fill="#A6473B" class="">+0.692</text>
+<path d="M 707.799587673611 337 L 825.7331445523193 337" stroke="#A6473B" stroke-width="3"/>
+<path d="M 707.799587673611 331 L 707.799587673611 343" stroke="#A6473B" stroke-width="2"/>
+<path d="M 825.7331445523193 331 L 825.7331445523193 343" stroke="#A6473B" stroke-width="2"/>
+<circle cx="769.6510957985852" cy="337" r="6.5" fill="#A6473B"/>
+<text x="1000.0" y="344" font-size="19" text-anchor="end" fill="#A6473B" class="">+0.628</text>
+</svg>

@@ -1,0 +1,19 @@
+{
+  "python": "3.11.5 (main, Sep 11 2023, 08:31:25) [Clang 14.0.6 ]",
+  "numpy": "2.4.6",
+  "machine": "arm64",
+  "code": "afb0602cec3a245275d2d4683852e4afd3d0eb1e193d493172b85bebb118365d",
+  "predictions": "e319d94b5b4d7c44bdf2678a6421ff30f49af583fc428d769dd496dca8721bbb",
+  "inputs": "ce091dbc16b74bf8224c106b34054fb6e9c51a4e400597eb7118088e1038391c",
+  "updates": 160,
+  "seeds": [
+    1021,
+    1031,
+    1033,
+    1039,
+    1049,
+    1051,
+    1061,
+    1063
+  ]
+}

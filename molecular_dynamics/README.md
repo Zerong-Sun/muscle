@@ -14,6 +14,8 @@
 
 [C4 直接求解与定向补样](database/frontier/c4/README.md)已完成合成验证。[C5 环境对照与独立复验](database/frontier/c5/README.md)显示，水构型会影响 Villin 在 0.2 ps 内的局部越界概率。两项研究均未确认真实状态的首达时间。
 
+[D1 外部留出、盲测与消融](database/frontier/d1/README.md)已完成。四项联合验收未通过，暂停扩库。
+
 [对标主流引擎与建库决策](database/README.md) · [算法路线与创新假设](ALGORITHM.md) · [CPU 短程力](short_range/README.md) · [GPU 版本对照](gpu/diagnosis/README.md) · [完整复现](REPRODUCE.md) · [基线测量](#baseline) · [复现与来源](#links)
 
 | 想做什么 | 实现和结果 | 结论与限制 |

@@ -1,0 +1,33 @@
+{
+  "model": "3835ab59c3b2fb8d740efebb60c14e17063f612ef0c99b44f5870f813e525c56",
+  "replay": "f7c413bde34a7afe40c3846e7db9e6a2626dc6dd71b1e49ebb7420b306550a35",
+  "thermal": "0b84fedde4b963e96cba6684487afa38bbfee521ee17a58fd74bd609221666e5",
+  "area": "7182599e9a9f82bb5fe003abc6c67b132528ea420aa1d1b5ce8f6564bb186ac3",
+  "protocol": {
+    "system": "S. cerevisiae Yfh1",
+    "assay": "15N HSQC, Table 1",
+    "pressure_bar": 1,
+    "buffer": "HEPES",
+    "buffer_mM": 20,
+    "pH": 7,
+    "protein_mM": 0.5,
+    "DTT_mM": 2,
+    "D2O_percent": 5,
+    "added_salt": false
+  },
+  "predictions": "8176be9980bc36e4beb0a1d41911327b4c0b2d5c3a6f1c276c5e048ceeae751f",
+  "weights": "1d9fee85a5a9d37118aa26d440b2afd46aa17e5365380ed37880f0d7ce1eb0d6",
+  "python": "3.11.5 (main, Sep 11 2023, 08:31:25) [Clang 14.0.6 ]",
+  "numpy": "2.4.6",
+  "steps": 128,
+  "seeds": [
+    17,
+    29,
+    43,
+    59,
+    73,
+    89,
+    97,
+    101
+  ]
+}

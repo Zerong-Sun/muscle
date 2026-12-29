@@ -1,0 +1,14 @@
+{
+  "seeds": [
+    17,
+    29,
+    43
+  ],
+  "updates": 128,
+  "batch": 256,
+  "samples": 32,
+  "fits": 192,
+  "jobs": 216,
+  "predictions": 264,
+  "temperature_K": 320
+}

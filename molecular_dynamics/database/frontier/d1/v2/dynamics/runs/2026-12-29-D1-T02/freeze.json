@@ -1,0 +1,135 @@
+{
+  "inputs": {
+    "molecular_dynamics/data/v1/topol.top": "c2f13b03ad40650626dd1a6feb3063c07e1f26ee4d26720d5e39673ea3092c2d",
+    "molecular_dynamics/database/frontier/a2/v1/classification.csv": "c266e29dad33cda10e2b5f4b847a006c5a29c1447405f3829c16dab7aca49215",
+    "molecular_dynamics/database/frontier/a2/v1/sources.py": "7ade9c811efbb8f1606b1f2b899d8f47484e183f744d394108931e7e237a48f5",
+    "molecular_dynamics/database/frontier/d1/v1/classification.csv": "c266e29dad33cda10e2b5f4b847a006c5a29c1447405f3829c16dab7aca49215",
+    "molecular_dynamics/database/frontier/d1/v2/dynamics/experiment.py": "d5c22ee8fcc8d64e93fdfb00ce87bad14c00d98a1ddaa6f95d720f840cc481ee",
+    "molecular_dynamics/database/frontier/d1/v2/dynamics/predict.py": "bbb7255034c0735acb5d9bce84de53cac779d6391ce7b3ff9a1bed9ab4c0bc51",
+    "molecular_dynamics/database/frontier/d1/v2/dynamics/protocol.md": "dc1172d4e9793ab3c22e6d42a423ad90b0879533422e9912b8b984bd01b11608",
+    "molecular_dynamics/database/frontier/d1/v2/dynamics/score.py": "a54b6c5f35a9efc1da1d14b545b3de11a36653c5b12f84e582528e0b92b6a5e8",
+    "molecular_dynamics/database/frontier/generation/archive.py": "4157c4b479d4e5d87600d06abfc9a33ad798d1c3be00a98f4a3934b3edab2312",
+    "molecular_dynamics/database/frontier/generation/produce.py": "e56e8fc79ec995bfea3bf9631a6fd792495d7b9ea944adb68b565a688f2f8ae7",
+    "molecular_dynamics/database/frontier/generation/results/conformations.npz": "a6cf9cb57223a4a5437473ccfbbd04c81f970479c1958c6211a84e66cad262a7",
+    "molecular_dynamics/database/frontier/generation/results/measurements.json": "416656b6d9df00767fc73124d7f5958ace5152d077cad6376c136cf91ef8ba10",
+    "molecular_dynamics/database/frontier/generation/results/prepare.csv": "dd10299f22dfe520522412356d7a79159c656aa0faebd4ff24d5c8a4c27f8e2f",
+    "molecular_dynamics/database/frontier/generation/results/states.csv": "823a36960bea1858f99588021b25b95d1e5ad17a6b96ff5274ab0d63a6488045",
+    "molecular_dynamics/database/frontier/generation/results/trials.csv": "21942f60a28f25f429a09bacd45fd13e793b9a093e4528236827301add1693ab",
+    "molecular_dynamics/database/frontier/generation/villin_four_19001.pdb": "510079686f65c7ac50004d05340f9182372c7816c9c805be8af2277bd7a846d9",
+    "molecular_dynamics/database/frontier/internal/METHODS.md": "4ec0791adcd690760b776baef12d74cde6f055f10738488b6a780f5a5b923de4",
+    "molecular_dynamics/database/frontier/internal/baseline.py": "a66c2a4642712cb23853efe35d8220999e1118c7a1a3852bfcc2a37d73b6c2b3",
+    "molecular_dynamics/database/frontier/internal/correct.py": "2d057d16c8150852ac38b0f04817f222804036a535e6dc4fdf85687d094a5052",
+    "molecular_dynamics/database/frontier/internal/data/1e8rA00.pdb": "c106a8e059199d8a03097b3bcce0b9593a9d6363dd4064500a5c8f7840b1ef53",
+    "molecular_dynamics/database/frontier/internal/data/1gcyA02.pdb": "1a367797c91ec58e90e369c893f43600acffa0ed4eb82de02485b81ac2cd8f2a",
+    "molecular_dynamics/database/frontier/internal/data/1ha8A00.pdb": "91f1d7f5744731ffd1acbf24f834d88ab96574ef1c376dead218d8aaab173e90",
+    "molecular_dynamics/database/frontier/internal/data/1kloA01.pdb": "7536d492f8c81a7a8f705ac96828d16aba1817fd069c53a920e09289671c6199",
+    "molecular_dynamics/database/frontier/internal/data/1kwgA03.pdb": "fc677af6f3cfd97eafe2e8a7395e2054b5c51e380ad6e7a337cca6901e802893",
+    "molecular_dynamics/database/frontier/internal/pools.py": "0cae6a2947f95248caffe2a696ccb4e9a30a49f491a8cbdc0f262194538be7a1",
+    "molecular_dynamics/database/frontier/internal/results/allocation.csv": "a2c60de67ced90227f907837e6b6b422b89dd68c434c8dc7d93491eabc223c93",
+    "molecular_dynamics/database/frontier/internal/results/conformations.npz": "d81dcdaf140ee65a32d0f769b4fee34e76a272971a47e36386075d72f6e052e7",
+    "molecular_dynamics/database/frontier/internal/results/controls.csv": "ec60038b725335b9c4e85439f6045a056d17829234674bb893725cab1cc02cdf",
+    "molecular_dynamics/database/frontier/internal/results/costs.csv": "6d7dc30797f9b7ed12196b74a4854e607ccbf3bb7eaa298e09f439cf2ad86b3d",
+    "molecular_dynamics/database/frontier/internal/results/pools.npz": "e1a25df02a1bfdf531bd2e722c60343f07fc582902bc5271fab059c5fe86e7ef",
+    "molecular_dynamics/database/frontier/internal/results/runs.json.gz": "aa83f454d64b0533b0ccc4fc40c7620457fbe445d52e1cb0c370ac0ad28a9dec",
+    "molecular_dynamics/database/frontier/internal/results/scores.csv": "c856dfb18a6b9cf5f1afbdf2faee39a934596b30752656ecd5e55af2873a26a2",
+    "molecular_dynamics/database/frontier/internal/sources.py": "a4dced372f33412c50f26d596ba1024e891210ea08fc1ab5630a8b465dfaadb0",
+    "molecular_dynamics/database/frontier/internal/summarize.py": "08afb9c210cdc5c369b99003b84e7e4f76607cdea4332d7acd5da110b027329a",
+    "molecular_dynamics/database/frontier/internal/system_md.py": "28570d02efbedf0edd1fd24abd673a0e3db10982dc99743693006d72f62159e1",
+    "molecular_dynamics/database/frontier/sampling/README.md": "4180fabeb981efa89ac4f0570441e01a9586017e0c6c1c350d16ba097c407a33",
+    "molecular_dynamics/database/frontier/sampling/extract.py": "65c8a5d9377082e575fb875c9ba995b87af3f4c6da81ba6c3f5655692fbc7b1e",
+    "molecular_dynamics/database/frontier/sampling/observations.npz": "48bffe2f6045435698ff583063b9321c6068a9b3eaa689be23902300c8db047b",
+    "molecular_dynamics/database/frontier/sampling/source.csv": "f806e615bf14af36b844d885bf22eb2edd99b98c22964f736bf69a826246c861",
+    "molecular_dynamics/gpu/results/v1/ns_stock_101.json": "6b07fab436c2322b8718afbf8915bce9c5bffd5712a59da0aeb1b5d8b935657f",
+    "molecular_dynamics/gpu/results/v1/ns_stock_101.log": "453854f7f3697b87caeb4dc1d39e192136f051be21960f4036f2af2377e26523",
+    "molecular_dynamics/gpu/results/v1/ns_stock_202.json": "a99761830845173c7027b0662ed3bd51a393dfd390d810694f8e37643f85ec2e",
+    "molecular_dynamics/gpu/results/v1/ns_stock_202.log": "afac5bc22a8f0b1d27f42681ff481ea2fb63a1958075625f0283b8bf80ad8fab",
+    "molecular_dynamics/gpu/src/run.py": "d24ccd1859dc8367b1f5019a65648bb2551ad0b1c7b8b4893e8735b05f66cf80"
+  },
+  "domains": {
+    "1ha8A00": {
+      "fold": "1.10.10",
+      "length": 51,
+      "initial_hash": "bdcf2b9939ea6ea9e5acec563be003e1a9829948ef28f158d8971dc2e64f1d0e"
+    },
+    "1e8rA00": {
+      "fold": "2.30.32",
+      "length": 50,
+      "initial_hash": "6f92773a6044eac882a0766c8905dccc20b9da351fa3e5d841c821388db54623"
+    },
+    "1kloA01": {
+      "fold": "2.10.25",
+      "length": 53,
+      "initial_hash": "ca870a410241a6d7359867291caf22a4e3bba2446d9b152f79b22ecea002e687"
+    },
+    "1kwgA03": {
+      "fold": "2.60.40",
+      "length": 50,
+      "initial_hash": "d1234b19b7af0166b72f7c89819f25a7c4fbf1c6556f784c5882b266fb7a21b5"
+    },
+    "1gcyA02": {
+      "fold": "2.60.40",
+      "length": 56,
+      "initial_hash": "bb3822d149078fbf964248cd9320ff768140f7c0b6b6def16faa325e41c353a2"
+    }
+  },
+  "folds": {
+    "1.10.10": {
+      "train": [
+        "1e8rA00",
+        "1gcyA02",
+        "1kloA01",
+        "1kwgA03"
+      ],
+      "test": [
+        "1ha8A00"
+      ]
+    },
+    "2.10.25": {
+      "train": [
+        "1e8rA00",
+        "1gcyA02",
+        "1ha8A00",
+        "1kwgA03"
+      ],
+      "test": [
+        "1kloA01"
+      ]
+    },
+    "2.30.32": {
+      "train": [
+        "1gcyA02",
+        "1ha8A00",
+        "1kloA01",
+        "1kwgA03"
+      ],
+      "test": [
+        "1e8rA00"
+      ]
+    },
+    "2.60.40": {
+      "train": [
+        "1e8rA00",
+        "1ha8A00",
+        "1kloA01"
+      ],
+      "test": [
+        "1gcyA02",
+        "1kwgA03"
+      ]
+    }
+  },
+  "files": {
+    "jobs.csv": "a3f1b49063d04c1b4e080d8888242ebe45674aa65b123b2899915b88da1dc052",
+    "loss.csv": "1d7b2a77b36bc77e572543652fe796f07335055cafe6a0bd3f2dbd1cf30a9752",
+    "orders.csv": "2c347cafaf1a31d7b9748d4da8c9fe36ffb62014e6bd8b3bd67c89951e8ded63",
+    "sources.csv": "c60f03defd2668adb7a52ae6c1f3fd8f04fdbca448fdfd0f03f47ce694fa8c63",
+    "tables.npz": "458493105680cb4432e453ed912a4b83cdbbf72ccb3848d1cb5e78f1983bfb70",
+    "weights.npz": "fbe5ed1ab047d789c8d51c9ae52109fc93c3f17d67d27d5d250bbf4ed0732ca4"
+  },
+  "python": "3.11.5",
+  "numpy": "2.4.6",
+  "system": "macOS-26.5.2-arm64-arm-64bit",
+  "frozen": "2026-12-29T22:41:53.449901+08:00",
+  "wall_s": 3.444228040985763,
+  "cpu_s": 3.138265
+}
