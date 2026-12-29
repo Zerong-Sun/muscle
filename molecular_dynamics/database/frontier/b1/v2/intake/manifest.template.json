@@ -1,0 +1,36 @@
+{
+  "domain": "1kwgA03",
+  "engine": "ACEMD",
+  "force_field": "CHARMM22*",
+  "solvent": "TIP3P",
+  "save_ps": 1000,
+  "coords_unit": "angstrom",
+  "reference_sha256": "f2c684f338d97aa4568ce425e301fdef29186cffeb7c208c5b57e76c890b796d",
+  "pdbProteinAtoms_sha256": "fc677af6f3cfd97eafe2e8a7395e2054b5c51e380ad6e7a337cca6901e802893",
+  "start": "mdCATH_equilibration_end",
+  "continuous": true,
+  "temperature_K": null,
+  "runs": [
+    {
+      "run_id": "",
+      "stream_id": "",
+      "source_uri": "",
+      "npz_sha256": "",
+      "log_sha256": ""
+    },
+    {
+      "run_id": "",
+      "stream_id": "",
+      "source_uri": "",
+      "npz_sha256": "",
+      "log_sha256": ""
+    },
+    {
+      "run_id": "",
+      "stream_id": "",
+      "source_uri": "",
+      "npz_sha256": "",
+      "log_sha256": ""
+    }
+  ]
+}

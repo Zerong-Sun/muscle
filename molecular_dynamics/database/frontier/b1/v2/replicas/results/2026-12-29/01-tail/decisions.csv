@@ -1,0 +1,7 @@
+temp_K,window,common_frames,failed,unstable,passes_all,additional_replicas,decision,valid_time,valid_population
+320,original,400,lag8|contacts,contacts,False,0,continuous_only,False,False
+320,extended,450,contacts,contacts,False,0,continuous_only,False,False
+320,tail_sasa,450,contacts,contacts,False,0,continuous_only,False,False
+348,original,400,primary|inner|outer|exit_early|exit_late|longer|thinned|lag8,lag8|contacts,False,0,continuous_only,False,False
+348,extended,420,primary|inner|outer|exit_early|exit_late|longer|thinned|lag8,lag8,False,0,continuous_only,False,False
+348,tail_sasa,420,primary|inner|outer|exit_early|exit_late|longer|thinned|lag8,lag8,False,0,continuous_only,False,False

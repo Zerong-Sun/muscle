@@ -1,0 +1,70 @@
+{
+  "start": "2026-12-29T23:21:13.596205+08:00",
+  "python": "3.11.5",
+  "mdtraj": "1.11.1.post2",
+  "numpy": "1.24.3",
+  "h5py": "3.9.0",
+  "inventory": {
+    "320": {
+      "0": 450,
+      "1": 440,
+      "2": 450,
+      "3": 450,
+      "4": 450
+    },
+    "348": {
+      "0": 450,
+      "1": 450,
+      "2": 420,
+      "3": 450,
+      "4": 440
+    },
+    "379": {
+      "0": 450,
+      "1": 440,
+      "2": 440,
+      "3": 440,
+      "4": 450
+    },
+    "413": {
+      "0": 450,
+      "1": 440,
+      "2": 450,
+      "3": 450,
+      "4": 450
+    },
+    "450": {
+      "0": 450,
+      "1": 430,
+      "2": 450,
+      "3": 450,
+      "4": 450
+    }
+  },
+  "url": "https://huggingface.co/api/datasets/compsciencelab/mdCATH?blobs=true",
+  "revision": "5e3ed8aec62b689e01751db16275fdcdbc39e47f",
+  "siblings": 5402,
+  "matches": [
+    {
+      "rfilename": "data/mdcath_dataset_1kwgA03.h5",
+      "blobId": "703eb9ec829024a031af9b54e9c07f360fe0d116",
+      "size": 238432356,
+      "lfs": {
+        "sha256": "f2c684f338d97aa4568ce425e301fdef29186cffeb7c208c5b57e76c890b796d",
+        "size": 238432356,
+        "pointerSize": 134
+      }
+    }
+  ],
+  "metadata_sha256": "98f5be61f9e8dc6bf9d5005c85c010639611479116ea983e00f739acddaf574f",
+  "code": "01b13ce6589c8ebef5730f71a470938a4bf837d6645a16b944b2daff92aa7f7b",
+  "features_sha256": "e3e0253d7af91ec2bb78bddad395f7d4d5a79b8974f137de55c0ecef28f57c35",
+  "protocol": "f8cb57af5b6654f1962778b98858b45d55902b1cc5300f493c74f169afd8fd8f",
+  "outputs": {
+    "extraction.csv": "03ad9669d78b44fd91403c193a7cfe7af745b92b910a83d5998478be3d4b9b94",
+    "tails.npz": "e00fab6584554cc2930cfe74d0b0b265735962096deccb055b7e49bbbe503d69"
+  },
+  "gpu_hours": 0,
+  "wall_s": 54.45089245797135,
+  "cpu_s": 19.007821
+}

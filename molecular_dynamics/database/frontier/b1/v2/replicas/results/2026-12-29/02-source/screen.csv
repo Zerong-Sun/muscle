@@ -1,0 +1,11 @@
+source,temp_K,kind,force_field,solvent,rows,max_frames,max_last_ps,exclusion
+b2,320,segment,ff14SB,OBC2,49,10,0.4,protocol_differs
+internal,320,candidate,ff14SB,OBC2,384,1,,no_trajectory
+internal,320,pilot,ff14SB,OBC2,88,1,0.08,no_trajectory
+internal,320,placed,ff14SB,OBC2,88,1,,no_trajectory
+internal,320,preparation,ff14SB,OBC2,1,1,0.4,no_trajectory
+internal,320,reference,ff14SB,OBC2,2,50,10.0,protocol_differs
+internal,320,run,ff14SB,OBC2,16,0,,no_trajectory
+internal,320,segment,ff14SB,OBC2,88,5,0.92,protocol_differs
+sampling,320,contacts,CHARMM22*,TIP3P,5,400,399000.0,already_in_v1
+sampling,348,contacts,CHARMM22*,TIP3P,5,400,399000.0,already_in_v1
