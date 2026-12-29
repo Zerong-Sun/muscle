@@ -29,3 +29,4 @@ for stage in X02 X03 X04 R01; do
 done
 run_case K03 "$W/sustained.py" "$T/K03" "$T/K02" "$sweep" "$thermal"
 run_case X05 "$W/x05.py" "$T/X05" "$thermal" "$build" "$T/F01"
+run_case K04 "$W/marathon.py" "$T/K04" "$T/K02" "$sweep" "$thermal"

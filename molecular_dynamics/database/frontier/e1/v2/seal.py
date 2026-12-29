@@ -10,7 +10,7 @@ from x05 import CFG as X05
 
 import pack as legacy
 
-FORMAL = ("X01", "N02", "F01", "K02", "K03", "Y02", "X02", "X03", "X04", "X05", "R01")
+FORMAL = ("X01", "N02", "F01", "K02", "K03", "K04", "Y02", "X02", "X03", "X04", "X05", "R01")
 PHYSICS = ("L01", "L02")
 PRODUCTION = ("F01", "R01", "X01", "X02", "X03", "X04", "X05")
 
@@ -18,6 +18,18 @@ PRODUCTION = ("F01", "R01", "X01", "X02", "X03", "X04", "X05")
 def pack(src, root):
     stage = src.name
     dest = root / stage
+    if stage == "K04":
+        dest.mkdir(parents=True)
+        with ZipFile(dest / "raw.zip", "x", compression=ZIP_DEFLATED) as z:
+            files = ["load.jsonl", "plan.json", "process.jsonl"]
+            files += [
+                f"{i:03d}/{f}"
+                for i in range(4)
+                for f in ("record.json", "ca.npz", "log.txt", "trace.csv")
+            ]
+            for file in files:
+                z.write(src / file, file)
+        return
     if stage == "K03":
         dest.mkdir(parents=True)
         with ZipFile(dest / "raw.zip", "x", compression=ZIP_DEFLATED) as z:
@@ -76,12 +88,20 @@ def pack(src, root):
 
 if __name__ == "__main__":
     source, root = [Path(p).resolve() for p in sys.argv[1:3]]
-    for stage in sys.argv[3:] or (*PRODUCTION, *PHYSICS, "K03"):
+    for stage in sys.argv[3:] or (*PRODUCTION, *PHYSICS, "K03", "K04"):
         if stage == "exclusive":
             dest = root / stage
-            dest.mkdir(parents=True)
+            dest.mkdir(parents=True, exist_ok=True)
             for k in FORMAL:
                 file = k + ".jsonl"
-                (dest / file).write_bytes((source / stage / file).read_bytes())
+                saved = source / stage / file
+                if k == "N02" and (source / stage / "N02b.jsonl").exists():
+                    (dest / "N02a.jsonl").write_bytes(saved.read_bytes())
+                    saved = source / stage / "N02b.jsonl"
+                target = dest / file
+                if target.exists():
+                    assert target.read_bytes() == saved.read_bytes()
+                else:
+                    target.write_bytes(saved.read_bytes())
         else:
             pack(source / stage, root)

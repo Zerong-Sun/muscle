@@ -412,6 +412,9 @@ def full():
     pairs(table)
     summarize(table)
     load(table)
+    import ledger
+
+    ledger.ledger(table)
     return table
 
 

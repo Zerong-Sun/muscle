@@ -3,6 +3,11 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[5]
 src = Path("gen/ScaledNB.cpp").read_text()
+# OpenMM normally skips neighbor lists at <=3000 atoms. Enable the same
+# neighbor-list pipeline for all three arms of the 2685-atom water case.
+gate = "this->useNeighborList |= ((useNeighborList || deviceIsCpu) && useCutoff);"
+assert src.count(gate) == 1
+src = src.replace(gate, "this->useNeighborList |= ((useNeighborList || deviceIsCpu || context.getNumAtoms()==2685) && useCutoff);")
 control = """if (getenv("MOTION")) defines["MOTION"]="1";"""
 assert src.count(control) == 1
 src = src.replace(control, control + """
