@@ -1,0 +1,40 @@
+{
+  "run": "C4-B1-001",
+  "source": "b1/v1/results/2026-12-29/03-md",
+  "freeze_sha256": "b576cffd289b8d233f3d7e90ec62c94a5d9af0550ec805bbe343e2efcf79b22f",
+  "inputs": {
+    "states.json": "4fdc34324e05d080f18f386a172750aed30abe1ef14f44f8a52e851c4ab50155",
+    "summary.csv": "4e6f1cb66d74f91a939905090cefea4e381bf509f64f5225ef60863e1cddd395",
+    "projections.npz": "7356799327c3f9c8a0f613c33cf373b6328cf3926d040b17678b6c07d3b1a25e"
+  },
+  "code_sha256": "f81441d6c6ca04d45fd7f520db8397e14589017da8868433bec28e01229e9828",
+  "outputs": {
+    "cases.csv": "a1e76e7a8c98fc685ba860238c174b1738b06b1b2e87350ebdbf2e7f174d7de0",
+    "replicas.csv": "31cf842e9f4513564f89258912d4ea5217896b8c8b0f3d1be16d2a87eb51307c"
+  },
+  "scope": "diagnostic_counts_only",
+  "bands": [
+    "x <= -0.60",
+    "-0.60 < x < 0.60",
+    "x >= 0.60"
+  ],
+  "cases": 26,
+  "reviewed": 75,
+  "covered": 54,
+  "conditions_by_covered_replicas": {
+    "0": 2,
+    "1": 6,
+    "2": 3,
+    "3": 14
+  },
+  "start": "2026-12-29T22:14:34.052766+08:00",
+  "python": "3.11.5",
+  "numpy": "2.4.6",
+  "hardware": "arm64",
+  "wall_s": 0.007992499973624945,
+  "cpu_s": 0.007171999999999998,
+  "gpu_hours": 0,
+  "cost_currency": null,
+  "table_bytes": 6755,
+  "failed_retries": 0
+}

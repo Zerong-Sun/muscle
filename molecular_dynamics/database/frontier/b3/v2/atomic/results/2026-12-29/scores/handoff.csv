@@ -1,0 +1,49 @@
+site,state,status,methods,seed_count,trials,extra_n,extra_tail4,arrivals,revisits,valid_global_state,valid_population,valid_time,valid_force
+4,60,unknown,direct,2,direct_6732 direct_6733,2,2,0,0,False,False,False,False
+4,180,supported,direct,1,direct_6734,2,2,0,0,False,False,False,False
+5,-60,supported,hybrid,1,hybrid_6734,2,2,2,0,False,False,False,False
+5,60,unsubmitted,,0,,0,,0,0,False,False,False,False
+6,-60,missed,,0,,0,,0,0,False,False,False,False
+6,60,unsubmitted,,0,,0,,0,0,False,False,False,False
+7,-60,unsubmitted,,0,,0,,0,0,False,False,False,False
+7,60,unsubmitted,,0,,0,,1,0,False,False,False,False
+9,60,unsubmitted,,0,,0,,0,0,False,False,False,False
+9,180,unknown,direct hybrid,1,direct_6733 hybrid_6733,2,2,0,0,False,False,False,False
+10,60,unsubmitted,,0,,0,,0,0,False,False,False,False
+10,180,missed,,0,,0,,2,0,False,False,False,False
+12,-60,unsubmitted,,0,,0,,0,0,False,False,False,False
+12,180,unsubmitted,,0,,0,,0,0,False,False,False,False
+13,-60,unsubmitted,,0,,0,,0,0,False,False,False,False
+13,180,unsubmitted,,0,,0,,0,0,False,False,False,False
+14,60,unsubmitted,,0,,0,,0,0,False,False,False,False
+14,180,supported,direct,2,direct_6732 direct_6734,2,2,0,0,False,False,False,False
+15,60,unknown,direct,1,direct_6731,0,,1,0,False,False,False,False
+15,180,missed,,0,,0,,0,0,False,False,False,False
+17,-60,unsubmitted,,0,,0,,0,0,False,False,False,False
+17,60,unsubmitted,,0,,0,,0,0,False,False,False,False
+19,-60,missed,,0,,0,,1,0,False,False,False,False
+19,60,unsubmitted,,0,,0,,0,0,False,False,False,False
+20,60,unsubmitted,,0,,0,,0,0,False,False,False,False
+20,180,unsubmitted,,0,,0,,0,0,False,False,False,False
+22,60,unsubmitted,,0,,0,,0,0,False,False,False,False
+22,180,unsubmitted,,0,,0,,3,0,False,False,False,False
+23,-60,unknown,direct,1,direct_6731,0,,0,0,False,False,False,False
+23,180,unknown,direct hybrid,2,hybrid_6731 direct_6732 hybrid_6732,2,2,0,0,False,False,False,False
+24,-60,missed,,0,,0,,1,0,False,False,False,False
+24,60,unsubmitted,,0,,0,,0,0,False,False,False,False
+25,60,unsubmitted,,0,,0,,0,0,False,False,False,False
+25,180,unsubmitted,,0,,0,,0,0,False,False,False,False
+26,-60,unknown,hybrid,1,hybrid_6734,0,,1,0,False,False,False,False
+26,60,unsubmitted,,0,,0,,0,0,False,False,False,False
+27,-60,unsubmitted,,0,,0,,0,0,False,False,False,False
+27,60,unsubmitted,,0,,0,,0,0,False,False,False,False
+28,60,unsubmitted,,0,,0,,0,0,False,False,False,False
+28,180,unsubmitted,,0,,0,,0,0,False,False,False,False
+29,60,unsubmitted,,0,,0,,0,0,False,False,False,False
+29,180,missed,,0,,0,,0,0,False,False,False,False
+30,60,unsubmitted,,0,,0,,0,0,False,False,False,False
+30,180,supported,direct hybrid,1,direct_6731 hybrid_6731,0,,2,0,False,False,False,False
+31,60,unsubmitted,,0,,0,,0,0,False,False,False,False
+31,180,unsubmitted,,0,,0,,1,0,False,False,False,False
+32,60,unsubmitted,,0,,0,,0,0,False,False,False,False
+32,180,unsubmitted,,0,,0,,1,0,False,False,False,False

@@ -1,0 +1,30 @@
+{
+  "batches": {
+    "original": 25,
+    "external": 20,
+    "site": 36
+  },
+  "role": "no_physical_labels",
+  "code": "ebcc98d813c504fa8935e6fb455f939aefdbe92ec45a2a736538cce0cad10f66",
+  "v1": "15e5b3c77f4a6f21a453cb7d53948bec39b20c5edd8e0355f2a6659cac3a6854",
+  "panels": "cc4d220a4679075eb3173734ec4aac2519412315836e78e003d456a40b5aa852",
+  "sources": {
+    "original": "b576cffd289b8d233f3d7e90ec62c94a5d9af0550ec805bbe343e2efcf79b22f",
+    "external": "63b61dc60187fa851e8148151d58ebd3c4dbb6710973444847f116158886ffa8",
+    "site": "757c5517adc611da0872ecc712ff6936ee14af77cd1e7b42246d098d42e483c1"
+  },
+  "outputs": {
+    "continuous.npz": "79aeb80fbf11f4df8a3864e20e1bb9cf78f3268845662217968f4b5f1552cdb5",
+    "costs.csv": "39b891bdc4f7304e3be903f3f7880c20076144dfe389d9b5168cb294188f6008",
+    "events.csv": "11324699092aa7ac483b1745fcade2eedcfdac8d09a9ea3839c361b1d34ff87c",
+    "lifetimes.csv": "16f637b73091a56a5f96f2921148d84819f22a11d3eb2c189bf265c23ffe9721",
+    "local.csv": "ed0bd3d181921a929b1d5e9741c485396aeedf2582cf81cf1e45d527a480abc5",
+    "states.json": "144696cffde19fa8f964cc574c0d1332d9172b0220450edea69ffa7897828284",
+    "summary.csv": "eb845b59489b2263585e00348d6bce1601bb840be713cf7fe68180716aeb4517"
+  },
+  "gpu_hours": 0,
+  "python": "3.11.5",
+  "numpy": "2.4.6",
+  "wall_s": 0.2219126659911126,
+  "cpu_s": 0.21353100000000003
+}
