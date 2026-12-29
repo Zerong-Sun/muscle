@@ -205,7 +205,7 @@ $$
 <a id="a3"></a>
 ### A3　由独立实验约束物理模型
 
-**2026 年 12 月 29 日，A3 v1 完成两组实验回放，暂停采用统一权重。** [15 个散射与荧光配对点](../molecular_dynamics/database/frontier/a3/v1/results/2026-12-29/run-01/observables.csv)中，散射指导生成使留出荧光效率平均绝对误差从 0.1996 降到 0.1026，3 点触发停止条件。两种观测联合仍有 8 点允许短距离事件从零到过半。[Yfh1 核磁回放](../molecular_dynamics/database/frontier/a3/v1/nmr/README.md)在预先选定的 288 K 出现留出误差上升。保留可行范围，不写入物理占比与速率。[结果与图](../molecular_dynamics/database/frontier/a3/README.md) · [复算](../molecular_dynamics/database/frontier/a3/v1/RECORD.md)
+**2026 年 12 月 29 日，A3 v1 完成两组实验回放，暂停采用统一权重。** [15 个散射与荧光配对点](../molecular_dynamics/database/frontier/a3/v1/results/2026-12-29/run-01/observables.csv)中，散射指导生成使留出荧光效率平均绝对误差从 0.1996 降到 0.1026，3 点触发停止条件。两种观测联合仍有 8 点允许短距离事件从零到过半。[Yfh1 核磁回放](../molecular_dynamics/database/frontier/a3/v1/nmr/README.md)在预先选定的 288 K 出现留出误差上升。保留可行范围，不写入物理占比与速率。[结果与图](../molecular_dynamics/database/frontier/a3/README.md) · [复算](../molecular_dynamics/database/frontier/a3/v1/RECORD.md) · [独立复核](../molecular_dynamics/database/frontier/a3/v1/RECORD.md#acceptance)显示，逐一排除峰或温度的 9 次检验均未恢复相容性。
 
 从具有同环境证据的多态样本出发，构建核磁共振（NMR）、小角 X 射线散射（SAXS）、距离分布等观测的前向计算。按实际测量方式做非线性转换后求平均，避免把平均距离直接代入非线性测量。与实验指导生成、无约束生成、只对现有帧最小改权三者比较。
 
@@ -214,7 +214,7 @@ $$
 <a id="a4"></a>
 ### A4　验证模型是否依赖见过的结构
 
-**2026 年 12 月 29 日，A4 v1 完成分层评测，暂不主张零样本泛化。** [九域分组](../molecular_dynamics/database/frontier/a4/v1/results/2026-12-29/run-01/overlap.csv)得到八个连通组，跨训练与测试的 20 对无连边。按 2002 年末的结构发布日期回放，四个外部域上各替代方法相对近邻的接触误差差值区间均跨零。65 项全部作答，15 项自信上升且误差变大的现象在另一初速下重现，集中于两域。[A1 密封审计](../molecular_dynamics/database/frontier/a4/v1/sealed/README.md)另有 4/12 道盲题触发近邻复核，预训练暴露未知。[五种方法的分层结果](../molecular_dynamics/database/frontier/a4/README.md) · [复算](../molecular_dynamics/database/frontier/a4/v1/RECORD.md)
+**2026 年 12 月 29 日，A4 v1 完成分层评测，暂不主张零样本泛化。** [九域分组](../molecular_dynamics/database/frontier/a4/v1/results/2026-12-29/run-01/overlap.csv)得到八个连通组，跨训练与测试的 20 对无连边。按 2002 年末的结构发布日期回放，四个外部域上各替代方法相对近邻的接触误差差值区间均跨零。65 项全部作答，15 项自信上升且误差变大的现象在另一初速下重现，集中于两域。[A1 密封审计](../molecular_dynamics/database/frontier/a4/v1/sealed/README.md)另有 4/12 道盲题触发近邻复核，预训练暴露未知。[五种方法的分层结果](../molecular_dynamics/database/frontier/a4/README.md) · [复算](../molecular_dynamics/database/frontier/a4/v1/RECORD.md) · [独立复核](../molecular_dynamics/database/frontier/a4/v1/RECORD.md#acceptance)显示，预测与两轮评分分进程重放一致，计入初速变化后仍未确认稳定优势。
 
 按新初速、新序列家族、新拓扑、资料截止日之后的新结构四层报告。条件外推另设一轴。先按母结构、同源关系和结构近邻形成连通组，再切分。相同蛋白的不同链、温度、副本、截短和衍生样本保持同组，专门的同序列条件试验另立清单。特征变换与状态模型只在允许的数据上拟合。
 

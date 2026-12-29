@@ -2,7 +2,7 @@
 
 2026 年 12 月 29 日（北京时间），运行号 `run-01`。在固定起点、温度和生成帧数下，检查五种模型在陌生结构上的误差、自信程度与拒答。**四个外部域的接触误差相对近邻均无稳定改善，两个域需保留物理复核。** [结果解读](../README.md) · [审计清单](results/2026-12-29/run-01/audit.json)
 
-[过程与分组](#history) · [模型](#methods) · [误差和复核](#review) · [预算](#cost) · [复算](#replay) · [来源](#sources)
+[过程与分组](#history) · [模型](#methods) · [误差和复核](#review) · [预算](#cost) · [复算](#replay) · [独立复核](#acceptance) · [来源](#sources)
 
 <a id="history"></a>
 ## 怎样把九个域和已有轨迹放到正确一侧
@@ -71,6 +71,26 @@ d=molecular_dynamics/database/frontier/a4/v1
 tmp=$(mktemp -d)
 python -m "$m.prepare" "$tmp/extract"
 python -m "$m.embed" "$SNAPSHOT" "$tmp"
+```
+
+<a id="acceptance"></a>
+## 把预测和两轮评分分开后，结论是否改变
+
+**15 项预警仍全部重现。** 2026 年 12 月 29 日，评测端用提交 `d42dcfe` [分进程重放](validation/isolate.py)了 `7583e70` 的冻结结果。三个新进程各用单独的临时目录。预测端只收到拟合所用的 5 条轨迹、起点、特征和分组资料。核对预测指纹后，初筛端才收到 13 条参考。核对初筛名单后，复核端才收到另外 8 条。两轮分别产生 65 和 40 条分数，已见域仍固定原参考。分组、权重、预测、初筛、评分、复核六份文件的 SHA-256 全部吻合。[回执](results/2026-12-29/acceptance-01/isolation.json)记录各进程用时 1.291、0.113、0.121 秒，含进程启动，不含上游模拟。这里只隔离工作目录与输入文件，未设置操作系统账户隔离。
+
+[双层配对重采样](validation/paired.py)保留连通组内的全部域，再对每个外部域有放回地抽取两条完整初速轨迹。所有方法和指标使用同一组抽样下标。截止日后四域和升温四域各有 65,536 种有序抽法，新家族与新拓扑各 64 种。已见五域只有一条留出初速，按四个连通组抽取，共 256 种。未按帧重复计数。[40 项误差差值](results/2026-12-29/acceptance-01/paired_velocity.csv)均与原表均值一致。
+
+四个外部域在 320 K 下，混合组相对结构近邻的接触误差差值为 −0.91 个百分点。计入初速变动后，中央 95% 范围为 [−1.89, +0.13] 个百分点，四种替代方法的接触误差范围都跨零。每层有 4 种替代方法和 2 个指标，按 Bonferroni 校正取单侧 99.375% 经验分位，混合组接触误差上界为 +0.39 个百分点。若暂取最大容许退化 δ=0，没有一种方法在同一层内同时满足接触误差和逐位波动误差两项要求。这是小样本事后敏感性检查，无法保证总体置信区间覆盖率。
+
+评测端还在本机重做了 [2,184 次密封结构比对](sealed/README.md#screen)并核对序列和公开日期，仍有 4/12 题需复核。密封原件与逐题身份留在本机。下列命令仅使用分支内的公开输入。[回归测试](../../../../../tests/test_dynamic_acceptance.py)另检查预测被修改时会在评分前停止，缺少配对参考时拒绝汇总。
+
+```sh
+d=molecular_dynamics/database/frontier/a4/v1
+m=molecular_dynamics.database.frontier.a4.v1
+r="$d/results/2026-12-29/acceptance-01"
+.venv/bin/python -m "$m.validation.isolate" "$r/isolation.json" --verify
+.venv/bin/python "$d/validation/paired.py" --check
+.venv/bin/python -m pytest tests/test_dynamic_acceptance.py
 ```
 
 <a id="sources"></a>

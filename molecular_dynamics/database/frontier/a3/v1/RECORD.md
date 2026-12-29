@@ -2,7 +2,7 @@
 
 2026 年 12 月 29 日（北京时间），运行号 `run-01`。用已发表的配对观测重放生成、冻结、评分和区间求解。研究者可以看到原图，代码隔离两种测量。**保留观测误差和可行区间，暂停把得到的权重用于监督训练。** [结论与图](../README.md) · [同管核磁独立记录](nmr/RECORD.md)
 
-[过程](#history) · [输入与条件](#panel) · [前向计算](#forward) · [占比上下界](#limits) · [复算与费用](#verify) · [原始资料](#refs)
+[过程](#history) · [输入与条件](#panel) · [前向计算](#forward) · [占比上下界](#limits) · [复算与费用](#verify) · [独立复核](#acceptance) · [原始资料](#refs)
 
 <a id="history"></a>
 ## 哪些检查改变了分析
@@ -71,6 +71,27 @@ receipt=$(.venv/bin/python -m "$m.predict" "$out")
 ```
 
 [生成与冻结](results/2026-12-29/run-01/predict_cost.json)耗时 4.104 秒墙钟、1.152 秒进程 CPU 时间。[独立评分与求界](results/2026-12-29/run-01/score_cost.json)分别为 14.184 和 4.716 秒。不含文献检索、图表读取、依赖导入、预跑、核磁或后续测试，未调用 GPU。费用单价未知。换求解器版本时应先核对输入和目标值，退化极值可能有多组解。
+
+<a id="acceptance"></a>
+## 剔除一个测量项能让四峰结果相容吗
+
+**不能。** 2026 年 12 月 29 日，评测端在 `7583e70` 的冻结结果上另做复核，代码与结果见 `d42dcfe`。沿用原二维核磁误差带，四峰同时成立至少需要把一维峰的读图容差放宽到 ±16.24 像素。依次去掉一条峰，最有利的情况是去掉 Ile93_HD2，仍需 ±10.39 像素。依次去掉一个温度，去掉 283 K 时最小，仍需 ±5.51 像素。[9 次剔除](results/2026-12-29/acceptance-01/nmr_lp.csv)都超过原定 ±2 像素。这里只检验相容性，不能据此认定哪一条峰有误。
+
+[独立线性规划](validation/nmr_lp.py)以各温度的折叠比例 p 和每条峰的响应系数倒数 q 为变量。读图值为 Y、容差为 w 时，同时要求 (Y−w)q ≤ p ≤ (Y+w)q。对 w 二分 28 次，核对原表的 75 项可行性和放宽条件下的 30 个区间端点，全部吻合。[运行记录](results/2026-12-29/acceptance-01/nmr_lp.json)含脚本与输入校验值，耗时 0.405 秒。剔除发生在判分之后，不用它重选温度或修改预测。
+
+[隔离测试](../../../../../tests/test_dynamic_acceptance.py)在临时目录移除留出荧光效率和一维峰表，仍复现原预测、权重、距离分布和预选的 N01、288 K。[逐次计时](results/2026-12-29/acceptance-01/costs.csv)另按 15 点、4 个种子、每次 256 帧重跑，三法不共享生成缓存。180 次各核对 30 个数值，绝对偏差均不超过 10⁻⁸。无约束、指导生成、最小改权各 60 次，计算用时合计分别为 0.589、0.594、0.598 秒，含生成和前向计算，不含判分、求界、导入或文件读写。[计时程序](validation/timing.py)保留每次的墙钟与进程 CPU 纳秒数。
+
+从仓库根运行下列命令。最后一条另写新计时表，只比较数值，不要求两次耗时相等。
+
+```sh
+d=molecular_dynamics/database/frontier/a3/v1
+m=molecular_dynamics.database.frontier.a3.v1
+r="$d/results/2026-12-29/acceptance-01"
+.venv/bin/python "$d/validation/nmr_lp.py" "$r" --verify
+.venv/bin/python -m "$m.validation.timing" "$r/costs.csv" --verify
+.venv/bin/python -m pytest tests/test_dynamic_acceptance.py
+.venv/bin/python -m "$m.validation.timing" "$(mktemp -d)/costs.csv"
+```
 
 <a id="refs"></a>
 ## 原件和引用
