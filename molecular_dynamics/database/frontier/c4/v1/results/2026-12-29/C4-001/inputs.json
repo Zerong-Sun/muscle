@@ -1,0 +1,72 @@
+{
+  "started": "2026-12-29T22:11:46.573984+08:00",
+  "git_base": "36ae852f164afec9d1c0d54aa8d03f21d1ec8626",
+  "python": "3.11.5",
+  "platform": "macOS-26.5.2-arm64-arm-64bit",
+  "numpy": "2.4.6",
+  "sources": {
+    "evaluate.py": "66b884d0c432eb0906cd459628842bb4255b5a2e4ac3374382b66dee76916c42",
+    "fit.py": "e00e00ef2b9e510a25ad583cf6928165330ecf79cd5f1969eb4df4e135cc4fcb",
+    "grid.py": "6672caf40edca7d210058567d98fa4e4b9fa80dfac5bb23e807e636329e20e2a",
+    "model.py": "d105ec0238f7feee6f2fb9dd6cdc27468dd182085899c66395a4a8ff4550f1ac",
+    "predict.py": "d7c77b3171107879bc021516b316dfae158822c98cb6e2910d8a45363bb055f9",
+    "run.py": "0757fcdf6c6df57a7f69d004ccd8e5e3f5d4e4a92660672f79ac587841c509b9",
+    "score.py": "11d907559514a98004159e5e7a5b4477bb281a74fe78b8d3ecfdf7dbd7aa742c",
+    "shoots.py": "c596e9f3b15c70d0690df97dbc286fe2debc0ca4450c17219b4799a8bb6233e0",
+    "test_fit.py": "ddbc34d64c1f4c970333819dfd82cb0874f1f28ecc9db8f5567f01056d0492a9",
+    "test_grid.py": "4c5fe5327d70e445a66557116134f1a28d7c5b0d1d4fc2fe0b1a70b6bc9b4e34",
+    "test_shoots.py": "c3fd70d7356be4ac335d5eaf68182f9b89bd47f657b1f068fe7901e13ad000e1",
+    "protocol.json": "2d993901d77f3a17e6f29855eaa9383e65b4fc19f1902a1ae615680ca6333db3",
+    "PROTOCOL.md": "083fb2388ad6cd8d1c6f01a80eb0a5d7016fa6de557cff53e6241ea7a6df6d04"
+  },
+  "protocol": {
+    "version": "C4-v1",
+    "systems": [
+      "double",
+      "triple",
+      "persistent"
+    ],
+    "intervals": 24,
+    "a_last": 6,
+    "b_first": 18,
+    "withheld_origins": [
+      3,
+      9,
+      15
+    ],
+    "fit_seeds": 32,
+    "train_per_origin": 4096,
+    "train_lag": 8,
+    "check_lags": [
+      4,
+      8,
+      16
+    ],
+    "short_per_origin": 8192,
+    "calibration_per_origin": 512,
+    "test_per_origin": 8192,
+    "seed": 2026122904,
+    "persistence": 0.9,
+    "bootstrap_draws": 20000,
+    "primary": {
+      "q_worst": 0.08,
+      "m_worst_log": 0.2,
+      "start_log": 0.15
+    },
+    "delta_vs_bins": {
+      "q_worst": 0.02,
+      "m_worst_log": 0.05,
+      "start_log": 0.05
+    },
+    "veto": {
+      "q_residual": 0.04,
+      "m_scaled_residual": 0.04,
+      "q_shoot": 0.08,
+      "m_shoot_log": 0.2
+    },
+    "reference_limits": {
+      "q_abs": 0.04,
+      "m_log": 0.08
+    }
+  }
+}
