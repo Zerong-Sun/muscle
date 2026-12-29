@@ -2,6 +2,8 @@
 
 2026 年 12 月 29 日（UTC+8）。面向显式水、全原子经典 MD 数据库。V12 在 Villin 上比原生 OpenMM 单精度少用 [14.40% 的 10 ps 进程时间](v12/timing.csv)，比自研 V11 降低 [85.58% 的 1 ns 平均绝对漂移](../gpu/diagnosis/results/v12/means.csv)。两项基线不同。**没有证据表明它是最快、最准或最适合批量生产的引擎。** 建议先用成熟引擎产出小批可验收数据，V12 在同一批输入上并行对照。
 
+[动态蛋白质研究进度](../../prd/dynamic_protein_progress.md) · [研究总计划](../../prd/dynamic_protein_generation.md) · [任务分工表](../../prd/dynamic_protein_tracks.csv)
+
 [A1 盲测与反例](frontier/a1/README.md)已封存 8 道隐藏构象题、4 道对照题和 6 道路径题。[A2 数据与物理标签](frontier/a2/README.md)已核验 5,128 条记录，仅 735 个连续片段可使用段内时差。
 
 [A3 实验约束](frontier/a3/README.md)的留出观测不支持统一赋权。[A4 分层评测](frontier/a4/README.md)在两域复现高置信度下误差上升，另有 4 道盲题触发近邻复核。

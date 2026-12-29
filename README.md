@@ -2,7 +2,7 @@
 
 Muscle 研究环境变化如何影响蛋白质功能、评分能否改善设计选择，以及怎样降低分子动力学模拟的计算成本。各方向的代码、数据和复算入口按项目组织。
 
-[动态蛋白质生成研究总计划](prd/dynamic_protein_generation.md) · [分工表](prd/dynamic_protein_tracks.csv)
+[动态蛋白质研究进度](prd/dynamic_protein_progress.md) · [研究总计划](prd/dynamic_protein_generation.md) · [任务分工表](prd/dynamic_protein_tracks.csv)
 
 [A1 盲测与反例](molecular_dynamics/database/frontier/a1/README.md)已封存 8 道隐藏构象题、4 道对照题和 6 道路径题。[A2 数据与物理标签](molecular_dynamics/database/frontier/a2/README.md)已核验 5,128 条记录，仅 735 个连续片段可使用段内时差。
 
@@ -16,7 +16,7 @@ Muscle 研究环境变化如何影响蛋白质功能、评分能否改善设计�
 
 [C4 直接求解与定向补样](molecular_dynamics/database/frontier/c4/README.md)已完成合成验证。[C5 环境对照与独立复验](molecular_dynamics/database/frontier/c5/README.md)显示，水构型会影响 Villin 在 0.2 ps 内的局部越界概率。两项研究均未确认真实状态的首达时间。
 
-[D1 条件构象生成](molecular_dynamics/database/frontier/d1/README.md)已完成外部留出与独立盲测。新接触误差上升，暂停扩库。[总计划](prd/dynamic_protein_generation.md#d1) · [分工表](prd/dynamic_protein_tracks.csv)
+[D1 条件构象生成](molecular_dynamics/database/frontier/d1/README.md)已完成外部留出与独立盲测。新接触误差上升，暂停扩库。
 
 [E1 GPU 单步与短任务](molecular_dynamics/database/frontier/e1/README.md)已完成两轮。五域并行复现 20 对轨迹，含核验节时 24.87%，仅 2/10 批合格。Villin 两对 1 ns 合计节时 10.88%，漂移和集合误差未过关，保留 V16。
 

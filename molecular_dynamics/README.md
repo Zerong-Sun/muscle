@@ -2,6 +2,8 @@
 
 本目录独立保存经典分子动力学（MD）的输入、代码、实验记录和研发文档。CPU 推荐保序裁剪。固定体系连续运行推荐 [GPU V16](gpu/diagnosis/V16.md)。它合并写向同一网格点的电荷，50 ps 进程耗时相对 V14 减少 3.19%，10 组全部更快。[V15](gpu/diagnosis/V15.md) 的样条复用未见稳定加速。[GPU V14](gpu/diagnosis/V14.md)优化长程电荷分配，保留了 V13 的同帧总力。V14 相对 V13 的 50 ps 进程耗时减少 1.91%，8 组全部更快。M2 Pro 单精度 Villin 的 [V13 实测](gpu/diagnosis/V13.md)中，水分子重新分组后，20 ps 完整进程比 V12 少用 17.45% 的时间。[五组 1 ns 对照](gpu/diagnosis/V13.md#drift)中，V13 有三组绝对漂移下降，尚未证实稳定改善。需要检查点时沿用 [V10F](gpu/diagnosis/ENERGY.md)。[V12](gpu/diagnosis/PRECISION.md) 的 14 组 1 ns 配对平均绝对能量漂移较 V11 下降 85.58%。[新增 12 组 10 ps 对照](database/README.md#evidence)中，V12 比原生 OpenMM 单精度少用 14.40% 的进程时间。
 
+[动态蛋白质研究进度](../prd/dynamic_protein_progress.md) · [研究总计划](../prd/dynamic_protein_generation.md) · [任务分工表](../prd/dynamic_protein_tracks.csv)
+
 [A1 盲测与反例](database/frontier/a1/README.md)已封存 8 道隐藏构象题、4 道对照题和 6 道路径题。[A2 数据与物理标签](database/frontier/a2/README.md)已核验 5,128 条记录，仅 735 个连续片段可使用段内时差。
 
 [A3 实验约束](database/frontier/a3/README.md)的留出观测不支持统一赋权。[A4 分层评测](database/frontier/a4/README.md)在两域复现高置信度下误差上升，另有 4 道盲题触发近邻复核。

@@ -1,0 +1,380 @@
+{
+  "time": "2026-12-30T01:18:20+08:00",
+  "heads": {
+    "main": "36ae852f164afec9d1c0d54aa8d03f21d1ec8626",
+    "research/a1-a2-20261229": "a642f3c0d23ab4ef39569fa9e88c4e341591d87d",
+    "research/a3-a4-20261229": "167eae6ad05e62745e9e1df499a4bb5b9c53bc13",
+    "research/b1-20261229": "e6065d137ddb4fe5a009ec14cc025af857f039f5",
+    "research/b2-20261229": "fd2e8ffb821972b110798c3b12daf862c007486b",
+    "research/c3-20261229": "54a25ee3d66e4eb7ae50fae4ea7c2c5d549a2c70",
+    "research/c4-c5-20261229": "29e86957893d229e5293a31b359f4fd95d9b4a88",
+    "research/d1-20261229": "61635e426ead11d0b553df2ed02e37e11438fc95",
+    "research/e1-gpu-20261229": "18a445605b1a0835ed0e701ec40785084a3576e3",
+    "research/ph-window-20261229": "246ba29bfbcdc11ed8b4189301896466ee2cb67b"
+  },
+  "desc": {
+    "main": "V16: combine fixed-point PME charges per tile and validate twelve 1 ns GPU pairs",
+    "research/a1-a2-20261229": "Document A1 blind release, A2 source audit and reproduction results",
+    "research/a3-a4-20261229": "Record A3 omission tests and A4 velocity uncertainty in the research plan and logs",
+    "research/b1-20261229": "B1: synchronize the study plan, tracking sheet and four indexes",
+    "research/b2-20261229": "B2: publish two-round results, matched structural evidence and reproduction guide",
+    "research/c3-20261229": "C3: document the v3 results and reproduce 2,323 synthetic arrays under frozen checksums",
+    "research/c4-c5-20261229": "Publish C4 and C5 conclusions, costs and synchronized study index",
+    "research/d1-20261229": "D1: complete the release with the anonymous B3 coordinate predictions",
+    "research/e1-gpu-20261229": "E1: report per-system errors, observed batch ranges and pass counts for each reference",
+    "research/ph-window-20261229": "Audit non-enzyme recovery, alkaline comparisons and assayed identities against frozen databases"
+  },
+  "main": "938b21df5d4977225635ad05572c46297233649d",
+  "results": {
+    "A1": {
+      "branch": "research/a1-a2-20261229",
+      "files": [
+        "molecular_dynamics/database/frontier/a1/README.md",
+        "molecular_dynamics/database/frontier/a1/v1/results/2026-12-29/run-01/replay.csv"
+      ],
+      "local": {
+        "molecular_dynamics/database/frontier/a1/README.md": "21eb382082b5005c3ce11b163da887c00a3512ea",
+        "molecular_dynamics/database/frontier/a1/v1/results/2026-12-29/run-01/replay.csv": "35920b2841a3f4796d37e994c07ffcacc5e4bb1e"
+      },
+      "remote": {
+        "molecular_dynamics/database/frontier/a1/README.md": "21eb382082b5005c3ce11b163da887c00a3512ea",
+        "molecular_dynamics/database/frontier/a1/v1/results/2026-12-29/run-01/replay.csv": "35920b2841a3f4796d37e994c07ffcacc5e4bb1e"
+      },
+      "exact": [
+        "research/a1-a2-20261229",
+        "research/a3-a4-20261229",
+        "research/b1-20261229",
+        "research/b2-20261229",
+        "research/c3-20261229",
+        "research/c4-c5-20261229",
+        "research/d1-20261229"
+      ],
+      "n": {
+        "research/a1-a2-20261229": 17,
+        "research/a3-a4-20261229": 17,
+        "research/b1-20261229": 17,
+        "research/b2-20261229": 17,
+        "research/c3-20261229": 17,
+        "research/c4-c5-20261229": 17,
+        "research/d1-20261229": 16
+      }
+    },
+    "A2": {
+      "branch": "research/a1-a2-20261229",
+      "files": [
+        "molecular_dynamics/database/frontier/a2/README.md",
+        "molecular_dynamics/database/frontier/a2/v1/results/2026-12-29/run-01/records.parquet"
+      ],
+      "local": {
+        "molecular_dynamics/database/frontier/a2/README.md": "013d425f79f4ad272e5511588470e979eb11ce94",
+        "molecular_dynamics/database/frontier/a2/v1/results/2026-12-29/run-01/records.parquet": "15bc852aaf7b32e7024135dcbbfee6ceb79a98b5"
+      },
+      "remote": {
+        "molecular_dynamics/database/frontier/a2/README.md": "013d425f79f4ad272e5511588470e979eb11ce94",
+        "molecular_dynamics/database/frontier/a2/v1/results/2026-12-29/run-01/records.parquet": "15bc852aaf7b32e7024135dcbbfee6ceb79a98b5"
+      },
+      "exact": [
+        "research/a1-a2-20261229",
+        "research/a3-a4-20261229",
+        "research/b1-20261229",
+        "research/b2-20261229",
+        "research/c3-20261229",
+        "research/c4-c5-20261229"
+      ],
+      "n": {
+        "research/a1-a2-20261229": 15,
+        "research/a3-a4-20261229": 15,
+        "research/b1-20261229": 15,
+        "research/b2-20261229": 15,
+        "research/c3-20261229": 15,
+        "research/c4-c5-20261229": 15,
+        "research/d1-20261229": 5
+      }
+    },
+    "A3": {
+      "branch": "research/a3-a4-20261229",
+      "files": [
+        "molecular_dynamics/database/frontier/a3/README.md",
+        "molecular_dynamics/database/frontier/a3/v1/nmr/results/2026-12-29/run-01/decision.json"
+      ],
+      "local": {
+        "molecular_dynamics/database/frontier/a3/README.md": "3f80d068f08fbee99363923e8dc739cd51c2c692",
+        "molecular_dynamics/database/frontier/a3/v1/nmr/results/2026-12-29/run-01/decision.json": "3cd605e600a33b05ccadcf83e00646acc511ae49"
+      },
+      "remote": {
+        "molecular_dynamics/database/frontier/a3/README.md": "3f80d068f08fbee99363923e8dc739cd51c2c692",
+        "molecular_dynamics/database/frontier/a3/v1/nmr/results/2026-12-29/run-01/decision.json": "3cd605e600a33b05ccadcf83e00646acc511ae49"
+      },
+      "exact": [
+        "research/a3-a4-20261229"
+      ],
+      "n": {
+        "research/a3-a4-20261229": 48
+      }
+    },
+    "A4": {
+      "branch": "research/a3-a4-20261229",
+      "files": [
+        "molecular_dynamics/database/frontier/a4/README.md",
+        "molecular_dynamics/database/frontier/a4/v1/results/2026-12-29/run-01/review.csv"
+      ],
+      "local": {
+        "molecular_dynamics/database/frontier/a4/README.md": "6f5a712663115e383b2d3dd0493cbc7cf46b8869",
+        "molecular_dynamics/database/frontier/a4/v1/results/2026-12-29/run-01/review.csv": "8355964ce6ccb6ff43e6eb5201255cd8f7aed4b6"
+      },
+      "remote": {
+        "molecular_dynamics/database/frontier/a4/README.md": "6f5a712663115e383b2d3dd0493cbc7cf46b8869",
+        "molecular_dynamics/database/frontier/a4/v1/results/2026-12-29/run-01/review.csv": "8355964ce6ccb6ff43e6eb5201255cd8f7aed4b6"
+      },
+      "exact": [
+        "research/a3-a4-20261229"
+      ],
+      "n": {
+        "research/a3-a4-20261229": 57
+      }
+    },
+    "B1": {
+      "branch": "research/b1-20261229",
+      "files": [
+        "molecular_dynamics/database/frontier/b1/README.md",
+        "molecular_dynamics/database/frontier/b1/v2/results/2026-12-29/B1-v2/summary.csv"
+      ],
+      "local": {
+        "molecular_dynamics/database/frontier/b1/README.md": "a7ae523a6c153d59cd56207bd02204be9fc6d87a",
+        "molecular_dynamics/database/frontier/b1/v2/results/2026-12-29/B1-v2/summary.csv": "f7f1b399dfd3d73b345a142723ea7659729b4198"
+      },
+      "remote": {
+        "molecular_dynamics/database/frontier/b1/README.md": "a7ae523a6c153d59cd56207bd02204be9fc6d87a",
+        "molecular_dynamics/database/frontier/b1/v2/results/2026-12-29/B1-v2/summary.csv": "f7f1b399dfd3d73b345a142723ea7659729b4198"
+      },
+      "exact": [
+        "research/b1-20261229"
+      ],
+      "n": {
+        "research/b1-20261229": 275,
+        "research/c3-20261229": 14,
+        "research/c4-c5-20261229": 15,
+        "research/d1-20261229": 1
+      }
+    },
+    "B2": {
+      "branch": "research/b2-20261229",
+      "files": [
+        "molecular_dynamics/database/frontier/b2/README.md",
+        "molecular_dynamics/database/frontier/b2/v2/results/2026-12-29_B2_002/supported.csv"
+      ],
+      "local": {
+        "molecular_dynamics/database/frontier/b2/README.md": "38e49d7f37224b4e62f65b7383e3853cc91de05e",
+        "molecular_dynamics/database/frontier/b2/v2/results/2026-12-29_B2_002/supported.csv": "37b9869e0f6ea9c5c7d23fb12fa09d7a5dbe357a"
+      },
+      "remote": {
+        "molecular_dynamics/database/frontier/b2/README.md": "38e49d7f37224b4e62f65b7383e3853cc91de05e",
+        "molecular_dynamics/database/frontier/b2/v2/results/2026-12-29_B2_002/supported.csv": "37b9869e0f6ea9c5c7d23fb12fa09d7a5dbe357a"
+      },
+      "exact": [
+        "research/b2-20261229"
+      ],
+      "n": {
+        "research/b1-20261229": 240,
+        "research/b2-20261229": 1689
+      }
+    },
+    "B3": {
+      "branch": "",
+      "files": [
+        "molecular_dynamics/database/frontier/b3/README.md",
+        "molecular_dynamics/database/frontier/b3/v3/results/2026-12-29/combined/summary.csv"
+      ],
+      "local": {
+        "molecular_dynamics/database/frontier/b3/README.md": "f93162d1de797a289e65ac644f6423258d6b2bd4",
+        "molecular_dynamics/database/frontier/b3/v3/results/2026-12-29/combined/summary.csv": "ae3aa64f2212c781350d2e4371d63b8c807e49b4"
+      },
+      "remote": {
+        "molecular_dynamics/database/frontier/b3/README.md": null,
+        "molecular_dynamics/database/frontier/b3/v3/results/2026-12-29/combined/summary.csv": null
+      },
+      "exact": [],
+      "n": {
+        "research/b1-20261229": 1,
+        "research/c3-20261229": 8,
+        "research/d1-20261229": 25
+      }
+    },
+    "C3": {
+      "branch": "research/c3-20261229",
+      "files": [
+        "molecular_dynamics/database/frontier/c3/README.md",
+        "molecular_dynamics/database/frontier/c3/v3/results/2026-12-29/dose-003/decisions.csv"
+      ],
+      "local": {
+        "molecular_dynamics/database/frontier/c3/README.md": "03cfb6a59d6951d0554d262af58f47e786f86561",
+        "molecular_dynamics/database/frontier/c3/v3/results/2026-12-29/dose-003/decisions.csv": "c0a604fae07ade5ed566f76af0f047962f797a1c"
+      },
+      "remote": {
+        "molecular_dynamics/database/frontier/c3/README.md": "03cfb6a59d6951d0554d262af58f47e786f86561",
+        "molecular_dynamics/database/frontier/c3/v3/results/2026-12-29/dose-003/decisions.csv": "c0a604fae07ade5ed566f76af0f047962f797a1c"
+      },
+      "exact": [
+        "research/c3-20261229"
+      ],
+      "n": {
+        "research/b1-20261229": 4,
+        "research/c3-20261229": 198
+      }
+    },
+    "C4": {
+      "branch": "research/c4-c5-20261229",
+      "files": [
+        "molecular_dynamics/database/frontier/c4/README.md",
+        "molecular_dynamics/database/frontier/c4/v2/results/2026-12-29/C4-004/residuals.csv"
+      ],
+      "local": {
+        "molecular_dynamics/database/frontier/c4/README.md": "ed54673c0a7c5853dcd4da2d11acf77dde3852d0",
+        "molecular_dynamics/database/frontier/c4/v2/results/2026-12-29/C4-004/residuals.csv": "c335b75ed42df07e4394ca0be83ff5882d7df85a"
+      },
+      "remote": {
+        "molecular_dynamics/database/frontier/c4/README.md": "ed54673c0a7c5853dcd4da2d11acf77dde3852d0",
+        "molecular_dynamics/database/frontier/c4/v2/results/2026-12-29/C4-004/residuals.csv": "c335b75ed42df07e4394ca0be83ff5882d7df85a"
+      },
+      "exact": [
+        "research/c4-c5-20261229"
+      ],
+      "n": {
+        "research/b1-20261229": 4,
+        "research/c3-20261229": 2,
+        "research/c4-c5-20261229": 71
+      }
+    },
+    "C5": {
+      "branch": "research/c4-c5-20261229",
+      "files": [
+        "molecular_dynamics/database/frontier/c5/README.md",
+        "molecular_dynamics/database/frontier/c5/v1/replication/results/2026-12-29/C5-check-002/environment.csv"
+      ],
+      "local": {
+        "molecular_dynamics/database/frontier/c5/README.md": "b49935594733f7f77c6368b92b8079586a296652",
+        "molecular_dynamics/database/frontier/c5/v1/replication/results/2026-12-29/C5-check-002/environment.csv": "93a320b374213739b1e99f4d5fc248712766eee2"
+      },
+      "remote": {
+        "molecular_dynamics/database/frontier/c5/README.md": "b49935594733f7f77c6368b92b8079586a296652",
+        "molecular_dynamics/database/frontier/c5/v1/replication/results/2026-12-29/C5-check-002/environment.csv": "93a320b374213739b1e99f4d5fc248712766eee2"
+      },
+      "exact": [
+        "research/c4-c5-20261229"
+      ],
+      "n": {
+        "research/b1-20261229": 18,
+        "research/c4-c5-20261229": 98
+      }
+    },
+    "D1": {
+      "branch": "research/d1-20261229",
+      "files": [
+        "molecular_dynamics/database/frontier/d1/README.md",
+        "molecular_dynamics/database/frontier/d1/v2/transfer/runs/2026-12-29-D1-E02/results/ablation.csv"
+      ],
+      "local": {
+        "molecular_dynamics/database/frontier/d1/README.md": "b57736f2fb613ccaeb6f7dc1d0a07acfce5eadb1",
+        "molecular_dynamics/database/frontier/d1/v2/transfer/runs/2026-12-29-D1-E02/results/ablation.csv": "6b2e3ff8fe00e27f1b0407c7a45f3f03fdfb6dd1"
+      },
+      "remote": {
+        "molecular_dynamics/database/frontier/d1/README.md": "b57736f2fb613ccaeb6f7dc1d0a07acfce5eadb1",
+        "molecular_dynamics/database/frontier/d1/v2/transfer/runs/2026-12-29-D1-E02/results/ablation.csv": "6b2e3ff8fe00e27f1b0407c7a45f3f03fdfb6dd1"
+      },
+      "exact": [
+        "research/d1-20261229"
+      ],
+      "n": {
+        "research/b1-20261229": 1,
+        "research/d1-20261229": 410
+      }
+    },
+    "E1": {
+      "branch": "research/e1-gpu-20261229",
+      "files": [
+        "molecular_dynamics/database/frontier/e1/archive/2026-12-29-v1.md",
+        "molecular_dynamics/database/frontier/e1/v1/results/2026-12-29/E1/profile.csv"
+      ],
+      "local": {
+        "molecular_dynamics/database/frontier/e1/archive/2026-12-29-v1.md": "c16c2fdbac0c62ffaa67719ea021db12d5e6b26b",
+        "molecular_dynamics/database/frontier/e1/v1/results/2026-12-29/E1/profile.csv": "060058e34f6dcc7cab4fb36e0042e4f04c19adfc"
+      },
+      "remote": {
+        "molecular_dynamics/database/frontier/e1/archive/2026-12-29-v1.md": "c16c2fdbac0c62ffaa67719ea021db12d5e6b26b",
+        "molecular_dynamics/database/frontier/e1/v1/results/2026-12-29/E1/profile.csv": "060058e34f6dcc7cab4fb36e0042e4f04c19adfc"
+      },
+      "exact": [
+        "research/e1-gpu-20261229"
+      ],
+      "n": {
+        "research/b1-20261229": 1,
+        "research/e1-gpu-20261229": 314
+      }
+    },
+    "E1v2": {
+      "branch": "research/e1-gpu-20261229",
+      "files": [
+        "molecular_dynamics/database/frontier/e1/README.md",
+        "molecular_dynamics/database/frontier/e1/v2/SHORT.md",
+        "molecular_dynamics/database/frontier/e1/v2/LONG.md",
+        "molecular_dynamics/database/frontier/e1/v2/results/2026-12-29/E1/X05/raw.zip",
+        "molecular_dynamics/database/frontier/e1/v2/results/2026-12-29/E1/K04/raw.zip",
+        "molecular_dynamics/database/frontier/e1/v2/results/2026-12-29/E1/costs.csv"
+      ],
+      "local": {
+        "molecular_dynamics/database/frontier/e1/README.md": "911e00248131a992b133fb14e23454d4bae45467",
+        "molecular_dynamics/database/frontier/e1/v2/SHORT.md": "b91bc2c781754ae6900ecc1cb9ab743e6d716023",
+        "molecular_dynamics/database/frontier/e1/v2/LONG.md": "e4aa68c909a8a59849b822d294380a211a42ce6f",
+        "molecular_dynamics/database/frontier/e1/v2/results/2026-12-29/E1/X05/raw.zip": "09228d3f429525e2879b4d602908643e4b41c168",
+        "molecular_dynamics/database/frontier/e1/v2/results/2026-12-29/E1/K04/raw.zip": "060228ce24ad93f9b90c71ba9c527afce4913cc2",
+        "molecular_dynamics/database/frontier/e1/v2/results/2026-12-29/E1/costs.csv": "7f19014421949be607d1b8eda7b1400654f14c59"
+      },
+      "remote": {
+        "molecular_dynamics/database/frontier/e1/README.md": "911e00248131a992b133fb14e23454d4bae45467",
+        "molecular_dynamics/database/frontier/e1/v2/SHORT.md": "b91bc2c781754ae6900ecc1cb9ab743e6d716023",
+        "molecular_dynamics/database/frontier/e1/v2/LONG.md": "e4aa68c909a8a59849b822d294380a211a42ce6f",
+        "molecular_dynamics/database/frontier/e1/v2/results/2026-12-29/E1/X05/raw.zip": "09228d3f429525e2879b4d602908643e4b41c168",
+        "molecular_dynamics/database/frontier/e1/v2/results/2026-12-29/E1/K04/raw.zip": "060228ce24ad93f9b90c71ba9c527afce4913cc2",
+        "molecular_dynamics/database/frontier/e1/v2/results/2026-12-29/E1/costs.csv": "7f19014421949be607d1b8eda7b1400654f14c59"
+      },
+      "exact": [
+        "research/e1-gpu-20261229"
+      ],
+      "n": {
+        "research/b1-20261229": 1,
+        "research/e1-gpu-20261229": 314
+      }
+    },
+    "V17": {
+      "branch": "",
+      "files": [
+        "molecular_dynamics/gpu/diagnosis/V17.md"
+      ],
+      "local": {
+        "molecular_dynamics/gpu/diagnosis/V17.md": "236b935d2ef3835cf0c9a228e7377685205862f9"
+      },
+      "remote": {
+        "molecular_dynamics/gpu/diagnosis/V17.md": null
+      },
+      "exact": [],
+      "n": {}
+    },
+    "pH": {
+      "branch": "research/ph-window-20261229",
+      "files": [
+        "prd/alkali/ph_window_plan.md",
+        "evaluations/2026-12-29/ph_window_followup/README.md"
+      ],
+      "local": {
+        "prd/alkali/ph_window_plan.md": "85e1c06e5c320497e5e02c361c4835685dbd964a",
+        "evaluations/2026-12-29/ph_window_followup/README.md": "431a287e9c39f3db3dd8195d458e021c3032cceb"
+      },
+      "remote": {
+        "prd/alkali/ph_window_plan.md": "5468c5f028e83d770b9d61a091fe9b9ffcb968be",
+        "evaluations/2026-12-29/ph_window_followup/README.md": "431a287e9c39f3db3dd8195d458e021c3032cceb"
+      },
+      "exact": [],
+      "n": {}
+    }
+  }
+}
