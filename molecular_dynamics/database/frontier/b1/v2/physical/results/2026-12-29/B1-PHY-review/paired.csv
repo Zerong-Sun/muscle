@@ -1,0 +1,13 @@
+temp,replica,side,source_frame,arm_a,arm_b,both_stayed,both_terminal_core,valid_time,valid_population,valid_force
+320,2,0,47,0,1,True,True,False,False,False
+320,2,1,5,2,3,True,False,False,False,False
+320,3,0,83,4,5,True,True,False,False,False
+320,3,1,2,6,7,True,True,False,False,False
+320,4,0,25,8,9,True,True,False,False,False
+320,4,1,2,10,11,True,True,False,False,False
+348,2,0,29,12,13,True,True,False,False,False
+348,2,1,166,14,15,True,True,False,False,False
+348,3,0,2,16,17,True,True,False,False,False
+348,3,1,67,18,19,True,True,False,False,False
+348,4,0,2,20,21,True,True,False,False,False
+348,4,1,48,22,23,True,False,False,False,False
