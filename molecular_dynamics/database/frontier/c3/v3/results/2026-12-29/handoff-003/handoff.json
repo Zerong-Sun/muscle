@@ -1,0 +1,58 @@
+{
+  "a2_merged_records": 6673,
+  "a2_new_records": 1545,
+  "a2_new_valid_time": 0,
+  "a2_records": 5128,
+  "a2_within_segment": 735,
+  "b1_conditions": 26,
+  "b1_decisions": {
+    "continuous_only": 25,
+    "insufficient_data": 1
+  },
+  "b1_eligible": 0,
+  "b1_records": 127,
+  "b3_cases": 12,
+  "b3_eligible": 0,
+  "b3_nominations": 676,
+  "b3_v2_eligible": 0,
+  "b3_v2_local_rows": 48,
+  "b3_v2_status": {
+    "missed": 6,
+    "supported": 4,
+    "unknown": 6,
+    "unsubmitted": 32
+  },
+  "b3_v2_validation_counts": {
+    "dev-local": 416,
+    "hold-base": 639,
+    "hold-local": 883
+  },
+  "b3_v2_validation_rows": 1938,
+  "b3_v2_validation_valid_time": 0,
+  "c4_withheld": 26,
+  "code_sha256": "c62924ddf386360cdd1f7dfe2ad19d2fb9c510aaaa42cfa4c1cce83925de3e4c",
+  "output_sha256": {
+    "a2.csv": "852dcd9ae50b6423fedc00d8e20adbd26be0291be0df8f63a589fd096e170cca",
+    "b3_v1.csv": "ce40723bfd678a476b0346bf1c136df56360eb2dfe7891912a08f21c8e163206",
+    "b3_v2.csv": "fcb78f59a62cd12373e8f231ddc8f8f7eceee3ea1447c16f980260e9056b979f",
+    "b3_validation.csv": "0a70d1803af74f31bc6562955487cec61ce2ac8ee6b70788341f841768dd65cf",
+    "conditions.csv": "dd19e618f01fb836158fec102a179e02a3cb5321a4100f2a04592f19ee5119c3"
+  },
+  "pyarrow": "21.0.0",
+  "python": "3.11.5",
+  "source_sha256": {
+    "a2/v1/results/2026-12-29/b2-01/ingest.json": "314e0ff9f17c00098b185ffb7cf4a9146c65fa1b4f5dcd4102e3e88510875465",
+    "a2/v1/results/2026-12-29/run-01/records.parquet": "5bd72b8b4ac24e25e801338bfb03d8791030aa8d6562c434c387684ecfc1f5a4",
+    "b1/v1/results/2026-12-29/05-handoff/crosswalk.csv": "df1f16f740bb6d4488d00ec532d9b6be96d62ea7270a5f1fb208255d9c5ef276",
+    "b1/v1/results/2026-12-29/05-handoff/release.json": "6e75322b635c1381f7979e0fe01ffde8c3ff3b6f4a89bc8a95f52b15874267fe",
+    "b3/v1/results/2026-12-29/combined/handoff.csv": "88b198c9d7cd6552d281375f7e7bb99ec907a036d328c3dba6a79e7e7c923130",
+    "b3/v2/atomic/results/2026-12-29/scores/handoff.csv": "e30db40b1981cad03e06747440948db851b4e48ac3c1352647d152117ca7caa5",
+    "b3/v2/results/2026-12-29/dev-local/scores/validation.csv": "8795fdf47e61202d72f46b6e8211eb190f812a9eda2fd4de0d05f2bb4b0ccf7f",
+    "b3/v2/results/2026-12-29/hold-base/scores/validation.csv": "1a21a0531f69f836b214137e73d68ecfc324dd5d5e7ad08e2f923d486beff970",
+    "b3/v2/results/2026-12-29/hold-local/scores/validation.csv": "5ac99908e5dbf736114f501b2105fca73d2a087b9a034dce9ca6c893b6e0c6a3",
+    "c4/b1_review/results/2026-12-29/C4-B1-001/cases.csv": "a1e76e7a8c98fc685ba860238c174b1738b06b1b2e87350ebdbf2e7f174d7de0",
+    "c4/b1_review/results/2026-12-29/C4-B1-001/meta.json": "cd113952377f791827aafb0c5cf37bcc1aba31e299d491cf348c614534390610"
+  },
+  "status": "verified_withheld",
+  "valid_physical_time": false
+}

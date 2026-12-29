@@ -1,0 +1,4 @@
+batch,rows,valid_time_true,valid_time_false,valid_physical_time,reason
+dev-local,416,0,416,False,no_time_permission
+hold-base,639,0,639,False,no_time_permission
+hold-local,883,0,883,False,no_time_permission

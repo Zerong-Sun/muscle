@@ -1,0 +1,6 @@
+source,sha256,count,reason,c3_time_eligible
+external/results/2026-12-29/B1-EXT-01/summary.csv,65aa2e4db9212dc4d7181f1b2cdb454d5e21cb7c7edd6761fa20d16053970a17,20,continuous_only,False
+local/results/2026-12-29/B1-LOC-01/summary.csv,5e5e1d3289791059e5401bf29efcf53b39e9ea08eb4caeb48e0ded0cde823f3c,36,continuous_only,False
+transfer/results/2026-12-29/B1-transfer-001/starts.csv,83eac8f7cbfc477d07251e8ded6113c56b0c9f1da6076a05272b1a3dee61b670,36,time_withheld,False
+replicas/results/2026-12-29/01-tail/decisions.csv,2943a800d94ceae8f32089b0652dd6dce066cbe6dd9bd860810ae0e084e141d7,6,continuous_only,False
+intake/results/2026-12-29/01-v1-replay/run.json,cbe3f0adddda9035940ff759e448e2a8cc64fb0f9e602e9ac389e03d065de8a6,0,no_new_run,False

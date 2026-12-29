@@ -1,0 +1,11 @@
+system,original,synthetic_flux,failed,valid_physical_time
+null,joint,pass,,False
+triple_match,joint,pass,,False
+triple_early,joint,pass,,False
+triple_late,joint,pass,,False
+triple_mixed,joint,pass,,False
+memory_match,joint,pass,,False
+memory_early,joint,pass,,False
+memory_late,joint,pass,,False
+memory_mixed,joint,pass,,False
+outside,exit_only,withhold,source_mfpt_log|recycle_flux_log|v2_no_clock,False

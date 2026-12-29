@@ -1,0 +1,13 @@
+panel,case,nominated,both_pass,confirmed,status,valid_population,valid_time,valid_force,reason,valid_physical_time
+r01,q01,75,61,0,review_only,False,False,False,reduced_units_no_physical_clock,False
+r01,q02,56,18,0,review_only,False,False,False,reduced_units_no_physical_clock,False
+r01,q03,70,43,0,review_only,False,False,False,reduced_units_no_physical_clock,False
+r01,q04,77,65,0,review_only,False,False,False,reduced_units_no_physical_clock,False
+r01,q05,19,6,0,review_only,False,False,False,reduced_units_no_physical_clock,False
+r02,x01,24,7,0,review_only,False,False,False,reduced_units_no_physical_clock,False
+r02,x02,61,31,0,review_only,False,False,False,reduced_units_no_physical_clock,False
+r02,x03,69,27,0,review_only,False,False,False,reduced_units_no_physical_clock,False
+r02,x04,30,10,0,review_only,False,False,False,reduced_units_no_physical_clock,False
+r03,m01,58,34,0,review_only,False,False,False,reduced_units_no_physical_clock,False
+r03,m02,62,1,0,review_only,False,False,False,reduced_units_no_physical_clock,False
+r03,m03,75,31,0,review_only,False,False,False,reduced_units_no_physical_clock,False
