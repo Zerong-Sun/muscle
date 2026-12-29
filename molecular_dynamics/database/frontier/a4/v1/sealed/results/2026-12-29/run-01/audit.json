@@ -1,0 +1,96 @@
+{
+  "b3_entries": 19,
+  "b3_model_chains": 70,
+  "blind_cases": 12,
+  "blind_sources": {
+    "release_unresolved_at_cutoff": 20,
+    "revision_at_or_before_cutoff": 0,
+    "verified_post_cutoff": 0,
+    "without_uniprot": 1
+  },
+  "comparator_domains": 10,
+  "comparator_missing_accessions": 0,
+  "comparisons": 2184,
+  "excluded_visible_paths": 6,
+  "input_sha256": {
+    "a1/v1/benchmark.py": "be3ad9ff04934a9d4c1b119a057f3f72d34bc9866e939d0c40df686ba8d8fc88",
+    "a1/v1/controls.py": "b8dd36d7fd1386a6845d41e2cbff83f96dc3386ca34f54508cdb858267184c39",
+    "a1/v1/copy_start.py": "a1e64a5be260f9416143a93b29e33c63af974dad743a15249d0ea2b9e782ac85",
+    "a1/v1/exclusions.csv": "d16ee6bf9c515aad28574ceaf0eefeb1bf23016c922f6673b9417a2cef7a6470",
+    "a1/v1/panel.py": "15a26cab513f193d29b8fedd46c1c24251ce16a8878e714b352bcabfb42771a4",
+    "a1/v1/results/2026-12-29/run-01/answers.fernet": "2e816b15215e16dc692f6cc82bb2ef5422b8c332df8fbc7f0139eb802bb28508",
+    "a1/v1/results/2026-12-29/run-01/public/split.json": "f37f9402d26c738a6c58725993e25a99c4af2778e22f34d915dba08a0504ccdd",
+    "a1/v1/run.py": "f0e1d1e8043c765f8a6452ad2a3b74c8c6932ea0ce522c987e95ba518fec7ee8",
+    "a1/v1/scoring.py": "22c672daabf90e74d2f4776770147484ee178864ae8574bb6845100427f04ee9",
+    "a2/v1/classification.csv": "c266e29dad33cda10e2b5f4b847a006c5a29c1447405f3829c16dab7aca49215",
+    "a2/v1/sources.py": "7ade9c811efbb8f1606b1f2b899d8f47484e183f744d394108931e7e237a48f5",
+    "a4/v1/inputs/accessions.csv": "e0abf35662f5fbe19997e687e8fe0f36fd8b42aa8fb423afbef44b9c07f65e9c",
+    "a4/v1/inputs/panel.csv": "e2a48f1bad9e7cfa11e590cc83990febd11b1876916cf95cd2c2c9bc402e8b0b",
+    "a4/v1/inputs/starts.npz": "6683e2dd19c73a404d3ebbaabfdfbffa6e59d7e06868dca4b525b4ba16bdeb52",
+    "a4/v1/sealed/parents.csv": "89e03996f616e7d214c39487a8361edd4cecf100e8f7eae124e059348a5a36f0",
+    "a4/v1/sealed/parents.py": "3c9be81de53d1fabfc2376e238d9918a81247e75177b6876bd47b64d4be3e772",
+    "a4/v1/sealed/run.py": "49742d5a153ec17beacff3358e845a7279e6f04c908da508e4a674a381c0150d",
+    "generation/villin_four_19001.pdb": "510079686f65c7ac50004d05340f9182372c7816c9c805be8af2277bd7a846d9",
+    "internal/results/conformations.npz": "d81dcdaf140ee65a32d0f769b4fee34e76a272971a47e36386075d72f6e052e7"
+  },
+  "packages": {
+    "biopython": "1.88",
+    "numpy": "2.4.6",
+    "tmtools": "0.3.0"
+  },
+  "pretraining_unknown": 12,
+  "primary_tm": 0.5,
+  "schema": "A4.sealed.v1",
+  "screening": [
+    {
+      "blind_components": 8,
+      "direct": {
+        "accession": 0,
+        "any": 11,
+        "containment": 0,
+        "exact": 0,
+        "gapped": 2,
+        "parent": 0,
+        "tm": 10,
+        "ungapped": 2
+      },
+      "flagged_including_transitive": 11,
+      "threshold": 0.45,
+      "within_edges": 4
+    },
+    {
+      "blind_components": 10,
+      "direct": {
+        "accession": 0,
+        "any": 4,
+        "containment": 0,
+        "exact": 0,
+        "gapped": 2,
+        "parent": 0,
+        "tm": 3,
+        "ungapped": 2
+      },
+      "flagged_including_transitive": 4,
+      "threshold": 0.5,
+      "within_edges": 2
+    },
+    {
+      "blind_components": 10,
+      "direct": {
+        "accession": 0,
+        "any": 4,
+        "containment": 0,
+        "exact": 0,
+        "gapped": 2,
+        "parent": 0,
+        "tm": 3,
+        "ungapped": 2
+      },
+      "flagged_including_transitive": 4,
+      "threshold": 0.55,
+      "within_edges": 2
+    }
+  ],
+  "screening_cutoff": "2002-12-31",
+  "zero_shot_eligible": 0
+}

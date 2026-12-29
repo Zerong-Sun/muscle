@@ -1,0 +1,15 @@
+{
+  "guinier": "9510e58552792d5fee5fce523de2492cd8a022381e3ac8e6d3eea2b03fea4226",
+  "predictions": {
+    "choice.json": "bf98d3b4db9e4cf708997f63a53a73e1dccc6d2282f51ed3296b00ed53df1456",
+    "distances.csv": "fb777ddc8043a65ee9d7b2df2614d22133e066be10647aa81326c5a4a093d9e8",
+    "predictions.csv": "37080761e8b1725ab4283af813abed121abcbdb548dd7baa8ee86a4cea359e45",
+    "weights.csv": "1370e6586bd38f380a71778c310238b66973d02080eee9409bf1f1086bce9cc5"
+  },
+  "sources": {
+    "extract.py": "9a91d0e3ee9266f525859715540adbea06fcad3ec71c2a57ab47f962c0022a1d",
+    "forward.py": "c5d6a0e7c07504ca47cfe102145af56ebaaca6ade2430e6089392859e92f2d79",
+    "predict.py": "5949beac5537746ea87b060337d6adab73315fce071405a29657f9cedcbae8b3",
+    "score.py": "801a8da70952c98a32f3009ed3d0ff6058205ed008d5c3daaae20e14a21753fe"
+  }
+}

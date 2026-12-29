@@ -1,0 +1,18 @@
+{
+  "snapshot": "c731040fcd8d73dceaa04b0a8e6329b345b0f5df",
+  "model": "facebook/esm2_t6_8M_UR50D",
+  "representation": "last_hidden_state[0,1:-1], float32",
+  "device": "cpu",
+  "threads": 1,
+  "sha256": "c87f1040d6535b39eb9e25114150c2bd792eb3e971cfbdfb63ab3a8ff2e954cf",
+  "wall_s": 3.869026416912675,
+  "cpu_s": 4.016527,
+  "versions": {
+    "torch": "2.7.1",
+    "transformers": "4.32.1",
+    "numpy": "1.24.3",
+    "safetensors": "0.3.2",
+    "tokenizers": "0.13.2",
+    "huggingface-hub": "0.15.1"
+  }
+}

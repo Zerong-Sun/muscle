@@ -4,7 +4,7 @@
 
 [方向与优先级](#map) · [静态模型的局限](#limits) · [本项目进展](#progress) · [目标与百倍口径](#goal) · [新模拟框架](#event) · [A 评测与数据](#a) · [B 跨态搜索](#b) · [C 数学与物理](#c) · [D 生成与学习](#d) · [E 计算与存储](#e) · [如何并行](#start) · [复算与来源](#refs)
 
-> 本分支提供 A1、A2 的公开交付和复算输入。盲测密钥、实验明细和 B2 整合表保留在本机。总计划同时保留其他方向的进度，尚未随分支发布的文件列在[工作区资料清单](#workspace-paths)。
+> 本分支提供 A1 至 A4 的公开交付和复算输入。盲测密钥、A2 私有实验明细和 B2 整合表保留在本机。总计划同时保留其他方向的进度，尚未随分支发布的文件列在[工作区资料清单](#workspace-paths)。
 
 <a id="map"></a>
 ## 1　哪些方向可以分开探索
@@ -17,8 +17,8 @@
 |---|---|---|---|
 | [A1 盲测与反例](#a1) · [已封存](../molecular_dynamics/database/frontier/a1/README.md) | 淘汰只有形变的伪跨态 | 建立可重复的失败集 | P0 · 独立评测 · 48 小时 |
 | [A2 数据与物理标签](#a2) · [已核验](../molecular_dynamics/database/frontier/a2/README.md) | 按来源隔离构象、占比和时钟 | 复用有来源的无权结构 | P0 · 数据工程 · 48 小时 |
-| [A3 实验与环境证据](#a3) | 用留出观测否定错误状态 | 只约束可辨识的状态范围 | P1 · 实验数据分析 · 2 周 |
-| [A4 未见折叠泛化](#a4) | 分离家族记忆与迁移能力 | 识别需要物理补算的样本 | P0 · 泛化评测 · 1 周 |
+| [A3 实验与环境证据](#a3) · [已回放](../molecular_dynamics/database/frontier/a3/README.md) | 用留出观测否定错误状态 | 只约束可辨识的状态范围 | P1 · 实验数据分析 · 2 周 |
+| [A4 未见折叠泛化](#a4) · [已审计](../molecular_dynamics/database/frontier/a4/README.md) | 分离家族记忆与迁移能力 | 识别需要物理补算的样本 | P0 · 泛化评测 · 1 周 |
 | [B1 慢变量和状态边界](#b1) · 首轮完成，保留连续坐标（工作区文件） | 识别会停留的不同状态 | 给出连续慢变量 | P0 · 统计物理 · 1 周 |
 | [B2 大幅构象提案](#b2) · 首轮与双初速复验（工作区文件） | 从 A 提出远离原盆地的可行候选 | 改进局部构象支持范围 | P0 · 几何算法 · 1 周 |
 | [B3 未知终态搜索](#b3) · 三批盲测（工作区文件） | 仅给 A 发现被隐藏的 B | 给出经验证的探索前沿 | P0 · 稀有事件采样 · 2 周 |
@@ -205,12 +205,16 @@ $$
 <a id="a3"></a>
 ### A3　由独立实验约束物理模型
 
+**2026 年 12 月 29 日，A3 v1 完成两组实验回放，暂停采用统一权重。** [15 个散射与荧光配对点](../molecular_dynamics/database/frontier/a3/v1/results/2026-12-29/run-01/observables.csv)中，散射指导生成使留出荧光效率平均绝对误差从 0.1996 降到 0.1026，3 点触发停止条件。两种观测联合仍有 8 点允许短距离事件从零到过半。[Yfh1 核磁回放](../molecular_dynamics/database/frontier/a3/v1/nmr/README.md)在预先选定的 288 K 出现留出误差上升。保留可行范围，不写入物理占比与速率。[结果与图](../molecular_dynamics/database/frontier/a3/README.md) · [复算](../molecular_dynamics/database/frontier/a3/v1/RECORD.md) · [独立复核](../molecular_dynamics/database/frontier/a3/v1/RECORD.md#acceptance)显示，逐一排除峰或温度的 9 次检验均未恢复相容性。
+
 从具有同环境证据的多态样本出发，构建核磁共振（NMR）、小角 X 射线散射（SAXS）、距离分布等观测的前向计算。按实际测量方式做非线性转换后求平均，避免把平均距离直接代入非线性测量。与实验指导生成、无约束生成、只对现有帧最小改权三者比较。
 
 **借鉴逆问题。** 在符合误差带的所有非负权重中，分别最小化和最大化稀态占比。若区间从近零覆盖到多数，实验只能约束某些特征。选择最能区分候选解释的另一种独立观测，先用公开数据回验。禁止用已拟合的测量证明泛化。若只有结构坐标，保留为状态存在证据，不推导比例和速率。
 
 <a id="a4"></a>
 ### A4　验证模型是否依赖见过的结构
+
+**2026 年 12 月 29 日，A4 v1 完成分层评测，暂不主张零样本泛化。** [九域分组](../molecular_dynamics/database/frontier/a4/v1/results/2026-12-29/run-01/overlap.csv)得到八个连通组，跨训练与测试的 20 对无连边。按 2002 年末的结构发布日期回放，四个外部域上各替代方法相对近邻的接触误差差值区间均跨零。65 项全部作答，15 项自信上升且误差变大的现象在另一初速下重现，集中于两域。[A1 密封审计](../molecular_dynamics/database/frontier/a4/v1/sealed/README.md)另有 4/12 道盲题触发近邻复核，预训练暴露未知。[五种方法的分层结果](../molecular_dynamics/database/frontier/a4/README.md) · [复算](../molecular_dynamics/database/frontier/a4/v1/RECORD.md) · [独立复核](../molecular_dynamics/database/frontier/a4/v1/RECORD.md#acceptance)显示，预测与两轮评分分进程重放一致，计入初速变化后仍未确认稳定优势。
 
 按新初速、新序列家族、新拓扑、资料截止日之后的新结构四层报告。条件外推另设一轴。先按母结构、同源关系和结构近邻形成连通组，再切分。相同蛋白的不同链、温度、副本、截短和衍生样本保持同组，专门的同序列条件试验另立清单。特征变换与状态模型只在允许的数据上拟合。
 
@@ -435,6 +439,7 @@ $$
 <a id="local"></a>
 ### 工作区资料与本次复核
 
+- A3 见 [forward.py](../molecular_dynamics/database/frontier/a3/v1/forward.py)、[区间与权重](../molecular_dynamics/database/frontier/a3/v1/results/2026-12-29/run-01/bounds.csv)和[核磁原件](../molecular_dynamics/database/frontier/a3/v1/nmr/RECORD.md#refs)。A4 见 [分组方案](../molecular_dynamics/database/frontier/a4/v1/protocol.md)、[分层得分](../molecular_dynamics/database/frontier/a4/v1/results/2026-12-29/run-01/strata.csv)和[资源日期](../molecular_dynamics/database/frontier/a4/v1/results/2026-12-29/run-01/exposure.csv)。
 - A1 见 [run.py](../molecular_dynamics/database/frontier/a1/v1/run.py)、[scoring.py](../molecular_dynamics/database/frontier/a1/v1/scoring.py) 和 [audit.json](../molecular_dynamics/database/frontier/a1/v1/results/2026-12-29/run-01/audit.json)。A2 见 [records.py](../molecular_dynamics/database/frontier/a2/v1/records.py)、[audit.py](../molecular_dynamics/database/frontier/a2/v1/audit.py) 和 [逐次成本表](../molecular_dynamics/database/frontier/a2/v1/results/2026-12-29/run-01/costs.csv)。
 
 从仓库根目录执行。前两条命令只重建本次离线诊断的小型 CSV。第三条在临时目录复核已有六体系归档，要求 Python 环境有 NumPy 和 SciPy。均无需启动 GPU。

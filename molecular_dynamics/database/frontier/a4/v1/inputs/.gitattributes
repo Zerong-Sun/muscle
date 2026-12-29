@@ -1,0 +1,2 @@
+# Compact C-alpha trajectories and fixed sequence embeddings for offline reproduction.
+*.npz -filter -diff -merge -text

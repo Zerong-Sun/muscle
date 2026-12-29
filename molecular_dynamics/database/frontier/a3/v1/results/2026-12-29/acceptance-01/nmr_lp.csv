@@ -1,0 +1,13 @@
+spread_factor,omitted,omitted_id,min_width_px,compatible_at_2px
+0.5,none,all,21.10707,False
+1.0,none,all,16.23953,False
+2.0,none,all,6.37147,False
+1.0,peak,Ile79_HG13,16.23953,False
+1.0,peak,Leu85_HD1,16.23953,False
+1.0,peak,Ile93_HD2,10.38573,False
+1.0,peak,Ile79_HD1,16.23953,False
+1.0,temperature,283,5.50911,False
+1.0,temperature,288,16.23953,False
+1.0,temperature,293,9.06532,False
+1.0,temperature,298,16.23953,False
+1.0,temperature,303,16.23953,False

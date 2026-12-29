@@ -1,0 +1,18 @@
+{
+  "archived_compatibility_rows": 75,
+  "cpu_s": 0.432963,
+  "inputs": {
+    "compatible.csv": "82136a619d68888be7d96682ad6be3979d8e86522bb67d9cadd4ad0351abf781",
+    "hsqc.csv": "817e58fd06e3f3205f5a21d58dfde11d6230b046446dfff4425898a6ba62c499",
+    "intervals.csv": "c18c38e0f326ab5ba2fd9cd0cc7cfa3c874bdaa8bb3fcfaaad0dc9c523b8b23b",
+    "nmr_lp.py": "ec210b5347ffea5d8be3578ab4ca4ff0977453be6a434b6c1bacbbc9bac0b352",
+    "peaks.csv": "369f3c7e928525f8c70d8ccdb30024a5c3d5e754282f0ffde66a31c698cd831a",
+    "witness.csv": "8f0ca6e1dce3d1278535f00fc8decb97ee890fb4b3599c9b07117f0de50a4ae1"
+  },
+  "relaxed_extrema": 30,
+  "scipy": "1.17.1",
+  "table_sha256": "5b16483b19fac8aa367e37af69736bbab65815860eaa6decb29c79b32adea475",
+  "valid_population": false,
+  "valid_time": false,
+  "wall_s": 0.4049408750142902
+}

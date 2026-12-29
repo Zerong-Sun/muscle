@@ -1,0 +1,7 @@
+root,component,records,runs,derived,fit,velocity,source_sha256
+1e8rA00,1e8rA00,846,54,820,internal/1e8rA00/ref1,internal/1e8rA00/ref2,5bd72b8b4ac24e25e801338bfb03d8791030aa8d6562c434c387684ecfc1f5a4
+1gcyA02,1gcyA02,692,50,666,internal/1gcyA02/ref1,internal/1gcyA02/ref2,5bd72b8b4ac24e25e801338bfb03d8791030aa8d6562c434c387684ecfc1f5a4
+1ha8A00,1ha8A00,846,54,820,internal/1ha8A00/ref1,internal/1ha8A00/ref2,5bd72b8b4ac24e25e801338bfb03d8791030aa8d6562c434c387684ecfc1f5a4
+1kloA01,1kloA01,846,54,820,internal/1kloA01/ref1,internal/1kloA01/ref2,5bd72b8b4ac24e25e801338bfb03d8791030aa8d6562c434c387684ecfc1f5a4
+1kwgA03,1gcyA02,692,50,666,internal/1kwgA03/ref1,internal/1kwgA03/ref2,5bd72b8b4ac24e25e801338bfb03d8791030aa8d6562c434c387684ecfc1f5a4
+villin,excluded_unknown_CATH,1206,66,762,,,5bd72b8b4ac24e25e801338bfb03d8791030aa8d6562c434c387684ecfc1f5a4

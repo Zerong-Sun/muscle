@@ -1,0 +1,35 @@
+{
+  "evidence": {
+    "script": "db7a9c7e56b5fe3859a9828e0212d86ea075fc3624e4fa73f0dc5e693614c2fc",
+    "frozen": "aaae428d650ba22578483565959b32c9dcb77f0ca39f1cf24371501c7a7acb0a",
+    "inputs_to_predictor": [
+      "accessions.csv",
+      "alignment.csv",
+      "esm.npz",
+      "fit.npz",
+      "panel.csv",
+      "simulations.csv",
+      "starts.npz"
+    ],
+    "runs": {
+      "predict": 5,
+      "screen": 13,
+      "review": 8
+    },
+    "matches": {
+      "groups.csv": "6b74e9e5fc3e07e7b80f1dce8de2064d7dbfcd1434ad20c9cc9482af868396e0",
+      "weights.json": "d54d49f19d0d3ec3c1ff4abcd0dfbd32f5a56c51a8208bfa1f7f023c509326d0",
+      "predictions.json": "b5b08ebdca37d1b1836039e6c28387466135abc5a48817cb952bef6a9ca755a7",
+      "screen.csv": "13d98ca2c2a1414043739e68d929e2961466cb502ca8a8a754cafd565d5a21a6",
+      "scores.csv": "cf3bd589917d06ee221d7bbbc511062df8c2a4708ed40e42c073869a8600ae72",
+      "review.csv": "b92b86b7d1aec807199b55cf2b0d0d9e8f51b30198cb80b12e0427f66deb9027"
+    },
+    "n_first": 65,
+    "n_second": 40
+  },
+  "process_wall_s": {
+    "predict": 1.291153,
+    "screen": 0.112603,
+    "review": 0.121346
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "cases": {
+    "mixed": 0,
+    "post": 3,
+    "pre": 9,
+    "unknown": 0
+  },
+  "catalog": {
+    "current": {
+      "n": 265176,
+      "sha256": "db775d9eb79b1131d4e82fb0cf851e1134eb583ce1c059604123ad93b8b1a8af"
+    },
+    "early": {
+      "n": 19387,
+      "sha256": "83670794099bc9a06daffbbc322f9a6c93d7c003b9c749dbac26162af64e82a8"
+    }
+  },
+  "comparator_dates_checked": 9,
+  "cutoff": "2002-12-31",
+  "eligible_for_unseen_claim": 0,
+  "input_sha256": {
+    "answers.fernet": "2e816b15215e16dc692f6cc82bb2ef5422b8c332df8fbc7f0139eb802bb28508",
+    "archive.py": "90f6f5df121998b861ef665c7966732735592c67e16502d6f63b2cdfb94696fd",
+    "dates.py": "58b00d370ff56dbc896cf29c509d056626c82e0dbee68460f2ebf9592e05a2fa",
+    "panel.csv": "e2a48f1bad9e7cfa11e590cc83990febd11b1876916cf95cd2c2c9bc402e8b0b",
+    "run.py": "49742d5a153ec17beacff3358e845a7279e6f04c908da508e4a674a381c0150d"
+  },
+  "schema": "A4.cutoff.v1",
+  "sources": {
+    "post": 4,
+    "pre": 16,
+    "unknown": 0
+  }
+}

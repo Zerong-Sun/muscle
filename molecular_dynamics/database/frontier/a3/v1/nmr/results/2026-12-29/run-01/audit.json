@@ -1,0 +1,14 @@
+{
+  "cpu_seconds": 0.007274000000000003,
+  "holdout": "369f3c7e928525f8c70d8ccdb30024a5c3d5e754282f0ffde66a31c698cd831a",
+  "outputs": {
+    "compatible.csv": "82136a619d68888be7d96682ad6be3979d8e86522bb67d9cadd4ad0351abf781",
+    "observables.csv": "2fafaf6a16871e2fb98bf7a30d20782829a68e8f5b914f80a0a8bf10e7fc795e",
+    "sensitivity.csv": "010dffe2fb45b5b82db7ef09ad4b71703bb9e1db5da47b76b09a7f4a5b168daf",
+    "summary.csv": "b7259f784d4757a7ed6bc0779652c27c54e2b2a6ff719c7690a2fe8c0d74336f"
+  },
+  "post_score_min_common_pixel_radius": 16.239525338384123,
+  "receipt": "7bd137619b9549c1157d51427059d9ed92ad8c8e2e91808e2bd7cdf11ce14aef",
+  "scorer": "8cf700d14e38a18d42fee200e3e9a786b92c0a625c022a552e016992ee80e79f",
+  "wall_seconds": 0.007637874921783805
+}

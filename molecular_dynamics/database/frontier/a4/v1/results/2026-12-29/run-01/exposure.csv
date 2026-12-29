@@ -1,0 +1,7 @@
+resource,domains,date_field,date,source,sha256,exposure
+templates,1e8rA00|1gcyA02|1ha8A00|1kloA01|1kwgA03,PDB_first_release_max,2002-09-18,starts.npz,6683e2dd19c73a404d3ebbaabfdfbffa6e59d7e06868dca4b525b4ba16bdeb52,filter_to_train
+retrieval,1e8rA00|1gcyA02|1ha8A00|1kloA01|1kwgA03,index_extracted,2026-12-29,alignment.csv,221f7033960f4411fe267736e0b3756192409ebb78707e9890fc51129cb7da7d,train_neighbors_only
+simulation_labels,1e8rA00|1gcyA02|1ha8A00|1kloA01|1kwgA03,local_snapshot,2026-12-29,fit.npz,fef39764a24b54050d8c3854c19a02c6930ac7b393ee4916ac33049aa31f77f6,velocity_21901_only
+local_model,1e8rA00|1gcyA02|1ha8A00|1kloA01|1kwgA03,fit_date,2026-12-29,weights.json,d54d49f19d0d3ec3c1ff4abcd0dfbd32f5a56c51a8208bfa1f7f023c509326d0,no_external_fit
+pretraining,unknown,corpus_version,2021-04,https://github.com/Biohub/esm-archive#available-models-and-datasets,,unknown
+ESM-2,unknown,revision_last_modified,2023-03-21T15:05:17Z,https://huggingface.co/api/models/biohub/esm2_t6_8M_UR50D/revision/c731040fcd8d73dceaa04b0a8e6329b345b0f5df,24c5fa474c48f3b754b86efe752d5f189d2bcd88190fa2270fc92b2ef3034189,unknown

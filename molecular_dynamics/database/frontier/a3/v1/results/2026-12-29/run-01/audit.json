@@ -1,0 +1,49 @@
+{
+  "failures": {
+    "guided": 3,
+    "prior": 0,
+    "reweighted": 4
+  },
+  "freeze_sha256": "da6e50bc2b1bb80fcc6e9a3908a14e6e2be5c9679075706534503e4d023758f6",
+  "holdout_sha256": "2a5971cbe10acadb585a19a8027137df58ba439301f92b938c5fc66266aee1f3",
+  "intervals": {
+    "expanded_joint": {
+      "feasible": 15,
+      "n": 15,
+      "spans_majority": 8
+    },
+    "expanded_rg": {
+      "feasible": 15,
+      "n": 15,
+      "spans_majority": 15
+    },
+    "prior_joint": {
+      "feasible": 15,
+      "n": 15,
+      "spans_majority": 8
+    },
+    "prior_rg": {
+      "feasible": 15,
+      "n": 15,
+      "spans_majority": 15
+    }
+  },
+  "n_independent_proteins": null,
+  "n_points": 15,
+  "physical_population_allowed": false,
+  "priority": "N01",
+  "priority_errors": {
+    "guided": 0.10480684500000004,
+    "prior": 0.51907202555,
+    "reweighted": 0.11713239860000002
+  },
+  "rates_allowed": false,
+  "reports": {
+    "bounds.csv": "b2b12d618686c70d6fcf1a5cd9cdd517a2cd5cacc410bd14a0ad203b943e36fc",
+    "observables.csv": "afe06f5477f1cd6c46a3cc13f983f24cd824db8f5286c0301479f1d89c6214ef",
+    "predict_cost.json": "bf4ba861af32bf57f70ee8683943db06564aaf456390b4d7b3fff566df83f762",
+    "score_cost.json": "4f716036b3a341dbf8cf0c9896de3eb1edf2c323234c11322a8dca2dcdb176c3",
+    "summary.csv": "115ffe2af1df7d39b86b12a2c10af58dc9ab1019b3e0a0ba86979645ff5b7d07",
+    "witnesses.csv": "73580867f6df7f6ca53a80a97a8939ca2fedce8c231ef3fd7f341472fd4e7b58"
+  }
+}

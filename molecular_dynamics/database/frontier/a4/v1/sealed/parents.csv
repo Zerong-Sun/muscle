@@ -1,0 +1,11 @@
+domain,pdb,chain,uniprot,source,response_sha256
+1e8rA00,1E8R,A,P14768,https://www.ebi.ac.uk/pdbe/api/mappings/uniprot/1e8r,06f62bdd551740cff0b255f860cd9c70ee4d91dacf41aa757d8e5719b42152c8
+1gcyA02,1GCY,A,P13507,https://www.ebi.ac.uk/pdbe/api/mappings/uniprot/1gcy,d4c83c8c35f0e1618189ada8d3cd49c9451b0a002d2ef8a3bfd42721cc190b52
+1ha8A00,1HA8,A,P58547,https://www.ebi.ac.uk/pdbe/api/mappings/uniprot/1ha8,1339828ecde7b3662b3a72750cc5a09a18ab3960a7e317b7cfff4605805ed2ac
+1kloA01,1KLO,A,P02468,https://www.ebi.ac.uk/pdbe/api/mappings/uniprot/1klo,fc2748e730ca6959e2e5fdd49094430fb912373c9d4a68559cba57ba341f6ef0
+1kwgA03,1KWG,A,O69315,https://www.ebi.ac.uk/pdbe/api/mappings/uniprot/1kwg,72847b67d97533c2b88531351c6e9a832d97a4d8006d1e4052af5978f92deae1
+1ng6A02,1NG6,A,P54464,https://www.ebi.ac.uk/pdbe/api/mappings/uniprot/1ng6,efa80ee9c4cf7ba7866813b35632bb4549817a5654793b87690084f813c5cee4
+1pyvA00,1PYV,A,P17614,https://www.ebi.ac.uk/pdbe/api/mappings/uniprot/1pyv,79e57a2f91829815f47488f7b408fc656b9ae7f1b71d4b32e12c2026a5d92b24
+1rquA01,1RQU,A,P0A7K2,https://www.ebi.ac.uk/pdbe/api/mappings/uniprot/1rqu,5cc1b823b170b30f14d7a96537e3cb9ae7049aed532ab5d45a29581b894bc9d4
+2a28A00,2A28,A,P38822,https://www.ebi.ac.uk/pdbe/api/mappings/uniprot/2a28,eda8d2bd3ca7f73cadf236b7066c8dbc690740545ad5a5d1d15cd0d4cef345a0
+villin,1YRF,A,P02640,https://www.ebi.ac.uk/pdbe/api/mappings/uniprot/1yrf,7ce3f9134ff2294c3de8b11b4f8c14d275f2afc5373064650e3303de9492c5ea

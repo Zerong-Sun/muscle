@@ -4,6 +4,8 @@
 
 [A1 盲测与反例](database/frontier/a1/README.md)已封存 8 道隐藏构象题、4 道对照题和 6 道路径题。[A2 数据与物理标签](database/frontier/a2/README.md)已核验 5,128 条记录，仅 735 个连续片段可使用段内时差。
 
+[A3 实验约束](database/frontier/a3/README.md)的留出观测不支持统一赋权。[A4 分层评测](database/frontier/a4/README.md)在两域复现高置信度下误差上升，另有 4 道盲题触发近邻复核。
+
 [对标主流引擎与建库决策](database/README.md) · [算法路线与创新假设](ALGORITHM.md) · [CPU 短程力](short_range/README.md) · [GPU 版本对照](gpu/diagnosis/README.md) · [完整复现](REPRODUCE.md) · [基线测量](#baseline) · [复现与来源](#links)
 
 | 想做什么 | 实现和结果 | 结论与限制 |
