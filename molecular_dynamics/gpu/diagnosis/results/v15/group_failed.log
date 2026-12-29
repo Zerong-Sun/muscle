@@ -1,0 +1,9 @@
+Traceback (most recent call last):
+  File "v15/group.py", line 42, in <module>
+    local=once(local,'#ifdef ONE_SITE\n        }\n#endif','        }\n        barrier(CLK_LOCAL_MEM_FENCE);')
+  File "v15/share.py", line 6, in once
+    assert s.count(old)==1,old
+           ^^^^^^^^^^^^^^^
+AssertionError: #ifdef ONE_SITE
+        }
+#endif

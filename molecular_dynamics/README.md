@@ -1,6 +1,6 @@
 # 分子动力学｜CPU、GPU 加速与数值稳定性
 
-本目录独立保存经典分子动力学（MD）的输入、代码、实验记录和研发文档。CPU 推荐保序裁剪。[GPU V14](gpu/diagnosis/V14.md)优化长程电荷分配，保留了 V13 的同帧总力。V14 相对 V13 的 50 ps 进程耗时减少 1.91%，8 组全部更快。M2 Pro 单精度 Villin 的 [V13 实测](gpu/diagnosis/V13.md)中，水分子重新分组后，20 ps 完整进程比 V12 少用 17.45% 的时间。[五组 1 ns 对照](gpu/diagnosis/V13.md#drift)中，V13 有三组绝对漂移下降，尚未证实稳定改善。需要检查点时沿用 [V10F](gpu/diagnosis/ENERGY.md)。[V12](gpu/diagnosis/PRECISION.md) 的 14 组 1 ns 配对平均绝对能量漂移较 V11 下降 85.58%。[新增 12 组 10 ps 对照](database/README.md#evidence)中，V12 比原生 OpenMM 单精度少用 14.40% 的进程时间。
+本目录独立保存经典分子动力学（MD）的输入、代码、实验记录和研发文档。CPU 推荐保序裁剪。[GPU V15](gpu/diagnosis/V15.md)复用样条权重后保留了十组长测的采样状态，未观察到稳定加速，继续推荐 V14。[GPU V14](gpu/diagnosis/V14.md)优化长程电荷分配，保留了 V13 的同帧总力。V14 相对 V13 的 50 ps 进程耗时减少 1.91%，8 组全部更快。M2 Pro 单精度 Villin 的 [V13 实测](gpu/diagnosis/V13.md)中，水分子重新分组后，20 ps 完整进程比 V12 少用 17.45% 的时间。[五组 1 ns 对照](gpu/diagnosis/V13.md#drift)中，V13 有三组绝对漂移下降，尚未证实稳定改善。需要检查点时沿用 [V10F](gpu/diagnosis/ENERGY.md)。[V12](gpu/diagnosis/PRECISION.md) 的 14 组 1 ns 配对平均绝对能量漂移较 V11 下降 85.58%。[新增 12 组 10 ps 对照](database/README.md#evidence)中，V12 比原生 OpenMM 单精度少用 14.40% 的进程时间。
 
 [对标主流引擎与建库决策](database/README.md) · [算法路线与创新假设](ALGORITHM.md) · [CPU 短程力](short_range/README.md) · [GPU 版本对照](gpu/diagnosis/README.md) · [完整复现](REPRODUCE.md) · [基线测量](#baseline) · [复现与来源](#links)
 
@@ -20,8 +20,9 @@
 | 检验力读取精度与积分误差 | [V12 做功分解](gpu/diagnosis/PRECISION.md#work) · [计时](gpu/diagnosis/PRECISION.md#speed) · [原件](gpu/diagnosis/results/v12/) | 只改力坐标未能稳定降低漂移。同步推进并修正约束后，平均绝对漂移从 7.74 降到 1.12 kJ/(mol·ns)，12 条轨迹转为正漂移 |
 | 测试水分子排列与双截断 | [V13 分项实测](gpu/diagnosis/V13.md) · [程序](gpu/diagnosis/v13/) · [建库调度](gpu/diagnosis/V13.md#batch) · [原件](gpu/diagnosis/results/v13/) | V13 和 V13Q 在 10 ps 配对中比原生 OpenMM 单精度分别少用 28.81% 和 23.91% 的时间，均不支持检查点 |
 | 联合优化电荷分配、插值阶数与 FFT 网格 | [V14 实测](gpu/diagnosis/V14.md) · [程序](gpu/diagnosis/v14/) · [原件](gpu/diagnosis/results/v14/) | 八种子力势回放、八种子 1 ns 配对。V14 与 V13 的 16,008 个采样状态摘要一致 |
+| 测试电荷分配和力插值共享样条权重 | [V15 实测](gpu/diagnosis/V15.md) · [程序](gpu/diagnosis/v15/) · [原件](gpu/diagnosis/results/v15/) | 相对 V14，50 ps 配对耗时增加 0.45%，区间跨零。20 帧总力与倒空间势能相同，十组 1 ns 共 20,010 个状态摘要相同 |
 
-以上数据限于 2026 年 12 月 27–29 日 Apple M2 Pro 上的 8,867 原子 Villin 测试。各行使用各自基线。使用 Python、NumPy、C++17 编译器和 shasum，在本目录运行以下命令即可离线复核已有 CPU、GPU 实验及 V5 至 V14 归档。
+以上数据限于 2026 年 12 月 27–29 日 Apple M2 Pro 上的 8,867 原子 Villin 测试。各行使用各自基线。使用 Python、NumPy、C++17 编译器和 shasum，在本目录运行以下命令即可离线复核已有 CPU、GPU 实验及 V5 至 V15 归档。
 
 ```sh
 sh tests/verify_archives.sh

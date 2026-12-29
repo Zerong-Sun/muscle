@@ -2,7 +2,7 @@
 
 保留 [v1 输入](data/v1/) 和 [v1 结果](results/v1/) 作为对照，在独立临时目录生成新结果。macOS 上可重放全流程。只核对现有数据时，Python 和 NumPy 就够了。
 
-[离线验证](#offline) · [完整运行](#rerun) · [如何复核](#audit) · [返回主报告](README.md)
+[V15 样条复用与十种子长测](gpu/diagnosis/V15.md#files) · [离线验证](#offline) · [完整运行](#rerun) · [如何复核](#audit) · [返回主报告](README.md)
 
 <a id="offline"></a>
 ## 怎样离线验证现有表格
