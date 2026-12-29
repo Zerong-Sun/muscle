@@ -26,7 +26,8 @@ for script in \
     gpu/diagnosis/src/check_precision.py \
     gpu/diagnosis/v13/check.py \
     gpu/diagnosis/v14/check.py \
-    gpu/diagnosis/v15/verify15.py
+    gpu/diagnosis/v15/verify15.py \
+    gpu/diagnosis/v16/verify16.py
 do
     printf '\n%s\n' "$script"
     python3 "$script"

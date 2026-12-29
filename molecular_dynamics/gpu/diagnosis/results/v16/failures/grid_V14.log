@@ -1,0 +1,9 @@
+V14 5 42 40 36 55926.1 000 10 32
+Traceback (most recent call last):
+  File "diagnosis/v16/readgrid.py", line 73, in <module>
+    collect()
+    ~~~~~~~^^
+  File "diagnosis/v16/readgrid.py", line 34, in collect
+    assert p.stat().st_size==96*4*WIDTH,p.stat().st_size
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 46934032

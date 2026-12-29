@@ -1,0 +1,25 @@
+V14 11
+linear 11
+wide 11
+smallSort 11
+small 11
+smallHalo 11
+smallSkip 11
+mediumSort 11
+medium 11
+mediumHalo 11
+mediumSkip 11
+Traceback (most recent call last):
+  File "diagnosis/v16/tasks.py", line 71, in <module>
+    test(arms)
+    ~~~~^^^^^^
+  File "diagnosis/v16/tasks.py", line 53, in test
+    launch(arm,tag,101,5,mode='long')
+    ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "diagnosis/v14/runmesh.py", line 73, in launch
+    subprocess.run(cmd,env=e,stdout=f,stderr=f,check=True)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.13/3.13.5/Frameworks/Python.framework/Versions/3.13/lib/python3.13/subprocess.py", line 577, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['env/bin/python3', 'diagnosis/v14/runmesh.py', 'long', 'largeSort', 'test_largeSort', '101', '5']' returned non-zero exit status 1.

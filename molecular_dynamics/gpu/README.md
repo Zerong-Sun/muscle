@@ -2,7 +2,9 @@
 
 在 Apple M2 Pro 上使用含 8,867 个原子的显式水 Villin 蛋白，以原始 OpenMM 8.6.1 OpenCL 单精度版为基线。**短程力和邻居表优化节省了计算时间，刚性水约束修正降低了能量漂移。** 10 ps 进程耗时配对下降 5.68%，8 轮均更快。两组种子各运行 1 ns，平均能量漂移从 +647.10 降至 +113.50 kJ/(mol·ns)，仍有明显正漂移。[计时](results/v1/paired.csv) · [长轨迹](results/v1/long_summary.csv)
 
-**最新进展**　[V15 样条权重复用](diagnosis/V15.md)在 22 个候选中选出四阶系数共享方案。相对 V14，50 ps 配对耗时增加 0.45%，10 组中 2 组更快。十组 1 ns 的 20,010 个采样状态摘要全部吻合，继续推荐 V14。[精度](diagnosis/V15.md#force) · [漂移](diagnosis/V15.md#drift) · [归档](diagnosis/results/v15/)
+**最新进展**　固定体系连续运行推荐 [V16 网格电荷分块合并](diagnosis/V16.md)。相对 V14，50 ps 进程耗时减少 3.19%，10 组全部更快。12 组 1 ns 的 24,012 个采样状态摘要相同，平均绝对漂移未见明确变化。[使用](diagnosis/V16.md#files) · [逐格检查](diagnosis/V16.md#grid) · [归档](diagnosis/results/v16/)
+
+[V15 样条权重复用](diagnosis/V15.md)在 22 个候选中选出四阶系数共享方案。相对 V14，50 ps 配对耗时增加 0.45%，10 组中 2 组更快。十组 1 ns 的 20,010 个采样状态摘要全部吻合，当时保留 V14。[精度](diagnosis/V15.md#force) · [漂移](diagnosis/V15.md#drift) · [归档](diagnosis/results/v15/)
 
 [V14 长程静电](diagnosis/V14.md)在八组初速的 16 帧上保留 V13 的总力和倒空间势能。V14 相对 V13 的 50 ps 进程耗时减少 1.91%，8 组全部更快。[长期漂移](diagnosis/V14.md#drift) · [归档](diagnosis/results/v14/)
 

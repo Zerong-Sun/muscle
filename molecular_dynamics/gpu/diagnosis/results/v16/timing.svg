@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="615" viewBox="0 0 1060 615" role="img" aria-labelledby="title desc">
+<title id="title">相同初速下进程时间的配对变化</title>
+<desc id="desc">每行先列候选版本，再列对照。菱形是中位数，横线为 95% 区间，圆点是各个种子。负值表示更快。</desc>
+<rect width="1060" height="615" fill="#F5F6F9"/>
+<g fill="#242633" font-size="17" font-family="PingFang SC,Noto Sans CJK SC,sans-serif">
+<text x="30" y="44" font-size="26" font-weight="600" font-family="Songti SC,Noto Serif CJK SC,serif">分块合并电荷能否缩短完整进程时间</text>
+<text x="30" y="80" fill="#565E72">Apple M2 Pro · Villin · 负值表示耗时减少，零线右侧表示变慢</text>
+<text x="30" y="122">时长</text><text x="99" y="122">候选 / 对照</text>
+<text x="1020" y="122" text-anchor="end">中位数</text>
+<path d="M315.00 139V538" stroke="#BDC1CD"/><text x="315.00" y="122" text-anchor="middle">-8%</text>
+<path d="M407.50 139V538" stroke="#BDC1CD"/><text x="407.50" y="122" text-anchor="middle">-6%</text>
+<path d="M500.00 139V538" stroke="#BDC1CD"/><text x="500.00" y="122" text-anchor="middle">-4%</text>
+<path d="M592.50 139V538" stroke="#BDC1CD"/><text x="592.50" y="122" text-anchor="middle">-2%</text>
+<path d="M685.00 139V538" stroke="#565E72"/><text x="685.00" y="122" text-anchor="middle">0%</text>
+<path d="M777.50 139V538" stroke="#BDC1CD"/><text x="777.50" y="122" text-anchor="middle">2%</text>
+<path d="M870.00 139V538" stroke="#BDC1CD"/><text x="870.00" y="122" text-anchor="middle">4%</text>
+<text x="30" y="182">10 ps</text><text x="99" y="182">large / V14</text>
+<circle cx="546.88" cy="170" r="3.6" fill="#565E72" opacity="0.75"/>
+<circle cx="507.24" cy="163" r="3.6" fill="#565E72" opacity="0.75"/>
+<circle cx="509.07" cy="156" r="3.6" fill="#565E72" opacity="0.75"/>
+<circle cx="339.71" cy="170" r="3.6" fill="#565E72" opacity="0.75"/>
+<circle cx="809.50" cy="163" r="3.6" fill="#565E72" opacity="0.75"/>
+<circle cx="571.29" cy="156" r="3.6" fill="#565E72" opacity="0.75"/>
+<circle cx="554.94" cy="170" r="3.6" fill="#565E72" opacity="0.75"/>
+<circle cx="529.79" cy="163" r="3.6" fill="#565E72" opacity="0.75"/>
+<circle cx="577.11" cy="156" r="3.6" fill="#565E72" opacity="0.75"/>
+<circle cx="600.00" cy="170" r="3.6" fill="#565E72" opacity="0.75"/>
+<circle cx="532.42" cy="163" r="3.6" fill="#565E72" opacity="0.75"/>
+<circle cx="548.18" cy="156" r="3.6" fill="#565E72" opacity="0.75"/>
+<path d="M519.43 186H574.20" stroke="#242633" stroke-width="4"/>
+<path d="M547.53 178l8 8-8 8-8-8Z" fill="#242633"/>
+<text x="1020" y="187" text-anchor="end" fill="#242633">-2.97%</text>
+<text x="30" y="247">10 ps</text><text x="99" y="247">largeSort / V14</text>
+<circle cx="688.13" cy="235" r="3.6" fill="#565E72" opacity="0.75"/>
+<circle cx="699.37" cy="228" r="3.6" fill="#565E72" opacity="0.75"/>
+<circle cx="684.43" cy="221" r="3.6" fill="#565E72" opacity="0.75"/>
+<circle cx="474.85" cy="235" r="3.6" fill="#565E72" opacity="0.75"/>
+<circle cx="810.90" cy="228" r="3.6" fill="#565E72" opacity="0.75"/>
+<circle cx="720.08" cy="221" r="3.6" fill="#565E72" opacity="0.75"/>
+<circle cx="733.55" cy="235" r="3.6" fill="#565E72" opacity="0.75"/>
+<circle cx="764.43" cy="228" r="3.6" fill="#565E72" opacity="0.75"/>
+<circle cx="751.63" cy="221" r="3.6" fill="#565E72" opacity="0.75"/>
+<circle cx="610.53" cy="235" r="3.6" fill="#565E72" opacity="0.75"/>
+<circle cx="739.84" cy="228" r="3.6" fill="#565E72" opacity="0.75"/>
+<circle cx="728.74" cy="221" r="3.6" fill="#565E72" opacity="0.75"/>
+<path d="M686.28 251H745.74" stroke="#242633" stroke-width="4"/>
+<path d="M724.41 243l8 8-8 8-8-8Z" fill="#242633"/>
+<text x="1020" y="252" text-anchor="end" fill="#242633">+0.85%</text>
+<text x="30" y="312">10 ps</text><text x="99" y="312">large / largeSort</text>
+<circle cx="543.85" cy="300" r="3.6" fill="#565E72" opacity="0.75"/>
+<circle cx="493.46" cy="293" r="3.6" fill="#565E72" opacity="0.75"/>
+<circle cx="509.62" cy="286" r="3.6" fill="#565E72" opacity="0.75"/>
+<circle cx="543.42" cy="300" r="3.6" fill="#565E72" opacity="0.75"/>
+<circle cx="683.63" cy="293" r="3.6" fill="#565E72" opacity="0.75"/>
+<circle cx="537.33" cy="286" r="3.6" fill="#565E72" opacity="0.75"/>
+<circle cx="508.24" cy="300" r="3.6" fill="#565E72" opacity="0.75"/>
+<circle cx="454.32" cy="293" r="3.6" fill="#565E72" opacity="0.75"/>
+<circle cx="512.95" cy="286" r="3.6" fill="#565E72" opacity="0.75"/>
+<circle cx="674.30" cy="300" r="3.6" fill="#565E72" opacity="0.75"/>
+<circle cx="480.02" cy="293" r="3.6" fill="#565E72" opacity="0.75"/>
+<circle cx="506.13" cy="286" r="3.6" fill="#565E72" opacity="0.75"/>
+<path d="M499.80 316H543.64" stroke="#A6473B" stroke-width="4"/>
+<path d="M511.29 308l8 8-8 8-8-8Z" fill="#A6473B"/>
+<text x="1020" y="317" text-anchor="end" fill="#A6473B">-3.76%</text>
+<text x="30" y="389">50 ps</text><text x="99" y="389">large / V14</text>
+<circle cx="529.03" cy="377" r="3.6" fill="#565E72" opacity="0.75"/>
+<circle cx="541.70" cy="370" r="3.6" fill="#565E72" opacity="0.75"/>
+<circle cx="513.26" cy="363" r="3.6" fill="#565E72" opacity="0.75"/>
+<circle cx="538.46" cy="377" r="3.6" fill="#565E72" opacity="0.75"/>
+<circle cx="566.19" cy="370" r="3.6" fill="#565E72" opacity="0.75"/>
+<circle cx="536.39" cy="363" r="3.6" fill="#565E72" opacity="0.75"/>
+<circle cx="490.65" cy="377" r="3.6" fill="#565E72" opacity="0.75"/>
+<circle cx="484.84" cy="370" r="3.6" fill="#565E72" opacity="0.75"/>
+<circle cx="564.62" cy="363" r="3.6" fill="#565E72" opacity="0.75"/>
+<circle cx="567.10" cy="377" r="3.6" fill="#565E72" opacity="0.75"/>
+<path d="M509.84 393H564.62" stroke="#242633" stroke-width="4"/>
+<path d="M537.42 385l8 8-8 8-8-8Z" fill="#242633"/>
+<text x="1020" y="394" text-anchor="end" fill="#242633">-3.19%</text>
+<text x="30" y="454">50 ps</text><text x="99" y="454">largeSort / V14</text>
+<circle cx="732.93" cy="442" r="3.6" fill="#565E72" opacity="0.75"/>
+<circle cx="744.47" cy="435" r="3.6" fill="#565E72" opacity="0.75"/>
+<circle cx="721.34" cy="428" r="3.6" fill="#565E72" opacity="0.75"/>
+<circle cx="740.75" cy="442" r="3.6" fill="#565E72" opacity="0.75"/>
+<circle cx="743.59" cy="435" r="3.6" fill="#565E72" opacity="0.75"/>
+<circle cx="742.13" cy="428" r="3.6" fill="#565E72" opacity="0.75"/>
+<circle cx="671.30" cy="442" r="3.6" fill="#565E72" opacity="0.75"/>
+<circle cx="692.40" cy="435" r="3.6" fill="#565E72" opacity="0.75"/>
+<circle cx="741.88" cy="428" r="3.6" fill="#565E72" opacity="0.75"/>
+<circle cx="749.97" cy="442" r="3.6" fill="#565E72" opacity="0.75"/>
+<path d="M712.66 458H743.59" stroke="#242633" stroke-width="4"/>
+<path d="M741.31 450l8 8-8 8-8-8Z" fill="#242633"/>
+<text x="1020" y="459" text-anchor="end" fill="#242633">+1.22%</text>
+<text x="30" y="519">50 ps</text><text x="99" y="519">large / largeSort</text>
+<circle cx="483.19" cy="507" r="3.6" fill="#565E72" opacity="0.75"/>
+<circle cx="484.80" cy="500" r="3.6" fill="#565E72" opacity="0.75"/>
+<circle cx="478.54" cy="493" r="3.6" fill="#565E72" opacity="0.75"/>
+<circle cx="485.12" cy="507" r="3.6" fill="#565E72" opacity="0.75"/>
+<circle cx="509.82" cy="500" r="3.6" fill="#565E72" opacity="0.75"/>
+<circle cx="481.77" cy="493" r="3.6" fill="#565E72" opacity="0.75"/>
+<circle cx="503.81" cy="507" r="3.6" fill="#565E72" opacity="0.75"/>
+<circle cx="477.78" cy="500" r="3.6" fill="#565E72" opacity="0.75"/>
+<circle cx="509.90" cy="493" r="3.6" fill="#565E72" opacity="0.75"/>
+<circle cx="504.66" cy="507" r="3.6" fill="#565E72" opacity="0.75"/>
+<path d="M480.87 523H506.82" stroke="#A6473B" stroke-width="4"/>
+<path d="M484.96 515l8 8-8 8-8-8Z" fill="#A6473B"/>
+<text x="1020" y="524" text-anchor="end" fill="#A6473B">-4.33%</text>
+<text x="30" y="579" fill="#565E72">圆点为各组种子，菱形为中位数，横线为 95% 重采样区间。数据来自 confirm.csv 和 sustained.csv。</text>
+</g></svg>
