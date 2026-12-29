@@ -4,7 +4,7 @@
 
 [方向与优先级](#map) · [静态模型的局限](#limits) · [本项目进展](#progress) · [目标与百倍口径](#goal) · [新模拟框架](#event) · [A 评测与数据](#a) · [B 跨态搜索](#b) · [C 数学与物理](#c) · [D 生成与学习](#d) · [E 计算与存储](#e) · [如何并行](#start) · [复算与来源](#refs)
 
-> 本分支提供 A1、A2 的公开交付和复算输入。盲测密钥、实验明细和 B2 整合表保留在本机。总计划同时保留其他方向的进度，尚未随分支发布的文件列在[工作区资料清单](#workspace-paths)。
+> 本分支提供 A1、A2、[C4](#c4) 和 [C5](#c5) 的研究记录与复算输入，含 B1 交接所需的冻结结果。盲测密钥、实验明细和 B2 整合表保留在本机。总计划同时保留其他方向的进度，尚未随分支发布的文件列在[工作区资料清单](#workspace-paths)。
 
 <a id="map"></a>
 ## 1　哪些方向可以分开探索
@@ -19,15 +19,15 @@
 | [A2 数据与物理标签](#a2) · [已核验](../molecular_dynamics/database/frontier/a2/README.md) | 按来源隔离构象、占比和时钟 | 复用有来源的无权结构 | P0 · 数据工程 · 48 小时 |
 | [A3 实验与环境证据](#a3) | 用留出观测否定错误状态 | 只约束可辨识的状态范围 | P1 · 实验数据分析 · 2 周 |
 | [A4 未见折叠泛化](#a4) | 分离家族记忆与迁移能力 | 识别需要物理补算的样本 | P0 · 泛化评测 · 1 周 |
-| [B1 慢变量和状态边界](#b1) · 首轮完成，保留连续坐标（工作区文件） | 识别会停留的不同状态 | 给出连续慢变量 | P0 · 统计物理 · 1 周 |
+| [B1 慢变量和状态边界](#b1) · 首轮完成，保留[连续坐标](../molecular_dynamics/database/frontier/b1/v1/results/2026-12-29/03-md/projections.npz) | 识别会停留的不同状态 | 给出连续慢变量 | P0 · 统计物理 · 1 周 |
 | [B2 大幅构象提案](#b2) · 首轮与双初速复验（工作区文件） | 从 A 提出远离原盆地的可行候选 | 改进局部构象支持范围 | P0 · 几何算法 · 1 周 |
 | [B3 未知终态搜索](#b3) · 三批盲测（工作区文件） | 仅给 A 发现被隐藏的 B | 给出经验证的探索前沿 | P0 · 稀有事件采样 · 2 周 |
 | [B4 已知端点的路径](#b4) | 验证 A 与 B 间通道 | 筛出可能的过渡区域 | P1 · 路径采样 · 2 周 |
 | [C1 平衡权重校正](#c1) | 从偏置候选恢复状态占比 | 识别缺失的状态支持 | P1 · 统计计算 · 2 周 |
 | [C2 带权分支与通量](#c2) | 以更低成本估计首达时间 | 给出通量区间或界限 | P0 · 动力学采样 · 2 周 |
 | [C3 事件驱动模拟](#c3) · 合成验收完成（工作区文件） | 联合生成下一状态和等待时间 | 仅学习下一状态 | P0 · 随机过程 · 2 周 |
-| [C4 直接求解动力学量](#c4) · 合成验收与补样复核完成（工作区文件） | 跳过长轨迹求到达概率和时间 | 提供重要的采样位置 | P1 · 数值数学 · 2 周 |
-| [C5 溶剂与环境隐变量](#c5) | 找到决定跃迁的缺失自由度 | 界定廉价近似的适用范围 | P1 · 分子物理 · 3 周 |
+| [C4 直接求解动力学量](#c4) · [合成验收与补样复核完成](../molecular_dynamics/database/frontier/c4/README.md) | 跳过长轨迹求到达概率和时间 | 提供重要的采样位置 | P1 · 数值数学 · 2 周 |
+| [C5 溶剂与环境隐变量](#c5) · [协议拆分与水环境复验完成](../molecular_dynamics/database/frontier/c5/README.md) | 找到决定跃迁的缺失自由度 | 界定廉价近似的适用范围 | P1 · 分子物理 · 3 周 |
 | [D1 条件构象生成](#d1) · 首轮完成，暂停扩库（工作区文件） | 让新增数据改善未见体系生成 | 先学静态集合和不确定性 | P0 · 生成模型 · 2 周 |
 | [D2 自适应分配算力](#d2) | 按边际信息价值安排下一次计算 | 识别无效验证开销 | P1 · 运筹与学习 · 2 周 |
 | [D3 训练数据选择与蒸馏](#d3) | 降低达到同一盲测质量的数据生成成本 | 减少冗余帧和训练开销 | P1 · 学习算法 · 3 周 |
@@ -67,7 +67,7 @@
 
 | 环节 | 证据和已完成工作 | 决策 |
 |---|---|---|
-| 直接生成加短 MD | Villin 首轮（工作区文件）在 M2 Pro 上从已准备好的 8,867 原子起点生成 64 个候选。含对照的 36 次中 13 次低于历史 3.7342 秒预算，四项精度联合通过 0 次。4×2 ps 组初始接触误差 2.90 个百分点，参考互差 1.83 | 先诊断遗漏的状态。最短组的 30–35 位接触完全缺失，两条参考分别有 90% 和 80% |
+| 直接生成加短 MD | [Villin 首轮](../molecular_dynamics/database/frontier/generation/README.md)在 M2 Pro 上从已准备好的 8,867 原子起点生成 64 个候选。含对照的 36 次中 13 次低于历史 3.7342 秒预算，四项精度联合通过 0 次。4×2 ps 组初始接触误差 2.90 个百分点，参考互差 1.83 | 先诊断遗漏的状态。最短组的 30–35 位接触完全缺失，两条参考分别有 90% 和 80% |
 | 内坐标生成和跨体系 | [内坐标实验方法](../molecular_dynamics/database/frontier/internal/METHODS.md)已实现扭转、二硫键闭合、相关转动、筛选和自适应分配。[108 次运行](../molecular_dynamics/database/frontier/internal/results/costs.csv)中 Villin 22 次，另五个小结构域 86 次。仅 5 次达到各自时间预算，均在 Villin。[最终同协议四项通过 0/108](../molecular_dynamics/database/frontier/internal/results/scores.csv) | 新五体系的短窗仅 10 ps。对比 320 K 的 mdCATH 长窗还改变了力场和溶剂，不能把全部差异归给生成器 |
 | 筛选与可达范围 | 五体系各两次的均值（工作区文件）中，逐位均方根波动量（RMSF）误差从未形变四副本的 0.0356 nm 降至 moment 组 0.0222 nm，降幅 37.5%，参考互差 0.0139 nm。10 ps 基线耗时与 moment 耗时之比（工作区文件）的中位数为 3.16，未达到同等精度 | 两组同时改变了生成、筛选和分配。下一轮固定候选池和步数，逐项移除改动 |
 | 采样与压缩 | [50,000 帧回放](../molecular_dynamics/database/frontier/sampling/README.md)取四条轨迹各首帧，初始接触误差 31.63 个百分点，看到答案再调权仍为 30.05，完整单轨迹对另一条为 12.18。代表帧压缩（工作区文件）从 1,600 帧到平均 42.24 帧，24/25 个条件通过。 长短轨迹校正（工作区文件）估算效率为 1.016–1.056 倍 | 压缩适合存储与训练。三项实验没有证明缩短生产轨迹可获得相同动力学 |
@@ -132,7 +132,7 @@ Villin 的三项最优相对误差从 1.026 降到 0.970。但加回柔性，允
 以一个达到质量要求的固定盲测任务包为单位，分别记录设备小时、CPU 核时、存储、总费用和从输入到验收的墙钟。总成本包含数据获取与预处理、溶剂化与平衡、代理训练与调参、生成、筛选、失败重试、短 MD、补采、权重和不确定度、写盘复读、独立核验及下游训练。分别列数据生成成本和全流程成本。共有参考库单列一次，生产需要读取答案或校准的费用必须计入生产。摊销同时给出首个体系、实际累计和盈亏平衡点，不用假想百万次复用摊薄。
 
 - **百倍判定。** 加速比 S = 同质量基线总成本 / 候选总成本。首轮报告全预算曲线和失败率。质量过关且 S 的保守下界达到 100，才在对应任务上报百倍。任一方没过关就写预算内未达到，保留失败和耗时上限，不外推一个倍数。
-- **实测给出的上限。** Villin 最短 loop 组（工作区文件）三次平均总耗时 2.266 秒，积分 0.973 秒。保持其余流程不变，即使积分免费也只再快 2.266/(2.266−0.973) ≈ 1.75 倍，且该组精度未通过。历史 373.42 秒仅是较快的一条 1 ns 记录，另一条为 1,337.07 秒，硬件负载与日志不同。
+- **实测给出的上限。** [Villin 最短 loop 组](../molecular_dynamics/database/frontier/generation/README.md#cost)三次平均总耗时 2.266 秒，积分 0.973 秒。保持其余流程不变，即使积分免费也只再快 2.266/(2.266−0.973) ≈ 1.75 倍，且该组精度未通过。历史 373.42 秒仅是较快的一条 1 ns 记录，另一条为 1,337.07 秒，硬件负载与日志不同。
 - **数学约束。** 假设原成本中比例 f 可以加速 r 倍，额外开销占原成本 h，则新成本比例为 (1−f)+f/r+h。达到百倍要求它不超过 0.01。即使 r 无限大，保留成本加新开销也不能超过 1%。例如可变部分占 99.5%，加速 200 倍，加上 0.2% 验证成本，仅约 83.5 倍。这是算例。发现、筛选、校正往往共用计算，不能把各自最好的数字相乘。
 - **训练端的硬上限。** 若固定训练、验证本身已占原总成本 5%，单靠数据生成改进，整个系统最多快 20 倍。应同时画两条曲线，一条固定训练成本看数据价值，一条允许蒸馏和缩短训练看总成本。
 
@@ -224,7 +224,7 @@ $$
 
 **2026-12-29，B1 v1 完成首轮，25 个真实条件均未确认离散状态对。** 合成检验（工作区文件）识别 10/10 组双态，30 组反例零误报，20 个驻留区间覆盖 16 个理论中位数。125 条 mdCATH 轨迹（工作区文件）中，1kwgA03 在 320 K 下初筛通过，但延长拟合滞后和改用接触特征时均未通过。Villin 短窗另行拒判。保留连续坐标给 C4，不提供平衡占比或物理时钟。下一轮固定模型和阈值，只增加独立副本。
 
-states.json（工作区文件） · 状态寿命及区间（工作区文件） · 逐条事件（工作区文件） · 连续坐标（工作区文件） · 过程、开销与复算（工作区文件）
+[states.json](../molecular_dynamics/database/frontier/b1/v1/results/2026-12-29/03-md/states.json) · [状态寿命及区间](../molecular_dynamics/database/frontier/b1/v1/results/2026-12-29/03-md/lifetimes.csv) · [逐条事件](../molecular_dynamics/database/frontier/b1/v1/results/2026-12-29/03-md/events.csv) · [连续坐标](../molecular_dynamics/database/frontier/b1/v1/results/2026-12-29/03-md/projections.npz) · 过程、开销与复算（工作区文件）
 
 **先定义目标时间尺度上的亚稳态。** 分子在其中会先完成局部松弛，再经过更长等待才离开。用内部距离、主链扭转角、域间朝向、溶剂暴露和可用的水占位作特征，对比主成分、时间滞后独立成分和基于变分原则的慢模态。大位移未必慢，局部开关也可能决定整体跃迁。
 
@@ -298,7 +298,7 @@ $$
 <a id="c4"></a>
 ### C4　直接解到达概率和等待时间，能否跳过路径生成
 
-**2026-12-29，C4 已完成合成验收和 B1 交接核查。** 首轮 10 组比较（工作区文件）中，双阱两种方法、三阱条件转移、带方向记忆的游走加历史后通过。三阱伽辽金近似在留出位置失准，按残差和独立校准误差选择起点。相同新增步数下，定向补样（工作区文件）比均匀补样将最坏概率误差从 4.09 降至 3.04 个百分点，最坏时间对数误差从 0.103 增至 0.125。扩大独立验证后通过本次容差。B1 的 26 项输入（工作区文件）均未确认可用状态边界，不报真实蛋白的到达概率或时间。首轮算子（工作区文件） · 残差（工作区文件） · 复核判定（工作区文件） · 过程、失败与复算（工作区文件）
+**2026-12-29，C4 已完成合成验收和 B1 交接核查。** [首轮 10 组比较](../molecular_dynamics/database/frontier/c4/README.md#results)中，双阱两种方法、三阱条件转移、带方向记忆的游走加历史后通过。三阱伽辽金近似在留出位置失准，按残差和独立校准误差选择起点。相同新增步数下，[定向补样](../molecular_dynamics/database/frontier/c4/README.md#follow)比均匀补样将最坏概率误差从 4.09 降至 3.04 个百分点，最坏时间对数误差从 0.103 增至 0.125。扩大独立验证后通过本次容差。[B1 的 26 项输入](../molecular_dynamics/database/frontier/c4/METHODS.md#handoff)均未确认可用状态边界，不报真实蛋白的到达概率或时间。[首轮算子](../molecular_dynamics/database/frontier/c4/v1/results/2026-12-29/C4-001/operator.npz) · [残差](../molecular_dynamics/database/frontier/c4/v1/results/2026-12-29/C4-001/residuals.csv) · [复核判定](../molecular_dynamics/database/frontier/c4/v2/results/2026-12-29/C4-004/validation.csv) · [过程、失败与复算](../molecular_dynamics/database/frontier/c4/METHODS.md)
 
 对满足马尔可夫条件、边界和目标动力学已知的过程，用生成算子 L 表示可观测量的瞬时变化。可解两个边值问题。
 
@@ -309,6 +309,8 @@ $$
 
 <a id="c5"></a>
 ### C5　哪些环境自由度可以消去，哪些必须保留
+
+**2026-12-29，C5 完成首轮协议拆分和水环境独立复验。** [六体系 15 组同窗配对](../molecular_dynamics/database/frontier/c5/v1/archive/README.md)显示，校正帧赋权会改变柔性误差。固定 Villin 同一出发构象与 0.2 ps 窗口，[48 对新水环境](../molecular_dynamics/database/frontier/c5/README.md#water)的局部越界概率差均方根为 16.67 个百分点，校正区间为 10.95–21.39，超过 10 个百分点容差。氯离子组只有 3 / 288 次判定不同，无法确认可忽略。单独改变隐式溶剂项或扭转项，96 对判定各自一致。观察期减半，越界率下降 54.17 个百分点。跨协议结果只供候选提案，不提供状态出口和时间标签。[首轮配对](../molecular_dynamics/database/frontier/c5/v1/results/2026-12-29/C5-001/paired.csv) · [复验配对](../molecular_dynamics/database/frontier/c5/v1/replication/results/2026-12-29/C5-check-002/paired.csv) · [协议偏差](../molecular_dynamics/database/frontier/c5/v1/results/2026-12-29/C5-001/protocol_bias.csv) · [研究过程、成本与复算](../molecular_dynamics/database/frontier/c5/v1/RECORD.md)
 
 **优先拆开力场、溶剂与时间窗的影响。** 先固定同一体系、同一协议和同一观察窗口，比较短轨迹与生成校正。再分别改变溶剂表示、力场和窗口。每次只解释被单独改变的因素。对同一蛋白坐标采用不同水占位与离子微观状态，检验出口概率随环境变化是否大于统计误差。
 
@@ -411,7 +413,7 @@ $$
 |---|---|---|---|
 | 甲，数据和独立判分 | A1、A2 先造反例和数据校验，A4 做分组 | 48 小时交付输入清单、隐藏答案隔离、指标和成本模板，1 周内交暴露审计 | 评分应拒绝时间打乱、伪跨态和训练泄漏，否则暂停盲测 |
 | 乙，找新状态 | [B2 已交付 17 个开发集复核起点](#b2)，[B1 已交付连续坐标，未确认分态](#b1) | [B3 已完成三批比较](#b3)，下一轮单独复核提名条件 | 同误报上限下，确认隐藏状态的成本是否下降 |
-| 丙，数学与物理 | [C3 事件模拟](#c3)与 [C4 直接求解](#c4)已完成合成检验和交接核查，C2 先做重复和权重守恒 | 2 周交等待分布、通量、删失和无效时钟反例。通过后接入 B1、B3 | 能否在独立发射上正确估计等待和出口。按 C4 的独立验证决定能否报告首达时间，证据不足时只保留集合 |
+| 丙，数学与物理 | [C3 事件模拟](#c3)与 [C4 直接求解](#c4)已完成合成检验和交接核查，[C5](#c5)已完成短时协议拆分与水环境复验，C2 先做重复和权重守恒 | 2 周交等待分布、通量、删失和无效时钟反例。通过后接入 B1、B3 | 能否在独立发射上正确估计等待和出口。按 C4 的独立验证决定能否报告首达时间，证据不足时只保留集合 |
 | 丁，训练和系统 | [D1 已交首轮训练与消融](#d1)，[E1 已复测准备和积分](#e1) | 2 周内交接训练脚本（工作区文件）、学习曲线（工作区文件）和单体系与批量成本（工作区文件） | 在同样本预算下能否测出有效增量，计时对照是否可复现 |
 
 按工作路并行开发。若只有一张 GPU，正式性能测试独占排期，其他路先回放或做 CPU 数学验证。生产调度试验可共享设备，必须记录并发。甲组不把测试答案交给乙、丙、丁组调参。任务详情和各自依赖见[分工表](dynamic_protein_tracks.csv)。
@@ -419,7 +421,7 @@ $$
 ### 每个阶段只做一个扩张决策
 
 - **第 1–2 周，能否测对并找到 B。** 合成真值、项目回归和小规模盲测分开报告。只有局部 RMSF 改善时，先排查 B2 生成与筛选。回退到给定端点的 B4 可研究通道，但不能计为隐藏终态成功。
-- **第 3–4 周，能否赋权和计时。** 优先选择已有独立状态证据的少量体系，比较 C1、C2、C3、C4，加入 C5 的协议拆解。若不同方法给出彼此矛盾的概率，先用 A3 的留出证据区分。时间证据不足就先交付构象和权重。
+- **第 3–4 周，能否赋权和计时。** 优先选择已有独立状态证据的少量体系，比较 C1、C2、C3、C4，按 [C5 的协议偏差](../molecular_dynamics/database/frontier/c5/README.md#bias)分开比较不同窗口与模型。若不同方法给出彼此矛盾的概率，先用 A3 的留出证据区分。时间证据不足就先交付构象和权重。
 - **第 5–8 周，哪些数据值得批量生产。** D1、D2、D3 做训练消融及预算曲线。检验未见家族、未见折叠与条件外推，扩展盲测样本至足以区分预设误差的规模。低成本但无训练收益的标签停止扩产。
 - **第 9–12 周，能否达到数量级加速。** 冻结方法、权重和基线，由独立评测重跑，按任务分别给出 3 倍、10 倍、100 倍是否有证据支持。D4、E2、E3 只有在各自前提成立时进入实测。时间为建议复核节点，缺少统计把握时只报告现有界限。
 
@@ -454,7 +456,7 @@ SELECT status, count(*) FROM v11_md_observations GROUP BY status;
 ```
 
 - 项目与训练接口见 workspace_review.md（工作区文件）、[conditioned_protein_properties.md](conditioned_protein_properties.md)、[properties/train.py](../properties/train.py)、[ledger.py](../src/muscle_p0/ledger.py)、[models.py](../src/muscle_p0/models.py) 和 [dynamic_protein_tracks.csv](dynamic_protein_tracks.csv)。
-- 生成与边界见 generation/README.md（工作区文件）、internal/README.md（工作区文件）、[METHODS.md](../molecular_dynamics/database/frontier/internal/METHODS.md)、ASSESS.md（工作区文件）、verify.py（工作区文件） 和 joint.csv（工作区文件）。
+- 生成与边界见 [generation/README.md](../molecular_dynamics/database/frontier/generation/README.md)、internal/README.md（工作区文件）、[METHODS.md](../molecular_dynamics/database/frontier/internal/METHODS.md)、ASSESS.md（工作区文件）、verify.py（工作区文件） 和 joint.csv（工作区文件）。
 - 离线回放见 [sampling/README.md](../molecular_dynamics/database/frontier/sampling/README.md)、CORESET.md（工作区文件）、CONTROL.md（工作区文件）、[time_order/check.py](../molecular_dynamics/database/frontier/time_order/check.py)、[conditions.csv](../molecular_dynamics/database/frontier/time_order/conditions.csv)、selection_replay/check.py（工作区文件）、coverage.csv（工作区文件） 和 pre_md.csv（工作区文件）。
 - 系统开销与精度见 [database/README.md](../molecular_dynamics/database/README.md)、[V16.md](../molecular_dynamics/gpu/diagnosis/V16.md)、gpu/README.md（工作区文件）、gather2/README.md（工作区文件） 和 neighbor/README.md（工作区文件）。
 
@@ -478,10 +480,6 @@ SELECT status, count(*) FROM v11_md_observations GROUP BY status;
 - `../molecular_dynamics/database/frontier/b1/README.md`
 - `../molecular_dynamics/database/frontier/b1/v1/RECORD.md`
 - `../molecular_dynamics/database/frontier/b1/v1/results/2026-12-29/02-controls/scores.csv`
-- `../molecular_dynamics/database/frontier/b1/v1/results/2026-12-29/03-md/events.csv`
-- `../molecular_dynamics/database/frontier/b1/v1/results/2026-12-29/03-md/lifetimes.csv`
-- `../molecular_dynamics/database/frontier/b1/v1/results/2026-12-29/03-md/projections.npz`
-- `../molecular_dynamics/database/frontier/b1/v1/results/2026-12-29/03-md/states.json`
 - `../molecular_dynamics/database/frontier/b2/README.md`
 - `../molecular_dynamics/database/frontier/b2/v1/METHODS.md`
 - `../molecular_dynamics/database/frontier/b2/v1/results/2026-12-29_B2_001/costs.csv`
@@ -498,11 +496,6 @@ SELECT status, count(*) FROM v11_md_observations GROUP BY status;
 - `../molecular_dynamics/database/frontier/c3/v1/results/2026-12-29/c3-001/kernel.json`
 - `../molecular_dynamics/database/frontier/c3/v1/results/2026-12-29/c3-001/scores.csv`
 - `../molecular_dynamics/database/frontier/c3/v1/results/2026-12-29/c3-001/survival.csv`
-- `../molecular_dynamics/database/frontier/c4/METHODS.md`
-- `../molecular_dynamics/database/frontier/c4/README.md`
-- `../molecular_dynamics/database/frontier/c4/v1/results/2026-12-29/C4-001/operator.npz`
-- `../molecular_dynamics/database/frontier/c4/v1/results/2026-12-29/C4-001/residuals.csv`
-- `../molecular_dynamics/database/frontier/c4/v2/results/2026-12-29/C4-004/validation.csv`
 - `../molecular_dynamics/database/frontier/d1/README.md`
 - `../molecular_dynamics/database/frontier/d1/v1/RECORD.md`
 - `../molecular_dynamics/database/frontier/d1/v1/learning_curve.svg`
@@ -516,7 +509,6 @@ SELECT status, count(*) FROM v11_md_observations GROUP BY status;
 - `../molecular_dynamics/database/frontier/e1/v1/LOG.md`
 - `../molecular_dynamics/database/frontier/e1/v1/kernel/README.md`
 - `../molecular_dynamics/database/frontier/e1/v1/results/2026-12-29/E1/profile.csv`
-- `../molecular_dynamics/database/frontier/generation/README.md`
 - `../molecular_dynamics/database/frontier/generation/results/limits.csv`
 - `../molecular_dynamics/database/frontier/gpu/README.md`
 - `../molecular_dynamics/database/frontier/gpu/gather2/README.md`
