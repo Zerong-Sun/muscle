@@ -1,0 +1,65 @@
+{
+  "plan": "955704f628aaf6e7cd79522c5073650e659c9acf9e172575810582bd9ab99811",
+  "code": "afecc831ad0850c8ad12a1514db5b03b5e68b9f9b5a2bd8ad1cfe702c63cd3d9",
+  "sha256": "c85de867cb965588e59a14226f6ebc7e7cfd2d5807e31f3dea024b061b377d42",
+  "inputs": [
+    {
+      "domain": "1ha8A00",
+      "sha256": "e06d8cdb5d8b6fef7e1a5c23df7b95c77972bc6c90c5cdbe7e17404291bcc8cc",
+      "wall_s": 0.5079312501475215,
+      "cpu_s": 0.17383400000000002
+    },
+    {
+      "domain": "1e8rA00",
+      "sha256": "714a5382ca040a23988a952a0fda0951eb8db4c64110e879bfe5420f43c73a4a",
+      "wall_s": 0.5812987079843879,
+      "cpu_s": 0.17835600000000001
+    },
+    {
+      "domain": "1kloA01",
+      "sha256": "16d55da245c33bf8abd996b932cce95483adb5b7212bfe5b441d6ad660e917c8",
+      "wall_s": 0.4943628751207143,
+      "cpu_s": 0.17740699999999998
+    },
+    {
+      "domain": "1kwgA03",
+      "sha256": "f2c684f338d97aa4568ce425e301fdef29186cffeb7c208c5b57e76c890b796d",
+      "wall_s": 0.5974036660045385,
+      "cpu_s": 0.187353
+    },
+    {
+      "domain": "1gcyA02",
+      "sha256": "be322fa9d29f3054d1dcdae69fc18a1fc1af129514c10a0a1f3b26d4d8b1cdee",
+      "wall_s": 0.6215049580205232,
+      "cpu_s": 0.2188770000000001
+    },
+    {
+      "domain": "1ng6A02",
+      "sha256": "4e79d0e9cf14950879022abf7f4c5d370c374a9dca9caf248098a734b7456bf0",
+      "wall_s": 0.6697625839151442,
+      "cpu_s": 0.24704199999999998
+    },
+    {
+      "domain": "1pyvA00",
+      "sha256": "4c97e2e5fe0168969a41d0fd9dd49c466891f5d00d3a6dd29fe9733f64531cb5",
+      "wall_s": 0.6977804589550942,
+      "cpu_s": 0.23839200000000016
+    },
+    {
+      "domain": "1rquA01",
+      "sha256": "8be1bd65e5d63aaf838dc7be3174a06a85bcef379c50f9d1f93e743ab85673e8",
+      "wall_s": 0.5311809577979147,
+      "cpu_s": 0.227549
+    },
+    {
+      "domain": "2a28A00",
+      "sha256": "2d0bc92ebaf3003d85860b9ffc3a97d9d41911feb35989971c2552398b2de2a4",
+      "wall_s": 0.6795989579986781,
+      "cpu_s": 0.2081160000000002
+    }
+  ],
+  "gpu_hours": 0,
+  "wall_s": 5.831859958125278,
+  "cpu_s": 2.003155,
+  "nominations": "7420020f70691d3258af1ae5ba6a9918b5473f5aeb524bfdb104ac8be62fee8f"
+}
