@@ -4,6 +4,8 @@
 
 [A1 盲测与反例](database/frontier/a1/README.md)已封存 8 道隐藏构象题、4 道对照题和 6 道路径题。[A2 数据与物理标签](database/frontier/a2/README.md)已核验 5,128 条记录，仅 735 个连续片段可使用段内时差。
 
+[C3 事件驱动模拟](database/frontier/c3/README.md)在分段点未知的合成试验中检验出口与等待时间。带记忆且变化较弱时，每入口训练量从 1,536 条增至 6,144 条，新入态可同时报出口和等待时间的次数从 0/24 增至 24/24。真实蛋白仍缺少跨态计时证据。
+
 [对标主流引擎与建库决策](database/README.md) · [算法路线与创新假设](ALGORITHM.md) · [CPU 短程力](short_range/README.md) · [GPU 版本对照](gpu/diagnosis/README.md) · [完整复现](REPRODUCE.md) · [基线测量](#baseline) · [复现与来源](#links)
 
 | 想做什么 | 实现和结果 | 结论与限制 |

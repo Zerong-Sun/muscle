@@ -6,6 +6,8 @@ Muscle 研究环境变化如何影响蛋白质功能、评分能否改善设计�
 
 [A1 盲测与反例](molecular_dynamics/database/frontier/a1/README.md)已封存 8 道隐藏构象题、4 道对照题和 6 道路径题。[A2 数据与物理标签](molecular_dynamics/database/frontier/a2/README.md)已核验 5,128 条记录，仅 735 个连续片段可使用段内时差。
 
+[C3 事件驱动模拟](molecular_dynamics/database/frontier/c3/README.md)在分段点未知的合成试验中检验出口与等待时间。带记忆且变化较弱时，每入口训练量从 1,536 条增至 6,144 条，新入态可同时报出口和等待时间的次数从 0/24 增至 24/24。真实蛋白仍缺少跨态计时证据。
+
 | 研究方向 | 目前能做什么 | 从哪里开始 |
 |---|---|---|
 | 多环境蛋白质性质 | 整理带工况的实测记录，训练残余活性模型，比较同条件下的变体 | [数据与训练](properties/README.md) · [离线示例](#三步运行) |

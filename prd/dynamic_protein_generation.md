@@ -4,7 +4,7 @@
 
 [方向与优先级](#map) · [静态模型的局限](#limits) · [本项目进展](#progress) · [目标与百倍口径](#goal) · [新模拟框架](#event) · [A 评测与数据](#a) · [B 跨态搜索](#b) · [C 数学与物理](#c) · [D 生成与学习](#d) · [E 计算与存储](#e) · [如何并行](#start) · [复算与来源](#refs)
 
-> 本分支提供 A1、A2 的公开交付和复算输入。盲测密钥、实验明细和 B2 整合表保留在本机。总计划同时保留其他方向的进度，尚未随分支发布的文件列在[工作区资料清单](#workspace-paths)。
+> 本分支提供 A1、A2、C3 的公开交付和复算输入。C3 的合成数组可按[恢复说明](../molecular_dynamics/database/frontier/c3/README.md#restore)在本地生成并校验。盲测密钥、实验明细和 B2 整合表保留在本机。总计划同时保留其他方向的进度，尚未随分支发布的文件列在[工作区资料清单](#workspace-paths)。
 
 <a id="map"></a>
 ## 1　哪些方向可以分开探索
@@ -25,7 +25,7 @@
 | [B4 已知端点的路径](#b4) | 验证 A 与 B 间通道 | 筛出可能的过渡区域 | P1 · 路径采样 · 2 周 |
 | [C1 平衡权重校正](#c1) | 从偏置候选恢复状态占比 | 识别缺失的状态支持 | P1 · 统计计算 · 2 周 |
 | [C2 带权分支与通量](#c2) | 以更低成本估计首达时间 | 给出通量区间或界限 | P0 · 动力学采样 · 2 周 |
-| [C3 事件驱动模拟](#c3) · 合成验收完成（工作区文件） | 联合生成下一状态和等待时间 | 仅学习下一状态 | P0 · 随机过程 · 2 周 |
+| [C3 事件驱动模拟](#c3) · [逐次盲测与计时范围](../molecular_dynamics/database/frontier/c3/README.md) | 联合生成下一状态和等待时间 | 仅学习下一状态 | P0 · 随机过程 · 2 周 |
 | [C4 直接求解动力学量](#c4) · 合成验收与补样复核完成（工作区文件） | 跳过长轨迹求到达概率和时间 | 提供重要的采样位置 | P1 · 数值数学 · 2 周 |
 | [C5 溶剂与环境隐变量](#c5) | 找到决定跃迁的缺失自由度 | 界定廉价近似的适用范围 | P1 · 分子物理 · 3 周 |
 | [D1 条件构象生成](#d1) · 首轮完成，暂停扩库（工作区文件） | 让新增数据改善未见体系生成 | 先学静态集合和不确定性 | P0 · 生成模型 · 2 周 |
@@ -287,7 +287,11 @@ $$
 <a id="c3"></a>
 ### C3　实现可拒绝预测的事件驱动模拟器
 
-**2026-12-29，C3 v1 已完成合成验收。** 三组各 24 次独立重复（工作区文件）中，双阱用指数等待、普通三阱用分段等待、带记忆三阱加入口历史，分别通过全部适用检查。带记忆三阱中，保留历史使最差出口总变差的单侧 95% 同时上界从 0.359 降至 0.041。双阱速率故意加倍时只报出口。交接检查（工作区文件）中，B1 原定的 25 个条件均未确认分态，B3 首批 r01 的 297 条候选复验均无有效时间标签。kernel.json（工作区文件） · 留出等待曲线（工作区文件） · 逐项区间（工作区文件） · 过程、失败与复算（工作区文件）
+**2026-12-29，C3 v3 完成逐次盲测，计时仍限合成过程。** [主试验](../molecular_dynamics/database/frontier/c3/README.md)隐藏分段点和是否需要入口历史。普通三阱每入口 384 条时，两种变化强度各 24 次均通过。带记忆弱变化组的出口与等待关联失准，在[新抽的 24 对复验](../molecular_dynamics/database/frontier/c3/v3/DOSE.md)中，把每入口记录从 1,536 增至 6,144 条，相关系数误差上界从 0.1584 降至 0.0604，新入态获准计时从 0 次增至 24 次。已停留 8 个合成单位时，仅 506/576 个组合允许续推。样本量结论限本试验。[主试验参数](../molecular_dynamics/database/frontier/c3/v3/results/2026-12-29/c3-003/kernel.json) · [留出等待曲线](../molecular_dynamics/database/frontier/c3/v3/results/2026-12-29/c3-003/test/survival.csv) · [配对复验区间](../molecular_dynamics/database/frontier/c3/v3/results/2026-12-29/dose-003/test/scores.csv) · [拒答、通量和交接记录](../molecular_dynamics/database/frontier/c3/v3/RECORD.md)
+
+**2026-12-29，C3 v2 在隐藏分段点后通过了六组窗内合成检验。** [每组 24 次独立重复](../molecular_dynamics/database/frontier/c3/V2.md)，自动分段对下一状态、等待曲线和两者联合概率的误差，单侧 95% 同时上界最高分别为 4.30、4.97 和 5.38 个百分点，均在预设上限内。固定在时间 2 的对照没有一组能同时报出口和时间。两组双阱的训练记录完全相同，其中一组在观察窗外改变速率，长时留出检验失败，只报出口。上游交接的 26 个条件和 676 次提名均未提供可用的蛋白计时证据。[发布参数 kernel.json](../molecular_dynamics/database/frontier/c3/v2/results/2026-12-29/c3-002/kernel.json) · [留出等待曲线](../molecular_dynamics/database/frontier/c3/v2/results/2026-12-29/c3-002/survival.csv) · [逐项区间](../molecular_dynamics/database/frontier/c3/v2/results/2026-12-29/c3-002/scores.csv) · [研究记录与复算](../molecular_dynamics/database/frontier/c3/v2/RECORD.md)
+
+**2026-12-29，C3 v1 已完成合成验收。** [三组各 24 次独立重复](../molecular_dynamics/database/frontier/c3/V1.md)中，双阱用指数等待、普通三阱用分段等待、带记忆三阱加入口历史，分别通过全部适用检查。带记忆三阱中，保留历史使最差出口总变差的单侧 95% 同时上界从 0.359 降至 0.041。双阱速率故意加倍时只报出口。[交接检查](../molecular_dynamics/database/frontier/c3/v1/RECORD.md#handoff)中，B1 原定的 25 个条件均未确认分态，B3 首批 r01 的 297 条候选复验均无有效时间标签。[kernel.json](../molecular_dynamics/database/frontier/c3/v1/results/2026-12-29/c3-001/kernel.json) · [留出等待曲线](../molecular_dynamics/database/frontier/c3/v1/results/2026-12-29/c3-001/survival.csv) · [逐项区间](../molecular_dynamics/database/frontier/c3/v1/results/2026-12-29/c3-001/scores.csv) · [过程、失败与复算](../molecular_dynamics/database/frontier/c3/v1/RECORD.md)
 
 将[第 5 节](#event)落为三个依次加复杂度的模型。先做指数等待的连续时间马尔可夫链，再做非指数等待的半马尔可夫模型，最后加入入口方向、前一状态和局部水占位。比较同一初态下下一状态、等待时间及其相关性。对观察截止仍未退出、已知入态时刻的样本，用生存概率贡献似然，首段入态时刻不明的记录另作截断分析。
 
@@ -493,11 +497,6 @@ SELECT status, count(*) FROM v11_md_observations GROUP BY status;
 - `../molecular_dynamics/database/frontier/b3/v1/RECORD.md`
 - `../molecular_dynamics/database/frontier/b3/v1/results/2026-12-29/combined/costs.csv`
 - `../molecular_dynamics/database/frontier/b3/v1/results/2026-12-29/combined/discoveries.csv`
-- `../molecular_dynamics/database/frontier/c3/README.md`
-- `../molecular_dynamics/database/frontier/c3/v1/RECORD.md`
-- `../molecular_dynamics/database/frontier/c3/v1/results/2026-12-29/c3-001/kernel.json`
-- `../molecular_dynamics/database/frontier/c3/v1/results/2026-12-29/c3-001/scores.csv`
-- `../molecular_dynamics/database/frontier/c3/v1/results/2026-12-29/c3-001/survival.csv`
 - `../molecular_dynamics/database/frontier/c4/METHODS.md`
 - `../molecular_dynamics/database/frontier/c4/README.md`
 - `../molecular_dynamics/database/frontier/c4/v1/results/2026-12-29/C4-001/operator.npz`
