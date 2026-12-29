@@ -18,6 +18,8 @@ Muscle 研究环境变化如何影响蛋白质功能、评分能否改善设计�
 
 [D1 条件构象生成](molecular_dynamics/database/frontier/d1/README.md)已完成外部留出与独立盲测。新接触误差上升，暂停扩库。[总计划](prd/dynamic_protein_generation.md#d1) · [分工表](prd/dynamic_protein_tracks.csv)
 
+[E1 GPU 单步与短任务](molecular_dynamics/database/frontier/e1/README.md)已完成两轮。五域并行复现 20 对轨迹，含核验节时 24.87%，仅 2/10 批合格。Villin 两对 1 ns 合计节时 10.88%，漂移和集合误差未过关，保留 V16。
+
 | 研究方向 | 目前能做什么 | 从哪里开始 |
 |---|---|---|
 | 多环境蛋白质性质 | 整理带工况的实测记录，训练残余活性模型，比较同条件下的变体 | [数据与训练](properties/README.md) · [离线示例](#三步运行) |

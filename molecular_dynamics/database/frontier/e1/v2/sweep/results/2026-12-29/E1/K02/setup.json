@@ -1,0 +1,290 @@
+{
+  "sources": {
+    "database/frontier/e1/v2/sweep/build.sh": "b3c6fa9b304f1c1e32edc6bfb5feaa4a6f018d9d2d11ad0f8eb0d58e5bdccb6c",
+    "database/frontier/e1/v2/sweep/run.py": "3a650243e816181206074c6202deafceb01c3152fbebe5a911fd3dab075527e3",
+    "database/frontier/e1/v2/sweep/report.py": "0ea1021be36a01da2b4c8160f14135fa6048e6ad699e97e113c5adbdfedc3f9b",
+    "database/frontier/e1/v1/campaign.py": "57d70185e1d5b18b7a9e442af7ef774074f7b167f3bf27a2b4a4f945d8215027",
+    "database/frontier/e1/v1/thermal.m": "ccb61b78f8fc20eef7d59f26ecda6f68f658b67de9ae4431a4df5f110f66a0e1",
+    "data/v1/warm.gro": "adc88c4f2ca5e75d928d5fb52eb3cc87b8aa79c4dd6f849b1fde6b1768bb3b20",
+    "data/v1/topol.top": "c2f13b03ad40650626dd1a6feb3063c07e1f26ee4d26720d5e39673ea3092c2d",
+    "data/v1/topol_Protein.itp": "6d39fec61fb289f4fd4c1d75776b338cefcda06ddfa69f80c8e2c1559f8aff48",
+    "data/v1/topol_Other2.itp": "492f457931019b051b4edf6a33d100474166a9d73fb0ec604fa6e0f66f15228c",
+    "gpu/diagnosis/results/v16/held.npz": "ada77d13fbf0068b2b9246a7403242cfcb6f2c83e5fbafd5d353a1b8f4a647e9",
+    "gpu/diagnosis/results/v16/truth.npz": "74a80681fc8976d59f20fd564800528f2054109f1fd6ba1b4e381a820cd6a849",
+    "gpu/diagnosis/results/v13/reference.npz": "f84bf4d881ca14a9a1bf7b9a93de4bfc63f842ba6ec90dae1d617b02ceba2834",
+    "gpu/results/v1/ns_stock_202.frames.npz": "991a2c8e5e74210ca9682d8f162e2d99c38d359be73e0125b65d87be811a4170"
+  },
+  "plugins": {
+    "q90/libOpenMMOpenCL.dylib": "6d1d94a147f95f83eed741d623bdec60022830925e2b79bcc61f43578219cb05",
+    "tileplugin/libOpenMMOpenCL.dylib": "f3b2806354f4c10cf565cd133d4b5a2ee0986912b5fe3c6361b168212875f10e",
+    "z24_r675/libOpenMMOpenCL.dylib": "6449b5b99bc7a8682ab56705c968454dbeb72d37d864654b18be0d88a7ad7a9f",
+    "z24_r700/libOpenMMOpenCL.dylib": "1594d68e770706f3a8a522156338776fe19aa35011b9aea86b12b5cc1062b77b",
+    "z26_r675/libOpenMMOpenCL.dylib": "61ad53fb22318329f5616507d0343e20bbf99f6349df6df611a116473f0b5c23",
+    "z26_r700/libOpenMMOpenCL.dylib": "cec450bf49940c22525308c430b6ddeccfe4ec7076a31694d7546d32e227e226",
+    "z24_r675/green.bin": "e939a93a7b36505d75066a16f1dc7e71c44b9a0ee2d891ac671a4f184d2027e9",
+    "z24_r700/green.bin": "fb73be42a962dba92a3fbdaf77e0ab527267d5392d9e390534224e94b3c33a13",
+    "z26_r675/green.bin": "248ad6836b8ac1a1ffbde684d2f1e40f0c4675b074581c99e5ec4bc99c568e98",
+    "z26_r700/green.bin": "75201dab8db6a8c765082e38df8ce1c29e65b8c72761a1b864b58cb181c61f5a",
+    "z24_r675/testg/TestMesh.cpp": "94141a8e5afbe72d8ac256a6970eb4f0438e49c3f99e6574f405df6df333506d",
+    "z24_r700/testg/TestMesh.cpp": "0916e5eb427e3341028ba49e395bab77a8f4eaea7c192eaecfe14f3d1b618787",
+    "z26_r675/testg/TestMesh.cpp": "33ba17846c7d3ee82b1cba8384ba0204e0c60c86e601937e4f853bcb6f703360",
+    "z26_r700/testg/TestMesh.cpp": "fe9d06bcbcdace4bf38fe4a2d86eac23e5ad209536543db4799f688a155e268c",
+    "z24_r675/rect/List.cpp": "236c6d6adb030e5e8b7d16b53f4156a49e712dc6284974143c089903eca9d332",
+    "z24_r700/rect/List.cpp": "1ff68db23baab577a24f27c97c2eebae7c373c16b13442c28cf0d73fccf949e1",
+    "z26_r675/rect/List.cpp": "236c6d6adb030e5e8b7d16b53f4156a49e712dc6284974143c089903eca9d332",
+    "z26_r700/rect/List.cpp": "1ff68db23baab577a24f27c97c2eebae7c373c16b13442c28cf0d73fccf949e1"
+  },
+  "openmm": "b399af4725573963b46d6c1083fdcf7a37615857",
+  "arms": {
+    "stock": {
+      "plugin": null,
+      "grid": [
+        42,
+        40,
+        36
+      ],
+      "cutoff_nm": 1.0,
+      "bounds": "native",
+      "bits": null
+    },
+    "v16": {
+      "plugin": "tileplugin",
+      "grid": [
+        42,
+        40,
+        36
+      ],
+      "cutoff_nm": 1.0,
+      "bounds": "motion",
+      "bits": 32
+    },
+    "q90": {
+      "plugin": "q90",
+      "grid": [
+        54,
+        50,
+        45
+      ],
+      "cutoff_nm": 0.9,
+      "bounds": "normal",
+      "bits": null
+    },
+    "z24_r675_normal_p28": {
+      "plugin": "z24_r675",
+      "grid": [
+        32,
+        30,
+        24
+      ],
+      "cutoff_nm": 0.675,
+      "bounds": "normal",
+      "bits": 28
+    },
+    "z24_r675_normal_p32": {
+      "plugin": "z24_r675",
+      "grid": [
+        32,
+        30,
+        24
+      ],
+      "cutoff_nm": 0.675,
+      "bounds": "normal",
+      "bits": 32
+    },
+    "z24_r675_mid_p28": {
+      "plugin": "z24_r675",
+      "grid": [
+        32,
+        30,
+        24
+      ],
+      "cutoff_nm": 0.675,
+      "bounds": "mid",
+      "bits": 28
+    },
+    "z24_r675_mid_p32": {
+      "plugin": "z24_r675",
+      "grid": [
+        32,
+        30,
+        24
+      ],
+      "cutoff_nm": 0.675,
+      "bounds": "mid",
+      "bits": 32
+    },
+    "z24_r700_normal_p28": {
+      "plugin": "z24_r700",
+      "grid": [
+        32,
+        30,
+        24
+      ],
+      "cutoff_nm": 0.7,
+      "bounds": "normal",
+      "bits": 28
+    },
+    "z24_r700_normal_p32": {
+      "plugin": "z24_r700",
+      "grid": [
+        32,
+        30,
+        24
+      ],
+      "cutoff_nm": 0.7,
+      "bounds": "normal",
+      "bits": 32
+    },
+    "z24_r700_mid_p28": {
+      "plugin": "z24_r700",
+      "grid": [
+        32,
+        30,
+        24
+      ],
+      "cutoff_nm": 0.7,
+      "bounds": "mid",
+      "bits": 28
+    },
+    "z24_r700_mid_p32": {
+      "plugin": "z24_r700",
+      "grid": [
+        32,
+        30,
+        24
+      ],
+      "cutoff_nm": 0.7,
+      "bounds": "mid",
+      "bits": 32
+    },
+    "z26_r675_normal_p28": {
+      "plugin": "z26_r675",
+      "grid": [
+        32,
+        30,
+        26
+      ],
+      "cutoff_nm": 0.675,
+      "bounds": "normal",
+      "bits": 28
+    },
+    "z26_r675_normal_p32": {
+      "plugin": "z26_r675",
+      "grid": [
+        32,
+        30,
+        26
+      ],
+      "cutoff_nm": 0.675,
+      "bounds": "normal",
+      "bits": 32
+    },
+    "z26_r675_mid_p28": {
+      "plugin": "z26_r675",
+      "grid": [
+        32,
+        30,
+        26
+      ],
+      "cutoff_nm": 0.675,
+      "bounds": "mid",
+      "bits": 28
+    },
+    "z26_r675_mid_p32": {
+      "plugin": "z26_r675",
+      "grid": [
+        32,
+        30,
+        26
+      ],
+      "cutoff_nm": 0.675,
+      "bounds": "mid",
+      "bits": 32
+    },
+    "z26_r700_normal_p28": {
+      "plugin": "z26_r700",
+      "grid": [
+        32,
+        30,
+        26
+      ],
+      "cutoff_nm": 0.7,
+      "bounds": "normal",
+      "bits": 28
+    },
+    "z26_r700_normal_p32": {
+      "plugin": "z26_r700",
+      "grid": [
+        32,
+        30,
+        26
+      ],
+      "cutoff_nm": 0.7,
+      "bounds": "normal",
+      "bits": 32
+    },
+    "z26_r700_mid_p28": {
+      "plugin": "z26_r700",
+      "grid": [
+        32,
+        30,
+        26
+      ],
+      "cutoff_nm": 0.7,
+      "bounds": "mid",
+      "bits": 28
+    },
+    "z26_r700_mid_p32": {
+      "plugin": "z26_r700",
+      "grid": [
+        32,
+        30,
+        26
+      ],
+      "cutoff_nm": 0.7,
+      "bounds": "mid",
+      "bits": 32
+    }
+  },
+  "steps": 500,
+  "stride": 250,
+  "seeds": {
+    "tune": [
+      53101,
+      53102,
+      53103,
+      53104
+    ],
+    "confirm": [
+      53201,
+      53202,
+      53203,
+      53204
+    ]
+  },
+  "fixed": {
+    "WG": "128",
+    "NARROW": "1",
+    "EW": "fp7",
+    "SKIN": "0.14",
+    "CENTER": "1",
+    "MOTION": "1",
+    "LOCAL_RANK": "1",
+    "MD_TORQUE": "1",
+    "MD_REG": "1",
+    "MD_JOIN": "1",
+    "MD_BOND": "1",
+    "MD_CARRY": "1",
+    "MD_CM": "100",
+    "MD_SYNC": "1",
+    "MD_POLISH_TIGHT": "1",
+    "V13_ORDER": "split"
+  },
+  "v16": {
+    "V14_ORDER": "5",
+    "V14_FAST": "1",
+    "V14_PERIOD": "32",
+    "V16_LAYOUT": "2,7,8,9,0,256"
+  },
+  "python": "3.13.5"
+}

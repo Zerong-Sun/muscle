@@ -1,0 +1,23 @@
+{
+  "baseline":"580104599aa8e9dab5eff0d6cbed1e3cd60f75ac",
+  "time_zone":"Asia/Shanghai",
+  "X01":{"rerun":"v1/extended.py","sole_change":"no competing GPU jobs"},
+  "F01":{"input":"v1/inputs","steps_max":30,"tolerance":50.0,"operation":"minimize once per domain before any heating"},
+  "R01":{"seed":40101,"replicas":4,"production_steps":5000,"stride":100,"arms":["reference"],"blocks":1},
+  "X02":{"seed":41101,"replicas":2,"production_steps":200,"stride":40,"arms":["cold","topology","mixed","bucket","async","gpu","parallel"],"blocks":2},
+  "X03":{"seed":42101,"replicas":2,"production_steps":5000,"stride":100,"arms":["cold","topology","async"],"blocks":2},
+  "X04":{"seed":43101,"replicas":3,"production_steps":250,"stride":50,"arms":["cold","rebuild","resident"],"blocks":2,"engines":["stock","v16","loop"]},
+  "buckets_max_atoms":[750,800],
+  "control_mix":[[0,2,4],[1,3]],
+  "max_parallel":2,
+  "X02_role":"engineering screen only, frozen X03 independent of outcome",
+  "X03_unit":"per domain and block, equal mass for both trajectories, excludes initial frames",
+  "primary":"historical two-reference gate unchanged. Also report independent four-reference gate under matched protocol. No substitution.",
+  "quality":"all four v1.metrics.PRIMARY errors <= corresponding reference mutual error + 1e-12",
+  "cost":"include all failed labels. Production cost divided by passing domain-blocks only if nonzero. Full-pack qualification requires every domain-block passing. Include actual shared preparation once per arm.",
+  "isolation":"initial and warm coordinates, velocities and force hashes plus all saved coordinates match cold. Check behavior at each slot. Disclose energy differences separately.",
+  "thermostat":"320 K. Describe mean, SD, early/late means and empirical vs canonical kinetic variance. No independent frame inference.",
+  "intervals":{"draws":20000,"seed":29261,"unit":"resample domains and then paired blocks, not frames. No independent family replication assumed.","noninferiority":"zero margin. One-sided Bonferroni simultaneous 95% upper bounds for four paired errors and two scheduling alternatives."},
+  "adoption":"require 100% isolation, qualification, simultaneous noninferiority, robust complete cost saving against faster eligible control, separate physical validation. No reliable gain means retain V16.",
+  "long":{"solver":"loop","dt_fs":2,"seeds":[101,202],"length_ps":1000,"stride_ps":0.5,"max_constraint_nm":0.00001,"control":"v16 same saved initial states. Compare signed and absolute slopes. No timing inference."}
+}

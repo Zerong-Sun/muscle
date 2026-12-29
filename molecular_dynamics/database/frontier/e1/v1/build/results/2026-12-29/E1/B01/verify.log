@@ -1,0 +1,54 @@
+2026-12-29T22:14:16+0800
+base 36ae852f164afec9d1c0d54aa8d03f21d1ec8626
+Python 3.13.5 OpenMM 8.6.1 b399af4725573963b46d6c1083fdcf7a37615857 NumPy 2.5.5
+Apple clang version 17.0.0 (clang-1700.6.4.2)
+Target: arm64-apple-darwin25.5.0
+build from pinned OpenMM source tarball, 1 compiler job, no GPU simulation
+aef000d5c8b052f812c8a93e948ff8c115c88c5f6cf888934de46e7aa9110ae4  build.sh
+v17/generate17.py: OK
+gpu/generate.py: OK
+gpu/mix.cl: OK
+gpu/near/near.py: OK
+gpu/gather2/generate.py: OK
+gpu/si4/si4.cl: OK
+mesh/model.py: OK
+mesh/rect.inc: OK
+mesh/replay.cpp: OK
+mesh/sites.json: OK
+mesh/upstream/LICENSE: OK
+mesh/upstream/bcc_ortho.cpp: OK
+mesh/upstream/log.cpp: OK
+mesh/upstream/log.hpp: OK
+mesh/upstream/prolate.cpp: OK
+mesh/upstream/prolate.hpp: OK
+omm.tar.gz: OK
+gen/Deposit.cpp: OK
+gen/Gather.cpp: OK
+gen/ScaledInt.cpp: OK
+gen/ScaledCLInt.cpp: OK
+gen/ScaledContext.cpp: OK
+gen/ScaledNB.cpp: OK
+rect/List.cpp: OK
+rect/Mesh.cpp: OK
+rect/green.bin: OK
+testg/TestMesh.cpp: OK
+f3b2806354f4c10cf565cd133d4b5a2ee0986912b5fe3c6361b168212875f10e  tileplugin/libOpenMMOpenCL.dylib
+9bbe5bccbf0984032a97717d79ce94bda5de7a3f7ae4d1bdcfe58f30d4e43222  testg/libOpenMMOpenCL.dylib
+compare rebuilt files against measured inputs
+tileplugin/libOpenMMOpenCL.dylib: OK
+testg/libOpenMMOpenCL.dylib: OK
+tileplugin/libOpenMMOpenCL.dylib identical
+testg/libOpenMMOpenCL.dylib identical
+rect/green.bin identical
+regenerate sources in isolated baseline tree + E1 build inputs
+gen/Deposit.cpp: OK
+gen/Gather.cpp: OK
+gen/ScaledInt.cpp: OK
+gen/ScaledCLInt.cpp: OK
+gen/ScaledContext.cpp: OK
+gen/ScaledNB.cpp: OK
+rect/List.cpp: OK
+rect/Mesh.cpp: OK
+rect/green.bin: OK
+testg/TestMesh.cpp: OK
+gen/ identical

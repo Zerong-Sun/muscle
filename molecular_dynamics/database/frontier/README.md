@@ -15,3 +15,5 @@
 [C4 直接求解与定向补样](c4/README.md)已完成合成验证。[C5 环境对照与独立复验](c5/README.md)显示，水构型会影响 Villin 在 0.2 ps 内的局部越界概率。两项研究均未确认真实状态的首达时间。
 
 [总计划](../../../prd/dynamic_protein_generation.md#d1) · [A1 公开评测要求](a1/README.md) · [A2 标签定义](a2/v1/records.py) · [原始评价函数](internal/assess.py)
+
+[E1 GPU 单步与短任务](e1/README.md)复核短任务和长轨迹，连续运行保留 V16。

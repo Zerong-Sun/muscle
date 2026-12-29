@@ -1,0 +1,21 @@
+{
+  "started": "2026-12-29T23:19:25.153+08:00",
+  "seed": 101,
+  "steps": 250,
+  "stride": 50,
+  "dt_fs": 2,
+  "sources": {
+    "database/frontier/e1/v2/sync/probe.c": "61742452ca2a337f9fedc22d0e327911e094748234257f0e8a8cf7527e1f49c8",
+    "database/frontier/e1/v2/sync/run.py": "5f665dd87f665cdbd6d06d0b05e27e9df3a8e4d47fbc086dbc9768afb718bed5",
+    "database/frontier/e1/v1/campaign.py": "57d70185e1d5b18b7a9e442af7ef774074f7b167f3bf27a2b4a4f945d8215027",
+    "database/frontier/e1/v1/worker.py": "61a9a15202d79e8ad6bb3eb2c828de42e7674c7d36f491ae815652795e271b38",
+    "gpu/src/run.py": "d24ccd1859dc8367b1f5019a65648bb2551ad0b1c7b8b4893e8735b05f66cf80",
+    "gpu/diagnosis/results/v2/initial_101.npz": "2a679d625987227b7c5fe3fe37a5af190caf21bfedf4993b1e417c29d99bf44d"
+  },
+  "plugins": {
+    "tileplugin/libOpenMMOpenCL.dylib": "f3b2806354f4c10cf565cd133d4b5a2ee0986912b5fe3c6361b168212875f10e",
+    "testg/libOpenMMOpenCL.dylib": "9bbe5bccbf0984032a97717d79ce94bda5de7a3f7ae4d1bdcfe58f30d4e43222",
+    "rect/green.bin": "fb73be42a962dba92a3fbdaf77e0ab527267d5392d9e390534224e94b3c33a13"
+  },
+  "probe_sha256": "2b21575fbaf4432a736384b3e04e2700ab4584f647286290455e4c214e35c872"
+}

@@ -14,6 +14,8 @@
 
 [D1 条件构象生成](frontier/d1/README.md)已完成独立留出与盲测。新接触误差升高，暂停扩库。[新增预算收益](frontier/d1/v2/transfer/README.md#budget)
 
+[E1 GPU 单步与短任务](frontier/e1/README.md)已完成两轮。五域并行复现 20 对轨迹，含核验节时 24.87%，仅 2/10 批合格。Villin 两对 1 ns 合计节时 10.88%，漂移和集合误差未过关，保留 V16。
+
 本次对[既有 GPU 数据](../gpu/diagnosis/PRECISION.md)重新分析，并在 OpenMM Reference 上用九帧归档坐标做了静电与坐标量化试验。关键发现是同一套粒子网格 Ewald（PME）参数会掩盖共同误差，低精度坐标还可能让力标签失配。另在 M2 Pro 上新增 36 次正式 GPU 短测和 3 次预热，未新增长轨迹。下文的外部倍数均为原作者报告，不能移作本项目收益。
 
 [1 已证实的优势](#evidence) · [2 同行对标](#frontier) · [3 数学与实测](#math) · [4 数据质量](#labels) · [5 建库与成本](#scale) · [6 实验顺序](#plan) · [7 复核与来源](#sources)
