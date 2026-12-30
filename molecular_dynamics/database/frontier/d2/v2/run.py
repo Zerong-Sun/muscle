@@ -161,6 +161,16 @@ def predict(out):
             )
     write(out / "marginal.csv", cost)
     assert len(rounds) == 4 * len(original)
+    keys = {(r["method"], r["run"], int(r["round"])): r for r in rounds}
+    assert len(keys) == len(rounds)
+    for r in original:
+        run = "_".join(r[f] for f in ["case", "seed", "arm"])
+        g = [keys[r["method"], run, i] for i in range(1, 5)]
+        assert all(int(row["steps"]) == 1280 * i for i, row in enumerate(g, 1))
+        assert all(
+            abs(float(g[-1][k]) - float(r[k])) < 1e-8 for k in ["cpu_s", "wall_s"]
+        )
+        assert sum(float(row["verify_s"]) for row in g) <= float(r["cpu_s"])
     log, forecasts, dev = [], [], []
     for level in [0, 1]:
         rng = np.random.default_rng(3000 + level)

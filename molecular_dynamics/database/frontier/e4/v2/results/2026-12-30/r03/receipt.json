@@ -1,0 +1,16 @@
+{
+  "cpu_s": 0.278673,
+  "files": {
+    "evidence.zip": "a52a9a97647c759a5080ef0c3e2b12c40597b9bb03d198c2a3b86545dcd8babb",
+    "freeze.json": "5ae511f3b881b4369e3218f9b0e87c02fd6d28bad91ed122a5b11ce4d14f482a",
+    "limits.csv": "3d8c9db462405e7e40152128e3c2a0d0bf21470d1fb907f8bd068bc616f6c38a",
+    "roundtrip.csv": "07abefcf3c0e75d8bb64a7b3617f68d312fabcd908627c5eeadedf45d15cb6da",
+    "storage.csv": "16fa5cce6e3427a0389e6bf0bef18944f0a6264b0887e57225aafa657c7076f8",
+    "summary.csv": "d671ee0004132ec2dae97ce86c34ac2a86e8dbe501be72e9681ce063c9b6d709"
+  },
+  "inputs": {
+    "molecular_dynamics/database/frontier/internal/results/conformations.npz": "d81dcdaf140ee65a32d0f769b4fee34e76a272971a47e36386075d72f6e052e7",
+    "molecular_dynamics/database/frontier/sampling/observations.npz": "48bffe2f6045435698ff583063b9321c6068a9b3eaa689be23902300c8db047b"
+  },
+  "wall_s": 0.2828189160209149
+}

@@ -51,7 +51,7 @@ def shards(b, c):
         [1, 4, 3],
         default=2,
     )
-    blocks = np.zeros((5, 5, 20, 5, 30, 2))
+    blocks = np.zeros((5, 5, 20, 5, 30, 3))
     for index in np.ndindex(5, 5, 20):
         for arm in range(5):
             active = category[index] != arm
@@ -60,6 +60,9 @@ def shards(b, c):
             )
             blocks[index + (arm, slice(None), 1)] = 10 * np.bincount(
                 b[active], minlength=30
+            )
+            blocks[index + (arm, slice(None), 2)] = np.bincount(
+                b[active], flips[index][active], minlength=30
             )
     return blocks
 
@@ -81,12 +84,16 @@ def predict(out):
                     domains[:nd], temperatures[:nt], replicas[:nr], np.arange(nf // 10)
                 )
             ].sum((0, 2, 3))
-            hist = np.zeros((5, 5, 30, 2))
+            hist = np.zeros((5, 5, 30, 3))
             hist[:, temperatures[:nt]] = tensor.transpose(1, 0, 2, 3)
             # Fixed shrinkage towards the pooled contact estimate when a temperature has few windows.
             avg = hist.sum(1)
             prior = (avg[:, :, 0] + 1) / (avg[:, :, 1] + 2)
             prob = (hist[..., 0] + 200 * prior[:, None]) / (hist[..., 1] + 200)
+            event_prior = (avg[:, :, 2] + 1) / (0.9 * avg[:, :, 1] + 2)
+            event_rate = (hist[..., 2] + 200 * event_prior[:, None]) / (
+                0.9 * hist[..., 1] + 200
+            )
             key = dict(
                 seed=seed,
                 domains=nd,
@@ -111,6 +118,8 @@ def predict(out):
                         **key,
                         arm=arm,
                         support=int(avg[idx, :, 1].sum()),
+                        observed_flips=int(avg[idx, :, 2].sum()),
+                        flips_per_step=" ".join(map(str, event_rate[idx].ravel())),
                         p=" ".join(map(str, prob[idx].ravel())),
                     )
                 )
@@ -124,6 +133,10 @@ def score(out):
     prob = np.array([np.fromstring(r["p"], sep=" ") for r in models]).reshape(
         len(models), 5, 30
     )
+    predicted_flips = np.array(
+        [np.fromstring(r["flips_per_step"], sep=" ") for r in models]
+    ).reshape(len(models), 5, 30)
+    extra = []
     ref = np.load(REF)
     inputs = sorted(EXTERNAL.glob("*.npz"))
     details = []
@@ -132,6 +145,24 @@ def score(out):
         b, c = test(path, ref)
         y = c.mean(2)
         pred = prob[:, :, b]
+        # Only within-window intervals count. No transitions across disjoint windows or replicas.
+        events = (
+            np.count_nonzero(np.diff(c.reshape(5, 5, 40, 10, -1), axis=3), axis=(2, 3))
+            / 360.0
+        )
+        for rep in range(5):
+            per_model = abs(predicted_flips[:, :, b] - events[:, rep]).mean((1, 2))
+            for idx, arm in enumerate(ARMS):
+                v = per_model.reshape(SEEDS, len(CONFIG), 5)[:, -1, idx]
+                extra.append(
+                    dict(
+                        domain=path.stem,
+                        replica=rep,
+                        arm=arm,
+                        frames=6400,
+                        flip_mae=v.mean(),
+                    )
+                )
         near = b >= 15
         assert near.any()
         refvalues = []
@@ -166,6 +197,7 @@ def score(out):
                     },
                 )
             )
+    write(out / "flips.csv", extra)
     write(out / "ablation.csv", details)
     # Full pairing across training permutations, whole domains and complete held-out replicas.
     loss = np.array(losses).reshape(4, 5, SEEDS, len(CONFIG), 5, 3)

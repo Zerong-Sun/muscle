@@ -47,6 +47,7 @@ def replay(mod, out):
                         "decode_s",
                         "elapsed_s",
                         "fit_s",
+                        "shared_prepare_s",
                         "runtime_s",
                     } and not k.startswith("timing_"):
                         assert x[k] == y[k], (p, k, x[k], y[k])
@@ -113,4 +114,4 @@ def run(t, stage, tag):
 
 if __name__ == "__main__":
     for track in TRACKS if sys.argv[1] == "all" else [sys.argv[1]]:
-        run(track, sys.argv[2], sys.argv[3] if len(sys.argv) > 3 else "r01")
+        run(track, sys.argv[2], sys.argv[3] if len(sys.argv) > 3 else "r03")
