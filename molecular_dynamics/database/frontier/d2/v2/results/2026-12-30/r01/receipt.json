@@ -1,0 +1,15 @@
+{
+  "cpu_s": 0.387769,
+  "files": {
+    "allocation.csv": "05c58330cd1e972824bf1d71ea5d85a8fff1f0d6724556a1538dced8c55413c0",
+    "budget.csv": "e3e3329c655b4b50acd4bf73048dd5a0c3d2607deb058a41338243ad2d221fad",
+    "calibration.csv": "c3c40e561d70446010fb2a6c55d17b7441ec1a39a2eb22b01db53267ea2f9c9f",
+    "cases.csv": "7ab14bbcbf3300796071f2074450348cde30d1dafc319da6dbe05aaf11121c0d",
+    "freeze.json": "05bb820ad6c0134bebfecbda613bca1185a751c8fecf19b02891bfde9922107f",
+    "marginal.csv": "2b9165c324a23c0e15282cc9380e4f93af2c7eea455af80809b4e5079659aff3",
+    "predictions.csv": "20038eb622bf47c40ef9de513914fc9ca4c1fb2cfc9d936245b4b74a75f254a0",
+    "shared.csv": "0461ba01ea9fe59acca38a4ebb6101cc4e2b0436346dc3b6c182c888fc894925"
+  },
+  "inputs": {},
+  "wall_s": 0.3880997078958899
+}
