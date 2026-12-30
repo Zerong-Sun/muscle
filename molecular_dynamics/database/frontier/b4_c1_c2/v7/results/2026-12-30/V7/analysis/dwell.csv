@@ -1,0 +1,5 @@
+frames,state,n_events,n_exits,n_observed_exits,n_left,n_right,n_revisits,n_replicas,n_exit_replicas,n_return_replicas,dwell,dwell_low,dwell_high,dwell_valid_fraction,relaxation,relaxation_low,relaxation_high,relaxation_valid_fraction,ratio,ratio_low,ratio_high,ratio_valid_fraction
+1,0,16,14,14,0,2,5,3,3,3,12.0,4.0,65.0,1.0,2.0,1.0,4.0,1.0,6.0,1.0,65.0,1.0
+1,1,23,20,22,2,1,6,3,3,3,8.0,6.0,23.0,1.0,1.0,1.0,2.0,1.0,8.0,3.5,23.0,1.0
+3,0,10,8,8,0,2,3,3,3,3,45.0,40.0,65.0,1.0,1.0,1.0,4.0,1.0,45.0,10.0,65.0,1.0
+3,1,14,11,13,2,1,4,3,3,3,25.0,23.0,32.0,1.0,1.0,1.0,1.0,1.0,25.0,23.0,32.0,1.0

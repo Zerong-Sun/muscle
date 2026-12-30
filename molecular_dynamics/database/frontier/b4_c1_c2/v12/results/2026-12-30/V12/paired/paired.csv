@@ -1,0 +1,9 @@
+path,direction,v9_flip_nodes,v12_flip_nodes,v9_endpoints,v12_endpoints,v9_monotone,v12_monotone,v9_chirality,v12_chirality,v9_accepted,v12_accepted,v9_direct_hits,v12_direct_hits,v9_min_bad_nodes,v9_settled_bad_nodes,v9_end_bad_nodes,v12_min_bad_nodes,v12_settled_bad_nodes,v12_end_bad_nodes
+0,1,1,1,True,True,True,True,False,False,False,False,0,0,1,1,1,0,1,1
+1,1,0,0,True,True,True,True,True,True,True,True,0,0,0,0,0,0,0,0
+2,1,2,1,True,True,False,True,False,False,False,False,0,0,2,2,2,0,1,1
+3,1,0,0,True,True,False,False,True,True,False,False,0,0,0,0,0,0,0,0
+4,-1,0,0,True,True,False,False,True,True,False,False,0,0,0,0,0,0,0,0
+5,-1,0,1,True,True,True,False,True,False,True,False,0,0,0,0,0,0,1,1
+6,-1,2,2,True,True,True,False,False,False,False,False,0,0,2,2,2,0,2,2
+7,-1,0,0,True,True,True,True,True,True,True,True,0,0,0,0,0,0,0,0

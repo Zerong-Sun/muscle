@@ -1,0 +1,54 @@
+{
+  "times": {
+    "generate.py": 0.3057964169420302,
+    "gpu.py": 93.86519120912999,
+    "total": 94.1717321658507,
+    "direct": {
+      "compute_s": 14.351884791627526,
+      "setup_s": 1.2764915416482836,
+      "min_s": 8.651981707429513,
+      "md_s": 4.423357831314206
+    },
+    "interior": {
+      "compute_s": 66.38938687788323,
+      "setup_s": 2.8363425431307405,
+      "min_s": 50.32386779459193,
+      "md_s": 13.229018289363012
+    },
+    "target": {
+      "compute_s": 12.51696733222343,
+      "setup_s": 0.9246921234298497,
+      "min_s": 7.274243167834356,
+      "md_s": 4.317975542275235
+    },
+    "archive_s": 0.19549879035912454,
+    "rebuild_training_features_s": 3.257282458944246,
+    "refit_and_verify_s": 0.011933249887079,
+    "audit_s": 6.355612915940583,
+    "end_to_end_s": 100.52734508179128
+  },
+  "files": {
+    "summary.csv": "e2a350d2650eb6401e4a6ec6c9a199c0b67fa5a1eb0c4d1af71cd839bdf644ce",
+    "nodes.csv": "41c8a5465b036139c365e5a5d6a6ec9ac04b4bff04591b9824ba5ccb0a7c5eaf",
+    "dwell.csv": "981a1eae5c8f94375150358d318905278e48717eaf2e831bbd2d6a208670abdd",
+    "reference.npz": "cd7b23ceef9934ca2057ef9724be92266e2dec8e70a47652dc68f31aa49a0add",
+    "candidates.csv": "4cb7f42ac48f71b66daf4c86274d00a2b7d11ff64e835fc479df4730822fd1e4",
+    "switches.csv": "51f832e7024f133e81835eb03cc05f28876be3c68f3df46243fd9c591812b19a",
+    "nearest.csv": "24f7471aef9db7cf603c0a5dfd6808777aa98e2a945cc382676a4a9f723521f5",
+    "visits.csv": "27edeec20507abbe2bd1cb7dd7b4a5efba565c2ec05d952c2d9069926a43c353"
+  },
+  "scripts": {
+    "score.py": "0c9532b203c0626def246a2f2c0d1555f953f2f45f174a1b092ce11f23063ae5",
+    "evaluate.py": "370ae9e40c0e8161be4199011196ca8566f36bcc5ecb88a83eb6f00b52c3de23",
+    "features.py": "e3e0253d7af91ec2bb78bddad395f7d4d5a79b8974f137de55c0ecef28f57c35",
+    "modes.py": "64fe26c12dbb192baac767da9114b81f60e14cbd8085ecad34e8977d9afb1caa",
+    "visits.py": "438a31ad14eb392ea273db1a31e0683120f0fbfabfaa63f4a27fad226352f6d6"
+  },
+  "mdtraj": "1.11.1.post2",
+  "numpy": "1.24.3",
+  "python": "3.11.5 (main, Sep 11 2023, 08:31:25) [Clang 14.0.6 ]",
+  "h5py": "3.9.0",
+  "speed": null,
+  "kinetic_validity": false,
+  "equilibrium_validity": false
+}

@@ -1,0 +1,17 @@
+{
+  "n": 12,
+  "n_contacts": 27,
+  "ab_nm": 0.7965950821746597,
+  "closed": 0,
+  "first": 0,
+  "stereo_alerts": 0,
+  "raw_hits": 4,
+  "repeat_end": 0,
+  "eligible": 0,
+  "estimate": 0.0,
+  "audit_s": 1.192362958099693,
+  "total_s": 90.87157299905084,
+  "previous_direct_s": 23.3324519591406,
+  "matched_ratio": null,
+  "supports_100x": false
+}

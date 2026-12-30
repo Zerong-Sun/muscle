@@ -1,0 +1,47 @@
+{
+  "times": {
+    "build": 0.5350111660081893,
+    "gpu": 87.74102237517945,
+    "total": 88.27640891703777,
+    "direct": {
+      "compute_s": 12.531859415816143,
+      "setup_s": 1.255252375965938,
+      "min_s": 6.94496366684325,
+      "md_s": 4.3315898748114705
+    },
+    "internal": {
+      "compute_s": 61.794641461689025,
+      "setup_s": 2.7036916308570653,
+      "min_s": 46.28142221062444,
+      "md_s": 12.80935378675349
+    },
+    "target": {
+      "compute_s": 12.823480164632201,
+      "setup_s": 0.9062055840622634,
+      "min_s": 7.597044999012724,
+      "md_s": 4.320172831648961
+    },
+    "archive_s": 0.1894957080949098,
+    "audit_s": 7.944073665887117,
+    "all_s": 96.22048258292489
+  },
+  "summary": {
+    "new_endpoints": 8,
+    "new_monotone": 5,
+    "new_chirality": 5,
+    "accepted": 3,
+    "direct_hits": 0
+  },
+  "mdtraj": "1.11.1.post2",
+  "numpy": "1.24.3",
+  "speed": null,
+  "files": {
+    "features.npz": "28be2798fac049676ce3ddf97c63fb1d4afc41a1406d32f240778fc7eb8969b2",
+    "flips.csv": "fbb4d761b0b0da070e1409eff811ddb60f48f9c3e3a5a367660732879d987cf5",
+    "nearest.csv": "0407767781c3ed754eb7d1da983e53db1c7e74309ce032f2eaa44e1d44879d85",
+    "nodes.csv": "f2765f3b6ca16095047ef5579263d5f3e8e7cf4dd01ad5400db1fecfbb36152b",
+    "orientations.csv": "bd35d4973a3481dcfc8c248f5aa847ac0c7b47cb8cd5a1a7044d517292c447a4",
+    "paths.csv": "e18515c18f659da6d4cdeb89626e34398490b9e3e01339ab9cd55584a43e10be"
+  },
+  "program": "cf71f01a473d36ed4defa3cbe4772768321aa44882aad3d4b232836edb62292b"
+}

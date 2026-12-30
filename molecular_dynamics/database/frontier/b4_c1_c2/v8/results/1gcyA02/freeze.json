@@ -1,0 +1,46 @@
+{
+  "source": {
+    "b2/v1/inputs/1gcyA02.npz": "e2448386a4bab4cc1f9b682754f0678ef8ad635789922a7c3fe842066f3fd899",
+    "internal/data/1gcyA02.pdb": "1a367797c91ec58e90e369c893f43600acffa0ed4eb82de02485b81ac2cd8f2a",
+    "internal/data/1gcyA02.bonds": "fab70eba021291459384d9f9d168a984d747e0f110d53c86b825e34001a0bba0",
+    "internal/system_md.py": "28570d02efbedf0edd1fd24abd673a0e3db10982dc99743693006d72f62159e1",
+    "b4_c1_c2/v8/PROTOCOL.md": "09b25e103299443080cc68eeceace08c82c37efc8ae3760e47cb6bb8e5bdfe36",
+    "b4_c1_c2/v8/trial.py": "68c22d218ca1232039e4d2588417c9b41d5a7ecc4e82b8938c77abbae4dc6140"
+  },
+  "order": [
+    [
+      0,
+      "direct"
+    ],
+    [
+      0,
+      "generate"
+    ],
+    [
+      1,
+      "generate"
+    ],
+    [
+      1,
+      "direct"
+    ],
+    [
+      2,
+      "direct"
+    ],
+    [
+      2,
+      "generate"
+    ],
+    [
+      3,
+      "generate"
+    ],
+    [
+      3,
+      "direct"
+    ]
+  ],
+  "seed": 2026123088,
+  "python": "3.13.5 (main, Jun 11 2025, 15:36:57) [Clang 15.0.0 (clang-1500.1.0.2.5)]"
+}

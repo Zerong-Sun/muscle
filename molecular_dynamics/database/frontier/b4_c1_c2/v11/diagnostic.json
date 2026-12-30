@@ -1,0 +1,64 @@
+{
+  "leave_one_out_closed_open": [
+    [
+      0.07198375209712653,
+      0.5504002022725596
+    ],
+    [
+      0.06286405596535558,
+      0.8692729176571775
+    ],
+    [
+      -0.22043258584984168,
+      0.8750927049772669
+    ]
+  ],
+  "overall_by_omission": [
+    2,
+    4,
+    2
+  ],
+  "by_scale": [
+    {
+      "scale": 0.4,
+      "paired_local": 0,
+      "paired_overall": 0,
+      "paired_excluding_guides": 0,
+      "start_open": 0,
+      "end_open": 0,
+      "initial_mean_K": 332.9816323635209,
+      "terminal_mean_K": 335.90627189956376
+    },
+    {
+      "scale": 0.75,
+      "paired_local": 2,
+      "paired_overall": 0,
+      "paired_excluding_guides": 0,
+      "start_open": 8,
+      "end_open": 6,
+      "initial_mean_K": 334.1500272058604,
+      "terminal_mean_K": 352.40993762883096
+    },
+    {
+      "scale": 1.0,
+      "paired_local": 4,
+      "paired_overall": 1,
+      "paired_excluding_guides": 0,
+      "start_open": 8,
+      "end_open": 8,
+      "initial_mean_K": 337.38697297549504,
+      "terminal_mean_K": 345.9816660141352
+    },
+    {
+      "scale": 1.25,
+      "paired_local": 3,
+      "paired_overall": 3,
+      "paired_excluding_guides": 0,
+      "start_open": 8,
+      "end_open": 8,
+      "initial_mean_K": 329.76086498524376,
+      "terminal_mean_K": 350.5817549682052
+    }
+  ],
+  "diagnostic_s": 0.20212849997915328
+}
