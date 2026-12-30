@@ -1,0 +1,7 @@
+method,stage,n,close_points,pairs,close_pairs,mean_median_nn_nm,mean_principal_fraction,mean_effective_directions,alert,nominees,any_far_pair,any_other_outside,any_both_outside,witness_pairs,unique_seed_starts,close,both_inside,other_outside,both_outside
+base,raw,384,89,12096,72,0.1747348,0.2382507,7.4073943,0,0,0,0,0,0,0,0,0,0,0
+base,selected,48,0,168,0,0.2351575,0.3890464,4.1021745,0,0,0,0,0,0,0,0,0,0,0
+selective,raw,384,0,12096,0,0.2244103,0.1557274,15.5672814,0,0,0,0,0,0,0,0,0,0,0
+selective,selected,48,0,168,0,0.2544789,0.277142,5.9500624,0,0,0,0,0,0,0,0,0,0,0
+adaptive,raw,384,213,12096,594,0.0961576,0.7614479,1.7174886,11,21,2,6,1,33,10,30,21,10,1
+adaptive,selected,48,23,168,13,0.1156826,0.7020351,1.9583644,11,21,2,6,1,33,10,30,21,10,1

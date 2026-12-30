@@ -1,0 +1,13 @@
+B3 synthetic / 2026-12-29 / r01. Local time UTC+8.
+Timing is transcribed from /usr/bin/time -p, in seconds. Single process per command.
+OPENBLAS_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 OMP_NUM_THREADS=1
+22:07:05 start. Prior checks: force finite differences, false-hit fixtures, branch provenance,
+independent launches and force accounting with an unrelated test force. All passed.
+run.py     real 9.75 user 8.12 sys 0.14    Includes imports, search, snapshot compression and freeze.
+22:07:14 freeze. judge.py was invoked only after run.py exited successfully.
+judge.py   real 0.60 user 0.52 sys 0.05    Includes manifest check, replay of selection and intervals.
+verify.py --full   real 9.55 user 8.35 sys 0.23   Separate reproducibility cost.
+OK: 768 runs, 4718592 forces, full replay=True
+No execution failures in the formal run. Misses and rejected reports remain in the frozen data.
+22:08 post-hoc audit.py traced coverage losses without changing selection or scoring.
+Development, post-hoc diagnosis, documentation, and later integrity checks are outside these timings.

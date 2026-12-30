@@ -1,0 +1,17 @@
+673100
+673101
+673102
+673103
+Traceback (most recent call last):
+  File "<stdin>", line 7, in <module>
+  File "<tmp>/search_atomic.py", line 332, in trial
+    frames, v1, energy = m.run(x, v, vs)
+                         ~~~~~^^^^^^^^^^
+  File "<stdin>", line 5, in run
+  File "<tmp>/search_atomic.py", line 150, in run
+    self.it.step(STRIDE)
+    ~~~~~~~~~~~~^^^^^^^^
+  File "<tmp>/env/lib/python3.13/site-packages/openmm/openmm.py", line 16351, in step
+    return _openmm.LangevinMiddleIntegrator_step(self, steps)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+openmm.OpenMMException: Particle coordinate is NaN.  For more information, see https://github.com/openmm/openmm/wiki/Frequently-Asked-Questions#nan

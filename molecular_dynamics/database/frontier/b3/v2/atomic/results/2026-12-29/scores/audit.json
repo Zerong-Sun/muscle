@@ -1,0 +1,18 @@
+{
+  "code": "b9bf4623fa893c1298d1e9762f7d4d50e501b8e50bb39a8715545f8b3f4c338e",
+  "prediction": "c8d6eb0735dd087ca60f5a47e62f945873ad930db01ddffc2a2e976d0adc9155",
+  "extra": "2194dc19aec4dda73ece3faf3e15dec9ef08684c8498291c7b03c6f59ea83053",
+  "returns": "80704f74a68fe55cd2696f302605384bfda0f2d0c149b4ced8657d61c2782380",
+  "seal": "ddb854824c47df0f03b59dce58b68e40d58ae53c328553acf55c7eac9aa0e68c",
+  "wall_s": 0.47394562512636185,
+  "cpu_s": 0.441798,
+  "tables": {
+    "budget.csv": "7deecc2c09a5d4f5316726ac1f1736cd775d46bdb76743394848f1f39e4fbde9",
+    "discoveries.csv": "93e8adb17f3e4638059c96766ff80d9b4ab32c58395d4ef59973a0e2dd64ed89",
+    "handoff.csv": "e30db40b1981cad03e06747440948db851b4e48ac3c1352647d152117ca7caa5",
+    "rates.csv": "f7427f1a1d8f24ec4c6fdc044fed8392deadc7745ab49fd356a9d67e2a9db6b5",
+    "summary.csv": "89bcc7c863c0c05507956a6f7fded4b998092e45d01af8c7b291aa4982e7b90f",
+    "targets.csv": "9f23f5ff2badcca8abe6565d873733a24f7bcaa5c89742f7d0003a289376dbe7",
+    "visits.csv": "1a60353dd58752149cf772a961e9ca4af06838d0d7d7a565af9d5b8e143a97a7"
+  }
+}

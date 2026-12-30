@@ -1,0 +1,13 @@
+{
+  "started": "2026-12-30T01:32:05+0800",
+  "protocol": "65f172a52528e452429da49ecc93bba2e491a9234347fdbece24bc28825e2ff2",
+  "panels": {
+    "additional": "37d07b1e880606fbafdc00c4bd75a56f530451bc13b3e50bf5c2a0f6596d6950"
+  },
+  "search": {
+    "additional-selective": "ec1d5c86bc7651cd9855e9c385583987b283a36a0be9891ebc74ae1898f6220c",
+    "additional-shear": "444641adda2c45bbc82f64cdeff67b7a73fddfa7b298082f845c32087e30c597",
+    "additional-reach": "6fea9ea940064574e76fb9d4babfe5e8bd09e39d333a83bd7139a6e458e4b790"
+  },
+  "frozen": "2026-12-30T01:35:39+0800"
+}

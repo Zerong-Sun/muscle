@@ -1,0 +1,4 @@
+# These tiny structural fixtures are verified directly in an offline checkout.
+*.npy -filter -diff -merge -text
+sealed/sources.tar.gz -filter -diff -merge -text
+sealed/screen.tar.gz -filter -diff -merge -text

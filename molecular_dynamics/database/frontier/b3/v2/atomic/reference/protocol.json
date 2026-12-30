@@ -1,0 +1,23 @@
+{
+  "scope": "Villin MODEL 1, same-protocol numerical references only. No population or time inference.",
+  "source_model": 1,
+  "atom_count": 582,
+  "start_sha256": "1594caaed38c42fa0f9fda7759ed07894ceb600fd2434866fa4d9c32080154a7",
+  "force_field": ["amber14/protein.ff14SB.xml", "implicit/obc2.xml"],
+  "engine": "OpenMM CPU, Threads=1; NoCutoff HBonds removeCMMotion=True",
+  "integrator": "LangevinMiddle, 320 K, friction 1/ps, 2 fs, tolerance 1e-6, start via applyConstraints only",
+  "replicas": [{"id":1,"noise":830711,"velocity":421391},{"id":2,"noise":830713,"velocity":421393},{"id":3,"noise":830717,"velocity":421397},{"id":4,"noise":830719,"velocity":421399}],
+  "stride_steps": 100,
+  "length_rule": "Four independent references. Use 200 ps for all if a separate benchmark of 1000 steps takes <= 3.5 s. Otherwise use 100 ps for all. No state-dependent stopping.",
+  "site_range_inclusive_1based": [4,32],
+  "excluded": ["PRO","GLY","ALA"],
+  "chi1": ["N","CA","CB",["CG","OG","OG1","CG1","SG"]],
+  "centers_deg": [-60,60,180],
+  "initial": "A at constrained t=0; nearest center by circular distance; ties first in declared order",
+  "primary_target": "For each non-A center, >=2 distinct independent reference trajectories each have at least one qualifying window. Otherwise unknown, never an established negative.",
+  "qualifying_window": "26 consecutive saved observations after t=0 spanning 5.0 ps. All within 45 degrees of center, at least 21 within 30 degrees. No gaps. Exclude non-finite runs.",
+  "sensitivity": "Report 2 and 10 ps windows with same 45 deg and ceil(0.8*n) within 30 deg; and 5 ps window with 40 deg core. Do not tune main threshold.",
+  "representative": "Earliest eligible replica; first qualifying window; frame of smallest center distance in that window. Keep full local-residue coordinates and representative full protein.",
+  "controls": ["A-only", "boundary jitter", "below threshold duration", "repeated same trajectory", "synthetic exact-positive", "within-trajectory permutation"],
+  "claims": "Local rotamers only. Repeated observations within a lineage do not qualify as independent evidence. No functional conclusions."
+}

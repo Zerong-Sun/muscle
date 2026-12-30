@@ -1,0 +1,11 @@
+control,outcome
+angle_sign,pass
+wrap_180,pass
+exact_26,pass
+short_25,pass
+constant_A,pass
+jitter_boundary,pass
+inner_count_21,pass
+inner_count_20,pass
+two_supports,pass
+copy_rejected,pass

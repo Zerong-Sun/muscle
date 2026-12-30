@@ -1,0 +1,42 @@
+{
+  "inputs": {
+    "t01.npy": "52c4077fb05dd7efe3fdc126df0d4f4840e94404da25e53672b92c603d35c782",
+    "t02.npy": "92f33da7f04a4823b8a3aaf70647348c1260cf1f5e13e70c601764fac5c6d28c",
+    "t03.npy": "6f5ff1b799338f132b2540f5d3b58b3a7052eea39a0c91d6f1847d2c99537c08",
+    "t04.npy": "6a3fa1bdb8a9abbc0ca960aadb1f3a69f2b702d53dc2f1fceac86ce8f2b9e8de",
+    "t05.npy": "ac9de1ac9644ad2ee5902c9a094a27ac51343e8f85963234cf09b987d1879446",
+    "t06.npy": "12a17b9b67fe2cc35f235da58725c7eeb822a8db43620ac06001c438f5fc2bf7",
+    "t07.npy": "9c597c1ac53cbc6654d343aeb85a89c35f4a1e5d166cd4d79b67e3cd9de6c0a7",
+    "t08.npy": "78d6519c7e980dbba04e9a8b42a1a5ae4dc539ee310802f2dc0fe8c8dc16e7b1",
+    "t09.npy": "01bde0436a729d9ff81dc8ad23ae78a3d672b8b7a4e19bf28b0c1dd3703278fc",
+    "t10.npy": "592089a4829e97ed87e30c51c407aed6f11b47654a7f2b1810a35e3f7a65cc40"
+  },
+  "code": {
+    "search.py": "d71bd6b6b27a6a42f326d670c0fa2ddcfa75993581c8376cd47bc94a8a385a89",
+    "model.py": "b280f29e7ebbbd11ff49120b4f0475a60218aa4d94dd4464c1f46b2f6452a950",
+    "policy.py": "8a148d0f5fe36214ce100804bfdc86b58cc8d8500b09b5b344eef98503f1cbaf",
+    "propagate.cpp": "8f271a8049471bd39b3e53922a4e37cd2dc22024bf9a90b5d4bbb056a36b06ec",
+    "PROTOCOL.md": "061572fc88b172001531892af3693646257a5bede88815fd7a390dc23fcaea27"
+  },
+  "python": "3.9.6 (default, Jan  9 2026, 11:03:41) \n[Clang 17.0.0 (clang-1700.6.4.2)]",
+  "numpy": "1.26.2",
+  "platform": "macOS-26.5.2-arm64-arm-64bit",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.6.4.2)",
+  "flags": [
+    "c++",
+    "-std=c++17",
+    "-O3",
+    "-ffp-contract=off",
+    "-shared",
+    "-fPIC"
+  ],
+  "started": "2026-12-29T22:53:57+0800",
+  "compile_setup_wall_s": 2.3659299170000003,
+  "wall_s": 444.07818941700003,
+  "ended": "2026-12-29T23:01:21+0800",
+  "tables": {
+    "costs.csv": "08e92e1487bfa2a94f72f76b4b91b64b997632f6e75911df8e5b5017c72bbafc",
+    "rounds.csv": "c0b60b73a6e02c6b8385d29e7b399138941fff83b58cf95239d5ffc5dbfa8e64",
+    "segments.csv": "1fd28d07d9df3323443cb071060a650778d4341afca5756f89158a50b3ba8d8d"
+  }
+}

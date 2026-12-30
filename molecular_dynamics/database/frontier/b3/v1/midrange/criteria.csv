@@ -1,0 +1,4 @@
+case,type,rmsd_nm,lost,gained,retained,initial,retained_fraction,min_nonadjacent_b_nm,min_step_b_nm,max_step_b_nm,feasible
+m01,positive,0.363587,18,26,802,815,0.984049,0.390388,0.373856,0.389585,1
+m02,positive,0.154540,5,6,157,160,0.981250,0.403150,0.375005,0.388984,1
+m03,control,0.014574,0,0,253,253,1.000000,0.413385,0.291238,0.392129,0

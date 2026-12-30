@@ -1,0 +1,10 @@
+case,label,n_ca,ab_nm,moving_count,moving_ab_nm,a_match,b_match,terminal_a_match,mirror_b_match,spt6_untagged_nm
+e01,positive,56,0.184340,12,0.345107,0,1,0,0,
+e02,control,89,0.028587,0,,1,1,1,0,
+e03,positive,158,0.166362,22,0.401637,0,1,0,0,
+e04,positive,199,0.181086,77,0.264916,0,1,0,0,0.179602
+e05,control,108,0.029871,0,,1,1,1,0,
+e06,positive,106,0.180301,31,0.293972,0,1,0,0,
+e07,positive,131,0.198872,64,0.261675,0,1,0,0,
+e08,control,104,0.022646,0,,1,1,1,0,
+e09,positive,67,0.159975,13,0.312785,0,1,0,0,

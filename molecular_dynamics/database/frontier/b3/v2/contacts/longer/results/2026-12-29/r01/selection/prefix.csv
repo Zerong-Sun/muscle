@@ -1,0 +1,11 @@
+ps,mode,replicas,groups,repeated
+1,tail,0,0,0
+1,sliding,0,0,0
+5,tail,0,0,0
+5,sliding,0,0,0
+10,tail,0,0,0
+10,sliding,2,2,0
+20,tail,0,0,0
+20,sliding,5,12,2
+30,tail,0,0,0
+30,sliding,5,22,6

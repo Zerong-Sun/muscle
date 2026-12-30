@@ -1,0 +1,19 @@
+Traceback (most recent call last):
+  File "<repo>/molecular_dynamics/database/frontier/b3/v2/atomic/reference/production.py", line 30, in <module>
+    simulate(out, spec, config["steps"])
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<repo>/molecular_dynamics/database/frontier/b3/v2/atomic/reference/simulate.py", line 38, in simulate
+    system = ff.createSystem(
+        pdb.topology, nonbondedMethod=app.NoCutoff, constraints=app.HBonds, removeCMMotion=True
+    )
+  File "<repo>/molecular_dynamics/database/frontier/b3/v2/atomic/reference/production.py", line 14, in optimized_create
+    system = custom_create(self, *args, **kwargs)
+  File "<tmp>/env/lib/python3.13/site-packages/openmm/app/forcefield.py", line 1513, in createSystem
+    args.checkArgs(self.createSystem)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "<tmp>/env/lib/python3.13/site-packages/openmm/app/internal/argtracker.py", line 24, in checkArgs
+    raise ValueError(f"The argument '{key}' was specified to {fn.__name__}() but was never used.")
+ValueError: The argument 'drudeMass' was specified to optimized_create() but was never used.
+real 0.40
+user 0.26
+sys 0.05

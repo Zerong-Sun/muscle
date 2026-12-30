@@ -1,0 +1,22 @@
+{
+  "reference": "1b41275e343109a78056d6a9955f51e6788b91cf70c9b10be20904bfd1e54b68",
+  "query": "d6e7eca484e708270a67e52751153d5909f827adcc61f6c1d677c4f0bc153ae6",
+  "predictions": "c8d6eb0735dd087ca60f5a47e62f945873ad930db01ddffc2a2e976d0adc9155",
+  "metric": "ad1aa4d392129de7c1530aa0aa7dc08192062dae9695a9b6753d42e919093982",
+  "supplement": "ec21d6563006b80e491168d4a911622788839ce8ebd2b14d17a07b912c25502a",
+  "replicas": 4,
+  "after_zero": 500,
+  "first_step": 100,
+  "last_step": 50000,
+  "spacing_steps": [
+    100
+  ],
+  "candidates": 0,
+  "reference_groups": 310,
+  "files": {
+    "frequency.csv": "0ba340588559fa6920fc2b47be8f6a4486a5d435d06b74f7225cac0d9ae840bc",
+    "matches.csv": "a9db696e757fc56d7ddfcc45d0d394d5d08f1c02a850d3735269a8ef58d75391",
+    "replicas.csv": "7a60a197355fe222b139bad0a3de204f9fb9ac53d40cd4538e638dfcc99e984d",
+    "support.csv": "2f29dfd613554365dfc72d42432d9d9c1e75395aa4eeff8de1df1ef1b96212cb"
+  }
+}

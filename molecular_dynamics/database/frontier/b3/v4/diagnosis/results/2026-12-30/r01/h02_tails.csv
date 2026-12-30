@@ -1,0 +1,5 @@
+node,arm,gate,total96,total128,total160,any_change,same_all_three,stable_center,stable_reference,stable_patch,matches
+16,hybrid,pass,18,15,11,25,7,7,0,6,3
+22,hybrid,contacts,2,1,1,3,0,0,0,0,3
+23,hybrid,pass,10,6,4,11,2,1,0,1,3
+24,direct,contacts,3,1,1,5,0,0,0,0,3

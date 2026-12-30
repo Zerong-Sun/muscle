@@ -1,0 +1,11 @@
+predictions c8d6eb0735dd087ca60f5a47e62f945873ad930db01ddffc2a2e976d0adc9155
+360 segments, submissions, 7 score tables and corruption control passed
+Frozen contact candidates d6e7eca484e708270a67e52751153d5909f827adcc61f6c1d677c4f0bc153ae6
+Contact windows, roots, verification, reference and complete archive match.
+Verified public receipts: 30 official review: False
+Reviewer archive checks passed.
+OK: four references, 10 targets. SHA-256 ddb854824c47df0f03b59dce58b68e40d58ae53c328553acf55c7eac9aa0e68c
+panel 150 runs OK
+replication 120 runs OK
+midrange 90 runs OK
+B3 consolidated ledgers OK

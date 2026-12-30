@@ -1,0 +1,4 @@
+case,kind,A_match,B_match,rmsd_AB_nm,contacts_changed,retained,legal,exact_B_eligible
+m01,positive,0,1,0.36358667884051366,44,0.9840490797546012,True,1
+m02,positive,0,1,0.154540402938007,11,0.98125,True,1
+m03,control,1,1,0.01457355376050738,0,1.0,True,0

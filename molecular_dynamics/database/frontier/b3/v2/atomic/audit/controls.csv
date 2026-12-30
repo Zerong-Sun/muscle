@@ -1,0 +1,9 @@
+control,passed,labels
+original,1,14/180
+repeat,0,
+tiny_jitter,1,14/180
+overlap_ca,0,
+overlap_side,1,12/180 14/180
+distort_end,0,
+end_only,0,
+shuffle,1,14/180

@@ -1,0 +1,5 @@
+panel,gate,run,node,other,status,root1_nm,root2_nm,both_start_outside,other_start_outside
+dev,local,q05_31906_direct,2,26,control_alert,0.10783859421436279,0.3054622618212665,1,1
+dev,local,q05_31906_direct,10,26,control_alert,0.10291355897952958,0.3063660638642391,1,1
+hold,local,t06_31906_hybrid,8,0,control_alert,0.07780084118622124,0.1059704623732911,0,1
+hold,local,t08_31902_reap_like,19,24,unassigned,0.11600126519004907,0.11600126519004907,1,1

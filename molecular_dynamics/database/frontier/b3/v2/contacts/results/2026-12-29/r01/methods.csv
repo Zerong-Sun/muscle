@@ -1,0 +1,6 @@
+arm,steps,valid,verification_segments,roots,last_ge3,stable1,stable2,stable_ge3,groups,tested,both,repeat,repeated_untested,repeated_failed,passed,passed_trials
+restart,36000,48,4,48,2,15,1,0,0,0,0,0,0,0,0,0
+direct,36000,48,24,48,1,10,1,0,0,0,0,0,0,0,0,0
+frontier,36000,48,10,24,0,10,1,0,0,0,0,0,0,0,0,0
+hybrid,36000,48,24,40,0,11,0,0,0,0,0,0,0,0,0,0
+reap_like,36000,48,18,24,2,6,0,0,0,0,0,0,0,0,0,0

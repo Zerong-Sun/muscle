@@ -1,0 +1,4 @@
+batch,freeze,scores,runs,segments,positive,control,pools,fallback,nominated,both,repeated,confirmed,alert,pairs,close,both_inside
+additional-selective,ec1d5c86bc7651cd9855e9c385583987b283a36a0be9891ebc74ae1898f6220c,74495bb88be0871d5b8bb443d5a61ebaa92d051163f916c1bf15cf0d451eeab3,180,5760,90,90,72,0,374,48,1,0,1,1,0,0
+additional-shear,444641adda2c45bbc82f64cdeff67b7a73fddfa7b298082f845c32087e30c597,6beb6e0b5f7fd04afc96c8fa704a1ac179f993ddd5e5b346d7870f5b856f24b3,180,5760,90,90,72,0,507,216,65,0,12,103,0,0
+additional-reach,6fea9ea940064574e76fb9d4babfe5e8bd09e39d333a83bd7139a6e458e4b790,9f80eb3b7598d41dde837bd024b54b4c7f25ef9a90be0238f69c305bf4d18de7,180,5760,90,90,72,0,473,117,0,0,0,0,0,0

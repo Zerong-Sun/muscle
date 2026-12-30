@@ -1,0 +1,11 @@
+site,state,status,methods,seed_count,trials,extra_n,extra_tail4,arrivals,revisits,valid_global_state,valid_population,valid_time,valid_force,source,segment,chi1_deg,file,sha256,usage
+4,60,unknown,direct,2,direct_6732 direct_6733,2,2,0,0,False,False,False,False,direct_6732,12,63.51638929387837,site4_60.pdb,221c4c2ed418c03c801b598f9d307275b4729ebf9d618d057e86c0770354f008,review_only
+4,180,supported,direct,1,direct_6734,2,2,0,0,False,False,False,False,direct_6734,12,-162.5544066336256,site4_180.pdb,b713475bc10744191b1680fd67f1e61953261c5fc754379006c2e850112e680a,review_only
+5,-60,supported,hybrid,1,hybrid_6734,2,2,2,0,False,False,False,False,hybrid_6734,6,-66.0444466988907,site5_-60.pdb,c4b26ccfb6be94052c4475ea845446714e3738f4148c776d728d6c6b1a30ab52,review_only
+9,180,unknown,direct hybrid,1,direct_6733 hybrid_6733,2,2,0,0,False,False,False,False,direct_6733,12,-171.83184453766978,site9_180.pdb,f7f2b45daca274d0d414a3a90edb656468eb716b2b6164ee93b50cbe21cabbcf,review_only
+14,180,supported,direct,2,direct_6732 direct_6734,2,2,0,0,False,False,False,False,direct_6732,6,-171.34859526525233,site14_180.pdb,7a395897e2bf5759849a65ff918294f01cda433d3593366ecfa07fd2ec514847,review_only
+15,60,unknown,direct,1,direct_6731,0,,1,0,False,False,False,False,direct_6731,12,55.89769633916963,site15_60.pdb,26ee535fbfcd82eb58539e782e954188ad3440a33bf980f26ec55afae5b8e6dd,review_only
+23,-60,unknown,direct,1,direct_6731,0,,0,0,False,False,False,False,direct_6731,8,-38.58981138347533,site23_-60.pdb,fe16b1aa2a64dd12e5ce70499760ddd4cab93787b6e834eec088f78e0f8bb863,review_only
+23,180,unknown,direct hybrid,2,hybrid_6731 direct_6732 hybrid_6732,2,2,0,0,False,False,False,False,hybrid_6731,12,-161.40134626545415,site23_180.pdb,9e930762e904eb1c1e58fbe55284320ffc07cebcbb0da87f7f067cc3d3cabf71,review_only
+26,-60,unknown,hybrid,1,hybrid_6734,0,,1,0,False,False,False,False,hybrid_6734,14,-74.11167498824516,site26_-60.pdb,2c4ed7bcc89cdb8c526c80b787faa37191ffc2188894f49bf17abc8d0f8aed20,review_only
+30,180,supported,direct hybrid,1,direct_6731 hybrid_6731,0,,2,0,False,False,False,False,direct_6731,0,-149.99982170363987,site30_180.pdb,4ce436cce0abcea23ab2faa89676bb6a5a06aa45f9bc8d6131cd8b0dd972b79f,review_only

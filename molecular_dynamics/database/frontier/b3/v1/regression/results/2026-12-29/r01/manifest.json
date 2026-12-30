@@ -1,0 +1,20 @@
+{
+  "inputs_sha256": {
+    "../../../internal/results/conformations.npz": "d81dcdaf140ee65a32d0f769b4fee34e76a272971a47e36386075d72f6e052e7",
+    "../../../internal/results/controls.csv": "ec60038b725335b9c4e85439f6045a056d17829234674bb893725cab1cc02cdf",
+    "replay.py": "5734fe77d884c8386c0fc21c67ac85f531618cd60f800203c4af7aebde1f9e7f",
+    "../../../../../gpu/results/v1/ns_stock_101.log": "453854f7f3697b87caeb4dc1d39e192136f051be21960f4036f2af2377e26523",
+    "../../../../../gpu/results/v1/ns_stock_202.log": "afac5bc22a8f0b1d27f42681ff481ea2fb63a1958075625f0283b8bf80ad8fab"
+  },
+  "python": "3.9.6",
+  "numpy": "1.26.2",
+  "host": "arm64",
+  "replay_wall_s": 0.540167042,
+  "replay_cpu_s": 1.3241770000000002,
+  "output_sha256": {
+    "controls.csv": "488b7f7573251e5ae469db97ef135403bb4624cb4b8ae8dbbda74307265c99bd",
+    "costs.csv": "6b0dacde9977ac7dd82079db6ae726bac7e574e94ffc3f6b9adccac60c5c7025",
+    "paired.csv": "30f42965a0355965a3cc02cfdb4489aaf6dc8aeed5952c7454d4bf08a5d8c33f",
+    "runs.csv": "b010ab98cbd1897895c92ae6fc002e2d8a41c3501c91a62c8d0eda5b5cd03243"
+  }
+}

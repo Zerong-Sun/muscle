@@ -1,0 +1,6 @@
+case,kind,ab_nm,kept,changed,exact_B_static,A_match,B_match,end_only,mirror_B,rigid_B,prior_same_length,prior_min_nm,other_public_min_nm
+r01,control,0.02500373,1.0,0,0,1,1,1,0,1,0,,0.2105789
+r02,positive,0.17716563,0.9552239,14,1,0,1,0,0,1,0,,0.1457682
+r03,positive,0.25383397,0.8448276,21,1,0,1,0,0,1,0,,0.1473809
+r04,control,0.02843794,1.0,0,0,1,1,1,0,1,0,,0.1792188
+r05,positive,0.25980779,0.9784946,11,1,0,1,0,0,1,0,,0.1421467

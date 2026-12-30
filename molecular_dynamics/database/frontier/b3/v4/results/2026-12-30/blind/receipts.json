@@ -1,0 +1,16 @@
+{
+  "search": {
+    "crystal-selective": "375924accfe381a3d7bbbaf5305d145d530509d5b2e6089e731d253f89cfdf91",
+    "crystal-shear": "1de892e2f9e931219b8428bd14ab88d0c0abdfbd24fc58f628cb2cf16bb71fc0",
+    "crystal-reach": "1a7a93faba5d39fbe7e4ae64d4cde78b0f5f0217240d107c03a56aadcf0264ce",
+    "replicas-selective": "0cd93f3363d0057ede1a6b92cafcec40e7e72edebe447a39f5aa1a204fbf88bf",
+    "replicas-shear": "555d6e3b5350b0b4ad6af11bc1c4adee4d54f7fefe4526dd1d4a2adfdafa8776",
+    "replicas-reach": "f5690be283df97575eef40fa1623a2e1b11397df94d8d0cb6ba779d0e752436b"
+  },
+  "protocol": "65f172a52528e452429da49ecc93bba2e491a9234347fdbece24bc28825e2ff2",
+  "panels": {
+    "crystal": "42996144e04054cc6c896326ad88ea336863ef5db76f73ab7ffe2e9701265979",
+    "replicas": "0f090c33aa59f1a2a2b340829a63be8d9953edba3c211138a1769e9292d71dc4"
+  },
+  "frozen": "2026-12-30T01:25:48+0800"
+}

@@ -1,0 +1,20 @@
+Panel hashes, endpoint, rigid alignment and counterexample checks passed.
+Public inputs and 240 cross-panel comparisons verified.
+....
+----------------------------------------------------------------------
+Ran 4 tests in 0.024s
+
+OK
+Mixed development replay: 640 proposals, 125 paths, 68 restarts. Counter({'near_A': 21, 'pass': 13})
+Source and replay checks passed.
+a1ed6048599decef010a2a343412911a349682a6ceb8a36c38f3f61374313bad
+dev-local 150 re-scored
+3673ce730002833731d476558bf48b4c15624e4b806ff4325d0f13dd33c0c87d
+hold-base 300 re-scored
+31514af63172bd811b765f8334aeef4ec52b83d83a02a2c19e1025e4c8d51351
+hold-local 300 re-scored
+pairs 450
+methods 48
+independence 4
+40 post-hoc challenges, 3,200 steps each, both runs identical
+B3 paired search and public input checks passed
