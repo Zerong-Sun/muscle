@@ -1,0 +1,13 @@
+{
+  "completed": "ca1b58d3b55f4826b98d9b590d4a389e4745775c3769d6995a19d6502bfbedf7",
+  "code": "ed5d6c1ecba378721273b693ecd7e4b5c45f38c640b7bfea03e030cdc4704f7d",
+  "sources": {
+    "costs.json": "aec11ab9cd222c1c09dd806266fdb12310d7c1d4de004bf34b89b6bcee949cd1",
+    "decision.json": "0d320d95a35901127f27a34b6096f284de6b9cf9959c03c62ddd650190174366",
+    "diagnostic.csv": "5c7e9e14b7112e312e3c368e85840335ffc54285a6fd0ed981cb5d1c80823559",
+    "diagnostic.json": "220c73dd6105874dd0bb2c1137b4121df4cfb0b2f8fc0dfb0a7e20c653b60a9f",
+    "gates.csv": "e76fa4cc2eac721ff686f1c449706a075ab34572275fd66e923daccc4aba22eb",
+    "metrics.csv": "aa779b38eca48d381436dfae972431eb8ad28af281b185422adef6bc8a1bee80",
+    "timing.csv": "217acbdb8b60369eae8d5e94aeb651ce987f5373da84cea036e828153aad8643"
+  }
+}

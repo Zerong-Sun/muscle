@@ -1,0 +1,32 @@
+{
+  "reference_hits": 261,
+  "direct_hits": 89,
+  "retained_hits": 43,
+  "direct_steps": 38400,
+  "screen_steps": 26880,
+  "physical": {
+    "prefix_delta_nm": 0.0,
+    "suffix_delta_nm": 1.1920928955078125e-06,
+    "time_mismatch": 0,
+    "velocity_mismatch": 0,
+    "max_energy_per_atom": 0.0019217366710837938,
+    "passed": true
+  },
+  "initial_mismatches": {
+    "direct": {
+      "seed": 0,
+      "pos": 0,
+      "v_hash": 0,
+      "state": 0
+    },
+    "screen": {
+      "seed": 0,
+      "pos": 0,
+      "v_hash": 0,
+      "state": 0
+    }
+  },
+  "all_pairs_match": true,
+  "acceptable": false,
+  "strict": false
+}

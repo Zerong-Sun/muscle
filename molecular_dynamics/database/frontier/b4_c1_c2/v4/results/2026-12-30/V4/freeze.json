@@ -1,0 +1,21 @@
+{
+  "seed": 2026123097,
+  "sources": {
+    "baths.npz": "9b334dd336b73e86fb455314462dedd4f80d5cb4d610fcc03ef84a4f5860d822",
+    "start.npz": "c63d9a7c5c013afecaaa174561bb8192fd7c8949f1c42cea40c9ec3493426f96",
+    "models.json": "654fee1ecfd584234d63cc04dd506e12d25acfda21c73dd4256fbd5c49b6031a"
+  },
+  "arms": {
+    "ref": 8,
+    "direct": 1,
+    "joint": 1
+  },
+  "files": {
+    "PROTOCOL.md": "321d51de0890daa6d633cb118a88581a0425a33b19258322205f8026841ed2ec",
+    "experiment.py": "471711e214f3685761efa8902c22e4404731d75a3901c5b2db265cd4211b9853",
+    "../v1/study.py": "c8978744293a646f681c674e52e566bf5a959c031bb21018bd3e495f8817b9ff",
+    "../v1/run.py": "5ce65cb89b66200eed5d047b48f8c75e5c06ce1b5a111a60689a020c9d8d7110",
+    "../../c5/v1/physical/physics.py": "afa646aaead44286efe69a4ddee403f45fae17724466c625a02c3a156b6ac8ee",
+    "../../c5/v1/physical/common.py": "ed3aeb5294a7cbc8fc02284ef2865f7cf3778a9040f14818cfa144bdc2ee7dbe"
+  }
+}

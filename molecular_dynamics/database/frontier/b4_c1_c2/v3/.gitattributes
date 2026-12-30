@@ -1,0 +1,3 @@
+# Preserve local numerical ledgers for a plain Git checkout.
+results/**/*.npz -filter -diff -merge -text
+results/**/*.csv -text

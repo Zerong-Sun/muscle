@@ -1,0 +1,16 @@
+{
+  "top_hits": 57,
+  "other_hits": 32,
+  "pair_variance": 0.03922179742907801,
+  "direct_se": 0.028585324552512233,
+  "screen": {
+    "extra_pair_variance": 0.019856770833333332,
+    "se": 0.03508280925848018,
+    "projected_fixed_precision_ratio": 0.8771812784314057
+  },
+  "uniform": {
+    "extra_pair_variance": 0.019856770833333332,
+    "se": 0.03508280925848018,
+    "projected_fixed_precision_ratio": 0.8771812784314057
+  }
+}

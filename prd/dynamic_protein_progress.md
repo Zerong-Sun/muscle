@@ -1,8 +1,8 @@
 # 动态蛋白质生成研究进度｜21 个方向均有阶段记录，暂缓扩库与按占比设计
 
-2026 年 12 月 30 日，**[本轮六项首轮交付](dynamic_protein_progress/2026-12-30-d2-e4.md)已推送独立分支。D2、D3 没有证明新策略更好，D4 仅完成历史排序复核。E2、E3 的合成检验不足以支持生产提速，E4 无损差分通过复算。** 目前 9 条研究分支已合入主线，覆盖 14 个方向。[B3 第四轮](https://github.com/Zerong-Sun/muscle/tree/research/b3-20261230)与本轮六项分别归档。B2 的 12 个短时起点仍未证明可独立抵达另一稳态，真实蛋白跨态时间与等精度百倍加速尚未验证。
+2026 年 12 月 30 日，**[六项首轮报告](dynamic_protein_progress/2026-12-30-d2-e4.md)已推送独立分支。D2、D3 没有证明新策略更好，D4 仅完成历史排序复核。E2、E3 的合成检验不足以支持生产提速，E4 无损差分通过复算。** 目前 10 条研究分支已合入主线，覆盖 14 个方向。[B3 第四轮](https://github.com/Zerong-Sun/muscle/tree/research/b3-20261230)与本轮六项分别归档。B2 的 12 个短时起点仍未证明可独立抵达另一稳态，真实蛋白跨态时间与等精度百倍加速尚未验证。
 
-[D2 至 D4、E2 至 E4 交接](dynamic_protein_progress/2026-12-30-d2-e4.md) · [B4、C1、C2 实验交接](dynamic_protein_progress/2026-12-30-b4-c1-c2.md) · [各方向进度](#tracks) · [已知结论与在研事项](#results) · [GitHub 推送记录](#git) · [下一轮优先级](#next) · [核对依据](#sources) · [合并前逐项快照](dynamic_protein_progress/2026-12-30.csv)
+[D2 至 D4、E2 至 E4 交接](dynamic_protein_progress/2026-12-30-d2-e4.md) · [Villin 五轮 GPU 实测](../molecular_dynamics/database/frontier/b4_c1_c2/README.md) · [B4、C1、C2 实验交接](dynamic_protein_progress/2026-12-30-b4-c1-c2.md) · [各方向进度](#tracks) · [已知结论与在研事项](#results) · [GitHub 推送记录](#git) · [下一轮优先级](#next) · [核对依据](#sources) · [合并前逐项快照](dynamic_protein_progress/2026-12-30.csv)
 
 分支状态按 2026-12-30 01:18:20（UTC+8）的合并前快照统计，E1 逐文件记录追加于 01:18:27。CSV 和 JSON 保留当时的提交号、状态和本地路径。 [仅本地可查的资料](#local-files)按原路径列在文末。
 
@@ -52,7 +52,9 @@
 
 **B3 正在检查为什么看似命中却不能独立重现。** [第三轮结果](#local-2)中的 t10 已揭盲，两个起点都在提名中心的 0.10 nm 邻域内。实验结构、轨迹支持的结构域、长链三批新题仍分别为 0/6、0/4、0/2。[第四轮失效复核](#local-3)发现 h02 提名中心改变的 11 对接触与参考的 13 对无一重合，h04 补充方案 48 个起点里有 23 个存在近邻。该分析使用旧题，不能计作新发现。[v4 副本盲评](#local-4)已从两个结构域封存 3 道正题、2 道对照，需同时按域汇总。[晶体预筛](#local-5)按原规则入选 0 题，补充检查不能混入原定结果。两个数字都描述选题进度，尚无新一轮命中率。
 
-**C 组的时间结论还停留在合成过程。** [B1](../molecular_dynamics/database/frontier/b1/README.md)已交付 135 条留出轨迹的连续投影。[C4](../molecular_dynamics/database/frontier/c4/README.md#real)的旧核查只涉及早期 25 个条件和 Villin，不能代替对新 45 个条件的复核。[C3 的通量复核](../molecular_dynamics/database/frontier/c3/v3/results/2026-12-29/flux-003/scores.csv)显示，合成时间占比误差上界仅 1.72 个百分点时，平均首达时间和回注通量的对数误差上界仍为 0.175，超过 0.160 门槛。[C5](../molecular_dynamics/database/frontier/c5/README.md)换水引起的短时响应也不等同于跨态事件。
+**B4、C1、C2 的[联合实测](../molecular_dynamics/database/frontier/b4_c1_c2/README.md)已在显式水 Villin 完成五轮。** 共享初态后，384 条初速全部配对。从已备水坐标计，直接组 33.419 秒，筛选组 25.293 秒。加水准备后用时比 1.134。首达误差上界 10.85 个百分点，超过 10 个百分点的预定容差。1 皮秒侧链换向尚不能代表跨稳态跃迁。见[成本表](../molecular_dynamics/database/frontier/b4_c1_c2/costs.csv)和[下一轮计划](../molecular_dynamics/database/frontier/b4_c1_c2/README.md#next)。
+
+**C 组的跨稳态时间结论还停留在合成过程。** [B1](../molecular_dynamics/database/frontier/b1/README.md)已交付 135 条留出轨迹的连续投影。[C4](../molecular_dynamics/database/frontier/c4/README.md#real)的旧核查只涉及早期 25 个条件和 Villin，不能代替对新 45 个条件的复核。[C3 的通量复核](../molecular_dynamics/database/frontier/c3/v3/results/2026-12-29/flux-003/scores.csv)显示，合成时间占比误差上界仅 1.72 个百分点时，平均首达时间和回注通量的对数误差上界仍为 0.175，超过 0.160 门槛。[C5](../molecular_dynamics/database/frontier/c5/README.md)换水引起的短时响应也不等同于跨态事件。
 
 **E1、双交错网格和 V17 应分开比较。** 下表是 Apple M2 Pro 的阶段数据。正值表示耗时下降，不同任务的降幅不能相乘。
 
@@ -70,6 +72,8 @@ K03、K04 依据[计时设计](../molecular_dynamics/database/frontier/e1/v2/MET
 ## 3　哪些结果已经推送，哪些还留在本地
 
 **D2、D3、D4、E2、E3、E4 已独立推送。** 23:15:52（UTC+8）核对远端 [research/d2-e4-20261230](https://github.com/Zerong-Sun/muscle/tree/research/d2-e4-20261230)，首批[数据和代码](https://github.com/Zerong-Sun/muscle/tree/33f2afdfa6571c9ef604e723509eaef9bbc42f2e)与本地一致。六项主实验已在分支检出的输入上复跑，非计时输出一致。[逐项补记](dynamic_protein_progress/2026-12-30-d2-e4.csv) · [复算与费用](dynamic_protein_progress/2026-12-30-d2-e4.md#record)
+
+第十条研究分支 [research/b4-c1-c2-villin-20261230](https://github.com/Zerong-Sun/muscle/tree/639e1c99ab2fdc989324a2df1d3746c575c1cf5b) 已合入主线，收录 Villin 五轮实测、复算材料、进度和后续计划。覆盖方向仍为 14 个。
 
 2026 年 12 月 30 日补记。第九条研究分支 [research/b4-c1-c2-20261230](https://github.com/Zerong-Sun/muscle/tree/d0956bcbf28364554f1d4c4b313ddc5948764d43) 已合入主线，包含 B4、C1、C2 的代码、实验原件、进度与计划。[三项交接](dynamic_protein_progress/2026-12-30-b4-c1-c2.md)列出验收界限。下表保留此前 8 条分支的快照。
 
