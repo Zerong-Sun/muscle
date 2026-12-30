@@ -38,6 +38,6 @@
 outputs/dynamic/c5/env/bin/python molecular_dynamics/database/frontier/verify_studies.py --repeat e4
 ~~~
 
-[首轮规则](v1/PLAN.md) · [实验与判分](v1/run.py) · [输入和预测摘要](v1/results/2026-12-30/r01/freeze.json) · [判分回执](v1/results/2026-12-30/r01/receipt.json) · [环境与过程](../../../prd/dynamic_protein_progress/2026-12-30-d2-e4.md#files)
+[首轮规则](v1/PLAN.md) · [实验与判分](v1/run.py) · [输入和预测摘要](v1/results/2026-12-30/r01/freeze.json) · [判分回执](v1/results/2026-12-30/r01/receipt.json) · [环境与过程](../../../../prd/dynamic_protein_progress/2026-12-30-d2-e4.md#files)
 
-[D1 轨迹](../d1/v2/transfer/runs/2026-12-29-D1-E02/) · [readings.npz](../../gpu/diagnosis/results/v12/readings.npz) · [原参数 probe.py](../../v12/probe.py) · [topol.top](../../data/v1/topol.top) · [实际复算样本](v1/results/2026-12-30/r01/evidence.zip) · [抽样复核](v1/resample.py)
+[D1 轨迹](../d1/v2/transfer/runs/2026-12-29-D1-E02/) · [readings.npz](../../../gpu/diagnosis/results/v12/readings.npz) · [原参数 probe.py](../../v12/probe.py) · [topol.top](../../../data/v1/topol.top) · [实际复算样本](v1/results/2026-12-30/r01/evidence.zip) · [抽样复核](v1/resample.py)

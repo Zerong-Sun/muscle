@@ -36,6 +36,6 @@
 .venv/bin/python molecular_dynamics/database/frontier/verify_studies.py --repeat e3
 ~~~
 
-[首轮规则](v1/PLAN.md) · [实验与判分](v1/run.py) · [输入和预测摘要](v1/results/2026-12-30/r01/freeze.json) · [判分回执](v1/results/2026-12-30/r01/receipt.json) · [环境与过程](../../../prd/dynamic_protein_progress/2026-12-30-d2-e4.md#files)
+[首轮规则](v1/PLAN.md) · [实验与判分](v1/run.py) · [输入和预测摘要](v1/results/2026-12-30/r01/freeze.json) · [判分回执](v1/results/2026-12-30/r01/receipt.json) · [环境与过程](../../../../prd/dynamic_protein_progress/2026-12-30-d2-e4.md#files)
 
 [Le Bris 等，准稳态条件](https://arxiv.org/abs/1105.4636) · [Aristoff 等，离散退出时钟](https://arxiv.org/abs/1401.4500)

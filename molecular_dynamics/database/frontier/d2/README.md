@@ -34,6 +34,6 @@
 .venv/bin/python molecular_dynamics/database/frontier/verify_studies.py --repeat d2
 ~~~
 
-[首轮规则](v1/PLAN.md) · [实验与判分](v1/run.py) · [输入和预测摘要](v1/results/2026-12-30/r02/freeze.json) · [判分回执](v1/results/2026-12-30/r02/receipt.json) · [环境与过程](../../../prd/dynamic_protein_progress/2026-12-30-d2-e4.md#files)
+[首轮规则](v1/PLAN.md) · [实验与判分](v1/run.py) · [输入和预测摘要](v1/results/2026-12-30/r02/freeze.json) · [判分回执](v1/results/2026-12-30/r02/receipt.json) · [环境与过程](../../../../prd/dynamic_protein_progress/2026-12-30-d2-e4.md#files)
 
 [B3 v4 discoveries.csv](https://github.com/Zerong-Sun/muscle/blob/f30e52c57de2d7e183c1aa388b97748c01fa4143/molecular_dynamics/database/frontier/b3/v4/results/2026-12-30/combined/discoveries.csv) · [字段提取](v1/extract.py) · [开发集](v1/dev.csv) · [可见信息](v1/replay.csv) · [判分表](v1/judge.csv) · [费用复核](v1/matched.py)

@@ -38,6 +38,6 @@
 .venv/bin/python molecular_dynamics/database/frontier/verify_studies.py --repeat e2
 ~~~
 
-[首轮规则](v1/PLAN.md) · [实验与判分](v1/run.py) · [输入和预测摘要](v1/results/2026-12-30/r01/freeze.json) · [判分回执](v1/results/2026-12-30/r01/receipt.json) · [环境与过程](../../../prd/dynamic_protein_progress/2026-12-30-d2-e4.md#files)
+[首轮规则](v1/PLAN.md) · [实验与判分](v1/run.py) · [输入和预测摘要](v1/results/2026-12-30/r01/freeze.json) · [判分回执](v1/results/2026-12-30/r01/receipt.json) · [环境与过程](../../../../prd/dynamic_protein_progress/2026-12-30-d2-e4.md#files)
 
 [Kosmala 等，Speculative Sampling For Faster Molecular Dynamics](https://arxiv.org/pdf/2606.02455)提供二阶朗之万过程的输运思路。这里独立实现一阶高斯对照。

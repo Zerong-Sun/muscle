@@ -1,15 +1,15 @@
-# 动态蛋白质生成研究进度｜21 个方向中 15 个已有实验，暂缓扩大训练库
+# 动态蛋白质生成研究进度｜21 个方向均有阶段记录，暂缓扩库与按占比设计
 
-2026 年 12 月 30 日，**9 条研究分支已合入 `main`，覆盖[总计划](dynamic_protein_generation.md)中 14 个方向的阶段报告和关键结果。B4、C1、C2 的研究成果已归档。[B3](https://github.com/Zerong-Sun/muscle/tree/f30e52c57de2d7e183c1aa388b97748c01fa4143/molecular_dynamics/database/frontier/b3) 单列，另有 6 个方向尚未见独立交付。** 当前最重要的问题是从不同起点独立抵达并确认未知的第二态。B2 已得到 12 个短时可重复的起点，B3 第四轮新题仍未确认，D1 在新域上未通过联合精度要求。现有结果尚未证明能可靠预测真实蛋白的跨态时间，也未达到等精度百倍加速。
+2026 年 12 月 30 日，**[本轮六项首轮交付](dynamic_protein_progress/2026-12-30-d2-e4.md)已推送独立分支。D2、D3 没有证明新策略更好，D4 仅完成历史排序复核。E2、E3 的合成检验不足以支持生产提速，E4 无损差分通过复算。** 目前 9 条研究分支已合入主线，覆盖 14 个方向。[B3 第四轮](https://github.com/Zerong-Sun/muscle/tree/research/b3-20261230)与本轮六项分别归档。B2 的 12 个短时起点仍未证明可独立抵达另一稳态，真实蛋白跨态时间与等精度百倍加速尚未验证。
 
-[B4、C1、C2 实验交接](dynamic_protein_progress/2026-12-30-b4-c1-c2.md) · [各方向进度](#tracks) · [已知结论与在研事项](#results) · [GitHub 推送记录](#git) · [下一轮优先级](#next) · [核对依据](#sources) · [合并前逐项快照](dynamic_protein_progress/2026-12-30.csv)
+[D2 至 D4、E2 至 E4 交接](dynamic_protein_progress/2026-12-30-d2-e4.md) · [B4、C1、C2 实验交接](dynamic_protein_progress/2026-12-30-b4-c1-c2.md) · [各方向进度](#tracks) · [已知结论与在研事项](#results) · [GitHub 推送记录](#git) · [下一轮优先级](#next) · [核对依据](#sources) · [合并前逐项快照](dynamic_protein_progress/2026-12-30.csv)
 
 分支状态按 2026-12-30 01:18:20（UTC+8）的合并前快照统计，E1 逐文件记录追加于 01:18:27。CSV 和 JSON 保留当时的提交号、状态和本地路径。 [仅本地可查的资料](#local-files)按原路径列在文末。
 
 <a id="tracks"></a>
 ## 1　每个方向交付了什么，还缺什么
 
-[任务分工表](dynamic_protein_tracks.csv)保留研究目标、依赖和停止条件。下表按方向编号排序，点击编号可查看报告、计划或最接近的已有工作。“未见专项交付”表示没有查到该方向独立的结果，相关的前期试验仍列出供复用。
+[任务分工表](dynamic_protein_tracks.csv)保留各方向的目标、依赖和停止条件。点击编号查看阶段报告。研究交付和科学验收分列，历史回放、合成试验与真实体系不合并统计。
 
 | 方向与证据 | 研究阶段 | 远端进度 | 本轮结果与适用范围 | 建议下一步 |
 |---|---|---|---|---|
@@ -27,16 +27,18 @@
 | [C4 直接求解动力学量](../molecular_dynamics/database/frontier/c4/README.md) | 合成验证 | [已合入主线](#git) | v2 三组合成过程可用最长 8 步训练片段估计到达概率和平均首达时间。定向补样改善概率，时间误差上升。 | 复查 B1 新增条件与连续投影。边界不稳时只用于指导采样。 |
 | [C5 溶剂与环境隐变量](../molecular_dynamics/database/frontier/c5/README.md) | 局部验证 | [已合入主线](#git) | v1 Villin 0.2 ps 换水复验，局部越界概率差的均方根为 16.67 个百分点，超过 10 个百分点容差。 | 保留水构型差异，分开验证离子和观察窗口的影响。 |
 | [D1 条件构象生成](../molecular_dynamics/database/frontier/d1/v2/transfer/README.md) | 暂停扩库 | [已合入主线](#git) | v2 四个外部域在 320 K 下平均波动误差下降，新接触误差 8.623→9.259 个百分点。两种训练方案盲测均 0/8。 | 只在新候选通过独立核验后重测，固定训练量和数据费用。 |
-| [D2 自适应分配算力](dynamic_protein_generation.md#d2) | 待独立验证 | 未见专项交付 | 已有固定总步数下的自适应分配对照，尚未比较多生成、换方法或追加复验的价值。 | 留出相同费用，比较多动作策略和均匀分配。 |
-| [D3 训练数据选择与蒸馏](../molecular_dynamics/database/frontier/d1/v2/transfer/README.md#budget) | 待独立验证 | 未见专项交付 | D1 已测少量数据预算点，尚无系统选样和蒸馏的留出结果。 | 固定总设备时，比较增加家族、状态、独立事件的收益。 |
-| [D4 反向设计与功能验证](../evaluations/2026-12-26/alkali_dynamic/README.md) | 待上游通过 | 未见专项交付 | 已有序列偏好评分回放，尚未按状态占比设计和独立验证功能。 | 等待 D1 和 A3 通过，先验证动态信息是否改变排序。 |
+| [D2 自适应分配算力](../molecular_dynamics/database/frontier/d2/README.md) | 保留均匀分配 | [独立分支，未合入主线](#git) | B3 回放四种策略均未确认七道正题，等费用复核仍无新增命中，a05 告警。 | 单独记录追加复验的价格和结果。 |
+| [D3 训练数据选择与蒸馏](../molecular_dynamics/database/frontier/d3/README.md) | 保留原样本 | [独立分支，未合入主线](#git) | 四域四档预算，384 次拟合。最高档蒸馏后新接触误差从 8.285 升至 8.529 个百分点。 | 固定采购方案，增加独立参考。 |
+| [D4 反向设计与功能验证](../molecular_dynamics/database/frontier/d4/README.md) | 已复核历史排序，设计暂缓 | [独立分支，未合入主线](#git) | 五个母体的逐位更新相对静态矩阵改序 0/24。缺少可信构象占比，未做新功能实验。 | 待 D1、A3 通过，再检验同条件状态权重。 |
 | [E1 GPU 单步与短任务](../molecular_dynamics/database/frontier/e1/v2/SHORT.md) | 两轮已复核 | [已合入主线](#git) | v1 已归档。v2 双副本并行比同分桶串行省时 24.87%，20/20 副本复现，按历史参考 2/10 批合格。保留 V16。 | 已核算每个合格批次的成本。下一次只延长短轨迹，复查逐残基波动。 |
-| [E2 推测执行与精确校验](dynamic_protein_generation.md#e2) | 待独立验证 | 未见专项交付 | 已有推测执行方案，尚无目标随机过程的校正对照。 | 从谐振子、双阱验证路径分布和总设备时。 |
-| [E3 并行等待与退出事件](dynamic_protein_generation.md#e3) | 待独立验证 | 未见专项交付 | 已测试普通多副本调度，尚未验证并行退出时钟。 | 先测能否遗忘入口，再比较退出时间和出口分布。 |
-| [E4 事件存储与复算](dynamic_protein_generation.md#e4) | 待独立验证 | 未见专项交付 | 已有代表帧压缩和力复算诊断，未验收事件存储。 | 同时保留事件和无事件窗口，回读复核力、时间与权重。 |
+| [E2 推测执行与精确校验](../molecular_dynamics/database/frontier/e2/README.md) | 路径检查通过，未节时 | [独立分支，未合入主线](#git) | 两种合成过程各三档维数，逐步校正通过 6/6，末步校正 0/6。单机 CPU 更慢。 | 只改变目标力并发方式。 |
+| [E3 并行等待与退出事件](../molecular_dynamics/database/frontier/e3/README.md) | 仅快速混合组通过 | [独立分支，未合入主线](#git) | 理论均值均为 100 步，八副本在快速混合和入口锁定时分别估计 99.84、79.66 步。 | 只改变内部混合概率，真实跨态时钟继续关闭。 |
+| [E4 事件存储与复算](../molecular_dynamics/database/frontier/e4/README.md) | 无损差分通过，保留原件 | [独立分支，未合入主线](#git) | 八条轨迹 47 次过线全部保留，事件窗口接触误差 2.734 个百分点。另有九帧无损力能复算通过。 | 固定无事件窗抽样率 75%，换域验证。 |
 
 <a id="results"></a>
 ## 2　现有结果支持哪些决定
+
+**本轮继续保留原数据和直接积分。** [六项复核](dynamic_protein_progress/2026-12-30-d2-e4.md#results)中，D4 检查的是旧评分流程。逐位重算没有改变排序，仍无法判断真实构象占比的作用。E4 的过线记录完整，但低频窗口估计的接触频率未达标，不能据此丢弃全帧。
 
 ### 哪些结果可以直接沿用
 
@@ -66,6 +68,8 @@ K03、K04 依据[计时设计](../molecular_dynamics/database/frontier/e1/v2/MET
 
 <a id="git"></a>
 ## 3　哪些结果已经推送，哪些还留在本地
+
+**D2、D3、D4、E2、E3、E4 已独立推送。** 23:15:52（UTC+8）核对远端 [research/d2-e4-20261230](https://github.com/Zerong-Sun/muscle/tree/research/d2-e4-20261230)，首批[数据和代码](https://github.com/Zerong-Sun/muscle/tree/33f2afdfa6571c9ef604e723509eaef9bbc42f2e)与本地一致。六项主实验已在分支检出的输入上复跑，非计时输出一致。[逐项补记](dynamic_protein_progress/2026-12-30-d2-e4.csv) · [复算与费用](dynamic_protein_progress/2026-12-30-d2-e4.md#record)
 
 2026 年 12 月 30 日补记。第九条研究分支 [research/b4-c1-c2-20261230](https://github.com/Zerong-Sun/muscle/tree/d0956bcbf28364554f1d4c4b313ddc5948764d43) 已合入主线，包含 B4、C1、C2 的代码、实验原件、进度与计划。[三项交接](dynamic_protein_progress/2026-12-30-b4-c1-c2.md)列出验收界限。下表保留此前 8 条分支的快照。
 
@@ -100,7 +104,7 @@ K03、K04 依据[计时设计](../molecular_dynamics/database/frontier/e1/v2/MET
 
 - **本地口径。** [dynamic_protein_generation.md](dynamic_protein_generation.md)规定任务范围，[dynamic_protein_tracks.csv](dynamic_protein_tracks.csv)保留 21 个编号。研究数据以表中所引版本为准。早期[六体系 108 次试验](#local-7)仍为历史基线，只有 5 次进入时间预算、0 次四项共同达标，不与新版本的副本或题目重复累计。
 - **合并前的远端记录。** 用 `git ls-remote --heads origin` 读取分支头，按提交号读取 Git 树，将报告和代表性结果与本地文件逐项比较。`git hash-object --no-filters` 可核对本地内容。快照中标记已推送仅表示所列文件在该提交中可核实，不表示全量附件已逐个复现、分支已合并或科学目标已通过。
-- **快照原件。** [2026-12-30.csv](dynamic_protein_progress/2026-12-30.csv)列出每项的本地证据、建议动作和分支地址。[Git 文件核对记录](dynamic_protein_progress/2026-12-30-git.json)列出分支头、文件路径与对象编号。E1 分首轮和第二轮记录，统计时合并为一个方向。未见专项交付的方向仅按计划、目录和可见提交判断，未推断人员是否已开工。
+- **快照原件。** [2026-12-30.csv](dynamic_protein_progress/2026-12-30.csv)列出每项的本地证据、建议动作和分支地址。[Git 文件核对记录](dynamic_protein_progress/2026-12-30-git.json)列出分支头、文件路径与对象编号。E1 分首轮和第二轮记录，统计时合并为一个方向。[六项增量](dynamic_protein_progress/2026-12-30-d2-e4.csv)单独记录，旧快照保留当时的状态。
 
 <a id="local-files"></a>
 ### 仅在本地保留的引用

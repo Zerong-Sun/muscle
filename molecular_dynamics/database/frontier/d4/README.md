@@ -35,6 +35,6 @@
 .venv/bin/python molecular_dynamics/database/frontier/verify_studies.py --repeat d4
 ~~~
 
-[首轮规则](v1/PLAN.md) · [实验与判分](v1/run.py) · [输入和预测摘要](v1/results/2026-12-30/r01/freeze.json) · [判分回执](v1/results/2026-12-30/r01/receipt.json) · [环境与过程](../../../prd/dynamic_protein_progress/2026-12-30-d2-e4.md#files)
+[首轮规则](v1/PLAN.md) · [实验与判分](v1/run.py) · [输入和预测摘要](v1/results/2026-12-30/r01/freeze.json) · [判分回执](v1/results/2026-12-30/r01/receipt.json) · [环境与过程](../../../../prd/dynamic_protein_progress/2026-12-30-d2-e4.md#files)
 
-[probabilities.csv](../../../evaluations/2026-12-26/alkali_dynamic/probabilities.csv) · [measurements.csv 与 DOI](../../../evaluations/2026-12-26/alkali_sampling/measurements.csv) · [expected.csv](../../../evaluations/2026-12-26/alkali_dynamic/expected.csv) · [D1](../d1/README.md) · [A3](../a3/README.md)
+[probabilities.csv](../../../../evaluations/2026-12-26/alkali_dynamic/probabilities.csv) · [measurements.csv 与 DOI](../../../../evaluations/2026-12-26/alkali_sampling/measurements.csv) · [expected.csv](../../../../evaluations/2026-12-26/alkali_dynamic/expected.csv) · [D1](../d1/README.md) · [A3](../a3/README.md)

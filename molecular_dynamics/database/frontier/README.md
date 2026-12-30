@@ -2,7 +2,7 @@
 
 截至 2026 年 12 月 30 日，9 条研究分支已合入主线，覆盖 14 个方向的阶段结果。B2 的 12 个结构起点仍需验证能否进入另一个稳态。D1 暂缓扩库，连续模拟沿用 V16。
 
-[动态蛋白质研究进度](../../../prd/dynamic_protein_progress.md) · [研究总计划](../../../prd/dynamic_protein_generation.md) · [任务分工表](../../../prd/dynamic_protein_tracks.csv)
+[动态蛋白质研究进度](../../../prd/dynamic_protein_progress.md) · [研究总计划](../../../prd/dynamic_protein_generation.md) · [任务分工表](../../../prd/dynamic_protein_tracks.csv) · [D2 至 D4、E2 至 E4 首轮结果与复算](../../../prd/dynamic_protein_progress/2026-12-30-d2-e4.md)
 
 [B4 已知端点路径](b4/README.md)、[C1 平衡权重](c1/README.md)和[C2 带权通量](c2/README.md)已完成合成验证。六道公开端点题保留候选，真实通道、平衡占比和跨态时间暂缓交付。[三项结果与下一轮验收](../../../prd/dynamic_protein_progress/2026-12-30-b4-c1-c2.md) · [离线复核脚本](verify_b4_c1_c2.sh)
 

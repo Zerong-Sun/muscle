@@ -36,6 +36,6 @@
 .venv/bin/python molecular_dynamics/database/frontier/verify_studies.py --repeat d3
 ~~~
 
-[首轮规则](v1/PLAN.md) · [实验与判分](v1/run.py) · [输入和预测摘要](v1/results/2026-12-30/r01/freeze.json) · [判分回执](v1/results/2026-12-30/r01/receipt.json) · [环境与过程](../../../prd/dynamic_protein_progress/2026-12-30-d2-e4.md#files)
+[首轮规则](v1/PLAN.md) · [实验与判分](v1/run.py) · [输入和预测摘要](v1/results/2026-12-30/r01/freeze.json) · [判分回执](v1/results/2026-12-30/r01/receipt.json) · [环境与过程](../../../../prd/dynamic_protein_progress/2026-12-30-d2-e4.md#files)
 
 [D1 panel.npz](../d1/v1/runs/2026-12-29-D1-001/panel.npz) · [acquisition.csv](../d1/v1/runs/2026-12-29-D1-001/acquisition.csv) · [留出域与输入](../d1/v2/transfer/README.md#split) · [分域统计](v1/domains.py)
