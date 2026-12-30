@@ -1,0 +1,21 @@
+{
+  "code": {
+    "molecular_dynamics/database/frontier/d3/v1/PLAN.md": "195b889942aad2736bc8268b7181cf36725152d1c6cecae43235e7ca0b301696",
+    "molecular_dynamics/database/frontier/d3/v1/run.py": "d42d31a0786999c2c6a628bc7ad8fe8fcf1af7c574b217155d3ba5175edbc521",
+    "molecular_dynamics/database/frontier/study.py": "543c2616934bf3222ab0fb0f8a2f77019c582a7577b60ba02a8b4d467e4975f2"
+  },
+  "cpu_s": 0.165768,
+  "files": {
+    "chains.csv": "8cc22f3d3d2b2891ad155a75875cff7df91020cdd44c70606cdd2ec34b5d71a2",
+    "models.csv": "0ec677f311e5b8774d5d950822b7c63834204bf687ff9f0f97efed42f4e5f52d"
+  },
+  "host": "arm64",
+  "inputs": {
+    "molecular_dynamics/database/frontier/d1/v1/runs/2026-12-29-D1-001/acquisition.csv": "1a2c0ee03d0b3949d7f03d4eabc14a775a4e273f2ade6b587ef767c10ac228be",
+    "molecular_dynamics/database/frontier/d1/v1/runs/2026-12-29-D1-001/panel.npz": "9ac480099010a1726853f63c30efadfd737680c1e5fd3767873e42dc62b36822"
+  },
+  "numpy": "2.4.6",
+  "python": "3.11.5",
+  "system": "Darwin",
+  "wall_s": 0.16843995894305408
+}
