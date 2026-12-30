@@ -1,0 +1,3 @@
+# Numerical fixtures and CSV bytes form part of the offline verification.
+**/*.npz -filter -diff -merge -text
+**/*.csv -text whitespace=cr-at-eol

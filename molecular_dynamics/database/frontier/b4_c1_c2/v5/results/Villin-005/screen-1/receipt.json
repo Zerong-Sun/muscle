@@ -1,0 +1,22 @@
+{
+  "method": "screen",
+  "half": 1,
+  "system": "a7fb247587d39ca06916df137e3d569aba5e91a5b5cb478762bf78b28f3a4c73",
+  "hardware": {
+    "DeviceIndex": "0",
+    "DeviceName": "Apple M2 Pro",
+    "OpenCLPlatformIndex": "0",
+    "OpenCLPlatformName": "Apple",
+    "Precision": "single",
+    "UseCpuPme": "false",
+    "DisablePmeStream": "false"
+  },
+  "setup_s": 0.35062962491065264,
+  "simulation_s": 10.653082333970815,
+  "save_s": 0.019449375104159117,
+  "files": {
+    "runs.csv": "b3fcb019b568cfe5aad133b731c3896c27d0f919bba6a1ce7f80473209f871c2",
+    "costs.csv": "6a773d218dd1a4f439d1e5e185c1550ec678d9a7eef4dbb6222526c5df06c02c",
+    "frames.npz": "fabc0b5834ae0379181e20ac5e46eef9d7b05e8f087888ac911260b44c79964f"
+  }
+}

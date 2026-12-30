@@ -1,0 +1,27 @@
+{
+  "n": 384,
+  "distinct": 384,
+  "ess_frac": 1.0,
+  "max_relative": 1.0,
+  "raw_hits": 27,
+  "native": 41,
+  "block_s": [
+    7.862702416954562,
+    7.894327917136252,
+    7.854913791874424,
+    7.8839125412050635
+  ],
+  "prefix_s": 14.754528003977612,
+  "allocate_s": 0.008690329035744071,
+  "refresh_and_suffix_s": 14.58717137388885,
+  "score_and_archive_s": 0.3790994621813297,
+  "setup_s": 1.5468667910899967,
+  "upper": 0.4947916666666666,
+  "worst_point": "hit_200fs",
+  "worst_error": 0.010416666666666666,
+  "hit": 0.0703125,
+  "unresolved": 0.9296875,
+  "hit_normalized": 0.0703125,
+  "mass": 1.0,
+  "quality": true
+}

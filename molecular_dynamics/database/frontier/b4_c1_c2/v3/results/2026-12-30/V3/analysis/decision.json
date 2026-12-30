@@ -1,0 +1,31 @@
+{
+  "arm_seconds": {
+    "ref": 87.72309779189527,
+    "direct": 44.684924124740064,
+    "joint": 44.757228791713715
+  },
+  "audit_s": 0.7364991668146104,
+  "ref_hits": 14,
+  "ref_censored": 226,
+  "support": true,
+  "comparable": false,
+  "ratio": null,
+  "low": null,
+  "high": null,
+  "hundred": false,
+  "wall_s": 174.96614258317277,
+  "files": {
+    "accuracy.csv": "466e107ea94dee1ae70bc9a4da95ba199106e9c62171a831fcd8f580dd60b104",
+    "ancestry.csv": "ea339d1a5b7fc4e8bc1a3373df25d7977b9006b85e58c1bf1a2ba0195c3b161e",
+    "boxes.csv": "ba77740b983f0942817c066e8e57889266045042aee4fcb541c797dd918c8416",
+    "costs.csv": "8d0a27a3840d53628be6953b8bdb23bbe48e11450677f9ed4b500b33c0b58dd1",
+    "duration.csv": "86f71532a29e54fdb9944afb2a2e633d3cc98402420e14d59febdb7d67aa2ced",
+    "events.csv": "3945114dc1f41a5e82de3d57d68dd30676fd72ea03d857508601c9f9f36f0c80",
+    "sites.csv": "06941fb5c977d302ff04544fa1838bd291cc020203f89da12bffd9e531def60e",
+    "summary.csv": "140a68da1fe555f3ec909a2548c3bfd4ed79e0bf084cc60561fcab9563eaa73f"
+  },
+  "inputs": {
+    "wall": "dff61d4e5866b67bb67166d46e88d7efb1eaba6c991916d7a91aa4df33bb82b0",
+    "program": "f3c078d30739878ff410354aa6dd9da266aab3f8866fa5711b968c8f9455386b"
+  }
+}

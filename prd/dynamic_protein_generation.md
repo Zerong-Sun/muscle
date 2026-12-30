@@ -2,7 +2,7 @@
 
 给定蛋白质序列和环境，我们希望生成它可能采用的多种结构，估计各状态的占比，并在有时间证据时预测它接下来去哪里、要等多久。**建议先验证一种事件驱动的模拟方式。让模型预测下一次状态变化和等待时间，把物理计算集中在寻找新状态和验证跃迁上。** 最终看同等训练预算下，模型在未见家族和折叠上的表现，以及达到同等质量的数据生成成本能否降到基线的 1%。截至 2026-12-30，项目仍未证明等精度百倍加速。
 
-[最新研究进度](dynamic_protein_progress.md) · [B4、C1、C2 实验交接](dynamic_protein_progress/2026-12-30-b4-c1-c2.md) · [GitHub 推送记录](dynamic_protein_progress.md#git) · [方向与优先级](#map) · [静态模型的局限](#limits) · [本项目进展](#progress) · [目标与百倍口径](#goal) · [新模拟框架](#event) · [A 评测与数据](#a) · [B 跨态搜索](#b) · [C 数学与物理](#c) · [D 生成与学习](#d) · [E 计算与存储](#e) · [如何并行](#start) · [复算与来源](#refs)
+[Villin 五轮实测与后续计划](../molecular_dynamics/database/frontier/b4_c1_c2/README.md#next) · [最新研究进度](dynamic_protein_progress.md) · [B4、C1、C2 实验交接](dynamic_protein_progress/2026-12-30-b4-c1-c2.md) · [GitHub 推送记录](dynamic_protein_progress.md#git) · [方向与优先级](#map) · [静态模型的局限](#limits) · [本项目进展](#progress) · [目标与百倍口径](#goal) · [新模拟框架](#event) · [A 评测与数据](#a) · [B 跨态搜索](#b) · [C 数学与物理](#c) · [D 生成与学习](#d) · [E 计算与存储](#e) · [如何并行](#start) · [复算与来源](#refs)
 
 2026 年 12 月 30 日，[9 条研究分支](dynamic_protein_progress.md#git)已合入主线，覆盖 14 个方向。[B3 第四轮](https://github.com/Zerong-Sun/muscle/tree/f30e52c57de2d7e183c1aa388b97748c01fa4143/molecular_dynamics/database/frontier/b3)保存在独立分支，V17 长测仍在本地。 [仅本地可查的资料](#local-files)按原路径列在文末。
 
@@ -275,6 +275,8 @@ $$
 <a id="b4"></a>
 ### B4　已知 A 和 B，求连接它们的通道
 
+**2026 年 12 月 30 日联合实测。** [Villin 侧链独立参照](../molecular_dynamics/database/frontier/b4_c1_c2/v3/README.md)在 1 皮秒内确认 14/240 次局部换向。下一轮优先锁定在长轨迹中有独立往返的两个稳态，记录未决路径。
+
 **2026 年 12 月 30 日，[合成路径通过，公开题仅筛选](../molecular_dynamics/database/frontier/b4/README.md)。** 高势垒每法 262,144 条路径，分界法 65.87 倍，精确条件法 80.23 倍。公开端点 14/18 个候选通过，通道对模型敏感。下一轮换环境和初速独立发射，检验通道能否复现。[验收与复算](dynamic_protein_progress/2026-12-30-b4-c1-c2.md#files)
 
 比较最小能量路径初猜、几何插值、生成式桥接和转移路径采样。参考 [Gen-COMPAS，Nature 2026](https://www.nature.com/articles/s41586-026-11025-1)，用生成器提出中间结构，从中间点按目标条件发射多条无引导轨迹，记录先到哪个核心区。对没有到达任一端的轨迹保留未决比例，不能只拿快速命中的结果算概率。
@@ -286,6 +288,8 @@ $$
 
 <a id="c1"></a>
 ### C1　哪些大步提案能恢复正确的平衡权重
+
+**2026 年 12 月 30 日联合实测。** [独立增量复验](../molecular_dynamics/database/frontier/b4_c1_c2/v4/README.md)把联合误差上界从 5.80 降到 1.42，仍未达标。只校正新增观测。以留出残差方差和预测成本决定是否训练更大的提案模型。速度噪声权重不能解释为平衡占比。
 
 **2026 年 12 月 30 日，[可解体系三轮验证](../molecular_dynamics/database/frontier/c1/README.md)。** 慢坐标宽覆盖并按条件恢复 32 个快变量时 512 点通过。全维扩宽到 8,192 点仍未过。真实体系缺少可核验的正反概率。下一轮留出未覆盖状态，检验快变量条件还原与反向密度。[验收与复算](dynamic_protein_progress/2026-12-30-b4-c1-c2.md#files)
 
@@ -301,6 +305,8 @@ $$
 
 <a id="c2"></a>
 ### C2　用带权分支集中计算稀有跃迁
+
+**2026 年 12 月 30 日联合实测。** [共享检查点实测](../molecular_dynamics/database/frontier/b4_c1_c2/v5/README.md)恢复全部初态配对。加水准备后原始用时比 1.134，首达误差未过。下一轮用不同祖先数和同误差总用时控制预算，[禁止直接相乘各层倍数](../molecular_dynamics/database/frontier/b4_c1_c2/README.md#math)。
 
 **2026 年 12 月 30 日，[三阱通量通过，交付倍数未定](../molecular_dynamics/database/frontier/c2/README.md)。** 24 槽每步分支两次通过。分层版在 576 槽的通量误差效率改善 713 倍，直接法在固定精度复验中一次未稳。下一轮在带历史的连续体系用同一回注规则复验。[验收与复算](dynamic_protein_progress/2026-12-30-b4-c1-c2.md#files)
 

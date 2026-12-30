@@ -1,0 +1,56 @@
+[
+  {
+    "arm": "ref",
+    "block": 0,
+    "cold_s": 20.687041791854426,
+    "ledger": "b235a0b1dd1fab12da1e9b363dd52b90b0d987e2f4100a11a81a6157b90f9abd"
+  },
+  {
+    "arm": "direct",
+    "block": 0,
+    "cold_s": 2.995382333174348,
+    "ledger": "b4d9532760db1fa12cdf4e7613f152ba4ec912a63478d58e12efe10690c9703a"
+  },
+  {
+    "arm": "joint",
+    "block": 0,
+    "cold_s": 2.3744909579399973,
+    "ledger": "285bcfe8549df38697cf837f880b13f4ca032381832168aba8dc2c3f8d0905d9"
+  },
+  {
+    "arm": "direct",
+    "block": 1,
+    "cold_s": 2.9889418750535697,
+    "ledger": "e06289a97e1ddd7fa1c184b95de3d584ada1299013ac20169eded98cc50f6524"
+  },
+  {
+    "arm": "joint",
+    "block": 1,
+    "cold_s": 2.3843702089507133,
+    "ledger": "a0669e75557a187ef7b0ce7117a583528d18652d5fa78d0b8124d1466183c46c"
+  },
+  {
+    "arm": "ref",
+    "block": 1,
+    "cold_s": 20.09086662507616,
+    "ledger": "b23c4c8d7a9af7a14ccc1e349004335d06a104a0672744d0526c5ed9e86fdea9"
+  },
+  {
+    "arm": "joint",
+    "block": 2,
+    "cold_s": 2.380340959178284,
+    "ledger": "1681d2c317f300d09a4392be0eee869f3cb9d9e4b6b27e70b688ead53bc7bfd1"
+  },
+  {
+    "arm": "ref",
+    "block": 2,
+    "cold_s": 20.12495491700247,
+    "ledger": "a1607b6b7df098b23055afea4b23867c1300680bf4f9adf3b88c5e46f8ea94a0"
+  },
+  {
+    "arm": "direct",
+    "block": 2,
+    "cold_s": 2.998883250169456,
+    "ledger": "afea18762c5d39cd1aad2515eac000337128e9722e242d246289a285a61ee86c"
+  }
+]
