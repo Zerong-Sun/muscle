@@ -1,0 +1,14 @@
+{
+  "cpu_s": 0.08676700000000001,
+  "files": {
+    "allocation.csv": "06f343f22b00a4ecdebc036ccb202e00901d20381c167767a4eaadc2023c1cd7",
+    "budget.csv": "6ccc0fafc31c3a2b31820413ca53bc2400524de9865ad0ce63c8dfa3d4f4c289",
+    "cases.csv": "67624c4c80505e8c29e07969723cd1c2b21be549731cf80d01ee7d8857b32c5a",
+    "freeze.json": "eea9356c1917ac87dddd1090ffd8e254689819cdef67af4e33f0180a2cb96411",
+    "values.csv": "6a241759ac7a4fcccc1135c690c629baa456e64fa78927bdf9f13879e967ffd3"
+  },
+  "references": {
+    "molecular_dynamics/database/frontier/d2/v1/judge.csv": "d35bafa0bf32a4e0d5841c8993ceec2efa12456f470a93294ccf0b20c23d6aee"
+  },
+  "wall_s": 0.08689595782198012
+}

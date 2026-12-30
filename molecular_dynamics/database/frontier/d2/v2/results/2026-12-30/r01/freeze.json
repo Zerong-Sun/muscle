@@ -1,0 +1,24 @@
+{
+  "code": {
+    "molecular_dynamics/database/frontier/d2/v2/PLAN.md": "42e6e53f27508843073752f0f6a8a53f5f4287bfdf5df286e1cd5a7fafedf8e2",
+    "molecular_dynamics/database/frontier/d2/v2/extract.py": "7ee148986d4b00c819960269cd1b2cfc133f339cf812e2db0e33a5f341b5ce3d",
+    "molecular_dynamics/database/frontier/d2/v2/run.py": "456f03d459896453bbf3962ca16483270e48d54284c120a77de1730b0a5c3ae0",
+    "molecular_dynamics/database/frontier/round2.py": "e1bd3cfdf894def0acec352f03461439710dcd236cd710f5f42d9a7548817fe9",
+    "molecular_dynamics/database/frontier/study.py": "543c2616934bf3222ab0fb0f8a2f77019c582a7577b60ba02a8b4d467e4975f2"
+  },
+  "cpu_s": 0.388245,
+  "files": {
+    "allocation.csv": "05c58330cd1e972824bf1d71ea5d85a8fff1f0d6724556a1538dced8c55413c0",
+    "calibration.csv": "c3c40e561d70446010fb2a6c55d17b7441ec1a39a2eb22b01db53267ea2f9c9f",
+    "marginal.csv": "2b9165c324a23c0e15282cc9380e4f93af2c7eea455af80809b4e5079659aff3",
+    "predictions.csv": "20038eb622bf47c40ef9de513914fc9ca4c1fb2cfc9d936245b4b74a75f254a0"
+  },
+  "host": "arm64",
+  "inputs": {
+    "molecular_dynamics/database/frontier/d2/v1/replay.csv": "54c44bc475c8873946319265f865a7ca855220ffcecb498e443dd71629e708b7",
+    "molecular_dynamics/database/frontier/d2/v2/rounds.csv": "20a72c9754a97ce698bea706e77c112b34595f9b3658b0bf01cd101b592b1186"
+  },
+  "numpy": "2.4.6",
+  "python": "3.11.5",
+  "wall_s": 0.38895129202865064
+}

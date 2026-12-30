@@ -1,0 +1,1 @@
+TypeError f1 while decoding the first packed contact byte array. No metrics written. Keep uint8 for contacts and restore floating-point views only for coordinate payloads.

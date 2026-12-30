@@ -1,0 +1,17 @@
+{
+  "code": {
+    "molecular_dynamics/database/frontier/e2/v1/PLAN.md": "585dd17192399ab303909a0f04691662647a6a2375940e4613ff27dcddc84c6c",
+    "molecular_dynamics/database/frontier/e2/v1/run.py": "4c4595ce77ffc7dfa525efbd7a4495bd8007b1f45e8c1627fe66eb8ecc23c269",
+    "molecular_dynamics/database/frontier/study.py": "543c2616934bf3222ab0fb0f8a2f77019c582a7577b60ba02a8b4d467e4975f2"
+  },
+  "cpu_s": 8.586651,
+  "files": {
+    "acceptance.csv": "ffd888ed4658f3ad2d04fc48bf75113db2673ac986e8b056c82573b16c69f67a"
+  },
+  "host": "arm64",
+  "inputs": {},
+  "numpy": "2.4.6",
+  "python": "3.11.5",
+  "system": "Darwin",
+  "wall_s": 8.73249745904468
+}

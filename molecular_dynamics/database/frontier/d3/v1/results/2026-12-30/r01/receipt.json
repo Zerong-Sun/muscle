@@ -1,0 +1,24 @@
+{
+  "cpu_s": 0.548006,
+  "files": {
+    "ablation.csv": "a357245b50bd67b3c1a98025dda62b3fa22420e98151d7d2cf5eb992de82e26e",
+    "chain_summary.csv": "da52c1dbfb0627d4e1904f40a4064bdba47f0d6be74411f8498cf15b59063bc9",
+    "chains.csv": "8cc22f3d3d2b2891ad155a75875cff7df91020cdd44c70606cdd2ec34b5d71a2",
+    "curve.csv": "64673a865116cdb78a712627bbb1c34dc58151c17fb09f1657f9a60acd6de93a",
+    "freeze.json": "c2d8a0b7991d7ea52242e837f50614a32905cf7e9a861fd68a499628ea4f6da0",
+    "models.csv": "0ec677f311e5b8774d5d950822b7c63834204bf687ff9f0f97efed42f4e5f52d",
+    "synthetic.csv": "fccb6dfb986b1803bd2d812fc390d4ae12bb3b7e300a2564e7fe9001c5bdba6c"
+  },
+  "references": {
+    "molecular_dynamics/database/frontier/d1/v2/transfer/runs/2026-12-29-D1-E02/1ng6A02/320_1.npz": "7aa318154cfbac03a106e02947f31c50a1243494f5c774a7d9d033ed0564ff05",
+    "molecular_dynamics/database/frontier/d1/v2/transfer/runs/2026-12-29-D1-E02/1ng6A02/320_2.npz": "b3ff98d1e14a9bcb967c2d78c9d60b04d82342a440cdcb8542068f41ae88393e",
+    "molecular_dynamics/database/frontier/d1/v2/transfer/runs/2026-12-29-D1-E02/1pyvA00/320_1.npz": "080b02904361272fd4f3fed4082cb3d21e036ee329225322e5689fa46cf0a59f",
+    "molecular_dynamics/database/frontier/d1/v2/transfer/runs/2026-12-29-D1-E02/1pyvA00/320_2.npz": "d7e63b4e27610c74d81e6c57b7832feab0170ec3b2067518dc813bf603cac784",
+    "molecular_dynamics/database/frontier/d1/v2/transfer/runs/2026-12-29-D1-E02/1rquA01/320_1.npz": "df73977cdf6b2d25fd3fcbb31c3fd0891cb3962867b44e9a761206aed28cc9a0",
+    "molecular_dynamics/database/frontier/d1/v2/transfer/runs/2026-12-29-D1-E02/1rquA01/320_2.npz": "08692c80f22f1feaa12d4119079494e6271fa32e9a3e0341778768e1a1727d13",
+    "molecular_dynamics/database/frontier/d1/v2/transfer/runs/2026-12-29-D1-E02/2a28A00/320_1.npz": "c755b284c9942811bdd7fd03562981e7461765fb6f84ecde4fcf3e989974cbd3",
+    "molecular_dynamics/database/frontier/d1/v2/transfer/runs/2026-12-29-D1-E02/2a28A00/320_2.npz": "8a20d679e06ba2da4c0ec2110ad20ed8693714df831ffb97f41df138b6f6ffe0",
+    "molecular_dynamics/database/frontier/d1/v2/transfer/runs/2026-12-29-D1-E02/input/prepared.npz": "a1134e01488d31ebe209462936ddcc436c483581989544ef660b196c1d6f7c1b"
+  },
+  "wall_s": 0.5529631250537932
+}

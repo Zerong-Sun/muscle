@@ -1,0 +1,11 @@
+action,n,net
+shear/direct,174,0.034482758620689655
+shear/hybrid,174,0.011494252873563218
+selective/hybrid,174,0.005747126436781609
+selective/direct,174,0.0
+selective/frontier,174,0.0
+selective/reap_like,174,0.0
+selective/restart,174,0.0
+shear/frontier,174,0.0
+shear/reap_like,174,0.0
+shear/restart,174,0.0

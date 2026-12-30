@@ -1,0 +1,19 @@
+{
+  "cpu_s": 2.2896900000000002,
+  "files": {
+    "ablation.csv": "dbb1fa2c7b3252b7e8f5965832942f566dc78f2775c3d7b9cc050f9eb1d0eec0",
+    "curve.csv": "61965dd45a1b95c491ca25ca7b5046757e81673f71f2c2943065373ede1fb4bf",
+    "fits.csv": "de89616a85a8de95959d83492aebdc5f30305e8ba81ac75ae67be801b63fd297",
+    "flips.csv": "0ee774dad3f045663f543ff3d9c3e394324640ef0cba066affbbad841555a424",
+    "freeze.json": "1c12858ecce216241645329e9db776f0d2cff0e371b4e989bd182170553c03c6",
+    "predictions.csv": "00cad34c0db5e89c03d493b787515d63f42fb1731fc098e4a744dbecae5bf7ce"
+  },
+  "inputs": {
+    "molecular_dynamics/database/frontier/b1/v2/external/inputs/1ng6A02.npz": "2e916bc469a8c102668f753b0313fe0b30f030c5c629a902d650efdf70819460",
+    "molecular_dynamics/database/frontier/b1/v2/external/inputs/1pyvA00.npz": "15896cf58dd4878f38549cc3d5b30f0da3107af180f145e2638ff3b01e2192f1",
+    "molecular_dynamics/database/frontier/b1/v2/external/inputs/1rquA01.npz": "f331da19febdd43c79d494373c2a366c1732c4971668888dacdf87967bc1c6bc",
+    "molecular_dynamics/database/frontier/b1/v2/external/inputs/2a28A00.npz": "5ee3ec388f9e008a9741ea9e84929a8c9147292ecc2b04d8e2c7df7f566abb93",
+    "molecular_dynamics/database/frontier/d1/v2/transfer/runs/2026-12-29-D1-E02/long/heldout.npz": "7b6bb6da4bbb69f13bfe8490466c331534aac2e3fdf870da4a2600cfa97bdf56"
+  },
+  "wall_s": 2.291000541066751
+}

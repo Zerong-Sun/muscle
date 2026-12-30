@@ -2,7 +2,7 @@
 
 Muscle 研究环境变化如何影响蛋白质功能、评分能否改善设计选择，以及怎样降低分子动力学模拟的计算成本。各方向的代码、数据和复算入口按项目组织。
 
-[动态蛋白质研究进度](prd/dynamic_protein_progress.md) · [研究总计划](prd/dynamic_protein_generation.md) · [任务分工表](prd/dynamic_protein_tracks.csv)
+[动态蛋白质研究进度](prd/dynamic_protein_progress.md) · [研究总计划](prd/dynamic_protein_generation.md) · [任务分工表](prd/dynamic_protein_tracks.csv) · [D2 至 D4、E2 至 E4 第二轮结果与复算](prd/dynamic_protein_progress/2026-12-30-d2-e4-v2.md)
 
 [A1 盲测与反例](molecular_dynamics/database/frontier/a1/README.md)已封存 8 道隐藏构象题、4 道对照题和 6 道路径题。[A2 数据与物理标签](molecular_dynamics/database/frontier/a2/README.md)已核验 5,128 条记录，仅 735 个连续片段可使用段内时差。
 

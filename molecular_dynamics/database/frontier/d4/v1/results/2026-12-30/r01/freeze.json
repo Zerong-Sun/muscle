@@ -1,0 +1,20 @@
+{
+  "code": {
+    "molecular_dynamics/database/frontier/d4/v1/PLAN.md": "11c2276d97135a3add555a72543631e3718153910a22f93737d5d8895970b6ec",
+    "molecular_dynamics/database/frontier/d4/v1/run.py": "5262e24f45755d4cee74c5143f32a1c847c2fbc68e468fc23d592215636a5a1b",
+    "molecular_dynamics/database/frontier/study.py": "543c2616934bf3222ab0fb0f8a2f77019c582a7577b60ba02a8b4d467e4975f2"
+  },
+  "cpu_s": 0.0015250000000000055,
+  "files": {
+    "control.csv": "d9209b4a8e5fae4866599b85d8ae46384d24e11159daa21374991e78c2606f75",
+    "ranks.csv": "cc8bf429fe5c689ccf4f2a464f4e6bcdb8f130bacc9f0ba01e77913da22873ec"
+  },
+  "host": "arm64",
+  "inputs": {
+    "evaluations/2026-12-26/alkali_dynamic/probabilities.csv": "6bc23d533faf324c0632c72eafc2a32fe9adc1625b4ce8e09986d704ff9334b6"
+  },
+  "numpy": "2.4.6",
+  "python": "3.11.5",
+  "system": "Darwin",
+  "wall_s": 0.0024025419261306524
+}

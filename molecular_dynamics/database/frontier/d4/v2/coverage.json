@@ -1,0 +1,14 @@
+{
+  "assays": {
+    "assays": 87,
+    "contacts": 0,
+    "groups_n": 6,
+    "paired": 0,
+    "runs": 0,
+    "sequence_n": 39
+  },
+  "observations": {
+    "not_run_linked": 14
+  },
+  "sha256": "2e2803d762c2c7f71e93cae13d2196789ff23831de3e560e138a21f45c4545e4"
+}
