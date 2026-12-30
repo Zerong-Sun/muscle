@@ -1,0 +1,12 @@
+{
+  "cpu_s": 0.30622099999999997,
+  "files": {
+    "exit.csv": "5b8567a1fe59d0ccc38ba77bde36da03e4e8c6e2c3c015bd4fac49d749f62a0e",
+    "freeze.json": "a0c352109c714bb84c710c4afac7a78424714c4e32f4616ed71d4d9947299012",
+    "gate.csv": "22ad2cc7ae4e13d493c5ff564523ef234185b44e27725609f2e02b6db6900d5d",
+    "summary.csv": "78405c47bbc892c0fe8efa8340c8a9cd01b6770f8af1b54c498bfa00835e40b1",
+    "truth.csv": "794c81c78933d73a6f206f5d7769111e345381a4123eb99a87a576b8c29b4a44"
+  },
+  "inputs": {},
+  "wall_s": 0.3124897500965744
+}
