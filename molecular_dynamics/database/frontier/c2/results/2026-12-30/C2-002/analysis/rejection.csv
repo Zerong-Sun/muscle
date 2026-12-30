@@ -1,0 +1,4 @@
+height,method,control,decision,first_block_weight,independent
+6,stratified,wrong_A,wrong_source,0.0,64
+6,stratified,shared_root,ancestry,0.0,1
+6,stratified,first_tick,unsteady,0.0,64

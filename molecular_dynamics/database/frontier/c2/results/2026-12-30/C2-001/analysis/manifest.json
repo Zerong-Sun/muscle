@@ -1,0 +1,13 @@
+{
+  "wall_s": 0.9318902080412954,
+  "cpu_s": 0.9024679999999999,
+  "bootstrap": 10000,
+  "code": "44c2c25b528a820174de7116e668449e37307f049641818efe33305f56381e50",
+  "outputs": {
+    "curves.csv": "25c0dcc498768cac4e2073e40736f9f8c923016cc8001352f274e4df15302c58",
+    "gains.csv": "600b608c91fe02b96f28bd24c39daa347ca75461a98bf1e8cacd8edc82837a7a",
+    "rejection.csv": "97156439d99ca8c80e07b730c008c7e9d2da83231b8be6ba5d4f63edd5f254f4",
+    "summary.csv": "796f1c0a48bcba5ab6b63c747da4382cd02fa3dad1e3a3d22ee7e63800de39a5",
+    "trace_checks.csv": "9c7e50c8980f06c980d92ab3d457cef38ba2d2f54645e1a1baa25a32cbf24cae"
+  }
+}

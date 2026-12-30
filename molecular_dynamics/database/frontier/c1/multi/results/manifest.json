@@ -1,0 +1,14 @@
+{
+  "cpu_s": 2.7749659999999996,
+  "finish": "2026-12-30T01:58:41+08:00",
+  "jobs": 1440,
+  "outputs": {
+    "metrics.csv": "723337c8557493f6054920d24ab64e3c2f3624c51a21ca7e08937abf503d66a8",
+    "plan.json": "d1ba08c10dc9a30ce3de59146e004173749fed4699e759791a521287c492797f",
+    "runs.csv": "091b7d26d636f2f86410a17dc6454322d32cdee54b1333b95ac8ce8a32de0c88",
+    "summary.csv": "30cdd9fdfb75285f6239b2fbdc33ab6cb7a9d22db34a5cb7e03c21d4975544eb",
+    "theory.csv": "c175d77b97190aee173eac59547a47869cb3a9224eedadf2d90049ce813f33e1",
+    "weights.parquet": "0ccf9701305b82ebdf76a92205f2df9278484eabbed9365aeec244eab46b43c9"
+  },
+  "wall_s": 2.784296124940738
+}

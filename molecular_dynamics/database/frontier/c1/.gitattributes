@@ -1,0 +1,3 @@
+# Small, immutable C1 samples used by the offline verification.
+results/weights.parquet -filter -diff -merge -text
+challenge/weights.parquet -filter -diff -merge -text

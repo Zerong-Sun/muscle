@@ -4,6 +4,8 @@
 
 [动态蛋白质研究进度](../../../prd/dynamic_protein_progress.md) · [研究总计划](../../../prd/dynamic_protein_generation.md) · [任务分工表](../../../prd/dynamic_protein_tracks.csv)
 
+[B4 已知端点路径](b4/README.md)、[C1 平衡权重](c1/README.md)和[C2 带权通量](c2/README.md)已完成合成验证。六道公开端点题保留候选，真实通道、平衡占比和跨态时间暂缓交付。[三项结果与下一轮验收](../../../prd/dynamic_protein_progress/2026-12-30-b4-c1-c2.md) · [离线复核脚本](verify_b4_c1_c2.sh)
+
 [A1 盲测与反例](a1/README.md)已封存 8 道隐藏构象题、4 道对照题和 6 道路径题。[A2 数据与物理标签](a2/README.md)已核验 5,128 条记录，仅 735 个连续片段可使用段内时差。
 
 [A3 实验约束](a3/README.md)的留出观测不支持统一赋权。[A4 分层评测](a4/README.md)在两域复现高置信度下误差上升，另有 4 道盲题触发近邻复核。

@@ -1,0 +1,2 @@
+method,slots,seed,decision,budget_each,training_each,warm_steps,production_steps,repeats,relative_flux,relative_lo95,relative_hi95,relative_sd,eff_reps,share,eff_roots,final_roots,steady,drift,residual,reported_mfpt,mfpt_lo,mfpt_hi,simulation_s,archive_s,check_s,compile_s
+direct,384,2026123006,unsteady,4718592,0,4096,8192,64,1.0053461192302262,0.9275423983186306,1.0877265296072098,0.3312962383251242,57.81933164691785,0.03186646433990895,637.7107195301027,384.0,-2.3267841842145032e-07,0.2614223714824532,0.0,,,,1.9460557920392603,0.00830075005069375,0.004367875168099999,0.0

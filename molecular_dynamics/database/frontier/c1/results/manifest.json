@@ -1,0 +1,23 @@
+{
+  "archive_wall_s": 0.056757125072181225,
+  "bytes": 282805654,
+  "finished": "2026-12-30T01:47:32+08:00",
+  "jobs": 2112,
+  "outputs": {
+    "answers.csv": "9e9b8c167e0192bde03d806b2f051e084bb9815b170383d5711ccde7a8d5fd47",
+    "balance.csv": "289a98a0f195a013bc54040af412f970c072b2352c4a72ef7f6b8c7a328234d9",
+    "overlap.csv": "b75751cc48f90fb4c10f3ada347984b88515ee7e6aa0d5173e07c146e4bc115e",
+    "plan.json": "f3425db52d2ceed3da92e9f7a23fc3ba4c843cfcc2db9d6d14715cfab97e8576",
+    "runs.csv": "154e7c12ee1f2ce521644c0e123d4f92f88982c4cb6125cd9aabda0359b23271",
+    "stages.csv": "6eec1c4e61bd5be078f9234028f8585fbf403f164a18a36d93a451f80a2520e9",
+    "weights.parquet": "ce8990ef00ed3e9c44c9005db19e94a1a6604de2943489f3909664f579a2fab2"
+  },
+  "reference_cpu_s": 0.732812,
+  "reference_wall_s": 0.7337372498586774,
+  "setup_cpu_s": 0.230524,
+  "setup_wall_s": 0.23857345804572105,
+  "summed_job_cpu_s": 9.532292999999985,
+  "summed_job_wall_s": 9.554826089879498,
+  "total_cpu_s": 10.63861,
+  "total_wall_s": 10.670746249845251
+}

@@ -1,0 +1,36 @@
+{
+  "python": "3.11.5 (main, Sep 11 2023, 08:31:25) [Clang 14.0.6 ]",
+  "system": "macOS-26.5.2-arm64-arm-64bit",
+  "numpy": "2.4.6",
+  "pyarrow": "21.0.0",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.6.4.2)",
+  "channels": [
+    "init",
+    "motion",
+    "recycle",
+    "phase",
+    "training"
+  ],
+  "code": {
+    "engine.py": "e22fc908e4345a2729f03e6d9939441568daa61b80f8d9a60673f914163d1646",
+    "walk.c": "8c33c9b97f021220d86df52c6c34b6439dd69cccb8b29455cbe68628c012947c",
+    "run.py": "d902aade5975db93d9cfc09ab9b8db4a93a350ea04daa26fde8cf5784df5fd75",
+    "PROTOCOL.md": "5ee606c6e1f3d39cbdbf18a7cd4b939bc846dbaf55d3b2d34a83b4f15c666fd4"
+  },
+  "outputs": {
+    "blocks.parquet": "5248e0060305da5546e42a3141faf541f003b553c8e92f0e51800287797dbbae",
+    "costs.csv": "36dd418463a1db093c0587fed5605cbc0d4a5d2cc0bed8f1b6f5126e8bf20701",
+    "families.parquet": "e43f665ee79caab919747bd3b3ad9910d553f09fe69e4fa7485897cdde1fa662",
+    "lineage.parquet": "2915af4bdef27d4b88f6bd681eab7465d9032829d3e0da15a835273e722e6b7f",
+    "methods.csv": "594440c7bf6a11721ad33d4d59e8be6e1365a5b7d83ae54144a7b7d06f7cf414",
+    "policy.parquet": "7bb3a04397ad0af192ec2e65dbc5e7944501d3155da77a2677493495cb50a7cd",
+    "runs.csv": "62c62d62fc74216db96082a7b7c108ac8753d32495c2d8d34bed7c53ba3a5a1d",
+    "truth.csv": "37cadedba874e2ba23f9a9c6d50d08cd453103ef251e8e911a5498a73726d64d"
+  },
+  "env": {
+    "VECLIB_MAXIMUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1"
+  }
+}

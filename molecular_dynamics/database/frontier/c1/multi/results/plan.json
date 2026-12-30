@@ -1,0 +1,30 @@
+{
+  "dims": [
+    2,
+    8,
+    32
+  ],
+  "inputs": {
+    "PROTOCOL.md": "2a5f02870e8eeaa13e2053990e0483bd95752095154ee357da583650ccbba56a",
+    "frozen.txt": "f69e61e6645049ab6ee9a21da2fa12d68f380fa637c8caf3d9d4a474850f4dcc",
+    "study.py": "8d4ae50cf049cb59edb4816d438c288c27f1ef5d14a20de1b50303335b4de147"
+  },
+  "methods": [
+    "wide_all",
+    "restore",
+    "offset_010",
+    "offset_035",
+    "skip_ratio"
+  ],
+  "numpy": "2.4.6",
+  "pyarrow": "21.0.0",
+  "reps": 32,
+  "seed": 412709,
+  "sizes": [
+    512,
+    2048,
+    8192
+  ],
+  "start": "2026-12-30T01:58:38+08:00",
+  "threads": 1
+}

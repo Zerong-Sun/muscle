@@ -1,0 +1,10 @@
+{
+  "protocol": "3c19365d6edb7f43551d6204bf8c502e5284a0611e4ed0bffba03c15cfcb8231",
+  "seed": 2026123004,
+  "system": "macOS-26.5.2-arm64-arm-64bit",
+  "python": "3.11.5",
+  "numpy": "2.4.6",
+  "scipy": "1.17.1",
+  "pyarrow": "21.0.0",
+  "wall_s": 3.705692125018686
+}

@@ -1,0 +1,25 @@
+{
+  "source": "f37f9402d26c738a6c58725993e25a99c4af2778e22f34d915dba08a0504ccdd",
+  "protocol": "f40a64a3e4073dad6f2ca55de13d283caa1e61dc891a529d8b1f9c4cfda76c1e",
+  "script": "449b281bba9e6d7def41e17a511aa17e6be3aabada4f7d619139e94eec876a71",
+  "rows": {
+    "cases": 6,
+    "geometry": 24,
+    "pilot": 162,
+    "holdout": 90,
+    "channels": 30,
+    "sensitivity": 18,
+    "failures": 0
+  },
+  "cpu_core_s": 5.455657,
+  "wall_s": 5.472726041916758,
+  "device": "CPU",
+  "gpu_device_s": 0,
+  "platform": "macOS-26.5.2-arm64-arm-64bit",
+  "python": "3.11.5",
+  "numpy": "2.4.6",
+  "scipy": "1.17.1",
+  "trials": 61632,
+  "proposals": 36344141,
+  "conditioned_paths": 15360
+}

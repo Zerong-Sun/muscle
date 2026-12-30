@@ -1,0 +1,39 @@
+{
+  "budgets": [
+    1024,
+    4096,
+    16384
+  ],
+  "inputs": {
+    "PROTOCOL.md": "5a488a95a078ea15b915816432add907fba0419d9cbfe5da92f19a95c94b9ec9",
+    "frozen.txt": "a7fb3f63f69c68d92f3625e7c2c8aaf16d921e81b93126c9e018f1f27e72e15a",
+    "kernels.py": "87717825ba73f279748fea2701b25cdad5167a6fdc3165b6fafd03e5c3224271",
+    "reference.py": "7b9dc8580e0233a1814fef0a2aa96132a52d2a332adf695b70e2f3767e01bcd7",
+    "run.py": "d521950612388f8ab8479d01d64953f215abfd3611a8df3994e607ed09040774"
+  },
+  "methods": [
+    "local",
+    "direct",
+    "delayed",
+    "is",
+    "balanced",
+    "bridge",
+    "no_reverse",
+    "no_jac",
+    "screen_only",
+    "missing",
+    "thin"
+  ],
+  "numpy": "2.4.6",
+  "platform": "macOS-26.5.2-arm64-arm-64bit",
+  "pyarrow": "21.0.0",
+  "python": "3.11.5 (main, Sep 11 2023, 08:31:25) [Clang 14.0.6 ]",
+  "reps": 32,
+  "root": 307231,
+  "start": "2026-12-30T01:47:22+08:00",
+  "systems": [
+    2,
+    4
+  ],
+  "threads": 1
+}

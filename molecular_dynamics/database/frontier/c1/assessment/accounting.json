@@ -1,0 +1,17 @@
+{
+  "analysis_cpu_s": 0.57542,
+  "analysis_wall_s": 0.576233291067183,
+  "bootstrap": 9999,
+  "finished": "2026-12-30T01:48:43+08:00",
+  "fixed_s": 0.9723107079043984,
+  "gate_total_cpu_s": 0.5041880000000001,
+  "gate_total_s": 0.5049357011448592,
+  "manifest": "0f54f913d71e978250dac87dc95cc388667f391650e9bc5f81e6aa553dd98dcd",
+  "program": "6d17c9bbfc26f979ed604653cb943cac7a06f8836b0618a6d2678e81d00442d3",
+  "protocol": "5a488a95a078ea15b915816432add907fba0419d9cbfe5da92f19a95c94b9ec9",
+  "tables": {
+    "comparisons.csv": "de5214f9b37f2084f092dafdbc93710b8c2f22cc9adbcfd3a0d3854937253494",
+    "metrics.csv": "7b5ec495cd16d24fe19ff012d8fa6ed2a677cb559582ba4e68f1322ecbe46ac7",
+    "summary.csv": "3eba7c424e1ee0f6d0ad688cdffff2bd53ce6e422041615054d9348ec4fbb646"
+  }
+}
