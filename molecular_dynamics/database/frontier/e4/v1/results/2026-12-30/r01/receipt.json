@@ -1,0 +1,20 @@
+{
+  "cpu_s": 3.791289,
+  "files": {
+    "evidence.zip": "92833eb69a56b2b4e3d8852baf2862502969af3124e2e49592c7a7f5b7603e08",
+    "force.csv": "aafe94496e93fd90c2f8f7c5234f936f2e8bc529f7af7a152ae961ac5d49f435",
+    "freeze.json": "67631327faeedc065ef8a73bff28b61007e11fb6bc986892fbbf1c0c457ab685",
+    "roundtrip.csv": "00f3cc882a372180788573235f10c2088a2b75a7b061e395d5f462cc226593ff",
+    "storage.csv": "36c44dd50b9696646a891b0139ea309c66ddcbc3ce5374487805c355434ca907",
+    "summary.csv": "5de42ff2a07745bddc959cf4cd497e7c1e0a142db7433dfde2b613793aab8d2c",
+    "windows.csv": "2bac678dd5544957c8bd40e138b622c84719a3cf0251a17a61f958d60155ae88"
+  },
+  "references": {
+    "molecular_dynamics/data/v1/topol.top": "c2f13b03ad40650626dd1a6feb3063c07e1f26ee4d26720d5e39673ea3092c2d",
+    "molecular_dynamics/data/v1/topol_Other2.itp": "492f457931019b051b4edf6a33d100474166a9d73fb0ec604fa6e0f66f15228c",
+    "molecular_dynamics/data/v1/topol_Protein.itp": "6d39fec61fb289f4fd4c1d75776b338cefcda06ddfa69f80c8e2c1559f8aff48",
+    "molecular_dynamics/data/v1/warm.gro": "adc88c4f2ca5e75d928d5fb52eb3cc87b8aa79c4dd6f849b1fde6b1768bb3b20",
+    "molecular_dynamics/database/v12/probe.py": "eb2769394bea437bc2e8e7ab6d0536b4cd4ae4ef637f98aae891d89bee30b166"
+  },
+  "wall_s": 3.774810916977003
+}
