@@ -1,0 +1,22 @@
+{
+  "code": {
+    "molecular_dynamics/database/frontier/e4/v1/run.py": "9ae437b1d9da6dca70d99d4473adc20977dd8180d75d14b7feca847ce1c70427",
+    "molecular_dynamics/database/frontier/e4/v2/PLAN.md": "9d9e4d00ee478ad70376835ca0ae01f73bba30d545695f963930e93428b45740",
+    "molecular_dynamics/database/frontier/e4/v2/run.py": "00287eb39c3cbb9a87c5b58064dba829bf7750389756e0dc54fc75ece74aabeb",
+    "molecular_dynamics/database/frontier/round2.py": "e1bd3cfdf894def0acec352f03461439710dcd236cd710f5f42d9a7548817fe9",
+    "molecular_dynamics/database/frontier/study.py": "543c2616934bf3222ab0fb0f8a2f77019c582a7577b60ba02a8b4d467e4975f2"
+  },
+  "cpu_s": 0.956162,
+  "files": {
+    "evidence.zip": "a52a9a97647c759a5080ef0c3e2b12c40597b9bb03d198c2a3b86545dcd8babb",
+    "storage.csv": "573a9af0317f78e0cb5eab390f58059672b7dbd0e61a4d8177486cb2751f5bda"
+  },
+  "host": "arm64",
+  "inputs": {
+    "molecular_dynamics/database/frontier/internal/results/conformations.npz": "d81dcdaf140ee65a32d0f769b4fee34e76a272971a47e36386075d72f6e052e7",
+    "molecular_dynamics/database/frontier/sampling/observations.npz": "48bffe2f6045435698ff583063b9321c6068a9b3eaa689be23902300c8db047b"
+  },
+  "numpy": "2.4.6",
+  "python": "3.11.5",
+  "wall_s": 0.9875727498438209
+}
