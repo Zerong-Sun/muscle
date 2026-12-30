@@ -1,0 +1,15 @@
+{
+  "cpu_s": 0.025180999999999995,
+  "files": {
+    "control.csv": "d9209b4a8e5fae4866599b85d8ae46384d24e11159daa21374991e78c2606f75",
+    "design_eval.csv": "8594415974bce2d03cc1a84a8b334eadcdedcab1ca9c29f97f6d8f68e6b857bc",
+    "freeze.json": "d90b009acf7d2b760ef49d3ccd53049a82d5d461922adee3305e118df8d94377",
+    "parents.csv": "6f36d3973ca89bcf17d3700ee3e84c124af0e9a9fa74842d278eea29cfa4e1d4",
+    "ranks.csv": "cc8bf429fe5c689ccf4f2a464f4e6bcdb8f130bacc9f0ba01e77913da22873ec",
+    "summary.csv": "24b8f14410bb2f456c2638d0d9896622efb6d73410b00c8191cd4aa6d5cf94a1"
+  },
+  "references": {
+    "evaluations/2026-12-26/alkali_sampling/measurements.csv": "eaf71586205c2c2e60644fa76badad3b9cb2e9a4d2832c7eb1581c4a8db36158"
+  },
+  "wall_s": 0.025963917141780257
+}
