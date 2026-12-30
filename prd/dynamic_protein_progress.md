@@ -1,6 +1,6 @@
 # 动态蛋白质生成研究进度｜21 个方向中 15 个已有实验，暂缓扩大训练库
 
-2026 年 12 月 30 日，**9 条研究分支已合入 `main`，覆盖[总计划](dynamic_protein_generation.md)中 14 个方向的阶段报告和关键结果。B4、C1、C2 的研究成果已归档。[B3](https://github.com/Zerong-Sun/muscle/tree/f30e52c57de2d7e183c1aa388b97748c01fa4143/molecular_dynamics/database/frontier/b3) 单列，另有 6 个方向尚未见独立交付。** 当前最重要的问题是从不同起点独立抵达并确认未知的第二态。B2 已得到 12 个短时可重复的起点，B3 第四轮新题仍未确认，D1 在新域上未通过联合精度要求。现有结果尚未证明能可靠预测真实蛋白的跨态时间，也未达到等精度百倍加速。
+2026 年 12 月 30 日，**10 条研究分支已合入 `main`，覆盖[总计划](dynamic_protein_generation.md)中 14 个方向的阶段报告和关键结果。B4、C1、C2 的研究成果已归档。[B3](https://github.com/Zerong-Sun/muscle/tree/f30e52c57de2d7e183c1aa388b97748c01fa4143/molecular_dynamics/database/frontier/b3) 单列，另有 6 个方向尚未见独立交付。** 当前最重要的问题是从不同起点独立抵达并确认未知的第二态。B2 已得到 12 个短时可重复的起点，B3 第四轮新题仍未确认，D1 在新域上未通过联合精度要求。现有结果尚未证明能可靠预测真实蛋白的跨态时间，也未达到等精度百倍加速。
 
 [Villin 五轮 GPU 实测](../molecular_dynamics/database/frontier/b4_c1_c2/README.md) · [B4、C1、C2 实验交接](dynamic_protein_progress/2026-12-30-b4-c1-c2.md) · [各方向进度](#tracks) · [已知结论与在研事项](#results) · [GitHub 推送记录](#git) · [下一轮优先级](#next) · [核对依据](#sources) · [合并前逐项快照](dynamic_protein_progress/2026-12-30.csv)
 
@@ -69,7 +69,7 @@ K03、K04 依据[计时设计](../molecular_dynamics/database/frontier/e1/v2/MET
 <a id="git"></a>
 ## 3　哪些结果已经推送，哪些还留在本地
 
-本轮 Villin 联合实测保存在本地分支 `research/b4-c1-c2-villin-20261230`，独立于下述已合入主线的阶段成果。
+第十条研究分支 [research/b4-c1-c2-villin-20261230](https://github.com/Zerong-Sun/muscle/tree/639e1c99ab2fdc989324a2df1d3746c575c1cf5b) 已合入主线，收录 Villin 五轮实测、复算材料、进度和后续计划。覆盖方向仍为 14 个。
 
 2026 年 12 月 30 日补记。第九条研究分支 [research/b4-c1-c2-20261230](https://github.com/Zerong-Sun/muscle/tree/d0956bcbf28364554f1d4c4b313ddc5948764d43) 已合入主线，包含 B4、C1、C2 的代码、实验原件、进度与计划。[三项交接](dynamic_protein_progress/2026-12-30-b4-c1-c2.md)列出验收界限。下表保留此前 8 条分支的快照。
 
