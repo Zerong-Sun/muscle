@@ -2,7 +2,7 @@
 
 2026 年 12 月 30 日，[B4、C1、C2 在显式水 Villin 的五轮联合实测](b4_c1_c2/README.md)完成。共享初态后单条路径配对通过，首次越界概率未达到等精度门槛。[成本](b4_c1_c2/costs.csv) · [下一轮计划](b4_c1_c2/README.md#next)
 
-截至 2026 年 12 月 31 日，11 条研究分支已合入主线，覆盖 21 个方向中的 20 个。B2 的 12 个结构起点仍需验证能否进入另一个稳态。D1 暂缓扩库，连续模拟沿用 V16。
+截至 2026 年 12 月 31 日，12 条研究分支已合入主线，覆盖全部 21 个方向。B2 的 12 个结构起点仍需验证能否进入另一个稳态。D1 暂缓扩库，连续模拟沿用 V16。
 
 [动态蛋白质研究进度](../../../prd/dynamic_protein_progress.md) · [研究总计划](../../../prd/dynamic_protein_generation.md) · [任务分工表](../../../prd/dynamic_protein_tracks.csv) · [D2 至 D4、E2 至 E4 第二轮结果与复算](../../../prd/dynamic_protein_progress/2026-12-30-d2-e4-v2.md)
 
@@ -32,4 +32,4 @@
 
 GPU 的精度与成本依据见 [V16 原始对照](../../gpu/diagnosis/V16.md)、[E1 第二轮复核程序](e1/v2/check.py)和[近场与远场计算方案](../README.md#math)。
 
-主线随 C3 收录了 B3 的[早期交接记录](b3/README-c3.md#decision)及其依赖。B3 四轮搜索另存于[独立分支](https://github.com/Zerong-Sun/muscle/tree/research/b3-20261230)，V17 长测留在本地。部分历史报告引用了未随分支提交的附件，原始引用保留在 [B3 题组](b3/v1/panel/README.md)、[B3 上游资料](b3/v2/upstream/README.md)、[内部评测](internal/ASSESS.md)、[方法说明](internal/METHODS.md)和[采样记录](sampling/README.md)中。
+主线随 C3 收录了 B3 的[早期交接记录](b3/README-c3.md#decision)及其依赖。[B3 四轮搜索](b3/README.md)现已合入主线，V17 长测留在本地。部分历史报告引用了未随分支提交的附件，原始引用保留在 [B3 题组](b3/v1/panel/README.md)、[B3 上游资料](b3/v2/upstream/README.md)、[内部评测](internal/ASSESS.md)、[方法说明](internal/METHODS.md)和[采样记录](sampling/README.md)中。

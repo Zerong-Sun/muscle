@@ -4,7 +4,7 @@
 
 [六项第二轮交接](dynamic_protein_progress/2026-12-30-d2-e4-v2.md) · [Villin 五轮实测与后续计划](../molecular_dynamics/database/frontier/b4_c1_c2/README.md#next) · [最新研究进度](dynamic_protein_progress.md) · [B4、C1、C2 实验交接](dynamic_protein_progress/2026-12-30-b4-c1-c2.md) · [GitHub 推送记录](dynamic_protein_progress.md#git) · [方向与优先级](#map) · [静态模型的局限](#limits) · [本项目进展](#progress) · [目标与百倍口径](#goal) · [新模拟框架](#event) · [A 评测与数据](#a) · [B 跨态搜索](#b) · [C 数学与物理](#c) · [D 生成与学习](#d) · [E 计算与存储](#e) · [如何并行](#start) · [复算与来源](#refs)
 
-2026 年 12 月 31 日，[11 条研究分支](dynamic_protein_progress.md#git)已合入主线，覆盖 21 个方向中的 20 个。[B3 第四轮](https://github.com/Zerong-Sun/muscle/tree/f30e52c57de2d7e183c1aa388b97748c01fa4143/molecular_dynamics/database/frontier/b3)保存在独立分支，V17 长测仍在本地。 [仅本地可查的资料](#local-files)按原路径列在文末。
+2026 年 12 月 31 日，[12 条研究分支](dynamic_protein_progress.md#git)已合入主线，覆盖全部 21 个方向。[B3 第四轮](../molecular_dynamics/database/frontier/b3/README.md)完成归档，独立验收未通过。V17 长测仍在本地。[历史附件与 B3 归档](#local-files)列在文末。
 
 <a id="map"></a>
 ## 1　哪些方向可以分开探索
@@ -258,7 +258,7 @@ $$
 
 **2026-12-30，[B3 v4](../molecular_dynamics/database/frontier/b3/README.md) 在开发题 h02 确认两次，独立验收未通过。** [本轮只改候选生成](../molecular_dynamics/database/frontier/b3/v4/PLAN.md)，每次仍用 5,120 步，每轮至多提名两处，每处复验两次。h02 直接组 2/6、混合组 0/6。两次确认均由提名半径外的两个起点重现。末三帧逐帧达到接触变化数量要求，与隐藏参照同向且持续的只有 1–2 对。29 道开发题中，1,392 个入选点里有近邻的从 144 个降至 0 个。[逐帧记录](../molecular_dynamics/database/frontier/b3/v4/RECORD.md#h02) · [分散程度](../molecular_dynamics/database/frontier/b3/v4/RECORD.md#diversity)
 
-[轨迹副本](../molecular_dynamics/database/frontier/b3/v4/replicas/README.md)确认 0/3，按结构域计 0/2。[补充晶体](../molecular_dynamics/database/frontier/b3/v4/additional/README.md)确认 0/3，主版在 1/3 道对照告警。a05 的直接组与混合组各 6/6 告警，共用同一批种子。[原定晶体筛查](../molecular_dynamics/database/frontier/b3/v4/crystal/README.md)无合格题，修订排重后的探索组单列 0/1。c02 的另一条路径未满足全链距离。暂不替换上轮基线，不报告加速倍数。[逐次记录](../molecular_dynamics/database/frontier/b3/v4/results/2026-12-30/combined/discoveries.csv) · [复核与复算](../molecular_dynamics/database/frontier/b3/v4/RECORD.md#verify) · [独立 B3 分支](https://github.com/Zerong-Sun/muscle/tree/research/b3-20261230)
+[轨迹副本](../molecular_dynamics/database/frontier/b3/v4/replicas/README.md)确认 0/3，按结构域计 0/2。[补充晶体](../molecular_dynamics/database/frontier/b3/v4/additional/README.md)确认 0/3，主版在 1/3 道对照告警。a05 的直接组与混合组各 6/6 告警，共用同一批种子。[原定晶体筛查](../molecular_dynamics/database/frontier/b3/v4/crystal/README.md)无合格题，修订排重后的探索组单列 0/1。c02 的另一条路径未满足全链距离。暂不替换上轮基线，不报告加速倍数。[逐次记录](../molecular_dynamics/database/frontier/b3/v4/results/2026-12-30/combined/discoveries.csv) · [复核与复算](../molecular_dynamics/database/frontier/b3/v4/RECORD.md#verify) · [补充审计](../molecular_dynamics/database/frontier/b3/v4/audit/EXTRA.md)
 
 **2026-12-30，B3 v3 仅调整候选生成，原提名规则与复验预算不变。** [主版本](../molecular_dynamics/database/frontier/b3/v3/PLAN.md)按起点结构在协同开合与分散扭转之间选择。开发题 t10 混合组首次通过全链确认，6 个种子中有 1 个成功，用 2,560 步。两根起点相距 0.01904 nm，均已在提名中心半径内。[独立复核](../molecular_dynamics/database/frontier/b3/v3/audit/README.md)支持短时重现，尚无从邻域外再访的证据。
 
@@ -530,9 +530,9 @@ SELECT status, count(*) FROM v11_md_observations GROUP BY status;
 - 语言模型和跨学科计算见 [Sample, Mix, or Verify](https://arxiv.org/abs/2610.23255)、[ExpDis](https://arxiv.org/abs/2610.10536)、[TTT-Discover](https://proceedings.mlr.press/v306/yuksekgonul26a.html)、[朗之万推测采样](https://arxiv.org/abs/2606.02455)。
 
 <a id="local-files"></a>
-### 历史附件与 B3 分支资料
+### 历史附件与 B3 归档
 
-以下路径相对于仓库根目录。[早期交接记录](../molecular_dynamics/database/frontier/b3/README-c3.md#decision)用于复核 C3 的输入。以下 B3 链接指向本研究分支，其他历史附件未随原有 8 条分支提交。
+以下路径相对于仓库根目录。[早期交接记录](../molecular_dynamics/database/frontier/b3/README-c3.md#decision)用于复核 C3 的输入。B3 的各轮记录现已纳入主线。其余历史附件沿用原路径。
 
 - <a id="local-1"></a>[第四轮候选生成与独立复验](../molecular_dynamics/database/frontier/b3/README.md)
 - <a id="local-2"></a>五体系各两次的均值见 `molecular_dynamics/database/frontier/internal/results/summary.csv`。
