@@ -1,0 +1,19 @@
+{
+  "inputs": {
+    "baths.npz": "9b334dd336b73e86fb455314462dedd4f80d5cb4d610fcc03ef84a4f5860d822",
+    "start.npz": "c63d9a7c5c013afecaaa174561bb8192fd7c8949f1c42cea40c9ec3493426f96",
+    "models.json": "654fee1ecfd584234d63cc04dd506e12d25acfda21c73dd4256fbd5c49b6031a"
+  },
+  "seed": 2026123093,
+  "python": "3.13.5 (main, Jun 11 2025, 15:36:57) [Clang 15.0.0 (clang-1500.1.0.2.5)]",
+  "source": {
+    "run.py": "674e065af0d62d2da54dd12952acabf5aa29ffff903033589c05dd1f357eadd0",
+    "study.py": "6cc65d7e2555694f306e8be4f30d1c5e5fb6b3ee08c11265be2d5c3b7f41913a",
+    "PROTOCOL.md": "c60d68ee69887b17f666cafbbd3a80ddd4fc7a44a742ddd9e2c6a04e2b586800"
+  },
+  "arms": {
+    "ref": 8,
+    "direct": 4,
+    "joint": 4
+  }
+}

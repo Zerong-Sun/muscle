@@ -1,0 +1,9 @@
+{
+  "files": {
+    "environment.json": "327c5df06ecf43a64d1f52a7b72100e79ed5cb8f050702959a5a4bcd69212bdb",
+    "freeze.json": "d794964f277dafc6ca83325fc6f5ee37b8085cf9aff7aadcbf5d70d9617f44a5",
+    "wall.csv": "aa8d11a38681adc80be2e258004b187a294373d6181c903607ef83744719d423"
+  },
+  "initial_s": 2.571019582916051,
+  "elapsed_s": 55.24347916711122
+}

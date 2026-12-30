@@ -1,0 +1,24 @@
+{
+  "python": "3.13.5",
+  "numpy": "2.5.5",
+  "arm_process_s": {
+    "direct": 31.038674250012264,
+    "screen": 21.757477207807824
+  },
+  "gpu_process_ratios": [
+    1.4861970856831022,
+    1.3668193510283602
+  ],
+  "controller_s": 0.08586308313533664,
+  "direct_read_score_s": 0.06802658294327557,
+  "screen_read_score_s": 0.04244870902039111,
+  "common_analysis_s": 0.321818124037236,
+  "direct_s": 31.514382040128112,
+  "screen_s": 22.207607124000788,
+  "ratio": 1.4190804918405218,
+  "legacy_water_preparation_s": 35.341729211155325,
+  "ratio_with_water": 1.1617181970948627,
+  "legacy_c5_including_reference_s": 294.06194920791313,
+  "ratio_with_c5": 1.0294267175888412,
+  "reached_100x": false
+}

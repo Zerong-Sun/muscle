@@ -1,0 +1,15 @@
+{
+  "openmm": "8.6.1",
+  "numpy": "2.5.5",
+  "system": "a7fb247587d39ca06916df137e3d569aba5e91a5b5cb478762bf78b28f3a4c73",
+  "hardware": {
+    "DeviceIndex": "0",
+    "DeviceName": "Apple M2 Pro",
+    "OpenCLPlatformIndex": "0",
+    "OpenCLPlatformName": "Apple",
+    "Precision": "single",
+    "UseCpuPme": "false",
+    "DisablePmeStream": "false"
+  },
+  "initial": "f703e9b78f399084ebdef1aff25bea6250d808c35b72285daf09999b874d164e"
+}

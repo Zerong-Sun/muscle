@@ -1,0 +1,42 @@
+{
+    "note": "Post hoc conditional variance for hits at 200 fs, not measured speed.",
+    "velocity_mismatches": [
+        {
+            "block": 29,
+            "water": 0,
+            "draw": 0,
+            "weight": 3,
+            "max_ca_nm": 1.430511474609375e-06
+        }
+    ],
+    "selection_disagreements": 0,
+    "direct_mid_crossed": 2,
+    "screen_mid_crossed": 2,
+    "screen_kept_hits": 49,
+    "direct_top_hits": 33,
+    "direct_remaining_hits": 50,
+    "quartet_counts": [
+        42,
+        32,
+        16,
+        5,
+        1
+    ],
+    "direct_pair_variance": 0.039055574024822695,
+    "direct_se": 0.0285246874160578,
+    "screen": {
+        "lottery_pair_variance": 0.02734375,
+        "projected_se": 0.037193000020395495,
+        "fixed_precision_ratio": 0.8346922805349642
+    },
+    "uniform_pair": {
+        "lottery_pair_variance": 0.018988715277777776,
+        "projected_se": 0.03477435875954451,
+        "fixed_precision_ratio": 0.9548398966059227
+    },
+    "oracle": {
+        "lottery_pair_variance": 0.010416666666666666,
+        "projected_se": 0.032104075770417295,
+        "fixed_precision_ratio": 1.1202848793908307
+    }
+}

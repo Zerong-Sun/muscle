@@ -1,0 +1,32 @@
+{
+  "source": {
+    "b4_c1_c2/v5/PROTOCOL.md": "c2cf196b9335e71ca779c274b7fae2d85951c86c31efff66c5cce2aa74775e3e",
+    "b4_c1_c2/v5/experiment.py": "0d35e59d023b6ad85bde5ee875d02aa9733d78812d79ae09dbb00b42e80e52f4",
+    "b4_c1_c2/v2/score.py": "ed5d6c1ecba378721273b693ecd7e4b5c45f38c640b7bfea03e030cdc4704f7d",
+    "b4_c1_c2/v2/design.py": "39c675099f88839d5415519aaf8b5fa26df8803d3e96433772640c1185d3bd94",
+    "b4_c1_c2/v2/worker.py": "6b90af91a8f7d31c3d5dc25f9081aa29aa757338ab1cbd7e01240c48f10bfa50",
+    "c5/v1/physical/physics.py": "afa646aaead44286efe69a4ddee403f45fae17724466c625a02c3a156b6ac8ee",
+    "c5/v1/physical/common.py": "ed3aeb5294a7cbc8fc02284ef2865f7cf3778a9040f14818cfa144bdc2ee7dbe",
+    "c5/v1/physical/design.json": "9e2eba4781eca48cdd5d23c2d65f840272bdab7fda6a5fc555039168e49d2f04"
+  },
+  "order": [
+    [
+      "direct",
+      0
+    ],
+    [
+      "screen",
+      0
+    ],
+    [
+      "screen",
+      1
+    ],
+    [
+      "direct",
+      1
+    ]
+  ],
+  "root": 2026123059,
+  "python": "3.13.5 (main, Jun 11 2025, 15:36:57) [Clang 15.0.0 (clang-1500.1.0.2.5)]"
+}
