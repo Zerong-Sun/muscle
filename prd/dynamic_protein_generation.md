@@ -2,7 +2,7 @@
 
 给定蛋白质序列和环境，我们希望生成它可能采用的多种结构，估计各状态的占比，并在有时间证据时预测它接下来去哪里、要等多久。**建议先验证一种事件驱动的模拟方式。让模型预测下一次状态变化和等待时间，把物理计算集中在寻找新状态和验证跃迁上。** 最终看同等训练预算下，模型在未见家族和折叠上的表现，以及达到同等质量的数据生成成本能否降到基线的 1%。截至 2026-12-30，项目仍未证明等精度百倍加速。
 
-[六项首轮交接](dynamic_protein_progress/2026-12-30-d2-e4.md) · [Villin 五轮实测与后续计划](../molecular_dynamics/database/frontier/b4_c1_c2/README.md#next) · [最新研究进度](dynamic_protein_progress.md) · [B4、C1、C2 实验交接](dynamic_protein_progress/2026-12-30-b4-c1-c2.md) · [GitHub 推送记录](dynamic_protein_progress.md#git) · [方向与优先级](#map) · [静态模型的局限](#limits) · [本项目进展](#progress) · [目标与百倍口径](#goal) · [新模拟框架](#event) · [A 评测与数据](#a) · [B 跨态搜索](#b) · [C 数学与物理](#c) · [D 生成与学习](#d) · [E 计算与存储](#e) · [如何并行](#start) · [复算与来源](#refs)
+[六项第二轮交接](dynamic_protein_progress/2026-12-30-d2-e4-v2.md) · [Villin 五轮实测与后续计划](../molecular_dynamics/database/frontier/b4_c1_c2/README.md#next) · [最新研究进度](dynamic_protein_progress.md) · [B4、C1、C2 实验交接](dynamic_protein_progress/2026-12-30-b4-c1-c2.md) · [GitHub 推送记录](dynamic_protein_progress.md#git) · [方向与优先级](#map) · [静态模型的局限](#limits) · [本项目进展](#progress) · [目标与百倍口径](#goal) · [新模拟框架](#event) · [A 评测与数据](#a) · [B 跨态搜索](#b) · [C 数学与物理](#c) · [D 生成与学习](#d) · [E 计算与存储](#e) · [如何并行](#start) · [复算与来源](#refs)
 
 2026 年 12 月 30 日，[10 条研究分支](dynamic_protein_progress.md#git)已合入主线，覆盖 14 个方向。[B3 第四轮](https://github.com/Zerong-Sun/muscle/tree/f30e52c57de2d7e183c1aa388b97748c01fa4143/molecular_dynamics/database/frontier/b3)保存在独立分支，V17 长测仍在本地。 [仅本地可查的资料](#local-files)按原路径列在文末。
 
@@ -380,7 +380,7 @@ $$
 <a id="d2"></a>
 ### D2　从大语言模型借用搜索与验证的算力分配
 
-**2026 年 12 月 30 日，[保留均匀分配](../molecular_dynamics/database/frontier/d2/README.md)。** B3 回放四种策略均未确认七道正题，等费用复核仍无新增命中，a05 告警。下一轮单独记录追加复验的价格和结果。
+**2026 年 12 月 30 日，[第二轮保留均分和独立复验](../molecular_dynamics/database/frontier/d2/README.md)。** 第二次复验淘汰了首次通过的 611 项中的 184 项。两档合成题均分召回率最高。下一步，单独记录每个复验槽的用时。[首轮记录](../molecular_dynamics/database/frontier/d2/README-v1.md)
 
 将每一轮选择明确为五种动作，产生更多候选、换方法、延长已有片段、补独立初速或做更昂贵的验证。先在开发集估计每种动作在不同难度下减少预期误差的幅度，按单位成本选择，保留随机探索份额。验证者相同、训练集相似时要估计共错率。
 
@@ -396,7 +396,7 @@ $$
 <a id="d3"></a>
 ### D3　从每个蛋白模拟相同时长，转向选择最有用的训练数据
 
-**2026 年 12 月 30 日，[保留原样本](../molecular_dynamics/database/frontier/d3/README.md)。** 四域四档预算，384 次拟合。最高档蒸馏后新接触误差从 8.285 升至 8.529 个百分点。下一轮固定采购方案，增加独立参考。
+**2026 年 12 月 30 日，[第二轮保留原始片段](../molecular_dynamics/database/frontier/d3/README.md)。** 960 次拟合，另做 56 次复算。最高预算删去整窗无接触记录后，新接触误差从 8.63 升至 27.38 个百分点。下一步，只改变片段权重，保留完整事件记录。[首轮记录](../molecular_dynamics/database/frontier/d3/README-v1.md)
 
 固定总设备时，正交比较**更多不同家族、每个家族更多状态、每条通道更多独立事件、更长的单条轨迹**。按开发集错例和模型分歧选下一批，再用留出家族检验。将创新点放在目标函数上，优化的是训练后误差下降量，避免按稀有度或帧数独自决策。
 
@@ -405,7 +405,7 @@ $$
 <a id="d4"></a>
 ### D4　从动态结构预测走向条件序列生成
 
-**2026 年 12 月 30 日，[已复核历史排序，设计暂缓](../molecular_dynamics/database/frontier/d4/README.md)。** 五个母体的逐位更新相对静态矩阵改序 0/24。缺少可信构象占比，未做新功能实验。下一轮待 D1、A3 通过，再检验同条件状态权重。
+**2026 年 12 月 30 日，[第二轮完成排序复核，设计暂缓](../molecular_dynamics/database/frontier/d4/README.md)。** 动态摘要使距离误差从 0.358 降至 0.151 纳米，温度排序从 109/120 降至 95/120。87 条实测均未关联模拟。下一步，待 D1、A3 和同条件测量就绪后再检验状态权重。[首轮记录](../molecular_dynamics/database/frontier/d4/README-v1.md)
 
 在 D1 通过后，给定期望的状态范围或条件响应，比较单结构设计、多状态同时约束和按预测占比约束三种方案。用独立模型、物理复核及留出实验逐级评价。参考 [Ensemble-IF，2026-12 预印本](https://arxiv.org/abs/2612.08313)，其模拟验证与实验功能证据分开解读。
 
@@ -428,7 +428,7 @@ $$
 <a id="e2"></a>
 ### E2　能否像语言模型解码一样并行验证未来多步
 
-**2026 年 12 月 30 日，[路径检查通过，未节时](../molecular_dynamics/database/frontier/e2/README.md)。** 两种合成过程各三档维数，逐步校正通过 6/6，末步校正 0/6。单机 CPU 更慢。下一轮只改变目标力并发方式。
+**2026 年 12 月 30 日，[第二轮逐步校正通过，未节时](../molecular_dynamics/database/frontier/e2/README.md)。** 四线程与单线程的 48 对路径摘要一致。四线程每批比直接积分慢 68 至 311 毫秒。下一步，只改变单次目标力计算成本。[首轮记录](../molecular_dynamics/database/frontier/e2/README-v1.md)
 
 先读[朗之万推测采样](https://arxiv.org/abs/2606.02455)适用的随机积分器和输运修正条件。在可精确求解的谐振子、双阱上，用廉价近似力提出一段草稿，并行计算目标力，比较严格校正、只在终点检查、原目标积分器三组。对比路径联合分布、时间相关、首达、实际接受前缀和成本随原子数变化。只检验终点是负对照。
 
@@ -437,7 +437,7 @@ $$
 <a id="e3"></a>
 ### E3　并行等待多个相同盆地的首次退出
 
-**2026 年 12 月 30 日，[仅快速混合组通过](../molecular_dynamics/database/frontier/e3/README.md)。** 理论均值均为 100 步，八副本在快速混合和入口锁定时分别估计 99.84、79.66 步。下一轮只改变内部混合概率，真实跨态时钟继续关闭。
+**2026 年 12 月 30 日，[第二轮仅两档合成过程可计时](../molecular_dynamics/database/frontier/e3/README.md)。** 五档混合概率仅两档通过入口检查。合格组中调度依赖出口时 0/6 通过。下一步，只改变准备步数，真实蛋白仍停用并行计时。[首轮记录](../molecular_dynamics/database/frontier/e3/README-v1.md)
 
 [并行副本动力学](https://arxiv.org/abs/1105.4636)利用准稳态分布，即给定还未离开盆地时，内部构象分布已近似不再变化。先检查不同入口能否遗忘初值，再生成近独立副本。满足条件时按算法累积到首次退出为止的有效物理时间，保留正确的退出点。离散步和异步执行按实际推进次序核算。
 
@@ -446,7 +446,7 @@ $$
 <a id="e4"></a>
 ### E4　减少写盘和训练冗余，同时保留可复算证据
 
-**2026 年 12 月 30 日，[无损差分通过，保留原件](../molecular_dynamics/database/frontier/e4/README.md)。** 八条轨迹 47 次过线全部保留，事件窗口接触误差 2.734 个百分点。另有九帧无损力能复算通过。下一轮固定无事件窗抽样率 75%，换域验证。
+**2026 年 12 月 30 日，[第二轮过线保全，保留全帧](../molecular_dynamics/database/frontier/e4/README.md)。** 短轨迹 48 次、长记录 7,974 次过线全部恢复。事件窗口相对无损差分分别多占 2.45% 和少占 8.18%。下一步，只改索引编码，保持入选窗口不变。[首轮记录](../molecular_dynamics/database/frontier/e4/README-v1.md)
 
 分三个存储层。低频带权代表帧用于集合学习，事件前后高频原始片段与随机抽取的无事件窗口用于时间学习，少量完整高精度全原子检查点用于力和协议复核。保存抽中概率和总观察时长，避免只写发生跳转的窗口导致速率虚高。
 
