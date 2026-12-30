@@ -4,7 +4,7 @@
 
 [最新研究进度](dynamic_protein_progress.md) · [B4、C1、C2 实验交接](dynamic_protein_progress/2026-12-30-b4-c1-c2.md) · [GitHub 推送记录](dynamic_protein_progress.md#git) · [方向与优先级](#map) · [静态模型的局限](#limits) · [本项目进展](#progress) · [目标与百倍口径](#goal) · [新模拟框架](#event) · [A 评测与数据](#a) · [B 跨态搜索](#b) · [C 数学与物理](#c) · [D 生成与学习](#d) · [E 计算与存储](#e) · [如何并行](#start) · [复算与来源](#refs)
 
-2026 年 12 月 30 日，[8 条研究分支](dynamic_protein_progress.md#git)已合入主线，覆盖 11 个方向。B3 的最新研究和 V17 长测仍在本地。 [仅本地可查的资料](#local-files)按原路径列在文末。
+2026 年 12 月 30 日，[9 条研究分支](dynamic_protein_progress.md#git)已合入主线，覆盖 14 个方向。[B3 第四轮](https://github.com/Zerong-Sun/muscle/tree/f30e52c57de2d7e183c1aa388b97748c01fa4143/molecular_dynamics/database/frontier/b3)保存在独立分支，V17 长测仍在本地。 [仅本地可查的资料](#local-files)按原路径列在文末。
 
 <a id="map"></a>
 ## 1　哪些方向可以分开探索

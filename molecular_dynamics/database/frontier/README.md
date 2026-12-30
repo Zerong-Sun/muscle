@@ -1,6 +1,6 @@
 # 动态蛋白质研究｜评测、采样与训练结果
 
-截至 2026 年 12 月 30 日，8 条研究分支已合入主线，覆盖 11 个方向的阶段结果。B2 的 12 个结构起点仍需验证能否进入另一个稳态。D1 暂缓扩库，连续模拟沿用 V16。
+截至 2026 年 12 月 30 日，9 条研究分支已合入主线，覆盖 14 个方向的阶段结果。B2 的 12 个结构起点仍需验证能否进入另一个稳态。D1 暂缓扩库，连续模拟沿用 V16。
 
 [动态蛋白质研究进度](../../../prd/dynamic_protein_progress.md) · [研究总计划](../../../prd/dynamic_protein_generation.md) · [任务分工表](../../../prd/dynamic_protein_tracks.csv)
 
@@ -28,4 +28,4 @@
 
 GPU 的精度与成本依据见 [V16 原始对照](../../gpu/diagnosis/V16.md)、[E1 第二轮复核程序](e1/v2/check.py)和[近场与远场计算方案](../README.md#math)。
 
-B3 仅随 C3 收录了[早期交接记录](b3/README.md#decision)及其依赖。新一轮搜索记录和 V17 长测留在本地。部分历史报告引用了未随分支提交的附件，原始引用保留在 [B3 题组](b3/v1/panel/README.md)、[B3 上游资料](b3/v2/upstream/README.md)、[内部评测](internal/ASSESS.md)、[方法说明](internal/METHODS.md)和[采样记录](sampling/README.md)中。
+B3 仅随 C3 收录了[早期交接记录](b3/README.md#decision)及其依赖。[B3 新一轮搜索记录](https://github.com/Zerong-Sun/muscle/tree/f30e52c57de2d7e183c1aa388b97748c01fa4143/molecular_dynamics/database/frontier/b3)单列，V17 长测留在本地。部分历史报告引用了未随分支提交的附件，原始引用保留在 [B3 题组](b3/v1/panel/README.md)、[B3 上游资料](b3/v2/upstream/README.md)、[内部评测](internal/ASSESS.md)、[方法说明](internal/METHODS.md)和[采样记录](sampling/README.md)中。
