@@ -134,10 +134,14 @@ def screen(src, out, prior):
         chosen.append((a, b, {n: v for n, v in r.items() if n != "case"}, False))
     assert sorted(m["label"] for _, _, m, _ in chosen) == ["control", "positive"]
     sources = {r["pdb"]: r for f in sorted(src.glob("fetch*.csv")) for r in table(f)}
-    assert len(sources) == len(catalog)
+    assert digest(HERE/"supplement.csv")== (HERE/"supplement.txt").read_text().split()[-1]
+    extra=table(HERE/"supplement.csv")
+    assert len(sources)==len(catalog)+len(extra)
     for goal, priority, quota in [("positive", "nmr", 4), ("control", "crystal", 3)]:
         count = 0
-        for r in sorted(catalog, key=lambda x: x["kind"] != priority):
+        queue=sorted(catalog,key=lambda x:x["kind"]!=priority)
+        if goal=="control":queue+=sorted(extra,key=lambda x:x["kind"]!=priority)
+        for r in queue:
             k = r["pdb"]
             tag = dict(pdb=k, goal=goal)
 

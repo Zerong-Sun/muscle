@@ -37,10 +37,11 @@ def fetch(r):
     return dict(pdb=k, url=url, sha="", wall_s=round(time.perf_counter() - start, 3))
 
 
-lo, hi = map(int, sys.argv[2:])
-allrows = table(HERE / "catalog.csv")
+lo, hi = map(int, sys.argv[2:4])
+extra = sys.argv[4:]==["extra"]
+allrows = table(HERE / ("supplement.csv" if extra else "catalog.csv"))
 items = [r for t in ("nmr", "crystal") for r in [p for p in allrows if p["kind"] == t][lo:hi]]
 with ThreadPoolExecutor(5) as ex:
     rows = list(ex.map(fetch, items))
-write(root / f"fetch{lo:03d}.csv", rows)
+write(root / ("fetch-extra.csv" if extra else f"fetch{lo:03d}.csv"), rows)
 print("downloaded", sum(bool(r["sha"]) for r in rows), "of", len(items))

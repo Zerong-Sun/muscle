@@ -1,0 +1,4 @@
+Counter({'nmr': 95, 'crystal': 70})
+entries.idx 200d46ba9dbec5603aed3bf7d6d53ef01376e093d8830dffe68d54816de2952c
+cath.txt 2f87544bb8844ff37ad1d9348dfe0a23a7c9e4837e0d207733935148e088cc81
+supplement.csv 3bb9b6b211bad608f09630fd8e1ec2a107b4ca0eead11b2164dac3517e547925
