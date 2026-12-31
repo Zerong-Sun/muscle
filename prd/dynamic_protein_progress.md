@@ -1,6 +1,8 @@
 # 动态蛋白质研究进度｜B1 仍缺六条独立轨迹，B3 新盲评未确认正题
 
-截至 2026 年 12 月 31 日，[14 条研究分支](#git)的 21 个方向均已合入主线。**A1 的盲测工具和 A2 的证据索引通过本阶段验收。另有 6 项仅在合成体系通过，5 项局部通过，7 项未通过，1 项尚未启动设计。** 真实蛋白的跨稳态计时、可靠占比和等精度百倍加速均未证实。
+截至 2026 年 12 月 31 日，[15 条研究分支](#git)的 21 个方向均已合入主线。**A1 的盲测工具和 A2 的证据索引通过本阶段验收。另有 6 项仅在合成体系通过，5 项局部通过，7 项未通过，1 项尚未启动设计。** 真实蛋白的跨稳态计时、可靠占比和等精度百倍加速均未证实。
+
+**2026 年 12 月 31 日，[V29–V41 主线研究](../molecular_dynamics/database/frontier/b4_c1_c2/TRANSFER.md)。** 三个新增体系做 48 次新初速试探，19 次接受，15 条保持局部对侧，4 条通过三个副本整体检查，均为 1kwgA03 闭到开。单独缩短扰动后仅 1 条反向通过，未双向重现。有限库内权重可还原，连续体系仍缺构象覆盖。[成本](../molecular_dynamics/database/frontier/b4_c1_c2/TRANSFER.md#cost) · [计划](../molecular_dynamics/database/frontier/b4_c1_c2/TRANSFER.md#next)
 
 **2026 年 12 月 31 日，[V22–V28 主线复验](../molecular_dynamics/database/frontier/b4_c1_c2/JOINT_SAMPLING.md)。** 第二轮 6 个深入候选有 1 个通过 1 ps 主判据。事后同档 3 个候选中，2 个在双初速下保持开放至 5 ps，但评分对参考副本敏感。没有等精度百倍证据。[轨迹与复核](../molecular_dynamics/database/frontier/b4_c1_c2/JOINT_SAMPLING.md#evidence) · [下一轮](../molecular_dynamics/database/frontier/b4_c1_c2/JOINT_SAMPLING.md#next)
 
@@ -97,6 +99,8 @@ K03、K04 依据[计时设计](../molecular_dynamics/database/frontier/e1/v2/MET
 
 <a id="git"></a>
 ## 3　哪些结果已经推送，哪些还留在本地
+
+**2026 年 12 月 31 日，第十五条研究分支已合入主线。** [V29–V41](../molecular_dynamics/database/frontier/b4_c1_c2/TRANSFER.md)的 [归档版本 1c5029e3](https://github.com/Zerong-Sun/muscle/tree/1c5029e3546fa63f93c5863d8e3e8ed364226886/molecular_dynamics/database/frontier/b4_c1_c2)通过 51 项离线测试。四轮新增 232 条短轨迹，未在同一条件下通过双向重复验收。方向总数仍为 21。
 
 **2026 年 12 月 31 日，第十四条研究分支已合入主线。** [V22–V28 联合研究](../molecular_dynamics/database/frontier/b4_c1_c2/JOINT_SAMPLING.md)在 1gcyA02 生成了两个保持开放 5 ps 的候选，但按单个参考副本评分时结论不一致。[归档版本 f0364d88](https://github.com/Zerong-Sun/muscle/tree/f0364d8828bca543562c5c6d4df5e207be24ae96/molecular_dynamics/database/frontier/b4_c1_c2)的 37 项离线测试通过。仍覆盖 21 个方向，尚无等精度百倍证据。
 

@@ -1,0 +1,27 @@
+{
+  "domain": "1kwgA03",
+  "arm": "control",
+  "seed": 2026123131,
+  "units": "nm",
+  "sha256": "f9cf260f5a9ddcad63848d7726e3822b96a3115158dd4a5c3d3251cf32a3fadb",
+  "paths_sha": "f03bc875f4ae324ad71dde2c7cdcdebf6e902c33071d7bdd400a69936356861f",
+  "selected": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "geometry_sha": "c43e2b2271dc656a4c2654edc174703361a521b322b02c573766d7d99e007547",
+  "prepare_s": 0.44502229196950793,
+  "generation_s": 6.183662417111918,
+  "projection_in_generation_s": 0.007157375104725361,
+  "screen_s": 0.03174166614189744,
+  "correction_s": 0.0,
+  "files_sha": "33f85ed738f79fd37aa3b9ec55d8e01cd3e38871328652a52acb1bc0057cfc92",
+  "total_s": 6.704001999925822,
+  "archive_other_s": 0.04357562470249832
+}

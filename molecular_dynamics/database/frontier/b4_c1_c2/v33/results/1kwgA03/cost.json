@@ -1,0 +1,20 @@
+{
+  "system": "415ccbdae20e0e444db3b5eab93856e369e11e1f9c32d5cfde48f4ee146bab6d",
+  "input": "be5b30ee3ccfa6ea307f4d36a69e25d48d0fafdfe5c1dc65479da14f70e963c0",
+  "rotor": [
+    21,
+    "GLU"
+  ],
+  "domain": "1kwgA03",
+  "bond_error_nm": 4.85722573273506e-16,
+  "setup_s": 0.10241899988614023,
+  "pilot_draw_s": 0.9527450839523226,
+  "cached_energy_s": 2.9423797498457134,
+  "online_cells": 384,
+  "sampling_s": {
+    "direct": 0.00404662499204278,
+    "expanded": 0.0039202081970870495
+  },
+  "audit_energy_s": 0.00024325004778802395,
+  "total_s": 4.014641749905422
+}

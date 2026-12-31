@@ -1,0 +1,71 @@
+{
+  "domains": {
+    "1e8rA00": {
+      "name": "1e8rA00",
+      "ids": [
+        3,
+        7
+      ],
+      "gap": 2.516511939161319,
+      "setup_s": 0.4087242919486016,
+      "system": "a82fc885ab5b8bf9d0fe1b20b84cce854d6f11e9b4e047cc22447b8056da1951",
+      "total_s": 1.572331499774009,
+      "fit_s": 0.302250541979447,
+      "smallest_singular": 0.0010083610311961214,
+      "md_s": 0.0,
+      "move_s": 1.0930831260047853,
+      "source_sha256": {
+        "shots.csv": "e2c696e35d83d31fd73d5c7cb5fd54247401e633bfa20a814ae7c45aaa618590",
+        "shots.npz": "daa306dbff9587c9ad16145863591b7ff9375864f6d59706a5017d3c3f91a1af",
+        "ledger.json": "5bedfd903cb1f8620c6e6510e5d6859528a6b95edbfed9d4b9128a7db58026b7"
+      }
+    },
+    "1ha8A00": {
+      "name": "1ha8A00",
+      "ids": [
+        2,
+        6
+      ],
+      "gap": 0.012054358248860808,
+      "setup_s": 0.28653875016607344,
+      "system": "50e3fc89c9c80c8aa97c1faa0ab1722e873cc9985a083964456e71cd44fe33ca",
+      "total_s": 1.2263358330819756,
+      "fit_s": 0.20655879192054272,
+      "smallest_singular": 0.0005222811268601221,
+      "md_s": 0.0,
+      "move_s": 0.876303921919316,
+      "source_sha256": {
+        "shots.csv": "c77c628c003619e3dd6abff9cea1b40428d2d77b03084f61285d14102fb47680",
+        "shots.npz": "ed59968b10ce76ce36ffe5cb72dd0880fdea6f12938afbbe48e353144d4c2430",
+        "ledger.json": "5252fac4a3d147e4bf73f44073b3a7bba839bcff2229f43ac2b116397a30f766"
+      }
+    },
+    "1kwgA03": {
+      "name": "1kwgA03",
+      "ids": [
+        2,
+        4
+      ],
+      "gap": 0.7210456752291066,
+      "setup_s": 0.4308139579370618,
+      "system": "415ccbdae20e0e444db3b5eab93856e369e11e1f9c32d5cfde48f4ee146bab6d",
+      "total_s": 1.7816213329788297,
+      "fit_s": 0.33375779120251536,
+      "smallest_singular": 0.0017475850918302034,
+      "md_s": 0.0,
+      "move_s": 1.2727600415237248,
+      "source_sha256": {
+        "shots.csv": "6802bd22aa61e14f4d55237518566572c24827ac545fdff095b1def5368f4d41",
+        "shots.npz": "3c4b169f15c278a1a5967d74eaaaeaf8e41ad16d439d0e8643c55870985dd93f",
+        "ledger.json": "1bf909698dabd7a2b56a0b2c3f866ebaf7b983b47148e79f8b07b250e55022c2"
+      }
+    }
+  },
+  "worker_totals_s": {
+    "setup_s": 1.1260770000517368,
+    "md_s": 0.0,
+    "move_s": 3.242147089447826,
+    "total_s": 4.580288665834814
+  },
+  "scoring_s": 0.17140920809470117
+}

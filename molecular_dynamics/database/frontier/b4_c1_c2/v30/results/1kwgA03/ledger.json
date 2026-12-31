@@ -1,0 +1,10 @@
+{
+  "domain": "1kwgA03",
+  "system_sha256": "415ccbdae20e0e444db3b5eab93856e369e11e1f9c32d5cfde48f4ee146bab6d",
+  "inputs": "be5b30ee3ccfa6ea307f4d36a69e25d48d0fafdfe5c1dc65479da14f70e963c0",
+  "openmm": "8.6.1",
+  "cpu_threads": 1,
+  "setup_s": 0.18296954198740423,
+  "n": 8,
+  "total_s": 63.66229575010948
+}

@@ -1,0 +1,7 @@
+domain,arm,id,target,n,local,valid_refs,binary_all,nearer_all,support_all,local_and_support
+1gcyA02,direct,3,1,20,False,3,False,False,False,False
+1gcyA02,direct,7,1,20,False,3,False,False,False,False
+1gcyA02,direct,11,1,20,False,3,False,False,False,False
+1gcyA02,joint,3,1,20,True,3,False,True,False,False
+1gcyA02,joint,7,1,20,True,3,False,True,False,False
+1gcyA02,joint,11,1,20,False,3,False,True,True,False

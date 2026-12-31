@@ -1,0 +1,65 @@
+{
+  "domains": {
+    "1e8rA00": {
+      "name": "1e8rA00",
+      "ids": [
+        3,
+        7
+      ],
+      "gap": 2.516511939161319,
+      "setup_s": 0.12255687499418855,
+      "system": "a82fc885ab5b8bf9d0fe1b20b84cce854d6f11e9b4e047cc22447b8056da1951",
+      "total_s": 8.862547042081133,
+      "md_s": 7.640701914904639,
+      "move_s": 1.0099554592743516,
+      "source_sha256": {
+        "shots.csv": "621d6b279e7b1c332560d69792a93a2665fba9e395d63568fac2a392aed7002d",
+        "shots.npz": "a6c44df4ab4b9a7e753a14186d9a3b5193f3ca2640800f2acaf5e1db353a1960",
+        "ledger.json": "04629f89df4b3b583622a873630f2e92d3fe023f0a17f99dda527be79a29e502"
+      }
+    },
+    "1ha8A00": {
+      "name": "1ha8A00",
+      "ids": [
+        2,
+        6
+      ],
+      "gap": 0.012054358248860808,
+      "setup_s": 0.08729133405722678,
+      "system": "50e3fc89c9c80c8aa97c1faa0ab1722e873cc9985a083964456e71cd44fe33ca",
+      "total_s": 7.227604124927893,
+      "md_s": 6.26183879445307,
+      "move_s": 0.8123260890133679,
+      "source_sha256": {
+        "shots.csv": "85b041f8e8899aeb93e6c6aa8771237c9315ad1d83ff00e487664bc2296d3bb0",
+        "shots.npz": "dbbea4f5be382a499e86a0a1bbf5469d41ac30ab4b41dbe7894c51c5fd079bb1",
+        "ledger.json": "b847f2bff09116cc6b755e7881c7f4a975d918bd92de96985ff8e373e9236e9e"
+      }
+    },
+    "1kwgA03": {
+      "name": "1kwgA03",
+      "ids": [
+        2,
+        4
+      ],
+      "gap": 0.7210456752291066,
+      "setup_s": 0.10875487490557134,
+      "system": "415ccbdae20e0e444db3b5eab93856e369e11e1f9c32d5cfde48f4ee146bab6d",
+      "total_s": 10.358112792018801,
+      "md_s": 9.004487710306421,
+      "move_s": 1.1652248294558376,
+      "source_sha256": {
+        "shots.csv": "390d529f828da378558f71aa90a674cb210ba4e7b0f88873c6169c3b45f9affb",
+        "shots.npz": "f755d71179d758e351da10b2228c8c57205c757a7e8a54f19f4797ddd0431e8e",
+        "ledger.json": "d046d7c83544e5a712394d28a56b06c228dcc81c6e46fa87c79b1d209d34a607"
+      }
+    }
+  },
+  "worker_totals_s": {
+    "setup_s": 0.31860308395698667,
+    "md_s": 22.90702841966413,
+    "move_s": 2.987506377743557,
+    "total_s": 26.448263959027827
+  },
+  "scoring_s": 0.1717588750179857
+}

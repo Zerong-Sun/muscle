@@ -1,0 +1,21 @@
+{
+  "domain": "1ha8A00",
+  "sha256": "8fa6113fae25d9fba17e52e59c12114c74d74ffbccebd91682a1472bd1331b84",
+  "paths_sha": "8206e3da9b8558422f9bb105a11f77efdc705db2d9b8cc3df9a64f4bcc8a6118",
+  "geometry_sha": "19929e169da399685ea9134c5c46d728aec40209c7913e9dfc3b40b214814c52",
+  "protocol_sha": "10114a83bfeac0ab7fa4d4c31a8eea88883aa4c153c6a5774c0d21e93559dbce",
+  "seed": 2026123135,
+  "units": "nm",
+  "selected": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "prepare_s": 0.40010904194787145,
+  "generation_s": 33.62994704116136,
+  "screen_s": 0.10087520722299814,
+  "correction_s": 0.0,
+  "total_s": 34.22071374999359,
+  "archive_other_s": 0.08978245966136456
+}
