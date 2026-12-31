@@ -1,0 +1,4 @@
+run,node,root,source,hit_frames,best_nm,hit_last3,exit_nm,gate,nominated
+n05_31903_hybrid,9,9,proposal,5,0.12467845770560476,1,0.1838618065416539,contacts,0
+n05_31903_hybrid,26,9,slow,2,0.13301446395488792,0,0.22943769583852494,contacts,0
+n05_31903_direct,3,3,proposal,4,0.12592497210155926,0,0.2078939575423835,contacts,0
