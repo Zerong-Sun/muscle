@@ -1,0 +1,34 @@
+{
+  "inputs": {
+    "n01.npy": "6a0ef46e68c6b21b0c271dfd851ea4cf24e72570f41622490c1e1793913c43bc",
+    "n02.npy": "7ac4fd9b9a5cf22417cb682a7eef4f9673c4755096dbd20bea9721f719dadd85"
+  },
+  "code": {
+    "search.py": "d71bd6b6b27a6a42f326d670c0fa2ddcfa75993581c8376cd47bc94a8a385a89",
+    "model.py": "0a6933b4d5dc40cabec84a0aaf72bf0f00ed50a97aa909346d3abce1af13fe49",
+    "policy.py": "a6e36d0058d58ffd7221417dd3c64f760b3ff7b257515d8e32252a3159e1fe52",
+    "propagate.cpp": "8f271a8049471bd39b3e53922a4e37cd2dc22024bf9a90b5d4bbb056a36b06ec",
+    "PROTOCOL.md": "16189dbc1a4be0c132b0e7e4f37293da025312a93172fc238ae145874b4b210f"
+  },
+  "python": "3.9.6 (default, Jan  9 2026, 11:03:41) \n[Clang 17.0.0 (clang-1700.6.4.2)]",
+  "numpy": "1.26.2",
+  "platform": "macOS-26.5.2-arm64-arm-64bit",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.6.4.2)",
+  "flags": [
+    "c++",
+    "-std=c++17",
+    "-O3",
+    "-ffp-contract=off",
+    "-shared",
+    "-fPIC"
+  ],
+  "started": "2026-12-31T21:15:46+0800",
+  "compile_setup_wall_s": 0.83381375,
+  "wall_s": 11.887703625,
+  "ended": "2026-12-31T21:15:58+0800",
+  "tables": {
+    "costs.csv": "7bf401442f327ea8de9164400f19d36b7964438b38c43fc9513e10465f128cc4",
+    "rounds.csv": "7e09bd3e765a5847a8fe2528129b925bafa08819bf585ab43ae1633f9ac669cd",
+    "segments.csv": "768c09cdee32676412fe1718839408ab6b282731352e685e7670356e79029b31"
+  }
+}
