@@ -1,0 +1,3 @@
+K,frames_per_replica,new_replicas,missing,failed,unstable,use
+320,450,0,3,contacts,contacts,continuous_only
+348,420,0,3,primary inner outer exit_early exit_late longer thinned lag8,lag8,continuous_only

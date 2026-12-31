@@ -1,0 +1,10 @@
+domain,component,role,axis,nearest,tm_max,topology,family,first_release,after_cutoff
+1e8rA00,1e8rA00,train,velocity,1e8rA00,1.0,2.30.32,2.30.32.30,2000-10-03,False
+1gcyA02,1gcyA02,train,velocity,1gcyA02,1.0,2.60.40,2.60.40.1180,2000-08-30,False
+1ha8A00,1ha8A00,train,velocity,1ha8A00,1.0,1.10.10,1.10.10.190,2001-11-27,False
+1kloA01,1kloA01,train,velocity,1kloA01,1.0,2.10.25,2.10.25.10,1997-08-20,False
+1kwgA03,1gcyA02,train,velocity,1kwgA03,1.0,2.60.40,2.60.40.1180,2002-09-18,False
+1ng6A02,1ng6A02,test,family,1ha8A00,0.30647106790557255,1.10.10,1.10.10.410,2003-07-15,True
+1pyvA00,1pyvA00,test,family,1ha8A00,0.40138007170092865,1.10.10,1.10.10.910,2004-04-06,True
+1rquA01,1rquA01,test,topology,1ha8A00,0.2635223623076955,1.20.5,1.20.5.710,2004-03-02,True
+2a28A00,2a28A00,test,topology,1e8rA00,0.30585797345595794,2.30.30,2.30.30.40,2006-09-12,True
