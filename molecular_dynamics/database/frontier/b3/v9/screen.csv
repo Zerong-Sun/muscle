@@ -1,0 +1,11 @@
+goal,reason,count
+control,accession,38
+control,family,51
+control,no_eligible_pair,273
+control,selected,3
+control,sequence,1
+control,structure,4
+positive,family,4
+positive,no_eligible_pair,53
+positive,selected,4
+positive,structure,3
