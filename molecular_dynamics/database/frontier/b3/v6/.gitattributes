@@ -1,0 +1,5 @@
+*.pdb -text -whitespace
+*.npy -filter -diff -merge -text
+*.npz -filter -diff -merge -text
+results/**/scores/*.csv -text whitespace=cr-at-eol
+results/**/*.csv -text whitespace=cr-at-eol
