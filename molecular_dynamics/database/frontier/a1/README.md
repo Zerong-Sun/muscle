@@ -1,6 +1,8 @@
 # A1 盲测已封存，52 组回放都检出了时间打乱
 
-**2026 年 12 月 31 日更新。** [第八轮](../b3/v8/README.md#protocol)七道新题均已揭盲，[58 题](../b3/v8/results/2026-12-31/analysis/exposed.csv)仅限回归。另有一正一对照未发放。
+**2027 年 1 月 1 日更新。** [第九轮](../b3/v9/README.md#protocol)的 420 次预测先于揭盲冻结，[65 题](../b3/v9/results/2027-01-01/analysis/exposed.csv)限回归。另封一正一对照，未发放。
+
+**2026 年 12 月 31 日记录。** [第八轮](../b3/v8/README.md#protocol)七道新题均已揭盲，[58 题](../b3/v8/results/2026-12-31/analysis/exposed.csv)仅限回归。另有一正一对照未发放。
 
 **12 月 31 日上轮记录。** [第七轮盲评](../b3/v7/README.md)已使用原备用组。[51 道已公开题](../b3/v7/results/2026-12-31/analysis/exposed.csv)均限回归。下轮需补新题和对照。
 
