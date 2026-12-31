@@ -4,14 +4,14 @@
 
 长期目标是给定序列和环境，生成可信的多种构象，并在证据允许时预测状态占比、变化方向与等待时间。成本只按双方达到相同质量时的完整开销比较。
 
-[按优先级执行](#map) · [何时继续或停止](#start) · [验收总览](dynamic_protein_progress.md#verdicts) · [六项第二轮交接](dynamic_protein_progress/2026-12-30-d2-e4-v2.md) · [Villin 五轮实测与后续计划](../molecular_dynamics/database/frontier/b4_c1_c2/README.md#next) · [最新研究进度](dynamic_protein_progress.md) · [B4、C1、C2 实验交接](dynamic_protein_progress/2026-12-30-b4-c1-c2.md) · [GitHub 推送记录](dynamic_protein_progress.md#git) · [静态模型的局限](#limits) · [本项目进展](#progress) · [目标与百倍口径](#goal) · [新模拟框架](#event) · [A 评测与数据](#a) · [B 跨态搜索](#b) · [C 数学与物理](#c) · [D 生成与学习](#d) · [E 计算与存储](#e) · [复算与来源](#refs)
+[六项复核](../molecular_dynamics/database/frontier/p0/v1/README.md) · [按优先级执行](#map) · [何时继续或停止](#start) · [验收总览](dynamic_protein_progress.md#verdicts) · [六项第二轮交接](dynamic_protein_progress/2026-12-30-d2-e4-v2.md) · [Villin 五轮实测与后续计划](../molecular_dynamics/database/frontier/b4_c1_c2/README.md#next) · [最新研究进度](dynamic_protein_progress.md) · [B4、C1、C2 实验交接](dynamic_protein_progress/2026-12-30-b4-c1-c2.md) · [GitHub 推送记录](dynamic_protein_progress.md#git) · [静态模型的局限](#limits) · [本项目进展](#progress) · [目标与百倍口径](#goal) · [新模拟框架](#event) · [A 评测与数据](#a) · [B 跨态搜索](#b) · [C 数学与物理](#c) · [D 生成与学习](#d) · [E 计算与存储](#e) · [复算与来源](#refs)
 
 2026 年 12 月 31 日，[12 条研究分支](dynamic_protein_progress.md#git)已合入主线，覆盖全部 21 个方向。[B3 第四轮](../molecular_dynamics/database/frontier/b3/README.md)完成归档，独立验收未通过。V17 长测仍在本地。[历史附件与 B3 归档](#local-files)列在文末。
 
 <a id="map"></a>
 ## 1　下一轮先做什么，怎样验收
 
-[优先复核 6 项](#p0) · [限量验证 7 项](#p1) · [暂缓新增投入 8 项](#p2) · [任务分工表](dynamic_protein_tracks.csv) · [逐项验收清单](dynamic_protein_progress/2026-12-31-review.csv)
+[优先复核 6 项](#p0) · [限量验证 7 项](#p1) · [暂缓新增投入 8 项](#p2) · [任务分工表](dynamic_protein_tracks.csv) · [逐项验收清单](dynamic_protein_progress/2026-12-31-p0.csv)
 
 **排期建议按依赖决定。** P0 直接约束新题可信度、状态识别或候选复核。P1 可用现有材料开展对照，涉及真实物理量的部分等待上游通过。P2 先沿用已验证的做法，只在表列条件出现后复议。与[上一版分工](https://github.com/Zerong-Sun/muscle/blob/d36e6fb6e17bb7458d0b581022ab93b57c2aaf62/prd/dynamic_protein_tracks.csv)相比，C2、C3、D1、E1 从 P0 调至 P1，A3、C1、D2、D3、E4 从 P1 调至 P2。其余 12 项不变。
 
@@ -24,12 +24,12 @@ C2、C3 等待可靠边界，D1、E1 尚未证明能降低合格样本成本，�
 
 | 方向与原方案 | 建议角色与时限 | 输入或依赖 | 下一次交付 | 继续或停止条件 |
 |---|---|---|---|---|
-| <a id="next-a1"></a>[A1 盲测与反例](#a1) | 独立评测 · 48 小时 | 无 | 保留原题回归，另封新题、对照和提交回执。 | 自检全部符合预期，重排均能检出，泄漏或误报规则失效即暂停评分。 |
-| <a id="next-a2"></a>[A2 数据与物理标签](#a2) | 数据工程 · 48 小时 | 无 | 逐条核对 B3 的来源、母轨迹和用途，交新增与拒收清单。 | 新增记录全部可追溯，跨组泄漏或给生成跳步标时间即拒收。 |
-| <a id="next-a4"></a>[A4 未见折叠泛化](#a4) | 泛化评测 · 1 周 | A1 A2 | 交家族与近邻排重表，对两域警报追加独立参照。 | 同源样本必须同组。来源不明单列，警报未解除时不得按置信度免算。 |
-| <a id="next-b1"></a>[B1 慢变量和状态边界](#b1) | 统计物理 · 1 周 | A1 A2 | 核对两温度独立副本，交逐温度再访、驻留和扰动稳定性表。 | 沿用原判据，独立再访、尺度分离和扰动稳定性须同时通过。缺副本或失败则只交连续坐标。 |
-| <a id="next-b2"></a>[B2 大幅构象提案](#b2) | 几何算法 · 1 周 | A2 B1（定态时） | 冻结原 12 个起点，按同一判据交独立重达、存留与未决记录。 | 从目标邻域外独立重达并通过 B1 的稳定性检查后才升为状态。仅有位移则仍作候选。 |
-| <a id="next-b3"></a>[B3 未知终态搜索](#b3) | 稀有事件采样 · 2 周 | A1 A2 A4 B2，B1 复核状态 | 先用开发题归因，再由 A1 独立评分，交逐题确认、拒答、误报与费用。 | 提名和复验预算不变。新题须有独立全链确认且对照零告警，否则保留原基线。 |
+| <a id="next-a1"></a>[A1 盲测与反例](#a1) | 独立评测 · 48 小时 | 无 | 按暴露清单排重，另封正题、对照及预测回执。 | 自检全部符合预期，重排均能检出，泄漏或误报规则失效即暂停评分。 |
+| <a id="next-a2"></a>[A2 数据与物理标签](#a2) | 数据工程 · 48 小时 | 无 | 对新批次核对运行号、母轨迹、用途及四轮文件，交增量与拒收表。 | 新增记录全部可追溯，跨组泄漏或给生成跳步标时间即拒收。 |
+| <a id="next-a4"></a>[A4 未见折叠泛化](#a4) | 泛化评测 · 1 周 | A1 A2 | 核对新来源与 25 组的近邻关系，补母体、家族及训练暴露。 | 同源样本必须同组。来源不明单列，警报未解除时不得按置信度免算。 |
+| <a id="next-b1"></a>[B1 慢变量和状态边界](#b1) | 统计物理 · 1 周 | A1 A2 | 先验收首个齐备温度的三条独立副本，重算再访、驻留、谷峰比和扰动稳定性。 | 沿用原判据，独立再访、尺度分离和扰动稳定性须同时通过。缺副本或失败则只交连续坐标。 |
+| <a id="next-b2"></a>[B2 大幅构象提案](#b2) | 几何算法 · 1 周 | A2 B1（定态时） | 固定 12 个起点，只换独立参照。优先核对 1kwgA03 三项从邻域外重达与存留。 | 从目标邻域外独立重达并通过 B1 的稳定性检查后才升为状态。仅有位移则仍作候选。 |
+| <a id="next-b3"></a>[B3 未知终态搜索](#b3) | 稀有事件采样 · 2 周 | A1 A2 A4 B2，B1 复核状态 | 仅更换独立题组，原预算冻结预测，由 A1 逐题判确认、拒答、误报和费用。 | 提名和复验预算不变。新题须有独立全链确认且对照零告警，否则保留原基线。 |
 
 <a id="p1"></a>
 ### P1　限量验证，按条件交接
@@ -201,6 +201,8 @@ $$
 <a id="a1"></a>
 ### A1　用隐藏终态和伪跃迁检验评测
 
+**[12 月 31 日复核](../molecular_dynamics/database/frontier/a1/v2/README.md)**　20/20 项自检、52/52 组时间重排通过。登记 B3 已暴露题 44 道，核对 9 份冻结预测。暂无独立新题与对照，旧题限回归。
+
 **2026 年 12 月 29 日，A1 v1 已封存。** [公开清单 split.json](../molecular_dynamics/database/frontier/a1/v1/results/2026-12-29/run-01/public/split.json)含 8 个可区别构象、4 个对照和另计分的 6 道已知端点路径题。排查既有 B3 试题后替换 6 组，保留同一实验内 2 个正例与 2 个对照。[评测回放](../molecular_dynamics/database/frontier/a1/README.md)中，14 项合成检验、52 组接触回放、20 项几何与隔离检查均符合预期。复制 A 作答命中 0/8，误报 4/4。这是评测负对照。随后 [B3 的 30 份独立提交](#b3)在全部发现题上拒答，命中 0/8、误报 0/4，尚无合格发现。[研究记录与判分命令](../molecular_dynamics/database/frontier/a1/v1/RECORD.md)
 
 **首轮按三层验证。** 第一层使用能算出真值的双阱、隐藏第三阱、带隐藏慢变量的投影过程。第二层复用 Villin 和五个 mdCATH 小结构域做回归，验证工程和统计量。第三层从有独立证据的公开体系筛选 8 组可区别状态与 4 组对照作为可行性试验，覆盖域开合、局部重排、连续柔性和条件诱导。这些体系按几何可分性预筛，不能据此宣称泛化。
@@ -210,6 +212,8 @@ $$
 
 <a id="a2"></a>
 ### A2　让每条记录说明自己可以教什么
+
+**[12 月 31 日复核](../molecular_dynamics/database/frontier/a2/v2/README.md)**　B3 共 3,810 次运行。扣除历史 870 条和完全重复 1,542 条，留 1,398 条审计索引。原 6,673 条证据表不变，搜索步不得赋物理时间。
 
 **2026 年 12 月 29 日，A2 v1 已完成来源审计。** [主表 records.parquet](../molecular_dynamics/database/frontier/a2/v1/results/2026-12-29/run-01/records.parquet)共 5,128 条，4,477 条通过结构筛查，其中 735 段可使用段内时差，平衡占比和力标签均为 0 条。[回读审计](../molecular_dynamics/database/frontier/a2/v1/results/2026-12-29/run-01/audit.json)拦截了 10 类异常。实验观测独立只读。另接入 B2 新模拟后，本地整合副本有 6,673 条，新增 454 条可用结构，未增加时间许可。[分体系结果](../molecular_dynamics/database/frontier/a2/README.md) · [字段与复算](../molecular_dynamics/database/frontier/a2/v1/RECORD.md)
 
@@ -237,6 +241,8 @@ $$
 <a id="a4"></a>
 ### A4　验证模型是否依赖见过的结构
 
+**[12 月 31 日复核](../molecular_dynamics/database/frontier/a4/v2/README.md)**　补 10 条短参照。原 50 对比较有 40 对在第三次重现，合并后 15/15 个告警组合仍在。新增单对告警未复现。44 题分 25 组，19 题家族待核，继续模拟复核。
+
 **2026 年 12 月 29 日，A4 v1 完成分层评测，暂不主张零样本泛化。** [九域分组](../molecular_dynamics/database/frontier/a4/v1/results/2026-12-29/run-01/overlap.csv)得到八个连通组，跨训练与测试的 20 对无连边。按 2002 年末的结构发布日期回放，四个外部域上各替代方法相对近邻的接触误差差值区间均跨零。65 项全部作答，15 项自信上升且误差变大的现象在另一初速下重现，集中于两域。[A1 密封审计](../molecular_dynamics/database/frontier/a4/v1/sealed/README.md)另有 4/12 道盲题触发近邻复核，预训练暴露未知。[五种方法的分层结果](../molecular_dynamics/database/frontier/a4/README.md) · [复算](../molecular_dynamics/database/frontier/a4/v1/RECORD.md) · [独立复核](../molecular_dynamics/database/frontier/a4/v1/RECORD.md#acceptance)显示，预测与两轮评分分进程重放一致，计入初速变化后仍未确认稳定优势。
 
 按新初速、新序列家族、新拓扑、资料截止日之后的新结构四层报告。条件外推另设一轴。先按母结构、同源关系和结构近邻形成连通组，再切分。相同蛋白的不同链、温度、副本、截短和衍生样本保持同组，专门的同序列条件试验另立清单。特征变换与状态模型只在允许的数据上拟合。
@@ -248,6 +254,8 @@ $$
 
 <a id="b1"></a>
 ### B1　怎样判断真的到了另一个稳态
+
+**[12 月 31 日复核](../molecular_dynamics/database/frontier/b1/v3/README.md)**　1kwgA03 在 320 K 的接触交并比为 0.630。仅几何能判侧的 342 帧中，228 帧来自 4 号。348 K 去掉任一副本仍失败。两温度各缺三条新副本，保留连续坐标。
 
 **2026-12-29，B1 v2 完成扩展复核。** [9 个结构域的 225 条轨迹](../molecular_dynamics/database/frontier/b1/README.md)覆盖 45 个条件，只有 1kwgA03 在 320 K 通过初筛，全部复核后确认 0/45。[36 个局部侧链候选](../molecular_dynamics/database/frontier/b1/v2/RECORD.md#local)也未通过。Villin 短窗另行拒判。保留连续坐标供 C4 使用，不提供真实占比或物理时钟。
 
@@ -261,6 +269,8 @@ $$
 
 <a id="b2"></a>
 ### B2　把局部扭转扩展到协同开合
+
+**[12 月 31 日复核](../molecular_dynamics/database/frontier/b2/v3/README.md)**　旧长轨迹中 9/12 个起点重现同组接触并保持三帧，整体 0.10 nm 邻域为 0/12。1kwgA03 三项接触均未保持。1 ns 取帧不能排除短暂进入。
 
 **2026 年 12 月 29 日，B2 已完成两轮开发实验和显式水复验。** 首轮[17 个起点](../molecular_dynamics/database/frontier/b2/v1/results/2026-12-29_B2_001/review.csv)中，15 个在两次独立补水后到 1 ps 末段仍保留指定变化。与两轮隐式溶剂结果逐对求交，得到[12 个可复核起点](../molecular_dynamics/database/frontier/b2/v2/results/2026-12-29_B2_002/supported.csv)，其中 11 个均保持大幅位移。共同保留的变化都是原有接触打开，未确认第二稳态。这批结构仅供后续复核，不能用于占比、跃迁时间或力标签。[结论和完整名单](../molecular_dynamics/database/frontier/b2/README.md) · [水中复验](../molecular_dynamics/database/frontier/b2/v2/water/README.md)
 
@@ -276,6 +286,8 @@ $$
 
 <a id="b3"></a>
 ### B3　只给 A，寻找从未展示的 B
+
+**[12 月 31 日复核](../molecular_dynamics/database/frontier/b3/v5/README.md)**　v4 轨迹 0/3、补充晶体 0/3、探索晶体 0/1。回查 226 对，a05 误报在 6/6 个种子间有近邻支持。h02 仅限开发，c02 缺全链确认。未新增盲评，保留原基线。
 
 **2026-12-30，[B3 v4](../molecular_dynamics/database/frontier/b3/README.md) 在开发题 h02 确认两次，独立验收未通过。** [本轮只改候选生成](../molecular_dynamics/database/frontier/b3/v4/PLAN.md)，每次仍用 5,120 步，每轮至多提名两处，每处复验两次。h02 直接组 2/6、混合组 0/6。两次确认均由提名半径外的两个起点重现。末三帧逐帧达到接触变化数量要求，与隐藏参照同向且持续的只有 1–2 对。29 道开发题中，1,392 个入选点里有近邻的从 144 个降至 0 个。[逐帧记录](../molecular_dynamics/database/frontier/b3/v4/RECORD.md#h02) · [分散程度](../molecular_dynamics/database/frontier/b3/v4/RECORD.md#diversity)
 
@@ -480,9 +492,11 @@ $$
 <a id="start"></a>
 ## 11　何时复审，哪些结果能改变下一步
 
-### 先核对输入，缺数据时交缺口清单
+### P0 首次复核后还缺哪些输入
 
-- **启动后 48 小时内**，A1 登记已揭盲题和可用新题，A2 登记允许使用的证据类型。A4 同步核对近邻和家族归属，首周交分组结果。测试端单独保管答案，先固定判断规则、费用上限和排除条件。没有全新独立题时只做开发回归。
+[六项报告](../molecular_dynamics/database/frontier/p0/v1/README.md)已记录回查和追加模拟。B1 两温度均未通过，B3 跨种子一致仍会误报。下一轮只在新增输入就绪后启动，保留原判据和费用上限。
+
+- **新题到达后 48 小时内**，A1 按 44 道已暴露题排重，A2 核查母轨迹与用途，A4 首周核对 25 个连通组和来源未知项。测试端先冻结正题、对照和排除条件，再接收预测。未通过隔离检查时只作回归。
 - **首周内**，B1 核对 1kwgA03 的 320 K、348 K 各三条独立副本是否齐备。目前[接收记录](../molecular_dynamics/database/frontier/b1/v2/intake/README.md)为零。按温度分别决定是否启动，每组要有三条合格副本。缺失时列出所缺来源、协议和独立性证据，不能用一条轨迹的切片凑数。
 - **预算只够一次新增验证时**，优先做能解除多项依赖的 B1 独立复核。如果副本未到而新题齐备，先做 B3 新题盲测。两者都未齐时仅回查既有失败样本，保留预算。
 
@@ -509,7 +523,7 @@ B1 通过只说明特定边界可供验证。B3 命中只说明发现候选。�
 <a id="refs"></a>
 ## 12　复算入口和原始资料
 
-本轮以 [2026-12-31 验收清单](dynamic_protein_progress/2026-12-31-review.csv)和[方向进度](dynamic_protein_progress.md#tracks)为执行依据。[调整前的总计划](https://github.com/Zerong-Sun/muscle/blob/d36e6fb6e17bb7458d0b581022ab93b57c2aaf62/prd/dynamic_protein_generation.md#start)保留原四路分工与 12 周设想。[每项研究的原始报告](https://github.com/Zerong-Sun/muscle/tree/d36e6fb6e17bb7458d0b581022ab93b57c2aaf62/molecular_dynamics/database/frontier)保留实验方案、历史判断和复算限制。
+保留[首轮清单](dynamic_protein_progress/2026-12-31-review.csv)。本轮以 [2026-12-31 验收清单](dynamic_protein_progress/2026-12-31-p0.csv)和[方向进度](dynamic_protein_progress.md#tracks)为执行依据。[调整前的总计划](https://github.com/Zerong-Sun/muscle/blob/d36e6fb6e17bb7458d0b581022ab93b57c2aaf62/prd/dynamic_protein_generation.md#start)保留原四路分工与 12 周设想。[每项研究的原始报告](https://github.com/Zerong-Sun/muscle/tree/d36e6fb6e17bb7458d0b581022ab93b57c2aaf62/molecular_dynamics/database/frontier)保留实验方案、历史判断和复算限制。
 
 <a id="local"></a>
 ### 工作区资料与本次复核
