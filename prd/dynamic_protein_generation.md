@@ -577,7 +577,7 @@ B1 通过只说明特定边界可供验证。B3 命中只说明发现候选。�
 <a id="refs"></a>
 ## 12　复算入口和原始资料
 
-保留[首轮清单](dynamic_protein_progress/2026-12-31-review.csv)。本轮以 [2026-12-31 验收清单](dynamic_protein_progress/2027-01-01-b1-v7-b3-v9.csv)和[方向进度](dynamic_protein_progress.md#tracks)为执行依据。[调整前的总计划](https://github.com/Zerong-Sun/muscle/blob/d36e6fb6e17bb7458d0b581022ab93b57c2aaf62/prd/dynamic_protein_generation.md#start)保留原四路分工与 12 周设想。[每项研究的原始报告](https://github.com/Zerong-Sun/muscle/tree/d36e6fb6e17bb7458d0b581022ab93b57c2aaf62/molecular_dynamics/database/frontier)保留实验方案、历史判断和复算限制。
+保留[首轮清单](dynamic_protein_progress/2026-12-31-review.csv)。本轮以 [2027-01-01 验收清单](dynamic_protein_progress/2027-01-01-b1-v7-b3-v9.csv)和[方向进度](dynamic_protein_progress.md#tracks)为执行依据。[调整前的总计划](https://github.com/Zerong-Sun/muscle/blob/d36e6fb6e17bb7458d0b581022ab93b57c2aaf62/prd/dynamic_protein_generation.md#start)保留原四路分工与 12 周设想。[每项研究的原始报告](https://github.com/Zerong-Sun/muscle/tree/d36e6fb6e17bb7458d0b581022ab93b57c2aaf62/molecular_dynamics/database/frontier)保留实验方案、历史判断和复算限制。
 
 <a id="local"></a>
 ### 工作区资料与本次复核
