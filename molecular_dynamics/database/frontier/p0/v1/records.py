@@ -1,4 +1,5 @@
 """Shared paths and deterministic tables. Run with assertions enabled."""
+
 import csv
 import hashlib
 import json

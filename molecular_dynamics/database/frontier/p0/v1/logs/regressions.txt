@@ -1,0 +1,11 @@
+{'passed': True, 'replay_groups': 52, 'replay_passed': 52, 'synthetic_cases': 14, 'synthetic_passed': 14, 'reviewer_verified': True}
+......
+----------------------------------------------------------------------
+Ran 6 tests in 0.328s
+
+OK
+v1_replay replayed 0 additional
+299 trajectories, 51 cases, 800 slots verified.
+{'attempts': 1091, 'candidates': 1280, 'rejections': 1025, 'costs': 800, 'budgets': 960, 'accuracy': 720, 'domains': 120, 'comparison': 48, 'funnel': 84, 'reviews': 75, 'handoff': 21}
+{'v2_pass': 12, 'water_pass': 15, 'matched_control': 0, 'pass_all': 12, 'large_all': 11}
+Matched 15 CSV and two Parquet files.
