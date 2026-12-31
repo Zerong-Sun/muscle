@@ -1,0 +1,5 @@
+[0, 1, 5, 7, 8, 10]
+generate 12.500900292070583
+deep 105.36200370802544
+direct 51.4301049169153
+First scoring process stopped during import with ModuleNotFoundError: study18 before any score was computed.

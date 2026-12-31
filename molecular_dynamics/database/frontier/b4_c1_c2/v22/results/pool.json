@@ -1,0 +1,32 @@
+{
+  "selected": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+  ],
+  "generation_s": 8.2574585841503,
+  "screen_s": 0.057400249876081944,
+  "correction_s": 0.0,
+  "prepare_s": 0.40856183297000825,
+  "total_s": 8.802896541077644,
+  "archive_other_s": 0.079475874081254,
+  "sha256": "ddff4798e848a629f0c74f60179fe5d26e07c1f37b2e12f4e2dad18e261d4f6b",
+  "paths_sha": "40ec374d7cf9a91821cd894511bc97a3c25aec1042a6235f2c18277a5c78dda7",
+  "geometry_sha": "7de18ba103247bed246bd7693c9e373d51e2f4101b656170f7ac09d58e0f10df",
+  "correction": "none",
+  "units": "nm",
+  "seed": 2026123122
+}

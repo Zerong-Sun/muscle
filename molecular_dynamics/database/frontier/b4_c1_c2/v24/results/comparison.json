@@ -1,0 +1,231 @@
+{
+  "matched_ids": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+  ],
+  "counts_on_matched": {
+    "deep": {
+      "local": 13,
+      "pass_1185": 1,
+      "pass_1155": 0
+    },
+    "direct": {
+      "local": 0,
+      "pass_1185": 0,
+      "pass_1155": 0
+    }
+  },
+  "balanced_improves": false,
+  "speed_identified": false,
+  "designs": {
+    "balanced": {
+      "realized_s": 92.90917887422256,
+      "expected_s": 95.44453862553928,
+      "minimum_s": 91.86363699892536,
+      "maximum_s": 99.0254402521532,
+      "metrics": {
+        "local": {
+          "found": 6,
+          "estimate": 0.75,
+          "expected_count": 6.5,
+          "pool_rate": 0.8125,
+          "variance": 0.00390625,
+          "zero_probability": 0.0,
+          "histogram": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            45,
+            45,
+            0
+          ]
+        },
+        "pass_1185": {
+          "found": 1,
+          "estimate": 0.125,
+          "expected_count": 0.5,
+          "pool_rate": 0.0625,
+          "variance": 0.00390625,
+          "zero_probability": 0.5,
+          "histogram": [
+            45,
+            45,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "pass_1155": {
+          "found": 0,
+          "estimate": 0.0,
+          "expected_count": 0.0,
+          "pool_rate": 0.0,
+          "variance": 0.0,
+          "zero_probability": 1.0,
+          "histogram": [
+            90,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    "source": {
+      "realized_s": 94.47871450171806,
+      "expected_s": 95.44453862553928,
+      "minimum_s": 91.40339666628279,
+      "maximum_s": 99.48568058479577,
+      "metrics": {
+        "local": {
+          "found": 7,
+          "estimate": 0.875,
+          "expected_count": 6.5,
+          "pool_rate": 0.8125,
+          "variance": 0.01171875,
+          "zero_probability": 0.0,
+          "histogram": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            162,
+            486,
+            486,
+            162
+          ]
+        },
+        "pass_1185": {
+          "found": 0,
+          "estimate": 0.0,
+          "expected_count": 0.5,
+          "pool_rate": 0.0625,
+          "variance": 0.00390625,
+          "zero_probability": 0.5,
+          "histogram": [
+            648,
+            648,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "pass_1155": {
+          "found": 0,
+          "estimate": 0.0,
+          "expected_count": 0.0,
+          "pool_rate": 0.0,
+          "variance": 0.0,
+          "zero_probability": 1.0,
+          "histogram": [
+            1296,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    "uniform": {
+      "realized_s": 94.0435137944296,
+      "expected_s": 95.44453862553928,
+      "minimum_s": 90.43980270810425,
+      "maximum_s": 100.44927454297431,
+      "metrics": {
+        "local": {
+          "found": 7,
+          "estimate": 0.875,
+          "expected_count": 6.5,
+          "pool_rate": 0.8125,
+          "variance": 0.01015625,
+          "zero_probability": 0.0,
+          "histogram": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1287,
+            5148,
+            5148,
+            1287
+          ]
+        },
+        "pass_1185": {
+          "found": 0,
+          "estimate": 0.0,
+          "expected_count": 0.5,
+          "pool_rate": 0.0625,
+          "variance": 0.00390625,
+          "zero_probability": 0.5,
+          "histogram": [
+            6435,
+            6435,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "pass_1155": {
+          "found": 0,
+          "estimate": 0.0,
+          "expected_count": 0.0,
+          "pool_rate": 0.0,
+          "variance": 0.0,
+          "zero_probability": 1.0,
+          "histogram": [
+            12870,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    }
+  }
+}

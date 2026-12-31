@@ -1,0 +1,1548 @@
+{
+  "arm": "joint",
+  "candidates": [
+    {
+      "id": 0,
+      "block": 0,
+      "slot": 0,
+      "scale": 0.5,
+      "loss": 1.4228859142192427,
+      "iterations": 140,
+      "converged": false,
+      "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT",
+      "calls": 182,
+      "elapsed_s": 0.5927979159168899,
+      "nodes": [
+        {
+          "min_nm": 0.5699743889789631,
+          "max_nm": 0.743236602926041,
+          "flips": 0,
+          "clashes": 0,
+          "old_ok": true,
+          "h_heavy": 0,
+          "h_h": 0,
+          "nearest_nm": 0.16375711374564103,
+          "nearest": [
+            "427.LEU391.O",
+            "721.ARG414.HH12"
+          ],
+          "bond_error_nm": 0.0,
+          "ok": true
+        },
+        {
+          "min_nm": 0.6146572449787059,
+          "max_nm": 0.7717816820412386,
+          "flips": 0,
+          "clashes": 0,
+          "old_ok": true,
+          "h_heavy": 0,
+          "h_h": 0,
+          "nearest_nm": 0.17612822476691134,
+          "nearest": [
+            "356.LEU387.HA",
+            "373.ASN388.HN"
+          ],
+          "bond_error_nm": 1.6375789613221059e-15,
+          "ok": true
+        },
+        {
+          "min_nm": 0.6767259540980408,
+          "max_nm": 0.8119105456352975,
+          "flips": 0,
+          "clashes": 0,
+          "old_ok": true,
+          "h_heavy": 0,
+          "h_h": 0,
+          "nearest_nm": 0.17615335819781303,
+          "nearest": [
+            "356.LEU387.HA",
+            "373.ASN388.HN"
+          ],
+          "bond_error_nm": 1.0269562977782698e-15,
+          "ok": true
+        },
+        {
+          "min_nm": 0.755881567874964,
+          "max_nm": 0.8641630044265929,
+          "flips": 0,
+          "clashes": 0,
+          "old_ok": true,
+          "h_heavy": 0,
+          "h_h": 0,
+          "nearest_nm": 0.1762277117152721,
+          "nearest": [
+            "356.LEU387.HA",
+            "373.ASN388.HN"
+          ],
+          "bond_error_nm": 2.525757381022231e-15,
+          "ok": true
+        },
+        {
+          "min_nm": 0.8512450337474792,
+          "max_nm": 0.9562913435163483,
+          "flips": 0,
+          "clashes": 0,
+          "old_ok": true,
+          "h_heavy": 0,
+          "h_h": 0,
+          "nearest_nm": 0.17635119174919497,
+          "nearest": [
+            "356.LEU387.HA",
+            "373.ASN388.HN"
+          ],
+          "bond_error_nm": 1.609823385706477e-15,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "id": 1,
+      "block": 0,
+      "slot": 1,
+      "scale": 0.7,
+      "loss": 2.5241858402710693,
+      "iterations": 140,
+      "converged": false,
+      "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT",
+      "calls": 169,
+      "elapsed_s": 0.5705218748189509,
+      "nodes": [
+        {
+          "min_nm": 0.5699743889789631,
+          "max_nm": 0.743236602926041,
+          "flips": 0,
+          "clashes": 0,
+          "old_ok": true,
+          "h_heavy": 0,
+          "h_h": 0,
+          "nearest_nm": 0.16375711374564103,
+          "nearest": [
+            "427.LEU391.O",
+            "721.ARG414.HH12"
+          ],
+          "bond_error_nm": 0.0,
+          "ok": true
+        },
+        {
+          "min_nm": 0.6251362598755696,
+          "max_nm": 0.7749943742240032,
+          "flips": 0,
+          "clashes": 0,
+          "old_ok": true,
+          "h_heavy": 0,
+          "h_h": 0,
+          "nearest_nm": 0.17613533060462186,
+          "nearest": [
+            "356.LEU387.HA",
+            "373.ASN388.HN"
+          ],
+          "bond_error_nm": 1.3600232051658168e-15,
+          "ok": true
+        },
+        {
+          "min_nm": 0.7109949250658163,
+          "max_nm": 0.8281982538753121,
+          "flips": 0,
+          "clashes": 0,
+          "old_ok": true,
+          "h_heavy": 0,
+          "h_h": 0,
+          "nearest_nm": 0.17623311427445384,
+          "nearest": [
+            "356.LEU387.HA",
+            "373.ASN388.HN"
+          ],
+          "bond_error_nm": 1.2212453270876722e-15,
+          "ok": true
+        },
+        {
+          "min_nm": 0.8254380858677322,
+          "max_nm": 0.9426415104302768,
+          "flips": 0,
+          "clashes": 0,
+          "old_ok": true,
+          "h_heavy": 0,
+          "h_h": 0,
+          "nearest_nm": 0.17644540728284938,
+          "nearest": [
+            "356.LEU387.HA",
+            "373.ASN388.HN"
+          ],
+          "bond_error_nm": 1.915134717478395e-15,
+          "ok": true
+        },
+        {
+          "min_nm": 0.9650922895922524,
+          "max_nm": 1.0883218659564098,
+          "flips": 0,
+          "clashes": 0,
+          "old_ok": true,
+          "h_heavy": 0,
+          "h_h": 0,
+          "nearest_nm": 0.17677158894921174,
+          "nearest": [
+            "356.LEU387.HA",
+            "373.ASN388.HN"
+          ],
+          "bond_error_nm": 2.1094237467877974e-15,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "id": 2,
+      "block": 0,
+      "slot": 2,
+      "scale": 0.9,
+      "loss": 4.015573202868387,
+      "iterations": 140,
+      "converged": false,
+      "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT",
+      "calls": 156,
+      "elapsed_s": 0.5035351668484509,
+      "nodes": [
+        {
+          "min_nm": 0.5699743889789631,
+          "max_nm": 0.743236602926041,
+          "flips": 0,
+          "clashes": 0,
+          "old_ok": true,
+          "h_heavy": 0,
+          "h_h": 0,
+          "nearest_nm": 0.16375711374564103,
+          "nearest": [
+            "427.LEU391.O",
+            "721.ARG414.HH12"
+          ],
+          "bond_error_nm": 0.0,
+          "ok": true
+        },
+        {
+          "min_nm": 0.6318503103595099,
+          "max_nm": 0.7748833213862483,
+          "flips": 0,
+          "clashes": 0,
+          "old_ok": true,
+          "h_heavy": 0,
+          "h_h": 0,
+          "nearest_nm": 0.17438603993347773,
+          "nearest": [
+            "45.SER364.O",
+            "186.THR375.HN"
+          ],
+          "bond_error_nm": 7.771561172376096e-16,
+          "ok": true
+        },
+        {
+          "min_nm": 0.7415766060755751,
+          "max_nm": 0.8607886367929037,
+          "flips": 0,
+          "clashes": 0,
+          "old_ok": true,
+          "h_heavy": 0,
+          "h_h": 0,
+          "nearest_nm": 0.17629368438675425,
+          "nearest": [
+            "356.LEU387.HA",
+            "373.ASN388.HN"
+          ],
+          "bond_error_nm": 2.0816681711721685e-15,
+          "ok": true
+        },
+        {
+          "min_nm": 0.8933259878312944,
+          "max_nm": 1.0264913701151446,
+          "flips": 0,
+          "clashes": 0,
+          "old_ok": true,
+          "h_heavy": 0,
+          "h_h": 0,
+          "nearest_nm": 0.17660065383165263,
+          "nearest": [
+            "356.LEU387.HA",
+            "373.ASN388.HN"
+          ],
+          "bond_error_nm": 2.192690473634684e-15,
+          "ok": true
+        },
+        {
+          "min_nm": 1.071186656021529,
+          "max_nm": 1.217982530442586,
+          "flips": 0,
+          "clashes": 0,
+          "old_ok": true,
+          "h_heavy": 0,
+          "h_h": 0,
+          "nearest_nm": 0.17706372267778878,
+          "nearest": [
+            "356.LEU387.HA",
+            "373.ASN388.HN"
+          ],
+          "bond_error_nm": 1.1934897514720433e-15,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "id": 3,
+      "block": 0,
+      "slot": 3,
+      "scale": 1.1,
+      "loss": 5.948285820249443,
+      "iterations": 140,
+      "converged": false,
+      "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT",
+      "calls": 161,
+      "elapsed_s": 0.5118649580981582,
+      "nodes": [
+        {
+          "min_nm": 0.5699743889789631,
+          "max_nm": 0.743236602926041,
+          "flips": 0,
+          "clashes": 0,
+          "old_ok": true,
+          "h_heavy": 0,
+          "h_h": 0,
+          "nearest_nm": 0.16375711374564103,
+          "nearest": [
+            "427.LEU391.O",
+            "721.ARG414.HH12"
+          ],
+          "bond_error_nm": 0.0,
+          "ok": true
+        },
+        {
+          "min_nm": 0.6388497750371163,
+          "max_nm": 0.7730435708321849,
+          "flips": 0,
+          "clashes": 0,
+          "old_ok": true,
+          "h_heavy": 0,
+          "h_h": 0,
+          "nearest_nm": 0.16925430495537294,
+          "nearest": [
+            "576.GLU404.HA",
+            "752.TRP416.HD1"
+          ],
+          "bond_error_nm": 1.887379141862766e-15,
+          "ok": true
+        },
+        {
+          "min_nm": 0.7720620376337675,
+          "max_nm": 0.9024872258211605,
+          "flips": 0,
+          "clashes": 0,
+          "old_ok": true,
+          "h_heavy": 0,
+          "h_h": 0,
+          "nearest_nm": 0.16716741194332146,
+          "nearest": [
+            "595.ALA405.HB3",
+            "768.ARG417.HN"
+          ],
+          "bond_error_nm": 1.609823385706477e-15,
+          "ok": true
+        },
+        {
+          "min_nm": 0.9602546208160879,
+          "max_nm": 1.1084088859308165,
+          "flips": 0,
+          "clashes": 0,
+          "old_ok": true,
+          "h_heavy": 0,
+          "h_h": 0,
+          "nearest_nm": 0.1771220644904625,
+          "nearest": [
+            "356.LEU387.HA",
+            "373.ASN388.HN"
+          ],
+          "bond_error_nm": 1.4432899320127035e-15,
+          "ok": true
+        },
+        {
+          "min_nm": 1.1435429298561381,
+          "max_nm": 1.348369111106891,
+          "flips": 0,
+          "clashes": 0,
+          "old_ok": true,
+          "h_heavy": 0,
+          "h_h": 0,
+          "nearest_nm": 0.16761409879564199,
+          "nearest": [
+            "80.HSD366.HD2",
+            "186.THR375.HN"
+          ],
+          "bond_error_nm": 1.8596235662471372e-15,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "id": 4,
+      "block": 1,
+      "slot": 0,
+      "scale": 0.5,
+      "loss": 1.4184591930715906,
+      "iterations": 140,
+      "converged": false,
+      "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT",
+      "calls": 169,
+      "elapsed_s": 0.5367602920159698,
+      "nodes": [
+        {
+          "min_nm": 0.5699743889789631,
+          "max_nm": 0.743236602926041,
+          "flips": 0,
+          "clashes": 0,
+          "old_ok": true,
+          "h_heavy": 0,
+          "h_h": 0,
+          "nearest_nm": 0.16375711374564103,
+          "nearest": [
+            "427.LEU391.O",
+            "721.ARG414.HH12"
+          ],
+          "bond_error_nm": 0.0,
+          "ok": true
+        },
+        {
+          "min_nm": 0.6263928353287007,
+          "max_nm": 0.7799220243453804,
+          "flips": 0,
+          "clashes": 0,
+          "old_ok": true,
+          "h_heavy": 0,
+          "h_h": 0,
+          "nearest_nm": 0.17614596939034233,
+          "nearest": [
+            "356.LEU387.HA",
+            "373.ASN388.HN"
+          ],
+          "bond_error_nm": 1.4155343563970746e-15,
+          "ok": true
+        },
+        {
+          "min_nm": 0.6927996951451494,
+          "max_nm": 0.8221003366614211,
+          "flips": 0,
+          "clashes": 0,
+          "old_ok": true,
+          "h_heavy": 0,
+          "h_h": 0,
+          "nearest_nm": 0.1763059728403945,
+          "nearest": [
+            "356.LEU387.HA",
+            "373.ASN388.HN"
+          ],
+          "bond_error_nm": 1.8596235662471372e-15,
+          "ok": true
+        },
+        {
+          "min_nm": 0.7690666542560722,
+          "max_nm": 0.8699900212603388,
+          "flips": 0,
+          "clashes": 0,
+          "old_ok": true,
+          "h_heavy": 0,
+          "h_h": 0,
+          "nearest_nm": 0.17663167383801875,
+          "nearest": [
+            "356.LEU387.HA",
+            "373.ASN388.HN"
+          ],
+          "bond_error_nm": 1.4988010832439613e-15,
+          "ok": true
+        },
+        {
+          "min_nm": 0.8548811560228612,
+          "max_nm": 0.9579027233861361,
+          "flips": 0,
+          "clashes": 0,
+          "old_ok": true,
+          "h_heavy": 0,
+          "h_h": 0,
+          "nearest_nm": 0.17712169594772575,
+          "nearest": [
+            "356.LEU387.HA",
+            "373.ASN388.HN"
+          ],
+          "bond_error_nm": 2.1371793224034263e-15,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "id": 5,
+      "block": 1,
+      "slot": 1,
+      "scale": 0.7,
+      "loss": 2.546565208140745,
+      "iterations": 140,
+      "converged": false,
+      "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT",
+      "calls": 165,
+      "elapsed_s": 0.5293757498729974,
+      "nodes": [
+        {
+          "min_nm": 0.5699743889789631,
+          "max_nm": 0.743236602926041,
+          "flips": 0,
+          "clashes": 0,
+          "old_ok": true,
+          "h_heavy": 0,
+          "h_h": 0,
+          "nearest_nm": 0.16375711374564103,
+          "nearest": [
+            "427.LEU391.O",
+            "721.ARG414.HH12"
+          ],
+          "bond_error_nm": 0.0,
+          "ok": true
+        },
+        {
+          "min_nm": 0.6404184942458505,
+          "max_nm": 0.7867565615138595,
+          "flips": 0,
+          "clashes": 0,
+          "old_ok": true,
+          "h_heavy": 0,
+          "h_h": 0,
+          "nearest_nm": 0.1761595444126224,
+          "nearest": [
+            "356.LEU387.HA",
+            "373.ASN388.HN"
+          ],
+          "bond_error_nm": 3.219646771412954e-15,
+          "ok": true
+        },
+        {
+          "min_nm": 0.731069602428443,
+          "max_nm": 0.8429277428804092,
+          "flips": 0,
+          "clashes": 0,
+          "old_ok": true,
+          "h_heavy": 0,
+          "h_h": 0,
+          "nearest_nm": 0.1763873248730836,
+          "nearest": [
+            "356.LEU387.HA",
+            "373.ASN388.HN"
+          ],
+          "bond_error_nm": 1.2212453270876722e-15,
+          "ok": true
+        },
+        {
+          "min_nm": 0.8411346628899711,
+          "max_nm": 0.9500292042916527,
+          "flips": 0,
+          "clashes": 0,
+          "old_ok": true,
+          "h_heavy": 0,
+          "h_h": 0,
+          "nearest_nm": 0.1768344029884712,
+          "nearest": [
+            "356.LEU387.HA",
+            "373.ASN388.HN"
+          ],
+          "bond_error_nm": 1.915134717478395e-15,
+          "ok": true
+        },
+        {
+          "min_nm": 0.9691697753478233,
+          "max_nm": 1.0864074867131333,
+          "flips": 0,
+          "clashes": 0,
+          "old_ok": true,
+          "h_heavy": 0,
+          "h_h": 0,
+          "nearest_nm": 0.1774982810208242,
+          "nearest": [
+            "356.LEU387.HA",
+            "373.ASN388.HN"
+          ],
+          "bond_error_nm": 1.7208456881689926e-15,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "id": 6,
+      "block": 1,
+      "slot": 2,
+      "scale": 0.9,
+      "loss": 4.079326243067213,
+      "iterations": 140,
+      "converged": false,
+      "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT",
+      "calls": 160,
+      "elapsed_s": 0.48203304107300937,
+      "nodes": [
+        {
+          "min_nm": 0.5699743889789631,
+          "max_nm": 0.743236602926041,
+          "flips": 0,
+          "clashes": 0,
+          "old_ok": true,
+          "h_heavy": 0,
+          "h_h": 0,
+          "nearest_nm": 0.16375711374564103,
+          "nearest": [
+            "427.LEU391.O",
+            "721.ARG414.HH12"
+          ],
+          "bond_error_nm": 0.0,
+          "ok": true
+        },
+        {
+          "min_nm": 0.6503463649616715,
+          "max_nm": 0.7917577381776022,
+          "flips": 0,
+          "clashes": 0,
+          "old_ok": true,
+          "h_heavy": 0,
+          "h_h": 0,
+          "nearest_nm": 0.17616607662419562,
+          "nearest": [
+            "356.LEU387.HA",
+            "373.ASN388.HN"
+          ],
+          "bond_error_nm": 1.4988010832439613e-15,
+          "ok": true
+        },
+        {
+          "min_nm": 0.7635390820546789,
+          "max_nm": 0.8743594761506561,
+          "flips": 0,
+          "clashes": 0,
+          "old_ok": true,
+          "h_heavy": 0,
+          "h_h": 0,
+          "nearest_nm": 0.17642429890101274,
+          "nearest": [
+            "356.LEU387.HA",
+            "373.ASN388.HN"
+          ],
+          "bond_error_nm": 2.0261570199409107e-15,
+          "ok": true
+        },
+        {
+          "min_nm": 0.9080214201367044,
+          "max_nm": 1.0350382226956159,
+          "flips": 0,
+          "clashes": 0,
+          "old_ok": true,
+          "h_heavy": 0,
+          "h_h": 0,
+          "nearest_nm": 0.17692540035944157,
+          "nearest": [
+            "356.LEU387.HA",
+            "373.ASN388.HN"
+          ],
+          "bond_error_nm": 1.7208456881689926e-15,
+          "ok": true
+        },
+        {
+          "min_nm": 1.068624505145806,
+          "max_nm": 1.2182362892193461,
+          "flips": 0,
+          "clashes": 0,
+          "old_ok": true,
+          "h_heavy": 0,
+          "h_h": 0,
+          "nearest_nm": 0.1776662819390653,
+          "nearest": [
+            "356.LEU387.HA",
+            "373.ASN388.HN"
+          ],
+          "bond_error_nm": 2.4424906541753444e-15,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "id": 7,
+      "block": 1,
+      "slot": 3,
+      "scale": 1.1,
+      "loss": 6.0672856407989935,
+      "iterations": 140,
+      "converged": false,
+      "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT",
+      "calls": 157,
+      "elapsed_s": 0.47382683400064707,
+      "nodes": [
+        {
+          "min_nm": 0.5699743889789631,
+          "max_nm": 0.743236602926041,
+          "flips": 0,
+          "clashes": 0,
+          "old_ok": true,
+          "h_heavy": 0,
+          "h_h": 0,
+          "nearest_nm": 0.16375711374564103,
+          "nearest": [
+            "427.LEU391.O",
+            "721.ARG414.HH12"
+          ],
+          "bond_error_nm": 0.0,
+          "ok": true
+        },
+        {
+          "min_nm": 0.6572304320292995,
+          "max_nm": 0.7921163004258072,
+          "flips": 0,
+          "clashes": 0,
+          "old_ok": true,
+          "h_heavy": 0,
+          "h_h": 0,
+          "nearest_nm": 0.17326234256034984,
+          "nearest": [
+            "45.SER364.O",
+            "186.THR375.HN"
+          ],
+          "bond_error_nm": 1.2212453270876722e-15,
+          "ok": true
+        },
+        {
+          "min_nm": 0.7938256815299246,
+          "max_nm": 0.9169934267157639,
+          "flips": 0,
+          "clashes": 0,
+          "old_ok": true,
+          "h_heavy": 0,
+          "h_h": 0,
+          "nearest_nm": 0.17678392546528965,
+          "nearest": [
+            "356.LEU387.HA",
+            "373.ASN388.HN"
+          ],
+          "bond_error_nm": 1.4432899320127035e-15,
+          "ok": true
+        },
+        {
+          "min_nm": 0.9757656816425238,
+          "max_nm": 1.1170377045000492,
+          "flips": 0,
+          "clashes": 0,
+          "old_ok": true,
+          "h_heavy": 0,
+          "h_h": 0,
+          "nearest_nm": 0.1777907939807405,
+          "nearest": [
+            "356.LEU387.HA",
+            "373.ASN388.HN"
+          ],
+          "bond_error_nm": 2.0261570199409107e-15,
+          "ok": true
+        },
+        {
+          "min_nm": 1.140326247507176,
+          "max_nm": 1.347061877428493,
+          "flips": 0,
+          "clashes": 0,
+          "old_ok": true,
+          "h_heavy": 0,
+          "h_h": 0,
+          "nearest_nm": 0.17924451790623158,
+          "nearest": [
+            "356.LEU387.HA",
+            "373.ASN388.HN"
+          ],
+          "bond_error_nm": 9.992007221626409e-16,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "id": 8,
+      "block": 2,
+      "slot": 0,
+      "scale": 0.5,
+      "loss": 1.3496048318317266,
+      "iterations": 140,
+      "converged": false,
+      "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT",
+      "calls": 177,
+      "elapsed_s": 0.5562322500627488,
+      "nodes": [
+        {
+          "min_nm": 0.5699743889789631,
+          "max_nm": 0.743236602926041,
+          "flips": 0,
+          "clashes": 0,
+          "old_ok": true,
+          "h_heavy": 0,
+          "h_h": 0,
+          "nearest_nm": 0.16375711374564103,
+          "nearest": [
+            "427.LEU391.O",
+            "721.ARG414.HH12"
+          ],
+          "bond_error_nm": 0.0,
+          "ok": true
+        },
+        {
+          "min_nm": 0.624929948575796,
+          "max_nm": 0.7783083690598476,
+          "flips": 0,
+          "clashes": 0,
+          "old_ok": true,
+          "h_heavy": 0,
+          "h_h": 0,
+          "nearest_nm": 0.1761285495725843,
+          "nearest": [
+            "356.LEU387.HA",
+            "373.ASN388.HN"
+          ],
+          "bond_error_nm": 1.2212453270876722e-15,
+          "ok": true
+        },
+        {
+          "min_nm": 0.6910668888342685,
+          "max_nm": 0.8200375278038109,
+          "flips": 0,
+          "clashes": 0,
+          "old_ok": true,
+          "h_heavy": 0,
+          "h_h": 0,
+          "nearest_nm": 0.17614241265790084,
+          "nearest": [
+            "356.LEU387.HA",
+            "373.ASN388.HN"
+          ],
+          "bond_error_nm": 1.6930901125533637e-15,
+          "ok": true
+        },
+        {
+          "min_nm": 0.7680113906708844,
+          "max_nm": 0.8688181343683165,
+          "flips": 0,
+          "clashes": 0,
+          "old_ok": true,
+          "h_heavy": 0,
+          "h_h": 0,
+          "nearest_nm": 0.17619391898544576,
+          "nearest": [
+            "356.LEU387.HA",
+            "373.ASN388.HN"
+          ],
+          "bond_error_nm": 9.43689570931383e-16,
+          "ok": true
+        },
+        {
+          "min_nm": 0.855191721453175,
+          "max_nm": 0.9552128092822867,
+          "flips": 0,
+          "clashes": 0,
+          "old_ok": true,
+          "h_heavy": 0,
+          "h_h": 0,
+          "nearest_nm": 0.17628301897057086,
+          "nearest": [
+            "356.LEU387.HA",
+            "373.ASN388.HN"
+          ],
+          "bond_error_nm": 1.3877787807814457e-15,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "id": 9,
+      "block": 2,
+      "slot": 1,
+      "scale": 0.7,
+      "loss": 2.4418838718238813,
+      "iterations": 140,
+      "converged": false,
+      "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT",
+      "calls": 162,
+      "elapsed_s": 0.4887922501657158,
+      "nodes": [
+        {
+          "min_nm": 0.5699743889789631,
+          "max_nm": 0.743236602926041,
+          "flips": 0,
+          "clashes": 0,
+          "old_ok": true,
+          "h_heavy": 0,
+          "h_h": 0,
+          "nearest_nm": 0.16375711374564103,
+          "nearest": [
+            "427.LEU391.O",
+            "721.ARG414.HH12"
+          ],
+          "bond_error_nm": 0.0,
+          "ok": true
+        },
+        {
+          "min_nm": 0.6413746245486287,
+          "max_nm": 0.7868611483718398,
+          "flips": 0,
+          "clashes": 0,
+          "old_ok": true,
+          "h_heavy": 0,
+          "h_h": 0,
+          "nearest_nm": 0.17613079043144167,
+          "nearest": [
+            "356.LEU387.HA",
+            "373.ASN388.HN"
+          ],
+          "bond_error_nm": 2.9698465908722937e-15,
+          "ok": true
+        },
+        {
+          "min_nm": 0.7319124638530708,
+          "max_nm": 0.8439204618463684,
+          "flips": 0,
+          "clashes": 0,
+          "old_ok": true,
+          "h_heavy": 0,
+          "h_h": 0,
+          "nearest_nm": 0.1761940852456769,
+          "nearest": [
+            "356.LEU387.HA",
+            "373.ASN388.HN"
+          ],
+          "bond_error_nm": 1.304512053934559e-15,
+          "ok": true
+        },
+        {
+          "min_nm": 0.8404009426091908,
+          "max_nm": 0.9510888673433525,
+          "flips": 0,
+          "clashes": 0,
+          "old_ok": true,
+          "h_heavy": 0,
+          "h_h": 0,
+          "nearest_nm": 0.17634209024221736,
+          "nearest": [
+            "356.LEU387.HA",
+            "373.ASN388.HN"
+          ],
+          "bond_error_nm": 1.1102230246251565e-15,
+          "ok": true
+        },
+        {
+          "min_nm": 0.965177120565269,
+          "max_nm": 1.0884154983147165,
+          "flips": 0,
+          "clashes": 0,
+          "old_ok": true,
+          "h_heavy": 0,
+          "h_h": 0,
+          "nearest_nm": 0.1765744851053914,
+          "nearest": [
+            "356.LEU387.HA",
+            "373.ASN388.HN"
+          ],
+          "bond_error_nm": 1.5543122344752192e-15,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "id": 10,
+      "block": 2,
+      "slot": 2,
+      "scale": 0.9,
+      "loss": 3.9584511074561237,
+      "iterations": 140,
+      "converged": false,
+      "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT",
+      "calls": 157,
+      "elapsed_s": 0.4817126670386642,
+      "nodes": [
+        {
+          "min_nm": 0.5699743889789631,
+          "max_nm": 0.743236602926041,
+          "flips": 0,
+          "clashes": 0,
+          "old_ok": true,
+          "h_heavy": 0,
+          "h_h": 0,
+          "nearest_nm": 0.16375711374564103,
+          "nearest": [
+            "427.LEU391.O",
+            "721.ARG414.HH12"
+          ],
+          "bond_error_nm": 0.0,
+          "ok": true
+        },
+        {
+          "min_nm": 0.6511961494909172,
+          "max_nm": 0.7917482787575388,
+          "flips": 0,
+          "clashes": 0,
+          "old_ok": true,
+          "h_heavy": 0,
+          "h_h": 0,
+          "nearest_nm": 0.17577564205392782,
+          "nearest": [
+            "45.SER364.O",
+            "186.THR375.HN"
+          ],
+          "bond_error_nm": 1.942890293094024e-15,
+          "ok": true
+        },
+        {
+          "min_nm": 0.7644121603724618,
+          "max_nm": 0.8762558277716382,
+          "flips": 0,
+          "clashes": 0,
+          "old_ok": true,
+          "h_heavy": 0,
+          "h_h": 0,
+          "nearest_nm": 0.1762666747916098,
+          "nearest": [
+            "356.LEU387.HA",
+            "373.ASN388.HN"
+          ],
+          "bond_error_nm": 1.4988010832439613e-15,
+          "ok": true
+        },
+        {
+          "min_nm": 0.9076602268103794,
+          "max_nm": 1.0361244424514569,
+          "flips": 0,
+          "clashes": 0,
+          "old_ok": true,
+          "h_heavy": 0,
+          "h_h": 0,
+          "nearest_nm": 0.17653197349687225,
+          "nearest": [
+            "356.LEU387.HA",
+            "373.ASN388.HN"
+          ],
+          "bond_error_nm": 1.1379786002407855e-15,
+          "ok": true
+        },
+        {
+          "min_nm": 1.071021597176578,
+          "max_nm": 1.2177490591766695,
+          "flips": 0,
+          "clashes": 0,
+          "old_ok": true,
+          "h_heavy": 0,
+          "h_h": 0,
+          "nearest_nm": 0.176934939059238,
+          "nearest": [
+            "356.LEU387.HA",
+            "373.ASN388.HN"
+          ],
+          "bond_error_nm": 1.609823385706477e-15,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "id": 11,
+      "block": 2,
+      "slot": 3,
+      "scale": 1.1,
+      "loss": 5.900578623368623,
+      "iterations": 140,
+      "converged": false,
+      "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT",
+      "calls": 156,
+      "elapsed_s": 0.4800613750703633,
+      "nodes": [
+        {
+          "min_nm": 0.5699743889789631,
+          "max_nm": 0.743236602926041,
+          "flips": 0,
+          "clashes": 0,
+          "old_ok": true,
+          "h_heavy": 0,
+          "h_h": 0,
+          "nearest_nm": 0.16375711374564103,
+          "nearest": [
+            "427.LEU391.O",
+            "721.ARG414.HH12"
+          ],
+          "bond_error_nm": 0.0,
+          "ok": true
+        },
+        {
+          "min_nm": 0.6521072026340569,
+          "max_nm": 0.7864814503801995,
+          "flips": 0,
+          "clashes": 0,
+          "old_ok": true,
+          "h_heavy": 0,
+          "h_h": 0,
+          "nearest_nm": 0.17264805070972453,
+          "nearest": [
+            "576.GLU404.HA",
+            "752.TRP416.HD1"
+          ],
+          "bond_error_nm": 1.6375789613221059e-15,
+          "ok": true
+        },
+        {
+          "min_nm": 0.7875975837253396,
+          "max_nm": 0.913989225968602,
+          "flips": 0,
+          "clashes": 0,
+          "old_ok": true,
+          "h_heavy": 0,
+          "h_h": 0,
+          "nearest_nm": 0.16554604085959593,
+          "nearest": [
+            "595.ALA405.HB3",
+            "768.ARG417.HN"
+          ],
+          "bond_error_nm": 1.4988010832439613e-15,
+          "ok": true
+        },
+        {
+          "min_nm": 0.9700041538521624,
+          "max_nm": 1.114902610542012,
+          "flips": 0,
+          "clashes": 0,
+          "old_ok": true,
+          "h_heavy": 0,
+          "h_h": 0,
+          "nearest_nm": 0.17697243358845038,
+          "nearest": [
+            "356.LEU387.HA",
+            "373.ASN388.HN"
+          ],
+          "bond_error_nm": 1.887379141862766e-15,
+          "ok": true
+        },
+        {
+          "min_nm": 1.1451360566805315,
+          "max_nm": 1.3471063177329474,
+          "flips": 0,
+          "clashes": 0,
+          "old_ok": true,
+          "h_heavy": 0,
+          "h_h": 0,
+          "nearest_nm": 0.1777529109075099,
+          "nearest": [
+            "356.LEU387.HA",
+            "373.ASN388.HN"
+          ],
+          "bond_error_nm": 2.192690473634684e-15,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "id": 12,
+      "block": 3,
+      "slot": 0,
+      "scale": 0.5,
+      "loss": 1.3964403127445781,
+      "iterations": 140,
+      "converged": false,
+      "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT",
+      "calls": 182,
+      "elapsed_s": 0.5838785411324352,
+      "nodes": [
+        {
+          "min_nm": 0.5699743889789631,
+          "max_nm": 0.743236602926041,
+          "flips": 0,
+          "clashes": 0,
+          "old_ok": true,
+          "h_heavy": 0,
+          "h_h": 0,
+          "nearest_nm": 0.16375711374564103,
+          "nearest": [
+            "427.LEU391.O",
+            "721.ARG414.HH12"
+          ],
+          "bond_error_nm": 0.0,
+          "ok": true
+        },
+        {
+          "min_nm": 0.633081074370987,
+          "max_nm": 0.7839959176853966,
+          "flips": 0,
+          "clashes": 0,
+          "old_ok": true,
+          "h_heavy": 0,
+          "h_h": 0,
+          "nearest_nm": 0.17613011576783125,
+          "nearest": [
+            "356.LEU387.HA",
+            "373.ASN388.HN"
+          ],
+          "bond_error_nm": 1.3322676295501878e-15,
+          "ok": true
+        },
+        {
+          "min_nm": 0.7020932351950995,
+          "max_nm": 0.8274034192801493,
+          "flips": 0,
+          "clashes": 0,
+          "old_ok": true,
+          "h_heavy": 0,
+          "h_h": 0,
+          "nearest_nm": 0.17613288495022403,
+          "nearest": [
+            "356.LEU387.HA",
+            "373.ASN388.HN"
+          ],
+          "bond_error_nm": 1.3322676295501878e-15,
+          "ok": true
+        },
+        {
+          "min_nm": 0.7758732357522893,
+          "max_nm": 0.8732681353266337,
+          "flips": 0,
+          "clashes": 0,
+          "old_ok": true,
+          "h_heavy": 0,
+          "h_h": 0,
+          "nearest_nm": 0.1761606488604653,
+          "nearest": [
+            "356.LEU387.HA",
+            "373.ASN388.HN"
+          ],
+          "bond_error_nm": 1.8318679906315083e-15,
+          "ok": true
+        },
+        {
+          "min_nm": 0.8533498054343621,
+          "max_nm": 0.9571969223204364,
+          "flips": 0,
+          "clashes": 0,
+          "old_ok": true,
+          "h_heavy": 0,
+          "h_h": 0,
+          "nearest_nm": 0.1762133897466646,
+          "nearest": [
+            "356.LEU387.HA",
+            "373.ASN388.HN"
+          ],
+          "bond_error_nm": 2.1371793224034263e-15,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "id": 13,
+      "block": 3,
+      "slot": 1,
+      "scale": 0.7,
+      "loss": 2.507578302834056,
+      "iterations": 140,
+      "converged": false,
+      "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT",
+      "calls": 160,
+      "elapsed_s": 0.49593104189261794,
+      "nodes": [
+        {
+          "min_nm": 0.5699743889789631,
+          "max_nm": 0.743236602926041,
+          "flips": 0,
+          "clashes": 0,
+          "old_ok": true,
+          "h_heavy": 0,
+          "h_h": 0,
+          "nearest_nm": 0.16375711374564103,
+          "nearest": [
+            "427.LEU391.O",
+            "721.ARG414.HH12"
+          ],
+          "bond_error_nm": 0.0,
+          "ok": true
+        },
+        {
+          "min_nm": 0.649278486938239,
+          "max_nm": 0.7934760314173605,
+          "flips": 0,
+          "clashes": 0,
+          "old_ok": true,
+          "h_heavy": 0,
+          "h_h": 0,
+          "nearest_nm": 0.1761285373559662,
+          "nearest": [
+            "356.LEU387.HA",
+            "373.ASN388.HN"
+          ],
+          "bond_error_nm": 1.6375789613221059e-15,
+          "ok": true
+        },
+        {
+          "min_nm": 0.7432598385438224,
+          "max_nm": 0.8526035781208468,
+          "flips": 0,
+          "clashes": 0,
+          "old_ok": true,
+          "h_heavy": 0,
+          "h_h": 0,
+          "nearest_nm": 0.17616463075497524,
+          "nearest": [
+            "356.LEU387.HA",
+            "373.ASN388.HN"
+          ],
+          "bond_error_nm": 9.71445146547012e-16,
+          "ok": true
+        },
+        {
+          "min_nm": 0.8496748699140673,
+          "max_nm": 0.9594414780437517,
+          "flips": 0,
+          "clashes": 0,
+          "old_ok": true,
+          "h_heavy": 0,
+          "h_h": 0,
+          "nearest_nm": 0.17626056799249418,
+          "nearest": [
+            "356.LEU387.HA",
+            "373.ASN388.HN"
+          ],
+          "bond_error_nm": 1.4155343563970746e-15,
+          "ok": true
+        },
+        {
+          "min_nm": 0.9662415863298299,
+          "max_nm": 1.087088636794241,
+          "flips": 0,
+          "clashes": 0,
+          "old_ok": true,
+          "h_heavy": 0,
+          "h_h": 0,
+          "nearest_nm": 0.17641620231044655,
+          "nearest": [
+            "356.LEU387.HA",
+            "373.ASN388.HN"
+          ],
+          "bond_error_nm": 1.0824674490095276e-15,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "id": 14,
+      "block": 3,
+      "slot": 2,
+      "scale": 0.9,
+      "loss": 4.016764335470626,
+      "iterations": 140,
+      "converged": false,
+      "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT",
+      "calls": 158,
+      "elapsed_s": 0.4694731249473989,
+      "nodes": [
+        {
+          "min_nm": 0.5699743889789631,
+          "max_nm": 0.743236602926041,
+          "flips": 0,
+          "clashes": 0,
+          "old_ok": true,
+          "h_heavy": 0,
+          "h_h": 0,
+          "nearest_nm": 0.16375711374564103,
+          "nearest": [
+            "427.LEU391.O",
+            "721.ARG414.HH12"
+          ],
+          "bond_error_nm": 0.0,
+          "ok": true
+        },
+        {
+          "min_nm": 0.6536320554807848,
+          "max_nm": 0.7924267911564915,
+          "flips": 0,
+          "clashes": 0,
+          "old_ok": true,
+          "h_heavy": 0,
+          "h_h": 0,
+          "nearest_nm": 0.17613448166171078,
+          "nearest": [
+            "356.LEU387.HA",
+            "373.ASN388.HN"
+          ],
+          "bond_error_nm": 1.1102230246251565e-15,
+          "ok": true
+        },
+        {
+          "min_nm": 0.7690894579275251,
+          "max_nm": 0.8806714400226702,
+          "flips": 0,
+          "clashes": 0,
+          "old_ok": true,
+          "h_heavy": 0,
+          "h_h": 0,
+          "nearest_nm": 0.17622649668111107,
+          "nearest": [
+            "356.LEU387.HA",
+            "373.ASN388.HN"
+          ],
+          "bond_error_nm": 1.3877787807814457e-15,
+          "ok": true
+        },
+        {
+          "min_nm": 0.9120068387179581,
+          "max_nm": 1.0404343632168025,
+          "flips": 0,
+          "clashes": 0,
+          "old_ok": true,
+          "h_heavy": 0,
+          "h_h": 0,
+          "nearest_nm": 0.17642812979713818,
+          "nearest": [
+            "356.LEU387.HA",
+            "373.ASN388.HN"
+          ],
+          "bond_error_nm": 9.159339953157541e-16,
+          "ok": true
+        },
+        {
+          "min_nm": 1.0703751303295554,
+          "max_nm": 1.219027447599697,
+          "flips": 0,
+          "clashes": 0,
+          "old_ok": true,
+          "h_heavy": 0,
+          "h_h": 0,
+          "nearest_nm": 0.17673881661791793,
+          "nearest": [
+            "356.LEU387.HA",
+            "373.ASN388.HN"
+          ],
+          "bond_error_nm": 1.0547118733938987e-15,
+          "ok": true
+        }
+      ],
+      "valid": true
+    },
+    {
+      "id": 15,
+      "block": 3,
+      "slot": 3,
+      "scale": 1.1,
+      "loss": 5.940854186355166,
+      "iterations": 140,
+      "converged": false,
+      "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT",
+      "calls": 156,
+      "elapsed_s": 0.5002697920426726,
+      "nodes": [
+        {
+          "min_nm": 0.5699743889789631,
+          "max_nm": 0.743236602926041,
+          "flips": 0,
+          "clashes": 0,
+          "old_ok": true,
+          "h_heavy": 0,
+          "h_h": 0,
+          "nearest_nm": 0.16375711374564103,
+          "nearest": [
+            "427.LEU391.O",
+            "721.ARG414.HH12"
+          ],
+          "bond_error_nm": 0.0,
+          "ok": true
+        },
+        {
+          "min_nm": 0.6567086618508421,
+          "max_nm": 0.7871674337182207,
+          "flips": 0,
+          "clashes": 0,
+          "old_ok": true,
+          "h_heavy": 0,
+          "h_h": 0,
+          "nearest_nm": 0.16399456464284473,
+          "nearest": [
+            "576.GLU404.HA",
+            "752.TRP416.HD1"
+          ],
+          "bond_error_nm": 1.887379141862766e-15,
+          "ok": true
+        },
+        {
+          "min_nm": 0.7965000850101003,
+          "max_nm": 0.917474730655355,
+          "flips": 0,
+          "clashes": 0,
+          "old_ok": true,
+          "h_heavy": 0,
+          "h_h": 0,
+          "nearest_nm": 0.1649225042492341,
+          "nearest": [
+            "595.ALA405.HB3",
+            "768.ARG417.HN"
+          ],
+          "bond_error_nm": 1.4432899320127035e-15,
+          "ok": true
+        },
+        {
+          "min_nm": 0.9794949983647866,
+          "max_nm": 1.1186939544423564,
+          "flips": 0,
+          "clashes": 0,
+          "old_ok": true,
+          "h_heavy": 0,
+          "h_h": 0,
+          "nearest_nm": 0.17694441970341857,
+          "nearest": [
+            "356.LEU387.HA",
+            "373.ASN388.HN"
+          ],
+          "bond_error_nm": 1.4155343563970746e-15,
+          "ok": true
+        },
+        {
+          "min_nm": 1.1409180309091502,
+          "max_nm": 1.3467315333418495,
+          "flips": 0,
+          "clashes": 0,
+          "old_ok": true,
+          "h_heavy": 0,
+          "h_h": 0,
+          "nearest_nm": 0.17770132891363935,
+          "nearest": [
+            "356.LEU387.HA",
+            "373.ASN388.HN"
+          ],
+          "bond_error_nm": 1.942890293094024e-15,
+          "ok": true
+        }
+      ],
+      "valid": true
+    }
+  ],
+  "selected": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+  ],
+  "generation_s": 8.2574585841503,
+  "screen_s": 0.057400249876081944,
+  "archive_s": 0.06622799998149276,
+  "elapsed_s": 8.381087000016123,
+  "sha256": "40ec374d7cf9a91821cd894511bc97a3c25aec1042a6235f2c18277a5c78dda7"
+}

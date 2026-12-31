@@ -1,0 +1,109 @@
+{
+  "shots": [
+    {
+      "id": 3,
+      "rep": 1,
+      "arm": "direct",
+      "velocity": 2106249605,
+      "noise": 1075115325,
+      "elapsed_s": 16.102510042022914
+    },
+    {
+      "id": 3,
+      "rep": 1,
+      "arm": "joint",
+      "velocity": 2106249605,
+      "noise": 1075115325,
+      "elapsed_s": 15.671308666002005
+    },
+    {
+      "id": 3,
+      "rep": 2,
+      "arm": "joint",
+      "velocity": 373054073,
+      "noise": 1560641590,
+      "elapsed_s": 18.12733516586013
+    },
+    {
+      "id": 3,
+      "rep": 2,
+      "arm": "direct",
+      "velocity": 373054073,
+      "noise": 1560641590,
+      "elapsed_s": 18.62713437504135
+    },
+    {
+      "id": 7,
+      "rep": 1,
+      "arm": "joint",
+      "velocity": 292806154,
+      "noise": 653324774,
+      "elapsed_s": 15.429091124795377
+    },
+    {
+      "id": 7,
+      "rep": 1,
+      "arm": "direct",
+      "velocity": 292806154,
+      "noise": 653324774,
+      "elapsed_s": 15.084287041798234
+    },
+    {
+      "id": 7,
+      "rep": 2,
+      "arm": "direct",
+      "velocity": 1465620320,
+      "noise": 466799121,
+      "elapsed_s": 16.007026332896203
+    },
+    {
+      "id": 7,
+      "rep": 2,
+      "arm": "joint",
+      "velocity": 1465620320,
+      "noise": 466799121,
+      "elapsed_s": 14.066622625105083
+    },
+    {
+      "id": 11,
+      "rep": 1,
+      "arm": "direct",
+      "velocity": 1864252954,
+      "noise": 1762031182,
+      "elapsed_s": 14.252723125042394
+    },
+    {
+      "id": 11,
+      "rep": 1,
+      "arm": "joint",
+      "velocity": 1864252954,
+      "noise": 1762031182,
+      "elapsed_s": 13.959224374964833
+    },
+    {
+      "id": 11,
+      "rep": 2,
+      "arm": "joint",
+      "velocity": 1225056429,
+      "noise": 1358742887,
+      "elapsed_s": 14.045088249957189
+    },
+    {
+      "id": 11,
+      "rep": 2,
+      "arm": "direct",
+      "velocity": 1225056429,
+      "noise": 1358742887,
+      "elapsed_s": 14.20588470902294
+    }
+  ],
+  "openmm": "8.6.1",
+  "props": {
+    "Threads": "2",
+    "DeterministicForces": "true"
+  },
+  "setup_s": 0.15799770783632994,
+  "prep_direct_s": 2.6612118331249803,
+  "prep_joint_s": 5.1120617089327425,
+  "total_s": 193.54929662495852
+}

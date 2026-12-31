@@ -1,0 +1,12 @@
+{
+  "freeze": 0.09812820795923471,
+  "md_chosen-deep": 83.34044599998742,
+  "md_chosen-direct": 70.48397295805626,
+  "md_extra-direct": 62.69240175001323,
+  "md_extra-deep": 88.81240741699003,
+  "score_chosen-deep": 0.66770812519826,
+  "score_chosen-direct": 0.5904397920239717,
+  "score_extra-direct": 0.5671296250075102,
+  "score_extra-deep": 0.5545465829782188,
+  "total_s": 307.8078602498863
+}

@@ -1,0 +1,26 @@
+{
+  "program": "77b4acd773c4b65fe301798aa81e63e065ac41ef30a080e9d80aa6b7a1e6f051",
+  "version": "8.6.1",
+  "platform": "CPU",
+  "properties": {
+    "Threads": "1",
+    "DeterministicForces": "true"
+  },
+  "paths": {
+    "paths.npz": "40ec374d7cf9a91821cd894511bc97a3c25aec1042a6235f2c18277a5c78dda7",
+    "locked_paths.npz": "ac34d63fd065d200fa4e9adc43c66c51f9d9aebb8020002845793fc690a27923",
+    "control_paths.npz": "204ff238124f172b20eb9333d1aa926afbd44767e5406edfee68a465e03ddd38"
+  },
+  "system_sha": "82e231fea5709d9763b0939b37b56ccf4c403fdc28b21e581fc8b8a1c3413ca4",
+  "unit_energy": "kJ/mol",
+  "unit_force": "kJ/(mol nm)",
+  "single_points": 240,
+  "propagation_steps": 0,
+  "archive": "1730b01b3157810aaf3b7b0db56328254e9f739146fc94830c04332d1ddca1be",
+  "arm_s": [
+    2.081148457946256,
+    2.1003420839551836,
+    1.915820874972269
+  ],
+  "total_s": 6.381650208961219
+}

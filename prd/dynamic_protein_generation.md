@@ -2,6 +2,8 @@
 
 截至 2026 年 12 月 31 日，最需要补的是独立证据。**B1 验证相同条件下能否重复区分两个稳定状态。B3 用新题检验仅凭起点能否找到隐藏终态且不误报。** 两项可并行验证。真实蛋白的跨稳态速率和占比继续留空，暂停批量扩库和按占比设计。
 
+**[V22–V28 本地研究](../molecular_dynamics/database/frontier/b4_c1_c2/JOINT_SAMPLING.md)。** 先独立复核整体运动与扭转势，再评价有足够位移的双向接受、非零命中池上的自适应分配和通道并列。[分工与验收](../molecular_dynamics/database/frontier/b4_c1_c2/JOINT_SAMPLING.md#next)
+
 **B4、C1、C2 主线复验。** [V14–V21 联合实测](../molecular_dynamics/database/frontier/b4_c1_c2/EVENT_FRAMEWORK.md)已完成。[下一轮计划](../molecular_dynamics/database/frontier/b4_c1_c2/EVENT_FRAMEWORK.md#next)先解决含氢排斥和未引导接触保持，再独立复验双向接受、预算分配和等待时间。 · [前期 V6–V13](../molecular_dynamics/database/frontier/b4_c1_c2/CROSS_STATE.md)
 
 长期目标是给定序列和环境，生成可信的多种构象，并在证据允许时预测状态占比、变化方向与等待时间。成本只按双方达到相同质量时的完整开销比较。
@@ -314,6 +316,8 @@ $$
 <a id="b4"></a>
 ### B4　已知 A 和 B，求连接它们的通道
 
+[V22–V28 本地进展](../molecular_dynamics/database/frontier/b4_c1_c2/JOINT_SAMPLING.md#tracks)。四条新初速轨迹在合并参考下保持开放 5 ps，单用副本 4 时未过。先在独立参考组复核整体位移与含氢排斥。
+
 **V14–V21 进展。** 按 [V14 与 V18 的复验](../molecular_dynamics/database/frontier/b4_c1_c2/EVENT_FRAMEWORK.md#joint)，下一轮同时检查氢原子、肽平面、撤力回折和未引导的接触。
 
 **V6–V13 更新。** [跨域实测](../molecular_dynamics/database/frontier/b4_c1_c2/v9/README.md)中 3/8 条通过几何检查。先保证肽键闭合和撤力后手性，再验证稳定区之间的路径。
@@ -331,6 +335,8 @@ $$
 
 <a id="c1"></a>
 ### C1　哪些大步提案能恢复正确的平衡权重
+
+[V22–V28 本地进展](../molecular_dynamics/database/frontier/b4_c1_c2/JOINT_SAMPLING.md#tracks)。两步对称积分降低了 14/14 个配对起点的绝对积分误差，尚需检验非局部跳跃能否有效接受。
 
 **V14–V21 进展。** [全原子提案](../molecular_dynamics/database/frontier/b4_c1_c2/EVENT_FRAMEWORK.md#physics)已能核算正反概率。下一轮先在独立起点获得双向有效接受，再检验整蛋白占比。
 
@@ -352,6 +358,8 @@ $$
 
 <a id="c2"></a>
 ### C2　用带权分支集中计算稀有跃迁
+
+[V22–V28 本地进展](../molecular_dynamics/database/frontier/b4_c1_c2/JOINT_SAMPLING.md#tracks)。双向配额降低局部估计方差，主指标全池仍为零。下一轮在有非零整体命中的新池复验发现效率和完整成本。
 
 **V14–V21 进展。** [自适应分配与事件预测](../molecular_dynamics/database/frontier/b4_c1_c2/EVENT_FRAMEWORK.md#tracks)仍缺发现率优势和完整双向事件。新池先冻结来源与引导强度配额，并比较免短检的均匀策略。
 

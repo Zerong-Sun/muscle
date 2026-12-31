@@ -1,0 +1,9 @@
+{
+  "python": "3.11.5",
+  "numpy": "2.4.6",
+  "seed": 2026123125,
+  "physical_time_authorized": false,
+  "synthetic_max_probability_error": 0.003638820761541789,
+  "synthetic_seconds": 0.3234515420626849,
+  "total_seconds_excluding_final_metadata": 1.5284190829843283
+}

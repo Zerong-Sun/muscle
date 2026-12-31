@@ -1,0 +1,95 @@
+{
+  "shots": [
+    {
+      "id": 0,
+      "phase": 1,
+      "velocity": 1252226334,
+      "noise": 1619511472,
+      "elapsed_s": 4.200352082960308
+    },
+    {
+      "id": 0,
+      "phase": 2,
+      "velocity": 367918030,
+      "noise": 954715877,
+      "elapsed_s": 3.7972305000294
+    },
+    {
+      "id": 1,
+      "phase": 1,
+      "velocity": 1691471748,
+      "noise": 1017725707,
+      "elapsed_s": 4.091824250062928
+    },
+    {
+      "id": 1,
+      "phase": 2,
+      "velocity": 1919067924,
+      "noise": 657848566,
+      "elapsed_s": 3.927058917004615
+    },
+    {
+      "id": 5,
+      "phase": 1,
+      "velocity": 137240723,
+      "noise": 2112371207,
+      "elapsed_s": 3.971994958119467
+    },
+    {
+      "id": 5,
+      "phase": 2,
+      "velocity": 1490712821,
+      "noise": 130061574,
+      "elapsed_s": 4.180249375058338
+    },
+    {
+      "id": 7,
+      "phase": 1,
+      "velocity": 1603447522,
+      "noise": 1524975325,
+      "elapsed_s": 4.049701875075698
+    },
+    {
+      "id": 7,
+      "phase": 2,
+      "velocity": 1642279708,
+      "noise": 2110869631,
+      "elapsed_s": 3.4983740840107203
+    },
+    {
+      "id": 8,
+      "phase": 1,
+      "velocity": 925545711,
+      "noise": 1363655897,
+      "elapsed_s": 3.616215916816145
+    },
+    {
+      "id": 8,
+      "phase": 2,
+      "velocity": 1829536368,
+      "noise": 855427107,
+      "elapsed_s": 3.600496457889676
+    },
+    {
+      "id": 10,
+      "phase": 1,
+      "velocity": 1279058398,
+      "noise": 171891079,
+      "elapsed_s": 3.604310041060671
+    },
+    {
+      "id": 10,
+      "phase": 2,
+      "velocity": 1286946011,
+      "noise": 1841152653,
+      "elapsed_s": 3.6191002500709146
+    }
+  ],
+  "decision": "98a6c3c93e5fff23da0a5442b572ae7e2bf1ced3353fbdd750237a506be7573f",
+  "openmm": "8.6.1",
+  "numpy": "2.5.5",
+  "props": {
+    "Threads": "2",
+    "DeterministicForces": "true"
+  }
+}
