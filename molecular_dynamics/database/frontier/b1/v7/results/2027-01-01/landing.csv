@@ -1,0 +1,3 @@
+time,url,status,sha,n,title,domain,structure,protein,mdcath
+2027-01-01T00:20:17+08:00,https://zenodo.org/records/24715518,200,db2ed69458529d32031a28b28b6bb06725ee90730ce93e9d2385df24824a87eb,1,ensembles_atlas_mdcath.zip md5:9100c48ada11c93431b72b775c09c47d,,,,
+2027-01-01T00:20:20+08:00,https://zenodo.org/records/24680907,200,5e3a9cd2a34c139347fb1f600e103b9ccb6f3cd75e21ddf1df7a539e33ab4803,1,md-nmr-relax-data-code.zip md5:374cb867e5df0c8535f75352151cfd35,,,,

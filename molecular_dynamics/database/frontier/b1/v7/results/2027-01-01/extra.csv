@@ -1,0 +1,8 @@
+time,url,status,sha,n,title,domain,structure,protein,mdcath
+2027-01-01T00:14:46+08:00,https://api.github.com/repos/compsciencelab/mdCATH/releases?per_page=100,403,034d197fba34b23efdcc0b1126612c43b42287fd02f3475ecfa2a0a9f653bd5a,,,,,,
+2027-01-01T00:14:46+08:00,https://api.github.com/repos/compsciencelab/mdCATH/forks?per_page=100,403,034d197fba34b23efdcc0b1126612c43b42287fd02f3475ecfa2a0a9f653bd5a,,,,,,
+2027-01-01T00:14:46+08:00,https://api.datacite.org/dois?query=O69315&prefix=10.7910&page%5Bsize%5D=5,200,2a03d7b3f3d345ea5f23a103a5c509c8565596cf1cd640307e75f142cb23b592,0,,,,,
+2027-01-01T00:15:06+08:00,https://api.openaire.eu/graph/v1/researchProducts?type=dataset&search=1kwgA03,405,8a17417411b6ead268854cce684dd54a81648abf1768d6f1afe60dc01c86b2b1,,,,,,
+2027-01-01T00:15:07+08:00,https://api.openaire.eu/graph/v1/researchProducts?type=dataset&search=1kwg,405,9435854c5609c830d1d9282331886a9584fd284eb9ce8dd8ba744a0d36624ff2,,,,,,
+2027-01-01T00:15:09+08:00,https://api.openaire.eu/graph/v1/researchProducts?type=dataset&search=O69315,405,d8b6b193af8e440a9935136263197f13b90562bd0a950c4a2186973c8aea6b73,,,,,,
+2027-01-01T00:15:12+08:00,https://api.openaire.eu/graph/v1/researchProducts?type=dataset&search=mdCATH,405,8395e9cd2379560e55b06aeaf93d6dc099fd208269c7924ef9cc63eae60228b4,,,,,,

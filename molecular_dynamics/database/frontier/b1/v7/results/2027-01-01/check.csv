@@ -1,0 +1,4 @@
+time,url,status,sha,n,title,domain,structure,protein,mdcath
+2027-01-01T00:12:01+08:00,https://api.datacite.org/clients/gdcc.harvard-dv,200,d6c37b00661a1badab105bbdc15a9890b800db38fceea40abd11f9cf88429d7b,,Harvard Dataverse,,,,
+2027-01-01T00:12:02+08:00,https://api.datacite.org/dois?prefix=10.7910&page%5Bsize%5D=1,200,b23c231c1df9b1207e7875e41e42c43ff1d078a99d3c191778447e9929855108,822734,gdcc.harvard-dv,,,,
+2027-01-01T00:12:36+08:00,https://api.datacite.org/dois?client-id=gdcc.harvard-dv&page%5Bsize%5D=1,200,1f170c7cf0c7eee360e024c19cbcb884fa5927cb036ed92eba4f3918f2aa2073,822734,gdcc.harvard-dv,,,,

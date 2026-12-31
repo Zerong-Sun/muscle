@@ -1,0 +1,5 @@
+time,url,status,sha,n,title,domain,structure,protein,mdcath
+2027-01-01T00:12:01+08:00,https://dataverse.nl/api/search?q=1kwgA03&type=dataset,200,7c0ffd2fd98bca70a72a8bba8dadb38972b2d9002e9cc64916bc00b9c15f2e57,0,,,,,
+2027-01-01T00:12:07+08:00,https://dataverse.nl/api/search?q=1kwg&type=dataset,200,2f3aeb5ef9c61257d2203d14e482095fa189f132498fdd609a819bdcf9f69333,0,,,,,
+2027-01-01T00:12:09+08:00,https://dataverse.nl/api/search?q=O69315&type=dataset,200,be201983410756a9196f7d5a1fbd8e2af9bfa110396c61b8045055d97b8a10c0,0,,,,,
+2027-01-01T00:12:11+08:00,https://dataverse.nl/api/search?q=mdCATH&type=dataset,200,175d7f97da361197e5f7115e2b99b200f1f132438d3548f539e63dc09923312f,0,,,,,

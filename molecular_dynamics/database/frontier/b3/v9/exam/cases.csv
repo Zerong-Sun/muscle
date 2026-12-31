@@ -1,0 +1,8 @@
+case,kind,rank,pdb,family,chains,species,accession,start,target,rms_nm,lost,gained,retained,middle,label,n,max_identity,seq_count,tm_count,sha,url
+q01,nmr,1,2E5R,3.30.60.90,A,Homo sapiens,Q9Y4J8,A10,A16,0.169192,5,4,0.958904,0.738673,positive,63,0.18181818181818182,84,94,88cd5343a254a24ec72d2f7a45b96eb1f7135a6c235573a581504a391227e925,https://files.rcsb.org/download/2E5R.pdb.gz
+q02,crystal,21,4KMP,1.10.1170.10,AB,Homo sapiens,P98170,A1,B1,0.007260,0,0,1.000000,0.759492,control,98,0.2,93,103,3ae516a051ee97179ace3346bc2d58d3721b71e39a1e652f109a532f86814e8b,https://files.rcsb.org/download/4KMP.pdb.gz
+q03,nmr,2,2JXD,3.30.60.30,A,Homo sapiens,P20155,A1,A3,0.180594,3,9,1.000000,0.869312,positive,62,0.2,91,101,221dd9193d6527a3c46781fb768ebe547f1f88cacb5c02fba16c1be12148e9db,https://files.rcsb.org/download/2JXD.pdb.gz
+q04,nmr,1,1SJU,1.10.100.10,A,Homo sapiens,P01308,A1,A4,0.158563,4,10,1.000000,0.896717,positive,50,0.20454545454545456,89,99,8b044540fb031dfed22cbc75e908d41d37adaaa5e898e592d1f006b7a13b65a3,https://files.rcsb.org/download/1SJU.pdb.gz
+q05,nmr,1,1NYP,2.10.110.10,A,Homo sapiens,P48059,A1,A6,0.010060,0,0,1.000000,0.611817,control,66,0.2,88,98,98f391de9031ace2bbbab650074f365615b337c286a21e1a459a255bf71bbf70,https://files.rcsb.org/download/1NYP.pdb.gz
+q06,nmr,1,1DGN,1.10.533.10,A,Homo sapiens,P57730,A1,A4,0.029193,0,0,1.000000,0.844597,control,89,0.2037037037037037,94,104,a4f762fe2c9feb7c62f5220f820015f47558d240a604889479b81044f189d2cd,https://files.rcsb.org/download/1DGN.pdb.gz
+q07,nmr,1,1U2N,1.20.1020.10,A,Mus musculus,P45481,A1,A3,0.168690,12,2,0.966102,0.714415,positive,100,0.1875,90,100,af6d57d73b9aec6002835cc8c50cc759ad43d492fdf37fd47872b9655055c646,https://files.rcsb.org/download/1U2N.pdb.gz

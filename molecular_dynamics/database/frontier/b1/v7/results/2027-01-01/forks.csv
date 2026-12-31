@@ -1,0 +1,11 @@
+url,scope,total,matches
+https://api.github.com/repos/compsciencelab/mdCATH/releases?per_page=100,releases,0,
+https://api.github.com/repos/compsciencelab/mdCATH/forks?per_page=100,forks,8,
+https://api.github.com/repos/ignisytb/mdCATH/git/trees/71cbe9383b1911b8bc8bcce04d7c077499845f8c?recursive=1,fork_tree,38,
+https://api.github.com/repos/mchuzimustadi375-crypto/mdCATH/git/trees/71cbe9383b1911b8bc8bcce04d7c077499845f8c?recursive=1,fork_tree,38,
+https://api.github.com/repos/milap100/mdCATH/git/trees/71cbe9383b1911b8bc8bcce04d7c077499845f8c?recursive=1,fork_tree,38,
+https://api.github.com/repos/Anathemion/mdCATH/git/trees/71cbe9383b1911b8bc8bcce04d7c077499845f8c?recursive=1,fork_tree,38,
+https://api.github.com/repos/geoffitect/mdCATH/git/trees/d79ad9cbafed2247b45eb7ffa1ffce422d509199?recursive=1,fork_tree,38,
+https://api.github.com/repos/byq008/mdCATH/git/trees/d79ad9cbafed2247b45eb7ffa1ffce422d509199?recursive=1,fork_tree,38,
+https://api.github.com/repos/Felixburton7/mdCATH/git/trees/d79ad9cbafed2247b45eb7ffa1ffce422d509199?recursive=1,fork_tree,38,
+https://api.github.com/repos/giorginolab/mdCATH/git/trees/487b7db456469b1a270ad6ee6d2a8793c2fe4c04?recursive=1,fork_tree,38,

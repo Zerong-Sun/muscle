@@ -1,0 +1,5 @@
+time,url,status,sha,n,title,domain,structure,protein,mdcath
+2027-01-01T00:12:01+08:00,https://api.datacite.org/dois?prefix=10.7910&query=1kwgA03,200,549f6c5606c2fd08c2d3e59771e40cdd520b2fca65fa2ec98948ed610bc12d6d,0,,,,,
+2027-01-01T00:12:25+08:00,https://api.datacite.org/dois?prefix=10.7910&query=1kwg,200,6fd3a689eaab3228cb03c16837a93ec7c490019250b9a4de396cbeb852c27b59,0,,,,,
+2027-01-01T00:12:45+08:00,https://api.datacite.org/dois?prefix=10.7910&query=O69315,500,505377310638091263b7de23eb14a6b53307f9a0ba062dbb53f6cd75ba7690e8,,,,,,
+2027-01-01T00:13:05+08:00,https://api.datacite.org/dois?prefix=10.7910&query=mdCATH,200,97f69fc71f8b7ccb2e067a1c39c0b3684f386bc8ef30892169982a38f98161ae,0,,,,,

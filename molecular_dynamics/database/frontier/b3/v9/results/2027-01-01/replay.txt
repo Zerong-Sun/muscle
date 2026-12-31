@@ -1,0 +1,16 @@
+diffuse scored 9e874ea53c0673c3ff821c681616839040ebfe8e7765ae29a644434c7808889b
+compact scored 8b4352a9e3b2505460c1a6c41f2bcb9cd3c8c14a6448728a3f77b652a7d3e454
+diffuse verified all scoring and diagnostic CSVs
+compact verified all scoring and diagnostic CSVs
+bend scored 46a486ad7b8dd63c2c43b7181cccf9b72194384620da0889df5d618ca1be0098
+bend verified all scoring and diagnostic CSVs
+blend scored e7b81665ad6e861de50080509ef85d4b1f8109c5d6fc58f4e19e093a1f3666eb
+blend verified all scoring and diagnostic CSVs
+compact scored 54c9d2f344ebede97a370e6af9296690fb2583fb56cfce229161403e842e5b55
+compact verified all scoring and diagnostic CSVs
+diffuse scored a4a9b86d7714c682a8687dea26b478b77a59a90089220bf088c5c85e9cd7101a
+diffuse verified all scoring and diagnostic CSVs
+opening scored c195302c6fda0d03e5834ba440e59e7da6056d0ac2af0ed2ad4c6dfe5bc8d590
+opening verified all scoring and diagnostic CSVs
+quartet scored 11796c511a7e2051e9d59d4efc215360da8b236d561b3998e3f72ae3369c2495
+quartet verified all scoring and diagnostic CSVs

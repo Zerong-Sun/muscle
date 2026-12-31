@@ -1,0 +1,9 @@
+time,url,status,sha,n,title,domain,structure,protein,mdcath
+2027-01-01T00:09:35+08:00,https://dataverse.harvard.edu/api/search?q=1kwgA03&type=dataset&per_page=25,429,d2217005a87dc943366f465b9a094230e2a10401fb9b0e628c6414a499ba2998,,,,,,
+2027-01-01T00:09:41+08:00,https://dataverse.harvard.edu/api/search?q=1kwg&type=dataset&per_page=25,429,d2217005a87dc943366f465b9a094230e2a10401fb9b0e628c6414a499ba2998,,,,,,
+2027-01-01T00:09:48+08:00,https://dataverse.harvard.edu/api/search?q=O69315&type=dataset&per_page=25,429,d2217005a87dc943366f465b9a094230e2a10401fb9b0e628c6414a499ba2998,,,,,,
+2027-01-01T00:09:55+08:00,https://dataverse.harvard.edu/api/search?q=mdCATH&type=dataset&per_page=25,429,d2217005a87dc943366f465b9a094230e2a10401fb9b0e628c6414a499ba2998,,,,,,
+2027-01-01T00:10:02+08:00,https://api.datacite.org/dois?query=1kwgA03&client-id=gdcc.harvard-dv&page%5Bsize%5D=25,200,65aa23ebcd842deca3c54a6a67f7e7185c4f646815240355dddde21ed1b84ce1,0,,,,,
+2027-01-01T00:10:24+08:00,https://api.datacite.org/dois?query=1kwg&client-id=gdcc.harvard-dv&page%5Bsize%5D=25,200,a543c99faf7dbfa0aa08b268d438b7753b0701f17fa2e48f877b49e40cd852f6,0,,,,,
+2027-01-01T00:10:50+08:00,https://api.datacite.org/dois?query=O69315&client-id=gdcc.harvard-dv&page%5Bsize%5D=25,200,2d23a230e03759f9eb8658b7d200ae1eba59194611e9eecae6c343bfc228d8e3,0,,,,,
+2027-01-01T00:11:23+08:00,https://api.datacite.org/dois?query=mdCATH&client-id=gdcc.harvard-dv&page%5Bsize%5D=25,200,8de6b56e5849991f81abd7e67c78010eb573769a6a714c0df7c6d07d819c65ee,0,,,,,

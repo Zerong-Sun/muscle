@@ -1,0 +1,9 @@
+url,status,parent,name,bytes,checksum
+https://zenodo.org/api/records/24499282,200,24499281,md-nmr-relax-data-code.zip,2475193,md5:121aa92f3b3d1b642769d015fcab5e9f
+https://zenodo.org/api/records/24680907,429,,,,
+https://zenodo.org/api/records/24715518,429,,,,
+https://zenodo.org/api/records/25127131,200,24153742,hdx.zip,1530253187,md5:ea6a6f9cc867b519e28c73d87fc8893a
+https://zenodo.org/api/records/25127131,200,24153742,folding.zip,249755148,md5:804f9ce8a6fa25bd1dcb1c58ae90e1f3
+https://zenodo.org/api/records/25127131,200,24153742,conformational_states.zip,2802934616,md5:61ef09142f5e76c929d34e28c001ad53
+https://zenodo.org/api/records/25127131,200,24153742,ensembles_atlas_mdcath.zip,1897296856,md5:510082d891daf6baa9f3bd216484e7d2
+https://zenodo.org/api/records/25127131,200,24153742,ligand_refinement.zip,1955255776,md5:016f7a88e256f6809c5e0c4f2fd759c0
