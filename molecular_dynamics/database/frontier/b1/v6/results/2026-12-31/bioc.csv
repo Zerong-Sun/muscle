@@ -1,0 +1,10 @@
+pmc,status,domain,pdb,accession,mdcath,url
+PMC11677235,429,,,,,https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC11677235/unicode
+PMC3206723,429,,,,,https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC3206723/unicode
+PMC3391139,ParseError,,,,,https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC3391139/unicode
+PMC3792669,ParseError,,,,,https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC3792669/unicode
+PMC5743082,ParseError,,,,,https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC5743082/unicode
+PMC5824579,200,0,0,0,0,https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC5824579/unicode
+PMC6462239,200,0,0,0,0,https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC6462239/unicode
+PMC7832830,429,,,,,https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC7832830/unicode
+PMC8862438,ParseError,,,,,https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC8862438/unicode

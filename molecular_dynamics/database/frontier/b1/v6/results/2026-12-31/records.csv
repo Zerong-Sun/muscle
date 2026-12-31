@@ -1,0 +1,90 @@
+source,term,id,title
+MDRepo,1kwgA03,MDR00040971,mdCATH domain 1kwgA03 at 450 K. 5 replicas. PDB: 1kwg; Uniprot: O69315.
+MDRepo,1kwgA03,MDR00040969,mdCATH domain 1kwgA03 at 413 K. 5 replicas. PDB: 1kwg; Uniprot: O69315.
+MDRepo,1kwgA03,MDR00040967,mdCATH domain 1kwgA03 at 379 K. 5 replicas. PDB: 1kwg; Uniprot: O69315.
+MDRepo,1kwgA03,MDR00040965,mdCATH domain 1kwgA03 at 348 K. 5 replicas. PDB: 1kwg; Uniprot: O69315.
+MDRepo,1kwgA03,MDR00040963,mdCATH domain 1kwgA03 at 320 K. 5 replicas. PDB: 1kwg; Uniprot: O69315.
+MDRepo,1kwg,MDR00040971,mdCATH domain 1kwgA03 at 450 K. 5 replicas. PDB: 1kwg; Uniprot: O69315.
+MDRepo,1kwg,MDR00040969,mdCATH domain 1kwgA03 at 413 K. 5 replicas. PDB: 1kwg; Uniprot: O69315.
+MDRepo,1kwg,MDR00040967,mdCATH domain 1kwgA03 at 379 K. 5 replicas. PDB: 1kwg; Uniprot: O69315.
+MDRepo,1kwg,MDR00040965,mdCATH domain 1kwgA03 at 348 K. 5 replicas. PDB: 1kwg; Uniprot: O69315.
+MDRepo,1kwg,MDR00040963,mdCATH domain 1kwgA03 at 320 K. 5 replicas. PDB: 1kwg; Uniprot: O69315.
+MDRepo,1kwg,MDR00028330,mdCATH domain 1kwgA02 at 450 K. 5 replicas. PDB: 1kwg; Uniprot: O69315.
+MDRepo,1kwg,MDR00028328,mdCATH domain 1kwgA02 at 413 K. 5 replicas. PDB: 1kwg; Uniprot: O69315.
+MDRepo,1kwg,MDR00028325,mdCATH domain 1kwgA02 at 379 K. 5 replicas. PDB: 1kwg; Uniprot: O69315.
+MDRepo,1kwg,MDR00028323,mdCATH domain 1kwgA02 at 348 K. 5 replicas. PDB: 1kwg; Uniprot: O69315.
+MDRepo,1kwg,MDR00028321,mdCATH domain 1kwgA02 at 320 K. 5 replicas. PDB: 1kwg; Uniprot: O69315.
+MDRepo,O69315,MDR00040971,mdCATH domain 1kwgA03 at 450 K. 5 replicas. PDB: 1kwg; Uniprot: O69315.
+MDRepo,O69315,MDR00040969,mdCATH domain 1kwgA03 at 413 K. 5 replicas. PDB: 1kwg; Uniprot: O69315.
+MDRepo,O69315,MDR00040967,mdCATH domain 1kwgA03 at 379 K. 5 replicas. PDB: 1kwg; Uniprot: O69315.
+MDRepo,O69315,MDR00040965,mdCATH domain 1kwgA03 at 348 K. 5 replicas. PDB: 1kwg; Uniprot: O69315.
+MDRepo,O69315,MDR00040963,mdCATH domain 1kwgA03 at 320 K. 5 replicas. PDB: 1kwg; Uniprot: O69315.
+MDRepo,O69315,MDR00028330,mdCATH domain 1kwgA02 at 450 K. 5 replicas. PDB: 1kwg; Uniprot: O69315.
+MDRepo,O69315,MDR00028328,mdCATH domain 1kwgA02 at 413 K. 5 replicas. PDB: 1kwg; Uniprot: O69315.
+MDRepo,O69315,MDR00028325,mdCATH domain 1kwgA02 at 379 K. 5 replicas. PDB: 1kwg; Uniprot: O69315.
+MDRepo,O69315,MDR00028323,mdCATH domain 1kwgA02 at 348 K. 5 replicas. PDB: 1kwg; Uniprot: O69315.
+MDRepo,O69315,MDR00028321,mdCATH domain 1kwgA02 at 320 K. 5 replicas. PDB: 1kwg; Uniprot: O69315.
+BioStudies,1kwg,S-EPMC7832830,Cold-Active β-Galactosidases: Insight into Cold Adaption Mechanisms and Biotechnological Exploitation.
+BioStudies,1kwg,S-EPMC11677235,"Heterologous Production, Purification and Characterization of Two Cold-Active β-d-Galactosidases with Transglycosylation Activity from the Psychrotolerant Arctic Bacterium <i>Arthrobacter</i> sp. S3* "
+BioStudies,1kwg,S-EPMC8862438,Double mutations far from the active site affect cold activity in an Antarctic halophilic β-galactosidase.
+BioStudies,1kwg,S-EPMC3391139,"Structural insights into the substrate specificity of Streptococcus pneumoniae β(1,3)-galactosidase BgaC."
+BioStudies,1kwg,S-EPMC3792669,"Crystallization and preliminary crystallographic analysis of GanB, a GH42 intracellular β-galactosidase from Geobacillus stearothermophilus."
+BioStudies,1kwg,S-EPMC7602713,Understanding High-Salt and Cold Adaptation of a Polyextremophilic Enzyme.
+BioStudies,1kwg,S-EPMC6637243,Intrinsic dynamic behavior of enzyme:substrate complexes govern the catalytic action of β-galactosidases across clan GH-A.
+BioStudies,1kwg,S-EPMC5743082,Discovery of α-l-arabinopyranosidases from human gut microbiome expands the diversity within glycoside hydrolase family 42.
+BioStudies,1kwg,S-EPMC3206723,Progress in super long loop prediction.
+BioStudies,1kwg,S-EPMC8233224,"Crystal structure of a homotrimeric verrucomicrobial <i>exo</i>-<i>β</i>-1,4-mannosidase active in the hindgut of the wood-feeding termite <i>Reticulitermes flavipes</i>."
+BioStudies,1kwg,S-EPMC3179968,A novel method to compare protein structures using local descriptors.
+BioStudies,1kwg,S-EPMC8161691,Increasing protein stability by engineering the n → π* interaction at the β-turn.
+BioStudies,1kwg,S-EPMC4447755,Protomers of protein hetero-oligomers tend to resemble each other more than expected.
+BioStudies,1kwg,S-EPMC6462239,Functional Evolution of Proteins.
+BioStudies,1kwg,S-EPMC5389913,Aberrant coordination geometries discovered in the most abundant metalloproteins.
+BioStudies,1kwg,S-EPMC5824579,How large B-factors can be in protein crystal structures.
+OpenAlex,1kwgA03,https://doi.org/10.48550/arxiv.2612.08313,Ensemble-IF: Ensemble-IF: Towards Protein Design for Target Conformational Populations
+OpenAlex,1kwg,https://doi.org/10.1007/s00335-002-2197-0,Rapid localization of transgenes in mouse chromosomes with a combined Spectral Karyotyping/FISH technique
+OpenAlex,1kwg,https://doi.org/10.3390/microorganisms8101594,Understanding High-Salt and Cold Adaptation of a Polyextremophilic Enzyme
+OpenAlex,1kwg,https://doi.org/10.1038/s41598-019-46589-8,Intrinsic dynamic behavior of enzyme:substrate complexes govern the catalytic action of β-galactosidases across clan GH-A
+OpenAlex,1kwg,https://doi.org/10.3168/jds.2010-3775,Enhancement of the hydrolysis activity of β-galactosidase from Geobacillus stearothermophilus by saturation mutagenesis
+OpenAlex,1kwg,https://doi.org/10.3390/md19010043,Cold-Active β-Galactosidases: Insight into Cold Adaptation Mechanisms and Biotechnological Exploitation
+OpenAlex,1kwg,https://doi.org/10.1016/s0014-5793(03)00481-2,Identification and analysis of catalytic TIM barrel domains in seven further glycoside hydrolase families
+OpenAlex,1kwg,https://doi.org/10.3168/jds.2020-18942,"Cloning, expression, and bioinformatics analysis and characterization of a β-galactosidase from Bacillus coagulans T242"
+OpenAlex,1kwg,https://doi.org/10.3168/jds.2014-9117,A differentially conserved residue (Ile42) of GH42 β-galactosidase from Geobacillus stearothermophilus BgaB is involved in both catalysis and thermostability
+OpenAlex,1kwg,https://doi.org/10.3390/md15010013,"Biochemical and Structural Insights into a Novel Thermostable β-1,3-Galactosidase from Marinomonas sp. BSi20414"
+OpenAlex,1kwg,https://doi.org/10.1107/s1744309113023609,"Crystallization and preliminary crystallographic analysis of GanB, a GH42 intracellular β-galactosidase from Geobacillus stearothermophilus"
+OpenAlex,1kwg,https://doi.org/10.35580/btl.v7i2.65670,PBLRQA Model and Influence on Students’ Critical Thingking Skills
+OpenAlex,1kwg,https://openalex.org/W1594769874,Rettungsstrategie ohne Moral Hazard - Versuch eines Gesamtkonzepts zur Bankkrisenvermeidung
+OpenAlex,1kwg,https://doi.org/10.1074/jbc.m112.367128,"Structural Insights into the Substrate Specificity of Streptococcus pneumoniae β(1,3)-Galactosidase BgaC"
+OpenAlex,1kwg,https://doi.org/10.11606/d.59.2010.tde-18032011-170446,Análise de modos normais em proteínas
+OpenAlex,1kwg,https://doi.org/10.3168/jds.2021-20388,Engineering of a β-galactosidase from Bacillus coagulans to relieve product inhibition and improve hydrolysis performance
+OpenAlex,1kwg,https://doi.org/10.1002/pro.4264,Double mutations far from the active site affect cold activity in an Antarctic halophilic β‐galactosidase
+OpenAlex,1kwg,https://doi.org/10.1038/s41598-017-16839-8,A metagenome-derived thermostable β-glucanase with an unusual module architecture which defines the new glycoside hydrolase family GH148
+OpenAlex,1kwg,https://doi.org/10.1074/jbc.m117.792598,Discovery of α-l-arabinopyranosidases from human gut microbiome expands the diversity within glycoside hydrolase family 42
+OpenAlex,1kwg,https://doi.org/10.60154/zeszytynaukowewsei.2023.19.1.1.04,Wpływ kryzysów XXI w. na finanse osobiste (gospodarstw domowych)
+OpenAlex,1kwg,https://doi.org/10.48550/arxiv.q-bio/0408007,Of sequence and structure: Strategies of protein thermostability in evolutionary perspective
+OpenAlex,1kwg,https://doi.org/10.1016/j.yjsbx.2021.100048,"Crystal structure of a homotrimeric verrucomicrobial exo-β-1,4-mannosidase active in the hindgut of the wood-feeding termite Reticulitermes flavipes"
+OpenAlex,1kwg,https://openalex.org/W2567821150,The History of Chisso 1970-75(II)
+OpenAlex,1kwg,https://doi.org/10.14267/veztud.2020.05.03,Four pillars of cross-cultural management A systematic literature review
+OpenAlex,1kwg,https://doi.org/10.1111/1751-7915.12124,Synthesis of novel bioactive lactose‐derived oligosaccharides by microbial glycoside hydrolases
+OpenAlex,1kwg,https://doi.org/10.7916/d8w38380,Towards High-resolution Computational Approaches for Structure-based Drug Discovery
+OpenAlex,O69315,https://doi.org/10.1038/hdy.1960.104,Assortive mating in a population in which two alleles are segregating
+OpenAlex,O69315,https://doi.org/10.1016/j.febslet.2007.04.053,Identification of the catalytic nucleophile in Family 42 β‐galactosidases by intermediate trapping and peptide mapping: YesZ from Bacillus subtilis
+OpenAlex,O69315,https://doi.org/10.20517/mrr.2023.14,Substrate recognition mode of a glycoside hydrolase family 42 β-galactosidase from Bifidobacterium longum subspecies infantis(BiBga42A) revealed by crystallographic and mutational analyses
+OpenAlex,O69315,https://doi.org/10.1038/ncomms1373,Identification and characterization of a multidomain hyperthermophilic cellulase from an archaeal enrichment
+OpenAlex,O69315,https://doi.org/10.3168/jds.2010-3775,Enhancement of the hydrolysis activity of β-galactosidase from Geobacillus stearothermophilus by saturation mutagenesis
+OpenAlex,O69315,https://openalex.org/W1738481664,A study of β-galactosidases from thermoacidophiles
+EuropePMC,1kwg,10.3390/microorganisms8101594,Understanding High-Salt and Cold Adaptation of a Polyextremophilic Enzyme.
+EuropePMC,1kwg,10.3390/ijms252413354,"Heterologous Production, Purification and Characterization of Two Cold-Active β-d-Galactosidases with Transglycosylation Activity from the Psychrotolerant Arctic Bacterium <i>Arthrobacter</i> sp. S3* "
+EuropePMC,1kwg,10.1038/s41598-019-46589-8,Intrinsic dynamic behavior of enzyme:substrate complexes govern the catalytic action of β-galactosidases across clan GH-A.
+EuropePMC,1kwg,10.1002/pro.4264,Double mutations far from the active site affect cold activity in an Antarctic halophilic β-galactosidase.
+EuropePMC,1kwg,10.1016/j.yjsbx.2021.100048,"Crystal structure of a homotrimeric verrucomicrobial &lt;i&gt;exo&lt;/i&gt;-&lt;i&gt;β&lt;/i&gt;-1,4-mannosidase active in the hindgut of the wood-feeding termite &lt;i&gt;Reticulitermes flavipes&lt;/"
+EuropePMC,1kwg,10.3390/md19010043,Cold-Active β-Galactosidases: Insight into Cold Adaption Mechanisms and Biotechnological Exploitation.
+EuropePMC,1kwg,10.1074/jbc.m117.792598,Discovery of α-l-arabinopyranosidases from human gut microbiome expands the diversity within glycoside hydrolase family 42.
+EuropePMC,1kwg,10.1107/s1744309113023609,"Crystallization and preliminary crystallographic analysis of GanB, a GH42 intracellular β-galactosidase from Geobacillus stearothermophilus."
+EuropePMC,1kwg,10.1074/jbc.m112.367128,"Structural insights into the substrate specificity of Streptococcus pneumoniae β(1,3)-galactosidase BgaC."
+EuropePMC,1kwg,10.1038/s41598-017-16839-8,A metagenome-derived thermostable β-glucanase with an unusual module architecture which defines the new glycoside hydrolase family GH148.
+EuropePMC,1kwg,10.1007/s00335-002-2197-0,Rapid localization of transgenes in mouse chromosomes with a combined Spectral Karyotyping/FISH technique.
+EuropePMC,1kwg,10.1002/prot.23129,Progress in super long loop prediction.
+EuropePMC,1kwg,10.3390/md15010013,"Biochemical and Structural Insights into a Novel Thermostable β-1,3-Galactosidase from Marinomonas sp. BSi20414."
+EuropePMC,1kwg,10.1111/1751-7915.12124,Synthesis of novel bioactive lactose-derived oligosaccharides by microbial glycoside hydrolases.
+EuropePMC,O69315,10.20517/mrr.2023.14,Substrate recognition mode of a glycoside hydrolase family 42 β-galactosidase from <i>Bifidobacterium longum</i> subspecies <i>infantis</i> (<i>Bi</i>Bga42A) revealed by crystallographic and mutationa
+EuropePMC,O69315,10.3390/md15010013,"Biochemical and Structural Insights into a Novel Thermostable β-1,3-Galactosidase from Marinomonas sp. BSi20414."

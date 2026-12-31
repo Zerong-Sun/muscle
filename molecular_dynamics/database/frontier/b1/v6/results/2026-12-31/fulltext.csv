@@ -1,0 +1,17 @@
+pmc,status,domain,pdb,accession,mdcath,url
+PMC11677235,ReadTimeout,,,,,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11677235/fullTextXML
+PMC3179968,200,0,0,0,0,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3179968/fullTextXML
+PMC3206723,500,,,,,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3206723/fullTextXML
+PMC3391139,500,,,,,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3391139/fullTextXML
+PMC3792669,ReadTimeout,,,,,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3792669/fullTextXML
+PMC4447755,200,0,0,0,0,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4447755/fullTextXML
+PMC5389913,200,0,0,0,0,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5389913/fullTextXML
+PMC5743082,500,,,,,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5743082/fullTextXML
+PMC5824579,ReadTimeout,,,,,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5824579/fullTextXML
+PMC6462239,500,,,,,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6462239/fullTextXML
+PMC6637243,200,0,3,0,0,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6637243/fullTextXML
+PMC7602713,200,0,4,0,0,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7602713/fullTextXML
+PMC7832830,ReadTimeout,,,,,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7832830/fullTextXML
+PMC8161691,200,0,0,0,0,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8161691/fullTextXML
+PMC8233224,200,0,1,0,0,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8233224/fullTextXML
+PMC8862438,500,,,,,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8862438/fullTextXML

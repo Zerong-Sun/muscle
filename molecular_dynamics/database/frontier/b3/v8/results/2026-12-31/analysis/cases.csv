@@ -1,0 +1,63 @@
+panel,case,method,kind,runs,steps,cpu_s,no_nomination,geometric_frames,geometric_tails,nominated,nominated_match,both_pass,rejected,unassigned,confirmed,alert,censored,checks
+dev,a05,anchored,control,30,153600,41.780111999999995,20,0,0,22,0,0,22,0,0,0,0,near_A=41 pass=3
+dev,a05,compact,control,30,153600,48.148149,20,0,0,23,0,0,23,0,0,0,0,near_A=42 pass=4
+dev,a05,opening,control,30,153600,41.61578799999999,20,0,0,18,0,0,18,0,0,0,0,near_A=32 pass=4
+dev,n01,anchored,positive,30,153600,1.918369999999996,24,0,0,6,0,0,6,0,0,0,30,near_A=12
+dev,n01,compact,positive,30,153600,2.162365000000001,24,0,0,10,0,2,8,2,0,0,30,near_A=14 pass=6
+dev,n01,loop,positive,30,153600,1.929704,25,0,0,8,0,0,8,0,0,0,30,near_A=13 pass=3
+dev,n01,high,positive,30,153600,1.9659120000000003,29,0,0,1,0,0,1,0,0,0,30,near_A=2
+dev,n01,joint,positive,30,153600,1.9220179999999998,24,0,0,6,0,0,6,0,0,0,30,near_A=10 pass=2
+dev,n01,contact,positive,30,153600,1.920111,27,0,0,8,0,2,6,2,0,0,30,near_A=10 pass=6
+dev,n01,coupled,positive,30,153600,1.939533,25,0,0,6,0,0,6,0,0,0,30,near_A=12
+dev,n01,interface,positive,30,153600,2.051773,24,0,0,6,0,0,6,0,0,0,30,near_A=10 pass=2
+dev,n01,opening,positive,30,153600,2.0261859999999996,25,0,0,7,0,0,7,0,0,0,30,drift=1 near_A=11 pass=2
+dev,n02,anchored,positive,30,153600,2.254967999999998,18,0,0,20,0,1,19,1,0,0,30,contacts=3 drift=6 near_A=27 pass=4
+dev,n02,compact,positive,30,153600,2.9485030000000307,20,0,0,19,0,2,17,2,0,0,30,contacts=2 drift=7 near_A=23 pass=6
+dev,n02,loop,positive,30,153600,2.3553249999999983,21,0,0,20,0,0,20,0,0,0,30,contacts=4 drift=3 near_A=27 pass=6
+dev,n02,high,positive,30,153600,2.3696629999999987,21,0,0,12,0,1,11,1,0,0,30,contacts=1 drift=3 near_A=17 pass=3
+dev,n02,joint,positive,30,153600,2.3038670000000003,18,0,0,22,0,0,22,0,0,0,30,contacts=1 drift=3 near_A=35 pass=5
+dev,n02,contact,positive,30,153600,2.3131629999999994,20,0,0,22,0,0,22,0,0,0,30,contacts=5 drift=14 near_A=19 pass=6
+dev,n02,coupled,positive,30,153600,2.3664030000000005,20,0,0,24,0,0,24,0,0,0,30,contacts=6 drift=2 near_A=32 pass=8
+dev,n02,interface,positive,30,153600,2.3467869999999964,18,0,0,21,0,1,20,1,0,0,30,contacts=3 drift=9 near_A=24 pass=6
+dev,n02,opening,positive,30,153600,2.3980599999999987,18,0,0,34,0,2,32,2,0,0,30,contacts=6 drift=14 near_A=34 pass=14
+dev,n03,anchored,control,30,153600,1.9644499999999852,22,0,0,10,0,0,10,0,0,0,0,contacts=13 drift=1 near_A=5 pass=1
+dev,n03,compact,control,30,153600,2.208278,24,0,0,7,0,0,7,0,0,0,0,contacts=7 drift=3 near_A=3 pass=1
+dev,n03,opening,control,30,153600,1.9562580000000125,18,0,0,42,0,0,42,0,0,0,0,contacts=41 drift=14 near_A=25 pass=4
+dev,n04,anchored,control,30,153600,2.9619639999999947,19,0,0,26,0,0,26,0,0,0,0,drift=5 near_A=40 pass=7
+dev,n04,compact,control,30,153600,3.045142999999996,19,0,0,40,0,0,40,0,0,0,0,drift=12 near_A=61 pass=7
+dev,n04,opening,control,30,153600,2.7530159999999952,18,0,0,40,0,0,40,0,0,0,0,contacts=1 drift=7 near_A=62 pass=10
+dev,n05,anchored,positive,30,153600,3.174036000000008,18,9,1,19,0,0,19,0,0,0,30,contacts=14 drift=14 near_A=6 pass=4
+dev,n05,compact,positive,30,153600,3.239748000000013,18,11,1,19,0,0,19,0,0,0,30,contacts=14 drift=14 near_A=6 pass=4
+dev,n05,loop,positive,30,153600,2.911271000000001,22,0,0,20,0,1,19,1,0,0,30,contacts=14 drift=15 near_A=7 pass=4
+dev,n05,high,positive,30,153600,2.950066999999998,22,5,0,15,0,0,15,0,0,0,30,contacts=15 drift=11 near_A=3 pass=1
+dev,n05,joint,positive,30,153600,2.8978059999999983,20,0,0,17,0,0,17,0,0,0,30,contacts=14 drift=11 near_A=5 pass=4
+dev,n05,contact,positive,30,153600,2.879550000000001,18,0,0,20,0,0,20,0,0,0,30,contacts=19 drift=10 near_A=5 pass=6
+dev,n05,coupled,positive,30,153600,2.9603629999999974,20,0,0,20,0,0,20,0,0,0,30,contacts=12 drift=12 near_A=11 pass=5
+dev,n05,interface,positive,30,153600,2.957412999999998,20,11,1,21,0,0,21,0,0,0,30,contacts=12 drift=18 near_A=7 pass=5
+dev,n05,opening,positive,30,153600,2.989909999999999,18,11,1,35,0,2,33,2,0,0,30,contacts=22 drift=23 near_A=19 pass=6
+dev,r01,anchored,control,30,153600,2.8803720000000155,22,0,0,14,0,2,12,2,0,0,0,contacts=1 near_A=21 pass=6
+dev,r01,compact,control,30,153600,3.160310999999999,21,0,0,19,0,0,19,0,0,0,0,drift=3 near_A=33 pass=2
+dev,r01,opening,control,30,153600,2.7836039999999898,19,0,0,31,0,2,29,2,0,0,0,drift=5 near_A=49 pass=8
+dev,r02,anchored,positive,30,153600,1.5307969999999784,27,0,0,3,0,0,3,0,0,0,30,near_A=5 pass=1
+dev,r02,compact,positive,30,153600,1.7553509999999997,27,0,0,4,0,0,4,0,0,0,30,near_A=8
+dev,r02,loop,positive,30,153600,1.5488270000000037,28,0,0,3,0,0,3,0,0,0,30,drift=1 near_A=5
+dev,r02,high,positive,30,153600,1.5382829999999936,29,0,0,1,0,0,1,0,0,0,30,near_A=2
+dev,r02,joint,positive,30,153600,1.514964,27,0,0,4,0,0,4,0,0,0,30,near_A=8
+dev,r02,contact,positive,30,153600,1.5003410000000077,26,0,0,5,0,0,5,0,0,0,30,near_A=10
+dev,r02,coupled,positive,30,153600,1.5549160000000013,27,0,0,3,0,0,3,0,0,0,30,near_A=6
+dev,r02,interface,positive,30,153600,1.5533540000000023,27,0,0,4,0,0,4,0,0,0,30,near_A=8
+dev,r02,opening,positive,30,153600,1.5478380000000058,24,0,0,10,0,0,10,0,0,0,30,drift=2 near_A=17 pass=1
+blind,p01,anchored,control,30,153600,2.5772330000000006,22,0,0,13,0,2,11,2,0,0,0,drift=1 near_A=18 pass=7
+blind,p01,compact,control,30,153600,2.633196000000001,22,0,0,11,0,1,10,1,0,0,0,drift=2 near_A=16 pass=4
+blind,p02,anchored,control,30,153600,3.194618,30,0,0,0,0,0,0,0,0,0,0,
+blind,p02,compact,control,30,153600,3.1444019999999986,30,0,0,0,0,0,0,0,0,0,0,
+blind,p03,anchored,control,30,153600,3.4395590000000045,19,0,0,17,0,3,14,3,0,0,0,drift=1 near_A=25 pass=8
+blind,p03,compact,control,30,153600,3.3198800000000013,20,0,0,21,0,3,18,3,0,0,0,drift=2 near_A=28 pass=12
+blind,p04,anchored,positive,30,153600,3.8064119999999964,27,0,0,3,0,0,3,0,0,0,30,near_A=6
+blind,p04,compact,positive,30,153600,3.5559530000000024,28,0,0,2,0,0,2,0,0,0,30,near_A=4
+blind,p05,anchored,positive,30,153600,3.225977000000004,22,1,0,13,0,0,13,0,0,0,30,drift=3 near_A=22 pass=1
+blind,p05,compact,positive,30,153600,3.1584679999999974,20,1,0,19,0,0,19,0,0,0,30,contacts=2 drift=3 near_A=30 pass=3
+blind,p06,anchored,positive,30,153600,3.7382060000000017,30,0,0,0,0,0,0,0,0,0,30,
+blind,p06,compact,positive,30,153600,3.7103840000000012,30,0,0,0,0,0,0,0,0,0,30,
+blind,p07,anchored,positive,30,153600,1.581184000000004,18,0,0,35,0,4,31,4,0,0,30,contacts=1 drift=10 near_A=42 pass=17
+blind,p07,compact,positive,30,153600,1.5704919999999944,19,0,0,31,0,1,30,1,0,0,30,contacts=4 drift=6 near_A=43 pass=9

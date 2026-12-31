@@ -1,0 +1,8 @@
+group,manifests,required_fields,npz,exact_keys,shape,float32_shape
+b1,0,0,1,0,0,0
+b2,0,0,99,0,0,0
+b3,1,0,0,0,0,0
+b4_c1_c2,1,0,15,0,0,0
+d1,4,0,0,0,0,0
+internal,0,0,1,0,0,0
+other,0,0,1,0,0,0

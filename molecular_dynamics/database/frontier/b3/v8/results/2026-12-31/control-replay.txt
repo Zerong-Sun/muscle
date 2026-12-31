@@ -1,0 +1,2 @@
+opening scored 1bc2460bd7081b8be3e63b2dcf5d2fa8d84c7d662a1d05b0832164fccee63269
+opening verified all scoring and diagnostic CSVs

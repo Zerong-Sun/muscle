@@ -1,0 +1,8 @@
+when,source,term,status,reported,inspected,url
+2026-12-31T23:36:16+08:00,OpenAlex,1kwg,200,32,32,"https://api.openalex.org/works?search=1kwg&per_page=100&select=id,title,doi"
+2026-12-31T23:36:16+08:00,DataCite,1kwgA03,200,0,0,https://api.datacite.org/dois?query=1kwgA03
+2026-12-31T23:36:16+08:00,DataCite,1kwg,200,0,0,https://api.datacite.org/dois?query=1kwg&page%5Bsize%5D=10
+2026-12-31T23:36:16+08:00,Dataverse,1kwgA03,429,,,https://dataverse.harvard.edu/api/search?q=1kwgA03
+2026-12-31T23:36:17+08:00,Dataverse,1kwg,429,,,https://dataverse.harvard.edu/api/search?q=1kwg
+2026-12-31T23:36:18+08:00,Dataverse,O69315,429,,,https://dataverse.harvard.edu/api/search?q=O69315
+2026-12-31T23:36:19+08:00,MDRepo,O69315,200,10,10,https://mdrepo.org/api/v1/simulation_list?search=O69315
