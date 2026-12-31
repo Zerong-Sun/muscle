@@ -1,0 +1,4 @@
+time,query,url,status,bytes,sha256,count,notes
+2027-01-01T01:08:02+08:00,oai-Identify,https://dataverse.harvard.edu/oai?verb=Identify,200,794,129c8debadd3fffbbecfd3a2268f24fbf1e76298bd24f3d2d58fa3274ecaf737,,Harvard Dataverse Dataverse OAI Archive
+2027-01-01T01:08:05+08:00,oai-ListMetadataFormats,https://dataverse.harvard.edu/oai?verb=ListMetadataFormats,200,1520,46ec9cca7f0631915c54b411812635ab7b200860051db0958d37ccd85d564e09,5,Datacite | oai_dc | oai_datacite | oai_ddi | dataverse_json
+2027-01-01T01:08:08+08:00,oai-ListSets,https://dataverse.harvard.edu/oai?verb=ListSets,200,21201,15cfeb96149977ac95928b58b85d05ed77d264d81b47e91a198ae5bf32cad07a,45,more=False matches=

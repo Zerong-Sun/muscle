@@ -1,0 +1,20 @@
+clasp scored 08ee645fbdbf710316bef9e05102f8f3039454c0ace31fb49f24072502d70f7d
+compact scored 3184861a829f3c12bad16235a2c8b89faff65b7e02c1b50e23d4e38f8111acbc
+clasp verified all scoring and diagnostic CSVs
+compact verified all scoring and diagnostic CSVs
+brace scored cfb1e9d7b199fc6b8c750880a182fc2fde4c6846d3d0c1b7c637b2fe5c15a0a5
+brace verified all scoring and diagnostic CSVs
+bundle scored 4a2a0ab2abceae1a62410fe34a350f662c37abe25d621eed32ccd75120c1bc17
+bundle verified all scoring and diagnostic CSVs
+clasp scored 79851fe604bbcbd614f0104a951313a68f0574f27e97550930a915aee529d5e3
+clasp verified all scoring and diagnostic CSVs
+compact scored 742840d2617ee32d758e4cd8dfa55f8caddf536eeac8eea9c4af5bb3e7e6785d
+compact verified all scoring and diagnostic CSVs
+cross scored 7039cd32b3733aa155cceadfae86ddfae0fe759bcf23b2841bbc15ffe9142f7e
+cross verified all scoring and diagnostic CSVs
+latch scored c16ce77cd18a66765efbfb278d6884ae0921e14b9789a0798e49b8e218436d57
+latch verified all scoring and diagnostic CSVs
+clasp scored 324f2ab3d6d1579263bd8f6bdd54a1e25e2c1298b297f2bc091cb4006e007ece
+clasp verified all scoring and diagnostic CSVs
+compact scored ed3a2a203e21e67bb534973d6ecf1a75a6f754880db99b96c31e1008214b12a7
+compact verified all scoring and diagnostic CSVs

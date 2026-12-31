@@ -1,0 +1,23 @@
+time,query,url,status,bytes,sha256,count,notes
+2027-01-01T01:03:48+08:00,file-1kwgA03,https://dataverse.harvard.edu/api/search?q=1kwgA03&type=file&per_page=25,429,227,d2217005a87dc943366f465b9a094230e2a10401fb9b0e628c6414a499ba2998,,
+2027-01-01T01:03:56+08:00,file-1kwg,https://dataverse.harvard.edu/api/search?q=1kwg&type=file&per_page=25,429,227,d2217005a87dc943366f465b9a094230e2a10401fb9b0e628c6414a499ba2998,,
+2027-01-01T01:04:05+08:00,file-O69315,https://dataverse.harvard.edu/api/search?q=O69315&type=file&per_page=25,429,227,d2217005a87dc943366f465b9a094230e2a10401fb9b0e628c6414a499ba2998,,
+2027-01-01T01:04:13+08:00,file-mdCATH,https://dataverse.harvard.edu/api/search?q=mdCATH&type=file&per_page=25,429,227,d2217005a87dc943366f465b9a094230e2a10401fb9b0e628c6414a499ba2998,,
+2027-01-01T01:03:48+08:00,datacite-1kwgA03,https://api.datacite.org/dois?query=1kwgA03&client-id=gdcc.harvard-dv&page%5Bsize%5D=25,200,171,65aa23ebcd842deca3c54a6a67f7e7185c4f646815240355dddde21ed1b84ce1,0,
+2027-01-01T01:04:00+08:00,datacite-1kwg,https://api.datacite.org/dois?query=1kwg&client-id=gdcc.harvard-dv&page%5Bsize%5D=25,200,168,a543c99faf7dbfa0aa08b268d438b7753b0701f17fa2e48f877b49e40cd852f6,0,
+2027-01-01T01:04:25+08:00,datacite-O69315,https://api.datacite.org/dois?query=O69315&client-id=gdcc.harvard-dv&page%5Bsize%5D=25,200,170,2d23a230e03759f9eb8658b7d200ae1eba59194611e9eecae6c343bfc228d8e3,0,
+2027-01-01T01:04:43+08:00,datacite-mdCATH,https://api.datacite.org/dois?query=mdCATH&client-id=gdcc.harvard-dv&page%5Bsize%5D=25,200,170,8de6b56e5849991f81abd7e67c78010eb573769a6a714c0df7c6d07d819c65ee,0,
+2027-01-01T01:03:48+08:00,hub-original,https://huggingface.co/api/datasets/compsciencelab/mdCATH,200,255367,32fc46ea743ecddead018f74c61c1ac3d630e8fb568485983af825ee40213b9e,5402,data/mdcath_dataset_1kwgA02.h5 | data/mdcath_dataset_1kwgA03.h5
+2027-01-01T01:03:50+08:00,hub-backbone,https://huggingface.co/api/datasets/Xu-AI4Science/mdcath-backbone,200,151742,40c0a1e0c01fd0b80c6640aaf7ed9cd534eb7f96e8896f795e3802fb8bfe1842,5400,1kwgA02.npz | 1kwgA03.npz
+2027-01-01T01:03:50+08:00,metadata,https://huggingface.co/api/datasets/compsciencelab/mdCATH/refs,200,136,56e8bd05cedc6da0fa9be9284f34c8079998e567e843ea6a8daa75ccd123922e,1,main=5e3ed8aec62b689e01751db16275fdcdbc39e47f tags=0
+2027-01-01T01:03:48+08:00,mdrepo-1kwgA03,https://mdrepo.org/api/v1/simulation_list?search=1kwgA03,200,9471,8df2101162ecb9bd4bd20e452c5c7dbf84fd7bb47c185041368a01a6a0885442,5,count | next | previous | results
+2027-01-01T01:03:52+08:00,mdrepo-1kwg,https://mdrepo.org/api/v1/simulation_list?search=1kwg,200,18897,b4aa3ed4690aa754a2b83e2bcd21c940bb42ad03dbfadd8889fd1ef9592e3802,10,count | next | previous | results
+2027-01-01T01:03:56+08:00,mdrepo-O69315,https://mdrepo.org/api/v1/simulation_list?search=O69315,200,18897,b4aa3ed4690aa754a2b83e2bcd21c940bb42ad03dbfadd8889fd1ef9592e3802,10,count | next | previous | results
+2027-01-01T01:03:59+08:00,mdrepo-mdCATH,https://mdrepo.org/api/v1/simulation_list?search=mdCATH,200,47928,a9ca713eefbff1cbf0d705ca53415ac80faf9e29007d94d62f8307fa23f4a670,26990,count | next | previous | results
+2027-01-01T01:04:07+08:00,mdrepo-40963,https://mdrepo.org/api/v1/simulation_view/40963,200,17998,3234bb722754105f85769f49a5c4f5ac1ad076c91839bdf6736ef7afae371282,,id | is_placeholder | is_deprecated | is_embargoed | superseding_simulation_id | promoted_to_production_id | is_coarse_grained | is_agent_imported | description | short_d
+2027-01-01T01:04:09+08:00,mdrepo-40965,https://mdrepo.org/api/v1/simulation_view/40965,200,18026,762132aaa3d1837d9e2e10873e1b3a1ee8197cd0115bc1cb2eb839387ef8ddf5,,id | is_placeholder | is_deprecated | is_embargoed | superseding_simulation_id | promoted_to_production_id | is_coarse_grained | is_agent_imported | description | short_d
+2027-01-01T01:04:10+08:00,forks,https://api.github.com/repos/compsciencelab/mdCATH/forks?per_page=100,403,281,7e4f24c9d7b5069c1ff0f077b573daa69d87ecb31e4a7e640ad5ead4504c6fde,,
+2027-01-01T01:03:51+08:00,dataset-1kwgA03,https://dataverse.harvard.edu/api/search?q=1kwgA03&type=dataset&per_page=25,429,227,d2217005a87dc943366f465b9a094230e2a10401fb9b0e628c6414a499ba2998,,
+2027-01-01T01:03:59+08:00,dataset-1kwg,https://dataverse.harvard.edu/api/search?q=1kwg&type=dataset&per_page=25,429,227,d2217005a87dc943366f465b9a094230e2a10401fb9b0e628c6414a499ba2998,,
+2027-01-01T01:04:07+08:00,dataset-O69315,https://dataverse.harvard.edu/api/search?q=O69315&type=dataset&per_page=25,429,227,d2217005a87dc943366f465b9a094230e2a10401fb9b0e628c6414a499ba2998,,
+2027-01-01T01:04:15+08:00,dataset-mdCATH,https://dataverse.harvard.edu/api/search?q=mdCATH&type=dataset&per_page=25,429,227,d2217005a87dc943366f465b9a094230e2a10401fb9b0e628c6414a499ba2998,,

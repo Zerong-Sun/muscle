@@ -1,0 +1,752 @@
+{
+  "start": "2027-01-01T01:05:23.480660+08:00",
+  "mode": "v1_raw_replay",
+  "status": "replayed",
+  "python": "3.11.5",
+  "numpy": "1.24.3",
+  "code": "07e97b340a33bf0839047f02f6d2f17d34643aad2d8c229500b4496ed15f9e8b",
+  "additional_runs": 0,
+  "release": false,
+  "gpu_hours": 0,
+  "mdtraj": "1.11.1.post2",
+  "h5py": "3.9.0",
+  "reference_sha256": "f2c684f338d97aa4568ce425e301fdef29186cffeb7c208c5b57e76c890b796d",
+  "old_frames_checked": 11140,
+  "results": [
+    {
+      "temperature_K": 320,
+      "train": [
+        "sampling/1kwgA03/320/0",
+        "sampling/1kwgA03/320/1"
+      ],
+      "held_out": [
+        "sampling/1kwgA03/320/2",
+        "sampling/1kwgA03/320/3",
+        "sampling/1kwgA03/320/4"
+      ],
+      "passes_all": false,
+      "failed": [
+        "lag8",
+        "contacts"
+      ],
+      "unstable": [
+        "contacts"
+      ],
+      "diagnostic_events": [
+        [
+          {
+            "state": 1,
+            "start": 3,
+            "confirmed": 5,
+            "stop": 40,
+            "left_censored": false,
+            "right_censored": false,
+            "duration": 37.0,
+            "revisit": false
+          },
+          {
+            "state": 0,
+            "start": 45,
+            "confirmed": 47,
+            "stop": 85,
+            "left_censored": false,
+            "right_censored": false,
+            "duration": 40.0,
+            "revisit": false
+          },
+          {
+            "state": 0,
+            "start": 86,
+            "confirmed": 88,
+            "stop": 138,
+            "left_censored": false,
+            "right_censored": false,
+            "duration": 52.0,
+            "revisit": false
+          },
+          {
+            "state": 1,
+            "start": 138,
+            "confirmed": 140,
+            "stop": 166,
+            "left_censored": false,
+            "right_censored": false,
+            "duration": 28.0,
+            "revisit": true
+          },
+          {
+            "state": 1,
+            "start": 191,
+            "confirmed": 193,
+            "stop": 203,
+            "left_censored": false,
+            "right_censored": false,
+            "duration": 12.0,
+            "revisit": false
+          },
+          {
+            "state": 1,
+            "start": 216,
+            "confirmed": 218,
+            "stop": 241,
+            "left_censored": false,
+            "right_censored": false,
+            "duration": 25.0,
+            "revisit": false
+          },
+          {
+            "state": 1,
+            "start": 244,
+            "confirmed": 246,
+            "stop": 266,
+            "left_censored": false,
+            "right_censored": false,
+            "duration": 22.0,
+            "revisit": false
+          },
+          {
+            "state": 0,
+            "start": 279,
+            "confirmed": 281,
+            "stop": 292,
+            "left_censored": false,
+            "right_censored": false,
+            "duration": 13.0,
+            "revisit": true
+          },
+          {
+            "state": 0,
+            "start": 295,
+            "confirmed": 297,
+            "stop": 400,
+            "left_censored": false,
+            "right_censored": true,
+            "duration": 104.0,
+            "revisit": false
+          }
+        ],
+        [
+          {
+            "state": 1,
+            "start": 0,
+            "confirmed": 2,
+            "stop": 32,
+            "left_censored": true,
+            "right_censored": false,
+            "duration": 32.0,
+            "revisit": false
+          },
+          {
+            "state": 1,
+            "start": 34,
+            "confirmed": 36,
+            "stop": 38,
+            "left_censored": false,
+            "right_censored": false,
+            "duration": 4.0,
+            "revisit": false
+          },
+          {
+            "state": 1,
+            "start": 48,
+            "confirmed": 50,
+            "stop": 80,
+            "left_censored": false,
+            "right_censored": false,
+            "duration": 32.0,
+            "revisit": false
+          },
+          {
+            "state": 0,
+            "start": 81,
+            "confirmed": 83,
+            "stop": 146,
+            "left_censored": false,
+            "right_censored": false,
+            "duration": 65.0,
+            "revisit": false
+          },
+          {
+            "state": 0,
+            "start": 147,
+            "confirmed": 149,
+            "stop": 153,
+            "left_censored": false,
+            "right_censored": false,
+            "duration": 6.0,
+            "revisit": false
+          },
+          {
+            "state": 1,
+            "start": 178,
+            "confirmed": 180,
+            "stop": 262,
+            "left_censored": false,
+            "right_censored": false,
+            "duration": 84.0,
+            "revisit": true
+          },
+          {
+            "state": 1,
+            "start": 270,
+            "confirmed": 272,
+            "stop": 309,
+            "left_censored": false,
+            "right_censored": false,
+            "duration": 39.0,
+            "revisit": false
+          },
+          {
+            "state": 1,
+            "start": 317,
+            "confirmed": 319,
+            "stop": 321,
+            "left_censored": false,
+            "right_censored": false,
+            "duration": 4.0,
+            "revisit": false
+          },
+          {
+            "state": 0,
+            "start": 331,
+            "confirmed": 333,
+            "stop": 400,
+            "left_censored": false,
+            "right_censored": true,
+            "duration": 68.0,
+            "revisit": true
+          }
+        ],
+        [
+          {
+            "state": 1,
+            "start": 0,
+            "confirmed": 2,
+            "stop": 23,
+            "left_censored": true,
+            "right_censored": false,
+            "duration": 23.0,
+            "revisit": false
+          },
+          {
+            "state": 0,
+            "start": 23,
+            "confirmed": 25,
+            "stop": 223,
+            "left_censored": false,
+            "right_censored": false,
+            "duration": 200.0,
+            "revisit": false
+          },
+          {
+            "state": 1,
+            "start": 223,
+            "confirmed": 225,
+            "stop": 246,
+            "left_censored": false,
+            "right_censored": false,
+            "duration": 23.0,
+            "revisit": true
+          },
+          {
+            "state": 0,
+            "start": 251,
+            "confirmed": 253,
+            "stop": 258,
+            "left_censored": false,
+            "right_censored": false,
+            "duration": 7.0,
+            "revisit": true
+          },
+          {
+            "state": 0,
+            "start": 280,
+            "confirmed": 282,
+            "stop": 325,
+            "left_censored": false,
+            "right_censored": false,
+            "duration": 45.0,
+            "revisit": false
+          },
+          {
+            "state": 1,
+            "start": 336,
+            "confirmed": 338,
+            "stop": 400,
+            "left_censored": false,
+            "right_censored": true,
+            "duration": 63.0,
+            "revisit": true
+          }
+        ]
+      ],
+      "decision": "replay_only"
+    },
+    {
+      "temperature_K": 348,
+      "train": [
+        "sampling/1kwgA03/348/0",
+        "sampling/1kwgA03/348/1"
+      ],
+      "held_out": [
+        "sampling/1kwgA03/348/2",
+        "sampling/1kwgA03/348/3",
+        "sampling/1kwgA03/348/4"
+      ],
+      "passes_all": false,
+      "failed": [
+        "primary",
+        "inner",
+        "outer",
+        "exit_early",
+        "exit_late",
+        "longer",
+        "thinned",
+        "lag8"
+      ],
+      "unstable": [
+        "lag8",
+        "contacts"
+      ],
+      "diagnostic_events": [
+        [
+          {
+            "state": 0,
+            "start": 27,
+            "confirmed": 29,
+            "stop": 30,
+            "left_censored": false,
+            "right_censored": false,
+            "duration": 3.0,
+            "revisit": false
+          },
+          {
+            "state": 0,
+            "start": 31,
+            "confirmed": 33,
+            "stop": 52,
+            "left_censored": false,
+            "right_censored": false,
+            "duration": 21.0,
+            "revisit": false
+          },
+          {
+            "state": 0,
+            "start": 53,
+            "confirmed": 55,
+            "stop": 70,
+            "left_censored": false,
+            "right_censored": false,
+            "duration": 17.0,
+            "revisit": false
+          },
+          {
+            "state": 0,
+            "start": 71,
+            "confirmed": 73,
+            "stop": 102,
+            "left_censored": false,
+            "right_censored": false,
+            "duration": 31.0,
+            "revisit": false
+          },
+          {
+            "state": 0,
+            "start": 105,
+            "confirmed": 107,
+            "stop": 127,
+            "left_censored": false,
+            "right_censored": false,
+            "duration": 22.0,
+            "revisit": false
+          },
+          {
+            "state": 0,
+            "start": 128,
+            "confirmed": 130,
+            "stop": 161,
+            "left_censored": false,
+            "right_censored": false,
+            "duration": 33.0,
+            "revisit": false
+          },
+          {
+            "state": 1,
+            "start": 164,
+            "confirmed": 166,
+            "stop": 234,
+            "left_censored": false,
+            "right_censored": false,
+            "duration": 70.0,
+            "revisit": false
+          },
+          {
+            "state": 1,
+            "start": 248,
+            "confirmed": 250,
+            "stop": 258,
+            "left_censored": false,
+            "right_censored": false,
+            "duration": 10.0,
+            "revisit": false
+          },
+          {
+            "state": 0,
+            "start": 275,
+            "confirmed": 277,
+            "stop": 285,
+            "left_censored": false,
+            "right_censored": false,
+            "duration": 10.0,
+            "revisit": true
+          },
+          {
+            "state": 1,
+            "start": 287,
+            "confirmed": 289,
+            "stop": 303,
+            "left_censored": false,
+            "right_censored": false,
+            "duration": 16.0,
+            "revisit": true
+          },
+          {
+            "state": 1,
+            "start": 304,
+            "confirmed": 306,
+            "stop": 346,
+            "left_censored": false,
+            "right_censored": false,
+            "duration": 42.0,
+            "revisit": false
+          },
+          {
+            "state": 1,
+            "start": 357,
+            "confirmed": 359,
+            "stop": 382,
+            "left_censored": false,
+            "right_censored": false,
+            "duration": 25.0,
+            "revisit": false
+          }
+        ],
+        [
+          {
+            "state": 0,
+            "start": 0,
+            "confirmed": 2,
+            "stop": 3,
+            "left_censored": true,
+            "right_censored": false,
+            "duration": 3.0,
+            "revisit": false
+          },
+          {
+            "state": 0,
+            "start": 4,
+            "confirmed": 6,
+            "stop": 61,
+            "left_censored": false,
+            "right_censored": false,
+            "duration": 57.0,
+            "revisit": false
+          },
+          {
+            "state": 1,
+            "start": 65,
+            "confirmed": 67,
+            "stop": 76,
+            "left_censored": false,
+            "right_censored": false,
+            "duration": 11.0,
+            "revisit": false
+          },
+          {
+            "state": 0,
+            "start": 76,
+            "confirmed": 78,
+            "stop": 128,
+            "left_censored": false,
+            "right_censored": false,
+            "duration": 52.0,
+            "revisit": true
+          },
+          {
+            "state": 0,
+            "start": 129,
+            "confirmed": 131,
+            "stop": 174,
+            "left_censored": false,
+            "right_censored": false,
+            "duration": 45.0,
+            "revisit": false
+          },
+          {
+            "state": 0,
+            "start": 177,
+            "confirmed": 179,
+            "stop": 180,
+            "left_censored": false,
+            "right_censored": false,
+            "duration": 3.0,
+            "revisit": false
+          },
+          {
+            "state": 0,
+            "start": 183,
+            "confirmed": 185,
+            "stop": 227,
+            "left_censored": false,
+            "right_censored": false,
+            "duration": 44.0,
+            "revisit": false
+          },
+          {
+            "state": 1,
+            "start": 227,
+            "confirmed": 229,
+            "stop": 238,
+            "left_censored": false,
+            "right_censored": false,
+            "duration": 11.0,
+            "revisit": true
+          },
+          {
+            "state": 1,
+            "start": 239,
+            "confirmed": 241,
+            "stop": 255,
+            "left_censored": false,
+            "right_censored": false,
+            "duration": 16.0,
+            "revisit": false
+          },
+          {
+            "state": 1,
+            "start": 260,
+            "confirmed": 262,
+            "stop": 266,
+            "left_censored": false,
+            "right_censored": false,
+            "duration": 6.0,
+            "revisit": false
+          },
+          {
+            "state": 1,
+            "start": 275,
+            "confirmed": 277,
+            "stop": 306,
+            "left_censored": false,
+            "right_censored": false,
+            "duration": 31.0,
+            "revisit": false
+          },
+          {
+            "state": 0,
+            "start": 320,
+            "confirmed": 322,
+            "stop": 355,
+            "left_censored": false,
+            "right_censored": false,
+            "duration": 35.0,
+            "revisit": true
+          },
+          {
+            "state": 0,
+            "start": 367,
+            "confirmed": 369,
+            "stop": 386,
+            "left_censored": false,
+            "right_censored": false,
+            "duration": 19.0,
+            "revisit": false
+          }
+        ],
+        [
+          {
+            "state": 0,
+            "start": 0,
+            "confirmed": 2,
+            "stop": 10,
+            "left_censored": true,
+            "right_censored": false,
+            "duration": 10.0,
+            "revisit": false
+          },
+          {
+            "state": 0,
+            "start": 18,
+            "confirmed": 20,
+            "stop": 31,
+            "left_censored": false,
+            "right_censored": false,
+            "duration": 13.0,
+            "revisit": false
+          },
+          {
+            "state": 0,
+            "start": 35,
+            "confirmed": 37,
+            "stop": 42,
+            "left_censored": false,
+            "right_censored": false,
+            "duration": 7.0,
+            "revisit": false
+          },
+          {
+            "state": 1,
+            "start": 46,
+            "confirmed": 48,
+            "stop": 53,
+            "left_censored": false,
+            "right_censored": false,
+            "duration": 7.0,
+            "revisit": false
+          },
+          {
+            "state": 1,
+            "start": 63,
+            "confirmed": 65,
+            "stop": 70,
+            "left_censored": false,
+            "right_censored": false,
+            "duration": 7.0,
+            "revisit": false
+          },
+          {
+            "state": 1,
+            "start": 71,
+            "confirmed": 73,
+            "stop": 74,
+            "left_censored": false,
+            "right_censored": false,
+            "duration": 3.0,
+            "revisit": false
+          },
+          {
+            "state": 0,
+            "start": 82,
+            "confirmed": 84,
+            "stop": 123,
+            "left_censored": false,
+            "right_censored": false,
+            "duration": 41.0,
+            "revisit": true
+          },
+          {
+            "state": 1,
+            "start": 139,
+            "confirmed": 141,
+            "stop": 143,
+            "left_censored": false,
+            "right_censored": false,
+            "duration": 4.0,
+            "revisit": true
+          },
+          {
+            "state": 1,
+            "start": 149,
+            "confirmed": 151,
+            "stop": 174,
+            "left_censored": false,
+            "right_censored": false,
+            "duration": 25.0,
+            "revisit": false
+          },
+          {
+            "state": 0,
+            "start": 178,
+            "confirmed": 180,
+            "stop": 187,
+            "left_censored": false,
+            "right_censored": false,
+            "duration": 9.0,
+            "revisit": true
+          },
+          {
+            "state": 0,
+            "start": 189,
+            "confirmed": 191,
+            "stop": 240,
+            "left_censored": false,
+            "right_censored": false,
+            "duration": 51.0,
+            "revisit": false
+          },
+          {
+            "state": 0,
+            "start": 241,
+            "confirmed": 243,
+            "stop": 259,
+            "left_censored": false,
+            "right_censored": false,
+            "duration": 18.0,
+            "revisit": false
+          },
+          {
+            "state": 0,
+            "start": 262,
+            "confirmed": 264,
+            "stop": 279,
+            "left_censored": false,
+            "right_censored": false,
+            "duration": 17.0,
+            "revisit": false
+          },
+          {
+            "state": 0,
+            "start": 283,
+            "confirmed": 285,
+            "stop": 301,
+            "left_censored": false,
+            "right_censored": false,
+            "duration": 18.0,
+            "revisit": false
+          },
+          {
+            "state": 0,
+            "start": 305,
+            "confirmed": 307,
+            "stop": 339,
+            "left_censored": false,
+            "right_censored": false,
+            "duration": 34.0,
+            "revisit": false
+          },
+          {
+            "state": 0,
+            "start": 343,
+            "confirmed": 345,
+            "stop": 353,
+            "left_censored": false,
+            "right_censored": false,
+            "duration": 10.0,
+            "revisit": false
+          },
+          {
+            "state": 1,
+            "start": 354,
+            "confirmed": 356,
+            "stop": 394,
+            "left_censored": false,
+            "right_censored": false,
+            "duration": 40.0,
+            "revisit": true
+          }
+        ]
+      ],
+      "decision": "replay_only"
+    }
+  ],
+  "files": {
+    "348-projections.csv": "ba26e788f008fee2e472c053b1c54a81de35900241c44cb5007729e37865d307",
+    "348-variants.csv": "25f0a7d4edfa576ce964a035249e3daf826d19644881747f92e49d2d00aa6080",
+    "348-lifetimes.csv": "8976457192516eb2cdac8f32a4c4e38db699b9425effec88059b6229f9de8178",
+    "320-variants.csv": "34331fea10d8bebfc5c98ab8ccf7fb984bc166fefe824f77a7e0d4105e300368",
+    "320-projections.csv": "2654b6e0bb8fbf6bf344e12f4c0455d26b136e2835a3b193b867718dc0f2cd4f",
+    "320-lifetimes.csv": "271cb700099a5a5305d640e53a8d2656a6b9682e3f8faf197e91484f42390edf"
+  },
+  "wall_s": 17.537477833917364,
+  "cpu_s": 13.681778000000001
+}

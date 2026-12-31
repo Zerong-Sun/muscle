@@ -1,0 +1,13 @@
+time,query,url,status,bytes,sha256,count,notes
+2027-01-01T01:07:22+08:00,author,https://huggingface.co/api/datasets?author=compsciencelab&limit=100,200,4779,c2c19e620ca0b00202a16d7a977bcc50aaf743b29344fe0fc307d44de6efcfd0,7,compsciencelab/mdCATH | compsciencelab/BricksRL-Datasets | compsciencelab/tdc_txgemma_dataset | compsciencelab/ames_mutagenecity_mordred | compsciencelab/full_tdc_datasets | compsciencelab/tdc_benchmark | compsciencelab/traces_claude_chem_agent
+2027-01-01T01:07:23+08:00,discussions,https://huggingface.co/api/datasets/compsciencelab/mdCATH/discussions,200,2976,6d195e0451a0f411dee70e66858805dbed336978153831f062d4df19e3bbdf43,5,5 | 4 | 3 | 2 | 1
+2027-01-01T01:07:24+08:00,post-5,https://huggingface.co/api/datasets/compsciencelab/mdCATH/discussions/5,200,3601,82d9fc798cfa96bdcc733f2eaf903661b8e840cdf72d9cbeeadba18dc7492fd6,0,
+2027-01-01T01:07:25+08:00,post-4,https://huggingface.co/api/datasets/compsciencelab/mdCATH/discussions/4,200,2674,ae650f7e8c7846c20ef82f85784a8d70f5540ac86a28662bd4f81abbab120d94,0,
+2027-01-01T01:07:25+08:00,post-3,https://huggingface.co/api/datasets/compsciencelab/mdCATH/discussions/3,200,4394,86654ff51c2c79ea987da71a5f52b92f2f979d555306dfc6006a06e48d6b96ba,0,
+2027-01-01T01:07:26+08:00,post-2,https://huggingface.co/api/datasets/compsciencelab/mdCATH/discussions/2,200,2794,efa167263e55a53ef0598c99ed5513712936418f174a6cc37db87bacd5be387c,0,
+2027-01-01T01:07:27+08:00,post-1,https://huggingface.co/api/datasets/compsciencelab/mdCATH/discussions/1,200,3846,f9d445a4474542b24e14fa2a99af9448c5f70ac1e7f450b95e72712156678ef0,0,
+2027-01-01T01:07:28+08:00,mirror,https://huggingface.co/api/datasets?search=mdCATH&limit=100,200,6121,601ae28f31a2d59e2b9c5c4bc2dded875fecbea81f9062ea491393669f00c85b,6,compsciencelab/mdCATH | Camille1054/mdCATH | qyp111/mdCATH | jiangzhongxu/mdCATH | Xu-AI4Science/mdcath-backbone | MannnBeo/mdcath450
+2027-01-01T01:07:29+08:00,structure,https://huggingface.co/api/datasets?search=1kwg&limit=100,200,2,4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945,0,
+2027-01-01T01:07:30+08:00,doi,https://api.datacite.org/clients/gdcc.harvard-dv,200,870,d6c37b00661a1badab105bbdc15a9890b800db38fceea40abd11f9cf88429d7b,,Harvard Dataverse
+2027-01-01T01:07:31+08:00,metadata-index,https://dataverse.harvard.edu/oai?verb=Identify,200,794,b639af9f778c75b7927a4f3af17b7604c8b2049664d01ae8680452d8821e7c25,,unparsed
+2027-01-01T01:07:32+08:00,backbone-card,https://huggingface.co/datasets/Xu-AI4Science/mdcath-backbone/raw/main/README.md,401,139,1d2bf6472921a30a476a34288f68f6d4d2729340f466b2cfa2860ed6bcb79695,,

@@ -1,0 +1,2 @@
+Error: Access denied. Dataset 'Xu-AI4Science/mdcath-backbone' requires approval.
+Hint: set HF_DEBUG=1 as environment variable for full traceback.
