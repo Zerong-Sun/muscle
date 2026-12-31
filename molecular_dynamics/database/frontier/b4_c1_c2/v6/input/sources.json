@@ -1,0 +1,38 @@
+[
+  {
+    "entry": "4AKE",
+    "checked_sources": [],
+    "sources": [
+      {
+        "name": "RCSB Protein Data Bank",
+        "url": "https://data.rcsb.org/rest/v1/core/entry/4AKE",
+        "retrieved_at": "2026-12-30T15:02:09.538223+00:00",
+        "supports_claim": true,
+        "kind": "evidence",
+        "request_url": "https://data.rcsb.org/rest/v1/core/entry/4AKE"
+      }
+    ],
+    "coordinates": "https://files.rcsb.org/download/4AKE.pdb",
+    "full_pdb_sha256": "ff798ee8791878eb58bac1c6bed32042f51b455512ac93b50bda8fa0ff0e7f78",
+    "selection": "ATOM, chain A, altLoc blank or A, clear altLoc, remove trailing blanks",
+    "sha256": "6cbb626ced34e9123ebefaddee18f327fe62e38c4475d21b4206d4f1c6229cef"
+  },
+  {
+    "entry": "1AKE",
+    "checked_sources": [],
+    "sources": [
+      {
+        "name": "RCSB Protein Data Bank",
+        "url": "https://data.rcsb.org/rest/v1/core/entry/1AKE",
+        "retrieved_at": "2026-12-30T15:02:11.217078+00:00",
+        "supports_claim": true,
+        "kind": "evidence",
+        "request_url": "https://data.rcsb.org/rest/v1/core/entry/1AKE"
+      }
+    ],
+    "coordinates": "https://files.rcsb.org/download/1AKE.pdb",
+    "full_pdb_sha256": "651e952f55f1317f50f4e82b7f0e99053397032cd8da5b2896f79d0af9f619a9",
+    "selection": "ATOM, chain A, altLoc blank or A, clear altLoc, remove trailing blanks",
+    "sha256": "8a4cf9d189e453b5edc76a50883cdf1011e0b137469eb39b3e21c950a6c08fdb"
+  }
+]

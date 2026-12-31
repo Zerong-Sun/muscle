@@ -1,0 +1,1 @@
+results/**/*.npz -filter -diff -merge -text

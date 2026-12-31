@@ -1,0 +1,9 @@
+path,direction,old_endpoints,new_endpoints,old_monotone,new_monotone,old_chirality,new_chirality,accepted,direct_hits
+0,1,True,True,False,True,True,False,False,0
+1,1,True,True,False,True,True,True,True,0
+2,1,True,True,False,True,False,False,False,0
+3,1,True,True,False,False,True,True,False,0
+4,-1,True,True,False,False,True,True,False,0
+5,-1,False,True,False,False,True,False,False,0
+6,-1,True,True,True,False,False,False,False,0
+7,-1,True,True,False,True,False,True,True,0

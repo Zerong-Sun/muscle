@@ -1,0 +1,11 @@
+{
+  "mode": "conditional",
+  "sources": {
+    "generate.py": "a0db8ee3b44225e78f202e652604a72b1ed7c4f5db5dc60052c83742de71ba07",
+    "paired.py": "905488c88cfa260ec3a2c87e1cb60b0f4dfedb9b1b8863c3fa4c66e267e09f2b",
+    "PROTOCOL.md": "04185e63cced4e9b72e2742837178fcd924668ca98384703233e418dfe31447b",
+    "protocol.sha256": "72bc2f85ce4e4a0b9903bb99fb2d1b7dc6b9cd54bb866efd2b4f58fc95a997a9",
+    "../v6/evaluate.py": "163cc79394fb3d0391b637460594ea1945e6412e23c83b8e0352d357c693dcb0",
+    "../v6/run.py": "bce83cd89ad909ec9da5fdf829499400f13a25f94c53228986d8ba612fbe60b1"
+  }
+}

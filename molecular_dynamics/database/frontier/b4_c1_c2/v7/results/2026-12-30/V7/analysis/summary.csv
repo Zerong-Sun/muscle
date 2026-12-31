@@ -1,0 +1,9 @@
+path,direction,raw_start,raw_end,raw_goal,source_ok,target_ok,pair_ok,direct_hits,reverse_hits,monotone,accepted_monotone,flips_raw_nodes,flips_final_nodes
+0,1,-1.0282388003402856,1.186977552140486,True,True,True,True,0,0,False,False,0,0
+1,1,-1.2784847468678082,1.4094200372320893,True,True,True,True,0,0,False,False,0,0
+2,1,-1.6093844473916006,0.823769119472435,True,True,True,True,0,0,False,False,0,1
+3,1,-1.1760028034205225,0.9845721270385539,True,True,True,True,0,0,False,False,0,0
+4,-1,1.1309467558709043,-1.2605987066976327,True,True,True,True,0,0,False,False,0,0
+5,-1,1.051401726725052,-1.0757574829417704,True,True,False,False,0,0,False,False,0,0
+6,-1,1.192528894618948,-1.1635591612990064,True,True,True,True,0,0,True,True,0,1
+7,-1,1.3333279242004794,-1.0816654098007268,True,True,True,True,0,0,False,False,0,1

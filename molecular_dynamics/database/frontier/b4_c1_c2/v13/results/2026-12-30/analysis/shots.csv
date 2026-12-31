@@ -1,0 +1,10 @@
+arm,rep,stereo,initial_closed,frames_closed,first_confirm_fs,end3,end10,contacts_last10,rmsd_to_target_last10_nm
+direct,0,0,False,0,,False,False,0.0,0.8552790172957794
+open,0,0,False,3,,False,False,0.14444444444444443,0.2691681017871255
+conditional,0,0,True,9,300,False,False,0.12592592592592594,0.2565605685062594
+open,1,0,False,0,,False,False,0.08148148148148147,0.3138333547632396
+conditional,1,0,True,16,300,False,False,0.15925925925925927,0.21965100466167992
+direct,1,0,False,0,,False,False,0.0,0.8301344882045057
+conditional,2,0,True,12,300,False,False,0.1037037037037037,0.28271530266342587
+direct,2,0,False,0,,False,False,0.0,0.8195435954985515
+open,2,0,False,0,,False,False,0.2666666666666666,0.25132369752792705

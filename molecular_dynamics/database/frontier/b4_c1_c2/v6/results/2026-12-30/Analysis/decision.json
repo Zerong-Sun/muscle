@@ -1,0 +1,30 @@
+{
+  "direct": {
+    "n": 3,
+    "n_contacts": 27,
+    "ab_nm": 0.7965950821746597,
+    "closed": 0,
+    "first": 0,
+    "stereo_alerts": 0,
+    "audit_s": 0.16908375010825694,
+    "cost_s": 23.3324519591406
+  },
+  "jump": {
+    "n": 12,
+    "n_contacts": 27,
+    "ab_nm": 0.7965950821746597,
+    "closed": 0,
+    "first": 0,
+    "stereo_alerts": 0,
+    "raw_hits": 0,
+    "repeat_end": 0,
+    "eligible": 0,
+    "estimate": 0.0,
+    "audit_s": 1.1688267919234931,
+    "cost_s": 64.07408541697077
+  },
+  "time_ratio": 0.3641480296956486,
+  "quality_matched_ratio": null,
+  "supports_100x": false,
+  "program": "163cc79394fb3d0391b637460594ea1945e6412e23c83b8e0352d357c693dcb0"
+}

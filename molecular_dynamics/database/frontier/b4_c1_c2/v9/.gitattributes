@@ -1,0 +1,2 @@
+results/**/*.npz -filter -diff -merge -text
+results/**/*.csv -text

@@ -1,5 +1,7 @@
 # 动态蛋白质研究进度｜21 项已归档，先复核状态边界和新题命中
 
+[三体系跨构象实测 V6–V13](../molecular_dynamics/database/frontier/b4_c1_c2/CROSS_STATE.md)收录于本地研究分支，尚无端到端等精度百倍证据。
+
 截至 2026 年 12 月 31 日，[12 条研究分支](#git)的 21 个方向均已合入主线。**A1 的盲测工具和 A2 的证据索引通过本阶段验收。另有 6 项仅在合成体系通过，5 项局部通过，7 项未通过，1 项尚未启动设计。** 真实蛋白的跨稳态计时、可靠占比和等精度百倍加速均未证实。
 
 [验收总览](#verdicts) · [逐项证据](#tracks) · [下一轮顺序](#next) · [验收清单 CSV](dynamic_protein_progress/2026-12-31-review.csv) · [研究计划](dynamic_protein_generation.md#map) · [B3 研究与验收](../molecular_dynamics/database/frontier/b3/v4/RECORD.md) · [D2 至 D4、E2 至 E4 交接](dynamic_protein_progress/2026-12-30-d2-e4-v2.md) · [Villin 五轮 GPU 实测](../molecular_dynamics/database/frontier/b4_c1_c2/README.md) · [B4、C1、C2 实验交接](dynamic_protein_progress/2026-12-30-b4-c1-c2.md) · [已知结论与在研事项](#results) · [GitHub 推送记录](#git) · [核对依据](#sources) · [合并前逐项快照](dynamic_protein_progress/2026-12-30.csv)
@@ -72,6 +74,8 @@
 ### 哪些工作仍在进行
 
 **B3 改善了开发题的接触保持，新题仍未确认。** [第三轮失效复盘](../molecular_dynamics/database/frontier/b3/v4/diagnosis/README.md)后只改候选生成。h02 有两个种子通过全链确认，开发题入选点中有近邻的从 144/1,392 降到 0/1,392。[轨迹副本](../molecular_dynamics/database/frontier/b3/v4/replicas/README.md)按结构域计 0/2。原定晶体筛查无合格题，[探索题 c02](../molecular_dynamics/database/frontier/b3/v4/audit/README.md#blind)的另一条独立路径全链误差超限。[补充晶体组](../molecular_dynamics/database/frontier/b3/v4/RECORD.md#extra)的 a05 对照中，直接与混合组各 6/6 告警，涉及 22 对不同起点。暂不更换基线。
+
+**三体系的[跨构象实验](../molecular_dynamics/database/frontier/b4_c1_c2/CROSS_STATE.md)只支持几何候选。** 1kwgA03 的局部坐标方案通过 3/8 条路径。1gcyA02 在排除施力对后为 0/16。腺苷酸激酶有条件重建的闭合端点延长至 5 ps 后为 0/3。没有等精度百倍加速证据。[结构文件](../molecular_dynamics/database/frontier/b4_c1_c2/v13/README.md#structure) · [下一轮计划](../molecular_dynamics/database/frontier/b4_c1_c2/CROSS_STATE.md#next)
 
 **B4、C1、C2 的[联合实测](../molecular_dynamics/database/frontier/b4_c1_c2/README.md)已在显式水 Villin 完成五轮。** 共享初态后，384 条初速全部配对。从已备水坐标计，直接组 33.419 秒，筛选组 25.293 秒。加水准备后用时比 1.134。首达误差上界 10.85 个百分点，超过 10 个百分点的预定容差。1 皮秒侧链换向尚不能代表跨稳态跃迁。见[成本表](../molecular_dynamics/database/frontier/b4_c1_c2/costs.csv)和[下一轮计划](../molecular_dynamics/database/frontier/b4_c1_c2/README.md#next)。
 

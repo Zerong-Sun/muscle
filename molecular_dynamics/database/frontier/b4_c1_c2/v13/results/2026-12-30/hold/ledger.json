@@ -1,0 +1,101 @@
+{
+  "sources": {
+    "direct": "36eb4fa3cb1c414e3f7d86e57f6119ef73010a13ae1f5cdfa6f0fd7835a7642d",
+    "open": "edda182adb9bc53753f41c02b59e753523b9d5237e9f885d2a103f44b8c18582",
+    "conditional": "6463627072e0493b2b5ca0f9735bf8f79a75c9e62bd60108c2e1c26c047f1abe"
+  },
+  "platform": {
+    "DeviceIndex": "0",
+    "DeviceName": "Apple M2 Pro",
+    "OpenCLPlatformIndex": "0",
+    "OpenCLPlatformName": "Apple",
+    "Precision": "single",
+    "UseCpuPme": "false",
+    "DisablePmeStream": "false"
+  },
+  "rows": [
+    {
+      "arm": "direct",
+      "rep": 0,
+      "velocity": 510001,
+      "bath": 610001,
+      "file": "direct-0.npz",
+      "sha": "6986a3641f7d2b3a9217f856ab88ea27b7862aa9a287a115e06ee62fd06f1575",
+      "seconds": 8.233227416174486
+    },
+    {
+      "arm": "open",
+      "rep": 0,
+      "velocity": 510002,
+      "bath": 610002,
+      "file": "open-0.npz",
+      "sha": "de7e2e89305956685cf8b318cab4f02a5410e9a0515e0d8d850c5a51c128ed83",
+      "seconds": 8.666919166920707
+    },
+    {
+      "arm": "conditional",
+      "rep": 0,
+      "velocity": 510003,
+      "bath": 610003,
+      "file": "conditional-0.npz",
+      "sha": "344c02c652d38887cd5a136d1497e5e75613f5321c3b4b471299fbd54894440b",
+      "seconds": 8.253315249923617
+    },
+    {
+      "arm": "open",
+      "rep": 1,
+      "velocity": 510004,
+      "bath": 610004,
+      "file": "open-1.npz",
+      "sha": "090f0289b484db5806c1f65bd501540a943bc3327a6b685dd3e2f9f5214d0f6b",
+      "seconds": 8.34584066690877
+    },
+    {
+      "arm": "conditional",
+      "rep": 1,
+      "velocity": 510005,
+      "bath": 610005,
+      "file": "conditional-1.npz",
+      "sha": "ce52bcb0d77fe1c64eee0116a71d43e1b5a5c55f1378d09e9ea33f96f26e0f79",
+      "seconds": 8.187695499975234
+    },
+    {
+      "arm": "direct",
+      "rep": 1,
+      "velocity": 510006,
+      "bath": 610006,
+      "file": "direct-1.npz",
+      "sha": "f3376df11ca93842482ac1588ad1dbab94fca908fdd280bde0ac9e0507055e7a",
+      "seconds": 8.980411916971207
+    },
+    {
+      "arm": "conditional",
+      "rep": 2,
+      "velocity": 510007,
+      "bath": 610007,
+      "file": "conditional-2.npz",
+      "sha": "eb48c5f0489551796364e804d2594ff10143a1bd8d292dc787d690b0e188334d",
+      "seconds": 8.160284540848807
+    },
+    {
+      "arm": "direct",
+      "rep": 2,
+      "velocity": 510008,
+      "bath": 610008,
+      "file": "direct-2.npz",
+      "sha": "c5c2041edc540a25200fb8d6b6328cf702e7971a3b8dd4f561ec15f727034179",
+      "seconds": 8.808457041857764
+    },
+    {
+      "arm": "open",
+      "rep": 2,
+      "velocity": 510009,
+      "bath": 610009,
+      "file": "open-2.npz",
+      "sha": "6d9cce89d886bd39f564833cf89b07ee7288173e6eb8aaf8fc0f56b75f93c04f",
+      "seconds": 9.384782459121197
+    }
+  ],
+  "prepare_s": 0.16897129197604954,
+  "openmm": "8.6.1"
+}

@@ -1,0 +1,20 @@
+{
+  "sources": {
+    "run.py": "ed94320c9f11f23c8f47f53cfa713198f52dfa97c81d6c213618fac0e9391a70",
+    "common.py": "4b31c670e2c976d2513c9e1992e6b2b7710a0ac46d7b402091c161864b7c9871",
+    "generate.py": "20c8c16db22f2f8568c2721060eaf54a65b3e571fa9680d007be31e02de4328d",
+    "gpu.py": "89a8c1346f4272211b97d61a71dd8b367c85179641d3aa1ce69db79bd91af583",
+    "PROTOCOL.md": "ee277da8812115ea740514eba9c37d9fd82eabae0ec5771cda55731a647c5941",
+    "protocol.sha256": "9e72ac25821b98f93530130712939361a379a43d7dee28ede89fd0d1395dd3bc",
+    "../../internal/system_md.py": "28570d02efbedf0edd1fd24abd673a0e3db10982dc99743693006d72f62159e1",
+    "../../internal/data/1kwgA03.pdb": "fc677af6f3cfd97eafe2e8a7395e2054b5c51e380ad6e7a337cca6901e802893",
+    "../../internal/data/1kwgA03.bonds": "87ee1b3a3a0a769a8020d894633abf2abdf52fbf87adc69ad4c8249b2593871f"
+  },
+  "times": {
+    "generate.py": 0.3057964169420302,
+    "gpu.py": 93.86519120912999,
+    "total": 94.1717321658507
+  },
+  "python": "3.11.5 (main, Sep 11 2023, 08:31:25) [Clang 14.0.6 ]",
+  "md_hash": "d04de7e9c6342a7136f650097eda01122cdbf8bf71b1cf1d2c375aa4302004d2"
+}

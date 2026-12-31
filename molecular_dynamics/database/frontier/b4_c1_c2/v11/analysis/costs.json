@@ -1,0 +1,42 @@
+{
+  "direct": {
+    "cold_s": 79.00772066600621,
+    "controller_s": 0.004381290869787335,
+    "shared_analysis_s": 0.3064284569118172,
+    "cumulative_s": [
+      19.85338874766603,
+      39.933807372581214,
+      60.025783830555156,
+      79.36893808073364
+    ],
+    "total_s": 79.36893808073364,
+    "common_cap_s": 79.36893808073364,
+    "blocks_in_cap": 4,
+    "slots_in_cap": 16,
+    "final3_in_cap": 0,
+    "any3_in_cap": 0,
+    "analysis_s": 0.05040766694582999,
+    "dev_training_s": 0.0,
+    "combined_in_cap": 0
+  },
+  "generate": {
+    "cold_s": 82.6530583340209,
+    "controller_s": 0.004381290869787335,
+    "shared_analysis_s": 0.3064284569118172,
+    "cumulative_s": [
+      20.549688374856487,
+      40.798876916989684,
+      63.15544187487103,
+      83.04707612493075
+    ],
+    "total_s": 83.04707612493075,
+    "common_cap_s": 79.36893808073364,
+    "blocks_in_cap": 3,
+    "slots_in_cap": 12,
+    "final3_in_cap": 7,
+    "any3_in_cap": 8,
+    "analysis_s": 0.04855333408340812,
+    "dev_training_s": 0.03465470904484391,
+    "combined_in_cap": 3
+  }
+}

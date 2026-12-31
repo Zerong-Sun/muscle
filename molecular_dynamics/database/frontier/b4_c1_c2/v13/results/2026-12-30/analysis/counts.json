@@ -1,0 +1,20 @@
+{
+  "direct": {
+    "end3": 0,
+    "end10": 0,
+    "first_confirm_fs": 0,
+    "stereo": 0
+  },
+  "open": {
+    "end3": 0,
+    "end10": 0,
+    "first_confirm_fs": 0,
+    "stereo": 0
+  },
+  "conditional": {
+    "end3": 0,
+    "end10": 0,
+    "first_confirm_fs": 3,
+    "stereo": 0
+  }
+}
