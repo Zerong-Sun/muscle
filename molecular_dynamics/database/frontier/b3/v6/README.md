@@ -33,7 +33,7 @@
 - n01 的 shear 有 23 帧进入半径，最近 0.13052 nm，但全部离 A 更近或等距。selective、reach 分别有 16、14 帧进入，也均不满足更靠近 B 的要求。
 - n02、n05 的 shear 最近分别为 0.14976 和 0.14496 nm。三法所有探索帧均在半径外。不能通过增加现有提名的复验次数解决本轮的覆盖缺口。
 
-**后续只改变候选生成方式。** 将五道已评分题登记为开发回归，与 a05 误报对照一起检查。固定每池 64 个、入选数、复验和判据，先比较原始池覆盖与误报。冻结新方法后再由独立评测端决定是否动用备用组。备用样本很少，即使命中也需更多独立来源。
+**后续只改变候选生成方式。** [已公开的 49 题](results/2026-12-31/02-audit/exposed.csv)包括[原 44 题](../../a1/v2/results/2026-12-31/01-p0/a1_exposed.csv)和本次五题，均限开发回归。下轮用本次五题与 a05 误报对照一起检查。固定每池 64 个、入选数、复验和判据，先比较原始池覆盖与误报。冻结新方法后再由独立评测端决定是否动用备用组。备用样本很少，即使命中也需更多独立来源。
 
 <a id="cost"></a>
 ## 各方法的计算费用和拒绝数
@@ -51,7 +51,7 @@
 <a id="reserve"></a>
 ## 如何保留备用组
 
-[reserve.fernet](reserve.fernet) 包含另两题、原件和完整筛选记录。已核验密文可复原到[预先封存摘要](locks.json)，未向搜索器发放起点、未运行、未计分。题号仅在各自题包内唯一。密钥在本机 Git 忽略目录 p0/private/dynamic-b3-reviewer/2026-12-31-v6，未提交。原始结构为公开数据，筛选规则可复现，密封防止意外读到答案。参测端不得重建题包或读取评测端目录。
+[reserve.fernet](reserve.fernet) 包含另两题、原件和完整筛选记录。已核验密文可复原到[预先封存摘要](locks.json)，未向搜索器发放起点、未运行、未计分。题号仅在各自题包内唯一。密钥在本机 Git 忽略目录 p0/private/dynamic-b3-reviewer/2026-12-31-v6，未提交。事前方案要求备用组留在评测端。为便于恢复，库内额外保留加密归档，未提交可读题包。原始结构为公开数据，筛选规则可复现，密封防止意外读到答案。参测端不得重建题包或读取评测端目录。
 
 <a id="replay"></a>
 ## 如何离线重判
@@ -62,8 +62,9 @@
 w=$(mktemp -d)
 export VECLIB_MAXIMUM_THREADS=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
 /usr/bin/python3 -B audit.py "$w/check"
+python -B exposed.py "$w/check/exposed.csv"
 python -B provenance.py "$w/check/overlap.csv"
 for f in "$w/check/"*.csv; do cmp "$f" "results/2026-12-31/02-audit/$(basename "$f")"; done
 ```
 
-[PLAN.md](PLAN.md) · [目录指纹](inputs.txt) · [下载 1](fetch000.csv) · [下载 2](fetch060.csv) · [catalog.py](catalog.py) · [fetch.py](fetch.py) · [panel.py](panel.py) · [trial.py](trial.py) · [audit.py](audit.py) · [provenance.py](provenance.py) · [reserve.py](reserve.py) · [原始结构](exam/sealed/) · [全部预测与结果](results/2026-12-31/01-blind/)
+[PLAN.md](PLAN.md) · [目录指纹](inputs.txt) · [下载 1](fetch000.csv) · [下载 2](fetch060.csv) · [catalog.py](catalog.py) · [fetch.py](fetch.py) · [panel.py](panel.py) · [trial.py](trial.py) · [audit.py](audit.py) · [provenance.py](provenance.py) · [exposed.py](exposed.py) · [reserve.py](reserve.py) · [原始结构](exam/sealed/) · [全部预测与结果](results/2026-12-31/01-blind/)
