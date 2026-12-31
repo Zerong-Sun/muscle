@@ -1,0 +1,3 @@
+run,node,root,source,hit_frames,best_nm,hit_last3,exit_nm,gate,nominated
+p05_31903_direct,9,1,continue,1,0.10722075991065567,0,0.15156642804760354,contacts,0
+p05_31905_direct,26,18,continue,1,0.10865167826035585,0,0.180026363495893,pass,0

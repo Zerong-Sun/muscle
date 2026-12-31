@@ -1,0 +1,17 @@
+{
+  "receipt": "79851fe604bbcbd614f0104a951313a68f0574f27e97550930a915aee529d5e3",
+  "seal": "beaba078839180603ac0b73daf9e378a97b7e910f9ecb914bd3bd5226e695396",
+  "wall_s": 3.2265257500112057,
+  "cpu_s": 2.539746,
+  "code": {
+    "evaluate.py": "e40c1f75a355fb5d72248cc5872a57ee6c9505aefea488810602c8ecf0a357c5",
+    "readback.py": "571cebef5cb19490b888068a75d6885bd1c1be312768765a2ca86d47e0f9b273"
+  },
+  "tables": {
+    "budget.csv": "1c118eab9301a6157db97fef472415bb278cf7f789b2f1b123ba31dc96372064",
+    "discoveries.csv": "6b655cd6d6cd61ae4dd1537e2e3c43f81bed70d875a2b7b5e105a815e6058f49",
+    "reference_gate.csv": "79bcbdd02a4a04bcaeac8fc782ed5a574f49cfc8fa856b0ecc53162adb572221",
+    "summary.csv": "ecb6e63e45edd366cd7d2102cea9965d21d3e366f456e13b3ba4b92230958a88",
+    "validation.csv": "663773ad2d45f57ca0c0b0bf5f63462d57f6aab84296a825d7064da5b19c5a69"
+  }
+}
