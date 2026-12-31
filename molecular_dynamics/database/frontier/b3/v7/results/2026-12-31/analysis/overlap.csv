@@ -1,0 +1,3 @@
+case,pdb,family,accession,tm_count,max_tm,sequence_count,max_identity
+n01,3OP8,2.10.70.10,P02749,88,0.45189224561614716,78,0.2
+n02,1FAQ,3.30.60.20,P04049,89,0.40316902452563286,79,0.1875

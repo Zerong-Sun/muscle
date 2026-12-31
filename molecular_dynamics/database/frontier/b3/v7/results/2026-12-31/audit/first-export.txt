@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "<string>", line 11, in <module>
+  File "frontier.py", line 68, in export
+    table(out, rows)
+  File "search.py", line 29, in table
+    writer = csv.DictWriter(fp, list(rows[0]), lineterminator="\n")
+IndexError: list index out of range

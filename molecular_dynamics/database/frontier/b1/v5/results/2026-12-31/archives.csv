@@ -1,0 +1,12 @@
+record,file,bytes,status,entries,domain_hits,pdb_hits,names,url
+25127131,ensembles_atlas_mdcath.zip,1897296856,206,4565,0,0,,https://zenodo.org/api/records/25127131/files/ensembles_atlas_mdcath.zip/content
+21794848,gkurtay/binnur-v1.0.0.zip,6108737,206,182,0,0,,https://zenodo.org/api/records/21794848/files/gkurtay/binnur-v1.0.0.zip/content
+19890778,mdcath_turns_dynamics_data.zip,381995254,206,13,0,0,,https://zenodo.org/api/records/19890778/files/mdcath_turns_dynamics_data.zip/content
+19890778,turns_mutatns_md.zip,153135257,206,510,0,0,,https://zenodo.org/api/records/19890778/files/turns_mutatns_md.zip/content
+19891630,Shuuuqin/turns_dynamics_md-v0.9.1.zip,22813,206,14,0,0,,https://zenodo.org/api/records/19891630/files/Shuuuqin/turns_dynamics_md-v0.9.1.zip/content
+23858418,MANIFEST_data.tsv,1096950,206,13420,3,6,ab8d88f612188f7ecfe05aed503a2777	262	perdomain	derived/r38/p1n/fold/1kwgA02.json b37ef48476f75e17cc821da97a8eda10	217	perdomain	derived/r38/p1n/fold/1kwgA03.json 3b5550f2960b54484f079ef0258cf4f9	6827	perdomain	derived/r38/p1n/spread/1kwgA02.json,https://zenodo.org/api/records/23858418/files/MANIFEST_data.tsv/content
+23858418,EXCLUDED_public.tsv,282538,206,5758,1,3,-	7930268	raw/mdcath_c/1kwgA02.npz -	39152574	raw/mdcath_p1n/1kwgA02.npz -	9833574	raw/mdcath_p1n/1kwgA03.npz,https://zenodo.org/api/records/23858418/files/EXCLUDED_public.tsv/content
+23858418,prespecification_document_versions.zip,99677,206,4,0,0,,https://zenodo.org/api/records/23858418/files/prespecification_document_versions.zip/content
+24680907,md-nmr-relax-data-code.zip,2503236,206,1123,0,0,,https://zenodo.org/api/records/24680907/files/md-nmr-relax-data-code.zip/content
+23936269,ensembits_cr_zenodo.zip,25517306185,BadZipFile,,,,,https://zenodo.org/api/records/23936269/files/ensembits_cr_zenodo.zip/content
+20100176,krisss0mecom/AlphaDynamics-v0.4.3.zip,2300245,206,146,1,1,krisss0mecom-AlphaDynamics-dd59677/paper/figures/ramachandran_aligned3_4000step_gpu_1kwgA03.png,https://zenodo.org/api/records/20100176/files/krisss0mecom/AlphaDynamics-v0.4.3.zip/content

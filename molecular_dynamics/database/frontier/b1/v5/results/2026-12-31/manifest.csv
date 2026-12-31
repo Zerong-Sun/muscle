@@ -1,0 +1,5 @@
+manifest,checksum,file,bytes,url
+MANIFEST_data.tsv,md5:43b8928268764b36a32fed6aa8048668,derived/r38/p1n/fold/1kwgA03.json,217,https://zenodo.org/api/records/23858418/files/MANIFEST_data.tsv/content
+MANIFEST_data.tsv,md5:43b8928268764b36a32fed6aa8048668,derived/r38/p1n/spread/1kwgA03.json,63577,https://zenodo.org/api/records/23858418/files/MANIFEST_data.tsv/content
+MANIFEST_data.tsv,md5:43b8928268764b36a32fed6aa8048668,derived/r44/p1win/1kwgA03.json,2417,https://zenodo.org/api/records/23858418/files/MANIFEST_data.tsv/content
+EXCLUDED_public.tsv,md5:31bfbf0c5865cb30f45700b64774bd82,raw/mdcath_p1n/1kwgA03.npz,9833574,https://zenodo.org/api/records/23858418/files/EXCLUDED_public.tsv/content

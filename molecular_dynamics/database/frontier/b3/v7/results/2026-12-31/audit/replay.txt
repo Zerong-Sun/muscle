@@ -1,0 +1,6 @@
+compact scored 52c831c17e92b80326deba601649cb0141327811b862aa3fb8fdd855f8d839f1
+shear scored 03f44e9df46f7118e313fcdfe6b169122813390e0869f9c04066c1fc3d74d4b7
+compact verified all scoring and diagnostic CSVs
+shear verified all scoring and diagnostic CSVs
+compact scored ef2b3de073dbf48e218a24b8d7a7b31a92c07a5c713f8a1378a57545fef44c0d
+compact verified all scoring and diagnostic CSVs

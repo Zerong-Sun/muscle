@@ -1,0 +1,6 @@
+case,arm,run,node,root,origin,raw_index,seed,branch,rmsd_from_A_nm,changes,within_run_repeat,xyz_file,trace_row,valid_structure,valid_population,valid_time,valid_force,usage,role,witness_seeds,partners
+n01,direct,n01_31904_direct,2,2,proposal,40,31904,proposal,0.20185327612391119,15,False,predictions/n01_31904_direct_1.npz,2,True,False,False,False,review_only,witness,,
+n02,direct,n02_31901_direct,10,2,proposal,45,31901,continue,0.19143238141895869,8,False,predictions/n02_31901_direct_2.npz,2,True,False,False,False,review_only,probe,0,
+n02,direct,n02_31902_direct,2,2,proposal,53,31902,proposal,0.2018851736639377,11,False,predictions/n02_31902_direct_1.npz,2,True,False,False,False,review_only,probe,0,
+n02,direct,n02_31903_direct,27,19,proposal,26,31903,continue,0.24477016883172598,37,False,predictions/n02_31903_direct_4.npz,3,True,False,False,False,review_only,probe,0,
+n02,hybrid,n02_31902_hybrid,16,16,proposal,42,31902,proposal,0.15397641412923782,13,False,predictions/n02_31902_hybrid_3.npz,0,True,False,False,False,review_only,probe,0,
