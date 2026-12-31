@@ -1,0 +1,19 @@
+{
+  "times": {
+    "pool_s": 8.802896541077644,
+    "prespecified_controls_s": 11.126823290949687,
+    "prespecified_physics_s": 6.381650208961219,
+    "posthoc_s": 11.474403833039105,
+    "report_s": 0.49473716714419425,
+    "sum_s": 38.28051104117185
+  },
+  "program": "97634422a841159262c7f02e972c68e4e80fbac1850c0ee8fe10df8151c816a2",
+  "speed": null,
+  "files": {
+    "cases.csv": "bbc9804dff0918a0d4ea7f4680ef6f9b75ee3c3475b2f75b74b92ad146f2f522",
+    "nodes.csv": "820cfe2c2c6833f554cbdc8533ae2ab8be927eabf94fc933b98c48d7343ce173",
+    "paired.csv": "df4b543483a819d91790e9c225f628178ac097f815d9253b67122060294ee192",
+    "pairs.csv": "37c0454f1552cad7b92b16f4ec29bcdf1308f780a7f3a0df9af4f8d6913d5df0",
+    "summary.csv": "3284c47fbb30f2970c26759b2452128fee9f5e7d6fdb3d8c7e8ea01f8308c2ed"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "inputs": {
+    "chosen-direct/direct.npz": "1fcd182dd04657d1f1940772974dfe60ce1804aa0e0ad5ce706f0c888b953bc9",
+    "extra-direct/direct.npz": "79e66f8f2a8e07af2f3dec3cc314404c96c8ccc95303084617edad307040da99",
+    "chosen-deep/deep.npz": "8fcadbf6d8d7f72f2caf48ee27ad2973cf20551ed1838e49c107577f22b831bd",
+    "extra-deep/deep.npz": "4e8593d9b1bc3693044a48afa997571e82fd628bbef76cd1d0399f94aafbb938"
+  },
+  "model": "fb20161d0b2b4e22e8da8c50b4eaaf2d11904446516d55b62f9dc0e58b8c34f5",
+  "physical_time_authorized": false,
+  "elapsed_s": 0.010981417028233409
+}

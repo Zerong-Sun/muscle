@@ -1,0 +1,137 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="474" viewBox="0 0 920 474" role="img" aria-labelledby="title desc">
+<title id="title">各生成方法的末端势能增量</title>
+<desc id="desc">上图展示四种方法各十六个端点的原始增能。下图显示联合旋转比锁定侧链的配对差，十三个为正。</desc>
+<rect width="100%" height="100%" fill="#F5F6F9"/>
+<g font-family="PingFang SC, Noto Sans CJK SC, sans-serif">
+<text x="25" y="32" text-anchor="start" font-size="20" fill="#242633">未最小化端点相对 A 的势能增量</text>
+<text x="896" y="32" text-anchor="end" font-size="14" fill="#565E72">kJ/mol，横轴为对数刻度</text>
+<path d="M210.0,71 L210.0,249" stroke="#BDC1CD" fill="none"/>
+<text x="210.0" y="61" text-anchor="middle" font-size="12" fill="#565E72">100</text>
+<path d="M331.0,71 L331.0,249" stroke="#BDC1CD" fill="none"/>
+<text x="331.0" y="61" text-anchor="middle" font-size="12" fill="#565E72">1,000</text>
+<path d="M452.0,71 L452.0,249" stroke="#BDC1CD" fill="none"/>
+<text x="452.0" y="61" text-anchor="middle" font-size="12" fill="#565E72">10,000</text>
+<path d="M573.0,71 L573.0,249" stroke="#BDC1CD" fill="none"/>
+<text x="573.0" y="61" text-anchor="middle" font-size="12" fill="#565E72">100,000</text>
+<path d="M694.0,71 L694.0,249" stroke="#BDC1CD" fill="none"/>
+<text x="694.0" y="61" text-anchor="middle" font-size="12" fill="#565E72">1,000,000</text>
+<path d="M815.0,71 L815.0,249" stroke="#BDC1CD" fill="none"/>
+<text x="815.0" y="61" text-anchor="middle" font-size="12" fill="#565E72">10,000,000</text>
+<text x="896" y="61" text-anchor="end" font-size="13" fill="#565E72">中位数</text>
+<text x="25" y="98" text-anchor="start" font-size="15" fill="#242633">联合旋转</text>
+<circle cx="293.44" cy="82.5" r="3.2" fill="#A6473B" opacity="0.68"/>
+<circle cx="310.02" cy="82.5" r="3.2" fill="#A6473B" opacity="0.68"/>
+<circle cx="315.50" cy="82.5" r="3.2" fill="#A6473B" opacity="0.68"/>
+<circle cx="320.41" cy="82.5" r="3.2" fill="#A6473B" opacity="0.68"/>
+<circle cx="296.61" cy="89.5" r="3.2" fill="#A6473B" opacity="0.68"/>
+<circle cx="308.17" cy="89.5" r="3.2" fill="#A6473B" opacity="0.68"/>
+<circle cx="313.67" cy="89.5" r="3.2" fill="#A6473B" opacity="0.68"/>
+<circle cx="319.31" cy="89.5" r="3.2" fill="#A6473B" opacity="0.68"/>
+<circle cx="295.11" cy="96.5" r="3.2" fill="#A6473B" opacity="0.68"/>
+<circle cx="306.59" cy="96.5" r="3.2" fill="#A6473B" opacity="0.68"/>
+<circle cx="314.07" cy="96.5" r="3.2" fill="#A6473B" opacity="0.68"/>
+<circle cx="318.02" cy="96.5" r="3.2" fill="#A6473B" opacity="0.68"/>
+<circle cx="294.84" cy="103.5" r="3.2" fill="#A6473B" opacity="0.68"/>
+<circle cx="307.69" cy="103.5" r="3.2" fill="#A6473B" opacity="0.68"/>
+<circle cx="313.68" cy="103.5" r="3.2" fill="#A6473B" opacity="0.68"/>
+<circle cx="319.46" cy="103.5" r="3.2" fill="#A6473B" opacity="0.68"/>
+<text x="896" y="98" text-anchor="end" font-size="15" fill="#242633">694.9</text>
+<text x="25" y="142" text-anchor="start" font-size="15" fill="#242633">锁定侧链</text>
+<circle cx="293.89" cy="126.5" r="3.2" fill="#565E72" opacity="0.68"/>
+<circle cx="307.44" cy="126.5" r="3.2" fill="#565E72" opacity="0.68"/>
+<circle cx="313.93" cy="126.5" r="3.2" fill="#565E72" opacity="0.68"/>
+<circle cx="318.67" cy="126.5" r="3.2" fill="#565E72" opacity="0.68"/>
+<circle cx="295.09" cy="133.5" r="3.2" fill="#565E72" opacity="0.68"/>
+<circle cx="306.96" cy="133.5" r="3.2" fill="#565E72" opacity="0.68"/>
+<circle cx="313.26" cy="133.5" r="3.2" fill="#565E72" opacity="0.68"/>
+<circle cx="315.92" cy="133.5" r="3.2" fill="#565E72" opacity="0.68"/>
+<circle cx="292.92" cy="140.5" r="3.2" fill="#565E72" opacity="0.68"/>
+<circle cx="307.36" cy="140.5" r="3.2" fill="#565E72" opacity="0.68"/>
+<circle cx="313.19" cy="140.5" r="3.2" fill="#565E72" opacity="0.68"/>
+<circle cx="316.20" cy="140.5" r="3.2" fill="#565E72" opacity="0.68"/>
+<circle cx="294.95" cy="147.5" r="3.2" fill="#565E72" opacity="0.68"/>
+<circle cx="306.75" cy="147.5" r="3.2" fill="#565E72" opacity="0.68"/>
+<circle cx="312.70" cy="147.5" r="3.2" fill="#565E72" opacity="0.68"/>
+<circle cx="316.69" cy="147.5" r="3.2" fill="#565E72" opacity="0.68"/>
+<text x="896" y="142" text-anchor="end" font-size="15" fill="#242633">672.3</text>
+<text x="25" y="186" text-anchor="start" font-size="15" fill="#242633">锁定且去含氢项</text>
+<circle cx="389.77" cy="170.5" r="3.2" fill="#565E72" opacity="0.68"/>
+<circle cx="333.26" cy="170.5" r="3.2" fill="#565E72" opacity="0.68"/>
+<circle cx="342.46" cy="170.5" r="3.2" fill="#565E72" opacity="0.68"/>
+<circle cx="396.86" cy="170.5" r="3.2" fill="#565E72" opacity="0.68"/>
+<circle cx="318.17" cy="177.5" r="3.2" fill="#565E72" opacity="0.68"/>
+<circle cx="331.26" cy="177.5" r="3.2" fill="#565E72" opacity="0.68"/>
+<circle cx="369.78" cy="177.5" r="3.2" fill="#565E72" opacity="0.68"/>
+<circle cx="406.19" cy="177.5" r="3.2" fill="#565E72" opacity="0.68"/>
+<circle cx="317.22" cy="184.5" r="3.2" fill="#565E72" opacity="0.68"/>
+<circle cx="352.11" cy="184.5" r="3.2" fill="#565E72" opacity="0.68"/>
+<circle cx="367.19" cy="184.5" r="3.2" fill="#565E72" opacity="0.68"/>
+<circle cx="359.53" cy="184.5" r="3.2" fill="#565E72" opacity="0.68"/>
+<circle cx="319.25" cy="191.5" r="3.2" fill="#565E72" opacity="0.68"/>
+<circle cx="342.88" cy="191.5" r="3.2" fill="#565E72" opacity="0.68"/>
+<circle cx="361.40" cy="191.5" r="3.2" fill="#565E72" opacity="0.68"/>
+<circle cx="369.17" cy="191.5" r="3.2" fill="#565E72" opacity="0.68"/>
+<text x="896" y="186" text-anchor="end" font-size="15" fill="#242633">1,607.7</text>
+<text x="25" y="230" text-anchor="start" font-size="15" fill="#242633">沿用 V18 损失</text>
+<circle cx="503.87" cy="214.5" r="3.2" fill="#565E72" opacity="0.68"/>
+<circle cx="565.45" cy="214.5" r="3.2" fill="#565E72" opacity="0.68"/>
+<circle cx="552.83" cy="214.5" r="3.2" fill="#565E72" opacity="0.68"/>
+<circle cx="492.58" cy="214.5" r="3.2" fill="#565E72" opacity="0.68"/>
+<circle cx="439.96" cy="221.5" r="3.2" fill="#565E72" opacity="0.68"/>
+<circle cx="679.86" cy="221.5" r="3.2" fill="#565E72" opacity="0.68"/>
+<circle cx="771.99" cy="221.5" r="3.2" fill="#565E72" opacity="0.68"/>
+<circle cx="548.77" cy="221.5" r="3.2" fill="#565E72" opacity="0.68"/>
+<circle cx="469.26" cy="228.5" r="3.2" fill="#565E72" opacity="0.68"/>
+<circle cx="618.47" cy="228.5" r="3.2" fill="#565E72" opacity="0.68"/>
+<circle cx="524.30" cy="228.5" r="3.2" fill="#565E72" opacity="0.68"/>
+<circle cx="508.13" cy="228.5" r="3.2" fill="#565E72" opacity="0.68"/>
+<circle cx="462.92" cy="235.5" r="3.2" fill="#565E72" opacity="0.68"/>
+<circle cx="490.82" cy="235.5" r="3.2" fill="#565E72" opacity="0.68"/>
+<circle cx="533.56" cy="235.5" r="3.2" fill="#565E72" opacity="0.68"/>
+<circle cx="536.43" cy="235.5" r="3.2" fill="#565E72" opacity="0.68"/>
+<text x="896" y="230" text-anchor="end" font-size="15" fill="#242633">43,396.6</text>
+<path d="M24,262 L896,262" stroke="#BDC1CD" fill="none"/>
+<text x="25" y="293" text-anchor="start" font-size="18" fill="#242633">同编号的势能差，联合旋转减去锁定侧链</text>
+<text x="896" y="293" text-anchor="end" font-size="14" fill="#A6473B">13 个升高，3 个降低</text>
+<path d="M75,436 L895,436" stroke="#BDC1CD" fill="none"/>
+<text x="64" y="440" text-anchor="end" font-size="12" fill="#565E72">-10</text>
+<path d="M75,416 L895,416" stroke="#565E72" fill="none"/>
+<text x="64" y="420" text-anchor="end" font-size="12" fill="#565E72">0</text>
+<path d="M75,376 L895,376" stroke="#BDC1CD" fill="none"/>
+<text x="64" y="380" text-anchor="end" font-size="12" fill="#565E72">20</text>
+<path d="M75,336 L895,336" stroke="#BDC1CD" fill="none"/>
+<text x="64" y="340" text-anchor="end" font-size="12" fill="#565E72">40</text>
+<rect x="85" y="416.00" width="20" height="8.55" fill="#565E72"/>
+<text x="95" y="458" text-anchor="middle" font-size="13" fill="#565E72">0</text>
+<rect x="137" y="351.73" width="20" height="64.27" fill="#A6473B"/>
+<text x="147" y="458" text-anchor="middle" font-size="13" fill="#565E72">1</text>
+<rect x="189" y="372.27" width="20" height="43.73" fill="#A6473B"/>
+<text x="199" y="458" text-anchor="middle" font-size="13" fill="#565E72">2</text>
+<rect x="241" y="362.73" width="20" height="53.27" fill="#A6473B"/>
+<text x="251" y="458" text-anchor="middle" font-size="13" fill="#565E72">3</text>
+<rect x="293" y="386.46" width="20" height="29.54" fill="#A6473B"/>
+<text x="303" y="458" text-anchor="middle" font-size="13" fill="#565E72">4</text>
+<rect x="345" y="386.48" width="20" height="29.52" fill="#A6473B"/>
+<text x="355" y="458" text-anchor="middle" font-size="13" fill="#565E72">5</text>
+<rect x="397" y="404.95" width="20" height="11.05" fill="#A6473B"/>
+<text x="407" y="458" text-anchor="middle" font-size="13" fill="#565E72">6</text>
+<rect x="449" y="316.03" width="20" height="99.97" fill="#A6473B"/>
+<text x="459" y="458" text-anchor="middle" font-size="13" fill="#565E72">7</text>
+<rect x="501" y="374.74" width="20" height="41.26" fill="#A6473B"/>
+<text x="511" y="458" text-anchor="middle" font-size="13" fill="#565E72">8</text>
+<rect x="553" y="416.00" width="20" height="18.52" fill="#565E72"/>
+<text x="563" y="458" text-anchor="middle" font-size="13" fill="#565E72">9</text>
+<rect x="605" y="392.08" width="20" height="23.92" fill="#A6473B"/>
+<text x="615" y="458" text-anchor="middle" font-size="13" fill="#565E72">10</text>
+<rect x="657" y="362.97" width="20" height="53.03" fill="#A6473B"/>
+<text x="667" y="458" text-anchor="middle" font-size="13" fill="#565E72">11</text>
+<rect x="709" y="416.00" width="20" height="2.11" fill="#565E72"/>
+<text x="719" y="458" text-anchor="middle" font-size="13" fill="#565E72">12</text>
+<rect x="761" y="393.36" width="20" height="22.64" fill="#A6473B"/>
+<text x="771" y="458" text-anchor="middle" font-size="13" fill="#565E72">13</text>
+<rect x="813" y="389.41" width="20" height="26.59" fill="#A6473B"/>
+<text x="823" y="458" text-anchor="middle" font-size="13" fill="#565E72">14</text>
+<rect x="865" y="333.60" width="20" height="82.40" fill="#A6473B"/>
+<text x="875" y="458" text-anchor="middle" font-size="13" fill="#565E72">15</text>
+<text x="24" y="458" text-anchor="start" font-size="12" fill="#565E72">编号</text>
+</g></svg>

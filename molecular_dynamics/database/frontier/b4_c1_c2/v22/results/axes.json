@@ -1,0 +1,3264 @@
+[
+  {
+    "index": 0,
+    "kind": "backbone",
+    "atoms": [
+      6,
+      8
+    ],
+    "labels": [
+      "6.ALA362.N",
+      "8.ALA362.CA"
+    ],
+    "moving": 788,
+    "limit_rad": 0.42
+  },
+  {
+    "index": 1,
+    "kind": "backbone",
+    "atoms": [
+      8,
+      14
+    ],
+    "labels": [
+      "8.ALA362.CA",
+      "14.ALA362.C"
+    ],
+    "moving": 782,
+    "limit_rad": 0.42
+  },
+  {
+    "index": 2,
+    "kind": "backbone",
+    "atoms": [
+      16,
+      18
+    ],
+    "labels": [
+      "16.ILE363.N",
+      "18.ILE363.CA"
+    ],
+    "moving": 778,
+    "limit_rad": 0.42
+  },
+  {
+    "index": 3,
+    "kind": "backbone",
+    "atoms": [
+      18,
+      33
+    ],
+    "labels": [
+      "18.ILE363.CA",
+      "33.ILE363.C"
+    ],
+    "moving": 763,
+    "limit_rad": 0.42
+  },
+  {
+    "index": 4,
+    "kind": "backbone",
+    "atoms": [
+      35,
+      37
+    ],
+    "labels": [
+      "35.SER364.N",
+      "37.SER364.CA"
+    ],
+    "moving": 759,
+    "limit_rad": 0.42
+  },
+  {
+    "index": 5,
+    "kind": "backbone",
+    "atoms": [
+      37,
+      44
+    ],
+    "labels": [
+      "37.SER364.CA",
+      "44.SER364.C"
+    ],
+    "moving": 752,
+    "limit_rad": 0.42
+  },
+  {
+    "index": 6,
+    "kind": "backbone",
+    "atoms": [
+      46,
+      48
+    ],
+    "labels": [
+      "46.PHE365.N",
+      "48.PHE365.CA"
+    ],
+    "moving": 748,
+    "limit_rad": 0.42
+  },
+  {
+    "index": 7,
+    "kind": "backbone",
+    "atoms": [
+      48,
+      64
+    ],
+    "labels": [
+      "48.PHE365.CA",
+      "64.PHE365.C"
+    ],
+    "moving": 732,
+    "limit_rad": 0.42
+  },
+  {
+    "index": 8,
+    "kind": "backbone",
+    "atoms": [
+      66,
+      68
+    ],
+    "labels": [
+      "66.HSD366.N",
+      "68.HSD366.CA"
+    ],
+    "moving": 728,
+    "limit_rad": 0.42
+  },
+  {
+    "index": 9,
+    "kind": "backbone",
+    "atoms": [
+      68,
+      81
+    ],
+    "labels": [
+      "68.HSD366.CA",
+      "81.HSD366.C"
+    ],
+    "moving": 715,
+    "limit_rad": 0.42
+  },
+  {
+    "index": 10,
+    "kind": "backbone",
+    "atoms": [
+      83,
+      85
+    ],
+    "labels": [
+      "83.SER367.N",
+      "85.SER367.CA"
+    ],
+    "moving": 711,
+    "limit_rad": 0.42
+  },
+  {
+    "index": 11,
+    "kind": "backbone",
+    "atoms": [
+      85,
+      92
+    ],
+    "labels": [
+      "85.SER367.CA",
+      "92.SER367.C"
+    ],
+    "moving": 704,
+    "limit_rad": 0.42
+  },
+  {
+    "index": 12,
+    "kind": "backbone",
+    "atoms": [
+      94,
+      96
+    ],
+    "labels": [
+      "94.GLY368.N",
+      "96.GLY368.CA"
+    ],
+    "moving": 700,
+    "limit_rad": 0.42
+  },
+  {
+    "index": 13,
+    "kind": "backbone",
+    "atoms": [
+      96,
+      99
+    ],
+    "labels": [
+      "96.GLY368.CA",
+      "99.GLY368.C"
+    ],
+    "moving": 697,
+    "limit_rad": 0.42
+  },
+  {
+    "index": 14,
+    "kind": "backbone",
+    "atoms": [
+      101,
+      103
+    ],
+    "labels": [
+      "101.TYR369.N",
+      "103.TYR369.CA"
+    ],
+    "moving": 693,
+    "limit_rad": 0.42
+  },
+  {
+    "index": 15,
+    "kind": "backbone",
+    "atoms": [
+      103,
+      120
+    ],
+    "labels": [
+      "103.TYR369.CA",
+      "120.TYR369.C"
+    ],
+    "moving": 676,
+    "limit_rad": 0.42
+  },
+  {
+    "index": 16,
+    "kind": "backbone",
+    "atoms": [
+      122,
+      124
+    ],
+    "labels": [
+      "122.SER370.N",
+      "124.SER370.CA"
+    ],
+    "moving": 672,
+    "limit_rad": 0.42
+  },
+  {
+    "index": 17,
+    "kind": "backbone",
+    "atoms": [
+      124,
+      131
+    ],
+    "labels": [
+      "124.SER370.CA",
+      "131.SER370.C"
+    ],
+    "moving": 665,
+    "limit_rad": 0.42
+  },
+  {
+    "index": 18,
+    "kind": "backbone",
+    "atoms": [
+      133,
+      135
+    ],
+    "labels": [
+      "133.GLY371.N",
+      "135.GLY371.CA"
+    ],
+    "moving": 661,
+    "limit_rad": 0.42
+  },
+  {
+    "index": 19,
+    "kind": "backbone",
+    "atoms": [
+      135,
+      138
+    ],
+    "labels": [
+      "135.GLY371.CA",
+      "138.GLY371.C"
+    ],
+    "moving": 658,
+    "limit_rad": 0.42
+  },
+  {
+    "index": 20,
+    "kind": "backbone",
+    "atoms": [
+      140,
+      142
+    ],
+    "labels": [
+      "140.LEU372.N",
+      "142.LEU372.CA"
+    ],
+    "moving": 654,
+    "limit_rad": 0.42
+  },
+  {
+    "index": 21,
+    "kind": "backbone",
+    "atoms": [
+      142,
+      157
+    ],
+    "labels": [
+      "142.LEU372.CA",
+      "157.LEU372.C"
+    ],
+    "moving": 639,
+    "limit_rad": 0.42
+  },
+  {
+    "index": 22,
+    "kind": "backbone",
+    "atoms": [
+      159,
+      161
+    ],
+    "labels": [
+      "159.VAL373.N",
+      "161.VAL373.CA"
+    ],
+    "moving": 635,
+    "limit_rad": 0.42
+  },
+  {
+    "index": 23,
+    "kind": "backbone",
+    "atoms": [
+      161,
+      173
+    ],
+    "labels": [
+      "161.VAL373.CA",
+      "173.VAL373.C"
+    ],
+    "moving": 623,
+    "limit_rad": 0.42
+  },
+  {
+    "index": 24,
+    "kind": "backbone",
+    "atoms": [
+      175,
+      177
+    ],
+    "labels": [
+      "175.ALA374.N",
+      "177.ALA374.CA"
+    ],
+    "moving": 619,
+    "limit_rad": 0.42
+  },
+  {
+    "index": 25,
+    "kind": "backbone",
+    "atoms": [
+      177,
+      183
+    ],
+    "labels": [
+      "177.ALA374.CA",
+      "183.ALA374.C"
+    ],
+    "moving": 613,
+    "limit_rad": 0.42
+  },
+  {
+    "index": 26,
+    "kind": "backbone",
+    "atoms": [
+      185,
+      187
+    ],
+    "labels": [
+      "185.THR375.N",
+      "187.THR375.CA"
+    ],
+    "moving": 609,
+    "limit_rad": 0.42
+  },
+  {
+    "index": 27,
+    "kind": "backbone",
+    "atoms": [
+      187,
+      197
+    ],
+    "labels": [
+      "187.THR375.CA",
+      "197.THR375.C"
+    ],
+    "moving": 599,
+    "limit_rad": 0.42
+  },
+  {
+    "index": 28,
+    "kind": "backbone",
+    "atoms": [
+      199,
+      201
+    ],
+    "labels": [
+      "199.VAL376.N",
+      "201.VAL376.CA"
+    ],
+    "moving": 595,
+    "limit_rad": 0.42
+  },
+  {
+    "index": 29,
+    "kind": "backbone",
+    "atoms": [
+      201,
+      213
+    ],
+    "labels": [
+      "201.VAL376.CA",
+      "213.VAL376.C"
+    ],
+    "moving": 583,
+    "limit_rad": 0.42
+  },
+  {
+    "index": 30,
+    "kind": "backbone",
+    "atoms": [
+      215,
+      217
+    ],
+    "labels": [
+      "215.SER377.N",
+      "217.SER377.CA"
+    ],
+    "moving": 579,
+    "limit_rad": 0.42
+  },
+  {
+    "index": 31,
+    "kind": "backbone",
+    "atoms": [
+      217,
+      224
+    ],
+    "labels": [
+      "217.SER377.CA",
+      "224.SER377.C"
+    ],
+    "moving": 572,
+    "limit_rad": 0.42
+  },
+  {
+    "index": 32,
+    "kind": "backbone",
+    "atoms": [
+      226,
+      228
+    ],
+    "labels": [
+      "226.GLY378.N",
+      "228.GLY378.CA"
+    ],
+    "moving": 568,
+    "limit_rad": 0.42
+  },
+  {
+    "index": 33,
+    "kind": "backbone",
+    "atoms": [
+      228,
+      231
+    ],
+    "labels": [
+      "228.GLY378.CA",
+      "231.GLY378.C"
+    ],
+    "moving": 565,
+    "limit_rad": 0.42
+  },
+  {
+    "index": 34,
+    "kind": "backbone",
+    "atoms": [
+      233,
+      235
+    ],
+    "labels": [
+      "233.SER379.N",
+      "235.SER379.CA"
+    ],
+    "moving": 561,
+    "limit_rad": 0.42
+  },
+  {
+    "index": 35,
+    "kind": "backbone",
+    "atoms": [
+      235,
+      242
+    ],
+    "labels": [
+      "235.SER379.CA",
+      "242.SER379.C"
+    ],
+    "moving": 554,
+    "limit_rad": 0.42
+  },
+  {
+    "index": 36,
+    "kind": "backbone",
+    "atoms": [
+      244,
+      246
+    ],
+    "labels": [
+      "244.GLN380.N",
+      "246.GLN380.CA"
+    ],
+    "moving": 550,
+    "limit_rad": 0.42
+  },
+  {
+    "index": 37,
+    "kind": "backbone",
+    "atoms": [
+      246,
+      259
+    ],
+    "labels": [
+      "246.GLN380.CA",
+      "259.GLN380.C"
+    ],
+    "moving": 537,
+    "limit_rad": 0.42
+  },
+  {
+    "index": 38,
+    "kind": "backbone",
+    "atoms": [
+      261,
+      263
+    ],
+    "labels": [
+      "261.GLN381.N",
+      "263.GLN381.CA"
+    ],
+    "moving": 533,
+    "limit_rad": 0.42
+  },
+  {
+    "index": 39,
+    "kind": "backbone",
+    "atoms": [
+      263,
+      276
+    ],
+    "labels": [
+      "263.GLN381.CA",
+      "276.GLN381.C"
+    ],
+    "moving": 520,
+    "limit_rad": 0.42
+  },
+  {
+    "index": 40,
+    "kind": "backbone",
+    "atoms": [
+      278,
+      280
+    ],
+    "labels": [
+      "278.THR382.N",
+      "280.THR382.CA"
+    ],
+    "moving": 516,
+    "limit_rad": 0.42
+  },
+  {
+    "index": 41,
+    "kind": "backbone",
+    "atoms": [
+      280,
+      290
+    ],
+    "labels": [
+      "280.THR382.CA",
+      "290.THR382.C"
+    ],
+    "moving": 506,
+    "limit_rad": 0.42
+  },
+  {
+    "index": 42,
+    "kind": "backbone",
+    "atoms": [
+      292,
+      294
+    ],
+    "labels": [
+      "292.LEU383.N",
+      "294.LEU383.CA"
+    ],
+    "moving": 502,
+    "limit_rad": 0.42
+  },
+  {
+    "index": 43,
+    "kind": "backbone",
+    "atoms": [
+      294,
+      309
+    ],
+    "labels": [
+      "294.LEU383.CA",
+      "309.LEU383.C"
+    ],
+    "moving": 487,
+    "limit_rad": 0.42
+  },
+  {
+    "index": 44,
+    "kind": "backbone",
+    "atoms": [
+      311,
+      313
+    ],
+    "labels": [
+      "311.VAL384.N",
+      "313.VAL384.CA"
+    ],
+    "moving": 483,
+    "limit_rad": 0.42
+  },
+  {
+    "index": 45,
+    "kind": "backbone",
+    "atoms": [
+      313,
+      325
+    ],
+    "labels": [
+      "313.VAL384.CA",
+      "325.VAL384.C"
+    ],
+    "moving": 471,
+    "limit_rad": 0.42
+  },
+  {
+    "index": 46,
+    "kind": "backbone",
+    "atoms": [
+      327,
+      329
+    ],
+    "labels": [
+      "327.VAL385.N",
+      "329.VAL385.CA"
+    ],
+    "moving": 467,
+    "limit_rad": 0.42
+  },
+  {
+    "index": 47,
+    "kind": "backbone",
+    "atoms": [
+      329,
+      341
+    ],
+    "labels": [
+      "329.VAL385.CA",
+      "341.VAL385.C"
+    ],
+    "moving": 455,
+    "limit_rad": 0.42
+  },
+  {
+    "index": 48,
+    "kind": "backbone",
+    "atoms": [
+      343,
+      345
+    ],
+    "labels": [
+      "343.ALA386.N",
+      "345.ALA386.CA"
+    ],
+    "moving": 451,
+    "limit_rad": 0.42
+  },
+  {
+    "index": 49,
+    "kind": "backbone",
+    "atoms": [
+      345,
+      351
+    ],
+    "labels": [
+      "345.ALA386.CA",
+      "351.ALA386.C"
+    ],
+    "moving": 445,
+    "limit_rad": 0.42
+  },
+  {
+    "index": 50,
+    "kind": "backbone",
+    "atoms": [
+      353,
+      355
+    ],
+    "labels": [
+      "353.LEU387.N",
+      "355.LEU387.CA"
+    ],
+    "moving": 441,
+    "limit_rad": 0.42
+  },
+  {
+    "index": 51,
+    "kind": "backbone",
+    "atoms": [
+      355,
+      370
+    ],
+    "labels": [
+      "355.LEU387.CA",
+      "370.LEU387.C"
+    ],
+    "moving": 426,
+    "limit_rad": 0.42
+  },
+  {
+    "index": 52,
+    "kind": "backbone",
+    "atoms": [
+      372,
+      374
+    ],
+    "labels": [
+      "372.ASN388.N",
+      "374.ASN388.CA"
+    ],
+    "moving": 422,
+    "limit_rad": 0.42
+  },
+  {
+    "index": 53,
+    "kind": "backbone",
+    "atoms": [
+      374,
+      384
+    ],
+    "labels": [
+      "374.ASN388.CA",
+      "384.ASN388.C"
+    ],
+    "moving": 412,
+    "limit_rad": 0.42
+  },
+  {
+    "index": 54,
+    "kind": "backbone",
+    "atoms": [
+      386,
+      388
+    ],
+    "labels": [
+      "386.SER389.N",
+      "388.SER389.CA"
+    ],
+    "moving": 408,
+    "limit_rad": 0.42
+  },
+  {
+    "index": 55,
+    "kind": "backbone",
+    "atoms": [
+      388,
+      395
+    ],
+    "labels": [
+      "388.SER389.CA",
+      "395.SER389.C"
+    ],
+    "moving": 401,
+    "limit_rad": 0.42
+  },
+  {
+    "index": 56,
+    "kind": "backbone",
+    "atoms": [
+      397,
+      399
+    ],
+    "labels": [
+      "397.ASP390.N",
+      "399.ASP390.CA"
+    ],
+    "moving": 397,
+    "limit_rad": 0.42
+  },
+  {
+    "index": 57,
+    "kind": "backbone",
+    "atoms": [
+      399,
+      407
+    ],
+    "labels": [
+      "399.ASP390.CA",
+      "407.ASP390.C"
+    ],
+    "moving": 389,
+    "limit_rad": 0.42
+  },
+  {
+    "index": 58,
+    "kind": "backbone",
+    "atoms": [
+      409,
+      411
+    ],
+    "labels": [
+      "409.LEU391.N",
+      "411.LEU391.CA"
+    ],
+    "moving": 385,
+    "limit_rad": 0.42
+  },
+  {
+    "index": 59,
+    "kind": "backbone",
+    "atoms": [
+      411,
+      426
+    ],
+    "labels": [
+      "411.LEU391.CA",
+      "426.LEU391.C"
+    ],
+    "moving": 370,
+    "limit_rad": 0.42
+  },
+  {
+    "index": 60,
+    "kind": "backbone",
+    "atoms": [
+      428,
+      430
+    ],
+    "labels": [
+      "428.GLY392.N",
+      "430.GLY392.CA"
+    ],
+    "moving": 366,
+    "limit_rad": 0.42
+  },
+  {
+    "index": 61,
+    "kind": "backbone",
+    "atoms": [
+      430,
+      433
+    ],
+    "labels": [
+      "430.GLY392.CA",
+      "433.GLY392.C"
+    ],
+    "moving": 363,
+    "limit_rad": 0.42
+  },
+  {
+    "index": 62,
+    "kind": "backbone",
+    "atoms": [
+      435,
+      437
+    ],
+    "labels": [
+      "435.ASN393.N",
+      "437.ASN393.CA"
+    ],
+    "moving": 359,
+    "limit_rad": 0.42
+  },
+  {
+    "index": 63,
+    "kind": "backbone",
+    "atoms": [
+      437,
+      447
+    ],
+    "labels": [
+      "437.ASN393.CA",
+      "447.ASN393.C"
+    ],
+    "moving": 349,
+    "limit_rad": 0.42
+  },
+  {
+    "index": 64,
+    "kind": "backbone",
+    "atoms": [
+      453,
+      461
+    ],
+    "labels": [
+      "453.PRO394.CA",
+      "461.PRO394.C"
+    ],
+    "moving": 335,
+    "limit_rad": 0.42
+  },
+  {
+    "index": 65,
+    "kind": "backbone",
+    "atoms": [
+      463,
+      465
+    ],
+    "labels": [
+      "463.GLY395.N",
+      "465.GLY395.CA"
+    ],
+    "moving": 331,
+    "limit_rad": 0.42
+  },
+  {
+    "index": 66,
+    "kind": "backbone",
+    "atoms": [
+      465,
+      468
+    ],
+    "labels": [
+      "465.GLY395.CA",
+      "468.GLY395.C"
+    ],
+    "moving": 328,
+    "limit_rad": 0.42
+  },
+  {
+    "index": 67,
+    "kind": "backbone",
+    "atoms": [
+      470,
+      472
+    ],
+    "labels": [
+      "470.GLN396.N",
+      "472.GLN396.CA"
+    ],
+    "moving": 324,
+    "limit_rad": 0.42
+  },
+  {
+    "index": 68,
+    "kind": "backbone",
+    "atoms": [
+      472,
+      485
+    ],
+    "labels": [
+      "472.GLN396.CA",
+      "485.GLN396.C"
+    ],
+    "moving": 311,
+    "limit_rad": 0.42
+  },
+  {
+    "index": 69,
+    "kind": "backbone",
+    "atoms": [
+      487,
+      489
+    ],
+    "labels": [
+      "487.VAL397.N",
+      "489.VAL397.CA"
+    ],
+    "moving": 307,
+    "limit_rad": 0.42
+  },
+  {
+    "index": 70,
+    "kind": "backbone",
+    "atoms": [
+      489,
+      501
+    ],
+    "labels": [
+      "489.VAL397.CA",
+      "501.VAL397.C"
+    ],
+    "moving": 295,
+    "limit_rad": 0.42
+  },
+  {
+    "index": 71,
+    "kind": "backbone",
+    "atoms": [
+      503,
+      505
+    ],
+    "labels": [
+      "503.ALA398.N",
+      "505.ALA398.CA"
+    ],
+    "moving": 291,
+    "limit_rad": 0.42
+  },
+  {
+    "index": 72,
+    "kind": "backbone",
+    "atoms": [
+      505,
+      511
+    ],
+    "labels": [
+      "505.ALA398.CA",
+      "511.ALA398.C"
+    ],
+    "moving": 285,
+    "limit_rad": 0.42
+  },
+  {
+    "index": 73,
+    "kind": "backbone",
+    "atoms": [
+      513,
+      515
+    ],
+    "labels": [
+      "513.SER399.N",
+      "515.SER399.CA"
+    ],
+    "moving": 281,
+    "limit_rad": 0.42
+  },
+  {
+    "index": 74,
+    "kind": "backbone",
+    "atoms": [
+      515,
+      522
+    ],
+    "labels": [
+      "515.SER399.CA",
+      "522.SER399.C"
+    ],
+    "moving": 274,
+    "limit_rad": 0.42
+  },
+  {
+    "index": 75,
+    "kind": "backbone",
+    "atoms": [
+      524,
+      526
+    ],
+    "labels": [
+      "524.GLY400.N",
+      "526.GLY400.CA"
+    ],
+    "moving": 270,
+    "limit_rad": 0.42
+  },
+  {
+    "index": 76,
+    "kind": "backbone",
+    "atoms": [
+      526,
+      529
+    ],
+    "labels": [
+      "526.GLY400.CA",
+      "529.GLY400.C"
+    ],
+    "moving": 267,
+    "limit_rad": 0.42
+  },
+  {
+    "index": 77,
+    "kind": "backbone",
+    "atoms": [
+      531,
+      533
+    ],
+    "labels": [
+      "531.SER401.N",
+      "533.SER401.CA"
+    ],
+    "moving": 263,
+    "limit_rad": 0.42
+  },
+  {
+    "index": 78,
+    "kind": "backbone",
+    "atoms": [
+      533,
+      540
+    ],
+    "labels": [
+      "533.SER401.CA",
+      "540.SER401.C"
+    ],
+    "moving": 256,
+    "limit_rad": 0.42
+  },
+  {
+    "index": 79,
+    "kind": "backbone",
+    "atoms": [
+      542,
+      544
+    ],
+    "labels": [
+      "542.PHE402.N",
+      "544.PHE402.CA"
+    ],
+    "moving": 252,
+    "limit_rad": 0.42
+  },
+  {
+    "index": 80,
+    "kind": "backbone",
+    "atoms": [
+      544,
+      560
+    ],
+    "labels": [
+      "544.PHE402.CA",
+      "560.PHE402.C"
+    ],
+    "moving": 236,
+    "limit_rad": 0.42
+  },
+  {
+    "index": 81,
+    "kind": "backbone",
+    "atoms": [
+      562,
+      564
+    ],
+    "labels": [
+      "562.SER403.N",
+      "564.SER403.CA"
+    ],
+    "moving": 232,
+    "limit_rad": 0.42
+  },
+  {
+    "index": 82,
+    "kind": "backbone",
+    "atoms": [
+      564,
+      571
+    ],
+    "labels": [
+      "564.SER403.CA",
+      "571.SER403.C"
+    ],
+    "moving": 225,
+    "limit_rad": 0.42
+  },
+  {
+    "index": 83,
+    "kind": "backbone",
+    "atoms": [
+      573,
+      575
+    ],
+    "labels": [
+      "573.GLU404.N",
+      "575.GLU404.CA"
+    ],
+    "moving": 221,
+    "limit_rad": 0.42
+  },
+  {
+    "index": 84,
+    "kind": "backbone",
+    "atoms": [
+      575,
+      586
+    ],
+    "labels": [
+      "575.GLU404.CA",
+      "586.GLU404.C"
+    ],
+    "moving": 210,
+    "limit_rad": 0.42
+  },
+  {
+    "index": 85,
+    "kind": "backbone",
+    "atoms": [
+      588,
+      590
+    ],
+    "labels": [
+      "588.ALA405.N",
+      "590.ALA405.CA"
+    ],
+    "moving": 206,
+    "limit_rad": 0.42
+  },
+  {
+    "index": 86,
+    "kind": "backbone",
+    "atoms": [
+      590,
+      596
+    ],
+    "labels": [
+      "590.ALA405.CA",
+      "596.ALA405.C"
+    ],
+    "moving": 200,
+    "limit_rad": 0.42
+  },
+  {
+    "index": 87,
+    "kind": "backbone",
+    "atoms": [
+      598,
+      600
+    ],
+    "labels": [
+      "598.VAL406.N",
+      "600.VAL406.CA"
+    ],
+    "moving": 196,
+    "limit_rad": 0.42
+  },
+  {
+    "index": 88,
+    "kind": "backbone",
+    "atoms": [
+      600,
+      612
+    ],
+    "labels": [
+      "600.VAL406.CA",
+      "612.VAL406.C"
+    ],
+    "moving": 184,
+    "limit_rad": 0.42
+  },
+  {
+    "index": 89,
+    "kind": "backbone",
+    "atoms": [
+      614,
+      616
+    ],
+    "labels": [
+      "614.ASN407.N",
+      "616.ASN407.CA"
+    ],
+    "moving": 180,
+    "limit_rad": 0.42
+  },
+  {
+    "index": 90,
+    "kind": "backbone",
+    "atoms": [
+      616,
+      626
+    ],
+    "labels": [
+      "616.ASN407.CA",
+      "626.ASN407.C"
+    ],
+    "moving": 170,
+    "limit_rad": 0.42
+  },
+  {
+    "index": 91,
+    "kind": "backbone",
+    "atoms": [
+      628,
+      630
+    ],
+    "labels": [
+      "628.ALA408.N",
+      "630.ALA408.CA"
+    ],
+    "moving": 166,
+    "limit_rad": 0.42
+  },
+  {
+    "index": 92,
+    "kind": "backbone",
+    "atoms": [
+      630,
+      636
+    ],
+    "labels": [
+      "630.ALA408.CA",
+      "636.ALA408.C"
+    ],
+    "moving": 160,
+    "limit_rad": 0.42
+  },
+  {
+    "index": 93,
+    "kind": "backbone",
+    "atoms": [
+      638,
+      640
+    ],
+    "labels": [
+      "638.SER409.N",
+      "640.SER409.CA"
+    ],
+    "moving": 156,
+    "limit_rad": 0.42
+  },
+  {
+    "index": 94,
+    "kind": "backbone",
+    "atoms": [
+      640,
+      647
+    ],
+    "labels": [
+      "640.SER409.CA",
+      "647.SER409.C"
+    ],
+    "moving": 149,
+    "limit_rad": 0.42
+  },
+  {
+    "index": 95,
+    "kind": "backbone",
+    "atoms": [
+      649,
+      651
+    ],
+    "labels": [
+      "649.ASN410.N",
+      "651.ASN410.CA"
+    ],
+    "moving": 145,
+    "limit_rad": 0.42
+  },
+  {
+    "index": 96,
+    "kind": "backbone",
+    "atoms": [
+      651,
+      661
+    ],
+    "labels": [
+      "651.ASN410.CA",
+      "661.ASN410.C"
+    ],
+    "moving": 135,
+    "limit_rad": 0.42
+  },
+  {
+    "index": 97,
+    "kind": "backbone",
+    "atoms": [
+      663,
+      665
+    ],
+    "labels": [
+      "663.GLY411.N",
+      "665.GLY411.CA"
+    ],
+    "moving": 131,
+    "limit_rad": 0.42
+  },
+  {
+    "index": 98,
+    "kind": "backbone",
+    "atoms": [
+      665,
+      668
+    ],
+    "labels": [
+      "665.GLY411.CA",
+      "668.GLY411.C"
+    ],
+    "moving": 128,
+    "limit_rad": 0.42
+  },
+  {
+    "index": 99,
+    "kind": "backbone",
+    "atoms": [
+      670,
+      672
+    ],
+    "labels": [
+      "670.GLN412.N",
+      "672.GLN412.CA"
+    ],
+    "moving": 124,
+    "limit_rad": 0.42
+  },
+  {
+    "index": 100,
+    "kind": "backbone",
+    "atoms": [
+      672,
+      685
+    ],
+    "labels": [
+      "672.GLN412.CA",
+      "685.GLN412.C"
+    ],
+    "moving": 111,
+    "limit_rad": 0.42
+  },
+  {
+    "index": 101,
+    "kind": "backbone",
+    "atoms": [
+      687,
+      689
+    ],
+    "labels": [
+      "687.VAL413.N",
+      "689.VAL413.CA"
+    ],
+    "moving": 107,
+    "limit_rad": 0.42
+  },
+  {
+    "index": 102,
+    "kind": "backbone",
+    "atoms": [
+      689,
+      701
+    ],
+    "labels": [
+      "689.VAL413.CA",
+      "701.VAL413.C"
+    ],
+    "moving": 95,
+    "limit_rad": 0.42
+  },
+  {
+    "index": 103,
+    "kind": "backbone",
+    "atoms": [
+      703,
+      705
+    ],
+    "labels": [
+      "703.ARG414.N",
+      "705.ARG414.CA"
+    ],
+    "moving": 91,
+    "limit_rad": 0.42
+  },
+  {
+    "index": 104,
+    "kind": "backbone",
+    "atoms": [
+      705,
+      725
+    ],
+    "labels": [
+      "705.ARG414.CA",
+      "725.ARG414.C"
+    ],
+    "moving": 71,
+    "limit_rad": 0.42
+  },
+  {
+    "index": 105,
+    "kind": "backbone",
+    "atoms": [
+      727,
+      729
+    ],
+    "labels": [
+      "727.VAL415.N",
+      "729.VAL415.CA"
+    ],
+    "moving": 67,
+    "limit_rad": 0.42
+  },
+  {
+    "index": 106,
+    "kind": "backbone",
+    "atoms": [
+      729,
+      741
+    ],
+    "labels": [
+      "729.VAL415.CA",
+      "741.VAL415.C"
+    ],
+    "moving": 55,
+    "limit_rad": 0.42
+  },
+  {
+    "index": 107,
+    "kind": "backbone",
+    "atoms": [
+      743,
+      745
+    ],
+    "labels": [
+      "743.TRP416.N",
+      "745.TRP416.CA"
+    ],
+    "moving": 51,
+    "limit_rad": 0.42
+  },
+  {
+    "index": 108,
+    "kind": "backbone",
+    "atoms": [
+      745,
+      765
+    ],
+    "labels": [
+      "745.TRP416.CA",
+      "765.TRP416.C"
+    ],
+    "moving": 31,
+    "limit_rad": 0.42
+  },
+  {
+    "index": 109,
+    "kind": "backbone",
+    "atoms": [
+      767,
+      769
+    ],
+    "labels": [
+      "767.ARG417.N",
+      "769.ARG417.CA"
+    ],
+    "moving": 27,
+    "limit_rad": 0.42
+  },
+  {
+    "index": 110,
+    "kind": "backbone",
+    "atoms": [
+      769,
+      789
+    ],
+    "labels": [
+      "769.ARG417.CA",
+      "789.ARG417.C"
+    ],
+    "moving": 7,
+    "limit_rad": 0.42
+  },
+  {
+    "index": 111,
+    "kind": "terminal",
+    "atoms": [
+      4,
+      0
+    ],
+    "labels": [
+      "4.ALA362.CY",
+      "0.ALA362.CAY"
+    ],
+    "moving": 3,
+    "limit_rad": 1.0
+  },
+  {
+    "index": 112,
+    "kind": "terminal",
+    "atoms": [
+      8,
+      10
+    ],
+    "labels": [
+      "8.ALA362.CA",
+      "10.ALA362.CB"
+    ],
+    "moving": 3,
+    "limit_rad": 1.0
+  },
+  {
+    "index": 113,
+    "kind": "chi",
+    "atoms": [
+      18,
+      20
+    ],
+    "labels": [
+      "18.ILE363.CA",
+      "20.ILE363.CB"
+    ],
+    "moving": 12,
+    "limit_rad": 1.2
+  },
+  {
+    "index": 114,
+    "kind": "terminal",
+    "atoms": [
+      20,
+      22
+    ],
+    "labels": [
+      "20.ILE363.CB",
+      "22.ILE363.CG2"
+    ],
+    "moving": 3,
+    "limit_rad": 1.0
+  },
+  {
+    "index": 115,
+    "kind": "chi",
+    "atoms": [
+      20,
+      26
+    ],
+    "labels": [
+      "20.ILE363.CB",
+      "26.ILE363.CG1"
+    ],
+    "moving": 6,
+    "limit_rad": 1.2
+  },
+  {
+    "index": 116,
+    "kind": "terminal",
+    "atoms": [
+      26,
+      29
+    ],
+    "labels": [
+      "26.ILE363.CG1",
+      "29.ILE363.CD"
+    ],
+    "moving": 3,
+    "limit_rad": 1.0
+  },
+  {
+    "index": 117,
+    "kind": "chi",
+    "atoms": [
+      37,
+      39
+    ],
+    "labels": [
+      "37.SER364.CA",
+      "39.SER364.CB"
+    ],
+    "moving": 4,
+    "limit_rad": 1.2
+  },
+  {
+    "index": 118,
+    "kind": "terminal",
+    "atoms": [
+      39,
+      42
+    ],
+    "labels": [
+      "39.SER364.CB",
+      "42.SER364.OG"
+    ],
+    "moving": 1,
+    "limit_rad": 1.0
+  },
+  {
+    "index": 119,
+    "kind": "chi",
+    "atoms": [
+      48,
+      50
+    ],
+    "labels": [
+      "48.PHE365.CA",
+      "50.PHE365.CB"
+    ],
+    "moving": 13,
+    "limit_rad": 1.2
+  },
+  {
+    "index": 120,
+    "kind": "chi",
+    "atoms": [
+      50,
+      53
+    ],
+    "labels": [
+      "50.PHE365.CB",
+      "53.PHE365.CG"
+    ],
+    "moving": 10,
+    "limit_rad": 1.2
+  },
+  {
+    "index": 121,
+    "kind": "chi",
+    "atoms": [
+      68,
+      70
+    ],
+    "labels": [
+      "68.HSD366.CA",
+      "70.HSD366.CB"
+    ],
+    "moving": 10,
+    "limit_rad": 1.2
+  },
+  {
+    "index": 122,
+    "kind": "chi",
+    "atoms": [
+      70,
+      75
+    ],
+    "labels": [
+      "70.HSD366.CB",
+      "75.HSD366.CG"
+    ],
+    "moving": 7,
+    "limit_rad": 1.2
+  },
+  {
+    "index": 123,
+    "kind": "chi",
+    "atoms": [
+      85,
+      87
+    ],
+    "labels": [
+      "85.SER367.CA",
+      "87.SER367.CB"
+    ],
+    "moving": 4,
+    "limit_rad": 1.2
+  },
+  {
+    "index": 124,
+    "kind": "terminal",
+    "atoms": [
+      87,
+      90
+    ],
+    "labels": [
+      "87.SER367.CB",
+      "90.SER367.OG"
+    ],
+    "moving": 1,
+    "limit_rad": 1.0
+  },
+  {
+    "index": 125,
+    "kind": "chi",
+    "atoms": [
+      103,
+      105
+    ],
+    "labels": [
+      "103.TYR369.CA",
+      "105.TYR369.CB"
+    ],
+    "moving": 14,
+    "limit_rad": 1.2
+  },
+  {
+    "index": 126,
+    "kind": "chi",
+    "atoms": [
+      105,
+      108
+    ],
+    "labels": [
+      "105.TYR369.CB",
+      "108.TYR369.CG"
+    ],
+    "moving": 11,
+    "limit_rad": 1.2
+  },
+  {
+    "index": 127,
+    "kind": "terminal",
+    "atoms": [
+      113,
+      114
+    ],
+    "labels": [
+      "113.TYR369.CZ",
+      "114.TYR369.OH"
+    ],
+    "moving": 1,
+    "limit_rad": 1.0
+  },
+  {
+    "index": 128,
+    "kind": "chi",
+    "atoms": [
+      124,
+      126
+    ],
+    "labels": [
+      "124.SER370.CA",
+      "126.SER370.CB"
+    ],
+    "moving": 4,
+    "limit_rad": 1.2
+  },
+  {
+    "index": 129,
+    "kind": "terminal",
+    "atoms": [
+      126,
+      129
+    ],
+    "labels": [
+      "126.SER370.CB",
+      "129.SER370.OG"
+    ],
+    "moving": 1,
+    "limit_rad": 1.0
+  },
+  {
+    "index": 130,
+    "kind": "chi",
+    "atoms": [
+      142,
+      144
+    ],
+    "labels": [
+      "142.LEU372.CA",
+      "144.LEU372.CB"
+    ],
+    "moving": 12,
+    "limit_rad": 1.2
+  },
+  {
+    "index": 131,
+    "kind": "chi",
+    "atoms": [
+      144,
+      147
+    ],
+    "labels": [
+      "144.LEU372.CB",
+      "147.LEU372.CG"
+    ],
+    "moving": 9,
+    "limit_rad": 1.2
+  },
+  {
+    "index": 132,
+    "kind": "terminal",
+    "atoms": [
+      147,
+      149
+    ],
+    "labels": [
+      "147.LEU372.CG",
+      "149.LEU372.CD1"
+    ],
+    "moving": 3,
+    "limit_rad": 1.0
+  },
+  {
+    "index": 133,
+    "kind": "terminal",
+    "atoms": [
+      147,
+      153
+    ],
+    "labels": [
+      "147.LEU372.CG",
+      "153.LEU372.CD2"
+    ],
+    "moving": 3,
+    "limit_rad": 1.0
+  },
+  {
+    "index": 134,
+    "kind": "chi",
+    "atoms": [
+      161,
+      163
+    ],
+    "labels": [
+      "161.VAL373.CA",
+      "163.VAL373.CB"
+    ],
+    "moving": 9,
+    "limit_rad": 1.2
+  },
+  {
+    "index": 135,
+    "kind": "terminal",
+    "atoms": [
+      163,
+      165
+    ],
+    "labels": [
+      "163.VAL373.CB",
+      "165.VAL373.CG1"
+    ],
+    "moving": 3,
+    "limit_rad": 1.0
+  },
+  {
+    "index": 136,
+    "kind": "terminal",
+    "atoms": [
+      163,
+      169
+    ],
+    "labels": [
+      "163.VAL373.CB",
+      "169.VAL373.CG2"
+    ],
+    "moving": 3,
+    "limit_rad": 1.0
+  },
+  {
+    "index": 137,
+    "kind": "terminal",
+    "atoms": [
+      177,
+      179
+    ],
+    "labels": [
+      "177.ALA374.CA",
+      "179.ALA374.CB"
+    ],
+    "moving": 3,
+    "limit_rad": 1.0
+  },
+  {
+    "index": 138,
+    "kind": "chi",
+    "atoms": [
+      187,
+      189
+    ],
+    "labels": [
+      "187.THR375.CA",
+      "189.THR375.CB"
+    ],
+    "moving": 7,
+    "limit_rad": 1.2
+  },
+  {
+    "index": 139,
+    "kind": "terminal",
+    "atoms": [
+      189,
+      191
+    ],
+    "labels": [
+      "189.THR375.CB",
+      "191.THR375.OG1"
+    ],
+    "moving": 1,
+    "limit_rad": 1.0
+  },
+  {
+    "index": 140,
+    "kind": "terminal",
+    "atoms": [
+      189,
+      193
+    ],
+    "labels": [
+      "189.THR375.CB",
+      "193.THR375.CG2"
+    ],
+    "moving": 3,
+    "limit_rad": 1.0
+  },
+  {
+    "index": 141,
+    "kind": "chi",
+    "atoms": [
+      201,
+      203
+    ],
+    "labels": [
+      "201.VAL376.CA",
+      "203.VAL376.CB"
+    ],
+    "moving": 9,
+    "limit_rad": 1.2
+  },
+  {
+    "index": 142,
+    "kind": "terminal",
+    "atoms": [
+      203,
+      205
+    ],
+    "labels": [
+      "203.VAL376.CB",
+      "205.VAL376.CG1"
+    ],
+    "moving": 3,
+    "limit_rad": 1.0
+  },
+  {
+    "index": 143,
+    "kind": "terminal",
+    "atoms": [
+      203,
+      209
+    ],
+    "labels": [
+      "203.VAL376.CB",
+      "209.VAL376.CG2"
+    ],
+    "moving": 3,
+    "limit_rad": 1.0
+  },
+  {
+    "index": 144,
+    "kind": "chi",
+    "atoms": [
+      217,
+      219
+    ],
+    "labels": [
+      "217.SER377.CA",
+      "219.SER377.CB"
+    ],
+    "moving": 4,
+    "limit_rad": 1.2
+  },
+  {
+    "index": 145,
+    "kind": "terminal",
+    "atoms": [
+      219,
+      222
+    ],
+    "labels": [
+      "219.SER377.CB",
+      "222.SER377.OG"
+    ],
+    "moving": 1,
+    "limit_rad": 1.0
+  },
+  {
+    "index": 146,
+    "kind": "chi",
+    "atoms": [
+      235,
+      237
+    ],
+    "labels": [
+      "235.SER379.CA",
+      "237.SER379.CB"
+    ],
+    "moving": 4,
+    "limit_rad": 1.2
+  },
+  {
+    "index": 147,
+    "kind": "terminal",
+    "atoms": [
+      237,
+      240
+    ],
+    "labels": [
+      "237.SER379.CB",
+      "240.SER379.OG"
+    ],
+    "moving": 1,
+    "limit_rad": 1.0
+  },
+  {
+    "index": 148,
+    "kind": "chi",
+    "atoms": [
+      246,
+      248
+    ],
+    "labels": [
+      "246.GLN380.CA",
+      "248.GLN380.CB"
+    ],
+    "moving": 10,
+    "limit_rad": 1.2
+  },
+  {
+    "index": 149,
+    "kind": "chi",
+    "atoms": [
+      248,
+      251
+    ],
+    "labels": [
+      "248.GLN380.CB",
+      "251.GLN380.CG"
+    ],
+    "moving": 7,
+    "limit_rad": 1.2
+  },
+  {
+    "index": 150,
+    "kind": "chi",
+    "atoms": [
+      251,
+      254
+    ],
+    "labels": [
+      "251.GLN380.CG",
+      "254.GLN380.CD"
+    ],
+    "moving": 4,
+    "limit_rad": 1.2
+  },
+  {
+    "index": 151,
+    "kind": "chi",
+    "atoms": [
+      263,
+      265
+    ],
+    "labels": [
+      "263.GLN381.CA",
+      "265.GLN381.CB"
+    ],
+    "moving": 10,
+    "limit_rad": 1.2
+  },
+  {
+    "index": 152,
+    "kind": "chi",
+    "atoms": [
+      265,
+      268
+    ],
+    "labels": [
+      "265.GLN381.CB",
+      "268.GLN381.CG"
+    ],
+    "moving": 7,
+    "limit_rad": 1.2
+  },
+  {
+    "index": 153,
+    "kind": "chi",
+    "atoms": [
+      268,
+      271
+    ],
+    "labels": [
+      "268.GLN381.CG",
+      "271.GLN381.CD"
+    ],
+    "moving": 4,
+    "limit_rad": 1.2
+  },
+  {
+    "index": 154,
+    "kind": "chi",
+    "atoms": [
+      280,
+      282
+    ],
+    "labels": [
+      "280.THR382.CA",
+      "282.THR382.CB"
+    ],
+    "moving": 7,
+    "limit_rad": 1.2
+  },
+  {
+    "index": 155,
+    "kind": "terminal",
+    "atoms": [
+      282,
+      284
+    ],
+    "labels": [
+      "282.THR382.CB",
+      "284.THR382.OG1"
+    ],
+    "moving": 1,
+    "limit_rad": 1.0
+  },
+  {
+    "index": 156,
+    "kind": "terminal",
+    "atoms": [
+      282,
+      286
+    ],
+    "labels": [
+      "282.THR382.CB",
+      "286.THR382.CG2"
+    ],
+    "moving": 3,
+    "limit_rad": 1.0
+  },
+  {
+    "index": 157,
+    "kind": "chi",
+    "atoms": [
+      294,
+      296
+    ],
+    "labels": [
+      "294.LEU383.CA",
+      "296.LEU383.CB"
+    ],
+    "moving": 12,
+    "limit_rad": 1.2
+  },
+  {
+    "index": 158,
+    "kind": "chi",
+    "atoms": [
+      296,
+      299
+    ],
+    "labels": [
+      "296.LEU383.CB",
+      "299.LEU383.CG"
+    ],
+    "moving": 9,
+    "limit_rad": 1.2
+  },
+  {
+    "index": 159,
+    "kind": "terminal",
+    "atoms": [
+      299,
+      301
+    ],
+    "labels": [
+      "299.LEU383.CG",
+      "301.LEU383.CD1"
+    ],
+    "moving": 3,
+    "limit_rad": 1.0
+  },
+  {
+    "index": 160,
+    "kind": "terminal",
+    "atoms": [
+      299,
+      305
+    ],
+    "labels": [
+      "299.LEU383.CG",
+      "305.LEU383.CD2"
+    ],
+    "moving": 3,
+    "limit_rad": 1.0
+  },
+  {
+    "index": 161,
+    "kind": "chi",
+    "atoms": [
+      313,
+      315
+    ],
+    "labels": [
+      "313.VAL384.CA",
+      "315.VAL384.CB"
+    ],
+    "moving": 9,
+    "limit_rad": 1.2
+  },
+  {
+    "index": 162,
+    "kind": "terminal",
+    "atoms": [
+      315,
+      317
+    ],
+    "labels": [
+      "315.VAL384.CB",
+      "317.VAL384.CG1"
+    ],
+    "moving": 3,
+    "limit_rad": 1.0
+  },
+  {
+    "index": 163,
+    "kind": "terminal",
+    "atoms": [
+      315,
+      321
+    ],
+    "labels": [
+      "315.VAL384.CB",
+      "321.VAL384.CG2"
+    ],
+    "moving": 3,
+    "limit_rad": 1.0
+  },
+  {
+    "index": 164,
+    "kind": "chi",
+    "atoms": [
+      329,
+      331
+    ],
+    "labels": [
+      "329.VAL385.CA",
+      "331.VAL385.CB"
+    ],
+    "moving": 9,
+    "limit_rad": 1.2
+  },
+  {
+    "index": 165,
+    "kind": "terminal",
+    "atoms": [
+      331,
+      333
+    ],
+    "labels": [
+      "331.VAL385.CB",
+      "333.VAL385.CG1"
+    ],
+    "moving": 3,
+    "limit_rad": 1.0
+  },
+  {
+    "index": 166,
+    "kind": "terminal",
+    "atoms": [
+      331,
+      337
+    ],
+    "labels": [
+      "331.VAL385.CB",
+      "337.VAL385.CG2"
+    ],
+    "moving": 3,
+    "limit_rad": 1.0
+  },
+  {
+    "index": 167,
+    "kind": "terminal",
+    "atoms": [
+      345,
+      347
+    ],
+    "labels": [
+      "345.ALA386.CA",
+      "347.ALA386.CB"
+    ],
+    "moving": 3,
+    "limit_rad": 1.0
+  },
+  {
+    "index": 168,
+    "kind": "chi",
+    "atoms": [
+      355,
+      357
+    ],
+    "labels": [
+      "355.LEU387.CA",
+      "357.LEU387.CB"
+    ],
+    "moving": 12,
+    "limit_rad": 1.2
+  },
+  {
+    "index": 169,
+    "kind": "chi",
+    "atoms": [
+      357,
+      360
+    ],
+    "labels": [
+      "357.LEU387.CB",
+      "360.LEU387.CG"
+    ],
+    "moving": 9,
+    "limit_rad": 1.2
+  },
+  {
+    "index": 170,
+    "kind": "terminal",
+    "atoms": [
+      360,
+      362
+    ],
+    "labels": [
+      "360.LEU387.CG",
+      "362.LEU387.CD1"
+    ],
+    "moving": 3,
+    "limit_rad": 1.0
+  },
+  {
+    "index": 171,
+    "kind": "terminal",
+    "atoms": [
+      360,
+      366
+    ],
+    "labels": [
+      "360.LEU387.CG",
+      "366.LEU387.CD2"
+    ],
+    "moving": 3,
+    "limit_rad": 1.0
+  },
+  {
+    "index": 172,
+    "kind": "chi",
+    "atoms": [
+      374,
+      376
+    ],
+    "labels": [
+      "374.ASN388.CA",
+      "376.ASN388.CB"
+    ],
+    "moving": 7,
+    "limit_rad": 1.2
+  },
+  {
+    "index": 173,
+    "kind": "chi",
+    "atoms": [
+      376,
+      379
+    ],
+    "labels": [
+      "376.ASN388.CB",
+      "379.ASN388.CG"
+    ],
+    "moving": 4,
+    "limit_rad": 1.2
+  },
+  {
+    "index": 174,
+    "kind": "chi",
+    "atoms": [
+      388,
+      390
+    ],
+    "labels": [
+      "388.SER389.CA",
+      "390.SER389.CB"
+    ],
+    "moving": 4,
+    "limit_rad": 1.2
+  },
+  {
+    "index": 175,
+    "kind": "terminal",
+    "atoms": [
+      390,
+      393
+    ],
+    "labels": [
+      "390.SER389.CB",
+      "393.SER389.OG"
+    ],
+    "moving": 1,
+    "limit_rad": 1.0
+  },
+  {
+    "index": 176,
+    "kind": "chi",
+    "atoms": [
+      399,
+      401
+    ],
+    "labels": [
+      "399.ASP390.CA",
+      "401.ASP390.CB"
+    ],
+    "moving": 5,
+    "limit_rad": 1.2
+  },
+  {
+    "index": 177,
+    "kind": "chi",
+    "atoms": [
+      401,
+      404
+    ],
+    "labels": [
+      "401.ASP390.CB",
+      "404.ASP390.CG"
+    ],
+    "moving": 2,
+    "limit_rad": 1.2
+  },
+  {
+    "index": 178,
+    "kind": "chi",
+    "atoms": [
+      411,
+      413
+    ],
+    "labels": [
+      "411.LEU391.CA",
+      "413.LEU391.CB"
+    ],
+    "moving": 12,
+    "limit_rad": 1.2
+  },
+  {
+    "index": 179,
+    "kind": "chi",
+    "atoms": [
+      413,
+      416
+    ],
+    "labels": [
+      "413.LEU391.CB",
+      "416.LEU391.CG"
+    ],
+    "moving": 9,
+    "limit_rad": 1.2
+  },
+  {
+    "index": 180,
+    "kind": "terminal",
+    "atoms": [
+      416,
+      418
+    ],
+    "labels": [
+      "416.LEU391.CG",
+      "418.LEU391.CD1"
+    ],
+    "moving": 3,
+    "limit_rad": 1.0
+  },
+  {
+    "index": 181,
+    "kind": "terminal",
+    "atoms": [
+      416,
+      422
+    ],
+    "labels": [
+      "416.LEU391.CG",
+      "422.LEU391.CD2"
+    ],
+    "moving": 3,
+    "limit_rad": 1.0
+  },
+  {
+    "index": 182,
+    "kind": "chi",
+    "atoms": [
+      437,
+      439
+    ],
+    "labels": [
+      "437.ASN393.CA",
+      "439.ASN393.CB"
+    ],
+    "moving": 7,
+    "limit_rad": 1.2
+  },
+  {
+    "index": 183,
+    "kind": "chi",
+    "atoms": [
+      439,
+      442
+    ],
+    "labels": [
+      "439.ASN393.CB",
+      "442.ASN393.CG"
+    ],
+    "moving": 4,
+    "limit_rad": 1.2
+  },
+  {
+    "index": 184,
+    "kind": "chi",
+    "atoms": [
+      472,
+      474
+    ],
+    "labels": [
+      "472.GLN396.CA",
+      "474.GLN396.CB"
+    ],
+    "moving": 10,
+    "limit_rad": 1.2
+  },
+  {
+    "index": 185,
+    "kind": "chi",
+    "atoms": [
+      474,
+      477
+    ],
+    "labels": [
+      "474.GLN396.CB",
+      "477.GLN396.CG"
+    ],
+    "moving": 7,
+    "limit_rad": 1.2
+  },
+  {
+    "index": 186,
+    "kind": "chi",
+    "atoms": [
+      477,
+      480
+    ],
+    "labels": [
+      "477.GLN396.CG",
+      "480.GLN396.CD"
+    ],
+    "moving": 4,
+    "limit_rad": 1.2
+  },
+  {
+    "index": 187,
+    "kind": "chi",
+    "atoms": [
+      489,
+      491
+    ],
+    "labels": [
+      "489.VAL397.CA",
+      "491.VAL397.CB"
+    ],
+    "moving": 9,
+    "limit_rad": 1.2
+  },
+  {
+    "index": 188,
+    "kind": "terminal",
+    "atoms": [
+      491,
+      493
+    ],
+    "labels": [
+      "491.VAL397.CB",
+      "493.VAL397.CG1"
+    ],
+    "moving": 3,
+    "limit_rad": 1.0
+  },
+  {
+    "index": 189,
+    "kind": "terminal",
+    "atoms": [
+      491,
+      497
+    ],
+    "labels": [
+      "491.VAL397.CB",
+      "497.VAL397.CG2"
+    ],
+    "moving": 3,
+    "limit_rad": 1.0
+  },
+  {
+    "index": 190,
+    "kind": "terminal",
+    "atoms": [
+      505,
+      507
+    ],
+    "labels": [
+      "505.ALA398.CA",
+      "507.ALA398.CB"
+    ],
+    "moving": 3,
+    "limit_rad": 1.0
+  },
+  {
+    "index": 191,
+    "kind": "chi",
+    "atoms": [
+      515,
+      517
+    ],
+    "labels": [
+      "515.SER399.CA",
+      "517.SER399.CB"
+    ],
+    "moving": 4,
+    "limit_rad": 1.2
+  },
+  {
+    "index": 192,
+    "kind": "terminal",
+    "atoms": [
+      517,
+      520
+    ],
+    "labels": [
+      "517.SER399.CB",
+      "520.SER399.OG"
+    ],
+    "moving": 1,
+    "limit_rad": 1.0
+  },
+  {
+    "index": 193,
+    "kind": "chi",
+    "atoms": [
+      533,
+      535
+    ],
+    "labels": [
+      "533.SER401.CA",
+      "535.SER401.CB"
+    ],
+    "moving": 4,
+    "limit_rad": 1.2
+  },
+  {
+    "index": 194,
+    "kind": "terminal",
+    "atoms": [
+      535,
+      538
+    ],
+    "labels": [
+      "535.SER401.CB",
+      "538.SER401.OG"
+    ],
+    "moving": 1,
+    "limit_rad": 1.0
+  },
+  {
+    "index": 195,
+    "kind": "chi",
+    "atoms": [
+      544,
+      546
+    ],
+    "labels": [
+      "544.PHE402.CA",
+      "546.PHE402.CB"
+    ],
+    "moving": 13,
+    "limit_rad": 1.2
+  },
+  {
+    "index": 196,
+    "kind": "chi",
+    "atoms": [
+      546,
+      549
+    ],
+    "labels": [
+      "546.PHE402.CB",
+      "549.PHE402.CG"
+    ],
+    "moving": 10,
+    "limit_rad": 1.2
+  },
+  {
+    "index": 197,
+    "kind": "chi",
+    "atoms": [
+      564,
+      566
+    ],
+    "labels": [
+      "564.SER403.CA",
+      "566.SER403.CB"
+    ],
+    "moving": 4,
+    "limit_rad": 1.2
+  },
+  {
+    "index": 198,
+    "kind": "terminal",
+    "atoms": [
+      566,
+      569
+    ],
+    "labels": [
+      "566.SER403.CB",
+      "569.SER403.OG"
+    ],
+    "moving": 1,
+    "limit_rad": 1.0
+  },
+  {
+    "index": 199,
+    "kind": "chi",
+    "atoms": [
+      575,
+      577
+    ],
+    "labels": [
+      "575.GLU404.CA",
+      "577.GLU404.CB"
+    ],
+    "moving": 8,
+    "limit_rad": 1.2
+  },
+  {
+    "index": 200,
+    "kind": "chi",
+    "atoms": [
+      577,
+      580
+    ],
+    "labels": [
+      "577.GLU404.CB",
+      "580.GLU404.CG"
+    ],
+    "moving": 5,
+    "limit_rad": 1.2
+  },
+  {
+    "index": 201,
+    "kind": "chi",
+    "atoms": [
+      580,
+      583
+    ],
+    "labels": [
+      "580.GLU404.CG",
+      "583.GLU404.CD"
+    ],
+    "moving": 2,
+    "limit_rad": 1.2
+  },
+  {
+    "index": 202,
+    "kind": "terminal",
+    "atoms": [
+      590,
+      592
+    ],
+    "labels": [
+      "590.ALA405.CA",
+      "592.ALA405.CB"
+    ],
+    "moving": 3,
+    "limit_rad": 1.0
+  },
+  {
+    "index": 203,
+    "kind": "chi",
+    "atoms": [
+      600,
+      602
+    ],
+    "labels": [
+      "600.VAL406.CA",
+      "602.VAL406.CB"
+    ],
+    "moving": 9,
+    "limit_rad": 1.2
+  },
+  {
+    "index": 204,
+    "kind": "terminal",
+    "atoms": [
+      602,
+      604
+    ],
+    "labels": [
+      "602.VAL406.CB",
+      "604.VAL406.CG1"
+    ],
+    "moving": 3,
+    "limit_rad": 1.0
+  },
+  {
+    "index": 205,
+    "kind": "terminal",
+    "atoms": [
+      602,
+      608
+    ],
+    "labels": [
+      "602.VAL406.CB",
+      "608.VAL406.CG2"
+    ],
+    "moving": 3,
+    "limit_rad": 1.0
+  },
+  {
+    "index": 206,
+    "kind": "chi",
+    "atoms": [
+      616,
+      618
+    ],
+    "labels": [
+      "616.ASN407.CA",
+      "618.ASN407.CB"
+    ],
+    "moving": 7,
+    "limit_rad": 1.2
+  },
+  {
+    "index": 207,
+    "kind": "chi",
+    "atoms": [
+      618,
+      621
+    ],
+    "labels": [
+      "618.ASN407.CB",
+      "621.ASN407.CG"
+    ],
+    "moving": 4,
+    "limit_rad": 1.2
+  },
+  {
+    "index": 208,
+    "kind": "terminal",
+    "atoms": [
+      630,
+      632
+    ],
+    "labels": [
+      "630.ALA408.CA",
+      "632.ALA408.CB"
+    ],
+    "moving": 3,
+    "limit_rad": 1.0
+  },
+  {
+    "index": 209,
+    "kind": "chi",
+    "atoms": [
+      640,
+      642
+    ],
+    "labels": [
+      "640.SER409.CA",
+      "642.SER409.CB"
+    ],
+    "moving": 4,
+    "limit_rad": 1.2
+  },
+  {
+    "index": 210,
+    "kind": "terminal",
+    "atoms": [
+      642,
+      645
+    ],
+    "labels": [
+      "642.SER409.CB",
+      "645.SER409.OG"
+    ],
+    "moving": 1,
+    "limit_rad": 1.0
+  },
+  {
+    "index": 211,
+    "kind": "chi",
+    "atoms": [
+      651,
+      653
+    ],
+    "labels": [
+      "651.ASN410.CA",
+      "653.ASN410.CB"
+    ],
+    "moving": 7,
+    "limit_rad": 1.2
+  },
+  {
+    "index": 212,
+    "kind": "chi",
+    "atoms": [
+      653,
+      656
+    ],
+    "labels": [
+      "653.ASN410.CB",
+      "656.ASN410.CG"
+    ],
+    "moving": 4,
+    "limit_rad": 1.2
+  },
+  {
+    "index": 213,
+    "kind": "chi",
+    "atoms": [
+      672,
+      674
+    ],
+    "labels": [
+      "672.GLN412.CA",
+      "674.GLN412.CB"
+    ],
+    "moving": 10,
+    "limit_rad": 1.2
+  },
+  {
+    "index": 214,
+    "kind": "chi",
+    "atoms": [
+      674,
+      677
+    ],
+    "labels": [
+      "674.GLN412.CB",
+      "677.GLN412.CG"
+    ],
+    "moving": 7,
+    "limit_rad": 1.2
+  },
+  {
+    "index": 215,
+    "kind": "chi",
+    "atoms": [
+      677,
+      680
+    ],
+    "labels": [
+      "677.GLN412.CG",
+      "680.GLN412.CD"
+    ],
+    "moving": 4,
+    "limit_rad": 1.2
+  },
+  {
+    "index": 216,
+    "kind": "chi",
+    "atoms": [
+      689,
+      691
+    ],
+    "labels": [
+      "689.VAL413.CA",
+      "691.VAL413.CB"
+    ],
+    "moving": 9,
+    "limit_rad": 1.2
+  },
+  {
+    "index": 217,
+    "kind": "terminal",
+    "atoms": [
+      691,
+      693
+    ],
+    "labels": [
+      "691.VAL413.CB",
+      "693.VAL413.CG1"
+    ],
+    "moving": 3,
+    "limit_rad": 1.0
+  },
+  {
+    "index": 218,
+    "kind": "terminal",
+    "atoms": [
+      691,
+      697
+    ],
+    "labels": [
+      "691.VAL413.CB",
+      "697.VAL413.CG2"
+    ],
+    "moving": 3,
+    "limit_rad": 1.0
+  },
+  {
+    "index": 219,
+    "kind": "chi",
+    "atoms": [
+      705,
+      707
+    ],
+    "labels": [
+      "705.ARG414.CA",
+      "707.ARG414.CB"
+    ],
+    "moving": 17,
+    "limit_rad": 1.2
+  },
+  {
+    "index": 220,
+    "kind": "chi",
+    "atoms": [
+      707,
+      710
+    ],
+    "labels": [
+      "707.ARG414.CB",
+      "710.ARG414.CG"
+    ],
+    "moving": 14,
+    "limit_rad": 1.2
+  },
+  {
+    "index": 221,
+    "kind": "chi",
+    "atoms": [
+      710,
+      713
+    ],
+    "labels": [
+      "710.ARG414.CG",
+      "713.ARG414.CD"
+    ],
+    "moving": 11,
+    "limit_rad": 1.2
+  },
+  {
+    "index": 222,
+    "kind": "chi",
+    "atoms": [
+      713,
+      716
+    ],
+    "labels": [
+      "713.ARG414.CD",
+      "716.ARG414.NE"
+    ],
+    "moving": 8,
+    "limit_rad": 1.2
+  },
+  {
+    "index": 223,
+    "kind": "chi",
+    "atoms": [
+      729,
+      731
+    ],
+    "labels": [
+      "729.VAL415.CA",
+      "731.VAL415.CB"
+    ],
+    "moving": 9,
+    "limit_rad": 1.2
+  },
+  {
+    "index": 224,
+    "kind": "terminal",
+    "atoms": [
+      731,
+      733
+    ],
+    "labels": [
+      "731.VAL415.CB",
+      "733.VAL415.CG1"
+    ],
+    "moving": 3,
+    "limit_rad": 1.0
+  },
+  {
+    "index": 225,
+    "kind": "terminal",
+    "atoms": [
+      731,
+      737
+    ],
+    "labels": [
+      "731.VAL415.CB",
+      "737.VAL415.CG2"
+    ],
+    "moving": 3,
+    "limit_rad": 1.0
+  },
+  {
+    "index": 226,
+    "kind": "chi",
+    "atoms": [
+      745,
+      747
+    ],
+    "labels": [
+      "745.TRP416.CA",
+      "747.TRP416.CB"
+    ],
+    "moving": 17,
+    "limit_rad": 1.2
+  },
+  {
+    "index": 227,
+    "kind": "chi",
+    "atoms": [
+      747,
+      750
+    ],
+    "labels": [
+      "747.TRP416.CB",
+      "750.TRP416.CG"
+    ],
+    "moving": 14,
+    "limit_rad": 1.2
+  },
+  {
+    "index": 228,
+    "kind": "chi",
+    "atoms": [
+      769,
+      771
+    ],
+    "labels": [
+      "769.ARG417.CA",
+      "771.ARG417.CB"
+    ],
+    "moving": 17,
+    "limit_rad": 1.2
+  },
+  {
+    "index": 229,
+    "kind": "chi",
+    "atoms": [
+      771,
+      774
+    ],
+    "labels": [
+      "771.ARG417.CB",
+      "774.ARG417.CG"
+    ],
+    "moving": 14,
+    "limit_rad": 1.2
+  },
+  {
+    "index": 230,
+    "kind": "chi",
+    "atoms": [
+      774,
+      777
+    ],
+    "labels": [
+      "774.ARG417.CG",
+      "777.ARG417.CD"
+    ],
+    "moving": 11,
+    "limit_rad": 1.2
+  },
+  {
+    "index": 231,
+    "kind": "chi",
+    "atoms": [
+      777,
+      780
+    ],
+    "labels": [
+      "777.ARG417.CD",
+      "780.ARG417.NE"
+    ],
+    "moving": 8,
+    "limit_rad": 1.2
+  },
+  {
+    "index": 232,
+    "kind": "terminal",
+    "atoms": [
+      791,
+      793
+    ],
+    "labels": [
+      "791.ARG417.NT",
+      "793.ARG417.CAT"
+    ],
+    "moving": 3,
+    "limit_rad": 1.0
+  }
+]

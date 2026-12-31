@@ -1,0 +1,266 @@
+{
+  "elapsed_s": 0.4996619999874383,
+  "data": {
+    "n": 16,
+    "summary": {
+      "raw": {
+        "open": 16,
+        "held": 0,
+        "joint": 0,
+        "maximum": 0.3800571829329997
+      },
+      "corrected": {
+        "open": 12,
+        "held": 0,
+        "joint": 0,
+        "maximum": 0.3231661440139315
+      },
+      "md": {
+        "at_least_once": 3,
+        "both_final3": 0
+      }
+    },
+    "records": [
+      {
+        "id": 2,
+        "part": "chosen",
+        "raw": {
+          "open": 1,
+          "score": 0.2310037613257146
+        },
+        "corrected": {
+          "open": 1,
+          "score": 0.12736055026041881
+        },
+        "min_final3": 0.1129589819211744,
+        "local_final3": 1,
+        "pass_at_least_once": 1
+      },
+      {
+        "id": 3,
+        "part": "chosen",
+        "raw": {
+          "open": 1,
+          "score": 0.3800571829329997
+        },
+        "corrected": {
+          "open": 1,
+          "score": 0.3231661440139315
+        },
+        "min_final3": 0.2535105225984596,
+        "local_final3": 1,
+        "pass_at_least_once": 1
+      },
+      {
+        "id": 4,
+        "part": "chosen",
+        "raw": {
+          "open": 1,
+          "score": 0.037217090199611974
+        },
+        "corrected": {
+          "open": 0,
+          "score": 0.037217090199611974
+        },
+        "min_final3": 0.14498466038429114,
+        "local_final3": 0,
+        "pass_at_least_once": 0
+      },
+      {
+        "id": 5,
+        "part": "chosen",
+        "raw": {
+          "open": 1,
+          "score": 0.03291930466969878
+        },
+        "corrected": {
+          "open": 1,
+          "score": 0.1282288783572788
+        },
+        "min_final3": -0.12827436435608244,
+        "local_final3": 1,
+        "pass_at_least_once": 0
+      },
+      {
+        "id": 8,
+        "part": "chosen",
+        "raw": {
+          "open": 1,
+          "score": 0.03782228857015077
+        },
+        "corrected": {
+          "open": 0,
+          "score": 0.06236950126609572
+        },
+        "min_final3": -0.14042138935843823,
+        "local_final3": 0,
+        "pass_at_least_once": 0
+      },
+      {
+        "id": 10,
+        "part": "chosen",
+        "raw": {
+          "open": 1,
+          "score": 0.12917614537203523
+        },
+        "corrected": {
+          "open": 1,
+          "score": 0.19719637567028042
+        },
+        "min_final3": 0.05812194959302563,
+        "local_final3": 1,
+        "pass_at_least_once": 0
+      },
+      {
+        "id": 13,
+        "part": "chosen",
+        "raw": {
+          "open": 1,
+          "score": 0.035743563732213185
+        },
+        "corrected": {
+          "open": 1,
+          "score": 0.060895974798696934
+        },
+        "min_final3": -0.0480532870660066,
+        "local_final3": 1,
+        "pass_at_least_once": 0
+      },
+      {
+        "id": 15,
+        "part": "chosen",
+        "raw": {
+          "open": 1,
+          "score": 0.192367147829479
+        },
+        "corrected": {
+          "open": 1,
+          "score": 0.24557875607548899
+        },
+        "min_final3": 0.02660419123798953,
+        "local_final3": 1,
+        "pass_at_least_once": 1
+      },
+      {
+        "id": 0,
+        "part": "extra",
+        "raw": {
+          "open": 1,
+          "score": 0.037217090199611974
+        },
+        "corrected": {
+          "open": 0,
+          "score": 0.06236950126609572
+        },
+        "min_final3": -0.02559077942905196,
+        "local_final3": 0,
+        "pass_at_least_once": 0
+      },
+      {
+        "id": 1,
+        "part": "extra",
+        "raw": {
+          "open": 1,
+          "score": 0.03291930466969878
+        },
+        "corrected": {
+          "open": 1,
+          "score": 0.05807171573618253
+        },
+        "min_final3": 0.18652805999356908,
+        "local_final3": 1,
+        "pass_at_least_once": 0
+      },
+      {
+        "id": 6,
+        "part": "extra",
+        "raw": {
+          "open": 1,
+          "score": 0.2938295716175369
+        },
+        "corrected": {
+          "open": 1,
+          "score": 0.21669867388612135
+        },
+        "min_final3": 0.10572450917295495,
+        "local_final3": 1,
+        "pass_at_least_once": 0
+      },
+      {
+        "id": 7,
+        "part": "extra",
+        "raw": {
+          "open": 1,
+          "score": 0.31449841162006853
+        },
+        "corrected": {
+          "open": 1,
+          "score": 0.29201397650592054
+        },
+        "min_final3": 0.23530074949282076,
+        "local_final3": 1,
+        "pass_at_least_once": 0
+      },
+      {
+        "id": 9,
+        "part": "extra",
+        "raw": {
+          "open": 1,
+          "score": 0.035743563732213185
+        },
+        "corrected": {
+          "open": 1,
+          "score": 0.06297469963663452
+        },
+        "min_final3": 0.001336162564485932,
+        "local_final3": 1,
+        "pass_at_least_once": 0
+      },
+      {
+        "id": 11,
+        "part": "extra",
+        "raw": {
+          "open": 1,
+          "score": 0.22919494379795796
+        },
+        "corrected": {
+          "open": 1,
+          "score": 0.29513644925826554
+        },
+        "min_final3": 0.12856217601061898,
+        "local_final3": 1,
+        "pass_at_least_once": 0
+      },
+      {
+        "id": 12,
+        "part": "extra",
+        "raw": {
+          "open": 1,
+          "score": 0.06236950126609572
+        },
+        "corrected": {
+          "open": 0,
+          "score": 0.06236950126609572
+        },
+        "min_final3": -0.14161025730372592,
+        "local_final3": 1,
+        "pass_at_least_once": 0
+      },
+      {
+        "id": 14,
+        "part": "extra",
+        "raw": {
+          "open": 1,
+          "score": -0.0008824994460861907
+        },
+        "corrected": {
+          "open": 1,
+          "score": 0.2202700618988266
+        },
+        "min_final3": 0.26376301357130255,
+        "local_final3": 1,
+        "pass_at_least_once": 0
+      }
+    ]
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "source_sha256": "4946325f0516f6b3ac6a3454d22cc3fe57f18a4f9c683acc58cd2dba55cfcb3d",
+  "openmm": "8.6.1",
+  "numpy": "2.5.5",
+  "cpu_threads": 1,
+  "setup_s": 0.3704230838920921,
+  "total_s": 389.34274908411317
+}

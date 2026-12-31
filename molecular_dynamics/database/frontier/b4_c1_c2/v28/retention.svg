@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1060" viewBox="0 0 900 530" role="img" aria-label="5 ps 双轨最低接触投影及三个参考副本的复验结果">
+<rect width="900" height="530" fill="#F5F6F9"/>
+<g font-family="PingFang SC,Noto Sans CJK SC,sans-serif">
+<text x="26" y="41" font-size="25" text-anchor="start" fill="#242633" font-weight="600" font-family="Songti SC,serif">两条轨迹都保持开放，单个参考副本仍可能给出不同判断</text>
+<text x="26" y="77" font-size="16" text-anchor="start" fill="#242633" >编号</text>
+<text x="122" y="77" font-size="16" text-anchor="start" fill="#242633" >逐帧最低接触投影</text>
+<text x="663" y="77" font-size="16" text-anchor="start" fill="#242633" >单副本评分 · 最后 1 ps 最低值</text>
+<text x="122" y="102" font-size="14" text-anchor="start" fill="#565E72" >合并三个参考副本，虚线为 0.50 门槛</text>
+<text x="692" y="105" font-size="14" text-anchor="middle" fill="#565E72" >副本 2</text>
+<text x="764" y="105" font-size="14" text-anchor="middle" fill="#565E72" >副本 3</text>
+<text x="836" y="105" font-size="14" text-anchor="middle" fill="#565E72" >副本 4</text>
+<text x="39" y="179" font-size="18" text-anchor="middle" fill="#242633" >3</text>
+<line x1="122" x2="622" y1="211" y2="211" stroke-dasharray="0" stroke="#BDC1CD"/>
+<line x1="122" x2="622" y1="173.5" y2="173.5" stroke-dasharray="4 4" stroke="#A6473B"/>
+<line x1="522" x2="522" y1="123.25" y2="211" stroke-dasharray="2 3" stroke="#BDC1CD"/>
+<text x="102" y="216" font-size="13" text-anchor="end" fill="#565E72" >0.0</text>
+<text x="102" y="178.5" font-size="13" text-anchor="end" fill="#A6473B" >0.5</text>
+<text x="102" y="141" font-size="13" text-anchor="end" fill="#565E72" >1.0</text>
+<polyline points="122,145.127 132,148.468 142,149.627 152,142.961 162,144.742 172,143.069 182,147.685 192,143.14 202,143.505 212,141.11 222,140.56 232,138.03 242,143.855 252,137.417 262,140.502 272,147.878 282,147.878 292,154.03 302,161.242 312,158.421 322,165.965 332,159.608 342,153.501 352,153.683 362,151.036 372,147.747 382,148.545 392,141.965 402,144.03 412,147.456 422,147.093 432,150.933 442,140.882 452,160.389 462,161.607 472,166.797 482,150.068 492,150.229 502,150.34 512,153.037 522,149.912 532,146.429 542,142.859 552,141.187 562,144.657 572,144.419 582,144.419 592,149.158 602,149.158 612,147.28 622,138.871" stroke="#242633" stroke-width="2" stroke-linejoin="round" fill="none"/>
+<text x="692" y="179" font-size="16" text-anchor="middle" fill="#242633" >0.596</text>
+<text x="692" y="200" font-size="13" text-anchor="middle" fill="#565E72" >达标</text>
+<text x="764" y="179" font-size="16" text-anchor="middle" fill="#242633" >0.523</text>
+<text x="764" y="200" font-size="13" text-anchor="middle" fill="#565E72" >达标</text>
+<text x="836" y="179" font-size="16" text-anchor="middle" fill="#A6473B" >0.296</text>
+<text x="836" y="200" font-size="13" text-anchor="middle" fill="#A6473B" >未过</text>
+<text x="39" y="289" font-size="18" text-anchor="middle" fill="#242633" >7</text>
+<line x1="122" x2="622" y1="321" y2="321" stroke-dasharray="0" stroke="#BDC1CD"/>
+<line x1="122" x2="622" y1="283.5" y2="283.5" stroke-dasharray="4 4" stroke="#A6473B"/>
+<line x1="522" x2="522" y1="233.25" y2="321" stroke-dasharray="2 3" stroke="#BDC1CD"/>
+<text x="102" y="326" font-size="13" text-anchor="end" fill="#565E72" >0.0</text>
+<text x="102" y="288.5" font-size="13" text-anchor="end" fill="#A6473B" >0.5</text>
+<text x="102" y="251" font-size="13" text-anchor="end" fill="#565E72" >1.0</text>
+<polyline points="122,257.245 132,263.559 142,267.934 152,265.801 162,264.504 172,264.504 182,260.804 192,260.804 202,249.361 212,249.407 222,251.892 232,253.228 242,252.234 252,247.982 262,254.134 272,240.16 282,244.959 292,260.809 302,261.787 312,262.215 322,259.807 332,261.173 342,261.037 352,264.261 362,255.273 372,262.991 382,262.567 392,245.195 402,242.951 412,252.046 422,242.888 432,240.679 442,243.807 452,242.25 462,248.724 472,247.035 482,247.035 492,246.205 502,236.433 512,247.16 522,252.387 532,243.008 542,245.389 552,246.229 562,257.554 572,251.918 582,252.386 592,259.544 602,258.829 612,252.882 622,258.958" stroke="#242633" stroke-width="2" stroke-linejoin="round" fill="none"/>
+<text x="692" y="289" font-size="16" text-anchor="middle" fill="#242633" >0.631</text>
+<text x="692" y="310" font-size="13" text-anchor="middle" fill="#565E72" >达标</text>
+<text x="764" y="289" font-size="16" text-anchor="middle" fill="#242633" >1.017</text>
+<text x="764" y="310" font-size="13" text-anchor="middle" fill="#565E72" >达标</text>
+<text x="836" y="289" font-size="16" text-anchor="middle" fill="#A6473B" >0.122</text>
+<text x="836" y="310" font-size="13" text-anchor="middle" fill="#A6473B" >未过</text>
+<text x="39" y="399" font-size="18" text-anchor="middle" fill="#242633" >11</text>
+<line x1="122" x2="622" y1="431" y2="431" stroke-dasharray="0" stroke="#BDC1CD"/>
+<line x1="122" x2="622" y1="393.5" y2="393.5" stroke-dasharray="4 4" stroke="#A6473B"/>
+<line x1="522" x2="522" y1="343.25" y2="431" stroke-dasharray="2 3" stroke="#BDC1CD"/>
+<text x="102" y="436" font-size="13" text-anchor="end" fill="#565E72" >0.0</text>
+<text x="102" y="398.5" font-size="13" text-anchor="end" fill="#A6473B" >0.5</text>
+<text x="102" y="361" font-size="13" text-anchor="end" fill="#565E72" >1.0</text>
+<polyline points="122,385.271 132,394.085 142,394.085 152,393.23 162,397.777 172,395.065 182,392.676 192,387.06 202,387.06 212,395.821 222,389.337 232,392.249 242,389.532 252,389.532 262,379.178 272,377.579 282,381.685 292,370.579 302,381.087 312,384.008 322,387.639 332,380.862 342,390.573 352,390.701 362,396.788 372,401.035 382,392.447 392,384.688 402,394.994 412,386.359 422,386.415 432,386.774 442,401.207 452,404.192 462,389.959 472,391.178 482,390.749 492,399.753 502,402.345 512,402.39 522,401.291 532,397.59 542,395.653 552,396.369 562,400.215 572,403.127 582,394.839 592,387.926 602,394.381 612,394.044 622,391.031" stroke="#242633" stroke-width="2" stroke-linejoin="round" fill="none"/>
+<circle cx="552" cy="396.369" r="2.7" fill="#F5F6F9" stroke="#A6473B" stroke-width="1.6"/>
+<circle cx="562" cy="400.215" r="2.7" fill="#F5F6F9" stroke="#A6473B" stroke-width="1.6"/>
+<circle cx="582" cy="394.839" r="2.7" fill="#F5F6F9" stroke="#A6473B" stroke-width="1.6"/>
+<circle cx="592" cy="387.926" r="2.7" fill="#F5F6F9" stroke="#A6473B" stroke-width="1.6"/>
+<circle cx="602" cy="394.381" r="2.7" fill="#F5F6F9" stroke="#A6473B" stroke-width="1.6"/>
+<circle cx="612" cy="394.044" r="2.7" fill="#F5F6F9" stroke="#A6473B" stroke-width="1.6"/>
+<circle cx="622" cy="391.031" r="2.7" fill="#F5F6F9" stroke="#A6473B" stroke-width="1.6"/>
+<text x="692" y="399" font-size="16" text-anchor="middle" fill="#A6473B" >0.460</text>
+<text x="692" y="420" font-size="13" text-anchor="middle" fill="#A6473B" >未过</text>
+<text x="764" y="399" font-size="16" text-anchor="middle" fill="#A6473B" >0.463</text>
+<text x="764" y="420" font-size="13" text-anchor="middle" fill="#A6473B" >未过</text>
+<text x="836" y="399" font-size="16" text-anchor="middle" fill="#A6473B" >-0.081</text>
+<text x="836" y="420" font-size="13" text-anchor="middle" fill="#A6473B" >未过</text>
+<text x="122" y="453" font-size="14" text-anchor="middle" fill="#565E72" >0</text>
+<text x="222" y="453" font-size="14" text-anchor="middle" fill="#565E72" >1</text>
+<text x="322" y="453" font-size="14" text-anchor="middle" fill="#565E72" >2</text>
+<text x="422" y="453" font-size="14" text-anchor="middle" fill="#565E72" >3</text>
+<text x="522" y="453" font-size="14" text-anchor="middle" fill="#565E72" >4</text>
+<text x="622" y="453" font-size="14" text-anchor="middle" fill="#565E72" >5</text>
+<text x="372" y="478" font-size="15" text-anchor="middle" fill="#242633" >无引导模拟时间（ps）</text>
+<text x="26" y="511" font-size="14" text-anchor="start" fill="#565E72" >空心点表示至少一条轨迹未保持局部开放。右表为事后逐副本复核，只比较接触投影。</text>
+</g></svg>

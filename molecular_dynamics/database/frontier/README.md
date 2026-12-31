@@ -1,12 +1,14 @@
 # 动态蛋白质研究｜评测、采样与训练结果
 
+[V22–V28 主线联合研究](b4_c1_c2/JOINT_SAMPLING.md)在 1gcyA02 生成的 3 号、7 号候选保持开放至 5 ps，但单用副本 4 未通过。仅作为开发候选。[复验曲线](b4_c1_c2/v28/README.md) · [后续计划](b4_c1_c2/JOINT_SAMPLING.md#next)
+
 [B4、C1、C2 联合研究 V14–V21](b4_c1_c2/EVENT_FRAMEWORK.md)已合入主线。直接生成 16 条路径，12 条通过几何筛选，深入复验 8 条，局部保持 2 条、整体通过 0 条。[逐项对照](b4_c1_c2/v18/README.md) · [下一轮计划](b4_c1_c2/EVENT_FRAMEWORK.md#next)
 
 [三个真实蛋白体系的跨构象实验](b4_c1_c2/CROSS_STATE.md)已完成 V6–V13。可交付几何候选，尚未证明跨稳态等精度百倍加速。[结构和曲线](b4_c1_c2/v13/README.md#structure) · [实测成本](b4_c1_c2/cross_state.csv)
 
 2026 年 12 月 30 日，[B4、C1、C2 在显式水 Villin 的五轮联合实测](b4_c1_c2/README.md)完成。共享初态后单条路径配对通过，首次越界概率未达到等精度门槛。[成本](b4_c1_c2/costs.csv) · [下一轮计划](b4_c1_c2/README.md#next)
 
-截至 2026 年 12 月 31 日，13 条研究分支已合入主线，覆盖全部 21 个方向。B2 的 12 个结构起点仍需验证能否进入另一个稳态。D1 暂缓扩库，连续模拟沿用 V16。
+截至 2026 年 12 月 31 日，14 条研究分支已合入主线，覆盖全部 21 个方向。B2 的 12 个结构起点仍需验证能否进入另一个稳态。D1 暂缓扩库，连续模拟沿用 V16。
 
 [动态蛋白质研究进度](../../../prd/dynamic_protein_progress.md) · [研究总计划](../../../prd/dynamic_protein_generation.md) · [任务分工表](../../../prd/dynamic_protein_tracks.csv) · [D2 至 D4、E2 至 E4 第二轮结果与复算](../../../prd/dynamic_protein_progress/2026-12-30-d2-e4-v2.md)
 
