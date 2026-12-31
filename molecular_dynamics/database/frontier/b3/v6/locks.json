@@ -1,0 +1,19 @@
+{
+  "when": "2026-12-31T16:43:20.006812+08:00",
+  "code": "5d7754471b66b29b3ddb6c1b53aa57f34c9831f050f77d7ac6bc720efe94a795",
+  "exam": "a6ecfcf740e18a3d825846d5bf4cf3abf4348a4c6d7dc83a2d56d51c5ed39f81",
+  "reserve": "19a1aea93d9271626168b24dd33632342f415847438c8a4d4e7bba90b2b70527",
+  "inputs": {
+    "n01.npy": "23cd3044692d2c9dedefdbf191ea562dcb1629e56a6865ada6da517b0636b45f",
+    "n02.npy": "540c8b673ce9f3d7e889a8b4d73dfa8b70b0523504674c16192974faa83574f5",
+    "n03.npy": "fa40b78c4e103131c65105afc9254148f0269c4699f41bda462fedcc362523a7",
+    "n04.npy": "5f6f720caacfd15c317ef1dc8dc78b5b1397716879643ce80646fc095b204583",
+    "n05.npy": "f905d518f04fd9a79390fcf9b70c5b5aa3a81fa5c9948a523d0bd23e49c3240f"
+  },
+  "methods": [
+    "selective",
+    "shear",
+    "reach"
+  ],
+  "protocol": "65f172a52528e452429da49ecc93bba2e491a9234347fdbece24bc28825e2ff2"
+}

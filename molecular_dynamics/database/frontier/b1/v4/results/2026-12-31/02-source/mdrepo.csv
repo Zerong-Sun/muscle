@@ -1,0 +1,3 @@
+K,id,replicas,source,record,files,new
+320,MDR00040963,5,https://huggingface.co/datasets/compsciencelab/mdCATH/blob/main/data/mdcath_dataset_1kwgA03.h5,https://mdrepo.org/explore/MDR00040963,1kwgA03.pdb 1kwgA03.psf 1kwgA03_320_4.xtc mdrepo-metadata.toml trajectories.tar,0
+348,MDR00040965,5,https://huggingface.co/datasets/compsciencelab/mdCATH/blob/main/data/mdcath_dataset_1kwgA03.h5,https://mdrepo.org/explore/MDR00040965,1kwgA03.pdb 1kwgA03.psf 1kwgA03_348_3.xtc mdrepo-metadata.toml trajectories.tar,0
