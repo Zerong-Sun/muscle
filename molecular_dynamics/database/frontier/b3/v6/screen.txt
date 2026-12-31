@@ -1,0 +1,4 @@
+prior starts 83 attempts 116 eligible 7
+exam 5 a6ecfcf740e18a3d825846d5bf4cf3abf4348a4c6d7dc83a2d56d51c5ed39f81 True
+reserve 2 19a1aea93d9271626168b24dd33632342f415847438c8a4d4e7bba90b2b70527 True
+seconds 10.06368483393453
