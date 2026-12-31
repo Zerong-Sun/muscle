@@ -1,0 +1,20 @@
+cross scored fb827caf736dd231d2e21ec4c274dc40bd601477c80274d8a1cb75336d528681
+compact scored 9790414c84f5f5fb21d03b231ae01f95b063fc091256e67be916d751adac9fb5
+cross verified all scoring and diagnostic CSVs
+compact verified all scoring and diagnostic CSVs
+arc scored 9590391b324bada2f031d2aa00a22227d9fb22e6b488bdb84d199bb992290a89
+arc verified all scoring and diagnostic CSVs
+compact scored 5a57c9132401a7c3feaca9e9262ed4f5e6fbe8f44ab686d7dcc85985084456e8
+compact verified all scoring and diagnostic CSVs
+cross scored 78e3fdf8c35c6a7215ca5a11a18449e9b55922f6e0dc54a02e5f8430e41c4fe7
+cross verified all scoring and diagnostic CSVs
+diffuse scored da398caba988a18c4360754f635f69bccd017a579a44785928d939a1a4025675
+diffuse verified all scoring and diagnostic CSVs
+pivot scored 1700237fbe42d952f9618d8f4692081a1e7869ed9acc56773e8318b0f4794015
+pivot verified all scoring and diagnostic CSVs
+reach scored 36e2057b8e74d0257429b863dbd7e210ab6b82844db9a0e490af76481089f7fe
+reach verified all scoring and diagnostic CSVs
+compact scored 7bac526ce6507acae72f47ede9303907d1887fce5c92afac9bcecb054ad9f3cf
+compact verified all scoring and diagnostic CSVs
+cross scored 1ffce014a752360ba0e317e1e826bad7d481b3f39e38f587553fd3f95b2fca9a
+cross verified all scoring and diagnostic CSVs

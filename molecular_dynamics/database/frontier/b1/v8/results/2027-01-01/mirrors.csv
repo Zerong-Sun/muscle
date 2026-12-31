@@ -1,0 +1,6 @@
+file,time,url,status,bytes,sha,challenge,declared,same_bytes,same_text
+8862438-compare0,2027-01-01T00:48:26+08:00,https://www.ebi.ac.uk/biostudies/files/S-EPMC8862438/PRO-31--s001.docx,200,1774308,bb80169fe7fe72f8ea2d1070d371784494f4d046e90d43e723903c91b00bdd05,False,1774308,False,False
+3206723-compare0,2027-01-01T00:48:32+08:00,https://www.ebi.ac.uk/biostudies/files/S-EPMC3206723/NIHMS314037-supplement-Supp_Table_S1-S3.pdf,200,113447,6baf1b1f0c7349eca8c23f4c88eadcb44bba931a7a4ebbebad98800c7d0e7268,False,113447,True,
+11952339-compare0,2027-01-01T00:48:35+08:00,https://www.ebi.ac.uk/biostudies/files/S-EPMC11952339/media-1.pdf,curl28,3023751,45a3dd5f6716b12cd609ee7845f28ce74709d4c2e2436f2071e558157562d845,False,17363766,,
+11952339-compare1,2027-01-01T00:49:12+08:00,https://www.ebi.ac.uk/biostudies/files/S-EPMC11952339/media-1.pdf,curl28,5007751,eaa4574763d21e6cd191ecdad2a14533878727c3e616ce06608f964c694d859c,False,17363766,,
+11952339-compare2,2027-01-01T00:49:49+08:00,https://www.ebi.ac.uk/biostudies/files/S-EPMC11952339/media-1.pdf,curl35,0,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855,False,17363766,,

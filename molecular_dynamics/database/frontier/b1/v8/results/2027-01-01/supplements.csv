@@ -1,0 +1,10 @@
+file,time,url,status,bytes,sha,challenge
+8862438-direct,2027-01-01T00:41:39+08:00,https://pmc.ncbi.nlm.nih.gov/articles/PMC8862438/pdf/PRO-31-.pdf,200,1816,0ec042fb5fe2890eb5c99089343baf5012f27629873902442ae419c524caa333,False
+8862438-wsup,2027-01-01T00:41:39+08:00,https://onlinelibrary.wiley.com/action/downloadSupplement?doi=10.1002%2Fpro.4264&file=pro4264-sup-0001-Supinfo.docx,403,5475,a2e4e97517d642cea18f5fb82936c9cf06dfc1b145df1ed0034f6441fbf6f7e6,False
+8862438-wxml,2027-01-01T00:41:39+08:00,https://onlinelibrary.wiley.com/doi/full-xml/10.1002/pro.4264,403,5223,ba77a8b876fd07ca9ed9c9e06b67fc1f91248e90c753653bdbe4ba8a62950f9a,False
+8862438-wpdf,2027-01-01T00:41:39+08:00,https://onlinelibrary.wiley.com/doi/pdf/10.1002/pro.4264,403,5204,31249c8a10d6d484f62172d7d91d5ca585cf9cd3977838c5ab8efb53644296ba,False
+3206723-file,2027-01-01T00:41:39+08:00,https://pmc-oa-opendata.s3.amazonaws.com/PMC3206723.1/NIHMS314037-supplement-Supp_Table_S1-S3.pdf,404,347,b5f5fe61bedbdba0685599fa47b20421aa097fc036c84984df8d5c96b5a332fb,False
+3391139-publisher,2027-01-01T00:41:39+08:00,https://www.jbc.org/article/S0021925820434623/fulltext,403,5130,1646fa67dcb06477e4ed0d05cb021dfaa19cdc8ccb6813d8849e75244a396314,False
+3391139-xml,2027-01-01T00:41:40+08:00,https://api.elsevier.com/content/article/PII:S0021925820434623?httpAccept=text/xml,200,1982,5ac2e80655c0a3c117e05575a688a6eba6337f1fd183924b089be69cdff24d46,False
+5743082-publisher,2027-01-01T00:41:40+08:00,https://www.jbc.org/article/S0021925820327587/fulltext,403,5129,529db6e957a3282dd8b2e602650b3fa359caaf864a495f030e7146ea3b39b59d,False
+5743082-xml,2027-01-01T00:41:40+08:00,https://api.elsevier.com/content/article/PII:S0021925820327587?httpAccept=text/xml,200,1990,a8f1993aedf323278cf004daad175e919a94b4d2f72ef4ed55c45e23ca685cf7,False

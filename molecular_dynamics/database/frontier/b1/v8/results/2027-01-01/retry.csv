@@ -1,0 +1,3 @@
+file,time,url,status,bytes,sha,challenge,n,matches
+retry-1kwgA03,2027-01-01T00:46:29+08:00,https://zenodo.org/api/records?q=files.key%3A%221kwgA03%22&size=10,429,162,413d294fad14524bf94e764b33ff0f327682549408545171fcf9240189c154ae,False,,
+retry-mdCATH,2027-01-01T00:46:34+08:00,https://zenodo.org/api/records?q=files.key%3A%22mdCATH%22&size=10,200,448,e453e4aeb7dfb40e663fd22a47b9adbe6f3331edfea9b3127d279a43b1dfa3ab,False,0,

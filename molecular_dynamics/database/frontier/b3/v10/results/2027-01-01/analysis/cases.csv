@@ -1,0 +1,113 @@
+panel,case,method,kind,runs,steps,cpu_s,no_nomination,geometric_frames,geometric_tails,nominated,nominated_match,both_pass,rejected,unassigned,confirmed,alert,censored,checks
+dev,a05,compact,control,30,153600,43.611802999999995,20,0,0,23,0,0,23,0,0,0,0,near_A=42 pass=4
+dev,a05,diffuse,control,30,153600,43.578768999999994,21,0,0,14,0,0,14,0,0,0,0,near_A=26 pass=2
+dev,a05,arc,control,30,153600,44.07859299999999,18,0,0,70,0,53,17,53,0,0,0,near_A=26 pass=114
+dev,a05,reach,control,30,153600,44.220453000000006,18,0,0,86,0,81,5,81,0,0,0,drift=1 near_A=6 pass=165
+dev,a05,pivot,control,30,153600,44.73156799999999,18,0,0,49,0,26,23,26,0,0,0,near_A=37 pass=61
+dev,a05,cross,control,30,153600,45.700022000000004,18,0,0,76,0,63,13,63,0,0,0,near_A=21 pass=131
+dev,n01,compact,positive,30,153600,1.8170050000000089,24,0,0,10,0,2,8,2,0,0,30,near_A=14 pass=6
+dev,n01,diffuse,positive,30,153600,1.9113229999999888,24,0,0,7,0,0,7,0,0,0,30,near_A=11 pass=3
+dev,n01,arc,positive,30,153600,2.067304,22,0,0,14,0,5,9,5,0,0,30,drift=6 near_A=6 pass=16
+dev,n01,reach,positive,30,153600,2.0405899999999875,26,0,0,5,0,0,5,0,0,0,30,drift=6 near_A=4
+dev,n01,pivot,positive,30,153600,1.9912639999999868,25,0,0,8,0,3,5,3,0,0,30,drift=1 near_A=5 pass=10
+dev,n01,cross,positive,30,153600,1.996165000000012,25,0,0,8,0,0,8,0,0,0,30,contacts=2 near_A=9 pass=5
+dev,n02,compact,positive,30,153600,2.354214999999982,20,0,0,19,0,2,17,2,0,0,30,contacts=2 drift=7 near_A=23 pass=6
+dev,n02,diffuse,positive,30,153600,2.3745250000000127,20,0,0,21,0,1,20,1,0,0,30,contacts=2 drift=7 near_A=25 pass=8
+dev,n02,arc,positive,30,153600,2.3546280000000195,18,0,0,38,0,3,35,3,0,0,30,contacts=9 drift=17 near_A=32 pass=18
+dev,n02,reach,positive,30,153600,2.3259820000000033,18,0,0,38,0,11,27,11,0,0,30,drift=23 near_A=23 pass=30
+dev,n02,pivot,positive,30,153600,2.3785399999999797,22,0,0,12,0,0,12,0,0,0,30,contacts=4 drift=2 near_A=17 pass=1
+dev,n02,cross,positive,30,153600,2.4222019999999986,18,0,0,54,0,14,40,14,0,0,30,contacts=12 drift=4 near_A=46 pass=46
+dev,n03,compact,control,30,153600,1.8895369999999971,24,0,0,7,0,0,7,0,0,0,0,contacts=7 drift=3 near_A=3 pass=1
+dev,n03,diffuse,control,30,153600,2.006071999999982,18,0,0,17,0,0,17,0,0,0,0,contacts=17 drift=3 near_A=11 pass=3
+dev,n03,arc,control,30,153600,1.9396099999999947,18,0,0,35,0,4,31,4,0,0,0,contacts=14 drift=17 near_A=20 pass=19
+dev,n03,reach,control,30,153600,1.9764720000000082,18,0,0,29,0,1,28,1,0,0,0,contacts=5 drift=23 near_A=23 pass=7
+dev,n03,pivot,control,30,153600,1.8940389999999923,25,0,0,8,0,1,7,1,0,0,0,drift=5 near_A=5 pass=6
+dev,n03,cross,control,30,153600,1.9281099999999896,21,0,0,27,0,2,25,2,0,0,0,contacts=10 drift=9 near_A=19 pass=16
+dev,n04,compact,control,30,153600,2.795983000000021,19,0,0,40,0,0,40,0,0,0,0,drift=12 near_A=61 pass=7
+dev,n04,diffuse,control,30,153600,2.8400069999999857,18,0,0,31,0,0,31,0,0,0,0,drift=7 near_A=49 pass=6
+dev,n04,arc,control,30,153600,3.2051640000000106,19,0,0,37,0,5,32,5,0,0,0,drift=8 near_A=43 pass=23
+dev,n04,reach,control,30,153600,3.2307770000000176,19,0,0,33,0,7,26,7,0,0,0,drift=15 near_A=28 pass=23
+dev,n04,pivot,control,30,153600,2.711981999999999,18,0,0,35,0,9,26,9,0,0,0,contacts=2 drift=13 near_A=21 pass=34
+dev,n04,cross,control,30,153600,2.835786000000006,18,0,0,51,0,13,38,13,0,0,0,contacts=1 drift=15 near_A=41 pass=45
+dev,p01,compact,control,30,153600,2.517565000000026,22,0,0,11,0,1,10,1,0,0,0,drift=2 near_A=16 pass=4
+dev,p01,diffuse,control,30,153600,2.554422000000031,24,0,0,7,0,0,7,0,0,0,0,near_A=14
+dev,p01,arc,control,30,153600,2.8975839999999593,18,0,0,33,0,18,15,18,0,0,0,drift=3 near_A=21 pass=42
+dev,p01,reach,control,30,153600,2.905173999999981,18,0,0,31,0,15,16,15,0,0,0,drift=9 near_A=13 pass=40
+dev,p01,pivot,control,30,153600,2.648014999999994,19,0,0,28,0,20,8,20,0,0,0,drift=2 near_A=10 pass=44
+dev,p01,cross,control,30,153600,2.7849719999999962,18,0,0,34,0,19,15,19,0,0,0,drift=1 near_A=21 pass=46
+dev,p02,compact,control,30,153600,3.205547999999986,30,0,0,0,0,0,0,0,0,0,0,
+dev,p02,diffuse,control,30,153600,3.3098250000000107,30,0,0,0,0,0,0,0,0,0,0,
+dev,p02,arc,control,30,153600,3.4458950000000286,18,0,0,33,0,20,13,20,0,0,0,drift=5 near_A=11 pass=50
+dev,p02,reach,control,30,153600,3.4123190000000037,18,0,0,31,0,14,17,14,0,0,0,drift=6 near_A=20 pass=36
+dev,p02,pivot,control,30,153600,3.226551999999991,18,0,0,32,0,18,14,18,0,0,0,near_A=23 pass=41
+dev,p02,cross,control,30,153600,3.2650580000000176,18,0,0,37,0,26,11,26,0,0,0,drift=2 near_A=16 pass=56
+dev,p03,compact,control,30,153600,3.6663979999999867,20,0,0,21,0,3,18,3,0,0,0,drift=2 near_A=28 pass=12
+dev,p03,diffuse,control,30,153600,3.7123619999999846,18,0,0,20,0,3,17,3,0,0,0,drift=1 near_A=30 pass=9
+dev,p03,arc,control,30,153600,3.8578749999999857,18,0,0,33,0,10,23,10,0,0,0,contacts=1 drift=6 near_A=27 pass=32
+dev,p03,reach,control,30,153600,3.98398999999997,18,0,0,37,0,17,20,17,0,0,0,drift=13 near_A=19 pass=42
+dev,p03,pivot,control,30,153600,3.421482999999995,18,0,0,29,0,13,16,13,0,0,0,drift=2 near_A=23 pass=33
+dev,p03,cross,control,30,153600,3.5116170000000153,18,0,0,37,0,8,29,8,0,0,0,drift=7 near_A=37 pass=30
+dev,p04,compact,positive,30,153600,3.5093670000000046,28,0,0,2,0,0,2,0,0,0,30,near_A=4
+dev,p04,diffuse,positive,30,153600,3.578466999999968,29,0,0,1,0,0,1,0,0,0,30,near_A=2
+dev,p04,arc,positive,30,153600,3.696224000000008,20,0,0,28,0,14,14,14,0,0,30,contacts=1 near_A=22 pass=33
+dev,p04,reach,positive,30,153600,3.8911530000000027,18,0,0,40,0,19,21,19,0,0,30,drift=10 near_A=19 pass=51
+dev,p04,pivot,positive,30,153600,3.591023,20,0,0,20,0,10,10,10,0,0,30,drift=1 near_A=16 pass=23
+dev,p04,cross,positive,30,153600,3.6362459999999714,19,0,0,32,0,18,14,18,0,0,30,drift=2 near_A=22 pass=40
+dev,p05,compact,positive,30,153600,3.1949260000000095,20,1,0,19,0,0,19,0,0,0,30,contacts=2 drift=3 near_A=30 pass=3
+dev,p05,diffuse,positive,30,153600,3.04276499999996,18,6,0,32,0,2,30,2,0,0,30,contacts=3 drift=9 near_A=42 pass=10
+dev,p05,arc,positive,30,153600,3.483985000000061,20,14,1,30,0,11,19,11,0,0,30,drift=11 near_A=19 pass=30
+dev,p05,reach,positive,30,153600,3.535706000000019,19,3,0,24,0,6,18,6,0,0,30,drift=16 near_A=14 pass=18
+dev,p05,pivot,positive,30,153600,3.277669999999972,25,24,3,13,0,2,11,2,0,0,30,contacts=2 drift=3 near_A=10 pass=11
+dev,p05,cross,positive,30,153600,3.550726999999938,18,8,0,49,0,11,38,11,0,0,30,contacts=4 drift=4 near_A=52 pass=38
+dev,p06,compact,positive,30,153600,3.729783999999981,30,0,0,0,0,0,0,0,0,0,30,
+dev,p06,diffuse,positive,30,153600,3.7171729999999883,30,0,0,0,0,0,0,0,0,0,30,
+dev,p06,arc,positive,30,153600,4.112123999999966,20,0,0,21,0,10,11,10,0,0,30,drift=3 near_A=11 pass=28
+dev,p06,reach,positive,30,153600,4.097891999999973,18,0,0,35,0,26,9,26,0,0,30,drift=2 near_A=11 pass=57
+dev,p06,pivot,positive,30,153600,4.091967999999952,23,0,0,9,0,3,6,3,0,0,30,drift=4 near_A=6 pass=8
+dev,p06,cross,positive,30,153600,3.943532000000033,18,0,0,34,0,18,16,18,0,0,30,drift=3 near_A=21 pass=44
+dev,p07,compact,positive,30,153600,1.4734389999999706,19,0,0,31,0,1,30,1,0,0,30,contacts=4 drift=6 near_A=43 pass=9
+dev,p07,diffuse,positive,30,153600,1.455911000000043,18,0,0,52,0,5,47,5,0,0,30,contacts=6 drift=22 near_A=54 pass=22
+dev,p07,arc,positive,30,153600,1.6995130000000245,19,0,0,31,0,6,25,6,0,0,30,contacts=1 drift=14 near_A=25 pass=22
+dev,p07,reach,positive,30,153600,1.717000000000013,21,0,0,13,0,5,8,5,0,0,30,drift=3 near_A=10 pass=13
+dev,p07,pivot,positive,30,153600,1.543494000000024,21,0,0,17,0,2,15,2,0,0,30,contacts=6 drift=4 near_A=15 pass=9
+dev,p07,cross,positive,30,153600,1.5786539999999576,19,4,0,23,0,2,21,2,0,0,30,drift=6 near_A=24 pass=16
+dev,r01,compact,control,30,153600,2.6821500000000214,21,0,0,19,0,0,19,0,0,0,0,drift=3 near_A=33 pass=2
+dev,r01,diffuse,control,30,153600,2.755567000000042,18,0,0,36,0,3,33,3,0,0,0,drift=1 near_A=60 pass=11
+dev,r01,arc,control,30,153600,3.033200000000008,19,0,0,26,0,7,19,7,0,0,0,drift=4 near_A=24 pass=24
+dev,r01,reach,control,30,153600,3.2187999999999306,19,0,0,21,0,5,16,5,0,0,0,drift=9 near_A=19 pass=14
+dev,r01,pivot,control,30,153600,2.7158470000000534,22,0,0,14,0,6,8,5,0,1,0,near_A=14 pass=14
+dev,r01,cross,control,30,153600,2.8240390000000133,18,0,0,47,0,12,35,12,0,0,0,contacts=1 drift=2 near_A=55 pass=36
+dev,r02,compact,positive,30,153600,1.3847549999999842,27,0,0,4,0,0,4,0,0,0,30,near_A=8
+dev,r02,diffuse,positive,30,153600,1.4761060000000157,27,0,0,3,0,0,3,0,0,0,30,drift=2 near_A=4
+dev,r02,arc,positive,30,153600,1.8499900000000054,18,0,0,26,0,9,17,9,0,0,30,drift=8 near_A=18 pass=26
+dev,r02,reach,positive,30,153600,1.8469850000000605,24,0,0,12,0,7,5,7,0,0,30,drift=5 near_A=2 pass=17
+dev,r02,pivot,positive,30,153600,1.4886220000000208,18,0,0,23,0,11,12,11,0,0,30,drift=9 near_A=5 pass=32
+dev,r02,cross,positive,30,153600,1.5795479999999742,21,0,0,15,0,7,8,7,0,0,30,drift=6 near_A=8 pass=16
+transfer,q01,cross,positive,30,153600,1.7754679999999998,22,0,0,10,0,1,9,1,0,0,30,contacts=9 drift=2 near_A=4 pass=5
+transfer,q01,compact,positive,30,153600,1.7005649999999999,21,0,0,22,0,0,22,0,0,0,30,contacts=11 drift=10 near_A=18 pass=5
+transfer,q02,cross,control,30,153600,3.571759000000002,18,0,0,35,0,16,19,16,0,0,0,drift=2 near_A=29 pass=39
+transfer,q02,compact,control,30,153600,3.4131169999999997,26,0,0,4,0,0,4,0,0,0,0,near_A=8
+transfer,q03,cross,positive,30,153600,1.9253849999999995,18,0,0,41,0,5,36,5,0,0,30,contacts=1 drift=11 near_A=44 pass=26
+transfer,q03,compact,positive,30,153600,1.8292790000000005,20,0,0,48,0,4,44,4,0,0,30,drift=21 near_A=56 pass=19
+transfer,q04,cross,positive,30,153600,1.503639999999999,21,0,0,16,0,4,12,4,0,0,30,drift=2 near_A=20 pass=10
+transfer,q04,compact,positive,30,153600,1.3923080000000008,30,0,0,0,0,0,0,0,0,0,30,
+transfer,q05,cross,control,30,153600,2.134265999999993,18,0,0,26,0,12,14,12,0,0,0,contacts=2 drift=9 near_A=10 pass=31
+transfer,q05,compact,control,30,153600,1.9651769999999988,18,0,0,29,0,3,26,3,0,0,0,contacts=1 drift=6 near_A=42 pass=9
+transfer,q06,cross,control,30,153600,3.011934000000007,19,0,0,19,0,3,16,3,0,0,0,near_A=30 pass=8
+transfer,q06,compact,control,30,153600,2.9085939999999955,18,0,0,41,0,2,39,2,0,0,0,drift=7 near_A=65 pass=10
+transfer,q07,cross,positive,30,153600,3.486761999999999,18,0,0,49,0,9,40,9,0,0,30,contacts=9 drift=13 near_A=42 pass=34
+transfer,q07,compact,positive,30,153600,3.391319999999997,18,0,0,63,0,13,50,13,0,0,30,contacts=15 drift=20 near_A=46 pass=45
+blind,z01,cross,control,30,153600,1.3676659999999994,22,0,0,14,0,9,5,9,0,0,0,drift=2 near_A=7 pass=19
+blind,z01,compact,control,30,153600,1.280491,29,0,0,1,0,0,1,0,0,0,0,near_A=2
+blind,z02,cross,control,30,153600,2.7552410000000007,18,0,0,35,0,22,13,22,0,0,0,drift=8 near_A=14 pass=48
+blind,z02,compact,control,30,153600,2.6356309999999996,22,0,0,12,0,0,12,0,0,0,0,contacts=3 drift=1 near_A=19 pass=1
+blind,z03,cross,control,30,153600,2.5721920000000003,18,0,0,45,0,19,26,19,0,0,0,contacts=3 drift=4 near_A=33 pass=50
+blind,z03,compact,control,30,153600,2.4573030000000022,18,0,0,50,0,6,44,6,0,0,0,contacts=23 drift=11 near_A=38 pass=28
+blind,z04,cross,positive,30,153600,1.9904770000000003,19,0,0,19,0,3,16,3,0,0,30,contacts=4 drift=2 near_A=21 pass=11
+blind,z04,compact,positive,30,153600,1.8951679999999973,24,0,0,10,0,0,10,0,0,0,30,contacts=5 drift=2 near_A=12 pass=1
+blind,z05,cross,positive,30,153600,3.312002000000003,18,0,0,54,0,15,39,15,0,0,30,contacts=4 drift=13 geometry=1 near_A=48 pass=42
+blind,z05,compact,positive,30,153600,3.258707000000001,19,0,0,38,0,1,37,1,0,0,30,contacts=5 drift=11 geometry=2 near_A=52 pass=6
+blind,z06,cross,positive,30,153600,1.867782999999994,21,2,0,21,0,3,18,3,0,0,30,contacts=1 drift=9 near_A=21 pass=11
+blind,z06,compact,positive,30,153600,1.761742,18,0,0,29,0,0,29,0,0,0,30,contacts=2 drift=1 near_A=53 pass=2
+blind,z07,cross,positive,30,153600,3.5427179999999954,18,0,0,41,0,29,12,29,0,0,30,contacts=2 drift=3 near_A=15 pass=62
+blind,z07,compact,positive,30,153600,3.3509980000000006,22,0,0,18,0,3,15,3,0,0,30,drift=3 near_A=22 pass=11

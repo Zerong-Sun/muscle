@@ -1,0 +1,5 @@
+file,time,url,status,bytes,sha,challenge,n,matches
+ebi-1kwgA03,2027-01-01T00:45:16+08:00,https://www.ebi.ac.uk/biostudies/api/v1/search?query=1kwgA03&pageSize=100,200,308,d26da1e7e62c61d4f9fb262a83416b88ebcd2dbd76d27527f1c824d317e7ff33,False,0,
+ebi-1kwg,2027-01-01T00:45:19+08:00,https://www.ebi.ac.uk/biostudies/api/v1/search?query=1kwg&pageSize=100,200,9316,352aa8492e88a5a6883ce177aadd20ff8bf117cfb5e402c43fa512f2c5b85e15,False,16,S-EPMC7832830 | S-EPMC11677235 | S-EPMC8862438 | S-EPMC3391139 | S-EPMC3792669 | S-EPMC7602713 | S-EPMC6637243 | S-EPMC5743082 | S-EPMC3206723 | S-EPMC8233224 | S-EPMC3179968 | S-EPMC8161691 | S-EPMC4447755 | S-EPMC6462239 | S-EPMC5389913 | S-EPMC5824579
+ebi-O69315,2027-01-01T00:45:24+08:00,https://www.ebi.ac.uk/biostudies/api/v1/search?query=O69315&pageSize=100,200,302,92d5f05fbdd8719817d9a55173da9a82c90b03cc7021cea53823b90d2f211c32,False,0,
+ebi-mdCATH,2027-01-01T00:45:28+08:00,https://www.ebi.ac.uk/biostudies/api/v1/search?query=mdCATH&pageSize=100,200,2536,5b9218f1da30177480dfd60939e7380f337c0e2cb3f3a592830595adcfb35e5e,False,4,S-EPMC11604666 | S-EPMC12627665 | S-EPMC11952339 | S-EPMC12393515

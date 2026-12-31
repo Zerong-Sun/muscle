@@ -1,0 +1,5 @@
+file,time,url,status,bytes,sha,challenge,n
+recheck-api.datacite.org,2027-01-01T00:47:30+08:00,https://api.datacite.org/dois?query=O69315&resource-type-id=dataset&page%5Bsize%5D=10,200,169,223e069de9c57aea1b8fed0929fa18cc5ab48806ea05aaf308c08ad39cda74c8,False,0
+recheck-zenodo.org,2027-01-01T00:47:47+08:00,https://zenodo.org/api/records?q=files.key%3A1kwgA03&size=10,200,443,1cdce967fb48dc9e7500e16b1049126bab65f0e3d814b380f86ccb01616c472b,False,0
+3206723-mirror,2027-01-01T00:47:48+08:00,https://www.ebi.ac.uk/biostudies/files/S-EPMC3206723/NIHMS314037-supplement-Supp_Table_S1-S3.pdf,curl35,0,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855,False,
+8862438-mirror,2027-01-01T00:47:50+08:00,https://www.ebi.ac.uk/biostudies/files/S-EPMC8862438/PRO-31--s001.docx,curl35,0,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855,False,

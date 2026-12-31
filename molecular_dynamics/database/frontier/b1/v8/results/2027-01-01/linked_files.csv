@@ -1,0 +1,7 @@
+file,time,url,status,bytes,sha,challenge,pages,domain,structure,protein
+11604666-0-0,2027-01-01T00:46:52+08:00,https://www.ebi.ac.uk/biostudies/files/S-EPMC11604666/41597_2024_4140_MOESM1_ESM.pdf,curl35,0,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855,False,,,,
+11604666-0-1,2027-01-01T00:46:54+08:00,https://static-content.springer-cdn.net/esm/art%3A10.1038%2Fs41597-024-04140-z/MediaObjects/41597_2024_4140_MOESM1_ESM.pdf,curl35,0,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855,False,,,,
+12627665-0-0,2027-01-01T00:46:54+08:00,https://www.ebi.ac.uk/biostudies/files/S-EPMC12627665/42004_2025_1737_MOESM1_ESM.pdf,200,16394299,02b8fc2f010c1a068878becc685e3c3e34a63eb08a5778b0bc34b1d03e7c003f,False,54,0,0,0
+12627665-1-0,2027-01-01T00:47:12+08:00,https://www.ebi.ac.uk/biostudies/files/S-EPMC12627665/42004_2025_1737_MOESM2_ESM.pdf,200,76084,bf985c6ff19cb6aa86d2f6cdf59090c857dd39c1397cb9ce8aa9f27078285e28,False,3,0,0,0
+11952339-0-0,2027-01-01T00:47:15+08:00,https://www.ebi.ac.uk/biostudies/files/S-EPMC11952339/media-1.pdf,curl35,0,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855,False,,,,
+12393515-0-0,2027-01-01T00:47:16+08:00,https://www.ebi.ac.uk/biostudies/files/S-EPMC12393515/media-1.pdf,200,1111722,e9acbc88aa5dd3f9c71b484042c9bc83e6b8d3a851182e54763b5d06e174366f,False,7,0,0,0
