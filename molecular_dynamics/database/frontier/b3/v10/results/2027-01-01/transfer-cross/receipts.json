@@ -1,0 +1,16 @@
+{
+  "when": "2027-01-01T00:44:36.834001+08:00",
+  "lock": "fb1078d5d778d7de9acd4f07f0cae9acf9655e63916862d3cb755ce367696c24",
+  "inputs": {
+    "q01.npy": "4e6f5f5c3ae22a44390982bcd9372be688d2eaf1bcc533f9fc0da2cccface170",
+    "q02.npy": "ffd6a3f4a0f262f3ac9aba5c83e6de1299ebd49f3d2881dbb367aa00ab2d276d",
+    "q03.npy": "b1b4111ffa8af366fe0a44f2c8bc9021fc9bfd9e273aec78701fb6924f5cc9a7",
+    "q04.npy": "66078916659a5029b7d7256393eb4217597f2eaa05856e0a289e5696821c1ce3",
+    "q05.npy": "a2045a2577fcbe248aa1f607efa8f1e25004718c2f42ff61f25182e59c9a5d98",
+    "q06.npy": "3f5cc5c6ff16de83777c726d1c1449113f6a24ef8f255fdc54d2c7c59dcb5832",
+    "q07.npy": "c74720a18b91eeacd1cbf8b70fe9a7071b3901fad320d8c78ca9dbb53429fd69"
+  },
+  "hashes": {
+    "cross": "1ffce014a752360ba0e317e1e826bad7d481b3f39e38f587553fd3f95b2fca9a"
+  }
+}
