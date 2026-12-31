@@ -114,25 +114,25 @@ def screen(src, out, prior):
     base = prior / "reserve"
     lock = json.loads((B / "v8/locks.json").read_text())["reserve"]
     assert digest(base / "seal.sha256") == lock
-    for line in (base/"seal.sha256").read_text().splitlines():
+    for line in (base / "seal.sha256").read_text().splitlines():
         h, name = line.split(maxsplit=1)
-        assert digest(base/name) == h
+        assert digest(base / name) == h
     used = set()
     catalog = table(HERE / "catalog.csv")
     logs, chosen, comp = [], [], []
     prior_sources = {}
-    for r in table(base/"cases.csv"):
+    for r in table(base / "cases.csv"):
         k = r["pdb"]
-        path = base/"sealed"/(k+".pdb")
+        path = base / "sealed" / (k + ".pdb")
         assert digest(path) == r["sha"]
-        a,b = [np.load(base/side/(r["case"]+".npy")) for side in ["public","sealed"]]
-        seqs[k] = next(m[3] for m in residues(path.read_bytes()) if m[0]+str(m[1])==r["start"])
+        a, b = [np.load(base / side / (r["case"] + ".npy")) for side in ["public", "sealed"]]
+        seqs[k] = next(m[3] for m in residues(path.read_bytes()) if m[0] + str(m[1]) == r["start"])
         coords[k] = a
         ids.add(r["accession"])
         used.add(r["family"])
         prior_sources[k] = path
-        chosen.append((a,b,{n:v for n,v in r.items() if n!="case"},False))
-    assert sorted(m["label"] for _,_,m,_ in chosen)==["control","positive"]
+        chosen.append((a, b, {n: v for n, v in r.items() if n != "case"}, False))
+    assert sorted(m["label"] for _, _, m, _ in chosen) == ["control", "positive"]
     sources = {r["pdb"]: r for f in sorted(src.glob("fetch*.csv")) for r in table(f)}
     assert len(sources) == len(catalog)
     for goal, priority, quota in [("positive", "nmr", 4), ("control", "crystal", 3)]:
@@ -235,12 +235,15 @@ def screen(src, out, prior):
             np.save(path / "public" / (uid + ".npy"), a)
             np.save(path / "sealed" / (uid + ".npy"), b)
             cases.append(dict(case=uid, **m))
-            shutil.copyfile(prior_sources.get(m["pdb"],src / (m["pdb"] + ".pdb")), path / "sealed" / (m["pdb"] + ".pdb"))
+            shutil.copyfile(
+                prior_sources.get(m["pdb"], src / (m["pdb"] + ".pdb")),
+                path / "sealed" / (m["pdb"] + ".pdb"),
+            )
         write(path / "cases.csv", cases)
         judge = (B / "v4/replicas/judge.py").read_text()
         judge = re.sub(
             r"if case_id not in .*:",
-            f'if case_id not in {tuple(r["case"] for r in cases)!r}:',
+            f"if case_id not in {tuple(r['case'] for r in cases)!r}:",
             judge,
         )
         (path / "judge.py").write_text(judge)

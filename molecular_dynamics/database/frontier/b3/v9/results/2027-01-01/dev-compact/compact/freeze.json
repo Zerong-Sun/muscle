@@ -1,0 +1,47 @@
+{
+  "inputs": {
+    "a05.npy": "56639aee4c1a4af9faec155dfd7183d0c6d355ccf7fe44d59e841351a0f153f1",
+    "n01.npy": "23cd3044692d2c9dedefdbf191ea562dcb1629e56a6865ada6da517b0636b45f",
+    "n02.npy": "540c8b673ce9f3d7e889a8b4d73dfa8b70b0523504674c16192974faa83574f5",
+    "n03.npy": "fa40b78c4e103131c65105afc9254148f0269c4699f41bda462fedcc362523a7",
+    "n04.npy": "5f6f720caacfd15c317ef1dc8dc78b5b1397716879643ce80646fc095b204583",
+    "n05.npy": "f905d518f04fd9a79390fcf9b70c5b5aa3a81fa5c9948a523d0bd23e49c3240f",
+    "p01.npy": "7d8f5f8f5c0cea429a160e4a1ab1de325f4a5ea5c3a6499e2daae9083648f146",
+    "p02.npy": "6a8e90023dfeb0e967c3405af08e5f962120381a2ec1fe9ea9983741b11b48ba",
+    "p03.npy": "06069315db2c9c951ef60ef8d99422731f045edaf6d10ca4829ee3342ee72155",
+    "p04.npy": "2cfd05a515ba4de6fbc35ef345b2eff2bbf0f327fd2da95fb485eca72cea7dbd",
+    "p05.npy": "c1661ced0f0d64d94d968621313ddcef4465c86a3b5bde6c717ca97ba8b544e2",
+    "p06.npy": "eec9df196d1d1bfd82beed9901b60ec2af49411c72faef235a64bfd989cf3641",
+    "p07.npy": "8148b68c42addf3821dffce5f5f3579c5acfbf5768dc7dbf33761ed0024ff43f",
+    "r01.npy": "6a0ef46e68c6b21b0c271dfd851ea4cf24e72570f41622490c1e1793913c43bc",
+    "r02.npy": "7ac4fd9b9a5cf22417cb682a7eef4f9673c4755096dbd20bea9721f719dadd85"
+  },
+  "code": {
+    "search.py": "d71bd6b6b27a6a42f326d670c0fa2ddcfa75993581c8376cd47bc94a8a385a89",
+    "model.py": "0a6933b4d5dc40cabec84a0aaf72bf0f00ed50a97aa909346d3abce1af13fe49",
+    "policy.py": "a6e36d0058d58ffd7221417dd3c64f760b3ff7b257515d8e32252a3159e1fe52",
+    "propagate.cpp": "8f271a8049471bd39b3e53922a4e37cd2dc22024bf9a90b5d4bbb056a36b06ec",
+    "PROTOCOL.md": "16189dbc1a4be0c132b0e7e4f37293da025312a93172fc238ae145874b4b210f"
+  },
+  "python": "3.11.5 (main, Sep 11 2023, 08:31:25) [Clang 14.0.6 ]",
+  "numpy": "2.4.6",
+  "platform": "macOS-26.5.2-arm64-arm-64bit",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.6.4.2)",
+  "flags": [
+    "c++",
+    "-std=c++17",
+    "-O3",
+    "-ffp-contract=off",
+    "-shared",
+    "-fPIC"
+  ],
+  "started": "2027-01-01T00:09:08+0800",
+  "compile_setup_wall_s": 1.9892387080471963,
+  "wall_s": 92.71254937490448,
+  "ended": "2027-01-01T00:10:41+0800",
+  "tables": {
+    "costs.csv": "455dbccb3424b99bf271260c24541c485f6fdea4268e9a4e6ba999e6fcb1713e",
+    "rounds.csv": "7b5b51b388208787f40e3f5551d51025a256fc33eb82cc77fcf8c228d53ca85f",
+    "segments.csv": "e92eea2140c600431efc23cec18298f22776ff6ac7cf389f78140a08498719ea"
+  }
+}

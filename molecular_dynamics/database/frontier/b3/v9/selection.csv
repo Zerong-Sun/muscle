@@ -1,0 +1,7 @@
+method,valid_match,selected_match,geometric_frames,geometric_tails,kept3,target_kept3,open_target,close_target,confirmed,alerts,qualified
+bend,12,1,24,3,307,24,167,95,0,0,True
+blend,8,1,17,2,340,19,206,75,0,0,True
+compact,2,1,12,1,252,12,95,97,0,0,False
+diffuse,13,2,34,2,317,19,159,80,0,0,True
+opening,1,1,11,1,371,29,240,98,0,0,False
+quartet,13,2,28,2,351,19,198,70,0,0,True
