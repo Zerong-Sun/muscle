@@ -1,0 +1,17 @@
+{
+  "when": "2026-12-31T23:37:20.118404+08:00",
+  "lock": "232b0428088547429de3bf085437ba6c9ac2729033d0141164ac064d5a09cd22",
+  "inputs": {
+    "p01.npy": "7d8f5f8f5c0cea429a160e4a1ab1de325f4a5ea5c3a6499e2daae9083648f146",
+    "p02.npy": "6a8e90023dfeb0e967c3405af08e5f962120381a2ec1fe9ea9983741b11b48ba",
+    "p03.npy": "06069315db2c9c951ef60ef8d99422731f045edaf6d10ca4829ee3342ee72155",
+    "p04.npy": "2cfd05a515ba4de6fbc35ef345b2eff2bbf0f327fd2da95fb485eca72cea7dbd",
+    "p05.npy": "c1661ced0f0d64d94d968621313ddcef4465c86a3b5bde6c717ca97ba8b544e2",
+    "p06.npy": "eec9df196d1d1bfd82beed9901b60ec2af49411c72faef235a64bfd989cf3641",
+    "p07.npy": "8148b68c42addf3821dffce5f5f3579c5acfbf5768dc7dbf33761ed0024ff43f"
+  },
+  "hashes": {
+    "anchored": "ede1fe8779bd350de1394f5034ea711496a581daee2a6d3f7af29aca7093df4a",
+    "compact": "449f4d64d8d3573f2f2c5e0f729c26c8a6e97e65525154785f13fe72b2f0deb9"
+  }
+}
