@@ -1,0 +1,6 @@
+record,K,replicas,file_id,bytes,full_bytes,protein_md5,url
+MDR00040963,320,5,346702,64745,925135,518e494ca95b33dba55978719a4f218f,https://mdrepo.org/api/v1/simulation_view/40963
+MDR00040965,348,5,346712,64745,925135,518e494ca95b33dba55978719a4f218f,https://mdrepo.org/api/v1/simulation_view/40965
+MDR00040967,379,5,346722,64745,925135,518e494ca95b33dba55978719a4f218f,https://mdrepo.org/api/v1/simulation_view/40967
+MDR00040969,413,5,346732,64745,925135,518e494ca95b33dba55978719a4f218f,https://mdrepo.org/api/v1/simulation_view/40969
+MDR00040971,450,5,346742,64745,925135,518e494ca95b33dba55978719a4f218f,https://mdrepo.org/api/v1/simulation_view/40971

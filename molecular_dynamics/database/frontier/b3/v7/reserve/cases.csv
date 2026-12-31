@@ -1,0 +1,3 @@
+case,kind,rank,pdb,family,chains,species,accession,start,target,rms_nm,lost,gained,retained,middle,label,n,max_identity,seq_count,tm_count,sha,url
+n01,crystal,1,3OP8,2.10.70.10,AB,Homo sapiens,P02749,A1,B1,0.024463,1,0,1.000000,0.796020,control,85,0.2,79,89,2d6b082d47bd0b9bcc6f8548ac08399050095545487c14ecbce7b34d7abf826f,https://files.rcsb.org/download/3OP8.pdb.gz
+n02,nmr,1,1FAQ,3.30.60.20,A,Homo sapiens,P04049,A2,A23,0.161492,8,5,0.976190,0.700570,positive,52,0.1875,76,86,5ab437da3daeb574ac30d83aea992ee49a9c2add13a822220206ace12c7faab9,https://files.rcsb.org/download/1FAQ.pdb.gz

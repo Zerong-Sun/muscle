@@ -1,0 +1,24 @@
+{
+  "primary": "compact",
+  "methods": [
+    "compact",
+    "shear"
+  ],
+  "files": {
+    "v7/PLAN.md": "c94f1fa01861901d43ff922e5830900f29e780f96d634ba377a1da65fe045f68",
+    "v7/run.py": "c579821d3c22d456a5843d159cc1ee890a630f8230ca381c872256b92d72555c",
+    "v7/holdout.py": "7ad50ac6a2b93bcd4420a96ce65c80810c4805ad8267f1159566c63b9ed820c0",
+    "v7/compact/generator.py": "45bc81273f8f05e6dfb40383f3f992aaa8d513fed50b774bdc4fe2f564fb74b0",
+    "v6/trial.py": "5d7754471b66b29b3ddb6c1b53aa57f34c9831f050f77d7ac6bc720efe94a795",
+    "v6/locks.json": "42edfc23aa56dee970183175a604c3b2e5b1a6b321352eed418264022aced2fe",
+    "v6/reserve.py": "d2bd1ff375ecbf8b27b39800ae38c831ea16438e960475c9bd229733b011ad09",
+    "v6/reserve.fernet": "bf8afd44f0869fb02bc2965ffd3dd6ccbedb84fd0341e56ab75491321d126c70",
+    "v4/protocol.json": "65f172a52528e452429da49ecc93bba2e491a9234347fdbece24bc28825e2ff2",
+    "v1/evaluate.py": "e40c1f75a355fb5d72248cc5872a57ee6c9505aefea488810602c8ecf0a357c5",
+    "v1/readback.py": "571cebef5cb19490b888068a75d6885bd1c1be312768765a2ca86d47e0f9b273",
+    "v1/diagnostic.py": "5c0360e8e0a7bd2e7aad519a0d87e57cb6e982fe1b13ce3b94335e448e06f4a7",
+    "v1/frontier.py": "59a212b9541da934f21fdd27b826fe61049209c123f6e619fbc7542032479703"
+  },
+  "regression": "e2a806108411a1f87bfcfd2512d71329ec620df3a04558ae791a7d71ea4925a3",
+  "reserve": "19a1aea93d9271626168b24dd33632342f415847438c8a4d4e7bba90b2b70527"
+}

@@ -1,0 +1,17 @@
+panel,case,method,kind,runs,steps,cpu_s,no_nomination,geometric_frames,geometric_tails,nominated,nominated_match,both_pass,rejected,unassigned,confirmed,alert,censored,checks
+dev,a05,compact,control,30,153600,48.148149,20,0,0,23,0,0,23,0,0,0,0,near_A=42 pass=4
+dev,a05,shear,control,30,153600,49.22609300000008,18,0,0,96,0,90,6,32,0,12,0,contacts=5 drift=1 pass=186
+dev,n01,compact,positive,30,153600,2.162365000000001,24,0,0,10,0,2,8,2,0,0,30,near_A=14 pass=6
+dev,n01,shear,positive,30,153600,2.2101509999999993,19,0,0,24,0,2,22,2,0,0,30,drift=8 near_A=32 pass=8
+dev,n02,compact,positive,30,153600,2.9485030000000307,20,0,0,19,0,2,17,2,0,0,30,contacts=2 drift=7 near_A=23 pass=6
+dev,n02,shear,positive,30,153600,2.6674980000000015,18,0,0,50,0,3,47,3,0,0,30,contacts=2 drift=14 near_A=68 pass=16
+dev,n03,compact,control,30,153600,2.208278,24,0,0,7,0,0,7,0,0,0,0,contacts=7 drift=3 near_A=3 pass=1
+dev,n03,shear,control,30,153600,2.216746999999999,19,0,0,29,0,1,28,1,0,0,0,contacts=17 drift=22 near_A=13 pass=6
+dev,n04,compact,control,30,153600,3.045142999999996,19,0,0,40,0,0,40,0,0,0,0,drift=12 near_A=61 pass=7
+dev,n04,shear,control,30,153600,2.961425999999994,18,0,0,77,0,15,62,15,0,0,0,contacts=20 drift=43 near_A=40 pass=51
+dev,n05,compact,positive,30,153600,3.239748000000013,18,11,1,19,0,0,19,0,0,0,30,contacts=14 drift=14 near_A=6 pass=4
+dev,n05,shear,positive,30,153600,3.167881999999997,19,0,0,29,0,0,29,0,0,0,30,contacts=42 drift=8 near_A=8
+blind,n01,compact,control,30,153600,3.160310999999999,21,0,0,19,0,0,19,0,0,0,0,drift=3 near_A=33 pass=2
+blind,n01,shear,control,30,153600,3.4200730000000013,18,0,0,65,0,1,64,1,0,0,0,contacts=4 drift=27 near_A=88 pass=11
+blind,n02,compact,positive,30,153600,1.7553509999999997,27,0,0,4,0,0,4,0,0,0,30,near_A=8
+blind,n02,shear,positive,30,153600,1.7695560000000001,20,0,0,39,0,4,35,4,0,0,30,drift=12 near_A=48 pass=18

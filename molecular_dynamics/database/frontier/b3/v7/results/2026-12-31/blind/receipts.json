@@ -1,0 +1,12 @@
+{
+  "when": "2026-12-31T21:16:10.779616+08:00",
+  "lock": "0f6840cbdb18ace79ee3c667702ac796600f287ede12d432a7f56ff4aab0aa7c",
+  "inputs": {
+    "n01.npy": "6a0ef46e68c6b21b0c271dfd851ea4cf24e72570f41622490c1e1793913c43bc",
+    "n02.npy": "7ac4fd9b9a5cf22417cb682a7eef4f9673c4755096dbd20bea9721f719dadd85"
+  },
+  "hashes": {
+    "compact": "52c831c17e92b80326deba601649cb0141327811b862aa3fb8fdd855f8d839f1",
+    "shear": "03f44e9df46f7118e313fcdfe6b169122813390e0869f9c04066c1fc3d74d4b7"
+  }
+}
