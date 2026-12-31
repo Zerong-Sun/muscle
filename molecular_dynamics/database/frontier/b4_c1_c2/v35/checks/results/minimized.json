@@ -1,0 +1,41 @@
+{
+  "openmm": "8.6.1",
+  "props": {
+    "Threads": "2",
+    "DeterministicForces": "true"
+  },
+  "system_sha256": "50e3fc89c9c80c8aa97c1faa0ab1722e873cc9985a083964456e71cd44fe33ca",
+  "plan": "525f8ed0bf80f03ea44bba2e9d83ad5bfbf872d69e56410a90f4a38343ce7112",
+  "numpy": "2.5.5",
+  "records": [
+    {
+      "slot": 0,
+      "id": 4,
+      "before_kj_mol": -1699.5652661960498,
+      "after_kj_mol": -4360.538259336225,
+      "elapsed_s": 2.0396226251032203
+    },
+    {
+      "slot": 1,
+      "id": 5,
+      "before_kj_mol": -1595.151039719623,
+      "after_kj_mol": -3982.557786475356,
+      "elapsed_s": 1.711016207933426
+    },
+    {
+      "slot": 2,
+      "id": 6,
+      "before_kj_mol": -1760.2402226732447,
+      "after_kj_mol": -4441.8614830511115,
+      "elapsed_s": 1.7307930830866098
+    },
+    {
+      "slot": 3,
+      "id": 7,
+      "before_kj_mol": -1606.739982698271,
+      "after_kj_mol": -4404.921514093537,
+      "elapsed_s": 1.90466104215011
+    }
+  ],
+  "sha256": "9e8e81f20e1ee886d6a3327f1ec5d04cff24562f7aa52b09d253983e2bd68835"
+}

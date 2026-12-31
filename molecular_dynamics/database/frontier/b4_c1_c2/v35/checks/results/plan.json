@@ -1,0 +1,24 @@
+{
+  "valid": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "v31_ids": [
+    4,
+    5,
+    6,
+    7
+  ],
+  "pool": "8fa6113fae25d9fba17e52e59c12114c74d74ffbccebd91682a1472bd1331b84",
+  "metadata": "be2c6835db0e02abe530e622126ffe404ad20b757dc218c4ce3c32f74160eee3",
+  "protocol": "412cc81bf1234e0785dd9f0358c09dc748215b9ebda79b935fe1d40684c6471e",
+  "reference": {
+    "plan.json": "5160488587fb6fd101626f5ab5f94cec3f7aaf0f79739b113cc97280897dd272",
+    "direct.npz": "75cb738a57e594d002f6a702b22f4f0da4c07c8af65f7914801c950e4c5c44b7",
+    "direct.json": "be5a2ed304bb2b73139407260f4a0821c2265386655bb7a501e291b3cd96cf98",
+    "minimized.npz": "c8145c0c26853ce25bca265f2f6939054d42c591a853ce227e66c67d7a5c2c0c",
+    "minimized.json": "4cd21a659e02a1d5837b3a6205271c2641ad78ac4b8ac8a49b52fa7e154e277a"
+  }
+}

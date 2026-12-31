@@ -1,0 +1,7 @@
+domain,k,arm,n,take,pair_take,source_axes,pair_source_axes,proposal_both,pair_proposal_both,geometry,pair_geometry,opposite,pair_opposite,local,pair_local,local_after_swap,pair_local_after_swap,strict,pair_strict,strict_after_swap,pair_strict_after_swap
+1kwgA03,0,0,8,0,0,8,4,0,0,8,4,0,0,0,0,0,0,0,0,0,0
+1kwgA03,0,1,8,6,3,8,4,6,3,8,4,5,2,5,2,5,2,1,0,1,0
+1kwgA03,1,0,8,0,0,8,4,0,0,8,4,0,0,0,0,0,0,0,0,0,0
+1kwgA03,1,1,8,7,3,8,4,7,3,8,4,0,0,0,0,0,0,0,0,0,0
+1kwgA03,2,0,16,0,0,16,8,0,0,16,8,0,0,0,0,0,0,0,0,0,0
+1kwgA03,2,1,16,13,6,16,8,13,6,16,8,5,2,5,2,5,2,1,0,1,0

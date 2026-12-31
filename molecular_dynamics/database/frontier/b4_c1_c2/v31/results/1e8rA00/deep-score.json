@@ -1,0 +1,251 @@
+{
+  "domain": "1e8rA00",
+  "arm": "deep",
+  "plan": "d9ffb3aee884f641471340f417a16ec4cf1378f158502df8ddf0b2d7bb634718",
+  "trajectories": "db6bd9bbb3de555973a290fdc9cf78cb79dd2a5268281ef74551809e48a6a34f",
+  "a_state": 0,
+  "min_a_state": 0,
+  "contact_count": 904,
+  "disulfides": 2,
+  "reference_counts": [
+    [
+      25,
+      211
+    ],
+    [
+      42,
+      177
+    ],
+    [
+      13,
+      274
+    ]
+  ],
+  "supported": true,
+  "rows": [
+    {
+      "id": 0,
+      "target": 1,
+      "physical": true,
+      "initial_ok": true,
+      "end_ok": true,
+      "backbone_ok": true,
+      "native": 0.9893617021276596,
+      "raw_state": 1,
+      "start_state": 1,
+      "traces": [
+        "OOOOOO",
+        "OOOOOO"
+      ],
+      "sustained": true,
+      "local": true,
+      "projection": [
+        -0.275230397921661,
+        0.8436560170738678,
+        -0.4359153757046698
+      ],
+      "passed": [
+        false,
+        true,
+        false
+      ],
+      "strict": false
+    },
+    {
+      "id": 1,
+      "target": 1,
+      "physical": true,
+      "initial_ok": true,
+      "end_ok": true,
+      "backbone_ok": true,
+      "native": 0.9787234042553191,
+      "raw_state": 1,
+      "start_state": 1,
+      "traces": [
+        "OOOOOO",
+        "OOOOOO"
+      ],
+      "sustained": true,
+      "local": true,
+      "projection": [
+        -0.20384746919576244,
+        1.5684471326071492,
+        -0.21719111765509416
+      ],
+      "passed": [
+        false,
+        true,
+        false
+      ],
+      "strict": false
+    },
+    {
+      "id": 2,
+      "target": 1,
+      "physical": true,
+      "initial_ok": true,
+      "end_ok": true,
+      "backbone_ok": true,
+      "native": 0.9893617021276596,
+      "raw_state": 1,
+      "start_state": 1,
+      "traces": [
+        "OOOOOO",
+        "OOOOOO"
+      ],
+      "sustained": true,
+      "local": true,
+      "projection": [
+        -0.317775335491461,
+        0.814433309180824,
+        -0.3698715345047644
+      ],
+      "passed": [
+        false,
+        true,
+        false
+      ],
+      "strict": false
+    },
+    {
+      "id": 3,
+      "target": 1,
+      "physical": true,
+      "initial_ok": true,
+      "end_ok": true,
+      "backbone_ok": true,
+      "native": 0.9680851063829787,
+      "raw_state": 1,
+      "start_state": 1,
+      "traces": [
+        "OOOOOO",
+        "OOOOOO"
+      ],
+      "sustained": true,
+      "local": true,
+      "projection": [
+        -0.05894546425092082,
+        0.8959850521381555,
+        -0.30566633030931056
+      ],
+      "passed": [
+        false,
+        true,
+        false
+      ],
+      "strict": false
+    },
+    {
+      "id": 4,
+      "target": -1,
+      "physical": true,
+      "initial_ok": true,
+      "end_ok": true,
+      "backbone_ok": true,
+      "native": 1.0,
+      "raw_state": -1,
+      "start_state": -1,
+      "traces": [
+        "CCCCCC",
+        "CCCCCI"
+      ],
+      "sustained": false,
+      "local": false,
+      "projection": [
+        1.1709406256719601,
+        -0.19398871286140373,
+        1.2070418413905208
+      ],
+      "passed": [
+        false,
+        false,
+        false
+      ],
+      "strict": false
+    },
+    {
+      "id": 5,
+      "target": -1,
+      "physical": true,
+      "initial_ok": true,
+      "end_ok": true,
+      "backbone_ok": true,
+      "native": 0.9893617021276596,
+      "raw_state": -1,
+      "start_state": -1,
+      "traces": [
+        "CCCCCC",
+        "CCCCCC"
+      ],
+      "sustained": true,
+      "local": true,
+      "projection": [
+        1.094395340504538,
+        -0.09442762666766114,
+        1.3030186930229002
+      ],
+      "passed": [
+        true,
+        false,
+        true
+      ],
+      "strict": false
+    },
+    {
+      "id": 6,
+      "target": -1,
+      "physical": true,
+      "initial_ok": true,
+      "end_ok": true,
+      "backbone_ok": true,
+      "native": 1.0,
+      "raw_state": -1,
+      "start_state": -1,
+      "traces": [
+        "CCCCCC",
+        "CCCCCC"
+      ],
+      "sustained": true,
+      "local": true,
+      "projection": [
+        1.1590900931510237,
+        -0.19398871286140373,
+        1.2070418413905208
+      ],
+      "passed": [
+        true,
+        false,
+        true
+      ],
+      "strict": false
+    },
+    {
+      "id": 7,
+      "target": -1,
+      "physical": true,
+      "initial_ok": true,
+      "end_ok": true,
+      "backbone_ok": true,
+      "native": 0.9787234042553191,
+      "raw_state": -1,
+      "start_state": -1,
+      "traces": [
+        "CCCCCC",
+        "CCCCCC"
+      ],
+      "sustained": true,
+      "local": true,
+      "projection": [
+        0.924546184480214,
+        -0.26602608580704623,
+        1.2004227481744947
+      ],
+      "passed": [
+        true,
+        false,
+        true
+      ],
+      "strict": false
+    }
+  ]
+}

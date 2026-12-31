@@ -1,0 +1,10 @@
+{
+  "domain": "1e8rA00",
+  "system_sha256": "a82fc885ab5b8bf9d0fe1b20b84cce854d6f11e9b4e047cc22447b8056da1951",
+  "inputs": "b56ccd3922e23b824d31e9a2d119e209260a7e117d03cd8e25de7b018fcb08c3",
+  "openmm": "8.6.1",
+  "cpu_threads": 1,
+  "setup_s": 0.25430174986831844,
+  "n": 8,
+  "total_s": 53.124729707837105
+}

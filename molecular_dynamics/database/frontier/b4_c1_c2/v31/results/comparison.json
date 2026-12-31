@@ -1,0 +1,1251 @@
+{
+  "per_domain": {
+    "1e8rA00": {
+      "deep": {
+        "designs": {
+          "quota": {
+            "realized_s": 28.825761747779325,
+            "expected_s": 28.4719241859857,
+            "local": {
+              "observed_count": 3,
+              "observed_rate": 0.75,
+              "expected_count": 3.5,
+              "true_rate": 0.875,
+              "variance": 0.015625,
+              "both": true,
+              "both_probability": 1.0,
+              "miss_probability": 0.0,
+              "histogram": [
+                0,
+                0,
+                0,
+                4,
+                4
+              ]
+            },
+            "strict": {
+              "observed_count": 0,
+              "observed_rate": 0.0,
+              "expected_count": 0.0,
+              "true_rate": 0.0,
+              "variance": 0.0,
+              "both": false,
+              "both_probability": 0.0,
+              "miss_probability": 1.0,
+              "histogram": [
+                8,
+                0,
+                0,
+                0,
+                0
+              ]
+            }
+          },
+          "direction": {
+            "realized_s": 28.993090165080503,
+            "expected_s": 28.4719241859857,
+            "local": {
+              "observed_count": 3,
+              "observed_rate": 0.75,
+              "expected_count": 3.5,
+              "true_rate": 0.875,
+              "variance": 0.015625,
+              "both": true,
+              "both_probability": 1.0,
+              "miss_probability": 0.0,
+              "histogram": [
+                0,
+                0,
+                0,
+                18,
+                18
+              ]
+            },
+            "strict": {
+              "observed_count": 0,
+              "observed_rate": 0.0,
+              "expected_count": 0.0,
+              "true_rate": 0.0,
+              "variance": 0.0,
+              "both": false,
+              "both_probability": 0.0,
+              "miss_probability": 1.0,
+              "histogram": [
+                36,
+                0,
+                0,
+                0,
+                0
+              ]
+            }
+          },
+          "uniform": {
+            "realized_s": 28.640454999171197,
+            "expected_s": 28.4719241859857,
+            "local": {
+              "observed_count": 4,
+              "observed_rate": 1.0,
+              "expected_count": 3.5,
+              "true_rate": 0.875,
+              "variance": 0.015625,
+              "both": true,
+              "both_probability": 0.9142857142857143,
+              "miss_probability": 0.0,
+              "histogram": [
+                0,
+                0,
+                0,
+                35,
+                35
+              ]
+            },
+            "strict": {
+              "observed_count": 0,
+              "observed_rate": 0.0,
+              "expected_count": 0.0,
+              "true_rate": 0.0,
+              "variance": 0.0,
+              "both": false,
+              "both_probability": 0.0,
+              "miss_probability": 1.0,
+              "histogram": [
+                70,
+                0,
+                0,
+                0,
+                0
+              ]
+            }
+          }
+        },
+        "raw_reference": 0,
+        "min_reference": 0,
+        "contacts": 904,
+        "disulfides": 2,
+        "supported": true,
+        "reference_counts": [
+          [
+            25,
+            211
+          ],
+          [
+            42,
+            177
+          ],
+          [
+            13,
+            274
+          ]
+        ],
+        "full": {
+          "ran": 8,
+          "physical": 8,
+          "local": 7,
+          "strict": 0,
+          "pass_2": 3,
+          "pass_3": 4,
+          "pass_4": 3
+        },
+        "directions": {
+          "local": [
+            4,
+            3
+          ],
+          "strict": [
+            0,
+            0
+          ]
+        }
+      },
+      "direct": {
+        "designs": {
+          "quota": {
+            "realized_s": 15.948280833195895,
+            "expected_s": 15.795921750715934,
+            "local": {
+              "observed_count": 0,
+              "observed_rate": 0.0,
+              "expected_count": 0.0,
+              "true_rate": 0.0,
+              "variance": 0.0,
+              "both": false,
+              "both_probability": 0.0,
+              "miss_probability": 1.0,
+              "histogram": [
+                8,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "strict": {
+              "observed_count": 0,
+              "observed_rate": 0.0,
+              "expected_count": 0.0,
+              "true_rate": 0.0,
+              "variance": 0.0,
+              "both": false,
+              "both_probability": 0.0,
+              "miss_probability": 1.0,
+              "histogram": [
+                8,
+                0,
+                0,
+                0,
+                0
+              ]
+            }
+          },
+          "direction": {
+            "realized_s": 15.854137710062787,
+            "expected_s": 15.795921750715934,
+            "local": {
+              "observed_count": 0,
+              "observed_rate": 0.0,
+              "expected_count": 0.0,
+              "true_rate": 0.0,
+              "variance": 0.0,
+              "both": false,
+              "both_probability": 0.0,
+              "miss_probability": 1.0,
+              "histogram": [
+                36,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "strict": {
+              "observed_count": 0,
+              "observed_rate": 0.0,
+              "expected_count": 0.0,
+              "true_rate": 0.0,
+              "variance": 0.0,
+              "both": false,
+              "both_probability": 0.0,
+              "miss_probability": 1.0,
+              "histogram": [
+                36,
+                0,
+                0,
+                0,
+                0
+              ]
+            }
+          },
+          "uniform": {
+            "realized_s": 15.719111001119018,
+            "expected_s": 15.795921750715934,
+            "local": {
+              "observed_count": 0,
+              "observed_rate": 0.0,
+              "expected_count": 0.0,
+              "true_rate": 0.0,
+              "variance": 0.0,
+              "both": false,
+              "both_probability": 0.0,
+              "miss_probability": 1.0,
+              "histogram": [
+                70,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "strict": {
+              "observed_count": 0,
+              "observed_rate": 0.0,
+              "expected_count": 0.0,
+              "true_rate": 0.0,
+              "variance": 0.0,
+              "both": false,
+              "both_probability": 0.0,
+              "miss_probability": 1.0,
+              "histogram": [
+                70,
+                0,
+                0,
+                0,
+                0
+              ]
+            }
+          }
+        },
+        "raw_reference": 0,
+        "min_reference": 0,
+        "contacts": 904,
+        "disulfides": 2,
+        "supported": true,
+        "reference_counts": [
+          [
+            25,
+            211
+          ],
+          [
+            42,
+            177
+          ],
+          [
+            13,
+            274
+          ]
+        ],
+        "full": {
+          "ran": 8,
+          "physical": 8,
+          "local": 0,
+          "strict": 0,
+          "pass_2": 0,
+          "pass_3": 0,
+          "pass_4": 0
+        },
+        "directions": {
+          "local": [
+            0,
+            0
+          ],
+          "strict": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    "1ha8A00": {
+      "deep": {
+        "designs": {
+          "quota": {
+            "realized_s": 23.547690831823274,
+            "expected_s": 24.247582707670517,
+            "local": {
+              "observed_count": 2,
+              "observed_rate": 0.5,
+              "expected_count": 2.0,
+              "true_rate": 0.5,
+              "variance": 0.0,
+              "both": false,
+              "both_probability": 0.0,
+              "miss_probability": 0.0,
+              "histogram": [
+                0,
+                0,
+                8,
+                0,
+                0
+              ]
+            },
+            "strict": {
+              "observed_count": 0,
+              "observed_rate": 0.0,
+              "expected_count": 0.0,
+              "true_rate": 0.0,
+              "variance": 0.0,
+              "both": false,
+              "both_probability": 0.0,
+              "miss_probability": 1.0,
+              "histogram": [
+                8,
+                0,
+                0,
+                0,
+                0
+              ]
+            }
+          },
+          "direction": {
+            "realized_s": 23.82073179096915,
+            "expected_s": 24.247582707670517,
+            "local": {
+              "observed_count": 2,
+              "observed_rate": 0.5,
+              "expected_count": 2.0,
+              "true_rate": 0.5,
+              "variance": 0.0,
+              "both": false,
+              "both_probability": 0.0,
+              "miss_probability": 0.0,
+              "histogram": [
+                0,
+                0,
+                36,
+                0,
+                0
+              ]
+            },
+            "strict": {
+              "observed_count": 0,
+              "observed_rate": 0.0,
+              "expected_count": 0.0,
+              "true_rate": 0.0,
+              "variance": 0.0,
+              "both": false,
+              "both_probability": 0.0,
+              "miss_probability": 1.0,
+              "histogram": [
+                36,
+                0,
+                0,
+                0,
+                0
+              ]
+            }
+          },
+          "uniform": {
+            "realized_s": 24.253666497999802,
+            "expected_s": 24.247582707670517,
+            "local": {
+              "observed_count": 2,
+              "observed_rate": 0.5,
+              "expected_count": 2.0,
+              "true_rate": 0.5,
+              "variance": 0.03571428571428571,
+              "both": false,
+              "both_probability": 0.0,
+              "miss_probability": 0.014285714285714285,
+              "histogram": [
+                1,
+                16,
+                36,
+                16,
+                1
+              ]
+            },
+            "strict": {
+              "observed_count": 0,
+              "observed_rate": 0.0,
+              "expected_count": 0.0,
+              "true_rate": 0.0,
+              "variance": 0.0,
+              "both": false,
+              "both_probability": 0.0,
+              "miss_probability": 1.0,
+              "histogram": [
+                70,
+                0,
+                0,
+                0,
+                0
+              ]
+            }
+          }
+        },
+        "raw_reference": 0,
+        "min_reference": 1,
+        "contacts": 955,
+        "disulfides": 5,
+        "supported": true,
+        "reference_counts": [
+          [
+            82,
+            95
+          ],
+          [
+            21,
+            219
+          ],
+          [
+            33,
+            91
+          ]
+        ],
+        "full": {
+          "ran": 8,
+          "physical": 8,
+          "local": 4,
+          "strict": 0,
+          "pass_2": 0,
+          "pass_3": 0,
+          "pass_4": 0
+        },
+        "directions": {
+          "local": [
+            4,
+            0
+          ],
+          "strict": [
+            0,
+            0
+          ]
+        }
+      },
+      "direct": {
+        "designs": {
+          "quota": {
+            "realized_s": 12.399131251731887,
+            "expected_s": 12.42398462665733,
+            "local": {
+              "observed_count": 2,
+              "observed_rate": 0.5,
+              "expected_count": 1.5,
+              "true_rate": 0.375,
+              "variance": 0.015625,
+              "both": false,
+              "both_probability": 0.0,
+              "miss_probability": 0.0,
+              "histogram": [
+                0,
+                4,
+                4,
+                0,
+                0
+              ]
+            },
+            "strict": {
+              "observed_count": 0,
+              "observed_rate": 0.0,
+              "expected_count": 0.0,
+              "true_rate": 0.0,
+              "variance": 0.0,
+              "both": false,
+              "both_probability": 0.0,
+              "miss_probability": 1.0,
+              "histogram": [
+                8,
+                0,
+                0,
+                0,
+                0
+              ]
+            }
+          },
+          "direction": {
+            "realized_s": 12.34902150160633,
+            "expected_s": 12.42398462665733,
+            "local": {
+              "observed_count": 2,
+              "observed_rate": 0.5,
+              "expected_count": 1.5,
+              "true_rate": 0.375,
+              "variance": 0.015625,
+              "both": false,
+              "both_probability": 0.0,
+              "miss_probability": 0.0,
+              "histogram": [
+                0,
+                18,
+                18,
+                0,
+                0
+              ]
+            },
+            "strict": {
+              "observed_count": 0,
+              "observed_rate": 0.0,
+              "expected_count": 0.0,
+              "true_rate": 0.0,
+              "variance": 0.0,
+              "both": false,
+              "both_probability": 0.0,
+              "miss_probability": 1.0,
+              "histogram": [
+                36,
+                0,
+                0,
+                0,
+                0
+              ]
+            }
+          },
+          "uniform": {
+            "realized_s": 12.170744959730655,
+            "expected_s": 12.42398462665733,
+            "local": {
+              "observed_count": 2,
+              "observed_rate": 0.5,
+              "expected_count": 1.5,
+              "true_rate": 0.375,
+              "variance": 0.033482142857142856,
+              "both": false,
+              "both_probability": 0.0,
+              "miss_probability": 0.07142857142857142,
+              "histogram": [
+                5,
+                30,
+                30,
+                5,
+                0
+              ]
+            },
+            "strict": {
+              "observed_count": 0,
+              "observed_rate": 0.0,
+              "expected_count": 0.0,
+              "true_rate": 0.0,
+              "variance": 0.0,
+              "both": false,
+              "both_probability": 0.0,
+              "miss_probability": 1.0,
+              "histogram": [
+                70,
+                0,
+                0,
+                0,
+                0
+              ]
+            }
+          }
+        },
+        "raw_reference": 0,
+        "min_reference": 1,
+        "contacts": 955,
+        "disulfides": 5,
+        "supported": true,
+        "reference_counts": [
+          [
+            82,
+            95
+          ],
+          [
+            21,
+            219
+          ],
+          [
+            33,
+            91
+          ]
+        ],
+        "full": {
+          "ran": 8,
+          "physical": 8,
+          "local": 3,
+          "strict": 0,
+          "pass_2": 0,
+          "pass_3": 0,
+          "pass_4": 0
+        },
+        "directions": {
+          "local": [
+            3,
+            0
+          ],
+          "strict": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    "1kwgA03": {
+      "deep": {
+        "designs": {
+          "quota": {
+            "realized_s": 31.77154770726338,
+            "expected_s": 31.84829474950675,
+            "local": {
+              "observed_count": 1,
+              "observed_rate": 0.25,
+              "expected_count": 1.5,
+              "true_rate": 0.375,
+              "variance": 0.015625,
+              "both": false,
+              "both_probability": 0.0,
+              "miss_probability": 0.0,
+              "histogram": [
+                0,
+                4,
+                4,
+                0,
+                0
+              ]
+            },
+            "strict": {
+              "observed_count": 0,
+              "observed_rate": 0.0,
+              "expected_count": 0.0,
+              "true_rate": 0.0,
+              "variance": 0.0,
+              "both": false,
+              "both_probability": 0.0,
+              "miss_probability": 1.0,
+              "histogram": [
+                8,
+                0,
+                0,
+                0,
+                0
+              ]
+            }
+          },
+          "direction": {
+            "realized_s": 32.024343164637685,
+            "expected_s": 31.84829474950675,
+            "local": {
+              "observed_count": 2,
+              "observed_rate": 0.5,
+              "expected_count": 1.5,
+              "true_rate": 0.375,
+              "variance": 0.015625,
+              "both": false,
+              "both_probability": 0.0,
+              "miss_probability": 0.0,
+              "histogram": [
+                0,
+                18,
+                18,
+                0,
+                0
+              ]
+            },
+            "strict": {
+              "observed_count": 0,
+              "observed_rate": 0.0,
+              "expected_count": 0.0,
+              "true_rate": 0.0,
+              "variance": 0.0,
+              "both": false,
+              "both_probability": 0.0,
+              "miss_probability": 1.0,
+              "histogram": [
+                36,
+                0,
+                0,
+                0,
+                0
+              ]
+            }
+          },
+          "uniform": {
+            "realized_s": 32.024343164637685,
+            "expected_s": 31.84829474950675,
+            "local": {
+              "observed_count": 2,
+              "observed_rate": 0.5,
+              "expected_count": 1.5,
+              "true_rate": 0.375,
+              "variance": 0.033482142857142856,
+              "both": false,
+              "both_probability": 0.0,
+              "miss_probability": 0.07142857142857142,
+              "histogram": [
+                5,
+                30,
+                30,
+                5,
+                0
+              ]
+            },
+            "strict": {
+              "observed_count": 0,
+              "observed_rate": 0.0,
+              "expected_count": 0.0,
+              "true_rate": 0.0,
+              "variance": 0.0,
+              "both": false,
+              "both_probability": 0.0,
+              "miss_probability": 1.0,
+              "histogram": [
+                70,
+                0,
+                0,
+                0,
+                0
+              ]
+            }
+          }
+        },
+        "raw_reference": 0,
+        "min_reference": 0,
+        "contacts": 911,
+        "disulfides": 0,
+        "supported": true,
+        "reference_counts": [
+          [
+            64,
+            18
+          ],
+          [
+            51,
+            35
+          ],
+          [
+            42,
+            8
+          ]
+        ],
+        "full": {
+          "ran": 8,
+          "physical": 8,
+          "local": 3,
+          "strict": 0,
+          "pass_2": 1,
+          "pass_3": 0,
+          "pass_4": 2
+        },
+        "directions": {
+          "local": [
+            0,
+            3
+          ],
+          "strict": [
+            0,
+            0
+          ]
+        }
+      },
+      "direct": {
+        "designs": {
+          "quota": {
+            "realized_s": 18.080641040345654,
+            "expected_s": 17.855806707055308,
+            "local": {
+              "observed_count": 0,
+              "observed_rate": 0.0,
+              "expected_count": 0.0,
+              "true_rate": 0.0,
+              "variance": 0.0,
+              "both": false,
+              "both_probability": 0.0,
+              "miss_probability": 1.0,
+              "histogram": [
+                8,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "strict": {
+              "observed_count": 0,
+              "observed_rate": 0.0,
+              "expected_count": 0.0,
+              "true_rate": 0.0,
+              "variance": 0.0,
+              "both": false,
+              "both_probability": 0.0,
+              "miss_probability": 1.0,
+              "histogram": [
+                8,
+                0,
+                0,
+                0,
+                0
+              ]
+            }
+          },
+          "direction": {
+            "realized_s": 17.353664791211486,
+            "expected_s": 17.855806707055308,
+            "local": {
+              "observed_count": 0,
+              "observed_rate": 0.0,
+              "expected_count": 0.0,
+              "true_rate": 0.0,
+              "variance": 0.0,
+              "both": false,
+              "both_probability": 0.0,
+              "miss_probability": 1.0,
+              "histogram": [
+                36,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "strict": {
+              "observed_count": 0,
+              "observed_rate": 0.0,
+              "expected_count": 0.0,
+              "true_rate": 0.0,
+              "variance": 0.0,
+              "both": false,
+              "both_probability": 0.0,
+              "miss_probability": 1.0,
+              "histogram": [
+                36,
+                0,
+                0,
+                0,
+                0
+              ]
+            }
+          },
+          "uniform": {
+            "realized_s": 17.353664791211486,
+            "expected_s": 17.855806707055308,
+            "local": {
+              "observed_count": 0,
+              "observed_rate": 0.0,
+              "expected_count": 0.0,
+              "true_rate": 0.0,
+              "variance": 0.0,
+              "both": false,
+              "both_probability": 0.0,
+              "miss_probability": 1.0,
+              "histogram": [
+                70,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "strict": {
+              "observed_count": 0,
+              "observed_rate": 0.0,
+              "expected_count": 0.0,
+              "true_rate": 0.0,
+              "variance": 0.0,
+              "both": false,
+              "both_probability": 0.0,
+              "miss_probability": 1.0,
+              "histogram": [
+                70,
+                0,
+                0,
+                0,
+                0
+              ]
+            }
+          }
+        },
+        "raw_reference": 0,
+        "min_reference": 0,
+        "contacts": 911,
+        "disulfides": 0,
+        "supported": true,
+        "reference_counts": [
+          [
+            64,
+            18
+          ],
+          [
+            51,
+            35
+          ],
+          [
+            42,
+            8
+          ]
+        ],
+        "full": {
+          "ran": 8,
+          "physical": 8,
+          "local": 0,
+          "strict": 0,
+          "pass_2": 0,
+          "pass_3": 0,
+          "pass_4": 0
+        },
+        "directions": {
+          "local": [
+            0,
+            0
+          ],
+          "strict": [
+            0,
+            0
+          ]
+        }
+      }
+    }
+  },
+  "combined": {
+    "deep": {
+      "complete_s": 147.61661929101683,
+      "quota_replay_s": 84.14500028686598,
+      "designs": {
+        "quota": {
+          "replay_s": 84.14500028686598,
+          "expected_s": 84.56780164316297,
+          "local": {
+            "found": 6,
+            "expected_count": 6.999999999999999,
+            "estimate_variance": 0.0034722222222222207,
+            "all_domains_both": false,
+            "probability_all_domains_both": 0.0,
+            "pmf": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.25,
+              0.5,
+              0.25,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "strict": {
+            "found": 0,
+            "expected_count": 0.0,
+            "estimate_variance": 0.0,
+            "all_domains_both": false,
+            "probability_all_domains_both": 0.0,
+            "pmf": [
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "direction": {
+          "replay_s": 84.83816512068734,
+          "expected_s": 84.56780164316297,
+          "local": {
+            "found": 7,
+            "expected_count": 6.999999999999999,
+            "estimate_variance": 0.0034722222222222207,
+            "all_domains_both": false,
+            "probability_all_domains_both": 0.0,
+            "pmf": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.25,
+              0.5,
+              0.25,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "strict": {
+            "found": 0,
+            "expected_count": 0.0,
+            "estimate_variance": 0.0,
+            "all_domains_both": false,
+            "probability_all_domains_both": 0.0,
+            "pmf": [
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "uniform": {
+          "replay_s": 84.91846466180868,
+          "expected_s": 84.56780164316297,
+          "local": {
+            "found": 8,
+            "expected_count": 6.999999999999999,
+            "estimate_variance": 0.009424603174603172,
+            "all_domains_both": false,
+            "probability_all_domains_both": 0.0,
+            "pmf": [
+              0.0,
+              0.0,
+              0.0,
+              0.000510204081632653,
+              0.011734693877551019,
+              0.08163265306122448,
+              0.23826530612244895,
+              0.3357142857142857,
+              0.23826530612244895,
+              0.08163265306122448,
+              0.01173469387755102,
+              0.000510204081632653,
+              0.0
+            ]
+          },
+          "strict": {
+            "found": 0,
+            "expected_count": 0.0,
+            "estimate_variance": 0.0,
+            "all_domains_both": false,
+            "probability_all_domains_both": 0.0,
+            "pmf": [
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        }
+      }
+    },
+    "direct": {
+      "complete_s": 81.20059437584132,
+      "quota_replay_s": 46.428053125273436,
+      "designs": {
+        "quota": {
+          "replay_s": 46.428053125273436,
+          "expected_s": 46.07571308442857,
+          "local": {
+            "found": 2,
+            "expected_count": 1.5,
+            "estimate_variance": 0.001736111111111111,
+            "all_domains_both": false,
+            "probability_all_domains_both": 0.0,
+            "pmf": [
+              0.0,
+              0.5,
+              0.5,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "strict": {
+            "found": 0,
+            "expected_count": 0.0,
+            "estimate_variance": 0.0,
+            "all_domains_both": false,
+            "probability_all_domains_both": 0.0,
+            "pmf": [
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "direction": {
+          "replay_s": 45.5568240028806,
+          "expected_s": 46.07571308442857,
+          "local": {
+            "found": 2,
+            "expected_count": 1.5,
+            "estimate_variance": 0.001736111111111111,
+            "all_domains_both": false,
+            "probability_all_domains_both": 0.0,
+            "pmf": [
+              0.0,
+              0.5,
+              0.5,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "strict": {
+            "found": 0,
+            "expected_count": 0.0,
+            "estimate_variance": 0.0,
+            "all_domains_both": false,
+            "probability_all_domains_both": 0.0,
+            "pmf": [
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "uniform": {
+          "replay_s": 45.24352075206116,
+          "expected_s": 46.07571308442857,
+          "local": {
+            "found": 2,
+            "expected_count": 1.5,
+            "estimate_variance": 0.0037202380952380946,
+            "all_domains_both": false,
+            "probability_all_domains_both": 0.0,
+            "pmf": [
+              0.07142857142857142,
+              0.42857142857142855,
+              0.42857142857142855,
+              0.07142857142857142,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "strict": {
+            "found": 0,
+            "expected_count": 0.0,
+            "estimate_variance": 0.0,
+            "all_domains_both": false,
+            "probability_all_domains_both": 0.0,
+            "pmf": [
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        }
+      }
+    }
+  },
+  "quota_improves": false,
+  "all_supported": true,
+  "speed_identified": false
+}

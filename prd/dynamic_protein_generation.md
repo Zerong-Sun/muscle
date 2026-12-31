@@ -2,6 +2,8 @@
 
 截至 2026 年 12 月 31 日，**[B1](../molecular_dynamics/database/frontier/b1/v4/README.md) 仍缺原平衡末态或每个温度三条独立长轨迹。[B3](../molecular_dynamics/database/frontier/b3/v6/README.md) 三种方法均未确认新正题，先改进原始候选的覆盖。** 两项并行推进。真实蛋白的跨稳态速率和占比继续留空，暂停批量扩库和按占比设计。
 
+**[V29–V41 本地计划](../molecular_dynamics/database/frontier/b4_c1_c2/TRANSFER.md#next)。** 先补三个真实结构域各自缺失的接触，比较相同初速下的双向保持，按副本检验权重迁移。只有在非零整体命中池上重新计量短程校正收益，才扩大投入。[实验依据](../molecular_dynamics/database/frontier/b4_c1_c2/TRANSFER.md#tracks)
+
 **[V22–V28 主线研究](../molecular_dynamics/database/frontier/b4_c1_c2/JOINT_SAMPLING.md)。** 先独立复核整体运动与扭转势，再评价有足够位移的双向接受、非零命中池上的自适应分配和通道并列。[分工与验收](../molecular_dynamics/database/frontier/b4_c1_c2/JOINT_SAMPLING.md#next)
 
 **B4、C1、C2 主线复验。** [V14–V21 联合实测](../molecular_dynamics/database/frontier/b4_c1_c2/EVENT_FRAMEWORK.md)已完成。[下一轮计划](../molecular_dynamics/database/frontier/b4_c1_c2/EVENT_FRAMEWORK.md#next)先解决含氢排斥和未引导接触保持，再独立复验双向接受、预算分配和等待时间。 · [前期 V6–V13](../molecular_dynamics/database/frontier/b4_c1_c2/CROSS_STATE.md)
@@ -322,6 +324,8 @@ $$
 <a id="b4"></a>
 ### B4　已知 A 和 B，求连接它们的通道
 
+[V29–V41 本地进展](../molecular_dynamics/database/frontier/b4_c1_c2/TRANSFER.md#tracks)。补足 7–46、46–50、1–18 各自缺失侧，并在 1kwgA03 复核 23–3 开态保持。
+
 [V22–V28 主线进展](../molecular_dynamics/database/frontier/b4_c1_c2/JOINT_SAMPLING.md#tracks)。四条新初速轨迹在合并参考下保持开放 5 ps，单用副本 4 时未过。先在独立参考组复核整体位移与含氢排斥。
 
 **V14–V21 进展。** 按 [V14 与 V18 的复验](../molecular_dynamics/database/frontier/b4_c1_c2/EVENT_FRAMEWORK.md#joint)，下一轮同时检查氢原子、肽平面、撤力回折和未引导的接触。
@@ -341,6 +345,8 @@ $$
 
 <a id="c1"></a>
 ### C1　哪些大步提案能恢复正确的平衡权重
+
+[V29–V41 本地进展](../molecular_dynamics/database/frontier/b4_c1_c2/TRANSFER.md#tracks)。以 V38 为对照，在 64 fs 热扰动下检验双向接受、撤去引导后的保持和连续分布权重。
 
 [V22–V28 主线进展](../molecular_dynamics/database/frontier/b4_c1_c2/JOINT_SAMPLING.md#tracks)。两步对称积分降低了 14/14 个配对起点的绝对积分误差，尚需检验非局部跳跃能否有效接受。
 
@@ -364,6 +370,8 @@ $$
 
 <a id="c2"></a>
 ### C2　用带权分支集中计算稀有跃迁
+
+[V29–V41 本地进展](../molecular_dynamics/database/frontier/b4_c1_c2/TRANSFER.md#tracks)。以仅均衡方向为基线，先有非零整体命中再比较单位成本双向发现率、方差和失败费用。
 
 [V22–V28 主线进展](../molecular_dynamics/database/frontier/b4_c1_c2/JOINT_SAMPLING.md#tracks)。双向配额降低局部估计方差，主指标全池仍为零。下一轮在有非零整体命中的新池复验发现效率和完整成本。
 

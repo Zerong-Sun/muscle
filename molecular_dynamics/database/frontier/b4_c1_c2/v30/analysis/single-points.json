@@ -1,0 +1,39 @@
+{
+  "version": 30,
+  "elapsed_s": 0.9915387909859419,
+  "domains": {
+    "1e8rA00": {
+      "initial": 8,
+      "endpoints": 16,
+      "system": "a82fc885ab5b8bf9d0fe1b20b84cce854d6f11e9b4e047cc22447b8056da1951",
+      "max_abs": {
+        "coordinates": 0.0,
+        "velocities": 0.0,
+        "potential": 0.0,
+        "kinetic": 0.0
+      }
+    },
+    "1ha8A00": {
+      "initial": 8,
+      "endpoints": 16,
+      "system": "50e3fc89c9c80c8aa97c1faa0ab1722e873cc9985a083964456e71cd44fe33ca",
+      "max_abs": {
+        "coordinates": 0.0,
+        "velocities": 0.0,
+        "potential": 0.0,
+        "kinetic": 0.0
+      }
+    },
+    "1kwgA03": {
+      "initial": 8,
+      "endpoints": 16,
+      "system": "415ccbdae20e0e444db3b5eab93856e369e11e1f9c32d5cfde48f4ee146bab6d",
+      "max_abs": {
+        "coordinates": 0.0,
+        "velocities": 0.0,
+        "potential": 0.0,
+        "kinetic": 0.0
+      }
+    }
+  }
+}

@@ -1,5 +1,7 @@
 # 动态蛋白质研究｜评测、采样与训练结果
 
+[V29–V41 本地复验](b4_c1_c2/TRANSFER.md)在三个新增真实结构域测试协同变换。48 次新初速试探中 4 次通过整体检查，全部为 1kwgA03 闭到开。暂无双向重现或等精度加速结论。[单域复验](b4_c1_c2/v41/README.md) · [计划](b4_c1_c2/TRANSFER.md#next)
+
 [V22–V28 主线联合研究](b4_c1_c2/JOINT_SAMPLING.md)在 1gcyA02 生成的 3 号、7 号候选保持开放至 5 ps，但单用副本 4 未通过。仅作为开发候选。[复验曲线](b4_c1_c2/v28/README.md) · [后续计划](b4_c1_c2/JOINT_SAMPLING.md#next)
 
 [B4、C1、C2 联合研究 V14–V21](b4_c1_c2/EVENT_FRAMEWORK.md)已合入主线。直接生成 16 条路径，12 条通过几何筛选，深入复验 8 条，局部保持 2 条、整体通过 0 条。[逐项对照](b4_c1_c2/v18/README.md) · [下一轮计划](b4_c1_c2/EVENT_FRAMEWORK.md#next)

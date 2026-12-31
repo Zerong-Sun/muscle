@@ -1,0 +1,107 @@
+{
+  "assessment": {
+    "rows": [
+      {
+        "slot": 0,
+        "id": 4,
+        "initial_ok": true,
+        "end_ok": true,
+        "backbone_ok": true,
+        "native": 0.9,
+        "start": -1,
+        "traces": [
+          "CCCIII",
+          "CCIIII"
+        ],
+        "local": false,
+        "projection": [
+          0.5553094332448862,
+          0.763898911981454,
+          0.6517182589267986
+        ],
+        "strict": false,
+        "direct_local": false,
+        "direct_strict": false
+      },
+      {
+        "slot": 1,
+        "id": 5,
+        "initial_ok": true,
+        "end_ok": true,
+        "backbone_ok": true,
+        "native": 0.85,
+        "start": -1,
+        "traces": [
+          "CCCCCC",
+          "CCCCCC"
+        ],
+        "local": true,
+        "projection": [
+          0.6869807153826639,
+          0.7713716768047311,
+          0.32959829659600326
+        ],
+        "strict": false,
+        "direct_local": false,
+        "direct_strict": false
+      },
+      {
+        "slot": 2,
+        "id": 6,
+        "initial_ok": true,
+        "end_ok": true,
+        "backbone_ok": true,
+        "native": 0.95,
+        "start": -1,
+        "traces": [
+          "CCIIII",
+          "CCCIII"
+        ],
+        "local": false,
+        "projection": [
+          0.6490355580486209,
+          0.7528029884559821,
+          0.823130097596168
+        ],
+        "strict": false,
+        "direct_local": false,
+        "direct_strict": false
+      },
+      {
+        "slot": 3,
+        "id": 7,
+        "initial_ok": true,
+        "end_ok": true,
+        "backbone_ok": true,
+        "native": 0.875,
+        "start": -1,
+        "traces": [
+          "CCCIII",
+          "CCCCCI"
+        ],
+        "local": false,
+        "projection": [
+          0.7779926951657564,
+          0.8535720898607763,
+          0.8524551794142259
+        ],
+        "strict": false,
+        "direct_local": false,
+        "direct_strict": false
+      }
+    ],
+    "counts": {
+      "local": 1,
+      "strict": 0,
+      "direct_local": 0,
+      "direct_strict": 0
+    },
+    "generation_s": 34.22071374999359,
+    "physical_s": 16.82448250008747,
+    "paired_control_replay_s": 12.632659916765988,
+    "minimize_s": 7.386092958273366,
+    "propagation_s": 9.1327817926649
+  },
+  "score_s": 0.3175514158792794,
+  "total_s": 51.36274766596034
+}

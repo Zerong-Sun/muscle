@@ -1,0 +1,81 @@
+{
+  "domain": "1e8rA00",
+  "draws": {
+    "quota": {
+      "seed": 2026123131,
+      "count": 8,
+      "draw": 6,
+      "selected": [
+        1,
+        3,
+        4,
+        6
+      ],
+      "probability": 0.5
+    },
+    "direction": {
+      "seed": 2026123132,
+      "count": 36,
+      "draw": 32,
+      "selected": [
+        2,
+        3,
+        4,
+        7
+      ],
+      "probability": 0.5
+    },
+    "uniform": {
+      "seed": 2026123133,
+      "count": 70,
+      "draw": 59,
+      "selected": [
+        2,
+        3,
+        5,
+        7
+      ],
+      "probability": 0.5
+    }
+  },
+  "files": {
+    "PROTOCOL.md": "521919fd3599c8671d621a0ec84906e624cbd8453e4fc34ef38e3e4d583e1698",
+    "run31.py": "01be722ecebb96f3a859b3b12dceb8e37b6e1028a72e064b4b49afb70f84d8a0",
+    "worker31.py": "df11a43a643ac3f72770a7c381f613ea923e6354185d37aab14782e7903bb3f8",
+    "../v8/trial.py": "68c22d218ca1232039e4d2588417c9b41d5a7ecc4e82b8938c77abbae4dc6140",
+    "../../internal/system_md.py": "28570d02efbedf0edd1fd24abd673a0e3db10982dc99743693006d72f62159e1",
+    "../v25/sources.sha256": "e8400b28fabce41117a146eb0d6310f5ad6bbbc9b8ec367cc1971f0ca089a1b6"
+  },
+  "valid": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "pairs": [
+    [
+      1,
+      50
+    ],
+    [
+      2,
+      50
+    ],
+    [
+      4,
+      50
+    ]
+  ],
+  "pool": "eb527ebd0612cfcce9b4e6995a6d47bf4677159129ff687e974fb120d0bd0c9e",
+  "metadata": "78dfb6568e51c95ca650b44595658a9cd670dd8c461a6870dabc33b24a9e311d",
+  "inputs": {
+    "b2/v1/inputs/1e8rA00.npz": "7c0493e8b1478cd913b4b49e47899bc4c565792e788cc60c05780be278bcfb59",
+    "b4_c1_c2/v25/results/1e8rA00.json": "b788034c3142499780366f847ba12878e20397dbf2c182ad90784e48eccbe09d",
+    "internal/data/1e8rA00.pdb": "c106a8e059199d8a03097b3bcce0b9593a9d6363dd4064500a5c8f7840b1ef53",
+    "internal/data/1e8rA00.bonds": "3e6b7d083f3689178cf008680efe32f7c87fe03d21166fcf18e4fe18d767bf11"
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "version": 36,
+  "domains": {
+    "1e8rA00": {
+      "clock": {
+        "setup_s": 0.25430174986831844,
+        "shared_s": 0.08598683425225317,
+        "archive_and_control_s": 0.03413745644502342,
+        "total_s": 53.124729707837105
+      },
+      "field": {
+        "scale": 0.22504417751393085,
+        "field_rms_nm": 0.005401060260334341,
+        "field_max_nm": 0.02864337036665838,
+        "max_log_balance": 4.440892098500626e-16,
+        "source_adjustment_nm": 3.682340103949855e-07
+      }
+    },
+    "1ha8A00": {
+      "clock": {
+        "setup_s": 0.16483091609552503,
+        "shared_s": 0.0645097082015127,
+        "archive_and_control_s": 0.028965674340724945,
+        "total_s": 44.016380874905735
+      },
+      "field": {
+        "scale": 0.33194438434677603,
+        "field_rms_nm": 0.007966665224322624,
+        "field_max_nm": 0.024615459769232757,
+        "max_log_balance": 4.440892098500626e-16,
+        "source_adjustment_nm": 6.828451581952777e-07
+      }
+    },
+    "1kwgA03": {
+      "clock": {
+        "setup_s": 0.18123704195022583,
+        "shared_s": 0.09852004097774625,
+        "archive_and_control_s": 0.03666754555888474,
+        "total_s": 63.94125183392316
+      },
+      "field": {
+        "scale": 0.23070727688937978,
+        "field_rms_nm": 0.005536974645345114,
+        "field_max_nm": 0.019563057845265637,
+        "max_log_balance": 2.220446049250313e-16,
+        "source_adjustment_nm": 2.049275082960378e-08
+      }
+    }
+  },
+  "combined": {
+    "setup_s": 0.6003697079140693,
+    "shared_s": 0.24901658343151212,
+    "archive_and_control_s": 0.0997706763446331,
+    "total_s": 161.082362416666
+  },
+  "files": {
+    "protocol.sha256": "3aa84d7db7dbc78716d573a4d2a43756e0e64cc3083ce93569941fe4c2e6d3b4",
+    "results/1e8rA00/ledger.json": "70c124c2bdee2b51f52c64c4492783a98705dcae555dfaae64e635fc3a2e7755",
+    "results/1e8rA00/shots.csv": "c0598cc0efb4fb98643a136bccda3b146a0c9801211ccf96c757c8f9f9b0a607",
+    "results/1e8rA00/states.npz": "3d8e13bde0a9c25a5bef38070127ac672cc5b8361f1f66ebe93700aaf6740716",
+    "results/1ha8A00/ledger.json": "7601d97336542d094c00423dee7fee870822414f76435977d9ca741ed70517ed",
+    "results/1ha8A00/shots.csv": "9337ed16484fbb3160b603ded97e20e6f82d03eb3161cc3d2a2a60c1f8480b17",
+    "results/1ha8A00/states.npz": "92ab94e53ea740dfbeebd521d0264785c55660f646a80774d31a20920d10144f",
+    "results/1kwgA03/ledger.json": "1ddf24353323853e739bb7d43b7f5fb0966203a7b6799d9b71997ba1bbcc6a7b",
+    "results/1kwgA03/shots.csv": "9e9148848a52941b6b0ad8951b4c99a1257f29797e99120e02952a6d192c4448",
+    "results/1kwgA03/states.npz": "295821efecb2aa925202c40af3314e25b8cf9e046c7dfe9a658dc58a3c611a47"
+  },
+  "single_points": "0275b5048e9b5f316ec59578904cd8590a973671013be736cad481763fda0477",
+  "offline_s": 0.14814333291724324
+}

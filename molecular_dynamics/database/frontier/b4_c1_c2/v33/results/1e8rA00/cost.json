@@ -1,0 +1,20 @@
+{
+  "system": "a82fc885ab5b8bf9d0fe1b20b84cce854d6f11e9b4e047cc22447b8056da1951",
+  "input": "b56ccd3922e23b824d31e9a2d119e209260a7e117d03cd8e25de7b018fcb08c3",
+  "rotor": [
+    1,
+    "MET"
+  ],
+  "domain": "1e8rA00",
+  "bond_error_nm": 4.3021142204224816e-16,
+  "setup_s": 0.11059366702102125,
+  "pilot_draw_s": 0.7727249159943312,
+  "cached_energy_s": 2.353657624917105,
+  "online_cells": 384,
+  "sampling_s": {
+    "direct": 0.004152666078880429,
+    "expanded": 0.003937834175303578
+  },
+  "audit_energy_s": 0.0002636248245835304,
+  "total_s": 3.2547190829645842
+}

@@ -1,0 +1,11 @@
+{
+  "elapsed_s": 0.15814041695557535,
+  "v31_hashes": {
+    "1e8rA00/deep.npz": "db6bd9bbb3de555973a290fdc9cf78cb79dd2a5268281ef74551809e48a6a34f",
+    "1e8rA00/direct.npz": "66e9fb61b99c02e79db0fa6dbaea32af91ba1665a107e5b6a5e99889f0943a9e",
+    "1ha8A00/deep.npz": "84ea9086bdb857b56b58ffcad5a219c733e927f0eccb2bcaaeff15b52191054c",
+    "1ha8A00/direct.npz": "75cb738a57e594d002f6a702b22f4f0da4c07c8af65f7914801c950e4c5c44b7",
+    "1kwgA03/deep.npz": "23bd27fc8185c023856340c7c3433376cf26b4ff744ce55d887de35f6425f70c",
+    "1kwgA03/direct.npz": "b9053731e72df3c745bdbd318c63b14e156164c0855e456c43ce547fa5e13c72"
+  }
+}
