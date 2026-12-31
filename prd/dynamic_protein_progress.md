@@ -1,10 +1,10 @@
-# 动态蛋白质研究进度｜P0 六项已复核，B1 和 B3 仍未通过
+# 动态蛋白质研究进度｜B1 仍缺六条独立轨迹，B3 新盲评未确认正题
 
 截至 2026 年 12 月 31 日，[13 条研究分支](#git)的 21 个方向均已合入主线。**A1 的盲测工具和 A2 的证据索引通过本阶段验收。另有 6 项仅在合成体系通过，5 项局部通过，7 项未通过，1 项尚未启动设计。** 真实蛋白的跨稳态计时、可靠占比和等精度百倍加速均未证实。
 
 **2026 年 12 月 31 日，跨态研究进展。** [V14–V21 联合实测](../molecular_dynamics/database/frontier/b4_c1_c2/EVENT_FRAMEWORK.md)在 1gcyA02 直接生成 16 条路径，8 条进入深入复验，局部保持 2 条，整体通过 0 条。单角度统计校正已通过，整蛋白跳跃仍无跨态接受。事件模型缺少完整双向训练事件。保留原主线评级。[下一轮计划](../molecular_dynamics/database/frontier/b4_c1_c2/EVENT_FRAMEWORK.md#next)
 
-[六项复核报告](../molecular_dynamics/database/frontier/p0/v1/README.md) · [验收总览](#verdicts) · [逐项证据](#tracks) · [下一轮顺序](#next) · [验收清单 CSV](dynamic_protein_progress/2026-12-31-p0.csv) · [研究计划](dynamic_protein_generation.md#map) · [B3 研究与验收](../molecular_dynamics/database/frontier/b3/v4/RECORD.md) · [D2 至 D4、E2 至 E4 交接](dynamic_protein_progress/2026-12-30-d2-e4-v2.md) · [Villin 五轮 GPU 实测](../molecular_dynamics/database/frontier/b4_c1_c2/README.md) · [B4、C1、C2 实验交接](dynamic_protein_progress/2026-12-30-b4-c1-c2.md) · [已知结论与在研事项](#results) · [GitHub 推送记录](#git) · [核对依据](#sources) · [合并前逐项快照](dynamic_protein_progress/2026-12-30.csv)
+[六项复核报告](../molecular_dynamics/database/frontier/p0/v1/README.md) · [验收总览](#verdicts) · [逐项证据](#tracks) · [下一轮顺序](#next) · [验收清单 CSV](dynamic_protein_progress/2026-12-31-b1-b3.csv) · [研究计划](dynamic_protein_generation.md#map) · [B3 研究与验收](../molecular_dynamics/database/frontier/b3/v4/RECORD.md) · [D2 至 D4、E2 至 E4 交接](dynamic_protein_progress/2026-12-30-d2-e4-v2.md) · [Villin 五轮 GPU 实测](../molecular_dynamics/database/frontier/b4_c1_c2/README.md) · [B4、C1、C2 实验交接](dynamic_protein_progress/2026-12-30-b4-c1-c2.md) · [已知结论与在研事项](#results) · [GitHub 推送记录](#git) · [核对依据](#sources) · [合并前逐项快照](dynamic_protein_progress/2026-12-30.csv)
 
 <a id="verdicts"></a>
 ## 哪些结果已经通过验收
@@ -19,23 +19,23 @@
 | 未通过 | 7 | A3、B1、B3、D1、D2、D3、E2 | 已有试验触发停止条件，维持旧方案或撤回相应输出。 |
 | 未启动 | 1 | D4 | D4 已做排序复核。按占比设计和独立功能验证尚缺输入。 |
 
-**下一步优先补 B1 独立副本。** 320 K 和 348 K 各缺三条，先到齐的温度先验。B3 旧对照能稳定误报，只有新正题与对照封存后才重启正式评测。[六项复核记录](../molecular_dynamics/database/frontier/p0/v1/README.md) · [上一版清单](dynamic_protein_progress/2026-12-31-review.csv)
+**下一步先补 B1 原始数据，同时复查 B3 候选生成。** [B1 来源与重启检查](../molecular_dynamics/database/frontier/b1/v4/README.md)未找到可直接复用的平衡末态。先收齐的温度先验。[B3 新题盲评](../molecular_dynamics/database/frontier/b3/v6/README.md)三法均确认 0/3，对照告警 0/2。另留一正一对照，方法冻结前不发放。[上轮清单](dynamic_protein_progress/2026-12-31-p0.csv)
 
 早期分支状态按 2026-12-30 01:18:20（UTC+8）的合并前快照统计，E1 逐文件记录追加于 01:18:27。CSV 和 JSON 保留当时的提交号、状态和本地路径。[历史附件与 B3 归档](#local-files)列在文末。
 
 <a id="tracks"></a>
 ## 1　逐项证据、限制与下一步
 
-按建议优先级排列。P0 先做独立验证，P1 只做限量对照，P2 暂不追加专项预算。点击方向名查看原报告，点击“核对”查看关键依据，末列跳转至对应的下一步和验收条件。每项的负责人角色、输入、时限和判据见[研究计划](dynamic_protein_generation.md#map)和[任务分工表](dynamic_protein_tracks.csv)。表中数据来自 2026 年 12 月 29–30 日的研究归档，主线合并记录截至 12 月 31 日。各方向皆已合入，版本见[提交记录](#git)。
+按建议优先级排列。P0 先做独立验证，P1 只做限量对照，P2 暂不追加专项预算。点击方向名查看原报告，点击“核对”查看关键依据，末列跳转至对应的下一步和验收条件。每项的负责人角色、输入、时限和判据见[研究计划](dynamic_protein_generation.md#map)和[任务分工表](dynamic_protein_tracks.csv)。表中数据来自 2026 年 12 月 29–31 日的研究归档，主线合并记录截至 12 月 31 日。各方向皆已合入，版本见[提交记录](#git)。
 
 | 方向与报告 | 优先级 | 验收与范围 | 关键结果 | 问题与处置 | 下一步 |
 |---|---|---|---|---|---|
-| [A1 盲测与反例](../molecular_dynamics/database/frontier/a1/v2/README.md) | P0 | **通过** · 评测工具 | 20/20 项自检、52/52 组时间重排通过。登记 B3 已暴露题 44 道，核对 9 份冻结预测。[核对](../molecular_dynamics/database/frontier/a1/v2/results/2026-12-31/01-p0/a1_exposed.csv) | 暂无独立新题与对照，旧题限回归。 | [查新题](dynamic_protein_generation.md#next-a1) |
+| [A1 盲测与反例](../molecular_dynamics/database/frontier/b3/v6/README.md#freeze) | P0 | **通过** · 评测工具 | 工具自检 20/20、重排 52/52。B3 新增 5 道已评分题，共 49 道限回归。[核对](../molecular_dynamics/database/frontier/b3/v6/results/2026-12-31/02-audit/exposed.csv) | 另封存一正一对照，未发放。程序同机隔离，未做第三方认证。 | [核查盲性](dynamic_protein_generation.md#next-a1) |
 | [A2 数据与物理标签](../molecular_dynamics/database/frontier/a2/v2/README.md) | P0 | **通过** · 证据索引 | B3 共 3,810 次运行。扣除历史 870 条和完全重复 1,542 条，留 1,398 条审计索引。[核对](../molecular_dynamics/database/frontier/a2/v2/results/2026-12-31/01-p0/a2_sources.csv) | 原 6,673 条证据表不变，搜索步不得赋物理时间。 | [核新批次](dynamic_protein_generation.md#next-a2) |
 | [A4 未见折叠泛化](../molecular_dynamics/database/frontier/a4/v2/README.md) | P0 | **局部通过** · 泛化风险复核 | 补 10 条短参照。原 50 对比较有 40 对在第三次重现，合并后 15/15 个告警组合仍在。[核对](../molecular_dynamics/database/frontier/a4/v2/results/2026-12-31/01-p0/a4_pairs.csv) | 新增单对告警未复现。44 题分 25 组，19 题家族待核，继续模拟复核。 | [排除近邻](dynamic_protein_generation.md#next-a4) |
-| [B1 慢变量和状态边界](../molecular_dynamics/database/frontier/b1/v3/README.md) | P0 | **未通过** · 离散状态 | 1kwgA03 在 320 K 的接触交并比为 0.630。仅几何能判侧的 342 帧中，228 帧来自 4 号。[核对](../molecular_dynamics/database/frontier/b1/v3/results/2026-12-31/01-p0/b1_influence.csv) | 348 K 去掉任一副本仍失败。两温度各缺三条新副本，保留连续坐标。 | [补独立副本](dynamic_protein_generation.md#next-b1) |
+| [B1 慢变量和状态边界](../molecular_dynamics/database/frontier/b1/v4/README.md) | P0 | **未通过** · 离散状态 | 1kwgA03 回放 11,140 帧。320 K 和 348 K 各新增 0/3 条合格轨迹。[核对](../molecular_dynamics/database/frontier/b1/v4/results/2026-12-31/02-source/restart.csv) | 原带水结构与生产盒组合有 195 对水氧间距小于 2 Å。缺原平衡末态，只交连续坐标。 | [补原始数据](dynamic_protein_generation.md#next-b1) |
 | [B2 大幅构象提案](../molecular_dynamics/database/frontier/b2/v3/README.md) | P0 | **局部通过** · 短时结构候选 | 旧长轨迹中 9/12 个起点重现同组接触并保持三帧，整体 0.10 nm 邻域为 0/12。[核对](../molecular_dynamics/database/frontier/b2/v3/results/2026-12-31/01-p0/b2_starts.csv) | 1kwgA03 三项接触均未保持。1 ns 取帧不能排除短暂进入。 | [核独立重达](dynamic_protein_generation.md#next-b2) |
-| [B3 未知终态搜索](../molecular_dynamics/database/frontier/b3/v5/README.md) | P0 | **未通过** · 未知终态发现 | v4 轨迹 0/3、补充晶体 0/3、探索晶体 0/1。回查 226 对，a05 误报在 6/6 个种子间有近邻支持。[核对](../molecular_dynamics/database/frontier/b3/v5/results/2026-12-31/01-p0/b3_contrast.csv) | h02 仅限开发，c02 缺全链确认。未新增盲评，保留原基线。 | [验新题](dynamic_protein_generation.md#next-b3) |
+| [B3 未知终态搜索](../molecular_dynamics/database/frontier/b3/v6/README.md) | P0 | **未通过** · 未知终态发现 | v6 新题盲评 450 次运行，三法各确认 0/3，对照告警 0/2。[核对](../molecular_dynamics/database/frontier/b3/v6/results/2026-12-31/02-audit/methods.csv) | 每法每道正题的 384 个原始候选均未进入距 B 0.14 nm 的范围。保留原基线。 | [改善候选覆盖](dynamic_protein_generation.md#next-b3) |
 | [C5 溶剂与环境隐变量](../molecular_dynamics/database/frontier/c5/README.md) | P1 | **局部通过** · 环境效应 | Villin 0.2 ps 窗口中，换水后越界概率差的均方根为 16.67 个百分点，区间为 10.95 至 21.39。[核对](../molecular_dynamics/database/frontier/c5/v1/replication/results/2026-12-29/C5-check-002/environment.csv) | 超过 10 个百分点容差。只证实短时水环境影响，离子作用未定。 | [换起点复验](dynamic_protein_generation.md#next-c5) |
 | [B4 已知端点的路径](../molecular_dynamics/database/frontier/b4/README.md) | P1 | **合成通过** · 已知端点路径 | 高势垒模型每法 262,144 条路径，分界法和精确条件法分别加速 65.87 倍和 80.23 倍。[核对](../molecular_dynamics/database/frontier/b4/v3/results/2026-12-30/B4-003/summary.json) | 公开题筛出 14/18 个候选，尚无真实通道或自然跨态时长。 | [核对通道](dynamic_protein_generation.md#next-b4) |
 | [C2 带权分支与通量](../molecular_dynamics/database/frontier/c2/README.md) | P1 | **合成通过** · 分支通量 | 稀有三阱模型中，24 槽的两种逐步分支方案均通过两次固定精度复验。[核对](../molecular_dynamics/database/frontier/c2/results/2026-12-30/C2-003/confirm.csv) | 713 倍是均方误差与 CPU 秒乘积的改善。直接法复验不稳，不能报交付倍数。 | [检查稳态](dynamic_protein_generation.md#next-c2) |
@@ -133,7 +133,7 @@ K03、K04 依据[计时设计](../molecular_dynamics/database/frontier/e1/v2/MET
 
 | 优先级 | 建议排期与方向 | 本轮需要做出的决定 |
 |---|---|---|
-| [P0 · 6 项](dynamic_protein_generation.md#p0) | 先补 B1 的独立长轨迹，B2 同步核对候选重达。A1、A2、A4 查新题来源和近邻后，B3 按原预算判分 | 维持连续坐标和原搜索基线。未过边界不计时，对照告警不放行 |
+| [P0 · 6 项](dynamic_protein_generation.md#p0) | B1 追查原始输入，B2 继续核对候选重达。B3 只改候选生成。A1、A2、A4 检查题目隔离、来源和近邻 | 维持连续坐标与原搜索基线。未过边界不计时，未确认或有误报不放行 |
 | [P1 · 7 项](dynamic_protein_generation.md#p1) | C5、B4 查环境和路径，C2、C3、C4 复核统计量。D1 做等预算小试，E1 分摊合格批次成本 | 只在证据对应的体系和任务内采用。无边界时不计跨态时间，无盲测改进时不扩库 |
 | [P2 · 8 项](dynamic_protein_generation.md#p2) | A3、C1 等独立读数与可核验权重，D2、D3 等可比成本，E2 至 E4 等设备、混合或存储条件变化，D4 等上游和配对数据 | 条件未变时保留原方案。D2 的分项计时可随已有任务采集，不另开专项 |
 
@@ -142,11 +142,11 @@ K03、K04 依据[计时设计](../molecular_dynamics/database/frontier/e1/v2/MET
 <a id="sources"></a>
 ## 5　统计范围与复查入口
 
-**本轮复核依据。** [最新 21 项清单](dynamic_protein_progress/2026-12-31-p0.csv)更新前六行，其余 15 行沿用下列评审的主线依据。[复算记录](../molecular_dynamics/database/frontier/p0/v1/README.md#replay)可核对各表。
+**本轮复核依据。** [最新 21 项清单](dynamic_protein_progress/2026-12-31-b1-b3.csv)更新 A1、B1、B3，其余 18 项沿用[六项复核时的清单](dynamic_protein_progress/2026-12-31-p0.csv)。[冻结预测](https://github.com/Zerong-Sun/muscle/commit/d1d21905)先于揭盲。[本轮归档](https://github.com/Zerong-Sun/muscle/tree/d4126be610f54fdb93de5b524d2bda9e25a483db/molecular_dynamics/database/frontier)保留原始结果及核对脚本。
 
 **上次评审的依据。** 截至 2026 年 12 月 31 日，逐项对照[主线原始报告](https://github.com/Zerong-Sun/muscle/tree/d36e6fb6e17bb7458d0b581022ab93b57c2aaf62/molecular_dynamics/database/frontier)、[调整前的研究计划](https://github.com/Zerong-Sun/muscle/blob/d36e6fb6e17bb7458d0b581022ab93b57c2aaf62/prd/dynamic_protein_generation.md)、[上一版进度](https://github.com/Zerong-Sun/muscle/blob/d36e6fb6e17bb7458d0b581022ab93b57c2aaf62/prd/dynamic_protein_progress.md)和[原任务表](https://github.com/Zerong-Sun/muscle/blob/d36e6fb6e17bb7458d0b581022ab93b57c2aaf62/prd/dynamic_protein_tracks.csv)。[逐项验收清单](dynamic_protein_progress/2026-12-31-review.csv)含 21 行，每行保留报告和证据路径。验收分类与优先级是本次评审判断，历史数值来自对应原件。未合入的在研材料不改变本表评级。
 
-复核使用已有输出。检查了 [B1 边界与投影](../molecular_dynamics/database/frontier/b1/v2/verify.py)、[B3 记录与链接](../molecular_dynamics/database/frontier/b3/v2/check_release.py)、[B4、C1、C2 对照](../molecular_dynamics/database/frontier/verify_b4_c1_c2.sh)、[D2 至 D4、E2 至 E4 第二轮结果](../molecular_dynamics/database/frontier/verify_round2.py)及 [E1 归档](../molecular_dynamics/database/frontier/e1/v2/check.py)。B1 全原子部分只核对文件摘要。本轮没有新增物理轨迹、盲测样本或功能测量。
+复核使用已有输出。检查了 [B1 边界与投影](../molecular_dynamics/database/frontier/b1/v2/verify.py)、[B3 记录与链接](../molecular_dynamics/database/frontier/b3/v2/check_release.py)、[B4、C1、C2 对照](../molecular_dynamics/database/frontier/verify_b4_c1_c2.sh)、[D2 至 D4、E2 至 E4 第二轮结果](../molecular_dynamics/database/frontier/verify_round2.py)及 [E1 归档](../molecular_dynamics/database/frontier/e1/v2/check.py)。B1 全原子部分只核对文件摘要。上次评审没有新增物理轨迹、盲测样本或功能测量。
 
 - **本地口径。** [dynamic_protein_generation.md](dynamic_protein_generation.md)规定任务范围，[dynamic_protein_tracks.csv](dynamic_protein_tracks.csv)保留 21 个编号。研究数据以表中所引版本为准。早期[六体系 108 次试验](#local-7)仍为历史基线，只有 5 次进入时间预算、0 次四项共同达标，不与新版本的副本或题目重复累计。
 - **合并前的远端记录。** 用 `git ls-remote --heads origin` 读取分支头，按提交号读取 Git 树，将报告和代表性结果与本地文件逐项比较。`git hash-object --no-filters` 可核对本地内容。快照中标记已推送仅表示所列文件在该提交中可核实，不表示全量附件已逐个复现、分支已合并或科学目标已通过。
@@ -166,4 +166,4 @@ K03、K04 依据[计时设计](../molecular_dynamics/database/frontier/e1/v2/MET
 - <a id="local-7"></a>六体系 108 次试验见 `molecular_dynamics/database/frontier/internal/README.md`。
 
 
-**本轮文件。** [dynamic_protein_generation.md](dynamic_protein_generation.md#map) · [dynamic_protein_tracks.csv](dynamic_protein_tracks.csv) · [2026-12-31-p0.csv](dynamic_protein_progress/2026-12-31-p0.csv)。21 份方向报告和对应的原始表格逐行列在[证据表](#tracks)。
+**本轮文件。** [dynamic_protein_generation.md](dynamic_protein_generation.md#map) · [dynamic_protein_tracks.csv](dynamic_protein_tracks.csv) · [2026-12-31-b1-b3.csv](dynamic_protein_progress/2026-12-31-b1-b3.csv)。21 份方向报告和对应的原始表格逐行列在[证据表](#tracks)。
