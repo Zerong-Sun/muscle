@@ -1,0 +1,1 @@
+Python call signature validation for drudeMass failed before creating OpenMM contexts. No MD steps executed. The launcher now preserves the wrapped signature. The measurement uses the unchanged protocol and seeds.

@@ -1,0 +1,28 @@
+{
+  "source_sha256": "d927904a45d288f891ae2ea9b261f236c200df299ef0700c0f958fe71a74d126",
+  "protocol_sha256": "508590797f0486033392e1329f9fa47cd1bc3c2d776acdb8a0b2e5bd30bbe8c0",
+  "seed": 2026123117,
+  "python": "3.11.5",
+  "numpy": "2.4.6",
+  "platform": "macOS-26.5.2-arm64-arm-64bit",
+  "replicas": 5,
+  "frames": 400,
+  "stride_ns": 1,
+  "events": 13,
+  "known_events": 8,
+  "known_ties": 4,
+  "training_events": 0,
+  "supported": false,
+  "synthetic_max_abs_error": 0.0062690116965877785,
+  "scenario_samples": 1000,
+  "scenario_switches": 1685,
+  "seconds": {
+    "read_and_extract": 0.016792708076536655,
+    "fit": 0.0002151669468730688,
+    "score_and_write": 0.12776558310724795,
+    "sample_1000": 0.025536624947562814,
+    "write_draws": 0.0036932090297341347,
+    "synthetic": 1.3921748329885304,
+    "total_before_summary": 1.5661781670060009
+  }
+}

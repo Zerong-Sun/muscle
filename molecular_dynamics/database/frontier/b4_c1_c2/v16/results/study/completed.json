@@ -1,0 +1,89 @@
+{
+  "ledger": [
+    {
+      "index": 3,
+      "cold_s": 24.540484082885087,
+      "receipt": "343b479cd27a25a6fe6233581df7318a16787f7b022c7c759704c309fdf27aef"
+    },
+    {
+      "index": 4,
+      "cold_s": 22.720497207948938,
+      "receipt": "963c76ebbefe884ff5d98fe5f8ba9e813b039e88c8f4fad08e9dea5b28f19683"
+    },
+    {
+      "index": 13,
+      "cold_s": 21.897801290964708,
+      "receipt": "ba9ea517611b9dbe19c0f5908c77cc1e56e839e3cc82e55888f2f7038acc3770"
+    },
+    {
+      "index": 11,
+      "cold_s": 22.874964707996696,
+      "receipt": "dbc8c9ab373bf7cc72006ee6f3f37198856d1ee0c208e4f261926f5d1510b015"
+    },
+    {
+      "index": 6,
+      "cold_s": 23.003237708006054,
+      "receipt": "4f4f1fd116910c38dfb746105e5a2496d0591cc76178ff2d836cc65cf712d135"
+    },
+    {
+      "index": 14,
+      "cold_s": 19.281738207908347,
+      "receipt": "7bcbc9a64cdef373bf4af7b0d8830ee7bb6f05c6098a2fcfbb57b18a4c866acf"
+    },
+    {
+      "index": 1,
+      "cold_s": 19.53330845804885,
+      "receipt": "1fd7dc0fbb5f17dcb910be144465fca7d7dd237fe8a41518ac13c9becdd09ce5"
+    },
+    {
+      "index": 0,
+      "cold_s": 22.323380041867495,
+      "receipt": "e521497753722bddcfb984a38e1de4fead5a83974d6e702c8afdd1ce39b59d2d"
+    },
+    {
+      "index": 12,
+      "cold_s": 22.854271583026275,
+      "receipt": "11137f3aa7802ee6744332fb1ace96aa0093af7b13c757b05ab6a80e58869062"
+    },
+    {
+      "index": 5,
+      "cold_s": 22.053403957979754,
+      "receipt": "aab8882be9862ea8f8ec8e36d6f27a1a81bdb7528f5e14355b727a5a3ef0db73"
+    },
+    {
+      "index": 2,
+      "cold_s": 24.009792166994885,
+      "receipt": "5dba94e75af366fb030b629e75cd8d497ebb968b08a0e672fb978936bd5161d9"
+    },
+    {
+      "index": 10,
+      "cold_s": 26.3205429171212,
+      "receipt": "3468f5d687c830f5aae5cffc13d56a46bcb1e2f8823dd168722379c560181fd0"
+    },
+    {
+      "index": 9,
+      "cold_s": 26.179258666932583,
+      "receipt": "132fb29e0ed8aa66c4540aad3a91f3000e2aa77b93246bfd03ce1e92d3e0d95f"
+    },
+    {
+      "index": 8,
+      "cold_s": 22.622297290945426,
+      "receipt": "24aa225bbf3ab2bf233e4a52775f89c109b9fcf4d94be648b0a19508db947c42"
+    },
+    {
+      "index": 15,
+      "cold_s": 24.598673125030473,
+      "receipt": "794ca8695e3f01b3268c463458594871dbc9e9939eba0735499687859e505e27"
+    },
+    {
+      "index": 7,
+      "cold_s": 24.714332374976948,
+      "receipt": "c5351170cf8775b415b3326931715e60952df0858c5bab775043af1fad051c94"
+    }
+  ],
+  "pilot_s": 25.937880957964808,
+  "dispatch_s": 0.006307333940640092,
+  "setup_s": 0.024314667098224163,
+  "allocation": "e8ca8e773b94d0ad6683aab1c4cb67bbd7cf3400c0d4bf9b3cede0621a37deb8",
+  "elapsed_s": 395.50315054203384
+}

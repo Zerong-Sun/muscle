@@ -1,0 +1,10 @@
+{
+  "times": {
+    "build": 3.867148624965921,
+    "gpu": 113.74142662482336,
+    "total": 117.61070495797321
+  },
+  "freeze": "d70afcfbd369ed23f27953bc7c88a824daf1ecd6cda52c1e089bfca1798b5994",
+  "md_hash": "daaa39720948b27f138c325bc86e0b6b10b5de65892b83e819375cb6028f6474",
+  "proposal": "a68b8b2cdd7b69ac1551d0c1bbce5f8846a74c0aa5fa1fa65c6aea45c6ff3ac1"
+}

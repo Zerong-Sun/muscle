@@ -1,0 +1,709 @@
+{
+  "elapsed_s": 1.1015103328973055,
+  "candidates": [
+    {
+      "block": 0,
+      "slot": 0,
+      "loss": 0.8327299074356785,
+      "iterations": 110,
+      "converged": false,
+      "nodes": [
+        {
+          "min_nm": 0.5699743889789631,
+          "max_nm": 0.743236602926041,
+          "flips": 0,
+          "clashes": 0,
+          "ok": true
+        },
+        {
+          "min_nm": 0.6203815652521902,
+          "max_nm": 0.7760018904293635,
+          "flips": 0,
+          "clashes": 0,
+          "ok": true
+        },
+        {
+          "min_nm": 0.6798542948591016,
+          "max_nm": 0.813838342759846,
+          "flips": 0,
+          "clashes": 0,
+          "ok": true
+        },
+        {
+          "min_nm": 0.7479444521912109,
+          "max_nm": 0.856740164630781,
+          "flips": 0,
+          "clashes": 0,
+          "ok": true
+        },
+        {
+          "min_nm": 0.8240097855620148,
+          "max_nm": 0.9251174246794203,
+          "flips": 0,
+          "clashes": 0,
+          "ok": true
+        }
+      ]
+    },
+    {
+      "block": 0,
+      "slot": 1,
+      "loss": 2.0256248005832953,
+      "iterations": 110,
+      "converged": false,
+      "nodes": [
+        {
+          "min_nm": 0.5699743889789631,
+          "max_nm": 0.743236602926041,
+          "flips": 0,
+          "clashes": 0,
+          "ok": true
+        },
+        {
+          "min_nm": 0.6333341301960467,
+          "max_nm": 0.7830916127368323,
+          "flips": 0,
+          "clashes": 0,
+          "ok": true
+        },
+        {
+          "min_nm": 0.72182539115625,
+          "max_nm": 0.8380669276794729,
+          "flips": 0,
+          "clashes": 0,
+          "ok": true
+        },
+        {
+          "min_nm": 0.8341593978293146,
+          "max_nm": 0.9492739874858672,
+          "flips": 0,
+          "clashes": 0,
+          "ok": true
+        },
+        {
+          "min_nm": 0.9677868517107046,
+          "max_nm": 1.0903096943604742,
+          "flips": 0,
+          "clashes": 0,
+          "ok": true
+        }
+      ]
+    },
+    {
+      "block": 0,
+      "slot": 2,
+      "loss": 3.7215402073473927,
+      "iterations": 110,
+      "converged": false,
+      "nodes": [
+        {
+          "min_nm": 0.5699743889789631,
+          "max_nm": 0.743236602926041,
+          "flips": 0,
+          "clashes": 0,
+          "ok": true
+        },
+        {
+          "min_nm": 0.6431178497236814,
+          "max_nm": 0.7863807090851522,
+          "flips": 0,
+          "clashes": 0,
+          "ok": true
+        },
+        {
+          "min_nm": 0.7620438211203039,
+          "max_nm": 0.8814583968577391,
+          "flips": 0,
+          "clashes": 0,
+          "ok": true
+        },
+        {
+          "min_nm": 0.9207797932910106,
+          "max_nm": 1.057600854626023,
+          "flips": 0,
+          "clashes": 0,
+          "ok": true
+        },
+        {
+          "min_nm": 1.083398501392436,
+          "max_nm": 1.2553267381651507,
+          "flips": 0,
+          "clashes": 0,
+          "ok": true
+        }
+      ]
+    },
+    {
+      "block": 0,
+      "slot": 3,
+      "loss": 5.979342916083583,
+      "iterations": 110,
+      "converged": false,
+      "nodes": [
+        {
+          "min_nm": 0.5699743889789631,
+          "max_nm": 0.743236602926041,
+          "flips": 0,
+          "clashes": 0,
+          "ok": true
+        },
+        {
+          "min_nm": 0.6491469081128038,
+          "max_nm": 0.7875270694791641,
+          "flips": 0,
+          "clashes": 0,
+          "ok": true
+        },
+        {
+          "min_nm": 0.7988365785418299,
+          "max_nm": 0.9364137039440653,
+          "flips": 0,
+          "clashes": 1,
+          "ok": false
+        },
+        {
+          "min_nm": 1.0060926829266317,
+          "max_nm": 1.1649563857672247,
+          "flips": 0,
+          "clashes": 0,
+          "ok": true
+        },
+        {
+          "min_nm": 1.170449947429146,
+          "max_nm": 1.4172369349614067,
+          "flips": 0,
+          "clashes": 0,
+          "ok": true
+        }
+      ]
+    },
+    {
+      "block": 1,
+      "slot": 0,
+      "loss": 0.9816321905959481,
+      "iterations": 110,
+      "converged": false,
+      "nodes": [
+        {
+          "min_nm": 0.5699743889789631,
+          "max_nm": 0.743236602926041,
+          "flips": 0,
+          "clashes": 0,
+          "ok": true
+        },
+        {
+          "min_nm": 0.6197575266476095,
+          "max_nm": 0.7747962668550022,
+          "flips": 0,
+          "clashes": 0,
+          "ok": true
+        },
+        {
+          "min_nm": 0.6790922182049915,
+          "max_nm": 0.8117662515913506,
+          "flips": 0,
+          "clashes": 0,
+          "ok": true
+        },
+        {
+          "min_nm": 0.747526478819795,
+          "max_nm": 0.8542909395871134,
+          "flips": 0,
+          "clashes": 0,
+          "ok": true
+        },
+        {
+          "min_nm": 0.8244138587425685,
+          "max_nm": 0.9240490775406899,
+          "flips": 0,
+          "clashes": 0,
+          "ok": true
+        }
+      ]
+    },
+    {
+      "block": 1,
+      "slot": 1,
+      "loss": 2.2399909130793283,
+      "iterations": 110,
+      "converged": false,
+      "nodes": [
+        {
+          "min_nm": 0.5699743889789631,
+          "max_nm": 0.743236602926041,
+          "flips": 0,
+          "clashes": 0,
+          "ok": true
+        },
+        {
+          "min_nm": 0.6369683738601205,
+          "max_nm": 0.7864909788885396,
+          "flips": 0,
+          "clashes": 0,
+          "ok": true
+        },
+        {
+          "min_nm": 0.7272954846517949,
+          "max_nm": 0.8428809257924886,
+          "flips": 0,
+          "clashes": 0,
+          "ok": true
+        },
+        {
+          "min_nm": 0.8386334626879706,
+          "max_nm": 0.9559711408517843,
+          "flips": 0,
+          "clashes": 0,
+          "ok": true
+        },
+        {
+          "min_nm": 0.9677468029185607,
+          "max_nm": 1.0905224679805943,
+          "flips": 0,
+          "clashes": 0,
+          "ok": true
+        }
+      ]
+    },
+    {
+      "block": 1,
+      "slot": 2,
+      "loss": 4.009624263097314,
+      "iterations": 110,
+      "converged": false,
+      "nodes": [
+        {
+          "min_nm": 0.5699743889789631,
+          "max_nm": 0.743236602926041,
+          "flips": 0,
+          "clashes": 0,
+          "ok": true
+        },
+        {
+          "min_nm": 0.650097960514041,
+          "max_nm": 0.7919757439558281,
+          "flips": 0,
+          "clashes": 0,
+          "ok": true
+        },
+        {
+          "min_nm": 0.7718792234964101,
+          "max_nm": 0.894039366750784,
+          "flips": 0,
+          "clashes": 0,
+          "ok": true
+        },
+        {
+          "min_nm": 0.928094264694583,
+          "max_nm": 1.066256357651377,
+          "flips": 0,
+          "clashes": 0,
+          "ok": true
+        },
+        {
+          "min_nm": 1.0819434827991514,
+          "max_nm": 1.2545703417221585,
+          "flips": 0,
+          "clashes": 0,
+          "ok": true
+        }
+      ]
+    },
+    {
+      "block": 1,
+      "slot": 3,
+      "loss": 6.283625602236709,
+      "iterations": 110,
+      "converged": false,
+      "nodes": [
+        {
+          "min_nm": 0.5699743889789631,
+          "max_nm": 0.743236602926041,
+          "flips": 0,
+          "clashes": 0,
+          "ok": true
+        },
+        {
+          "min_nm": 0.6628983119129878,
+          "max_nm": 0.7971246160839324,
+          "flips": 0,
+          "clashes": 0,
+          "ok": true
+        },
+        {
+          "min_nm": 0.8193332526038135,
+          "max_nm": 0.9572663903216384,
+          "flips": 0,
+          "clashes": 1,
+          "ok": false
+        },
+        {
+          "min_nm": 1.0215990917592783,
+          "max_nm": 1.1807033969680891,
+          "flips": 0,
+          "clashes": 1,
+          "ok": false
+        },
+        {
+          "min_nm": 1.1694449952036727,
+          "max_nm": 1.4175138788832662,
+          "flips": 0,
+          "clashes": 0,
+          "ok": true
+        }
+      ]
+    },
+    {
+      "block": 2,
+      "slot": 0,
+      "loss": 0.9340728566302247,
+      "iterations": 110,
+      "converged": false,
+      "nodes": [
+        {
+          "min_nm": 0.5699743889789631,
+          "max_nm": 0.743236602926041,
+          "flips": 0,
+          "clashes": 0,
+          "ok": true
+        },
+        {
+          "min_nm": 0.6226022996706565,
+          "max_nm": 0.7777401927095555,
+          "flips": 0,
+          "clashes": 0,
+          "ok": true
+        },
+        {
+          "min_nm": 0.6829460121197383,
+          "max_nm": 0.8158648782011021,
+          "flips": 0,
+          "clashes": 0,
+          "ok": true
+        },
+        {
+          "min_nm": 0.750937468942329,
+          "max_nm": 0.8578411588338986,
+          "flips": 0,
+          "clashes": 0,
+          "ok": true
+        },
+        {
+          "min_nm": 0.8263357466830799,
+          "max_nm": 0.925647089573201,
+          "flips": 0,
+          "clashes": 0,
+          "ok": true
+        }
+      ]
+    },
+    {
+      "block": 2,
+      "slot": 1,
+      "loss": 2.170163838030292,
+      "iterations": 110,
+      "converged": false,
+      "nodes": [
+        {
+          "min_nm": 0.5699743889789631,
+          "max_nm": 0.743236602926041,
+          "flips": 0,
+          "clashes": 0,
+          "ok": true
+        },
+        {
+          "min_nm": 0.6368743023383706,
+          "max_nm": 0.7861695658947103,
+          "flips": 0,
+          "clashes": 0,
+          "ok": true
+        },
+        {
+          "min_nm": 0.7262671892192479,
+          "max_nm": 0.8417715165178035,
+          "flips": 0,
+          "clashes": 0,
+          "ok": true
+        },
+        {
+          "min_nm": 0.8370537406832945,
+          "max_nm": 0.9523600547943881,
+          "flips": 0,
+          "clashes": 0,
+          "ok": true
+        },
+        {
+          "min_nm": 0.9671825549443116,
+          "max_nm": 1.089699754584306,
+          "flips": 0,
+          "clashes": 0,
+          "ok": true
+        }
+      ]
+    },
+    {
+      "block": 2,
+      "slot": 2,
+      "loss": 3.922609461709967,
+      "iterations": 110,
+      "converged": false,
+      "nodes": [
+        {
+          "min_nm": 0.5699743889789631,
+          "max_nm": 0.743236602926041,
+          "flips": 0,
+          "clashes": 0,
+          "ok": true
+        },
+        {
+          "min_nm": 0.6433428111452999,
+          "max_nm": 0.7869445896823533,
+          "flips": 0,
+          "clashes": 0,
+          "ok": true
+        },
+        {
+          "min_nm": 0.7617681669074206,
+          "max_nm": 0.8846579595273482,
+          "flips": 0,
+          "clashes": 0,
+          "ok": true
+        },
+        {
+          "min_nm": 0.9201094081923793,
+          "max_nm": 1.058464559428163,
+          "flips": 0,
+          "clashes": 0,
+          "ok": true
+        },
+        {
+          "min_nm": 1.0815552594789892,
+          "max_nm": 1.2535060376633305,
+          "flips": 0,
+          "clashes": 0,
+          "ok": true
+        }
+      ]
+    },
+    {
+      "block": 2,
+      "slot": 3,
+      "loss": 6.226396491469305,
+      "iterations": 110,
+      "converged": false,
+      "nodes": [
+        {
+          "min_nm": 0.5699743889789631,
+          "max_nm": 0.743236602926041,
+          "flips": 0,
+          "clashes": 0,
+          "ok": true
+        },
+        {
+          "min_nm": 0.6506125962288393,
+          "max_nm": 0.7876856160958977,
+          "flips": 0,
+          "clashes": 0,
+          "ok": true
+        },
+        {
+          "min_nm": 0.8010023231175561,
+          "max_nm": 0.9416877461404125,
+          "flips": 0,
+          "clashes": 1,
+          "ok": false
+        },
+        {
+          "min_nm": 1.0076910004346988,
+          "max_nm": 1.1679978881473692,
+          "flips": 0,
+          "clashes": 0,
+          "ok": true
+        },
+        {
+          "min_nm": 1.1709365089145989,
+          "max_nm": 1.4160726538188768,
+          "flips": 0,
+          "clashes": 0,
+          "ok": true
+        }
+      ]
+    },
+    {
+      "block": 3,
+      "slot": 0,
+      "loss": 0.9208698174005838,
+      "iterations": 110,
+      "converged": false,
+      "nodes": [
+        {
+          "min_nm": 0.5699743889789631,
+          "max_nm": 0.743236602926041,
+          "flips": 0,
+          "clashes": 0,
+          "ok": true
+        },
+        {
+          "min_nm": 0.623845808090594,
+          "max_nm": 0.7787028989165032,
+          "flips": 0,
+          "clashes": 0,
+          "ok": true
+        },
+        {
+          "min_nm": 0.6848043044181668,
+          "max_nm": 0.817382725650829,
+          "flips": 0,
+          "clashes": 0,
+          "ok": true
+        },
+        {
+          "min_nm": 0.7524235761264562,
+          "max_nm": 0.8593873154617213,
+          "flips": 0,
+          "clashes": 0,
+          "ok": true
+        },
+        {
+          "min_nm": 0.8261991908253683,
+          "max_nm": 0.9267313205070261,
+          "flips": 0,
+          "clashes": 0,
+          "ok": true
+        }
+      ]
+    },
+    {
+      "block": 3,
+      "slot": 1,
+      "loss": 2.158128528564456,
+      "iterations": 110,
+      "converged": false,
+      "nodes": [
+        {
+          "min_nm": 0.5699743889789631,
+          "max_nm": 0.743236602926041,
+          "flips": 0,
+          "clashes": 0,
+          "ok": true
+        },
+        {
+          "min_nm": 0.6462270670932911,
+          "max_nm": 0.7944236783688632,
+          "flips": 0,
+          "clashes": 0,
+          "ok": true
+        },
+        {
+          "min_nm": 0.7391972790549891,
+          "max_nm": 0.8529114273469481,
+          "flips": 0,
+          "clashes": 0,
+          "ok": true
+        },
+        {
+          "min_nm": 0.8471997326124632,
+          "max_nm": 0.961881888738145,
+          "flips": 0,
+          "clashes": 0,
+          "ok": true
+        },
+        {
+          "min_nm": 0.9681907043973343,
+          "max_nm": 1.0908248623186054,
+          "flips": 0,
+          "clashes": 0,
+          "ok": true
+        }
+      ]
+    },
+    {
+      "block": 3,
+      "slot": 2,
+      "loss": 3.9348774733756278,
+      "iterations": 110,
+      "converged": false,
+      "nodes": [
+        {
+          "min_nm": 0.5699743889789631,
+          "max_nm": 0.743236602926041,
+          "flips": 0,
+          "clashes": 0,
+          "ok": true
+        },
+        {
+          "min_nm": 0.6593567611668868,
+          "max_nm": 0.7991161826006495,
+          "flips": 0,
+          "clashes": 0,
+          "ok": true
+        },
+        {
+          "min_nm": 0.7838990978696175,
+          "max_nm": 0.9029666760603732,
+          "flips": 0,
+          "clashes": 0,
+          "ok": true
+        },
+        {
+          "min_nm": 0.937347694088243,
+          "max_nm": 1.0723269072960608,
+          "flips": 0,
+          "clashes": 0,
+          "ok": true
+        },
+        {
+          "min_nm": 1.0780729043795452,
+          "max_nm": 1.2550199609513102,
+          "flips": 0,
+          "clashes": 0,
+          "ok": true
+        }
+      ]
+    },
+    {
+      "block": 3,
+      "slot": 3,
+      "loss": 6.248925596391962,
+      "iterations": 110,
+      "converged": false,
+      "nodes": [
+        {
+          "min_nm": 0.5699743889789631,
+          "max_nm": 0.743236602926041,
+          "flips": 0,
+          "clashes": 0,
+          "ok": true
+        },
+        {
+          "min_nm": 0.671571441467387,
+          "max_nm": 0.8042567559912771,
+          "flips": 0,
+          "clashes": 0,
+          "ok": true
+        },
+        {
+          "min_nm": 0.8299442221257678,
+          "max_nm": 0.9666608235353792,
+          "flips": 0,
+          "clashes": 2,
+          "ok": false
+        },
+        {
+          "min_nm": 1.0267164877252604,
+          "max_nm": 1.1870701786361415,
+          "flips": 0,
+          "clashes": 0,
+          "ok": true
+        },
+        {
+          "min_nm": 1.168517960194685,
+          "max_nm": 1.4186521070799518,
+          "flips": 0,
+          "clashes": 0,
+          "ok": true
+        }
+      ]
+    }
+  ]
+}

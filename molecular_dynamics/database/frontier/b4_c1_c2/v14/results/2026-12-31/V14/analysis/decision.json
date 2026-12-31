@@ -1,0 +1,60 @@
+{
+  "times": {
+    "build": 3.867148624965921,
+    "gpu": 113.74142662482336,
+    "total": 117.61070495797321,
+    "source": {
+      "setup_s": 1.5428559598512948,
+      "min_s": 12.176182456314564,
+      "md_s": 4.908000835683197,
+      "compute_s": 18.627123502781615
+    },
+    "middle": {
+      "setup_s": 3.3417166713625193,
+      "min_s": 57.46878179209307,
+      "md_s": 14.274384373798966,
+      "compute_s": 75.08511458500288
+    },
+    "target": {
+      "setup_s": 1.0879410409834236,
+      "min_s": 13.4754100847058,
+      "md_s": 4.766931293997914,
+      "compute_s": 19.33036366617307
+    },
+    "archive_s": 0.21312854206189513,
+    "encode_s": 3.587594000156969,
+    "audit_s": 5.0137637502048165,
+    "conditional_total_s": 122.62446870817803
+  },
+  "summary": {
+    "endpoints": 8,
+    "monotone": 2,
+    "chirality": 3,
+    "geometry_ok": 3,
+    "accepted": 1,
+    "with_ha": 1,
+    "old_rule": 1,
+    "direct_hits": 0
+  },
+  "files": {
+    "features.npz": "69f4c64619e72b83dc6ddcb689af9779594b7b470d272ce1d0c1e8d5bbd6f378",
+    "interface.csv": "2d310554213fe33418b0292a02d6c94ea9c8d5ecc41573548427f4e5e92a72d1",
+    "nearest.csv": "ac03d89ada83490e222217240a56329f94984858752a8958066b26f6df42f0b3",
+    "paths.csv": "7b2c07e82d55e6012e0f0b7f5fe2b839331506ab3a58f1ae187b5cd14a2a6470",
+    "same_criteria.csv": "f1f640e543a50e7e0dbc292a0fb60d1a387e4c0bb3fcc3b74cec803b9e5a61bc",
+    "seeds.csv": "8e5493580836f287d0555e16e3a1e983164e76d4a7765b85aea6e3c920431ed2",
+    "summary.csv": "ef35f59490f2faf54693a9efa4ed0704d55043db4f417890aa5af30b1f46fc69"
+  },
+  "scripts": {
+    "assess.py": "78e0c26ea57cc15c1b218138d1b58f3abf1982b7b9216e698a4fd2aa42497af7",
+    "quality.py": "289326e8dc31df316c7fe19e9fef46495b6f7195d63827331df5ca7f98153a7b",
+    "../v7/evaluate.py": "370ae9e40c0e8161be4199011196ca8566f36bcc5ecb88a83eb6f00b52c3de23",
+    "../v7/score.py": "0c9532b203c0626def246a2f2c0d1555f953f2f45f174a1b092ce11f23063ae5",
+    "../../b1/v1/features.py": "e3e0253d7af91ec2bb78bddad395f7d4d5a79b8974f137de55c0ecef28f57c35"
+  },
+  "mdtraj": "1.11.1.post2",
+  "numpy": "1.24.3",
+  "speed": null,
+  "kinetics": false,
+  "equilibrium": false
+}

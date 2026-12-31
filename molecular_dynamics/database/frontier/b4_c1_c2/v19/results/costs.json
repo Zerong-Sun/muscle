@@ -1,0 +1,18 @@
+{
+  "physics": "8.6.1",
+  "numpy": "2.5.5",
+  "cpu": {
+    "Threads": "1",
+    "DeterministicForces": "true"
+  },
+  "independent_A_max_ca_gap_nm": 0.004159498751040269,
+  "setup_s": 3.187477125087753,
+  "energies_s": 9.59792404086329,
+  "total_s": 13.0767544999253,
+  "inputs": {
+    "corrected.npz": "8ff16bc2287434331ca15a684934940edb9f7b5130a089f50050569d0a3323c4",
+    "direct.npz": "2de0c49c0a54ca69afc02f3545cb63f701baa85a802be4e0525875ba737cdb06",
+    "deep.npz": "cca0707feed94312a26b38540f41ba0852fb5426671b58c89ea6e72682a9821e",
+    "screen.json": "6988af33055a75678c394a3afdcb3e4e6e000827207045a119c32a77879cb485"
+  }
+}

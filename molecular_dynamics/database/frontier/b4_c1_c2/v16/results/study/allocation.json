@@ -1,0 +1,27 @@
+{
+  "files": {
+    "freeze.json": "2a35d25090a407405dc2353ade6906d322463a77c2b6215c121952c952891e88",
+    "pilot.npz": "142bca787f5bc320e8dd293c1bf22e667c2dac58ef604180d9cb489bb300b85f",
+    "pilot.json": "288c918b6aa2f67ac7a930b09f358863d4ddc1c239f8e86c5e5d62f2e45659b8",
+    "design.csv": "84459730c1019b99ef627cb80868ee556c2881eb35351076de328839eed2fb1e",
+    "pairs.csv": "6e89286ab85d00b907478f2d470dc9ea09f89291c24ab078a6cbe78cc7a68961"
+  },
+  "order": [
+    3,
+    4,
+    13,
+    11,
+    6,
+    14,
+    1,
+    0,
+    12,
+    5,
+    2,
+    10,
+    9,
+    8,
+    15,
+    7
+  ]
+}

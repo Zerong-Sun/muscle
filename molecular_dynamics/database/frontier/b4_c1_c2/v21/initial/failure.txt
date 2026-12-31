@@ -1,0 +1,4 @@
+2026-12-31 15:21:38 UTC+8. OpenMM 8.6.1 CPU. Stopped before first eight-frame checkpoint.
+escort21.py, line 118, it.step(STEPS)
+openmm.OpenMMException: Particle coordinate is NaN.
+No output records persisted. Exact frame and step unknown. No replacement draws.

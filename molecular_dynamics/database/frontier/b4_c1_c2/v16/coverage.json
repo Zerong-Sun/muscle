@@ -1,0 +1,59 @@
+{
+  "mode": {
+    "adaptive": {
+      "observed": [
+        2,
+        3,
+        0,
+        3
+      ],
+      "expected": [
+        1.3110271556710444,
+        2.757606507653648,
+        2.040174388357288,
+        1.8911919483180197
+      ],
+      "miss_stage_probability": [
+        0.20419270469015474,
+        0.009278187707435152,
+        0.057568710553823815,
+        0.07721153040781824
+      ]
+    },
+    "uniform": {
+      "observed": [
+        1,
+        4,
+        0,
+        3
+      ],
+      "expected": [
+        2.0,
+        2.0,
+        2.0,
+        2.0
+      ],
+      "miss_stage_probability": [
+        0.0625,
+        0.0625,
+        0.0625,
+        0.0625
+      ]
+    }
+  },
+  "actual_by_slot": [
+    0,
+    0,
+    4,
+    3
+  ],
+  "equal_rows_and_columns": {
+    "n": 90,
+    "expected_count": 3.5,
+    "variance": 0.00390625,
+    "minimum_count": 3,
+    "maximum_count": 4,
+    "expected_propagation_s": 184.76399189431686
+  },
+  "separate_analysis_s": 0.09081779210828245
+}

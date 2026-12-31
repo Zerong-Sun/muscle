@@ -1,0 +1,38 @@
+{
+  "fixed_s": 0.30148570821620524,
+  "audit_s": 0.43039820808917284,
+  "arms": {
+    "direct": {
+      "end3": 0,
+      "end10": 0,
+      "first_confirm_fs": 0,
+      "stereo": 0,
+      "preserved": false,
+      "additional_s": 26.753980291308835,
+      "previous_s": 23.3324519591406,
+      "total_s": 50.086432250449434
+    },
+    "open": {
+      "end3": 0,
+      "end10": 0,
+      "first_confirm_fs": 0,
+      "stereo": 0,
+      "preserved": false,
+      "additional_s": 27.129426209256053,
+      "previous_s": 90.87234279001132,
+      "total_s": 118.00176899926737
+    },
+    "conditional": {
+      "end3": 0,
+      "end10": 0,
+      "first_confirm_fs": 3,
+      "stereo": 0,
+      "preserved": false,
+      "additional_s": 25.333179207053035,
+      "previous_s": 74.71369241690263,
+      "total_s": 100.04687162395567
+    }
+  },
+  "quality_matched_ratio": null,
+  "supports_100x": false
+}

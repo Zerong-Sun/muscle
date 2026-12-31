@@ -1,0 +1,4 @@
+path,endpoint,ordered,quality,eligible,design_weight
+3,True,True,True,True,0.7572750177137195
+4,False,True,True,False,1.4809400613610986
+9,False,True,True,False,1.1710022974915255

@@ -1,0 +1,53 @@
+{
+  "clocks": {
+    "setup": 0.8870117079932243,
+    "generate_and_select": 3.2919924706220627e-06,
+    "minimize": 5.464785291114822,
+    "simulate": 9.450130082899705
+  },
+  "rows": [
+    {
+      "path": -1,
+      "node": 0,
+      "replica": 0,
+      "velocity_seed": 42301,
+      "initial_energy": -32163.449340820312,
+      "final_energy": -23269.598510742188,
+      "steps": 1000,
+      "file": "direct-00.npz",
+      "sha": "36eb4fa3cb1c414e3f7d86e57f6119ef73010a13ae1f5cdfa6f0fd7835a7642d"
+    },
+    {
+      "path": -1,
+      "node": 0,
+      "replica": 1,
+      "velocity_seed": 42302,
+      "initial_energy": -32163.449340820312,
+      "final_energy": -23202.28271484375,
+      "steps": 1000,
+      "file": "direct-01.npz",
+      "sha": "f6cf588d9537d58b066e1856ffb462900794e1c4b10b280ff473ca40cba1dc64"
+    },
+    {
+      "path": -1,
+      "node": 0,
+      "replica": 2,
+      "velocity_seed": 42303,
+      "initial_energy": -32163.449340820312,
+      "final_energy": -22994.153778076172,
+      "steps": 1000,
+      "file": "direct-02.npz",
+      "sha": "537d1f988b2869d9089a3a5bc3744554ccab84618f5b26bf3e824801fe127722"
+    }
+  ],
+  "system": "6e9d94b39516e7f1b4549944c476592a089a2a2257d73cf9afeae9013235ceae",
+  "platform": {
+    "DeviceIndex": "0",
+    "DeviceName": "Apple M2 Pro",
+    "OpenCLPlatformIndex": "0",
+    "OpenCLPlatformName": "Apple",
+    "Precision": "single",
+    "UseCpuPme": "false",
+    "DisablePmeStream": "false"
+  }
+}

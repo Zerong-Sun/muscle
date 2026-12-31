@@ -1,0 +1,33 @@
+{
+  "index": 2,
+  "shots": [
+    {
+      "index": 2,
+      "stage": 1,
+      "seed": 1862043775,
+      "noise": 590505301,
+      "steps": 2000,
+      "elapsed_s": 11.96552358311601
+    },
+    {
+      "index": 2,
+      "stage": 2,
+      "seed": 222603338,
+      "noise": 918818342,
+      "steps": 2000,
+      "elapsed_s": 11.64110020804219
+    }
+  ],
+  "setup_s": 0.22404058300890028,
+  "simulation_s": 23.606636124895886,
+  "digest": "80faaba102d85cb80aed6c3769d0f9cf78973c77f65fa69c86504032acaff3cd",
+  "archive_s": 0.0027676669415086508,
+  "system": "5ca1844328c039883482d269f834b21a51aac9670a113458bd6a66b87aa70f33",
+  "openmm": "8.6.1",
+  "cpu": {
+    "Threads": "2",
+    "DeterministicForces": "true"
+  },
+  "numpy": "2.5.5",
+  "allocation": "e8ca8e773b94d0ad6683aab1c4cb67bbd7cf3400c0d4bf9b3cede0621a37deb8"
+}

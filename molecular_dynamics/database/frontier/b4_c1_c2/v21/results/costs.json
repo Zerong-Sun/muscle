@@ -1,0 +1,10 @@
+{
+  "openmm": "8.6.1",
+  "numpy": "2.5.5",
+  "props": {
+    "Threads": "1",
+    "DeterministicForces": "true"
+  },
+  "setup_s": 0.1534221670590341,
+  "total_s": 44.59040129208006
+}

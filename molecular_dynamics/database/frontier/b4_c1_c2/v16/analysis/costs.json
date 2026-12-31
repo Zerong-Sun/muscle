@@ -1,0 +1,31 @@
+{
+  "observed_all_jobs_s": 395.50315054203384,
+  "controller_s": 0.006663794396445155,
+  "input_and_freeze_s": 0.024314667098224163,
+  "pilot_s": 25.937880957964808,
+  "allocation_s": 0.006307333940640092,
+  "analysis_s": 0.5313841248862445,
+  "all_s": 396.0345346669201,
+  "legacy_generation_components_s": 8.184579459019005,
+  "legacy_all_v11_s": 83.04707612493075,
+  "adaptive_s": 207.1247121260967,
+  "adaptive": {
+    "steps": 35200,
+    "selected_s": 180.61816124781035,
+    "not_selected_s": 188.90982254082337,
+    "expected_s": 210.88758152947395,
+    "with_generation_components_s": 215.30929158511572,
+    "with_entire_v11_s": 290.17178825102746
+  },
+  "uniform_s": 212.6461101260502,
+  "uniform": {
+    "steps": 35200,
+    "selected_s": 186.13955924776383,
+    "not_selected_s": 183.3884245408699,
+    "expected_s": 211.27054277260322,
+    "with_generation_components_s": 220.8306895850692,
+    "with_entire_v11_s": 295.69318625098094
+  },
+  "uniform_excluding_pilot_s": 186.70822916808538,
+  "full_excluding_pilot_and_lottery_s": 370.09034637501463
+}

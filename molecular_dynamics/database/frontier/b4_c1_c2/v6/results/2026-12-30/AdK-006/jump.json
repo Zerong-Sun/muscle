@@ -1,0 +1,152 @@
+{
+  "clocks": {
+    "setup": 0.26917129196226597,
+    "generate_and_select": 1.1126985000446439,
+    "minimize": 45.12378504057415,
+    "simulate": 8.942905541043729
+  },
+  "rows": [
+    {
+      "path": 2,
+      "node": 5,
+      "replica": 0,
+      "velocity_seed": 14501,
+      "initial_energy": -32052.117431640625,
+      "final_energy": -25336.450317382812,
+      "steps": 250,
+      "file": "jump-00.npz",
+      "sha": "167062f6d8c84327ff43388af23b6fc0856f8489cc01d794cde189f406d026d1"
+    },
+    {
+      "path": 2,
+      "node": 11,
+      "replica": 0,
+      "velocity_seed": 14502,
+      "initial_energy": -31927.241455078125,
+      "final_energy": -25176.242248535156,
+      "steps": 250,
+      "file": "jump-01.npz",
+      "sha": "23cf4cce540c075c7e7c6787ef1dc7f94649a389a28927425b2993072b929bb5"
+    },
+    {
+      "path": 2,
+      "node": 16,
+      "replica": 0,
+      "velocity_seed": 14503,
+      "initial_energy": -31227.580505371094,
+      "final_energy": -24950.628875732422,
+      "steps": 250,
+      "file": "jump-02.npz",
+      "sha": "5f2e071fdda933a4c82d281619735f21d65b5ef7bea20cd1ca7d77d1df92557c"
+    },
+    {
+      "path": 2,
+      "node": 16,
+      "replica": 1,
+      "velocity_seed": 14504,
+      "initial_energy": -31227.580505371094,
+      "final_energy": -24641.13897705078,
+      "steps": 250,
+      "file": "jump-03.npz",
+      "sha": "fdf2f59e4854f5ed89dcab4912e2a36e93ddf6d0613ed70fab2b6f9ccf3e6795"
+    },
+    {
+      "path": 4,
+      "node": 5,
+      "replica": 0,
+      "velocity_seed": 14505,
+      "initial_energy": -32149.91278076172,
+      "final_energy": -25321.727813720703,
+      "steps": 250,
+      "file": "jump-04.npz",
+      "sha": "0a2777e131a2d49af791c01980d4ab9835d06dff8473063c36db6933156f9ed0"
+    },
+    {
+      "path": 4,
+      "node": 11,
+      "replica": 0,
+      "velocity_seed": 14506,
+      "initial_energy": -32016.975341796875,
+      "final_energy": -25208.30435180664,
+      "steps": 250,
+      "file": "jump-05.npz",
+      "sha": "031689b94aacfd2e32b98d419bc9cec54268c080129cc22df62b584a66d9c925"
+    },
+    {
+      "path": 4,
+      "node": 16,
+      "replica": 0,
+      "velocity_seed": 14507,
+      "initial_energy": -31995.690856933594,
+      "final_energy": -25127.102630615234,
+      "steps": 250,
+      "file": "jump-06.npz",
+      "sha": "3b5427f8867f105be1784cc3d755bda4196f9e63850aeff46e3fbdaf7ef76e07"
+    },
+    {
+      "path": 4,
+      "node": 16,
+      "replica": 1,
+      "velocity_seed": 14508,
+      "initial_energy": -31995.690856933594,
+      "final_energy": -25085.726440429688,
+      "steps": 250,
+      "file": "jump-07.npz",
+      "sha": "1116b001fcf38ada0088958cb6525b1449c8bb368db80cf18645ed89305d7464"
+    },
+    {
+      "path": 9,
+      "node": 5,
+      "replica": 0,
+      "velocity_seed": 14509,
+      "initial_energy": -32121.977966308594,
+      "final_energy": -25260.24365234375,
+      "steps": 250,
+      "file": "jump-08.npz",
+      "sha": "023eaa68ace9c028d3094f190064946dbdd370a4e9346195bceb90fb926f149b"
+    },
+    {
+      "path": 9,
+      "node": 11,
+      "replica": 0,
+      "velocity_seed": 14510,
+      "initial_energy": -31964.362365722656,
+      "final_energy": -24950.849731445312,
+      "steps": 250,
+      "file": "jump-09.npz",
+      "sha": "433afcef320d222f9c96578c5f64f097a01d55804bc847ee05f3416b40a26885"
+    },
+    {
+      "path": 9,
+      "node": 16,
+      "replica": 0,
+      "velocity_seed": 14511,
+      "initial_energy": -31838.092529296875,
+      "final_energy": -25154.083740234375,
+      "steps": 250,
+      "file": "jump-10.npz",
+      "sha": "c48afaa4c65eac2662f231138941c4d4000de303d5f3f5d99a8570d4b66c97ca"
+    },
+    {
+      "path": 9,
+      "node": 16,
+      "replica": 1,
+      "velocity_seed": 14512,
+      "initial_energy": -31838.092529296875,
+      "final_energy": -25027.274169921875,
+      "steps": 250,
+      "file": "jump-11.npz",
+      "sha": "47bd95703201bfb8099dffe957ab181df610398347cdcaf6a1f82c10ae41e016"
+    }
+  ],
+  "system": "6e9d94b39516e7f1b4549944c476592a089a2a2257d73cf9afeae9013235ceae",
+  "platform": {
+    "DeviceIndex": "0",
+    "DeviceName": "Apple M2 Pro",
+    "OpenCLPlatformIndex": "0",
+    "OpenCLPlatformName": "Apple",
+    "Precision": "single",
+    "UseCpuPme": "false",
+    "DisablePmeStream": "false"
+  }
+}

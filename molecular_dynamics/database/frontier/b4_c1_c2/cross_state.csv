@@ -1,0 +1,12 @@
+study,system,target,passed,denominator,measured_scope,wall_s,direct_s,quality_matched_ratio,supports_100x
+V6,AdK,ordered_geometry,0,3,generation,64.07408541697077,23.3324519591406,,False
+V7,1kwgA03,ordered_geometry,0,8,joint_including_start_checks,100.52734508179128,,,False
+V8,1gcyA02,local_end,0,16,generation,77.67231320822611,79.18452699901536,,False
+V9,1kwgA03,ordered_geometry,3,8,joint_including_start_checks,96.22048258292489,,,False
+V10-open,AdK,ordered_geometry,0,3,generation,90.87234279001132,23.3324519591406,,False
+V10-conditional,AdK,ordered_geometry,1,3,generation,74.71369241690263,23.3324519591406,,False
+V11,1gcyA02,local_end,9,16,generation,83.04707612493075,79.36893808073364,,False
+V11-excluded,1gcyA02,unforced_contact_check,0,16,same_as_V11,83.04707612493075,79.36893808073364,,False
+V12,1kwgA03,ordered_geometry,2,8,joint_including_start_checks,99.8564064160455,,,False
+V13-open,AdK,final_1ps,0,3,cumulative_with_previous,118.00176899926737,50.086432250449434,,False
+V13-conditional,AdK,final_1ps,0,3,cumulative_with_previous,100.04687162395567,50.086432250449434,,False
