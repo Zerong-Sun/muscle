@@ -1,0 +1,4 @@
+run,node,root,source,hit_frames,best_nm,hit_last3,exit_nm,gate,nominated
+p05_31904_direct,25,17,continue,2,0.10199846520334813,0,0.11249480925032193,near_A,0
+p05_31905_hybrid,18,8,pose,1,0.10338124192836569,0,0.10690187758056201,near_A,0
+p05_31905_hybrid,27,8,diverse,3,0.10252492279194243,0,0.13485496315372003,near_A,0

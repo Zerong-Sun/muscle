@@ -1,0 +1,3 @@
+run,node,root,source,hit_frames,best_nm,hit_last3,exit_nm,gate,nominated
+p05_31901_direct,11,3,continue,2,0.10366053406415764,0,0.10029570866438445,near_A,0
+p05_31901_hybrid,26,9,slow,1,0.09890137204855605,0,0.12565561138234368,near_A,0

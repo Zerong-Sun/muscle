@@ -1,0 +1,7 @@
+method,joint_cases,joint,frame_cases,frames,kept,joint_tail,alerts
+arc,0,0,1,14,27,0,0
+compact,0,0,1,1,12,0,0
+cross,1,1,2,12,26,0,0
+diffuse,0,0,1,6,19,0,0
+pivot,0,0,1,24,27,0,1
+reach,0,0,1,3,27,0,0
