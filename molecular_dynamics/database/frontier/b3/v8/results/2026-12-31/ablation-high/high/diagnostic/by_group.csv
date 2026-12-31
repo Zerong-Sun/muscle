@@ -1,0 +1,6 @@
+kind,arm,runs,raw_n,raw_match,valid_raw_match,selected_match,geometric_frames,geometric_tails,eligible,nominated,nominated_match,passed_launches,both_pass,rejected,independent_repeat,unassigned,confirmed,alert,hit_runs,total_cpu_s,total_wall_s
+positive,direct,24,1536,0,0,0,2,0,15,15,0,4,1,14,0,1,0,,1,2.232838999999997,2.2792110389999993
+positive,frontier,24,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,0,1.4583949999999992,1.5304688760000011
+positive,hybrid,24,1536,0,0,0,3,0,14,14,0,0,0,14,0,0,0,,1,2.215930999999996,2.2501612520000016
+positive,reap_like,24,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,0,1.4625579999999998,1.477123250999997
+positive,restart,24,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,0,1.4542019999999984,1.4601996260000014

@@ -1,0 +1,25 @@
+{
+  "primary": "anchored",
+  "methods": [
+    "anchored",
+    "compact"
+  ],
+  "files": {
+    "v8/blind.py": "c3e1009577677328c6fbcf64951999ce23f186f26ef9a27ee7a30132a9483425",
+    "v8/PLAN.md": "65197e2b746803090df2f65971ed3592c8e50bc25db1c5a16f78524bf62f4136",
+    "v8/run.py": "58cc096bd6e0c9465d40cd558df7ffc857388e3992917f99cfd1c87d84de5b6b",
+    "v8/panel.py": "35c6f8d27d5cf25b147103684e7b0f1f140846811e491c904be40051cc8cbaa0",
+    "v8/locks.json": "d6b308a237cc0a3bded8caed7d44a12a21ce003c702c58ee7b1b1d265db84ef9",
+    "v8/reserve.fernet": "a8d0e94fc600cc9b0dfc941ce2a3c2c8998cc09032d169fb419a20eca9fd8cd2",
+    "v8/anchored/generator.py": "81f30357a4cbe460e65dffe8e37191afef340e5116e47f9838f778684bca213d",
+    "v6/trial.py": "5d7754471b66b29b3ddb6c1b53aa57f34c9831f050f77d7ac6bc720efe94a795",
+    "v4/protocol.json": "65f172a52528e452429da49ecc93bba2e491a9234347fdbece24bc28825e2ff2",
+    "v7/compact/generator.py": "45bc81273f8f05e6dfb40383f3f992aaa8d513fed50b774bdc4fe2f564fb74b0",
+    "v1/evaluate.py": "e40c1f75a355fb5d72248cc5872a57ee6c9505aefea488810602c8ecf0a357c5",
+    "v1/diagnostic.py": "5c0360e8e0a7bd2e7aad519a0d87e57cb6e982fe1b13ce3b94335e448e06f4a7",
+    "v1/frontier.py": "59a212b9541da934f21fdd27b826fe61049209c123f6e619fbc7542032479703",
+    "v1/readback.py": "571cebef5cb19490b888068a75d6885bd1c1be312768765a2ca86d47e0f9b273"
+  },
+  "regression": "a4d8f27855a57728a09fa13731569cb1d9b497e17914b0df3420bebe3b00f5d2",
+  "exam": "81341895f0675e4f714e6fa8df9a1cee409c87edf96769be392861d6c12684a7"
+}

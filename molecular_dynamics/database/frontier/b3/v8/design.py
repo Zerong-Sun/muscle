@@ -59,6 +59,10 @@ variants = {
     "anchored": (".24 * ratio", ".28 * ratio", 0.10),
     "sparse": (".16 * ratio", ".20 * ratio", 0.08),
     "sector": (".28 * ratio", ".32 * ratio", 0.08),
+    "interface": (".24 * ratio", ".28 * ratio", 0.06),
+    "opening": (".24 * ratio", ".28 * ratio", 0.045),
+    "patch": (".24 * ratio", ".28 * ratio", 0.08),
+    "extended": (".24 * ratio", ".28 * ratio", 0.05),
     "loop": (0, 0.38, 0),
     "high": (0.38, 0, 0),
     "joint": (0.22, 0.22, 0),
@@ -95,6 +99,22 @@ def generate(name, high, loop, strength):
         data = data.replace(
             "        x += step", project.replace("STRENGTH", str(strength)) + "        x += step"
         )
+    if name in ("interface", "opening", "patch", "extended"):
+        data = data.replace("    ci,cj,d0 =", "    edge &= (cj-ci>=8)\n    ci,cj,d0 =")
+        data = data.replace("-.05)", "-.10)").replace(".94, .68", "1.02, .64")
+        if name == "opening":
+            data = data.replace("edge &= (cj-ci>=8)", "edge &= (cj-ci>=8) & (g.d0<=.77)")
+        if name == "extended":
+            data = data.replace("0.187, 0.224", "0.207, 0.247")
+        if name != "interface":
+            data = data.replace(
+                "        x += step",
+                """            # Move the flanking beads gently in the same direction.
+            for offset, taper in ((1,.65),(-1,.65),(2,.30),(-2,.30)):
+                np.add.at(step,(rows,edge_u+offset),-shift*taper)
+                np.add.at(step,(rows,edge_v+offset),shift*taper)
+        x += step""",
+            )
     path = HERE / name
     path.mkdir(exist_ok=True)
     (path / "generator.py").write_text(data)

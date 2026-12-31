@@ -1,0 +1,2 @@
+case,arm,run,node,root,origin,raw_index,seed,branch,rmsd_from_A_nm,changes,within_run_repeat,xyz_file,trace_row,valid_structure,valid_population,valid_time,valid_force,usage,role,witness_seeds,partners
+n02,direct,n02_31905_direct,18,18,proposal,4,31905,proposal,0.17835936714702672,7,False,predictions/n02_31905_direct_3.npz,2,True,False,False,False,review_only,witness,,
