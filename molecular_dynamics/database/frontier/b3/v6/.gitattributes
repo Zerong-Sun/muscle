@@ -3,3 +3,4 @@
 *.npz -filter -diff -merge -text
 results/**/scores/*.csv -text whitespace=cr-at-eol
 results/**/*.csv -text whitespace=cr-at-eol
+*.fernet -text -diff -merge

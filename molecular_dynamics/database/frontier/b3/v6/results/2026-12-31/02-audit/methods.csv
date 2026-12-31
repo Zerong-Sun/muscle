@@ -1,0 +1,4 @@
+method,runs,steps,cpu_s,wall_s,no_nomination,nominated,both_pass,rejected,unassigned,confirmed,alert
+selective,150,768000,13.918657000000007,16.795618959,99,168,10,158,10,0,0
+shear,150,768000,13.22370399999999,14.4918245,93,209,21,188,21,0,0
+reach,150,768000,12.966702,14.202543542,91,218,17,201,17,0,0

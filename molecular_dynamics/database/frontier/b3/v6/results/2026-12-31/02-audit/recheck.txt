@@ -1,0 +1,4 @@
+selective scored f5d506269294426283a52552944146eba210bdf36e93af0bd35aee8e9a23c8fd
+shear scored 58146933dc24f399623968e8f1aa4ca0312ece00da1199d1da24aec3fb48260a
+reach scored 16408d5938333887b6bdbe6cdfeb8881860c869952330bad346f22ecf87de8ae
+Original scores and all CSV files verified.
