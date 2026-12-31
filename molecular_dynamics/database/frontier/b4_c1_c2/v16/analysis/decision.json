@@ -1,0 +1,25 @@
+{
+  "candidates": 16,
+  "pilot_steps": 3200,
+  "long_steps": 64000,
+  "successes": {
+    "local": 7,
+    "full": 1,
+    "held": 0
+  },
+  "entered": 24,
+  "initially_open": 24,
+  "exited": 7,
+  "returned": 4,
+  "physical": 30,
+  "final_open3": 18,
+  "closed_to_open": 0,
+  "open_to_closed": 1,
+  "improves_both": {
+    "local": false,
+    "full": false,
+    "held": false,
+    "open_fraction": true
+  },
+  "supports_100x": false
+}

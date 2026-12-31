@@ -1,0 +1,534 @@
+{
+  "selected": [
+    0,
+    2,
+    4,
+    5,
+    8,
+    9,
+    13,
+    14
+  ],
+  "blocks": [
+    {
+      "block": 0,
+      "seed": 2026123318,
+      "groups": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "probability": [
+        0.431215698137996,
+        0.2804638129284546,
+        0.28832048893354933
+      ],
+      "draw": 1
+    },
+    {
+      "block": 1,
+      "seed": 2026123319,
+      "groups": [
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          5,
+          6
+        ]
+      ],
+      "probability": [
+        0.4250813294472805,
+        0.25367556289509335,
+        0.3212431076576261
+      ],
+      "draw": 0
+    },
+    {
+      "block": 2,
+      "seed": 2026123320,
+      "groups": [
+        [
+          8,
+          9
+        ],
+        [
+          8,
+          10
+        ],
+        [
+          9,
+          10
+        ]
+      ],
+      "probability": [
+        0.45029575710853625,
+        0.26544094623899067,
+        0.284263296652473
+      ],
+      "draw": 0
+    },
+    {
+      "block": 3,
+      "seed": 2026123321,
+      "groups": [
+        [
+          12,
+          13
+        ],
+        [
+          12,
+          14
+        ],
+        [
+          13,
+          14
+        ]
+      ],
+      "probability": [
+        0.40077308982186943,
+        0.24592781855215645,
+        0.35329909162597417
+      ],
+      "draw": 2
+    }
+  ],
+  "records": [
+    {
+      "id": 0,
+      "included": true,
+      "p": 0.7116795110664507,
+      "forecast": {
+        "state": "middle",
+        "next_state": null,
+        "p_switch": null,
+        "p_hold": null,
+        "channel_prob": null,
+        "lower": null,
+        "upper": null,
+        "channel_lower": null,
+        "channel_upper": null,
+        "supported": false,
+        "status": "middle",
+        "age_ns": 0,
+        "horizon_ns": 100
+      },
+      "pilot_min_nm": 0.7980490112211575,
+      "pilot_q": 0.37952763023950703,
+      "pilot_uncertainty": 0.9419456324971643,
+      "pilot_native": 0.9847094801223242,
+      "pilot_temp_K": 232.7169060562244,
+      "pilot_value": 0.18057742977083768,
+      "pilot_utility": 1.5385869001631307
+    },
+    {
+      "id": 1,
+      "included": false,
+      "p": 0.7195361870715453,
+      "forecast": {
+        "state": "open",
+        "next_state": "closed",
+        "p_switch": 0.25326385724546563,
+        "p_hold": 0.7467361427545344,
+        "channel_prob": [
+          0.08442128574848853,
+          0.08442128574848853,
+          0.08442128574848853
+        ],
+        "lower": 0.020237961656309405,
+        "upper": 0.6016488484474327,
+        "channel_lower": [
+          0.0016850725154054962,
+          0.0017514179069720998,
+          0.0016615699882795043
+        ],
+        "channel_upper": [
+          0.3294461337825029,
+          0.3123276000525102,
+          0.28991800053047484
+        ],
+        "supported": false,
+        "status": "unconfirmed_scenario",
+        "age_ns": 0,
+        "horizon_ns": 100
+      },
+      "pilot_min_nm": 0.9113870994736256,
+      "pilot_q": 0.7776647641535557,
+      "pilot_uncertainty": 0.6916091149902012,
+      "pilot_native": 0.9113149847094801,
+      "pilot_temp_K": 237.57506469882833,
+      "pilot_value": 0.3565784927648357,
+      "pilot_utility": 1.5776683792674229
+    },
+    {
+      "id": 2,
+      "included": true,
+      "p": 0.568784301862004,
+      "forecast": {
+        "state": "open",
+        "next_state": "closed",
+        "p_switch": 0.25326385724546563,
+        "p_hold": 0.7467361427545344,
+        "channel_prob": [
+          0.08442128574848853,
+          0.08442128574848853,
+          0.08442128574848853
+        ],
+        "lower": 0.020237961656309405,
+        "upper": 0.6016488484474327,
+        "channel_lower": [
+          0.0016850725154054962,
+          0.0017514179069720998,
+          0.0016615699882795043
+        ],
+        "channel_upper": [
+          0.3294461337825029,
+          0.3123276000525102,
+          0.28991800053047484
+        ],
+        "supported": false,
+        "status": "unconfirmed_scenario",
+        "age_ns": 0,
+        "horizon_ns": 100
+      },
+      "pilot_min_nm": 1.031141001494399,
+      "pilot_q": 0.9566643487349091,
+      "pilot_uncertainty": 0.16583069037808518,
+      "pilot_native": 0.8532110091743119,
+      "pilot_temp_K": 234.76793028792667,
+      "pilot_value": 0.40119073414953665,
+      "pilot_utility": 1.0096698312716799
+    },
+    {
+      "id": 4,
+      "included": true,
+      "p": 0.6787568923423739,
+      "forecast": {
+        "state": "middle",
+        "next_state": null,
+        "p_switch": null,
+        "p_hold": null,
+        "channel_prob": null,
+        "lower": null,
+        "upper": null,
+        "channel_lower": null,
+        "channel_upper": null,
+        "supported": false,
+        "status": "middle",
+        "age_ns": 0,
+        "horizon_ns": 100
+      },
+      "pilot_min_nm": 0.778879888298137,
+      "pilot_q": 0.3129285807569579,
+      "pilot_uncertainty": 0.8600171364095759,
+      "pilot_native": 0.9938837920489296,
+      "pilot_temp_K": 244.21114684574795,
+      "pilot_value": 0.1653833683058761,
+      "pilot_utility": 1.405788157123722
+    },
+    {
+      "id": 5,
+      "included": true,
+      "p": 0.7463244371049066,
+      "forecast": {
+        "state": "open",
+        "next_state": "closed",
+        "p_switch": 0.25326385724546563,
+        "p_hold": 0.7467361427545344,
+        "channel_prob": [
+          0.08442128574848853,
+          0.08442128574848853,
+          0.08442128574848853
+        ],
+        "lower": 0.020237961656309405,
+        "upper": 0.6016488484474327,
+        "channel_lower": [
+          0.0016850725154054962,
+          0.0017514179069720998,
+          0.0016615699882795043
+        ],
+        "channel_upper": [
+          0.3294461337825029,
+          0.3123276000525102,
+          0.28991800053047484
+        ],
+        "supported": false,
+        "status": "unconfirmed_scenario",
+        "age_ns": 0,
+        "horizon_ns": 100
+      },
+      "pilot_min_nm": 0.8790864753420423,
+      "pilot_q": 0.6803055943963354,
+      "pilot_uncertainty": 0.8699595705175367,
+      "pilot_native": 0.926605504587156,
+      "pilot_temp_K": 240.94731607245762,
+      "pilot_value": 0.3262103338877358,
+      "pilot_utility": 1.7398701309223925
+    },
+    {
+      "id": 6,
+      "included": false,
+      "p": 0.5749186705527194,
+      "forecast": {
+        "state": "open",
+        "next_state": "closed",
+        "p_switch": 0.25326385724546563,
+        "p_hold": 0.7467361427545344,
+        "channel_prob": [
+          0.08442128574848853,
+          0.08442128574848853,
+          0.08442128574848853
+        ],
+        "lower": 0.020237961656309405,
+        "upper": 0.6016488484474327,
+        "channel_lower": [
+          0.0016850725154054962,
+          0.0017514179069720998,
+          0.0016615699882795043
+        ],
+        "channel_upper": [
+          0.3294461337825029,
+          0.3123276000525102,
+          0.28991800053047484
+        ],
+        "supported": false,
+        "status": "unconfirmed_scenario",
+        "age_ns": 0,
+        "horizon_ns": 100
+      },
+      "pilot_min_nm": 1.0204453231945863,
+      "pilot_q": 0.9493062126230889,
+      "pilot_uncertainty": 0.19249570919318254,
+      "pilot_native": 0.8440366972477065,
+      "pilot_temp_K": 237.08222003584433,
+      "pilot_value": 0.40149320548245954,
+      "pilot_utility": 1.0436060474563973
+    },
+    {
+      "id": 8,
+      "included": true,
+      "p": 0.7157367033475269,
+      "forecast": {
+        "state": "middle",
+        "next_state": null,
+        "p_switch": null,
+        "p_hold": null,
+        "channel_prob": null,
+        "lower": null,
+        "upper": null,
+        "channel_lower": null,
+        "channel_upper": null,
+        "supported": false,
+        "status": "middle",
+        "age_ns": 0,
+        "horizon_ns": 100
+      },
+      "pilot_min_nm": 0.7920628491713556,
+      "pilot_q": 0.3580935125693961,
+      "pilot_uncertainty": 0.9194501953004315,
+      "pilot_native": 0.9847094801223242,
+      "pilot_temp_K": 244.174018523772,
+      "pilot_value": 0.18744816545135246,
+      "pilot_utility": 1.5242090750282442
+    },
+    {
+      "id": 9,
+      "included": true,
+      "p": 0.7345590537610093,
+      "forecast": {
+        "state": "open",
+        "next_state": "closed",
+        "p_switch": 0.25326385724546563,
+        "p_hold": 0.7467361427545344,
+        "channel_prob": [
+          0.08442128574848853,
+          0.08442128574848853,
+          0.08442128574848853
+        ],
+        "lower": 0.020237961656309405,
+        "upper": 0.6016488484474327,
+        "channel_lower": [
+          0.0016850725154054962,
+          0.0017514179069720998,
+          0.0016615699882795043
+        ],
+        "channel_upper": [
+          0.3294461337825029,
+          0.3123276000525102,
+          0.28991800053047484
+        ],
+        "supported": false,
+        "status": "unconfirmed_scenario",
+        "age_ns": 0,
+        "horizon_ns": 100
+      },
+      "pilot_min_nm": 0.9201228478214977,
+      "pilot_q": 0.8000337562600168,
+      "pilot_uncertainty": 0.6399189804180192,
+      "pilot_native": 0.9204892966360856,
+      "pilot_temp_K": 250.1123230284788,
+      "pilot_value": 0.41133448180275206,
+      "pilot_utility": 1.622567689128028
+    },
+    {
+      "id": 10,
+      "included": false,
+      "p": 0.5497042428914637,
+      "forecast": {
+        "state": "open",
+        "next_state": "closed",
+        "p_switch": 0.25326385724546563,
+        "p_hold": 0.7467361427545344,
+        "channel_prob": [
+          0.08442128574848853,
+          0.08442128574848853,
+          0.08442128574848853
+        ],
+        "lower": 0.020237961656309405,
+        "upper": 0.6016488484474327,
+        "channel_lower": [
+          0.0016850725154054962,
+          0.0017514179069720998,
+          0.0016615699882795043
+        ],
+        "channel_upper": [
+          0.3294461337825029,
+          0.3123276000525102,
+          0.28991800053047484
+        ],
+        "supported": false,
+        "status": "unconfirmed_scenario",
+        "age_ns": 0,
+        "horizon_ns": 100
+      },
+      "pilot_min_nm": 1.0640383615528202,
+      "pilot_q": 0.9734182816166007,
+      "pilot_uncertainty": 0.10350052252473976,
+      "pilot_native": 0.8470948012232415,
+      "pilot_temp_K": 232.06549231571714,
+      "pilot_value": 0.39626518636712194,
+      "pilot_utility": 0.9219060258901686
+    },
+    {
+      "id": 12,
+      "included": false,
+      "p": 0.6467009083740258,
+      "forecast": {
+        "state": "middle",
+        "next_state": null,
+        "p_switch": null,
+        "p_hold": null,
+        "channel_prob": null,
+        "lower": null,
+        "upper": null,
+        "channel_lower": null,
+        "channel_upper": null,
+        "supported": false,
+        "status": "middle",
+        "age_ns": 0,
+        "horizon_ns": 100
+      },
+      "pilot_min_nm": 0.758756116673339,
+      "pilot_q": 0.2504789075697168,
+      "pilot_uncertainty": 0.7509568977295923,
+      "pilot_native": 0.9847094801223242,
+      "pilot_temp_K": 249.5773671944797,
+      "pilot_value": 0.13715488256457345,
+      "pilot_utility": 1.2130058872911373
+    },
+    {
+      "id": 13,
+      "included": true,
+      "p": 0.7540721814478436,
+      "forecast": {
+        "state": "open",
+        "next_state": "closed",
+        "p_switch": 0.25326385724546563,
+        "p_hold": 0.7467361427545344,
+        "channel_prob": [
+          0.08442128574848853,
+          0.08442128574848853,
+          0.08442128574848853
+        ],
+        "lower": 0.020237961656309405,
+        "upper": 0.6016488484474327,
+        "channel_lower": [
+          0.0016850725154054962,
+          0.0017514179069720998,
+          0.0016615699882795043
+        ],
+        "channel_upper": [
+          0.3294461337825029,
+          0.3123276000525102,
+          0.28991800053047484
+        ],
+        "supported": false,
+        "status": "unconfirmed_scenario",
+        "age_ns": 0,
+        "horizon_ns": 100
+      },
+      "pilot_min_nm": 0.882722922563883,
+      "pilot_q": 0.6923485197834408,
+      "pilot_uncertainty": 0.8520081877484771,
+      "pilot_native": 0.9204892966360856,
+      "pilot_temp_K": 240.1155901736547,
+      "pilot_value": 0.3275157510639635,
+      "pilot_utility": 1.7200417368135232
+    },
+    {
+      "id": 14,
+      "included": true,
+      "p": 0.5992269101781307,
+      "forecast": {
+        "state": "open",
+        "next_state": "closed",
+        "p_switch": 0.25326385724546563,
+        "p_hold": 0.7467361427545344,
+        "channel_prob": [
+          0.08442128574848853,
+          0.08442128574848853,
+          0.08442128574848853
+        ],
+        "lower": 0.020237961656309405,
+        "upper": 0.6016488484474327,
+        "channel_lower": [
+          0.0016850725154054962,
+          0.0017514179069720998,
+          0.0016615699882795043
+        ],
+        "channel_upper": [
+          0.3294461337825029,
+          0.3123276000525102,
+          0.28991800053047484
+        ],
+        "supported": false,
+        "status": "unconfirmed_scenario",
+        "age_ns": 0,
+        "horizon_ns": 100
+      },
+      "pilot_min_nm": 1.0256031525919465,
+      "pilot_q": 0.9529915771726787,
+      "pilot_uncertainty": 0.17919452404243638,
+      "pilot_native": 0.8470948012232415,
+      "pilot_temp_K": 239.7221673901541,
+      "pilot_value": 0.41350990253480574,
+      "pilot_utility": 1.051012960122657
+    }
+  ],
+  "pilot": "35ba1939ff12c75d0e5c31e63bb59ae0129a0a87fba6339fededb5cb3cdb76e0",
+  "development": "9ff094e433c53b1a959be409d4827342cc010f40567a68608f0d99f6ac6f5bfb"
+}

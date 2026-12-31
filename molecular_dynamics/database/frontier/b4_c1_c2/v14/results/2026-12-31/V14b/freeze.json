@@ -1,0 +1,18 @@
+{
+  "lock": {
+    "run.py": "b18eccbb2c3039ad19cfcccf40cb98861db9fb2c18074d02bdb9e47e49c34098",
+    "coordinates.py": "22a9a63e855346d05f24f29655f5b7200fea3ff1573510289215f598b3ac68d5",
+    "PROTOCOL.md": "f04421ea114bc9d02877bf96ed52fa6bf25d4492e49d1956a10877015b84eef1",
+    "protocol.sha256": "0c2734bd3f1928ba78355be07c673a77fc0042ee179439b84e8419bf3ff13c7f",
+    "../v7/common.py": "4b31c670e2c976d2513c9e1992e6b2b7710a0ac46d7b402091c161864b7c9871",
+    "../v7/gpu.py": "89a8c1346f4272211b97d61a71dd8b367c85179641d3aa1ce69db79bd91af583",
+    "../../internal/system_md.py": "28570d02efbedf0edd1fd24abd673a0e3db10982dc99743693006d72f62159e1",
+    "../../internal/data/1kwgA03.pdb": "fc677af6f3cfd97eafe2e8a7395e2054b5c51e380ad6e7a337cca6901e802893",
+    "../../internal/data/1kwgA03.bonds": "87ee1b3a3a0a769a8020d894633abf2abdf52fbf87adc69ad4c8249b2593871f",
+    "PROTOCOL_B.md": "b44193548e80992c5b709e16087efa49b32116ea8666e81dbb3980dab338663c",
+    "protocol_b.sha256": "ccd33771f5fb6ca2eef69e96f2f36924ad674327728d03ee6f201ce8c9dad60f",
+    "variant.py": "95128be27b06fb9bb0ecbfb836d417ebb5daeabc4780e40e2ddfede1a7c20b58"
+  },
+  "seed": 409331,
+  "atom_count": 799
+}

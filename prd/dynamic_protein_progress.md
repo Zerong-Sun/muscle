@@ -1,8 +1,8 @@
 # 动态蛋白质研究进度｜P0 六项已复核，B1 和 B3 仍未通过
 
-[三体系跨构象实测 V6–V13](../molecular_dynamics/database/frontier/b4_c1_c2/CROSS_STATE.md)收录于本地研究分支，尚无端到端等精度百倍证据。
-
 截至 2026 年 12 月 31 日，[12 条研究分支](#git)的 21 个方向均已合入主线。**A1 的盲测工具和 A2 的证据索引通过本阶段验收。另有 6 项仅在合成体系通过，5 项局部通过，7 项未通过，1 项尚未启动设计。** 真实蛋白的跨稳态计时、可靠占比和等精度百倍加速均未证实。
+
+**2026 年 12 月 31 日，本地研究进展。** [V14–V21 联合实测](../molecular_dynamics/database/frontier/b4_c1_c2/EVENT_FRAMEWORK.md)在 1gcyA02 直接生成 16 条路径，8 条进入深入复验，局部保持 2 条，整体通过 0 条。单角度统计校正已通过，整蛋白跳跃仍无跨态接受。事件模型缺少完整双向训练事件。保留原主线评级。[下一轮计划](../molecular_dynamics/database/frontier/b4_c1_c2/EVENT_FRAMEWORK.md#next)
 
 [六项复核报告](../molecular_dynamics/database/frontier/p0/v1/README.md) · [验收总览](#verdicts) · [逐项证据](#tracks) · [下一轮顺序](#next) · [验收清单 CSV](dynamic_protein_progress/2026-12-31-p0.csv) · [研究计划](dynamic_protein_generation.md#map) · [B3 研究与验收](../molecular_dynamics/database/frontier/b3/v4/RECORD.md) · [D2 至 D4、E2 至 E4 交接](dynamic_protein_progress/2026-12-30-d2-e4-v2.md) · [Villin 五轮 GPU 实测](../molecular_dynamics/database/frontier/b4_c1_c2/README.md) · [B4、C1、C2 实验交接](dynamic_protein_progress/2026-12-30-b4-c1-c2.md) · [已知结论与在研事项](#results) · [GitHub 推送记录](#git) · [核对依据](#sources) · [合并前逐项快照](dynamic_protein_progress/2026-12-30.csv)
 

@@ -1,5 +1,7 @@
 # 动态蛋白质研究｜评测、采样与训练结果
 
+[B4、C1、C2 联合研究 V14–V21](b4_c1_c2/EVENT_FRAMEWORK.md)已在本地归档。直接生成 16 条路径，12 条通过几何筛选，深入复验 8 条，局部保持 2 条、整体通过 0 条。[逐项对照](b4_c1_c2/v18/README.md) · [下一轮计划](b4_c1_c2/EVENT_FRAMEWORK.md#next)
+
 [三个真实蛋白体系的跨构象实验](b4_c1_c2/CROSS_STATE.md)已完成 V6–V13。可交付几何候选，尚未证明跨稳态等精度百倍加速。[结构和曲线](b4_c1_c2/v13/README.md#structure) · [实测成本](b4_c1_c2/cross_state.csv)
 
 2026 年 12 月 30 日，[B4、C1、C2 在显式水 Villin 的五轮联合实测](b4_c1_c2/README.md)完成。共享初态后单条路径配对通过，首次越界概率未达到等精度门槛。[成本](b4_c1_c2/costs.csv) · [下一轮计划](b4_c1_c2/README.md#next)

@@ -1,0 +1,15 @@
+{
+  "openmm": "8.6.1",
+  "numpy": "2.5.5",
+  "platform": "CPU 1 thread",
+  "setup_s": 0.15235699992626905,
+  "online_s": 6.339775125030428,
+  "audit_s": 38.022447208175436,
+  "source_sha256": {
+    "1gcyA02.npz": "e2448386a4bab4cc1f9b682754f0678ef8ad635789922a7c3fe842066f3fd899",
+    "generate-0.npz": "ce130da9d082e9f5aa77e90774cff9956af113fec1030d5e97eca3033abb45d2",
+    "generate-1.npz": "aae173d72f5b850e9edeb9b08af7557bf8639e79ae8ff9b2e437e7026ccc3d2e",
+    "generate-2.npz": "352657e5a7a855bc284dfe64785de6cca5cfdceebc00f88552a538e6e51e9f5b",
+    "generate-3.npz": "143c5bb9099d31312f227ececc0c755c4d49de415d6854124fab53ec5cdd0ea3"
+  }
+}

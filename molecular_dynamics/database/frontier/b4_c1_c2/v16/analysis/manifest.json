@@ -1,0 +1,25 @@
+{
+  "completed": "83149dbaf2548fc0a0472110d75b5605c9be8da4064098f4fcf65f7d68aef875",
+  "inputs": {
+    "b4_c1_c2/v16/score16.py": "3b7ff2ad7fb21908bff7b624dd109969c2a5af522b67d8ceae47aa014c42957d",
+    "b4_c1_c2/v11/report.py": "c3a8f0d164a24a1da30a92f9c5324860b32e1cc3dcf08f21b6c83159e28313ad",
+    "b4_c1_c2/v11/collective.py": "e09c5bafcaf5f26ac3da9640e8d3e1651b764a6da3b7eb3a46043f124044f571",
+    "b4_c1_c2/v8/evaluate.py": "e2e9c35b0618083b96d88c0a558ba33dfb1572a829354dc1e285cc618661d1bf",
+    "internal/data/1gcyA02.npz": "d927904a45d288f891ae2ea9b261f236c200df299ef0700c0f958fe71a74d126",
+    "b4_c1_c2/v11/results/1gcyA02/edges.json": "a49bf70a3b0859823f20d69fd767234f22cd3c5b96b306b46d32fae9f0590369",
+    "b4_c1_c2/v11/analysis/costs.json": "6eb72e3a7922b1c5b23ee35c53798ab6caf70190c43058ae9ac13dd57b476796",
+    "b4_c1_c2/v11/analysis/clocks.csv": "d3cc6f4cab423bcca6851047213a1f231505a469b508ef59ed60044f5a422976",
+    "b4_c1_c2/v11/results/1gcyA02/generate-0.json": "b2733751e7d14abf01758945fd9d7a81fa84417550e9315ab64cdae518163b2e",
+    "b4_c1_c2/v11/results/1gcyA02/generate-1.json": "82d3b66769f682616fddccc840c2c90e3aff83747d5a682d8b75d3e18f537951",
+    "b4_c1_c2/v11/results/1gcyA02/generate-2.json": "b914c0645213dd17ea76719fde761f1de2247ce3d0bb8b5263d0e660831e8c7f",
+    "b4_c1_c2/v11/results/1gcyA02/generate-3.json": "8914f8052a6418761ebdc9841f46ee07513d021145118aa63b9b6f169ba3e81e"
+  },
+  "files": {
+    "candidates.csv": "2dbc575e385707cc32c58d75bf296aad1e22e5aef8afa0c8200370d7e5d99c3a",
+    "clocks.csv": "4f9ddfc53ed812ba674d553d3701cb35fc6fe741c1644c9abcd7a1856de72995",
+    "costs.json": "7c87c12818799a447f7b6b920c51a3144a189e0796c0c2b5659edbdfcd53517b",
+    "decision.json": "721d48df603a85817a15d9154959d91faf3f603f40f144f528368bf7eb02374c",
+    "expectation.csv": "f134c9fcba30f557dbd9c89393044990289479ac93c8b9dce471f4d86cd48783",
+    "segments.csv": "32cb8e29c661182a12ef3105ecffc1eeffe826bc286215b197135bb720dffae8"
+  }
+}

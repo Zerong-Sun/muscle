@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="960" viewBox="0 0 900 480" role="img" aria-label="八个入选候选中两个保持局部开放，全部未达到去引导接触的门槛">
+<rect width="900" height="480" fill="#F5F6F9"/>
+<g font-family="PingFang SC,Noto Sans CJK SC,sans-serif" fill="#242633" font-size="16">
+<text x="25" y="38" font-family="Songti SC,serif" font-size="24" font-weight="600">局部打开后，其余接触仍未达到开放门槛</text>
+<text x="25" y="80" >编号</text>
+<text x="112" y="80" >三对距离最小值（nm）</text>
+<text x="500" y="80" >去掉引导接触后的投影（无量纲）</text>
+<text x="34" y="129" >0</text>
+<line x1="115" y1="123" x2="385.0" y2="123" stroke="#BDC1CD" stroke-width="1"/>
+<line x1="500" y1="123" x2="806.0" y2="123" stroke="#BDC1CD" stroke-width="1"/>
+<circle cx="191.03527559701797" cy="123" r="5" fill="#565E72"/>
+<text x="401" y="128" font-size="14" fill="#565E72">0.691</text>
+<circle cx="604.8342335762973" cy="123" r="5" fill="#565E72"/>
+<text x="829" y="128" font-size="14" fill="#565E72">-0.042</text>
+<text x="34" y="166" >2</text>
+<line x1="115" y1="160" x2="385.0" y2="160" stroke="#BDC1CD" stroke-width="1"/>
+<line x1="500" y1="160" x2="806.0" y2="160" stroke="#BDC1CD" stroke-width="1"/>
+<circle cx="346.13148759199294" cy="160" r="5" fill="#A6473B"/>
+<text x="401" y="165" font-size="14" fill="#A6473B">0.978</text>
+<circle cx="633.2998146840564" cy="160" r="5" fill="#565E72"/>
+<text x="829" y="165" font-size="14" fill="#565E72">0.042</text>
+<text x="34" y="203" >4</text>
+<line x1="115" y1="197" x2="385.0" y2="197" stroke="#BDC1CD" stroke-width="1"/>
+<line x1="500" y1="197" x2="806.0" y2="197" stroke="#BDC1CD" stroke-width="1"/>
+<circle cx="146.5059661227055" cy="197" r="5" fill="#565E72"/>
+<text x="401" y="202" font-size="14" fill="#565E72">0.608</text>
+<circle cx="527.7957422205889" cy="197" r="5" fill="#565E72"/>
+<text x="829" y="202" font-size="14" fill="#565E72">-0.268</text>
+<text x="34" y="240" >5</text>
+<line x1="115" y1="234" x2="385.0" y2="234" stroke="#BDC1CD" stroke-width="1"/>
+<line x1="500" y1="234" x2="806.0" y2="234" stroke="#BDC1CD" stroke-width="1"/>
+<circle cx="234.27520796095922" cy="234" r="5" fill="#565E72"/>
+<text x="401" y="239" font-size="14" fill="#565E72">0.771</text>
+<circle cx="608.2982566870354" cy="234" r="5" fill="#565E72"/>
+<text x="829" y="239" font-size="14" fill="#565E72">-0.031</text>
+<text x="34" y="277" >8</text>
+<line x1="115" y1="271" x2="385.0" y2="271" stroke="#BDC1CD" stroke-width="1"/>
+<line x1="500" y1="271" x2="806.0" y2="271" stroke="#BDC1CD" stroke-width="1"/>
+<circle cx="183.3230528567554" cy="271" r="5" fill="#565E72"/>
+<text x="401" y="276" font-size="14" fill="#565E72">0.677</text>
+<circle cx="540.0187080566866" cy="271" r="5" fill="#565E72"/>
+<text x="829" y="276" font-size="14" fill="#565E72">-0.232</text>
+<text x="34" y="314" >9</text>
+<line x1="115" y1="308" x2="385.0" y2="308" stroke="#BDC1CD" stroke-width="1"/>
+<line x1="500" y1="308" x2="806.0" y2="308" stroke="#BDC1CD" stroke-width="1"/>
+<circle cx="243.9759190926271" cy="308" r="5" fill="#565E72"/>
+<text x="401" y="313" font-size="14" fill="#565E72">0.789</text>
+<circle cx="641.257646997189" cy="308" r="5" fill="#565E72"/>
+<text x="829" y="313" font-size="14" fill="#565E72">0.065</text>
+<text x="34" y="351" >13</text>
+<line x1="115" y1="345" x2="385.0" y2="345" stroke="#BDC1CD" stroke-width="1"/>
+<line x1="500" y1="345" x2="806.0" y2="345" stroke="#BDC1CD" stroke-width="1"/>
+<circle cx="257.78136622357806" cy="345" r="5" fill="#565E72"/>
+<text x="401" y="350" font-size="14" fill="#565E72">0.814</text>
+<circle cx="530.6451740269214" cy="345" r="5" fill="#565E72"/>
+<text x="829" y="350" font-size="14" fill="#565E72">-0.260</text>
+<text x="34" y="388" >14</text>
+<line x1="115" y1="382" x2="385.0" y2="382" stroke="#BDC1CD" stroke-width="1"/>
+<line x1="500" y1="382" x2="806.0" y2="382" stroke="#BDC1CD" stroke-width="1"/>
+<circle cx="357.2274864942722" cy="382" r="5" fill="#A6473B"/>
+<text x="401" y="387" font-size="14" fill="#A6473B">0.999</text>
+<circle cx="623.987821115738" cy="382" r="5" fill="#565E72"/>
+<text x="829" y="387" font-size="14" fill="#565E72">0.015</text>
+<line x1="266.19999999999993" y1="97" x2="266.19999999999993" y2="405" stroke="#A6473B" stroke-width="1.5"/>
+<text x="266.19999999999993" y="425" fill="#A6473B" font-size="14" text-anchor="middle">门槛 0.83</text>
+<line x1="789.0" y1="97" x2="789.0" y2="405" stroke="#A6473B" stroke-width="1.5"/>
+<text x="789.0" y="425" fill="#A6473B" font-size="14" text-anchor="middle">门槛 0.50</text>
+<line x1="619.0" y1="97" x2="619.0" y2="405" stroke="#565E72" stroke-width="1"/>
+<text x="619.0" y="425" fill="#565E72" font-size="14" text-anchor="middle">0</text>
+<text x="25" y="461" fill="#565E72" font-size="14">每点取两次独立初速各自最后三帧中的最小值。两列都要达到门槛。</text>
+</g></svg>

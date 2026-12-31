@@ -1,8 +1,8 @@
 # 动态蛋白质研究计划｜先验证状态边界与未知终态，再决定是否扩库
 
-[三体系跨构象实测 V6–V13](../molecular_dynamics/database/frontier/b4_c1_c2/CROSS_STATE.md)收录于本地研究分支，尚无端到端等精度百倍证据。
-
 截至 2026 年 12 月 31 日，最需要补的是独立证据。**B1 验证相同条件下能否重复区分两个稳定状态。B3 用新题检验仅凭起点能否找到隐藏终态且不误报。** 两项可并行验证。真实蛋白的跨稳态速率和占比继续留空，暂停批量扩库和按占比设计。
+
+**B4、C1、C2 本地研究。** [V14–V21 联合实测](../molecular_dynamics/database/frontier/b4_c1_c2/EVENT_FRAMEWORK.md)已完成。[下一轮计划](../molecular_dynamics/database/frontier/b4_c1_c2/EVENT_FRAMEWORK.md#next)先解决含氢排斥和未引导接触保持，再独立复验双向接受、预算分配和等待时间。 · [前期 V6–V13](../molecular_dynamics/database/frontier/b4_c1_c2/CROSS_STATE.md)
 
 长期目标是给定序列和环境，生成可信的多种构象，并在证据允许时预测状态占比、变化方向与等待时间。成本只按双方达到相同质量时的完整开销比较。
 
@@ -314,6 +314,8 @@ $$
 <a id="b4"></a>
 ### B4　已知 A 和 B，求连接它们的通道
 
+**V14–V21 进展。** 按 [V14 与 V18 的复验](../molecular_dynamics/database/frontier/b4_c1_c2/EVENT_FRAMEWORK.md#joint)，下一轮同时检查氢原子、肽平面、撤力回折和未引导的接触。
+
 **V6–V13 更新。** [跨域实测](../molecular_dynamics/database/frontier/b4_c1_c2/v9/README.md)中 3/8 条通过几何检查。先保证肽键闭合和撤力后手性，再验证稳定区之间的路径。
 
 **2026 年 12 月 30 日联合实测。** [Villin 侧链独立参照](../molecular_dynamics/database/frontier/b4_c1_c2/v3/README.md)在 1 皮秒内确认 14/240 次局部换向。下一轮优先锁定在长轨迹中有独立往返的两个稳态，记录未决路径。
@@ -329,6 +331,8 @@ $$
 
 <a id="c1"></a>
 ### C1　哪些大步提案能恢复正确的平衡权重
+
+**V14–V21 进展。** [全原子提案](../molecular_dynamics/database/frontier/b4_c1_c2/EVENT_FRAMEWORK.md#physics)已能核算正反概率。下一轮先在独立起点获得双向有效接受，再检验整蛋白占比。
 
 **V6–V13 更新。** [剔除施力对复核](../molecular_dynamics/database/frontier/b4_c1_c2/v11/README.md)通过 0/16。下一轮让生成与验收使用不同特征，另交可核查的正反提案概率。
 
@@ -348,6 +352,8 @@ $$
 
 <a id="c2"></a>
 ### C2　用带权分支集中计算稀有跃迁
+
+**V14–V21 进展。** [自适应分配与事件预测](../molecular_dynamics/database/frontier/b4_c1_c2/EVENT_FRAMEWORK.md#tracks)仍缺发现率优势和完整双向事件。新池先冻结来源与引导强度配额，并比较免短检的均匀策略。
 
 **V6–V13 更新。** [延长复验](../molecular_dynamics/database/frontier/b4_c1_c2/v13/README.md)表明短时命中会消失。下一轮先确认同条件驻留与往返，再分配算力和估计通量。
 
