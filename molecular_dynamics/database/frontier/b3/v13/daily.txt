@@ -1,0 +1,7 @@
+Counter({'nmr': 310, 'crystal': 218})
+entries.idx 200d46ba9dbec5603aed3bf7d6d53ef01376e093d8830dffe68d54816de2952c
+cath.txt 2f87544bb8844ff37ad1d9348dfe0a23a7c9e4837e0d207733935148e088cc81
+daily.gz ee4379c5185a5553418e9e85756cdaeb090643395ab2e7e0c18778263b9bc6bf
+after historical exclusion [('1JJS', '1.10.1630.10'), ('4N6J', '1.20.5.300')]
+1JJS ['42']
+4N6J ['45', '43']
