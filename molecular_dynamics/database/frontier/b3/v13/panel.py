@@ -57,9 +57,32 @@ def reference():
     return seqs, ids, coords
 
 
+def check_species(lines, chains):
+    def groups(tag):
+        full = " ".join(line[10:].strip() for line in lines if line.startswith(tag))
+        return {g.split(";")[0].strip(): g for g in full.split("MOL_ID:")[1:]}
+
+    sources = groups("SOURCE")
+    valid = set()
+    for k, entry in groups("COMPND").items():
+        info = sources.get(k, "")
+        if "SYNTHETIC: YES" in info:
+            continue
+        if not re.search(r"(?:^|;\s*)ORGANISM_TAXID: (?:9606|10090|4932|559292)(?:;|$)", info):
+            continue
+        match = re.search(r"CHAIN: ([A-Za-z0-9, ]+)", entry)
+        if match:
+            valid.update(v.strip() for v in match[1].split(","))
+    return set(chains) <= valid
+
+
 def candidates(r, p, goal):
     raw = p.read_bytes()
     lines = raw.decode("ascii").splitlines()
+    if (";" in r["species"] or "S288C" in r["species"].upper()) and not check_species(
+        lines, r["chains"]
+    ):
+        return None, "source_chain"
     ids = {
         l[33:41].strip()
         for l in lines
@@ -119,14 +142,15 @@ def screen(src, out, prior):
     seqs, ids, coords = reference()
     hist = len(coords)
     # Validate the previous custodian seal before introducing its withheld pair.
-    base = prior / "reserve"
-    lock = json.loads((B / "v12/locks.json").read_text())["reserve"]
+    base = prior / "exam"
+    lock = (HERE / "initial.txt").read_text().splitlines()[1].split()[2]
     assert digest(base / "seal.sha256") == lock
     for line in (base / "seal.sha256").read_text().splitlines():
         h, name = line.split(maxsplit=1)
         assert digest(base / name) == h
     used = set()
-    catalog = table(HERE / "catalog.csv")
+    catalog = table(HERE / "supplement.csv")
+    assert digest(HERE / "supplement.csv") == (HERE / "more.txt").read_text().split()[-1]
     logs, chosen, comp = [], [], []
     prior_sources = {}
     for r in table(base / "cases.csv"):
@@ -140,10 +164,10 @@ def screen(src, out, prior):
         used.add(r["family"])
         prior_sources[k] = path
         chosen.append((a, b, {n: v for n, v in r.items() if n != "case"}, False))
-    assert sorted(m["label"] for _, _, m, _ in chosen) == ["control", "positive"]
-    sources = {r["pdb"]: r for f in sorted(src.glob("fetch*.csv")) for r in table(f)}
+    assert sorted(m["label"] for _, _, m, _ in chosen) == ["control"] * 3 + ["positive"] * 3
+    sources = {r["pdb"]: r for f in sorted(src.glob("fetch-extra.csv")) for r in table(f)}
     assert len(sources) == len(catalog)
-    for goal, priority, quota in [("positive", "nmr", 4), ("control", "crystal", 3)]:
+    for goal, priority, quota in [("positive", "nmr", 2), ("control", "crystal", 1)]:
         count = 0
         queue = sorted(catalog, key=lambda x: x["kind"] != priority)
         for r in queue:

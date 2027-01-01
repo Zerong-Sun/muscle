@@ -1,0 +1,12 @@
+goal,reason,count
+control,accession,40
+control,family,9
+control,no_eligible_pair,116
+control,selected,1
+control,source_chain,5
+control,structure,4
+positive,accession,1
+positive,family,2
+positive,no_eligible_pair,5
+positive,selected,2
+positive,structure,1
