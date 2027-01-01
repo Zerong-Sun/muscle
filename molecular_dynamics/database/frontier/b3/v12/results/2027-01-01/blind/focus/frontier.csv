@@ -1,0 +1,3 @@
+case,arm,run,node,root,origin,raw_index,seed,branch,rmsd_from_A_nm,changes,within_run_repeat,xyz_file,trace_row,valid_structure,valid_population,valid_time,valid_force,usage,role,witness_seeds,partners
+w04,direct,w04_31902_direct,16,16,proposal,16,31902,proposal,0.2651906552746636,17,False,predictions/w04_31902_direct_3.npz,0,True,False,False,False,review_only,probe,0,
+w04,hybrid,w04_31902_hybrid,16,16,proposal,16,31902,proposal,0.2651906552746636,17,False,predictions/w04_31902_hybrid_3.npz,0,True,False,False,False,review_only,probe,0,

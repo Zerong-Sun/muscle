@@ -1,0 +1,4 @@
+time,query,url,status,bytes,sha256,count,notes
+2027-01-01T19:13:30+08:00,retry-harvard,https://api.datacite.org/dois?query=O69315&client-id=gdcc.harvard-dv,200,147,8aca5b88ec642d48c50d7e973758b54b1c668045c111fce0b0e091faeb9b555b,,
+2027-01-01T19:13:51+08:00,retry-domain,https://api.datacite.org/dois?query=%221kwgA03%22,200,123,2bfbe490ad01e482316a86c0dfd2335a2acc00058d577c503b343e2c4f3f6a6c,,
+2027-01-01T19:14:02+08:00,retry-restart,https://api.datacite.org/dois?query=mdCATH+AND+%28checkpoint+OR+restart+OR+equilibration%29,200,9716,d032219c24adccf289ac3434c9b1ac6aad928bb5fb523bc0fa234ffd352b040b,,

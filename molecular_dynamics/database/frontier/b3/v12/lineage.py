@@ -57,6 +57,7 @@ def followup(out):
             root = (BLIND if label == "blind" else RESULT / (label + "-" + primary)) / primary
             for run in sorted(
                 {r["run"] for r in rows if r["method"] == primary and r["panel"] == label}
+                | ({"z07_31901_direct", "z07_31901_hybrid"} if label == "dev" else set())
             ):
                 yield from traces(panel, root, run, label)
 

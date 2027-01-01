@@ -1,0 +1,7 @@
+run,case,kind,arm,seed,node,root,round,ca_error_nm,tail_match,launch1,launch2,gate1,gate2,pass_count,both,matched_after_launch,other_nodes,local_round,hit_round,status,valid_population,valid_force,valid_time
+w04_31901_direct,w04,control,direct,31901,18,18,3,0.21043059715481435,0,20,21,drift,drift,0,0,0,,,,rejected,False,False,False
+w04_31901_direct,w04,control,direct,31901,26,18,4,0.21245824280107772,0,28,29,drift,contacts,0,0,0,,,,rejected,False,False,False
+w04_31901_hybrid,w04,control,hybrid,31901,24,24,4,0.2030682452376869,0,28,29,drift,contacts,0,0,0,,,,rejected,False,False,False
+w04_31902_direct,w04,control,direct,31902,16,16,3,0.26550844117043687,0,20,21,pass,pass,2,1,0,,,,unassigned,False,False,False
+w04_31902_direct,w04,control,direct,31902,24,16,4,0.28394645525041395,0,28,29,drift,drift,0,0,0,,,,rejected,False,False,False
+w04_31902_hybrid,w04,control,hybrid,31902,16,16,3,0.26550844117043687,0,20,21,pass,pass,2,1,0,,,,unassigned,False,False,False

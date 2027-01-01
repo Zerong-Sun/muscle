@@ -1,0 +1,6 @@
+slug,temperature,original,replicas,frames,total,uploaded,processed,systems,index_sha,index_matches,index_counts,identical_sequence,reason
+MDR00040963,320,https://huggingface.co/datasets/compsciencelab/mdCATH/blob/main/data/mdcath_dataset_1kwgA03.h5,5,450 440 450 450 450,2240,5,15,5395,9fb5bb7ee8f853a258182a392a21a2cbf65e534b290a561023b7208eb3dcd38f,0,,,same_source_no_new_run_ids
+MDR00040965,348,https://huggingface.co/datasets/compsciencelab/mdCATH/blob/main/data/mdcath_dataset_1kwgA03.h5,5,450 450 420 450 440,2210,5,15,5395,9fb5bb7ee8f853a258182a392a21a2cbf65e534b290a561023b7208eb3dcd38f,0,,,same_source_no_new_run_ids
+MDR00040967,379,https://huggingface.co/datasets/compsciencelab/mdCATH/blob/main/data/mdcath_dataset_1kwgA03.h5,5,450 440 440 440 450,2220,5,15,5395,9fb5bb7ee8f853a258182a392a21a2cbf65e534b290a561023b7208eb3dcd38f,0,,,wrong_temperature
+MDR00040969,413,https://huggingface.co/datasets/compsciencelab/mdCATH/blob/main/data/mdcath_dataset_1kwgA03.h5,5,450 440 450 450 450,2240,5,15,5395,9fb5bb7ee8f853a258182a392a21a2cbf65e534b290a561023b7208eb3dcd38f,0,,,wrong_temperature
+MDR00040971,450,https://huggingface.co/datasets/compsciencelab/mdCATH/blob/main/data/mdcath_dataset_1kwgA03.h5,5,450 430 450 450 450,2230,5,15,5395,9fb5bb7ee8f853a258182a392a21a2cbf65e534b290a561023b7208eb3dcd38f,1,450 430 450 450 450,yes,wrong_temperature

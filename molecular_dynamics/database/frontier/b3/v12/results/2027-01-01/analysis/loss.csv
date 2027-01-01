@@ -1,0 +1,11 @@
+panel,case,method,run,node,root,proposal,hit_frames,last3,last3_contact_counts,gate,best_nm
+dev,p05,compact,p05_31905_hybrid,18,9,21,1,1,2 1 1,near_A,0.11207637385949304
+dev,p05,clasp,p05_31901_direct,11,3,28,4,3,2 3 4,contacts,0.10475125834457388
+dev,p05,clasp,p05_31903_hybrid,1,1,53,3,3,4 3 3,pass,0.09828365114840891
+dev,p05,clasp,p05_31903_hybrid,10,1,53,2,0,1 2 2,contacts,0.10332843651957667
+dev,p05,clasp,p05_31903_hybrid,27,1,53,1,0,0 5 9,near_A,0.10832984033002507
+dev,p05,clasp,p05_31903_direct,1,1,53,3,3,4 3 3,pass,0.09828365114840891
+dev,p05,clasp,p05_31903_direct,9,1,53,5,3,1 1 2,near_A,0.10254204394153027
+dev,p05,clasp,p05_31906_hybrid,27,1,53,2,2,6 6 6,near_A,0.1006859347739764
+dev,p05,blend,p05_31905_hybrid,26,9,47,1,1,4 3 4,near_A,0.09556937249822077
+dev,z06,clasp,z06_31905_direct,10,2,41,1,0,1 0 0,near_A,0.10269123705947344

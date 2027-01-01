@@ -1,0 +1,8 @@
+case,kind,rank,pdb,family,chains,species,accession,start,target,rms_nm,lost,gained,retained,middle,label,n,max_identity,seq_count,tm_count,sha,url
+w01,nmr,1,1N0Z,4.10.1060.10,A,Homo sapiens,O95218,A2,A3,0.265137,6,8,0.914894,0.751794,positive,45,0.2,106,116,4fa9ea6110a57517bc6b804b63aa87d92bd5707f347ff6d51f18754ec402b7c5,https://files.rcsb.org/download/1N0Z.pdb.gz
+w02,nmr,1,2NCL,3.30.300.90,A,Homo sapiens,Q53S33,A9,A12,0.029445,0,1,1.000000,0.769758,control,81,0.2,115,125,43411e82ff9d83843c416b3b7713e8862e62ae4505413608101b3c1bbe4ab063,https://files.rcsb.org/download/2NCL.pdb.gz
+w03,nmr,1,2LMK,1.20.50.60,A,Mus musculus,Q3LHH8,A1,A4,0.156710,5,2,0.984615,0.809074,positive,57,0.25,111,121,dd4ccbbf4b0cb74b9cebe98caf5ba3496eabd0066cc145c7d81c26f12bb6a204,https://files.rcsb.org/download/2LMK.pdb.gz
+w04,nmr,1,2JQ3,6.10.90.10,A,Homo sapiens,P02656,A1,A3,0.028985,0,0,1.000000,0.740610,control,79,0.20253164556962025,109,119,403f1cfbb5db327beaf229ceaa726542966fab83d16d39701e33ca879a69306e,https://files.rcsb.org/download/2JQ3.pdb.gz
+w05,nmr,1,2LLV,1.10.260.100,A,Saccharomyces cerevisiae,P15705,A2,A3,0.011386,0,0,1.000000,0.294540,control,71,0.25,114,124,b161c6a8f280ac3ab0049b42835c2bd9a9064549494ff5051f603487d9b5ce1e,https://files.rcsb.org/download/2LLV.pdb.gz
+w06,nmr,1,2M7Q,6.20.250.40,A,Homo sapiens,Q86VP1,A15,A19,0.225483,4,3,0.987013,0.714443,positive,69,0.2,112,122,ec1cd30f930d451848c05e57856f0792cf7da720a0da30eb0b7d64f85a1a1227,https://files.rcsb.org/download/2M7Q.pdb.gz
+w07,nmr,1,2K8O,1.20.5.2120,A,Homo sapiens,P20701,A1,A5,0.155721,11,10,0.971698,0.857166,positive,60,0.25,110,120,b2137b7cc8294f31e169ae339c12badcdfc0b8e631d72a82d21cb8c7eb2c6d90,https://files.rcsb.org/download/2K8O.pdb.gz

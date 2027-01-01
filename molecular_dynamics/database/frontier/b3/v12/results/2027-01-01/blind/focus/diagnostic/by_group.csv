@@ -1,0 +1,11 @@
+kind,arm,runs,raw_n,raw_match,valid_raw_match,selected_match,geometric_frames,geometric_tails,eligible,nominated,nominated_match,passed_launches,both_pass,rejected,independent_repeat,unassigned,confirmed,alert,hit_runs,total_cpu_s,total_wall_s
+control,direct,18,1152,0,0,0,0,0,4,4,0,2,1,3,0,1,,0,0,2.100023000000003,2.4463001240510494
+control,frontier,18,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,0,0,1.295797000000003,1.4040119170676917
+control,hybrid,18,1152,0,0,0,0,0,2,2,0,2,1,1,0,1,,0,0,2.133052,2.560860416619107
+control,reap_like,18,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,0,0,1.344122999999999,1.6497896686196327
+control,restart,18,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,0,0,1.2600759999999975,1.5247824161779135
+positive,direct,24,1536,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,0,2.081650999999994,2.355445413617417
+positive,frontier,24,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,0,1.2326290000000015,1.3485667931381613
+positive,hybrid,24,1536,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,0,2.0448170000000045,2.192127038957551
+positive,reap_like,24,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,0,1.2705639999999994,1.384571875911206
+positive,restart,24,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,0,1.2787989999999982,1.483258834341541

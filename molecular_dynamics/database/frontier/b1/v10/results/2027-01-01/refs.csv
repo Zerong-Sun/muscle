@@ -1,0 +1,11 @@
+repo,ref,head,count,domain
+compsciencelab/mdCATH,refs/heads/main,5e3ed8aec62b689e01751db16275fdcdbc39e47f,5402,data/mdcath_dataset_1kwgA03.h5
+compsciencelab/mdCATH,refs/pr/1,21191d99e4291d112457127336b6f15ca443ac4a,5402,data/mdcath_dataset_1kwgA03.h5
+compsciencelab/mdCATH,refs/pr/2,13a2f1ceb1a7028220a5800fbc284c0b896b3e13,5402,data/mdcath_dataset_1kwgA03.h5
+compsciencelab/mdCATH,refs/pr/3,f849e1ce837823ef5020fe32269956bf78a6902e,5402,data/mdcath_dataset_1kwgA03.h5
+compsciencelab/mdCATH,refs/pr/4,c843ec26ee9f18f5c7012dd057feb4c8239113a8,5402,data/mdcath_dataset_1kwgA03.h5
+jiangzhongxu/mdCATH,refs/heads/main,fab1433ba84f791cf9609a90651f6017bb0fe074,5402,data/mdcath_dataset_1kwgA03.h5
+qyp111/mdCATH,refs/heads/main,67948b06eddd6e72619e630cc149436afe352c93,5402,data/mdcath_dataset_1kwgA03.h5
+Camille1054/mdCATH,refs/heads/main,4f3baf577a992645c6b4a767a7c22e42b5d37a83,2,
+MannnBeo/mdcath450,refs/convert/parquet,893a0d1ecf1a5b0a36818578c4938a1f631c8832,2,
+MannnBeo/mdcath450,refs/heads/main,19122126baa3087f084f499334ae8e849177a40d,16,

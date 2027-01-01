@@ -1,0 +1,184 @@
+key,shape,dtype,external,attrs
+320/0/box,"(3, 3)",float32,False,
+320/0/coords,"(450, 799, 3)",float32,False,unit
+320/0/dssp,"(450, 50)",object,False,unit
+320/0/forces,"(450, 799, 3)",float32,False,unit
+320/0/gyrationRadius,"(450,)",float64,False,unit
+320/0/rmsd,"(450,)",float32,False,unit
+320/0/rmsf,"(50,)",float32,False,
+320/1/box,"(3, 3)",float32,False,
+320/1/coords,"(440, 799, 3)",float32,False,unit
+320/1/dssp,"(440, 50)",object,False,unit
+320/1/forces,"(440, 799, 3)",float32,False,unit
+320/1/gyrationRadius,"(440,)",float64,False,unit
+320/1/rmsd,"(440,)",float32,False,unit
+320/1/rmsf,"(50,)",float32,False,
+320/2/box,"(3, 3)",float32,False,
+320/2/coords,"(450, 799, 3)",float32,False,unit
+320/2/dssp,"(450, 50)",object,False,unit
+320/2/forces,"(450, 799, 3)",float32,False,unit
+320/2/gyrationRadius,"(450,)",float64,False,unit
+320/2/rmsd,"(450,)",float32,False,unit
+320/2/rmsf,"(50,)",float32,False,
+320/3/box,"(3, 3)",float32,False,
+320/3/coords,"(450, 799, 3)",float32,False,unit
+320/3/dssp,"(450, 50)",object,False,unit
+320/3/forces,"(450, 799, 3)",float32,False,unit
+320/3/gyrationRadius,"(450,)",float64,False,unit
+320/3/rmsd,"(450,)",float32,False,unit
+320/3/rmsf,"(50,)",float32,False,
+320/4/box,"(3, 3)",float32,False,
+320/4/coords,"(450, 799, 3)",float32,False,unit
+320/4/dssp,"(450, 50)",object,False,unit
+320/4/forces,"(450, 799, 3)",float32,False,unit
+320/4/gyrationRadius,"(450,)",float64,False,unit
+320/4/rmsd,"(450,)",float32,False,unit
+320/4/rmsf,"(50,)",float32,False,
+348/0/box,"(3, 3)",float32,False,
+348/0/coords,"(450, 799, 3)",float32,False,unit
+348/0/dssp,"(450, 50)",object,False,unit
+348/0/forces,"(450, 799, 3)",float32,False,unit
+348/0/gyrationRadius,"(450,)",float64,False,unit
+348/0/rmsd,"(450,)",float32,False,unit
+348/0/rmsf,"(50,)",float32,False,
+348/1/box,"(3, 3)",float32,False,
+348/1/coords,"(450, 799, 3)",float32,False,unit
+348/1/dssp,"(450, 50)",object,False,unit
+348/1/forces,"(450, 799, 3)",float32,False,unit
+348/1/gyrationRadius,"(450,)",float64,False,unit
+348/1/rmsd,"(450,)",float32,False,unit
+348/1/rmsf,"(50,)",float32,False,
+348/2/box,"(3, 3)",float32,False,
+348/2/coords,"(420, 799, 3)",float32,False,unit
+348/2/dssp,"(420, 50)",object,False,unit
+348/2/forces,"(420, 799, 3)",float32,False,unit
+348/2/gyrationRadius,"(420,)",float64,False,unit
+348/2/rmsd,"(420,)",float32,False,unit
+348/2/rmsf,"(50,)",float32,False,
+348/3/box,"(3, 3)",float32,False,
+348/3/coords,"(450, 799, 3)",float32,False,unit
+348/3/dssp,"(450, 50)",object,False,unit
+348/3/forces,"(450, 799, 3)",float32,False,unit
+348/3/gyrationRadius,"(450,)",float64,False,unit
+348/3/rmsd,"(450,)",float32,False,unit
+348/3/rmsf,"(50,)",float32,False,
+348/4/box,"(3, 3)",float32,False,
+348/4/coords,"(440, 799, 3)",float32,False,unit
+348/4/dssp,"(440, 50)",object,False,unit
+348/4/forces,"(440, 799, 3)",float32,False,unit
+348/4/gyrationRadius,"(440,)",float64,False,unit
+348/4/rmsd,"(440,)",float32,False,unit
+348/4/rmsf,"(50,)",float32,False,
+379/0/box,"(3, 3)",float32,False,
+379/0/coords,"(450, 799, 3)",float32,False,unit
+379/0/dssp,"(450, 50)",object,False,unit
+379/0/forces,"(450, 799, 3)",float32,False,unit
+379/0/gyrationRadius,"(450,)",float64,False,unit
+379/0/rmsd,"(450,)",float32,False,unit
+379/0/rmsf,"(50,)",float32,False,
+379/1/box,"(3, 3)",float32,False,
+379/1/coords,"(440, 799, 3)",float32,False,unit
+379/1/dssp,"(440, 50)",object,False,unit
+379/1/forces,"(440, 799, 3)",float32,False,unit
+379/1/gyrationRadius,"(440,)",float64,False,unit
+379/1/rmsd,"(440,)",float32,False,unit
+379/1/rmsf,"(50,)",float32,False,
+379/2/box,"(3, 3)",float32,False,
+379/2/coords,"(440, 799, 3)",float32,False,unit
+379/2/dssp,"(440, 50)",object,False,unit
+379/2/forces,"(440, 799, 3)",float32,False,unit
+379/2/gyrationRadius,"(440,)",float64,False,unit
+379/2/rmsd,"(440,)",float32,False,unit
+379/2/rmsf,"(50,)",float32,False,
+379/3/box,"(3, 3)",float32,False,
+379/3/coords,"(440, 799, 3)",float32,False,unit
+379/3/dssp,"(440, 50)",object,False,unit
+379/3/forces,"(440, 799, 3)",float32,False,unit
+379/3/gyrationRadius,"(440,)",float64,False,unit
+379/3/rmsd,"(440,)",float32,False,unit
+379/3/rmsf,"(50,)",float32,False,
+379/4/box,"(3, 3)",float32,False,
+379/4/coords,"(450, 799, 3)",float32,False,unit
+379/4/dssp,"(450, 50)",object,False,unit
+379/4/forces,"(450, 799, 3)",float32,False,unit
+379/4/gyrationRadius,"(450,)",float64,False,unit
+379/4/rmsd,"(450,)",float32,False,unit
+379/4/rmsf,"(50,)",float32,False,
+413/0/box,"(3, 3)",float32,False,
+413/0/coords,"(450, 799, 3)",float32,False,unit
+413/0/dssp,"(450, 50)",object,False,unit
+413/0/forces,"(450, 799, 3)",float32,False,unit
+413/0/gyrationRadius,"(450,)",float64,False,unit
+413/0/rmsd,"(450,)",float32,False,unit
+413/0/rmsf,"(50,)",float32,False,
+413/1/box,"(3, 3)",float32,False,
+413/1/coords,"(440, 799, 3)",float32,False,unit
+413/1/dssp,"(440, 50)",object,False,unit
+413/1/forces,"(440, 799, 3)",float32,False,unit
+413/1/gyrationRadius,"(440,)",float64,False,unit
+413/1/rmsd,"(440,)",float32,False,unit
+413/1/rmsf,"(50,)",float32,False,
+413/2/box,"(3, 3)",float32,False,
+413/2/coords,"(450, 799, 3)",float32,False,unit
+413/2/dssp,"(450, 50)",object,False,unit
+413/2/forces,"(450, 799, 3)",float32,False,unit
+413/2/gyrationRadius,"(450,)",float64,False,unit
+413/2/rmsd,"(450,)",float32,False,unit
+413/2/rmsf,"(50,)",float32,False,
+413/3/box,"(3, 3)",float32,False,
+413/3/coords,"(450, 799, 3)",float32,False,unit
+413/3/dssp,"(450, 50)",object,False,unit
+413/3/forces,"(450, 799, 3)",float32,False,unit
+413/3/gyrationRadius,"(450,)",float64,False,unit
+413/3/rmsd,"(450,)",float32,False,unit
+413/3/rmsf,"(50,)",float32,False,
+413/4/box,"(3, 3)",float32,False,
+413/4/coords,"(450, 799, 3)",float32,False,unit
+413/4/dssp,"(450, 50)",object,False,unit
+413/4/forces,"(450, 799, 3)",float32,False,unit
+413/4/gyrationRadius,"(450,)",float64,False,unit
+413/4/rmsd,"(450,)",float32,False,unit
+413/4/rmsf,"(50,)",float32,False,
+450/0/box,"(3, 3)",float32,False,
+450/0/coords,"(450, 799, 3)",float32,False,unit
+450/0/dssp,"(450, 50)",object,False,unit
+450/0/forces,"(450, 799, 3)",float32,False,unit
+450/0/gyrationRadius,"(450,)",float64,False,unit
+450/0/rmsd,"(450,)",float32,False,unit
+450/0/rmsf,"(50,)",float32,False,
+450/1/box,"(3, 3)",float32,False,
+450/1/coords,"(430, 799, 3)",float32,False,unit
+450/1/dssp,"(430, 50)",object,False,unit
+450/1/forces,"(430, 799, 3)",float32,False,unit
+450/1/gyrationRadius,"(430,)",float64,False,unit
+450/1/rmsd,"(430,)",float32,False,unit
+450/1/rmsf,"(50,)",float32,False,
+450/2/box,"(3, 3)",float32,False,
+450/2/coords,"(450, 799, 3)",float32,False,unit
+450/2/dssp,"(450, 50)",object,False,unit
+450/2/forces,"(450, 799, 3)",float32,False,unit
+450/2/gyrationRadius,"(450,)",float64,False,unit
+450/2/rmsd,"(450,)",float32,False,unit
+450/2/rmsf,"(50,)",float32,False,
+450/3/box,"(3, 3)",float32,False,
+450/3/coords,"(450, 799, 3)",float32,False,unit
+450/3/dssp,"(450, 50)",object,False,unit
+450/3/forces,"(450, 799, 3)",float32,False,unit
+450/3/gyrationRadius,"(450,)",float64,False,unit
+450/3/rmsd,"(450,)",float32,False,unit
+450/3/rmsf,"(50,)",float32,False,
+450/4/box,"(3, 3)",float32,False,
+450/4/coords,"(450, 799, 3)",float32,False,unit
+450/4/dssp,"(450, 50)",object,False,unit
+450/4/forces,"(450, 799, 3)",float32,False,unit
+450/4/gyrationRadius,"(450,)",float64,False,unit
+450/4/rmsd,"(450,)",float32,False,unit
+450/4/rmsf,"(50,)",float32,False,
+chain,"(799,)",object,False,
+element,"(799,)",object,False,
+pdb,(),object,False,
+pdbProteinAtoms,(),object,False,
+psf,(),object,False,
+resid,"(799,)",int64,False,
+resname,"(799,)",object,False,
+z,"(799,)",int64,False,

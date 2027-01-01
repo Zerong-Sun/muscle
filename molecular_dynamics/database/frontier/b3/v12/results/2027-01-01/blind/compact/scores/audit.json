@@ -1,0 +1,17 @@
+{
+  "receipt": "a9f314f49f824f3f725f7750d69e4212a62bfb176c150449eb3676a8d008e66b",
+  "seal": "5bb389393f030efd756e67cae05f2dd87d517306228d47e762de5e4ea7faea1f",
+  "wall_s": 0.7643051249906421,
+  "cpu_s": 0.761276,
+  "code": {
+    "evaluate.py": "e40c1f75a355fb5d72248cc5872a57ee6c9505aefea488810602c8ecf0a357c5",
+    "readback.py": "571cebef5cb19490b888068a75d6885bd1c1be312768765a2ca86d47e0f9b273"
+  },
+  "tables": {
+    "budget.csv": "731e19144325d62b8d2f018a9e6a98f57598dbe9c96115d34a7d5057c3d4fcea",
+    "discoveries.csv": "2a8d27b0082556b3bda105b1a1ac306452b21480e5946dbd93983ef8606c0445",
+    "reference_gate.csv": "83976285aa575455a03524a0ac24fd3d76a0fa94a27a721d8a0b518537ea6958",
+    "summary.csv": "7db063d37f8bfe2493a9a480441e9996fd2caece71a6f2c9c6a20b6972e8c970",
+    "validation.csv": "8f3ec517543d310c5838b2f1ca8766348247b2a54b52b405aeaa1ad1a3fd2af6"
+  }
+}
