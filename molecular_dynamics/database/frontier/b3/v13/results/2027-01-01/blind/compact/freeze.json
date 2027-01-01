@@ -1,0 +1,39 @@
+{
+  "inputs": {
+    "y01.npy": "8f777a988b9057c6b3c43323b1c00605ba70abc27b20711e0c1a13826b4e15dd",
+    "y02.npy": "963840c3abd589c533d36b8b4f1080a6865cff7cc311db5418f83ba923200fac",
+    "y03.npy": "ae4ef91feb24f4c0bb9dea9a483fe15947e258c9cf477773e91d17f6ff540d45",
+    "y04.npy": "66bf11ebcfc8379900ff0eb2da99a8ae36e0aba8a44537e5481e9cac043c3392",
+    "y05.npy": "64c9012979705a6aec34485d257a63f6a7d42cf6095384c1ff93225f23125820",
+    "y06.npy": "fd86e4e642f570a329b1a0e9417022de5be2d4e070fd35bedc33a5e59d126180",
+    "y07.npy": "51ae509081c9725284ca11e21b3b77f4f79ba3e59840672072f42073b7f3eb13"
+  },
+  "code": {
+    "search.py": "d71bd6b6b27a6a42f326d670c0fa2ddcfa75993581c8376cd47bc94a8a385a89",
+    "model.py": "0a6933b4d5dc40cabec84a0aaf72bf0f00ed50a97aa909346d3abce1af13fe49",
+    "policy.py": "a6e36d0058d58ffd7221417dd3c64f760b3ff7b257515d8e32252a3159e1fe52",
+    "propagate.cpp": "8f271a8049471bd39b3e53922a4e37cd2dc22024bf9a90b5d4bbb056a36b06ec",
+    "PROTOCOL.md": "16189dbc1a4be0c132b0e7e4f37293da025312a93172fc238ae145874b4b210f"
+  },
+  "python": "3.11.5 (main, Sep 11 2023, 08:31:25) [Clang 14.0.6 ]",
+  "numpy": "2.4.6",
+  "platform": "macOS-26.5.2-arm64-arm-64bit",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.6.4.2)",
+  "flags": [
+    "c++",
+    "-std=c++17",
+    "-O3",
+    "-ffp-contract=off",
+    "-shared",
+    "-fPIC"
+  ],
+  "started": "2027-01-01T22:49:02+0800",
+  "compile_setup_wall_s": 0.6486560830380768,
+  "wall_s": 18.900719833094627,
+  "ended": "2027-01-01T22:49:21+0800",
+  "tables": {
+    "costs.csv": "e9033aec61f76f6aab3565e98c910b4aef2553a18531ba56fb31df7bfa37c4d8",
+    "rounds.csv": "a549e18108055df9972a36ba9203729153b730023919cb07506f28283fd031be",
+    "segments.csv": "6dafb343cd4591d769169115ea045797d565b0cfcc376cd004bf071b8490207d"
+  }
+}
