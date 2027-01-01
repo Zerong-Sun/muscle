@@ -1,0 +1,3 @@
+time,repo,file,url,revision,gated,status,bytes,sha256,detail
+2027-01-01T22:42:32+08:00,Xu-AI4Science/mdcath-backbone,1kwgA03.npz,https://huggingface.co/datasets/Xu-AI4Science/mdcath-backbone/resolve/main/1kwgA03.npz,66950c348afa8f0ea7caead3c9aa7562e6d2bbac,manual,failed,,,Access denied approval
+2027-01-01T22:42:35+08:00,compsciencelab/mdCATH,data/mdcath_dataset_1kwgA03.h5,https://huggingface.co/datasets/compsciencelab/mdCATH/resolve/main/data/mdcath_dataset_1kwgA03.h5,5e3ed8aec62b689e01751db16275fdcdbc39e47f,False,downloaded,238432356,f2c684f338d97aa4568ce425e301fdef29186cffeb7c208c5b57e76c890b796d,

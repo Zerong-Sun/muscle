@@ -1,0 +1,34 @@
+{
+  "sha256": "f2c684f338d97aa4568ce425e301fdef29186cffeb7c208c5b57e76c890b796d",
+  "keys": [
+    "320",
+    "348",
+    "379",
+    "413",
+    "450",
+    "chain",
+    "element",
+    "pdb",
+    "pdbProteinAtoms",
+    "psf",
+    "resid",
+    "resname",
+    "z"
+  ],
+  "production_keys": [
+    "box",
+    "coords",
+    "dssp",
+    "forces",
+    "gyrationRadius",
+    "rmsd",
+    "rmsf"
+  ],
+  "atoms": 11421,
+  "saved_frames": 11140,
+  "embedded": {
+    "pdb": "558dcd1b2c206527d52d5f295be597be2a5bd010cc8c5c1e129fb4134d943bd4",
+    "psf": "126d1a354433bfc972129576470622781a521f46f2a5a47d5f48a9881971f43e",
+    "pdbProteinAtoms": "fc677af6f3cfd97eafe2e8a7395e2054b5c51e380ad6e7a337cca6901e802893"
+  }
+}

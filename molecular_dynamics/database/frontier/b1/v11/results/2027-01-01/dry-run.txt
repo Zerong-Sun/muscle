@@ -1,0 +1,12 @@
+[dry-run] Will download 10 files (out of 10) totalling 1.3G.
+file	size
+FM/1kwgA03/1kwgA03.pdb	53.5K
+FM/1kwgA03/1kwgA03_traj_all.hdf5	166.3M
+FM/1kwgA03/stride_60ps_indices.npy	7.7K
+MFM/1kwgA03/1kwgA03.pdb	53.5K
+MFM/1kwgA03/1kwgA03_traj_all.hdf5	735.2K
+MFM_100K/1kwgA03/1kwgA03.pdb	53.5K
+MFM_100K/1kwgA03/1kwgA03_traj_all.hdf5	5.5M
+SM/1kwgA03/1kwgA03.pdb	53.5K
+SM/1kwgA03/1kwgA03_traj_all.hdf5	1.2G
+SM/1kwgA03/subset_1000_cg.npy	8.1K

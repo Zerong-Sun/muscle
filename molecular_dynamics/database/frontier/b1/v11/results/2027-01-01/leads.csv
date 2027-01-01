@@ -1,0 +1,6 @@
+time,query,url,status,bytes,sha256,count,notes
+2027-01-01T22:51:46+08:00,iar,https://iar.center/datasets/mdcath,200,116238,ff8590cf3da23f4b2b074a948f35690941d755bce22c29a8a84fc903ef5a90a7,3,/api/cite/dataset/mdcath | https://huggingface.co/api/datasets/compsciencelab/mdCATH | https://huggingface.co/datasets/compsciencelab/mdCATH
+2027-01-01T22:51:46+08:00,coarse,https://huggingface.co/api/datasets/abpark/transferable-cg,200,469309,178e5954d2d8c8490ad508a0fd29460cd3ef01768b0c8eb3c2f88860c65121ac,10104,matches=FM/1kwgA03/1kwgA03.pdb FM/1kwgA03/1kwgA03_traj_all.hdf5 FM/1kwgA03/stride_60ps_indices.npy MFM/1kwgA03/1kwgA03.pdb MFM/1kwgA03/1kwgA03_traj_all.hdf5 MFM_100K/1kwgA03/1kwgA03.pdb MFM_100K/1kwgA03/1kwgA03_traj_all.hdf5 SM/1kwgA03/1k
+2027-01-01T22:51:46+08:00,card,https://huggingface.co/datasets/abpark/transferable-cg/raw/main/README.md,200,4691,345d0d232f8ef87e6c445d1a11efb327abb9216e5fe625009b0b84c8a92a3510,0,unparsed
+2027-01-01T22:51:47+08:00,dyna,https://huggingface.co/api/datasets/DataQuests/Dyna_Repo_Inria_MDPosit_Files,200,3536568,5930f4002e5141875a1e89e3fbb193846091b7536463a94a00059b3ddc6a52a9,59544,matches=
+2027-01-01T22:51:47+08:00,pdbe,https://www.ebi.ac.uk/pdbe/api/pdb/entry/related_experiment_data/1kwg,404,58,bfcfc5f99948c8bb91701ed43b6343e0ff35b747de68db58971d8af560dfae33,,

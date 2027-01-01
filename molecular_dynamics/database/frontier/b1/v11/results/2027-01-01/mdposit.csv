@@ -1,0 +1,9 @@
+time,query,url,status,bytes,sha256,count,notes
+2027-01-01T22:48:24+08:00,pointers-pdbs-lower,https://mdposit.mddbr.eu/api/rest/v2/pointers/pdbs/1kwg,200,259,d8409ec0bf6c5500a5c15e18af6185e69f843061cb59576436945f8afd018283,,
+2027-01-01T22:48:25+08:00,pointers-pdbs,https://mdposit.mddbr.eu/api/rest/v2/pointers/pdbs/1KWG,200,259,d8409ec0bf6c5500a5c15e18af6185e69f843061cb59576436945f8afd018283,,
+2027-01-01T22:48:26+08:00,pointers-proteins,https://mdposit.mddbr.eu/api/rest/v2/pointers/proteins/O69315,200,259,d8409ec0bf6c5500a5c15e18af6185e69f843061cb59576436945f8afd018283,,
+2027-01-01T22:48:28+08:00,pointers-chains,https://mdposit.mddbr.eu/api/rest/v2/pointers/chains/PEGLRLRRRGTWVFAFNYGPEAVEAPASEGARFLLGSRRVGPYDLAVWEE,200,130,4b44a910ab5ed68fd90e3233773df5eb0385a5b9711e5ecf592e7b434415d284,,
+2027-01-01T22:48:24+08:00,references-pdbs-lower,https://mdposit.mddbr.eu/api/rest/v2/references/pdbs/1kwg,200,44004,e0f5528e9703e67ed6d9d4f30e6b0062686a25e6d39e9bce4ed8405100cb51d9,,
+2027-01-01T22:48:27+08:00,references-pdbs,https://mdposit.mddbr.eu/api/rest/v2/references/pdbs/1KWG,200,44004,e0f5528e9703e67ed6d9d4f30e6b0062686a25e6d39e9bce4ed8405100cb51d9,,
+2027-01-01T22:48:28+08:00,references-proteins,https://mdposit.mddbr.eu/api/rest/v2/references/proteins/O69315,200,895,b67fc83f65d7a6e5fbdca09c3aaaf3e3a0303847b838563daacc95354fb02be1,,
+2027-01-01T22:48:29+08:00,references-chains,https://mdposit.mddbr.eu/api/rest/v2/references/chains/PEGLRLRRRGTWVFAFNYGPEAVEAPASEGARFLLGSRRVGPYDLAVWEE,200,2179,6081653a510b366d061df1c4e56bb13b65cafd67612825a46f84e770ac43902f,,

@@ -1,0 +1,4 @@
+time,url,status,size,sha256,members,domain,pdb,protein
+2027-01-01T22:42:32+08:00,https://static.mdrepo.org/metadata/mdrepo-metadata-latest.tar.gz,ProxyError,,,,,,
+2027-01-01T22:42:52+08:00,https://static.mdrepo.org/metadata/mdrepo-metadata-latest.tar.gz,ProxyError,,,,,,
+2027-01-01T22:43:13+08:00,https://static.mdrepo.org/metadata/mdrepo-metadata-latest.tar.gz,ProxyError,,,,,,

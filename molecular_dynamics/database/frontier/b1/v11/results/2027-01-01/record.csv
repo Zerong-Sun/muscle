@@ -1,0 +1,16 @@
+field,value
+NAME,mdCATH 1kwgA03
+PROGRAM,ACEMD
+FRAMESTEP,1
+TIMESTEP,4
+TEMP,310
+ENSEMBLE,NVT
+FF,['CHARMM22*']
+WAT,TIP3P
+SYSTATS,799
+SOLVATS,0
+SOLVRES,0
+CITATION,"Mirarchi, A., Giorgino, T. & De Fabritiis, G.
+mdCATH: A Large-Scale MD Dataset for Data-Driven Computational Biophysics.
+Sci Data 11, 1299 (2024)
+https://doi.org/10.1038/s41597-024-04140-z"

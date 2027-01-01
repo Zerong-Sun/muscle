@@ -1,0 +1,6 @@
+id,temperature,replicas,source,solute_only,files,superseded,promoted
+MDR00040963,320,5,https://huggingface.co/datasets/compsciencelab/mdCATH/blob/main/data/mdcath_dataset_1kwgA03.h5,True,5,,
+MDR00040965,348,5,https://huggingface.co/datasets/compsciencelab/mdCATH/blob/main/data/mdcath_dataset_1kwgA03.h5,True,5,,
+MDR00040967,379,5,https://huggingface.co/datasets/compsciencelab/mdCATH/blob/main/data/mdcath_dataset_1kwgA03.h5,True,5,,
+MDR00040969,413,5,https://huggingface.co/datasets/compsciencelab/mdCATH/blob/main/data/mdcath_dataset_1kwgA03.h5,True,5,,
+MDR00040971,450,5,https://huggingface.co/datasets/compsciencelab/mdCATH/blob/main/data/mdcath_dataset_1kwgA03.h5,True,5,,

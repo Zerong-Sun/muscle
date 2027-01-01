@@ -1,0 +1,20 @@
+hinge scored fbe3a1450aae26c1f4706c68e772ce241f84808c0e51357c67da53429439e16a
+compact scored 6326237ad5ff70cc54b518a0ae554a851dbbb34fac8c279b16a27fa2cbc87073
+hinge verified all scoring and diagnostic CSVs
+compact verified all scoring and diagnostic CSVs
+clasp scored bdf008260ea80a4c60ce9f130ad5ef5a42c534e135ff483ec28a52d2e894d292
+clasp verified all scoring and diagnostic CSVs
+compact scored 298efce2a7d4dc1b36faaaf80e274a6168895a3ac564c724e6eb2599e83303cb
+compact verified all scoring and diagnostic CSVs
+flank scored e6ed5e0cda4b0c2b7cbb830537e7c755d4db21ea66c3049d4f0f1300f4df7357
+flank verified all scoring and diagnostic CSVs
+focus scored cc5ec1a2601411cbc24a42380d6cc4d22251984adc85fc1d476e8e2fd451c292
+focus verified all scoring and diagnostic CSVs
+hinge scored d06c1b70f9a0009700e542323d61f15ac385ff80e0c446e4e978ff80322b612c
+hinge verified all scoring and diagnostic CSVs
+scale scored 383f31154fe63d2e58f0d65b61099390969826c632afbb3a26e31f1a9de89f65
+scale verified all scoring and diagnostic CSVs
+compact scored c2b817e9e65fd9e75e122b74eb715bbd3e6dec7d2801a4a524789e2754f3f4bf
+compact verified all scoring and diagnostic CSVs
+hinge scored 0df422874542ca5a241a35be5118e3a1f298779a731cde63d00c19f50772cf3c
+hinge verified all scoring and diagnostic CSVs
