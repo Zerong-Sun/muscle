@@ -1,0 +1,13 @@
+case,arm,run,node,root,origin,raw_index,seed,branch,rmsd_from_A_nm,changes,within_run_repeat,xyz_file,trace_row,valid_structure,valid_population,valid_time,valid_force,usage,role,witness_seeds,partners
+n01,hybrid,n01_31903_hybrid,1,1,proposal,59,31903,proposal,0.20004422458532117,19,False,predictions/n01_31903_hybrid_1.npz,1,True,False,False,False,review_only,probe,0,
+n01,direct,n01_31903_direct,1,1,proposal,59,31903,proposal,0.20004422458532117,19,False,predictions/n01_31903_direct_1.npz,1,True,False,False,False,review_only,probe,0,
+n02,direct,n02_31905_direct,16,16,proposal,57,31905,proposal,0.17441464193760975,5,False,predictions/n02_31905_direct_3.npz,0,True,False,False,False,review_only,witness,,
+n02,hybrid,n02_31905_hybrid,16,16,proposal,57,31905,proposal,0.17441464193760975,5,False,predictions/n02_31905_hybrid_3.npz,0,True,False,False,False,review_only,witness,,
+p01,direct,p01_31905_direct,26,18,proposal,43,31905,continue,0.21344374509989225,10,False,predictions/p01_31905_direct_4.npz,2,True,False,False,False,review_only,witness,,
+p03,hybrid,p03_31903_hybrid,25,25,proposal,49,31903,proposal,0.1859648274117591,8,False,predictions/p03_31903_hybrid_4.npz,1,True,False,False,False,review_only,probe,0,
+p03,direct,p03_31903_direct,24,16,proposal,6,31903,continue,0.2097762215953243,30,False,predictions/p03_31903_direct_4.npz,0,True,False,False,False,review_only,probe,0,
+p03,direct,p03_31906_direct,19,19,proposal,61,31906,proposal,0.16315460968836043,9,False,predictions/p03_31906_direct_3.npz,3,True,False,False,False,review_only,witness,,
+u01,direct,u01_31901_direct,24,16,proposal,18,31901,continue,0.1625857105319957,7,False,predictions/u01_31901_direct_4.npz,0,True,False,False,False,review_only,probe,0,
+z07,direct,z07_31901_direct,17,17,proposal,11,31901,proposal,0.21274375841106105,15,False,predictions/z07_31901_direct_3.npz,1,True,False,False,False,review_only,probe,0,
+z07,hybrid,z07_31901_hybrid,8,8,proposal,36,31901,proposal,0.16858566686174103,9,False,predictions/z07_31901_hybrid_2.npz,0,True,False,False,False,review_only,probe,0,
+z07,hybrid,z07_31901_hybrid,17,17,proposal,11,31901,proposal,0.21274375841106105,15,False,predictions/z07_31901_hybrid_3.npz,1,True,False,False,False,review_only,probe,0,
